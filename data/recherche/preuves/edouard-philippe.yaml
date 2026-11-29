@@ -365,6 +365,20 @@
       à confirmer par un propos nommant l'université. Le propos de 2019 (Premier ministre, « la loi de 2004 n'a pas
       dit que le voile était interdit à l'université ») décrit l'état du droit et n'est pas retenu.
     temporalRelevance: Propos de moins de 12 mois (septembre 2026).
+  corroborations:
+    - source: edouard-philippe-sanctionner-le-port-du-voile-edouard-philippe-juge-la-propos
+      locator: { kind: passage, value: "message X de France Inter (2 septembre 2026) intégré à l'article, repris dans la phrase « …, affirme le candidat Horizons »" }
+      quoteStatus: UNVERIFIED_QUOTE
+      verifiedAt: 2026-11-29
+      journal: 2026-11-29-campagne-edouard-philippe-lot-6
+      note: >-
+        Article franceinfo / Radio France du 02/09/2026. Deux formulations coexistent dans cette source. (1) Message X de France Inter :
+        « Je peux ne pas être à l'aise avec le port du voile, mais ça ne veut pas dire que je veux l'interdire », sans point final, suivie de
+        « , affirme le candidat Horizons ». (2) Paragraphe du corps de l'article : « Je peux ne pas être à l'aise avec le port du voile (...)
+        mais je pense que cette mesure est dangereuse et totalement illégitime ». La forme exacte de la citation de la preuve (avec point final)
+        n'est pas retrouvée telle quelle : UNVERIFIED_QUOTE, à confirmer à l'écoute de France Inter. L'article donne aussi « Je suis pour le principe
+        de laïcité » et « Je ne veux pas entrer dans une confrontation avec mes compatriotes français de confession musulmane. ». Même origine (Radio France)
+        que le relais France 3 : pas une corroboration indépendante du média. Ni l'université ni les étudiants ne sont mentionnés.
   statedAt: { date: 2026-09-02, precision: day }
   researchedAt: 2026-11-29
   verifiedAt: 2026-11-29
@@ -414,5 +428,60 @@
   researchedAt: 2026-11-29
   verifiedAt: 2026-11-29
   journal: 2026-11-28-campagne-edouard-philippe-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: edouard-philippe-securite-002
+  personality: edouard-philippe
+  kind: POSITION
+  theme: securite
+  question: securite-pouvoirs-polices-municipales
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Je pense qu'il faut leur donner plus de pouvoir. Il y a une loi qui a été votée au Sénat, qui est en attente d'inscription à l'Assemblée nationale."
+  speaker: Édouard Philippe
+  transcript: official
+  context: >-
+    Invité des « 4 Vérités » (France 2) le mercredi 21 octobre 2026, après les violences du 17 octobre. Question de la
+    journaliste : « Qu'est-ce que vous préconisez sur les polices municipales : il faut reconnaître un statut plein et entier ? ».
+    Il poursuit : « J'ai écrit au Premier ministre pour que, d'urgence, il fasse inscrire ce projet de loi à l'Assemblée nationale,
+    afin qu'on associe les maires à la définition des besoins et les polices municipales au maintien de l'ordre. Il ne s'agit pas de
+    transformer les policiers municipaux en CRS, bien sûr que non. » Auparavant il a énuméré les limites actuelles : un policier
+    municipal ne peut pas mettre une amende à quelqu'un qui tague un mur, ne peut pas relever l'identité de quelqu'un même lors d'une
+    opération avec la police nationale, et les communes ne peuvent pas utiliser de logiciels d'intelligence artificielle sur la
+    vidéoprotection pour reconnaître l'identité de pillards.
+  verificationNotes: >-
+    Phrases retrouvées mot pour mot dans le texte brut en cache de la page franceinfo (transcription publiée par France 2 / franceinfo,
+    édité par 6Médias, « une partie de la retranscription de l'interview ») ; vidéo non visionnée, pas d'horodatage disponible.
+    Le « projet de loi » visé n'est pas nommé dans l'extrait ; le Sénat a adopté le 10 février 2026 le projet de loi relatif à l'extension
+    des prérogatives des polices municipales et des gardes champêtres (pistes : maire-info, senat.fr, non utilisées comme preuve ici).
+    Une première fiche de cette interview (France 2, 21 octobre 2026) en résumé journalistique figurait déjà dans le cache local sans
+    être enregistrée ; seule la transcription est retenue.
+  source: edouard-philippe-edouard-philippe-souhaite-donner-plus-de-pouvoir-a-la-police
+  publisher: France 2 / franceinfo (Les 4 Vérités)
+  locator: { kind: passage, value: "réponse à « Qu'est-ce que vous préconisez sur les polices municipales : il faut reconnaître un statut plein et entier ? »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: >-
+      Transcription partielle d'un entretien publiée par le diffuseur d'origine (France 2, via franceinfo) : primaire pour ce passage.
+    quote: Phrases contiguës dans la transcription publiée ; le reste de la réponse est donné en contexte, non fusionné dans la citation.
+    attribution: Propos à la première personne (« Je pense », « J'ai écrit au Premier ministre »), candidat Horizons déclaré ; pas la position du parti.
+    interpretation: >-
+      L'énoncé : « Les polices municipales doivent recevoir les mêmes pouvoirs d'enquête que la police nationale. » Philippe veut
+      élargir les pouvoirs (« plus de pouvoir ») et demande l'inscription du projet de loi sur l'extension des prérogatives, mais les
+      exemples qu'il cite relèvent de la sanction (amendes), du contrôle d'identité et de la vidéoprotection, non d'enquête de police
+      judiciaire ; il précise qu'il ne s'agit pas d'en faire des CRS et parle de « respecter la différence ». Soutien à une extension, pas
+      à une identité de pouvoirs d'enquête : QUALIFIED_SUPPORT, sens proposé +1 (de justesse ; 0 défendable si l'on exige l'enquête
+      judiciaire). Aucun propos contraire retrouvé (pas d'opposition à l'extension des pouvoirs d'enquête).
+    temporalRelevance: Propos du 21 octobre 2026, moins de douze mois.
+  statedAt: { date: 2026-10-21, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-29-campagne-edouard-philippe-lot-6
   createdAt: 2026-11-29
   updatedAt: 2026-11-29

@@ -1,0 +1,227 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis).
+# Raphaël Glucksmann × trois questions Société (lot 6).
+id: 2026-11-29-campagne-raphael-glucksmann-lot-6
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Campagne de couverture 009, lot 6, mode THEMATIC ciblé : pour Raphaël Glucksmann, chercher des preuves de
+  position personnelle sur societe-aide-active-a-mourir (priorité : propos original, hors reprise de presse du
+  lot 5), societe-signes-religieux-universite et societe-uniforme-ecole-publique, dans les deux sens de la
+  polarité ; ne pas refaire les requêtes du lot 5 ; écrire seulement preuves/raphael-glucksmann.yaml, le journal et
+  les sources via data:source fetch ; jamais personnalites.yaml, signalements.yaml, positions ni questions.
+startedAt: 2026-11-29
+completedAt: 2026-11-29
+state: completed
+scope:
+  personalities: [raphael-glucksmann]
+  themes: [societe]
+  questions:
+    - societe-aide-active-a-mourir
+    - societe-signes-religieux-universite
+    - societe-uniforme-ecole-publique
+queries:
+  - at: 2026-11-29
+    query: "lecture préalable : journal et compte rendu du lot 5, preuves/raphael-glucksmann.yaml (societe-001), énoncés des trois questions dans questions/societe.yaml"
+    category: EXISTING_CORPUS
+    tool: read
+  - at: 2026-11-29
+    query: "Raphaël Glucksmann aide active à mourir loi Falorni entretien"
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "ADMD européennes 2024 questionnaire candidats réponses Glucksmann Place publique fin de vie (mode étendu)"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "ADMD présidentielle 2027 questionnaire candidats réponses aide à mourir ; lecture de lequotidiendumedecin.fr (acteurs interpellent les candidats)"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Glucksmann \"fin de vie\" \"mes parents\" aide à mourir Place publique euthanasie déclaration 2025 (mode étendu)"
+    category: FULL_INTERVIEWS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Glucksmann \"aide à mourir\" livre OR tribune OR \"Le Point\" OR \"Libération\" OR \"Le Parisien\" juin 2025 vote Assemblée"
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "\"Glucksmann\" \"fin de vie\" loi promulguée août 2026 réaction candidat gauche aide à mourir (mode étendu)"
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "présidentielle 2027 candidats fin de vie aide à mourir position Glucksmann Mélenchon Retailleau Philippe Bardella (mode étendu) ; lecture de franceinfo (candidats hostiles à la loi) et kohenavocats.com : aucune mention de Glucksmann"
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Glucksmann euthanasie \"je suis favorable\" OR \"je suis pour\" OR \"je voterais\" aide à mourir eurodéputé interview (mode étendu)"
+    category: FULL_INTERVIEWS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Glucksmann \"Nous avons encore envie\" aide à mourir fin de vie extrait livre Allary (mode étendu)"
+    category: PERSONAL_SITE
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "place-publique.eu fin de vie aide à mourir Place publique communiqué loi adoption Assemblée"
+    category: PARTY_SITE
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Glucksmann convention citoyenne fin de vie avril 2023 euthanasie déclaration légaliser (mode étendu)"
+    category: HISTORICAL_ARCHIVES
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Raphaël Glucksmann Quotidien 11 mars 2024 vidéo \"choisir la manière dont il part\" Yann Barthès replay"
+    category: ORIGINAL_VIDEOS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "https://raphaelglucksmann.kessel.media/ (flux feed.xml et 11 billets de la newsletter Cap clair, 2024-2026) : recherche de mourir, fin de vie, uniforme, voile, religieu, laïc, abaya, euthan"
+    category: PERSONAL_SITE
+    tool: curl
+  - at: 2026-11-29
+    query: "https://glucks2027.fr (accueil, Les 100 jours) : recherche de mourir, fin de vie, uniforme, laïc, religieu, universit, étudiant"
+    category: CAMPAIGN_SITE
+    tool: curl
+  - at: 2026-11-29
+    query: "Raphaël Glucksmann voile université étudiantes signes religieux"
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Glucksmann \"abaya\" septembre 2023 réaction interdiction Attal Place publique (mode étendu) ; variante abaya Attal école 2023 (mode étendu)"
+    category: HISTORICAL_ARCHIVES
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Glucksmann \"la laïcité, ce n'est pas la police des vêtements\" voile interdiction RN ; lecture de lecourrierdelatlas.com"
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Glucksmann \"Nous avons encore envie\" \"simple, basique, laïque\" voile école université (mode étendu)"
+    category: PERSONAL_SITE
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Glucksmann \"Face aux Français\" LCI Grande Confrontation voile école laïcité 18 novembre 2025 (mode étendu) ; tf1info replay lu ; sous-titres automatiques YouTube non obtenus (réponse vide)"
+    category: TV_RADIO_DEBATES
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "wikiglucksmann.fr : plan du site (157 pages) téléchargé, recherche de fin de vie, aide à mourir, euthanasie, uniforme, sanctuaire, ostentatoire, université, voile, laïcité (pistes : agrégateur de fiches)"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: curl
+  - at: 2026-11-29
+    query: "\"Glucksmann\" \"uniforme\" à l'école favorable OR opposé OR \"pas convaincu\" Place publique candidat (mode étendu)"
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Glucksmann Grand Jury 31 mai 2026 enseignants salaires uniforme brevet école (mode étendu) ; page Public Sénat de l'émission lue : aucune transcription"
+    category: FULL_INTERVIEWS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Glucksmann Grand Jury RTL Le Figaro M6 Public Sénat 31 mai 2026 école uniforme brevet Portugal Slovénie (mode étendu)"
+    category: FULL_INTERVIEWS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "lecture des pages MonVote2027, Au Crible 2027 et France-Vote sur Glucksmann (aide à mourir, uniforme, signes religieux) : pistes, sources primaires remontées introuvables"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: curl
+categoriesExplored:
+  - EXISTING_CORPUS
+  - PERSONAL_SITE
+  - CAMPAIGN_SITE
+  - PARTY_SITE
+  - NATIONAL_MEDIA
+  - FULL_INTERVIEWS
+  - TV_RADIO_DEBATES
+  - ORIGINAL_VIDEOS
+  - SPECIALIZED_PUBLICATIONS
+  - HISTORICAL_ARCHIVES
+categoriesNotExplored:
+  - category: SOCIAL_MEDIA
+    reason: "Messages X de Glucksmann ou de LCI (novembre 2025) et vidéo de Place publique sur le voile : sous authentification ou rendus par script, non ouverts."
+  - category: ASSEMBLEE_NATIONALE
+    reason: "Glucksmann est eurodéputé, non député : aucune activité nationale à chercher ; les scrutins de l'Assemblée sur l'aide à mourir sont des votes d'autres élus."
+  - category: EUROPEAN_PARLIAMENT
+    reason: "Les votes nominatifs du Parlement européen ne portent pas sur ces trois questions nationales ; procès-verbaux déjà inaccessibles (403) au lot 5."
+exhaustive: false
+sourcesConsulted:
+  - url: https://raphaelglucksmann.kessel.media/
+    title: "Cap clair, la newsletter de Raphaël Glucksmann (flux et 11 billets, 2024-2026)"
+    outcome: rejected
+    reason: "Texte personnel lu en entier (recherche plein texte) : aucun propos sur l'aide à mourir, l'uniforme, le voile, la laïcité ni l'université."
+  - url: https://glucks2027.fr
+    title: "Site de campagne de Raphaël Glucksmann (accueil, Les 100 jours)"
+    outcome: rejected
+    reason: "Aucun programme sociétal publié ; rien sur les trois questions."
+  - url: https://www.wikiglucksmann.fr/contenu.html
+    title: "WikiGlucksmann (agrégateur de fiches, catalogue vidéo, programme PDF)"
+    outcome: rejected
+    reason: "Agrégateur tiers : piste seulement. 157 pages parcourues : rien sur la fin de vie ; sur l'uniforme, seule une paraphrase (Grand Jury du 2026-05-31 : il reproche aux débats de se concentrer sur « uniforme, brevet ») sans citation ni texte original ; sur la laïcité, transcription non officielle d'une vidéo de Place publique sur le voile dans la rue."
+  - url: https://www.actuniort.fr/monde/16305
+    title: "Raphaël Glucksmann : l'école publique menacée par les influenceurs de TikTok (Actu Niort, 2026-05-31)"
+    outcome: inaccessible
+    reason: "Délai d'attente dépassé (40 s) à l'ouverture ; texte non lu. Origine de la paraphrase « uniforme, brevet » du wiki."
+  - url: https://www.publicsenat.fr/emission/le-grand-jury-rtl-le-figaro/raphael-glucksmann-invite-du-grand-jury-e36
+    title: "Raphaël Glucksmann, invité du Grand Jury (Public Sénat)"
+    outcome: rejected
+    reason: "Page d'émission sans transcription ; ne permet pas de retrouver un propos sur l'uniforme."
+  - url: https://www.lecourrierdelatlas.com/?p=216524
+    title: "Amende pour le voile, une mesure du RN inconstitutionnelle ? (Le Courrier de l'Atlas)"
+    outcome: rejected
+    reason: "Rapporte (secondaire) que Glucksmann dit que respecter la laïcité n'est pas faire « la police des vêtements » à propos d'une amende pour le voile dans l'espace public : opposition à une interdiction générale pour les adultes, sans lien direct avec l'université ; aucune déduction. Date de publication non établie (mentions du 2026-08-31 et du 2026-11-27 sur la page)."
+  - url: https://politiwiki.fr/wiki/Rapha%C3%ABl_Glucksmann
+    title: "Raphaël Glucksmann (PolitiWiki)"
+    outcome: rejected
+    reason: "Piste déjà écartée au lot 5 ; relu : renvoie à un message X de LCI (status 1990897305055076547, ouverture impossible) pour « L'école doit être un sanctuaire… » (école, pas université) ; rien sur l'université ni l'uniforme."
+  - url: https://monvote2027.fr/candidat/glucksmann
+    title: "Raphaël Glucksmann : programme et positions (MonVote2027)"
+    outcome: rejected
+    reason: "Agrégateur : « Position inconnue » sur l'uniforme ; aide à mourir fondée sur le vote du groupe socialiste (LCP), non personnel ; signes religieux : citation de PolitiWiki sans original."
+  - url: https://aucrible2027.com/candidat/raphael-glucksmann/idees/
+    title: "Raphaël Glucksmann : programme et positions 2027 (Au Crible 2027)"
+    outcome: rejected
+    reason: "Agrégateur : « Tout à fait d'accord » (aide à mourir) et « Plutôt pas d'accord » (uniforme) d'après une synthèse du comparateur France-Vote, sans citation ni original."
+  - url: https://www.france-vote.fr/candidats/raphael-glucksmann
+    title: "Raphaël Glucksmann : programme 2027 (France-Vote)"
+    outcome: rejected
+    reason: "Agrégateur : « Soutien net » (aide à mourir) et « Plutôt opposé » (uniforme) sans citation ; les sources affichées sont l'Acte 1 et des articles LCP qui ne portent pas sur ces sujets."
+  - url: https://www.tf1info.fr/replay-lci/videos/video-la-grande-confrontation-raphael-glucksmann-face-aux-francais-58198-2407589.html
+    title: "LCI, La Grande Confrontation : Raphaël Glucksmann face aux Français (replay)"
+    outcome: rejected
+    reason: "Page de replay sans transcription ; l'agent n'écoute pas l'audio ; les sous-titres automatiques YouTube n'ont pas pu être obtenus et resteraient UNVERIFIED_QUOTE."
+  - url: https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html
+    title: "Présidentielle 2027 : les candidats hostiles à la loi sur la fin de vie vont-ils promettre de l'abroger ? (franceinfo)"
+    outcome: rejected
+    reason: "Aucune mention de Glucksmann."
+  - url: https://lcp.fr/actualites/aide-a-mourir-qui-a-vote-quoi-a-l-assemblee-nationale-431842
+    title: "Aide à mourir : qui a voté quoi à l'Assemblée nationale ? (LCP)"
+    outcome: rejected
+    reason: "Vote du groupe Socialistes et apparentés ; Glucksmann n'est pas député : ni propos ni acte personnel."
+evidenceAdded: []
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+  - evidence: raphael-glucksmann-societe-001
+    note: "La seule source trouvée sur l'aide à mourir reste la reprise Toutelatele/Ouest-France du 2024-03-11 déjà enregistrée ; aucune nouvelle source ni corroboration indépendante."
+verified:
+  - raphael-glucksmann-societe-001
+toVerify:
+  - "raphael-glucksmann-societe-001 : écouter l'émission Quotidien du 2024-03-11 (TMC) ou obtenir une transcription officielle pour passer à l'original ; aucun propos récent trouvé."
+  - "Message X de LCI (novembre 2025) « L'école doit être un sanctuaire… » : à ouvrir par un humain connecté ; concerne l'école, pas l'université."
+  - "Grand Jury RTL / Le Figaro / Public Sénat du 2026-05-31 : écouter le passage sur l'école pour savoir si Glucksmann prend position sur l'uniforme (le wiki ne rapporte qu'un reproche de focalisation sur « uniforme, brevet »)."
+  - "Livre « Nous avons encore envie » (Allary, 2026-05-28), chapitre « Simple, basique, laïque » : lire l'ouvrage (non accessible en ligne) pour la laïcité à l'école, à l'université et l'uniforme."
+contradictions: []
+gaps:
+  - kind: HISTORICAL_ONLY
+    personality: raphael-glucksmann
+    theme: societe
+    question: societe-aide-active-a-mourir
+    evidence: [raphael-glucksmann-societe-001]
+    note: "Après 12 requêtes sur 8 catégories (programme, livre, newsletter, site de campagne, ADMD, presse, entretiens, archives 2023-2026), seul le propos de mars 2024 rapporté par la presse existe ; ni original (vidéo ou transcription), ni propos de 2025-2026 sur la loi Falorni, ni réponse à un questionnaire. Les agrégateurs ne remontent à aucun texte personnel."
+  - kind: NOT_FOUND
+    personality: raphael-glucksmann
+    theme: societe
+    question: societe-signes-religieux-universite
+    note: "Aucun propos sur les étudiants ni l'enseignement supérieur après 9 requêtes sur 7 catégories (presse, archives abaya 2023, livre, newsletter, site de campagne, débats télévisés, wiki). Seul propos proche : opposition à une amende pour le voile dans l'espace public (secondaire, adultes en général) et, par piste, « l'école doit être un sanctuaire… » (école, original inaccessible) ; aucune déduction. Cette absence ne vaut ni neutralité ni opposition. Les deux sens ont été cherchés (interdire / ne pas interdire)."
+  - kind: NOT_FOUND
+    personality: raphael-glucksmann
+    theme: societe
+    question: societe-uniforme-ecole-publique
+    note: "Aucun propos personnel sur l'uniforme après 8 requêtes sur 6 catégories (abaya 2023, expérimentation 2023-2024, Grand Jury 2026, livre, newsletter, agrégateurs). Seules pistes : paraphrase d'un wiki (il reproche aux débats de se concentrer sur « uniforme, brevet », 2026-05-31, texte original non lu) et notes d'agrégateurs (« plutôt opposé », « position inconnue ») sans citation. Cette absence ne vaut ni neutralité ni opposition. Les deux sens ont été cherchés (favorable / opposé)."
+signals: []

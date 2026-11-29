@@ -1,0 +1,99 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis).
+# Édouard Philippe, lot 6 (sécurité : effectifs, polices municipales ; société : aide à mourir, signes religieux à l'université).
+id: 2026-11-29-campagne-edouard-philippe-lot-6
+mode: THEMATIC
+author: claude
+model: sonnet
+request: 'Mission THEMATIC ciblée, campagne de couverture 009 lot 6, personnalité edouard-philippe, questions securite-hausse-effectifs-police,
+  securite-pouvoirs-polices-municipales, societe-aide-active-a-mourir, societe-signes-religieux-universite ; chercher dans les deux sens de la
+  polarité ; original de l''entretien TF1/France Inter de janvier 2025 ; ne pas déduire université du voile en espace public ; VERIFIED_QUOTE seulement
+  après lecture du texte brut ; aucune écriture de positions, questions, personnalites.yaml ni signalements.yaml.'
+startedAt: '2026-11-29'
+completedAt: '2026-11-29'
+state: completed
+scope:
+  personalities:
+  - edouard-philippe
+  themes:
+  - securite
+  - societe
+  questions:
+  - securite-hausse-effectifs-police
+  - securite-pouvoirs-polices-municipales
+  - societe-aide-active-a-mourir
+  - societe-signes-religieux-universite
+queries:
+- { at: '2026-11-29', query: 'lecture préalable : journal et compte rendu lot 5, preuves et positions edouard-philippe, énoncés securite.yaml et societe.yaml, sources enregistrées', category: EXISTING_CORPUS, tool: read }
+- { at: '2026-11-29', query: 'plein texte du cache (501 textes) : police municipale, policiers municipaux, policiers et gendarmes, voile, fin de vie, aide à mourir, université pour les textes mentionnant Édouard Philippe', category: EXISTING_CORPUS, tool: grep }
+- { at: '2026-11-29', query: 'Édouard Philippe polices municipales "police judiciaire" OR "pouvoirs d''enquête" maire du Havre Beauvau polices municipales', category: NATIONAL_MEDIA, tool: web_search }
+- { at: '2026-11-29', query: 'https://www.edouardphilippe.fr/programme/securite (relecture : effectifs, polices municipales)', category: CAMPAIGN_SITE, tool: web_fetch }
+- { at: '2026-11-29', query: 'Édouard Philippe veut donner plus de pouvoirs aux policiers municipaux Les 4 Vérités France 2 21 octobre 2026', category: FULL_INTERVIEWS, tool: web_search }
+- { at: '2026-11-29', query: '"Philippe" "policiers municipaux" 4 Vérités "texte déjà voté au Sénat" Premier ministre inscription Assemblée nationale octobre 2026', category: TV_RADIO_DEBATES, tool: web_search }
+- { at: '2026-11-29', query: 'https://www.franceinfo.fr/politique/edouard-philippe/edouard-philippe-souhaite-donner-plus-de-pouvoir-a-la-police-municipale_8246890.html (lu en HTML brut, puis data:source fetch)', category: FULL_INTERVIEWS, tool: curl }
+- { at: '2026-11-29', query: 'https://www.france.tv/france-2/les-4-verites/ (page de l''émission)', category: ORIGINAL_VIDEOS, tool: web_fetch }
+- { at: '2026-11-29', query: 'Édouard Philippe polices municipales lettre Premier ministre projet de loi inscription Assemblée nationale octobre 2026 maire-info OR lagazettedescommunes', category: SPECIALIZED_PUBLICATIONS, tool: web_search }
+- { at: '2026-11-29', query: 'Le Havre police municipale Édouard Philippe maire Beauvau polices municipales 2025 Horizons projet de loi', category: REGIONAL_MEDIA, tool: web_search }
+- { at: '2026-11-29', query: 'Édouard Philippe effectifs police gendarmerie policiers augmenter 2027 programme sécurité recrutement milliers', category: NATIONAL_MEDIA, tool: web_search }
+- { at: '2026-11-29', query: 'Édouard Philippe "policiers" "gendarmes" "supplémentaires" quinquennat engagement effectifs entretien septembre OR octobre OR novembre 2026', category: NATIONAL_MEDIA, tool: web_search }
+- { at: '2026-11-29', query: 'Édouard Philippe "plus de policiers" OR "davantage de policiers" OR "moins de policiers" OR "effectifs" police nationale candidat Horizons 2027', category: SPECIALIZED_PUBLICATIONS, tool: web_search }
+- { at: '2026-11-29', query: 'https://www.elyseescope.com/questions/edouard-philippe-securite-17-octobre et /edouard-philippe-securite-2027 (pistes)', category: SPECIALIZED_PUBLICATIONS, tool: web_fetch }
+- { at: '2026-11-29', query: 'https://www.edouardphilippe.fr/programme (index des 18 pages ; fin de vie, laïcité, université, effectifs)', category: CAMPAIGN_SITE, tool: web_fetch }
+- { at: '2026-11-29', query: 'Édouard Philippe fin de vie "aide à mourir" loi juillet 2026 adoption définitive réaction Philippe candidat', category: NATIONAL_MEDIA, tool: web_search }
+- { at: '2026-11-29', query: 'Édouard Philippe TF1 janvier 2025 fin de vie "conviction intime" aider à mourir entretien transcription', category: FULL_INTERVIEWS, tool: web_search }
+- { at: '2026-11-29', query: 'Édouard Philippe fin de vie interview 2026 euthanasie "aide à mourir" favorable OR opposé Horizons liberté de vote', category: NATIONAL_MEDIA, tool: web_search }
+- { at: '2026-11-29', query: '"Édouard Philippe" "fin de vie" père "aider à mourir" "ne passera pas" loi TF1 Ouest-France OR Paris-Normandie OR franceinfo', category: REGIONAL_MEDIA, tool: web_search }
+- { at: '2026-11-29', query: 'Édouard Philippe "aide à mourir" Horizons groupe liberté de conscience vote fin de vie 2025 2026 (scrutins Assemblée)', category: ASSEMBLEE_NATIONALE, tool: web_search }
+- { at: '2026-11-29', query: 'https://www.tf1info.fr/ (original TF1 janvier 2025)', category: ORIGINAL_VIDEOS, tool: web_fetch }
+- { at: '2026-11-29', query: 'https://kohenavocats.com/abroger-loi-aide-a-mourir-presidentielle-2027-candidats-constitution-cedh/', category: ACADEMIC, tool: web_fetch }
+- { at: '2026-11-29', query: 'Édouard Philippe étudiantes voile université "enseignement supérieur" laïcité entretien OR discours signes religieux', category: NATIONAL_MEDIA, tool: web_search }
+- { at: '2026-11-29', query: 'franceinfo OR radiofrance Édouard Philippe invité France Inter 2 septembre 2026 voile espace public retranscription université étudiants', category: FULL_INTERVIEWS, tool: web_search }
+- { at: '2026-11-29', query: 'https://www.franceinfo.fr/societe/religion/sanctionner-le-port-du-voile-edouard-philippe-juge-la-proposition-du-rn-inconstitutionnelle-et-scandaleuse_8173319.html (HTML brut, puis data:source fetch)', category: FULL_INTERVIEWS, tool: curl }
+categoriesExplored:
+- EXISTING_CORPUS
+- CAMPAIGN_SITE
+- NATIONAL_MEDIA
+- REGIONAL_MEDIA
+- FULL_INTERVIEWS
+- TV_RADIO_DEBATES
+- SPECIALIZED_PUBLICATIONS
+- ASSEMBLEE_NATIONALE
+- ACADEMIC
+categoriesNotExplored:
+- category: ORIGINAL_VIDEOS
+  reason: L'agent n'écoute pas l'audio ; tf1info.fr et france.tv inaccessibles à l'outil de lecture.
+- category: SOCIAL_MEDIA
+  reason: Non explorée (authentification) ; compte X de France Inter cité par franceinfo, non utilisé.
+- category: PARTY_SITE
+  reason: Horizons déjà couvert au lot 5 (Guide des maires, discours) ; aucun site horizonsleparti.fr de programme sécurité retrouvé.
+exhaustive: false
+sourcesConsulted:
+- { url: 'https://www.franceinfo.fr/politique/edouard-philippe/edouard-philippe-souhaite-donner-plus-de-pouvoir-a-la-police-municipale_8246890.html', title: "Édouard Philippe souhaite « donner plus de pouvoir » à la police municipale", outcome: retained, source: edouard-philippe-edouard-philippe-souhaite-donner-plus-de-pouvoir-a-la-police }
+- { url: 'https://www.franceinfo.fr/societe/religion/sanctionner-le-port-du-voile-edouard-philippe-juge-la-proposition-du-rn-inconstitutionnelle-et-scandaleuse_8173319.html', title: 'Sanctionner le port du voile (franceinfo, Radio France)', outcome: retained, source: edouard-philippe-sanctionner-le-port-du-voile-edouard-philippe-juge-la-propos }
+- { url: 'https://www.edouardphilippe.fr/programme/securite', title: 'Programme Sécurité', outcome: rejected, reason: 'aucune phrase sur les effectifs ni les polices municipales ; seulement un pouvoir de sanction des maires' }
+- { url: 'https://www.edouardphilippe.fr/programme', title: 'Index programme (18 pages)', outcome: rejected, reason: 'aucune page ni mention de fin de vie, laïcité, université' }
+- { url: 'https://www.elyseescope.com/questions/edouard-philippe-securite-17-octobre', title: 'ÉlyséeScope sécurité 17 octobre', outcome: rejected, reason: 'agrégateur, paraphrase sans source citée' }
+- { url: 'https://www.elyseescope.com/questions/edouard-philippe-securite-2027', title: 'ÉlyséeScope sécurité 2027', outcome: rejected, reason: 'agrégateur, aucun chiffre, aucune source originale' }
+- { url: 'https://kohenavocats.com/abroger-loi-aide-a-mourir-presidentielle-2027-candidats-constitution-cedh/', title: 'Kohen Avocats, abroger la loi aide à mourir', outcome: rejected, reason: 'secondaire, reprend le TF1 du 27 janvier 2025 ; ne contient aucune position postérieure' }
+- { url: 'https://www.tf1info.fr/', title: 'TF1 info (original janvier 2025)', outcome: inaccessible, reason: 'domaine non lisible par l''outil ; entretien non retrouvé' }
+- { url: 'https://www.france.tv/france-2/les-4-verites/', title: 'France 2, Les 4 Vérités', outcome: inaccessible, reason: 'domaine non lisible par l''outil ; vidéo non visionnée' }
+- { url: 'https://monvote2027.fr/candidat/philippe', title: 'MonVote2027 (Philippe)', outcome: rejected, reason: 'agrégateur ; piste seulement (affirme une légalisation de l''aide à mourir sans source primaire)' }
+evidenceAdded:
+- edouard-philippe-securite-002
+evidenceCorroborated:
+- edouard-philippe-societe-002
+evidenceCorrected: []
+duplicatesAvoided:
+- { evidence: edouard-philippe-societe-001, note: "Kohen Avocats reprend le TF1 du 27 janvier 2025 déjà documenté par Orange : même propos, aucune preuve nouvelle." }
+verified:
+- Phrases de securite-002 relues mot pour mot dans le texte brut en cache de la page franceinfo (transcription France 2).
+- "Corroboration de societe-002 : la phrase n'est retrouvée que dans le message X de France Inter intégré à l'article, sans point final (UNVERIFIED_QUOTE) ; correction du 2026-11-29, première version erronée (VERIFIED_QUOTE)."
+toVerify:
+- "Forme exacte de la phrase du voile (avec ou sans point final) et variante « dangereuse et totalement illégitime » : à confirmer à l'écoute de France Inter du 2 septembre 2026."
+- "Vidéo des 4 Vérités du 21 octobre 2026 : horodatage du passage sur les polices municipales."
+- "Original TF1 de janvier 2025 (date exacte, durée) et France Inter du 2 septembre 2026 : non écoutés."
+contradictions: []
+gaps:
+- { kind: NOT_FOUND, personality: edouard-philippe, theme: securite, question: securite-hausse-effectifs-police, evidence: [edouard-philippe-securite-001], note: "Aucun chiffre primaire d'effectifs pour 2027 : programme Sécurité sans phrase sur les effectifs, ÉlyséeScope sans source (10 000 ou 15 000 selon les agrégateurs). Recherches sur programme, médias, publications spécialisées, 5 requêtes et plus sur 3 catégories. Ne vaut ni neutralité ni opposition." }
+- { kind: HISTORICAL_ONLY, personality: edouard-philippe, theme: societe, question: societe-aide-active-a-mourir, evidence: [edouard-philippe-societe-001], note: "Seul le TF1 de janvier 2025 (relayé par Orange) ; aucune réaction à la loi adoptée le 15 juillet 2026 et promulguée le 18 août 2026 ; original TF1 non retrouvé." }
+- { kind: NO_PERSONAL_POSITION, personality: edouard-philippe, theme: societe, question: societe-signes-religieux-universite, evidence: [edouard-philippe-societe-002], note: "Aucun propos nommant l'université ou les étudiants ; propos sur l'espace public seulement (France Inter, 2 septembre 2026)." }
+signals: []

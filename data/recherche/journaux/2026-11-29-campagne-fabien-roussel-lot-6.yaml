@@ -1,0 +1,287 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis, lot 6).
+id: 2026-11-29-campagne-fabien-roussel-lot-6
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Mission THEMATIC ciblée, campagne de couverture 009, lot 6, pour Fabien Roussel : chercher des
+  preuves personnelles, dans les deux sens de la polarité, sur deux questions de sécurité,
+  securite-reconnaissance-faciale-police (distinguer reconnaissance faciale et vidéosurveillance
+  algorithmique) puis securite-hausse-effectifs-police (rapporter tout chiffre au seuil de 10 %
+  seulement si les effectifs de référence sont établis dans une source citée ; chercher une
+  corroboration 2025-2026). Ne rien écrire dans positions/, personnalites.yaml ni signalements.yaml ;
+  pas de commit.
+startedAt: 2026-11-29
+completedAt: 2026-11-29
+state: completed
+scope:
+  personalities: [fabien-roussel]
+  themes: [securite]
+  questions:
+    - securite-reconnaissance-faciale-police
+    - securite-hausse-effectifs-police
+queries:
+  - at: 2026-11-29
+    query: "lecture préalable : journal lot 5 (yaml et md), preuves/fabien-roussel.yaml, positions/fabien-roussel.yaml, questions/securite.yaml, sources/fabien-roussel.yaml"
+    category: EXISTING_CORPUS
+    tool: read
+  - at: 2026-11-29
+    query: "recherche par mots-clés dans les textes en cache des sources Roussel : policier, gendarm, reconnaissance faciale, vidéosurveillance, caméras, forces de sécurité (congrès PCF 2026, programme 2022, base commune)"
+    category: EXISTING_CORPUS
+    tool: grep
+  - at: 2026-11-29
+    query: "https://2017-2022.nosdeputes.fr/fabien-roussel/votes : votes nominatifs 2017-2022 (sécurité globale, caméras mobiles, mission Sécurités, terrorisme)"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: curl
+  - at: 2026-11-29
+    query: "https://2022-2024.nosdeputes.fr/fabien-roussel/votes : votes nominatifs 2022-2024 (LOPMI, loi JO 2024, LPJ)"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: curl
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/16/scrutins/623 et /671 (LOPMI, première lecture et CMP) : place de Fabien Roussel dans la liste des votants"
+    category: ASSEMBLEE_NATIONALE
+    tool: curl
+  - at: 2026-11-29
+    query: "Fabien Roussel reconnaissance faciale police espace public"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "Fabien Roussel policiers effectifs recrutement 2027 police de proximité"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "Roussel PCF vidéosurveillance algorithmique reconnaissance faciale communistes opposés surveillance biométrique"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-11-29
+    query: "Fabien Roussel policiers gendarmes recruter embaucher sécurité candidat présidentielle 2027 propose"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "PCF Roussel Retailleau 20 janvier 2025 narcotrafic propositions 60 000 policiers gendarmes"
+    category: PARTY_SITE
+    tool: web_search
+  - at: 2026-11-29
+    query: "Fabien Roussel 60 000 policiers gendarmes douaniers de proximité franceinfo Nos services publics sécurité"
+    category: TV_RADIO_DEBATES
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html"
+    category: NATIONAL_MEDIA
+    tool: curl
+  - at: 2026-11-29
+    query: "https://www.pandore-gendarmerie.org/securite-davantage-de-policiers-et-gendarmes-revalorisation-de-leurs-salaires-pour-en-renforcer-lattractivite-le-communiste-fabien-roussel-reclame-des-moyens-renforces/"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: curl
+  - at: 2026-11-29
+    query: "https://lejdf.fr/fabien-roussel-veut-plus-de-securite/"
+    category: NATIONAL_MEDIA
+    tool: curl
+  - at: 2026-11-29
+    query: "Fabien Roussel sécurité 60 000 emplois police gendarmerie douane (domaines pcf.fr, fabienroussel2027.fr, lcp.fr, publicsenat.fr)"
+    category: PARTY_SITE
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.pcf.fr/meeting_marseille_231125_discours_fr (discours du 23 novembre 2025)"
+    category: PARTY_SITE
+    tool: curl
+  - at: 2026-11-29
+    query: "https://www.pcf.fr/droit_securite_et_tranquillite_pour_tous et https://www.pcf.fr/au_ministere_interieur_pour_porter_voix_elus_locaux (communiqués des 21 et 29 janvier 2025)"
+    category: PARTY_SITE
+    tool: curl
+  - at: 2026-11-29
+    query: "https://assets.nationbuilder.com/pcf/pages/26625/attachments/original/1737475403/Droit-securite-4.pdf (document remis au ministre, 20 janvier 2025)"
+    category: PARTY_SITE
+    tool: curl
+  - at: 2026-11-29
+    query: "https://actu.orange.fr et https://www.lagazettefrance.fr/article/roussel-pcf-veut-60-000-policiers-et-douaniers-de-plus-pour-mener-la-guerre-au-narcotrafic (dépêche AFP du 23 novembre 2025)"
+    category: PRESS_AGENCIES
+    tool: curl
+  - at: 2026-11-29
+    query: "https://fabienroussel2027.fr/ et /le_programme (site de campagne)"
+    category: CAMPAIGN_SITE
+    tool: curl
+  - at: 2026-11-29
+    query: "https://www.youtube.com/watch?v=lxUYRSdmSQw : sous-titres du passage sécurité de l'émission franceinfo « Nos services publics » (12 novembre 2026)"
+    category: ORIGINAL_VIDEOS
+    tool: curl
+  - at: 2026-11-29
+    query: "effectifs police nationale gendarmerie nationale ETPT 2025 PLF mission Sécurités rapport Sénat"
+    category: GOVERNMENT
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/dyn/contenu/visualisation/1088035/file/PAP2026_BG_Securites_SB.pdf (plafonds d'emplois 2026)"
+    category: GOVERNMENT
+    tool: curl
+  - at: 2026-11-29
+    query: "https://www.senat.fr/rap/l25-139-328-1/l25-139-328-1-syn.pdf et notice Sénat PLF 2026 mission Sécurités (schémas d'emplois LOPMI 2023-2027)"
+    category: SENAT
+    tool: curl
+  - at: 2026-11-29
+    query: "Fabien Roussel reconnaissance faciale PCF candidat présidentielle déclaration vidéosurveillance caméras intelligentes (sens soutien)"
+    category: FULL_INTERVIEWS
+    tool: web_search
+  - at: 2026-11-29
+    query: "Saint-Amand-les-Eaux vidéosurveillance Fabien Roussel maire caméras (https://saint-amand-les-eaux.fr bulletin municipal du 22 janvier 2026)"
+    category: REGIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "Fabien Roussel sécurité globale drones caméras surveillance liberté 2020 communistes"
+    category: HISTORICAL_ARCHIVES
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/15/amendements/3527/AN/797.pdf (article 22 sécurité globale, drones)"
+    category: ASSEMBLEE_NATIONALE
+    tool: curl
+  - at: 2026-11-29
+    query: "Roussel surveillance de masse reconnaissance faciale vidéosurveillance algorithmique PCF JO 2023 GDR article 7"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/16/amendements/0939/AN/642.pdf (et 412, 321, 329 : amendements de suppression de l'article 7)"
+    category: ASSEMBLEE_NATIONALE
+    tool: curl
+
+categoriesExplored:
+  - EXISTING_CORPUS
+  - PARLIAMENTARY_ARCHIVES
+  - ASSEMBLEE_NATIONALE
+  - SENAT
+  - GOVERNMENT
+  - NATIONAL_MEDIA
+  - PRESS_AGENCIES
+  - SPECIALIZED_PUBLICATIONS
+  - REGIONAL_MEDIA
+  - PARTY_SITE
+  - CAMPAIGN_SITE
+  - TV_RADIO_DEBATES
+  - FULL_INTERVIEWS
+  - ORIGINAL_VIDEOS
+  - HISTORICAL_ARCHIVES
+categoriesNotExplored:
+  - category: SOCIAL_MEDIA
+    reason: Publications X de Fabien Roussel non consultables sans authentification (FR-049).
+  - category: EUROPEAN_PARLIAMENT
+    reason: Fabien Roussel n'a pas siégé au Parlement européen.
+  - category: FACT_CHECKING
+    reason: Non exploré.
+exhaustive: false
+sourcesConsulted:
+  - url: https://www.pcf.fr/meeting_marseille_231125_discours_fr
+    title: Meeting de Marseille, discours de Fabien Roussel (23 novembre 2025, texte publié par le PCF)
+    outcome: retained
+    source: fabien-roussel-meeting-de-marseille-discours-de-fabien-roussel-23-novembre
+  - url: https://www.franceinfo.fr/elections/presidentielle/presidentielle-fabien-roussel-propose-la-mise-en-place-de-60-000-policiers-gendarmes-et-douaniers-de-proximite_8279156.html
+    title: franceinfo, Roussel propose 60 000 policiers, gendarmes et douaniers de proximité (12 novembre 2026)
+    outcome: retained
+    source: fabien-roussel-presidentielle-2027-fabien-roussel-propose-la-mise-en-place
+  - url: https://assets.nationbuilder.com/pcf/pages/26625/attachments/original/1737475403/Droit-se%CC%81curite%CC%81-4.pdf?1737475403
+    title: Propositions du PCF et des groupes GDR et CRCE-K pour un vrai droit à la sécurité (20 janvier 2025)
+    outcome: retained
+    source: fabien-roussel-propositions-du-pcf-et-des-groupes-gdr-et-crce-k-pour-un-vra
+  - url: https://www.assemblee-nationale.fr/dyn/16/amendements/0939/AN/642.pdf
+    title: Amendement n° 642 au projet de loi JO 2024, article 7 (vidéosurveillance algorithmique)
+    outcome: retained
+    source: fabien-roussel-amendement-n-642-au-projet-de-loi-jo-2024-n-939-article-7-vi
+  - url: https://www.assemblee-nationale.fr/dyn/15/amendements/3527/AN/797.pdf
+    title: Amendement n° 797 à la PPL sécurité globale, article 22 (drones)
+    outcome: retained
+    source: fabien-roussel-amendement-n-797-a-la-proposition-de-loi-securite-globale-n
+  - url: https://www.assemblee-nationale.fr/dyn/dyn/contenu/visualisation/1088035/file/PAP2026_BG_Securites_SB.pdf
+    title: Projet annuel de performances 2026, mission Sécurités (plafonds d'emplois police 153 286 et gendarmerie 103 079 ETPT, PDF p. 18)
+    outcome: retained
+    source: fabien-roussel-projet-annuel-de-performances-2026-mission-securites-plafond
+  - url: https://www.lagazettefrance.fr/article/roussel-pcf-veut-60-000-policiers-et-douaniers-de-plus-pour-mener-la-guerre-au-narcotrafic
+    title: Dépêche AFP du 23 novembre 2025, Roussel veut 60.000 policiers et douaniers de plus
+    outcome: rejected
+    reason: Reprend le discours de Marseille, déjà lu en source primaire (sans « de magistrats ») ; utilisée seulement pour confirmer la date et le contexte, non indépendante de la source primaire.
+  - url: https://www.pandore-gendarmerie.org/securite-davantage-de-policiers-et-gendarmes-revalorisation-de-leurs-salaires-pour-en-renforcer-lattractivite-le-communiste-fabien-roussel-reclame-des-moyens-renforces/
+    title: Le Pandore, Roussel réclame des moyens renforcés à Bruno Retailleau (20 janvier 2025)
+    outcome: rejected
+    reason: Secondaire ; mentionne une « aide à l'installation de vidéosurveillance » absente du document PCF primaire ; piste non retenue.
+  - url: https://lejdf.fr/fabien-roussel-veut-plus-de-securite/
+    title: Le Journal des Français, Fabien Roussel veut plus de sécurité
+    outcome: rejected
+    reason: Média d'opinion, reprend le même document ; sans apport sur les questions.
+  - url: https://www.senat.fr/rap/l25-139-328-1/l25-139-328-1-syn.pdf
+    title: Sénat, L'essentiel PLF 2026, mission Sécurités (schémas d'emplois LOPMI 2023-2027, +3 872 ETP police, +3 540 gendarmerie)
+    outcome: rejected
+    reason: Donne les schémas d'emplois mais pas les effectifs totaux ; contexte (LOPMI environ 7 500 postes sur 2023-2027), non enregistré.
+  - url: https://www.assemblee-nationale.fr/dyn/16/scrutins/623
+    title: Scrutin n° 623, ensemble du projet de loi LOPMI (première lecture, 22 novembre 2022) ; idem scrutin 671 (CMP, 7 décembre 2022)
+    outcome: rejected
+    reason: Fabien Roussel figure parmi les « contre » mais nosdeputes.fr marque ces votes « par délégation » ; un vote contre l'ensemble de la LOPMI (qui programmait environ 8 500 postes) ne dit rien sur l'énoncé (motifs multiples) ; aucune valeur personnelle.
+  - url: https://2022-2024.nosdeputes.fr/fabien-roussel/votes
+    title: NosDéputés.fr, votes de Fabien Roussel (XVIe législature)
+    outcome: rejected
+    reason: Agrégateur de données ouvertes (piste) ; non-votant sur la loi JO (scrutin CMP du 11 avril 2023 et articles 1 à 3), « contre » LOPMI par délégation ; aucune preuve utilisable.
+  - url: https://2017-2022.nosdeputes.fr/fabien-roussel/votes
+    title: NosDéputés.fr, votes de Fabien Roussel (XVe législature)
+    outcome: rejected
+    reason: Piste ; « contre » la PPL sécurité globale en première lecture le 24 novembre 2020 par délégation (scrutin 3254), non-votant sur le texte CMP (scrutin 3658) ; aucune preuve utilisable.
+  - url: https://saint-amand-les-eaux.fr/sites/default/files/2026-01/LVA%201344%20-%2022%2001%202026%20web.pdf
+    title: Bulletin municipal de Saint-Amand-les-Eaux, 22 janvier 2026 (vidéoprotection, 83 caméras)
+    outcome: rejected
+    reason: Vidéoprotection classique, images conservées 30 jours, sans reconnaissance faciale ni algorithme ; NO_DIRECT_EVIDENCE sur l'énoncé.
+  - url: https://www.youtube.com/watch?v=lxUYRSdmSQw
+    title: Émission franceinfo « Nos services publics » (12 novembre 2026)
+    outcome: inaccessible
+    reason: Sous-titres générés non récupérés (accès automatisé refusé) ; l'agent n'écoute pas l'audio. Le passage sécurité reste à confirmer à l'écoute.
+  - url: https://fabienroussel2027.fr/
+    title: Site de campagne Fabien Roussel 2027 (page d'accueil ; /le_programme répond 404)
+    outcome: rejected
+    reason: Page d'accueil générale, aucune proposition de sécurité ; pas de page programme publiée.
+evidenceAdded:
+  - fabien-roussel-securite-002
+  - fabien-roussel-securite-003
+  - fabien-roussel-securite-004
+  - fabien-roussel-securite-005
+  - fabien-roussel-securite-006
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+  - evidence: fabien-roussel-securite-001
+    note: Programme 2022 (30 000 policiers de proximité) déjà enregistré ; non réajouté. Les nouvelles preuves (2025, 2026) sont des propos distincts.
+verified:
+  - fabien-roussel-securite-002
+  - fabien-roussel-securite-003
+  - fabien-roussel-securite-005
+  - fabien-roussel-securite-006
+toVerify:
+  - "Émission franceinfo « Nos services publics » du 12 novembre 2026 (https://www.youtube.com/watch?v=lxUYRSdmSQw) : retrouver à l'écoute le passage sécurité (60 000 postes, périmètre, coût d'un milliard d'euros annoncé par franceinfo contre 2,5 milliards à Marseille)."
+  - "Ventilation des 60 000 postes par catégorie (police, gendarmerie, douane, magistrats) dans une source personnelle de Roussel ; le document PCF du 20 janvier 2025 donne 30 000 policiers et mentionne 17 000 douaniers actuels."
+contradictions:
+  - evidence: [fabien-roussel-securite-004, fabien-roussel-securite-002]
+    note: Coût du plan sécurité à « un milliard d'euros » (franceinfo, 12 novembre 2026) contre « 2,5 milliards d'euros de crédits » pour 60 000 agents (discours de Marseille, 23 novembre 2025, fabien-roussel-securite-002). Périmètres possiblement différents (proximité seule) ; non résolu, sans incidence sur le sens de la qualification.
+gaps:
+  - kind: HISTORICAL_ONLY
+    personality: fabien-roussel
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    evidence: [fabien-roussel-securite-005, fabien-roussel-securite-006]
+    note: >-
+      Seuls deux actes de 2020 et 2023 (cosignatures d'amendements de suppression sur les drones et
+      la vidéosurveillance algorithmique) ; aucun propos sur la reconnaissance faciale elle-même,
+      aucun vote personnel (non-votant ou vote par délégation), rien de 2025-2026.
+  - kind: NO_OPPOSING_EVIDENCE
+    personality: fabien-roussel
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    note: >-
+      Dans le sens du soutien à l'énoncé, aucune preuve : ni propos favorable à la reconnaissance
+      faciale, ni vote pour la vidéosurveillance algorithmique ; la vidéoprotection municipale de
+      Saint-Amand-les-Eaux est sans lien avec l'énoncé.
+  - kind: NO_OPPOSING_EVIDENCE
+    personality: fabien-roussel
+    theme: securite
+    question: securite-hausse-effectifs-police
+    note: >-
+      Dans le sens de l'opposition à l'énoncé, aucune preuve ; le vote « contre » LOPMI (par
+      délégation, 2022) n'est pas une opposition à une hausse des effectifs.
+  - kind: REPORTED_UNVERIFIABLE
+    personality: fabien-roussel
+    theme: securite
+    question: securite-hausse-effectifs-police
+    evidence: [fabien-roussel-securite-004]
+    note: Propos du 12 novembre 2026 rapportés par franceinfo sans paroles citées sur le chiffre ; émission non réécoutée.
+signals: []

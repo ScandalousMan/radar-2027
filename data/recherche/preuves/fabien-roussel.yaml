@@ -624,3 +624,250 @@
   journal: 2026-11-28-campagne-fabien-roussel-lot-5
   createdAt: 2026-11-29
   updatedAt: 2026-11-29
+
+- id: fabien-roussel-securite-002
+  personality: fabien-roussel
+  kind: POSITION
+  theme: securite
+  question: securite-hausse-effectifs-police
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Il est possible et même indispensable d'embaucher 60.000 agents de police, d'enquêteurs, de douaniers, de magistrats, pour mener ce combat sans merci."
+  speaker: Fabien Roussel
+  context: >-
+    Discours de Fabien Roussel au meeting du PCF à Marseille le 23 novembre 2025 (texte intégral publié
+    par le PCF le 26 novembre 2025), au lendemain de l'assassinat de Mehdi Kessaci, sur la lutte contre
+    le narcotrafic. Il précise ensuite : « ce ne sont pas deux millions d'euros supplémentaires qu'il
+    faut, mais 2,5 milliards d'euros de crédits pour embaucher ces 60.000 agents, les former, pour faire
+    en sorte qu'il y ait plus de douaniers, plus de gardiens de la paix, plus de magistrats dans la
+    République. C'est 2,5 milliards que nous voulons, et dès maintenant ».
+  verificationNotes: >-
+    Texte intégral du discours lu dans le texte brut en cache (page pcf.fr) ; citation retrouvée mot pour
+    mot (apostrophes typographiques normalisées en apostrophes droites par le cache). La dépêche AFP du
+    23 novembre 2025 (La Gazette France, ouverte) rapporte la même phrase mais sans « de magistrats » :
+    la forme de la source primaire prime. La transcription est celle du PCF (publication officielle du
+    parti), l'audio n'a pas été écouté.
+  source: fabien-roussel-meeting-de-marseille-discours-de-fabien-roussel-23-novembre
+  publisher: Parti communiste français (site pcf.fr)
+  locator: { kind: paragraph, value: "Passage sur le narcotrafic (paragraphes « Il est possible… » et « J'en avais fait un thème de campagne… »)" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: depuis 2025, avant la campagne présidentielle 2027
+  rationale:
+    quote: Citation de la source primaire (discours publié), pas de la dépêche.
+    interpretation: >-
+      Soutien chiffré et fort à un recrutement massif, mais plus large que l'énoncé : 60 000 emplois
+      répartis entre agents de police, enquêteurs, douaniers et magistrats, sans détail par catégorie,
+      sans mention explicite de la gendarmerie dans ce discours, « dès maintenant » (pas un calendrier
+      de quinquennat). Rapport au seuil : les effectifs de référence sont établis dans le projet annuel
+      de performances 2026 de la mission Sécurités (source fabien-roussel-projet-annuel-de-performances-2026-mission-securites-plafond,
+      PDF p. 18, folio 19) : plafond d'emplois PLF 2026 de 153 286 ETPT (police nationale) et 103 079
+      ETPT (gendarmerie nationale), soit 256 365 ; 10 % = environ 25 600. 60 000 représente 23,4 % de
+      ce total, mais c'est un total toutes catégories (douane et magistrature hors du périmètre police et
+      gendarmerie) ; la part police et gendarmerie n'est pas établie dans le discours. Pour mémoire, le
+      document PCF du 20 janvier 2025 (position de parti, voir fabien-roussel-securite-003) détaille 30 000
+      policiers sur les 60 000, soit 11,7 % du total police et gendarmerie. Hausse brute (embauches), non
+      nette des départs ; calcul indicatif, pas un taux certifié.
+    temporalRelevance: "Discours du 23 novembre 2025, un peu plus de 12 mois au 29 novembre 2026, donc DATED. La continuité du chiffre de 60 000 en novembre 2026 est documentée séparément par fabien-roussel-securite-004 (paraphrase B, à confirmer à l'écoute), qui n'est pas une corroboration de cette citation."
+  statedAt: { date: 2025-11-23, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-29-campagne-fabien-roussel-lot-6
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: fabien-roussel-securite-003
+  personality: fabien-roussel
+  kind: POSITION
+  theme: securite
+  question: securite-hausse-effectifs-police
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Nous défendons le recrutement dans un premier temps de 60 000 fonctionnaires dans la police, la gendarmerie et les douanes, dont 30 000 nouveaux fonctionnaires de police dédiés à une police du quotidien, de proximité et de terrain."
+  speaker: Parti communiste français
+  context: >-
+    Document « Nos propositions pour un vrai droit à la sécurité » (PCF et groupes CRCE-K et GDR), remis
+    au ministre de l'Intérieur Bruno Retailleau le 20 janvier 2025 par une délégation conduite par
+    Fabien Roussel et Cécile Cukierman. Le document dit être issu « de plusieurs réunions d'échange entre
+    Fabien Roussel, les parlementaires communistes […] ainsi que des maires communistes ». Même chiffre
+    de 60 000 repris dans les communiqués pcf.fr des 21 et 29 janvier 2025. Le même document chiffre les
+    douaniers actuels à 17 000.
+  verificationNotes: >-
+    PDF officiel du PCF lu en texte brut (cache) ; citation retrouvée mot pour mot (page 1 du PDF).
+    Document collectif, non signé individuellement : position de parti, pas preuve personnelle de
+    Roussel. Un article de presse spécialisée (Le Pandore, 20 janvier 2025) ajoute « aide à l'installation
+    de vidéosurveillance » parmi les mesures ; ce point est absent du PDF du PCF, il n'est pas retenu.
+  source: fabien-roussel-propositions-du-pcf-et-des-groupes-gdr-et-crce-k-pour-un-vra
+  publisher: Parti communiste français
+  locator: { kind: passage, value: "Page 1, chantier « Recrutements »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARTY_POSITION
+  attributionConfidence: MEDIUM
+  temporalRelevance: DATED
+  period: janvier 2025, rencontre avec le ministre de l'Intérieur
+  rationale:
+    attribution: Document de parti, que Roussel a porté en tête de délégation sans le signer personnellement.
+    interpretation: >-
+      Chiffre précis et ventilé : 30 000 policiers (11,7 % de 256 365 ETPT police et gendarmerie, plafonds
+      d'emplois PLF 2026) dans un total de 60 000 incluant gendarmerie et douane. Soutien à une hausse
+      supérieure à 10 % de la police seule, mais « dans un premier temps », sans horizon de quinquennat,
+      recrutements bruts. Éclaire la portée de fabien-roussel-securite-002 sans s'y substituer.
+    temporalRelevance: Janvier 2025, antérieur de 22 mois ; reprise de l'ordre de grandeur par Roussel le 23 novembre 2025 et le 12 novembre 2026.
+  statedAt: { date: 2025-01-20, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-29-campagne-fabien-roussel-lot-6
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: fabien-roussel-securite-004
+  personality: fabien-roussel
+  kind: POSITION
+  theme: securite
+  question: securite-hausse-effectifs-police
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: PARAPHRASE
+  paraphrase: >-
+    Invité de l'émission franceinfo « Nos services publics » le 12 novembre 2026, le candidat du PCF
+    propose de créer, s'il est élu, 60 000 postes de policiers, gendarmes et douaniers de proximité,
+    notamment contre le narcotrafic, et évalue son plan pour la sécurité à un milliard d'euros (résumé
+    de l'article de franceinfo, non une citation de Roussel).
+  speaker: Fabien Roussel
+  context: >-
+    Article de franceinfo (rédaction) rendant compte de l'interview du 12 novembre 2026. Seul fragment
+    cité de Roussel sur la sécurité : « la sécurité est un service public qui doit être garanti par
+    l'État ». L'enregistrement de l'émission (YouTube lxUYRSdmSQw) n'a pas pu être obtenu en transcription
+    exploitable pour le passage sécurité.
+  verificationNotes: >-
+    Article lu en texte brut (cache). Le chiffre de 60 000 et la liste « policiers, gendarmes et
+    douaniers » sont des termes de l'article, pas des paroles retrouvées de Roussel. Écart non résolu :
+    coût de la sécurité évalué à « un milliard d'euros » ici, à 2,5 milliards d'euros dans le discours de
+    Marseille du 23 novembre 2025 (périmètres peut-être différents). À confirmer à l'écoute de la vidéo.
+  source: fabien-roussel-presidentielle-2027-fabien-roussel-propose-la-mise-en-place
+  publisher: franceinfo (Radio France)
+  locator: { kind: paragraph, value: "2e paragraphe de l'article" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    quote: Reformulation journalistique, donc paraphrase sans guillemets.
+    attribution: Propos tenus en direct par le candidat, rapportés par la rédaction ; original non réécouté.
+    interpretation: >-
+      Confirme en campagne (novembre 2026) le chiffre de 60 000 postes en incluant explicitement les
+      gendarmes, mais l'article ne dit ni horizon, ni net, ni ventilation. Même réserve de seuil que
+      fabien-roussel-securite-002 : 23,4 % du total police et gendarmerie si tout était police et
+      gendarmerie, ce qui n'est pas le cas (douaniers inclus).
+    temporalRelevance: Moins de 15 jours avant la mission ; corrobore la proposition de novembre 2025.
+  statedAt: { date: 2026-11-12, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-29-campagne-fabien-roussel-lot-6
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: fabien-roussel-securite-005
+  personality: fabien-roussel
+  kind: POSITION
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Or, le déploiement dans l'espace public de caméras \"augmentées\" présente des risques nouveaux pour le droit au respect à la vie privée et à d'autres droits et libertés fondamentales, tels que la liberté d'aller et venir."
+  speaker: Fabien Roussel
+  context: >-
+    Exposé sommaire de l'amendement de suppression n° 642 de l'article 7 du projet de loi relatif aux
+    jeux Olympiques et Paralympiques de 2024 (n° 939), déposé le 16 mars 2023 par le groupe GDR (premier
+    signataire M. Peu), rejeté. L'article 7 autorisait à
+    titre expérimental la vidéosurveillance algorithmique (VSA), la reconnaissance faciale étant exclue
+    du texte. L'exposé sommaire dit que l'article « permettrait de légaliser l'utilisation des
+    dispositifs d'intelligence artificielle dans l'espace public en matière de sécurité » et que leur
+    généralisation « conduirait à un risque de surveillance et d'analyse généralisées dans l'espace
+    public ».
+  verificationNotes: >-
+    PDF officiel de l'Assemblée nationale lu en texte brut (cache) ; « M. Roussel » figure parmi les 22
+    signataires (seul député de ce nom en 2023). Citation retrouvée mot pour mot (guillemets doubles
+    internes d'origine). Le vote sur l'article 7 (scrutin 1274) et le vote final : Roussel n'a pas voté
+    (lot 5 ; nosdeputes.fr : « n'a pas voté » le 11 avril 2023 sur le texte CMP).
+  source: fabien-roussel-amendement-n-642-au-projet-de-loi-jo-2024-n-939-article-7-vi
+  publisher: Assemblée nationale
+  locator: { kind: amendment, value: "n° 642, article 7, exposé sommaire, 2e paragraphe" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: MEDIUM
+  actionScope: >-
+    Cosignature (groupe GDR, 22 signataires) d'un amendement de suppression de l'article 7 du projet de
+    loi JO 2024 (n° 939), première lecture à l'Assemblée nationale, séance publique, 16 mars 2023 ;
+    résultat : rejeté (l'article a été adopté le 23 mars 2023, 59 voix contre 14 selon la presse). L'acte
+    établit le soutien à la suppression de l'article de VSA par sa signature, non qu'il a rédigé l'exposé ;
+    aucun vote nominatif de Roussel sur l'article ou l'ensemble (non-votant).
+  temporalRelevance: DATED
+  period: mandat de député (XVIe législature), débat sur la loi JO 2023
+  rationale:
+    attribution: "Acte individuel nominatif sur un amendement collectif de groupe, confiance moyenne sur l'adhésion personnelle à l'argumentaire."
+    interpretation: >-
+      L'énoncé vise la reconnaissance faciale en temps réel par la police ; l'article 7 visait la VSA, qui
+      excluait expressément la reconnaissance faciale. Demander la suppression de l'article exprime une
+      méfiance envers l'analyse algorithmique généralisée des images de l'espace public, technologie
+      voisine mais distincte : opposition qualifiée (par analogie de portée), pas opposition explicite à
+      l'énoncé. Aucune preuve dans le sens du soutien (Roussel n'a jamais plaidé la reconnaissance
+      faciale) ; vidéoprotection municipale classique à Saint-Amand-les-Eaux sans lien avec la
+      reconnaissance faciale.
+    temporalRelevance: Acte de mars 2023, aucune reprise personnelle récente retrouvée ; HISTORICAL/DATED.
+  statedAt: { date: 2023-03-16, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-29-campagne-fabien-roussel-lot-6
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: fabien-roussel-securite-006
+  personality: fabien-roussel
+  kind: POSITION
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Or, les caméras aéroportées permettent une surveillance très étendue et très intrusive."
+  speaker: Fabien Roussel
+  context: >-
+    Exposé sommaire de l'amendement de suppression n° 797 de l'article 22 de la proposition de loi
+    « sécurité globale » (n° 3527), déposé le 13 novembre 2020 par le groupe GDR, rejeté. L'article 22
+    autorisait l'usage de drones avec caméra embarquée. L'amendement cite l'avis de la Défenseure des
+    droits (5 novembre 2020) selon lequel ces technologies « pourraient permettre l'identification de
+    multiples individus et la collecte massive et indistincte de données à caractère personnel ».
+  verificationNotes: >-
+    PDF officiel de l'Assemblée nationale lu en texte brut (cache) ; « M. Fabien Roussel » figure parmi
+    les 16 signataires. Citation retrouvée mot pour mot. Votes de Roussel (nosdeputes.fr, sans valeur personnelle) :
+    « contre » l'ensemble de la PPL en première lecture le 24 novembre 2020 (scrutin n° 3254), marqué « par
+    délégation » donc non retenu comme vote personnel ; non-votant sur le texte CMP d'avril 2021 (scrutin 3658).
+  source: fabien-roussel-amendement-n-797-a-la-proposition-de-loi-securite-globale-n
+  publisher: Assemblée nationale
+  locator: { kind: amendment, value: "n° 797, article 22, exposé sommaire, 2e paragraphe" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: MEDIUM
+  actionScope: >-
+    Cosignature (groupe GDR, 16 signataires, M. Peu en tête) d'un amendement de suppression de
+    l'article 22 de la PPL sécurité globale n° 3527 (drones avec caméra), séance publique, première
+    lecture à l'Assemblée nationale, 13 novembre 2020 ; résultat : rejeté. Pas de vote personnel retenu (le vote
+    « contre » l'ensemble du 24 novembre 2020 est « par délégation »).
+  temporalRelevance: HISTORICAL
+  period: mandat de député (XVe législature), débat sur la sécurité globale 2020
+  rationale:
+    attribution: Cosignature d'un amendement collectif, confiance moyenne.
+    interpretation: >-
+      Les drones filmant l'espace public ne sont pas la reconnaissance faciale ; l'exposé évoque toutefois
+      le risque d'« identification de multiples individus ». Opposition à une surveillance aérienne
+      intrusive : preuve plus éloignée de l'énoncé que fabien-roussel-securite-005, à ne retenir qu'en
+      appui, pas seule.
+    temporalRelevance: Acte de novembre 2020, autre législature, autre texte ; HISTORICAL.
+  statedAt: { date: 2020-11-13, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-29-campagne-fabien-roussel-lot-6
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
