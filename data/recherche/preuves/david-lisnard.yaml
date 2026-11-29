@@ -259,3 +259,158 @@
   journal: 2026-11-22-campagne-lisnard-economie
   createdAt: 2026-11-23
   updatedAt: 2026-11-23
+
+- id: david-lisnard-numerique-001
+  personality: david-lisnard
+  kind: POSITION
+  theme: numerique
+  question: numerique-assouplir-regles-ia
+  qualification: CONDITIONAL_POSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Cependant, il faudra veiller à ce que cette réglementation n'entrave pas l'innovation des entreprises européennes, majoritairement des PME, en raison des coûts de conformité et de la complexité administrative."
+  speaker: David Lisnard
+  context: >-
+    Questionnaire écrit de Souveraine Tech, vendredi 21 juin 2024 (David Lisnard, alors président de
+    l'AMF), réponse à la question 2 sur l'Union européenne ; le passage décrit d'abord l'AI Act comme
+    visant « une IA de confiance », puis formule cette réserve. Plus haut dans la même réponse : « Une
+    régulation excessive qui freinerait l'innovation alors que les autres continents avancent serait
+    catastrophique. »
+  verificationNotes: >-
+    Phrase retrouvée mot pour mot dans le texte brut en cache de la page (questionnaire reproduit
+    en entier). Réponses rédigées à la première personne (« Je plaide depuis longtemps pour la
+    création d'une DARPA européenne »), attribuées à lui par le site ; auteur effectif non
+    contresigné ailleurs.
+  source: david-lisnard-entretien-david-lisnard-souveraine-tech
+  publisher: Souveraine Tech
+  locator: { kind: passage, value: "réponse à la question 2/ « L'Union européenne vous semble-t-elle tirer suffisamment parti… », paragraphe sur l'AI Act" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: DATED
+  period: président de l'AMF, juin 2024 (avant la candidature présidentielle)
+  rationale:
+    sourceQuality: "Site thématique qui reproduit un questionnaire en entier ; pas le média d'origine d'un entretien oral."
+    quote: "Texte lu dans le cache, pas de transcription audio."
+    attribution: "Réponses signées de son nom par le site ; il s'exprimait comme président de l'AMF mais à la première personne."
+    interpretation: >-
+      Il ne demande pas d'assouplir l'AI Act : il le présente comme visant une IA de confiance et pose
+      une condition (ne pas entraver les PME par les coûts de conformité). Soutien à un assouplissement
+      seulement conditionnel, formulé en 2024 avant l'entrée en application.
+    temporalRelevance: "Propos de juin 2024 (plus de 12 mois), corroboré dans l'esprit par le Livre noir de 2026 (numerique-002) mais pas sur l'AI Act."
+  statedAt: { date: 2024-06-21, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-david-lisnard-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: david-lisnard-numerique-002
+  personality: david-lisnard
+  kind: POSITION
+  theme: numerique
+  question: numerique-assouplir-regles-ia
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: "L'Europe, elle, régule ce qu'elle n'a pas su inventer. Or, la puissance normative est une conséquence de la puissance économique, elle n'en est jamais la source."
+  speaker: David Lisnard
+  context: >-
+    Livre noir de la bureaucratie (Nouvelle Énergie, 2026), passage sur la compétition normative
+    (Draghi, China Standards 2035 « dans l'intelligence artificielle, la 5G et les énergies
+    renouvelables ») ; il enchaîne : « La dérégulation de doit pas être un mot tabou » (coquille du
+    texte) et reproche aux entreprises les entraves « que Bruxelles et Paris leur imposent ».
+  verificationNotes: >-
+    Phrases contiguës retrouvées mot pour mot dans le texte brut en cache du PDF. Numéro de page non
+    établi (le cache ne porte pas de marqueurs de page). Aucune mention de l'AI Act ni d'un texte
+    européen précis : critique générale de la régulation européenne, l'IA n'étant citée que pour la
+    stratégie normative chinoise.
+  source: david-lisnard-le-livre-noir-de-la-bureaucratie-nouvelle-energie-pdf
+  publisher: Nouvelle Énergie
+  locator: { kind: passage, value: "section sur la dérégulation et la compétition normative (page non vérifiée)" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    attribution: "Document de campagne publié par son parti, signé en tête par David Lisnard (texte à la première personne) ; signature non vue dans le cache."
+    interpretation: >-
+      Position libérale générale (dérégulation, responsabilité a posteriori) visant la réglementation
+      européenne, avec l'IA comme domaine cité ; plus large que l'énoncé et sans mention de
+      l'AI Act : soutien qualifié, non explicite.
+  statedAt: { date: 2026, precision: year }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-david-lisnard-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: david-lisnard-sante-001
+  personality: david-lisnard
+  kind: POSITION
+  theme: sante
+  question: sante-production-publique-medicaments
+  qualification: NO_DIRECT_EVIDENCE
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Relocaliser les productions critiques de médicaments et dispositifs médicaux en créant un écosystème favorable : allégement fiscal et administratif, simplification réglementaire, soutien aux filières industrielles stratégiques."
+  speaker: David Lisnard
+  context: >-
+    Livret Santé de Nouvelle Énergie (mai 2026), rubrique souveraineté sanitaire, innovation et
+    recherche. Le livret ne propose ni établissement public producteur ni recours public en cas de
+    défaillance de l'offre privée.
+  verificationNotes: "Phrase retrouvée mot pour mot dans le texte brut en cache du PDF ; page non vérifiée."
+  source: david-lisnard-livret-sante-nouvelle-energie-pdf
+  publisher: Nouvelle Énergie
+  locator: { kind: passage, value: "rubrique « Souveraineté sanitaire, innovation et recherche » (page non vérifiée)" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    attribution: "Livret de campagne signé « David Lisnard, Président de Nouvelle Énergie » (texte en cache)."
+    interpretation: >-
+      Même objectif (réduire la dépendance) mais autre instrument (incitations fiscales et
+      réglementaires aux industriels) ; ne démontre pas un refus de la production publique : à
+      ne pas déduire. NO_DIRECT_EVIDENCE.
+  statedAt: { date: 2026-05, precision: month }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-david-lisnard-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: david-lisnard-sante-002
+  personality: david-lisnard
+  kind: POSITION
+  theme: sante
+  question: sante-production-publique-medicaments
+  qualification: NO_DIRECT_EVIDENCE
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Nous proposons la création d'un consortium pharmaceutique européen, sur le modèle d'Airbus, pour mutualiser la demande, garantir des prix, et relocaliser les chaînes de valeur."
+  speaker: David Lisnard
+  context: >-
+    Page programme 2027, santé, point 4 « Retrouver notre souveraineté sanitaire et investir dans
+    l'innovation » ; la page note que la France « ne produit plus que 30 % des médicaments qu'elle
+    consomme ». Nature publique ou privée du consortium non précisée.
+  verificationNotes: "Phrase retrouvée mot pour mot dans le texte brut en cache de la page ; date de la page inconnue (2026)."
+  source: david-lisnard-programme-2027-sante-nouvelle-energie
+  publisher: Nouvelle Énergie
+  locator: { kind: passage, value: "point 4, « Retrouver notre souveraineté sanitaire et investir dans l'innovation »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: MEDIUM
+  temporalRelevance: UNDETERMINED
+  period: campagne présidentielle 2027
+  rationale:
+    attribution: "Programme publié par Nouvelle Énergie, présenté à la première personne du pluriel ; propos personnel du président du parti non contresigné sur la page."
+    interpretation: >-
+      Proposition d'un consortium européen « sur le modèle d'Airbus » (mutualisation de la demande,
+      prix garantis) : forme de coordination publique-industrielle, mais pas un établissement
+      public produisant lui-même des médicaments en cas de défaut de l'offre privée.
+    temporalRelevance: "Date précise de la page inconnue (statedAt: unknown) ; le livret de mai 2026 est cohérent."
+  statedAt: unknown
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-david-lisnard-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29

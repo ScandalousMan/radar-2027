@@ -25,3 +25,467 @@
   verifiedAt: 2026-11-22
   createdAt: 2026-11-22
   updatedAt: 2026-11-22
+
+- id: marine-le-pen-sante-001
+  personality: marine-le-pen
+  kind: POSITION
+  theme: sante
+  question: sante-hausse-franchises-medicales
+  qualification: EXPLICIT_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Cette nouvelle augmentation du reste à charge pour les Français alors que les clandestins ne sont pas redevables de la franchise médicale est inacceptable."
+  speaker: "M. Lioret et les membres du groupe Rassemblement National"
+  context: >-
+    Amendement n° 1663 de suppression de l'article 18 du projet de loi de financement de la sécurité
+    sociale pour 2026 (n° 1907), déposé le 31 octobre 2025 par M. Lioret « et les membres du groupe
+    Rassemblement National ». L'article 18 crée une participation forfaitaire sur les soins dentaires,
+    étend la franchise médicale aux dispositifs médicaux et plafonne les transports sanitaires ; le
+    même exposé rappelle que le Gouvernement prévoit par voie réglementaire de doubler les montants et
+    plafonds des franchises dès 2026. Les données ouvertes de l'Assemblée donnent l'amendement comme
+    « Adopté » (un amendement identique n° 1581 du 24 octobre 2025 est aussi relevé).
+  verificationNotes: >-
+    Phrase retrouvée mot pour mot dans le texte en cache du PDF officiel de l'amendement, relu en
+    entier (dispositif et exposé sommaire). Le nom de Marine Le Pen n'apparaît nulle part dans le
+    document : l'amendement est signé par un député et « les membres du groupe », sans liste
+    nominative. Aucune déclaration personnelle ni aucun vote personnel sur les franchises n'a été
+    trouvé : parmi ses 851 votes nominatifs de la 17e législature (données ouvertes), aucun ne figure
+    dans un dossier de financement de la sécurité sociale identifiable par son titre.
+  source: marine-le-pen-amendement-n-1663-groupe-rassemblement-national-a-l-article
+  publisher: Assemblée nationale
+  locator: { kind: amendment, value: "n° 1663, article 18, exposé sommaire, premier paragraphe" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARLIAMENTARY_GROUP_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: PLFSS 2026, examen en séance d'octobre-novembre 2025
+  rationale:
+    attribution: >-
+      Position de groupe (amendement déposé au nom du groupe RN) : elle ne vaut pas position
+      personnelle de Marine Le Pen, présidente du groupe, et n'en prouve pas l'argumentaire.
+    interpretation: >-
+      L'énoncé (« Les franchises médicales payées par les patients doivent être augmentées ») est
+      contredit par l'opposition à l'extension de la franchise et à l'« alourdissement brutal » du
+      reste à charge ; opposition explicite côté groupe, mais motivée aussi par l'exemption des
+      « clandestins » (argument du groupe, non imputable à elle).
+  statedAt: { date: 2025-10-31, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-marine-le-pen-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: marine-le-pen-sante-002
+  personality: marine-le-pen
+  kind: POSITION
+  theme: sante
+  question: sante-regulation-installation-medecins
+  qualification: EXPLICIT_OPPOSITION
+  quoteStatus: PARAPHRASE
+  paraphrase: >-
+    Les 50 députés du groupe Rassemblement National ayant pris part au scrutin public n° 1214 ont tous
+    voté contre (50 contre, 0 pour, 0 abstention) l'amendement n° 55 de M. Garot et l'amendement
+    identique, de rétablissement de l'article premier de la proposition de loi visant à lutter contre
+    les déserts médicaux, d'initiative transpartisane (première lecture, 2 avril 2025) ; l'amendement
+    est adopté (155 pour, 85 contre, 3 abstentions). Marine Le Pen ne figure dans aucune des listes de
+    ce scrutin.
+  speaker: groupe Rassemblement National
+  context: >-
+    L'amendement n° 55 (texte lu dans les données ouvertes de l'Assemblée, amendement transpartisan de
+    réécriture globale) rétablit un article premier selon lequel « L'installation d'un médecin exerçant
+    à titre libéral ou salarié est soumise à l'autorisation préalable du directeur général de l'agence
+    régionale de santé », délivrée de droit en zone d'offre de soins insuffisante ou si un médecin de
+    même spécialité cesse son activité dans la zone, et « ne peut être délivrée dans les autres cas ».
+    Le vote final du 7 mai 2025 (scrutin n° 1607, 99 pour, 9 contre, 10 abstentions) voit le groupe RN
+    s'abstenir (8 abstentions, données ouvertes) ; une presse spécialisée rapporte que l'abstention
+    visait à laisser le Sénat supprimer l'article premier (non vérifié à la source).
+  verificationNotes: >-
+    Page officielle du scrutin n° 1214 lue dans son intégralité (texte enregistré à partir du HTML
+    de la page) : en-tête « Rassemblement National (123 membres) Contre : 50 », liste nominative où
+    n'apparaît pas « Mme Marine Le Pen ». Texte de l'amendement n° 55 lu dans le fichier de données
+    ouvertes de l'Assemblée (non enregistré au registre des sources). Aucun scrutin nominatif de
+    Marine Le Pen sur cette proposition de loi (absente des scrutins 1213, 1214 et 1607).
+  source: marine-le-pen-analyse-du-scrutin-n-1214-amendement-n-55-de-m-garot-retabli
+  publisher: Assemblée nationale
+  locator: { kind: passage, value: "Rassemblement National (123 membres), Contre : 50" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARLIAMENTARY_GROUP_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: 17e législature, séance du 2 avril 2025
+  rationale:
+    attribution: >-
+      Vote unanime du groupe RN (50 sur 50 exprimés), sans vote personnel de Marine Le Pen : position
+      de groupe uniquement, aucune motivation individuelle déduite.
+    interpretation: >-
+      L'énoncé vise une régulation de l'installation « dans les zones déjà bien dotées » ; l'article
+      rétabli subordonne l'installation à autorisation (portée plus large que l'énoncé, qui ne vise
+      que les zones bien dotées). Le groupe vote contre cette régulation : opposition de groupe.
+  statedAt: { date: 2025-04-02, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-marine-le-pen-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: marine-le-pen-sante-003
+  personality: marine-le-pen
+  kind: POSITION
+  theme: sante
+  question: sante-regulation-installation-medecins
+  qualification: NO_DIRECT_EVIDENCE
+  quoteStatus: VERIFIED_QUOTE
+  quote: "une rémuné- ration de la consultation modulée se- lon le lieu d'installation, sans que les praticiens n'aient de démarches spé- cifiques à faire"
+  speaker: Marine Le Pen
+  context: >-
+    Livret santé du projet présidentiel de Marine Le Pen (campagne 2022), « Proposition 1. Réduire le
+    nombre de déserts médicaux grâce à des incitations financières fortes, celles existantes,
+    inefficaces, étant supprimées. La première de ces incitations sera simple […] ». Le livret ne
+    mentionne ni régulation, ni autorisation, ni conventionnement de l'installation.
+  verificationNotes: >-
+    Passage retrouvé mot pour mot dans le texte en cache du PDF (les coupures de mots « rémuné- ration »
+    viennent de l'extraction du PDF). Recherche dans le livret de « coerci », « liberté
+    d'installation », « conventionnement », « quota » : aucune occurrence. Numéro de page non
+    déterminé (texte sur une seule ligne, folio « LA SANTÉ 15 » proche). Le Quotidien du Médecin
+    (2017) rapporte que son programme de l'époque luttait contre les déserts « sans revenir sur la
+    liberté d'installation » : paraphrase de presse, non rattachée à cette preuve.
+  source: marine-le-pen-livret-sante-projet-presidentiel-mlafrance-fr-campagne-2022
+  publisher: mlafrance.fr (campagne Marine Le Pen)
+  locator: { kind: passage, value: "Proposition 1 (déserts médicaux), après le II du chapitre « Recourir davantage à la médecine ambulatoire »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: >-
+      Instrument différent de l'énoncé : incitation financière (rémunération modulée selon le lieu)
+      et non régulation de l'installation. Le silence sur la régulation n'est ni soutien ni
+      opposition ; ne pas déduire une opposition de l'absence de contrainte.
+    temporalRelevance: "Programme d'une élection passée, non corroboré récemment par un propos personnel."
+  statedAt: { date: "2022", precision: year }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-marine-le-pen-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: marine-le-pen-sante-004
+  personality: marine-le-pen
+  kind: POSITION
+  theme: sante
+  question: sante-production-publique-medicaments
+  qualification: NO_DIRECT_EVIDENCE
+  quoteStatus: VERIFIED_QUOTE
+  quote: "face à l'absence de politique de relocalisation industrielle pilotée par un État stratège, le marché commande et l'insécurité sanitaire menace les Français"
+  speaker: Marine Le Pen
+  context: >-
+    Question au Gouvernement n° 2688 de Marine Le Pen à la ministre de la santé (Agnès Buzyn),
+    « Approvisionnement en médicaments », publiée au JO du 12 février 2020 (XVe législature), sur la
+    pénurie de médicaments, la dépendance aux principes actifs chinois et indiens et le fait que les
+    stocks de quatre mois de la LFSS 2020 ne soient pas imposés en France.
+  verificationNotes: >-
+    Phrase retrouvée mot pour mot dans le texte en cache du PDF officiel, question lue en entier,
+    ainsi que la réponse de la ministre. La question ne propose ni production publique ni
+    établissement public : « relocalisation industrielle pilotée par un État stratège » est un objectif
+    et un mode de pilotage, pas un instrument de production publique de médicaments.
+  source: marine-le-pen-question-au-gouvernement-n-2688-de-marine-le-pen-approvision
+  publisher: Assemblée nationale
+  locator: { kind: passage, value: "question au Gouvernement n° 2688, dernier paragraphe de la question" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: XVe législature, février 2020 (avant l'élection de 2022)
+  rationale:
+    interpretation: >-
+      L'énoncé exige une production par un établissement public lorsque l'offre privée fait défaut :
+      un État stratège qui pilote la relocalisation industrielle n'implique pas une production
+      publique. Soutien à un objectif voisin (souveraineté sanitaire), non à l'instrument de l'énoncé.
+    temporalRelevance: "Propos de 2020, antérieur à 2022 : ancien, non corroboré."
+  statedAt: { date: 2020-02-11, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-marine-le-pen-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: marine-le-pen-societe-001
+  personality: marine-le-pen
+  kind: POSITION
+  theme: societe
+  question: societe-aide-active-a-mourir
+  qualification: EXPLICIT_OPPOSITION
+  quoteStatus: PARAPHRASE
+  paraphrase: >-
+    Marine Le Pen figure dans la liste « Contre » (101 contre, 19 pour, 3 abstentions dans le groupe
+    RN) du scrutin public n° 2107 sur l'ensemble de la proposition de loi relative au droit à l'aide
+    à mourir, première lecture, Assemblée nationale, séance du 27 mai 2025 (305 pour, 199 contre,
+    57 abstentions : adoptée).
+  speaker: Marine Le Pen
+  context: >-
+    Proposition de loi n° 1100 (Falorni), « relative à la fin de vie » dans sa version déposée : article
+    2, l'aide à mourir « consiste à autoriser et à accompagner une personne […] à recourir à une
+    substance létale » ; conditions d'accès (art. L. 1111-12-2 du code de la santé publique) : au moins
+    dix-huit ans, nationalité française ou résidence stable et régulière, « affection grave et
+    incurable, qui engage le pronostic vital, en phase avancée ou terminale », souffrance réfractaire ou
+    insupportable. Texte adopté en première lecture non ouvert : les conditions de la version votée
+    peuvent différer du texte déposé. Les données ouvertes de l'Assemblée indiquent que ce vote a été
+    exprimé par délégation (parDelegation: true) ; il reste un vote nominatif attribué au député.
+  verificationNotes: >-
+    Nom « Mme Marine Le Pen » retrouvé dans la liste « Contre : 101 » du groupe Rassemblement National
+    (123 membres), entre les rubriques « Contre : 101 » et « Abstention : 3 », dans le texte de la page
+    officielle du scrutin (enregistré à partir du HTML de la page : la récupération automatique ne
+    restituait que l'en-tête). Aucune mise au point pour elle dans la rubrique « Mises au point » (seule
+    Mme Chikirou est citée). Le fichier de scrutins en données ouvertes (Scrutins.json, 17e législature)
+    donne le même sens (contre).
+  source: marine-le-pen-analyse-du-scrutin-n-2107-ensemble-de-la-proposition-de-loi
+  publisher: Assemblée nationale
+  locator: { kind: passage, value: "Rassemblement National (123 membres), Contre : 101" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: >-
+    Vote individuel nominatif « contre » (exercé par délégation selon les données ouvertes) au scrutin
+    public n° 2107 sur l'ensemble de la proposition de loi relative au droit à l'aide à mourir,
+    première lecture, Assemblée nationale, 27 mai 2025 ; texte adopté. Le groupe RN se divise (19 pour,
+    101 contre, 3 abstentions). Le vote établit son opposition à ce texte à cette date, non les motifs
+    de son opposition (soins palliatifs, référendum, etc.).
+  temporalRelevance: DATED
+  period: 17e législature, présidente du groupe RN à l'Assemblée, mai 2025
+  rationale:
+    attribution: >-
+      Vote nominatif et non vote de groupe (le groupe est divisé) ; aucune motivation individuelle
+      déduite. Vote par délégation signalé.
+    interpretation: >-
+      L'énoncé (autoriser l'aide active à mourir pour les adultes atteints d'une maladie incurable) est
+      mis en œuvre, de façon plus étroite (affection grave et incurable en phase avancée ou terminale),
+      par le texte voté ; voter contre l'ensemble du texte est une opposition à l'énoncé, à fortiori.
+  statedAt: { date: 2025-05-27, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-marine-le-pen-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: marine-le-pen-societe-002
+  personality: marine-le-pen
+  kind: POSITION
+  theme: societe
+  question: societe-aide-active-a-mourir
+  qualification: EXPLICIT_OPPOSITION
+  quoteStatus: PARAPHRASE
+  paraphrase: >-
+    Marine Le Pen figure dans la liste « Contre » (106 contre, 12 pour dans le groupe RN) du scrutin
+    public n° 8280 sur l'ensemble de la proposition de loi relative au droit à l'aide à mourir, lecture
+    définitive, Assemblée nationale, première séance du 15 juillet 2026 (291 pour, 241 contre,
+    29 abstentions : adoptée).
+  speaker: Marine Le Pen
+  context: >-
+    Dernière lecture du texte (lecture définitive après la nouvelle lecture du 30 juin 2026). Les
+    données ouvertes de l'Assemblée donnent ce vote comme exprimé en personne (parDelegation: false).
+    Les mêmes données donnent aussi « contre » pour elle au scrutin n° 5729 (ensemble, deuxième
+    lecture, 25 février 2026, par délégation) et au scrutin n° 7894 (ensemble, nouvelle lecture,
+    30 juin 2026, en personne) : pages non enregistrées au registre, donnée ouverte seulement.
+  verificationNotes: >-
+    Nom « Mme Marine Le Pen » retrouvé dans la liste « Contre : 106 » du groupe Rassemblement National
+    (122 membres) du texte de la page officielle du scrutin n° 8280 (enregistré à partir du HTML de la
+    page), avant la première rubrique « Abstention » du groupe suivant ; aucune mise au point pour
+    elle. Le texte voté en lecture définitive n'a pas été ouvert.
+  source: marine-le-pen-analyse-du-scrutin-n-8280-ensemble-de-la-proposition-de-loi
+  publisher: Assemblée nationale
+  locator: { kind: passage, value: "Rassemblement National (122 membres), Contre : 106" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: >-
+    Vote individuel nominatif « contre » au scrutin public n° 8280 sur l'ensemble de la proposition de
+    loi relative au droit à l'aide à mourir, lecture définitive, Assemblée nationale, 15 juillet 2026 ;
+    texte adopté. Le groupe RN se divise (12 pour, 106 contre). Le vote établit son opposition à ce
+    texte à cette date, non les motifs de son opposition.
+  temporalRelevance: CURRENT
+  period: 17e législature, juillet 2026, candidate déclarée à l'élection présidentielle
+  rationale:
+    attribution: >-
+      Vote nominatif en personne (donnée ouverte), non vote de groupe ; aucune motivation déduite.
+    interpretation: >-
+      Même lecture que societe-001 : opposition à un texte qui autorise l'aide à mourir sous
+      conditions ; réitération de son vote en 2026 (corrobore le sens de societe-001, acte distinct).
+  statedAt: { date: 2026-07-15, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-marine-le-pen-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: marine-le-pen-societe-003
+  personality: marine-le-pen
+  kind: POSITION
+  theme: societe
+  question: societe-signes-religieux-universite
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "par décret, tout de suite, juste après le vote de ce référendum, dans les universités, les sorties scolaires, les fédérations sportives, les bâtiments publics"
+  speaker: Marine Le Pen
+  context: >-
+    Dépêche AFP du 16 septembre 2026 sur son passage sur LCI : « Marine Le Pen a indiqué mercredi vouloir
+    "interdire le voile" islamique "de manière progressive" si elle remporte la présidentielle, en
+    commençant par un décret ciblant "les universités, les sorties scolaires, les fédérations sportives
+    (et) les bâtiments publics". » Elle dit aussi : « L'objectif sera d'interdire le voile et nous le
+    ferons si les Français nous en donnent mandat ». La mesure serait incluse dans un référendum
+    « de lutter contre les idéologies islamistes », organisé après un premier référendum constitutionnel
+    sur l'immigration ; la dépêche ne précise pas si l'interdiction vise les étudiants, les personnels ou
+    les deux.
+  verificationNotes: >-
+    Passage retrouvé mot pour mot dans le texte en cache de la dépêche AFP reproduite par La Gazette
+    France (guillemets de l'AFP : les propos sont rapportés, l'enregistrement LCI original n'a pas été
+    ouvert ni écouté). La page de La Gazette est datée du 16 septembre 2026 (métadonnée
+    article:published_time), l'émission « mercredi » correspond au 16 septembre 2026. Le programme de
+    2022 (livrets et 22 mesures en cache) ne contient aucun passage sur le voile ou les signes religieux
+    à l'université.
+  source: marine-le-pen-interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progre
+  publisher: AFP (reproduite par La Gazette France)
+  locator: { kind: passage, value: "paragraphe « Sans préciser à quelle échéance cette consultation serait organisée, elle a assuré qu'elle étendrait l'interdiction du voile… » (2e paragraphe après le chapeau)" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: >-
+      Dépêche d'agence reproduite par un site d'information, citation d'une intervention télévisée ;
+      source secondaire fiable, original audiovisuel non consulté.
+    attribution: >-
+      Propos tenus personnellement à la télévision (LCI) et rapportés entre guillemets par l'AFP :
+      attribution directe, confiance moyenne tant que l'enregistrement n'est pas écouté.
+    interpretation: >-
+      Portée plus étroite que l'énoncé (« signes religieux ostensibles […] aux étudiants à l'université ») :
+      seul le voile islamique est visé (pas les signes ostensibles en général), par décret et sous
+      condition de l'adoption d'un référendum préalable ; les universités sont citées comme premier
+      périmètre mais la dépêche ne dit pas que les étudiants sont visés plutôt que les personnels.
+      Soutien qualifié, non explicite.
+  statedAt: { date: 2026-09-16, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-marine-le-pen-lot-5
+  corroborations:
+    - source: marine-le-pen-objectif-elysee-europe1-2026-10
+      locator: { kind: passage, value: "entrée de 22:20, « Marine Le Pen voudrait interdire le port du voile progressivement »" }
+      quoteStatus: PARAPHRASE
+      verifiedAt: 2026-11-28
+      journal: 2026-11-28-campagne-marine-le-pen-lot-5
+      note: >-
+        Direct d'Europe 1 du 15 octobre 2026 (« Objectif Élysée 2027 ») : formule journalistique, non
+        guillemetée, selon laquelle elle « propose d'en interdire progressivement le port, en commençant par
+        les universités, les fédérations sportives et les bâtiments publics » : émission distincte (un mois
+        plus tard), indépendante de la dépêche du 16 septembre, mais paraphrase de média, sans propos
+        direct. Confirme la constance du propos, pas sa formulation.
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: marine-le-pen-securite-001
+  personality: marine-le-pen
+  kind: POSITION
+  theme: securite
+  question: securite-pouvoirs-polices-municipales
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: "les agents de police municipale individuellement habilités par le représentant de l'État dans le département, sur proposition du maire de la commune, peuvent avoir accès au fichier des personnes recherchées au titre des décisions judiciaires"
+  speaker: Marine Le Pen
+  context: >-
+    Proposition de loi n° 1115 « visant à renforcer les compétences de la police municipale »,
+    enregistrée le 25 avril 2023 (XVIe législature), présentée par Thibaut François et Marine Le Pen
+    (deuxième signataire) et 68 autres députés RN. Article 1er : armement obligatoire (arme individuelle
+    de catégorie B) des policiers municipaux des communes de plus de 10 000 habitants, avec dérogation
+    motivée du maire ; article 2 : accès, en cas de constatation d'un délit ou d'une contravention de
+    cinquième classe, au fichier des personnes recherchées ; article 3 : gage financier.
+  verificationNotes: >-
+    Texte du dépôt lu en entier et phrase retrouvée mot pour mot dans le texte en cache du PDF
+    officiel (article 2, ajout à l'article L. 511-1 du code de la sécurité intérieure). Le document
+    est un dépôt : il ne dit rien de son examen ni de son sort. Le livret sécurité de 2022 (en cache)
+    prévoit seulement « l'obligation pour les communes de plus de 10 000 habitants de se doter d'une
+    police municipale ».
+  source: marine-le-pen-proposition-de-loi-n-1115-visant-a-renforcer-les-competences
+  publisher: Assemblée nationale
+  locator: { kind: article, value: "article 2 (alinéa ajouté à l'article L. 511-1 du code de la sécurité intérieure)" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: >-
+    Cosignature, en deuxième position après Thibaut François, de la proposition de loi n° 1115
+    (Assemblée nationale, 25 avril 2023), texte collectif de 70 signataires du groupe RN ; portée de
+    l'acte : dépôt d'un texte, antérieur à toute discussion en séance. L'acte établit qu'elle a soutenu
+    ces dispositions (armement, accès au fichier des personnes recherchées) par sa signature, non
+    qu'elle les a rédigées ni défendues personnellement.
+  temporalRelevance: DATED
+  period: XVIe législature, avril 2023
+  rationale:
+    attribution: >-
+      Acte individuel documenté (signature), sur un texte collectif dont elle n'est pas la première
+      signataire.
+    interpretation: >-
+      L'énoncé exige « les mêmes pouvoirs d'enquête que la police nationale ». Le texte étend deux
+      prérogatives limitées (armement, consultation d'un fichier judiciaire) sans conférer la qualité
+      d'officier de police judiciaire ni des pouvoirs d'enquête généraux : soutien qualifié à un
+      renforcement des compétences, bien plus étroit que l'énoncé.
+  statedAt: { date: 2023-04-25, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-marine-le-pen-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: marine-le-pen-securite-002
+  personality: marine-le-pen
+  kind: POSITION
+  theme: securite
+  question: securite-pouvoirs-polices-municipales
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Cet amendement vise à permettre aux policiers municipaux de constater, par procès-verbal, les infractions d'outrage commises à leur encontre dans l'exercice de leurs fonctions."
+  speaker: Marine Le Pen
+  context: >-
+    Amendement n° CL136 à l'article 2 du projet de loi n° 2464 relatif à l'extension des prérogatives,
+    des moyens, de l'organisation et du contrôle des polices municipales et des gardes champêtres,
+    déposé en commission des lois le 20 avril 2026 : premier signataire M. Gillet, suivi de la liste du
+    groupe RN, où figure « Mme Le Pen ». L'exposé précise : « En l'état du droit, la constatation de
+    ces faits suppose l'intervention d'un officier de police judiciaire ». Statut au PDF : « Rejeté ».
+    Les données ouvertes de l'Assemblée montrent une série d'amendements du même type cosignés par elle
+    (n° 9, 133, 134, 135 et 136, avril 2026, constat par procès-verbal sans officier de police
+    judiciaire de dégradations, vols d'énergie, fausses plaques, sévices aux animaux, outrage ; n° 13,
+    poursuite hors des limites de la commune ; n° 341 du texte n° 907 et n° 64 du texte n° 1043,
+    février et mars 2025, accès des policiers municipaux aux fichiers de circulation des véhicules),
+    tous rejetés : lus dans les données ouvertes seulement.
+  verificationNotes: >-
+    Phrase et liste de signataires (« Mme Le Pen ») retrouvées dans le texte en cache du PDF officiel de
+    l'amendement. Le projet de loi n° 2464 n'a pas fait l'objet d'un scrutin nominatif de sa part
+    dans les données ouvertes (aucun scrutin portant sur les polices municipales parmi ses 851 votes
+    de la 17e législature).
+  source: marine-le-pen-amendement-n-cl136-groupe-rassemblement-national-a-l-article
+  publisher: Assemblée nationale
+  locator: { kind: amendment, value: "n° CL136, article 2 (après l'alinéa 56), exposé sommaire" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: MEDIUM
+  actionScope: >-
+    Cosignature, parmi les membres du groupe RN (premier signataire M. Gillet), de l'amendement
+    n° CL136 au projet de loi n° 2464 (commission des lois, Assemblée nationale, 20 avril 2026), qui
+    ajoute l'outrage à la liste des infractions que les policiers municipaux peuvent constater par
+    procès-verbal ; amendement rejeté. Signature d'un amendement de groupe : elle établit son soutien à
+    cette disposition, non qu'elle l'a rédigée ni défendue en séance.
+  temporalRelevance: CURRENT
+  period: examen en commission du projet de loi sur les polices municipales, avril 2026
+  rationale:
+    attribution: >-
+      Cosignature d'un amendement collectif signé par la quasi-totalité du groupe RN ; confiance moyenne.
+    interpretation: >-
+      L'énoncé exige les mêmes pouvoirs d'enquête que la police nationale. L'amendement élargit le
+      constat d'infractions sans passer par un officier de police judiciaire, mais le texte maintient la
+      distinction entre policiers municipaux et police nationale : soutien qualifié à un élargissement,
+      pas à l'égalité des pouvoirs.
+  statedAt: { date: 2026-04-20, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-marine-le-pen-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28

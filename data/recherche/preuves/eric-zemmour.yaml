@@ -25,3 +25,66 @@
   verifiedAt: 2026-11-22
   createdAt: 2026-11-22
   updatedAt: 2026-11-22
+- id: eric-zemmour-sante-001
+  personality: eric-zemmour
+  kind: POSITION
+  theme: sante
+  question: sante-regulation-installation-medecins
+  qualification: EXPLICIT_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Il n'est pas question de remettre en cause la liberté d'installation, que ce soit par la contrainte dans les secteurs sous-dotés ou par un conventionnement sélectif, car la coercition n'est pas une solution."
+  speaker: Éric Zemmour
+  context: "Réponses écrites d'Éric Zemmour, candidat de Reconquête, aux questions du Quotidien du médecin (propos recueillis par Julien Moschetti), à la question « Faut-il remettre en question la liberté d'installation, comme le réclament nombre d'élus ruraux ? ». Il ajoute qu'un conventionnement « préférentiel » avec majoration de la consultation de 10 à 15 euros en zone désertifiée pourra être mis en place, et qu'il vaut mieux inciter qu'obliger."
+  verificationNotes: "Passage retrouvé mot pour mot dans le texte brut en cache de l'article (page publique, texte intégral de l'entretien). Date de publication (01/04/2022) relevée sur la page par lecture assistée, absente du texte en cache ; elle n'est donc pas utilisée comme date des propos (statedAt à l'année). Le candidat n'est pas déclaré pour 2027 à cette date : candidacyStatus renvoie à la candidature de 2022 ; champ conservé pour la cohérence du registre."
+  source: eric-zemmour-eric-zemmour-reconquete-un-conventionnement-preferentiel-pou
+  publisher: Le Quotidien du médecin
+  locator: { kind: passage, value: "deuxième réponse de l'entretien, à la question sur la liberté d'installation" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: "Entretien par écrit reproduit intégralement par la presse médicale spécialisée : primaire pour le propos, mais original écrit du candidat non consulté."
+    quote: "Texte identique à la source en cache, apostrophes droites comprises."
+    attribution: "Réponses écrites du candidat à la première personne (« Nous voulons… », « il n'est pas question… ») : position personnelle."
+    interpretation: "L'énoncé demande de réguler l'installation dans les zones déjà bien dotées. Zemmour refuse toute remise en cause de la liberté d'installation, y compris par un conventionnement sélectif (mécanisme de régulation des zones bien dotées) et par la contrainte dans les zones sous-dotées, et préfère l'incitation financière dans les zones désertifiées. Il ne parle pas explicitement des zones sur-dotées : opposition à l'instrument, pas à l'objectif d'accès aux soins. Sens proposé : -2 (opposition explicite à toute régulation de l'installation)."
+    temporalRelevance: "Propos de la campagne de 2022 (publication 2022-04-01), non corroboré par une source récente (moins de 12 mois) : période révolue."
+  statedAt: { date: "2022", precision: year }
+  publishedAt: { date: 2022-04-01, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-eric-zemmour-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+- id: eric-zemmour-sante-002
+  personality: eric-zemmour
+  kind: POSITION
+  theme: sante
+  question: sante-production-publique-medicaments
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Restaurer la souveraineté française en matière de production de certains médicaments essentiels en rapatriant la production en France et en développant la recherche sur notre territoire"
+  speaker: Éric Zemmour
+  context: "Programme présidentiel 2022 « Pour que la France reste la France », chapitre Santé, rubrique « Je remettrai l'État au centre de la politique sanitaire nationale »."
+  verificationNotes: "Mesure retrouvée mot pour mot dans le texte brut en cache du PDF du programme (hébergé par la FHF). Numéro de page du PDF non vérifié (texte en cache sans pagination) : localisation par rubrique."
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne, PDF hébergé par la FHF)
+  locator: { kind: passage, value: "chapitre Santé, rubrique « Je remettrai l'État au centre de la politique sanitaire nationale », dernière mesure" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: "Programme de campagne officiel du candidat, copie hébergée par un tiers (FHF) ; texte conforme à celui déjà enregistré."
+    interpretation: "L'énoncé vise une production par un établissement public lorsque l'offre privée fait défaut. Le programme parle de souveraineté et de relocalisation de la production de médicaments essentiels, sans nommer d'opérateur public ni de pharmacie centrale : instrument non précisé. Une production publique n'est ni affirmée ni exclue ; les autres mesures du même programme (conventions de stock avec les fournisseurs, rubrique Économie) vont vers un dispositif contractuel avec des fournisseurs. Pas de position sur l'énoncé : à ne pas convertir en position."
+    temporalRelevance: "Programme 2022, aucune corroboration récente."
+  statedAt: { date: 2022-03-16, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-eric-zemmour-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28

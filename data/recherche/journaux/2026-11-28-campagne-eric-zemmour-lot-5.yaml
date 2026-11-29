@@ -1,0 +1,316 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis).
+# Éric Zemmour × questions Sécurité et Santé sans position (lot 5, THEMATIC).
+id: 2026-11-28-campagne-eric-zemmour-lot-5
+mode: THEMATIC
+author: claude
+model: sonnet
+request: 'Campagne de couverture 009, lot 5, mode THEMATIC ciblé pour Éric Zemmour : chercher des preuves de position personnelle sur les questions actives sans position (securite-hausse-effectifs-police, securite-pouvoirs-polices-municipales, securite-reconnaissance-faciale-police, sante-hausse-franchises-medicales, sante-production-publique-medicaments, sante-regulation-installation-medecins) et, en bonus, societe-aide-active-a-mourir et numerique-taxe-plateformes ; les deux sens de la polarité ; écrire seulement data/recherche/preuves/eric-zemmour.yaml, les journaux et les sources via data:source fetch ; ni personnalites.yaml, ni signalements.yaml, ni positions ; pas de commit.'
+startedAt: '2026-11-28'
+completedAt: '2026-11-28'
+state: completed
+scope:
+  personalities:
+  - eric-zemmour
+  themes:
+  - securite
+  - sante
+  - societe
+  - numerique
+  questions:
+  - securite-hausse-effectifs-police
+  - securite-pouvoirs-polices-municipales
+  - securite-reconnaissance-faciale-police
+  - sante-hausse-franchises-medicales
+  - sante-production-publique-medicaments
+  - sante-regulation-installation-medecins
+  - societe-aide-active-a-mourir
+  - numerique-taxe-plateformes
+queries:
+- at: '2026-11-28'
+  query: 'lecture préalable : questions/securite.yaml, sante.yaml, societe.yaml, numerique.yaml (8 énoncés et polarités), positions/eric-zemmour.yaml, sources/eric-zemmour.yaml, preuves/eric-zemmour.yaml, journal 2026-11-22-amorcage-registre'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-11-28'
+  query: 'relecture du texte en cache du programme 2022 « Pour que la France reste la France » : effectifs, police, gendarm, faciale, caméra, vidéo, surveillance, franchise, médicaments, installation, déserts médicaux, soins palliatifs, fin de vie, GAFA, plateformes, taxe'
+  category: CAMPAIGN_SITE
+  tool: grep
+- at: '2026-11-28'
+  query: relecture des textes en cache de ericzemmour.fr/priorites, du discours de l'université d'été 2024 et de la profession de foi 2022 (police, santé, médecin, euthanasie, plateformes)
+  category: PERSONAL_SITE
+  tool: grep
+- at: '2026-11-28'
+  query: 'https://www.ericzemmour.fr/programme, /securite, /sante : page des priorités 2026 (seul contenu : « Agir contre les déserts médicaux… », « Fin du laxisme ») ; /securite et /sante en 404'
+  category: PERSONAL_SITE
+  tool: curl
+- at: '2026-11-28'
+  query: 'https://www.parti-reconquete.fr (programme) et https://leprogrammepourlafrance.fr : le second est le site de Sarah Knafo, pas de Zemmour'
+  category: PARTY_SITE
+  tool: curl
+- at: '2026-11-28'
+  query: Zemmour reconnaissance faciale police vidéosurveillance algorithmique
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour "reconnaissance faciale" Reconquête proposition sécurité
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour "reconnaissance faciale" "il faut" caméras identifier délinquants entretien 2021 OR 2022
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour vidéosurveillance caméras reconnaissance faciale JO 2024 algorithmique
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour "intelligence artificielle" surveillance caméras "reconnaissance faciale" Reconquête propose
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour effectifs police gendarmerie recruter policiers supplémentaires programme
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour "policiers" "gendarmes" recruter supplémentaires "10 000" OR "20 000" OR "effectifs" entretien
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour "policiers" "il faut" "plus de policiers" OR "doubler" OR "recruter" sécurité entretien 2022 Europe 1 CNews
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour "police" "gendarmerie" "effectifs" Reconquête proposition recrutement policiers 2026 (mode étendu)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-28'
+  query: 'https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/ (propositions Sécurité et justice chiffrées : prisons, magistrats, peines plancher ; rien sur effectifs de police ni reconnaissance faciale)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: '2026-11-28'
+  query: 'https://www.elyseescope.com/le-radar/eric-zemmour-securite-et-ordre-public (agrégateur : « plusieurs milliers de policiers supplémentaires », sans source primaire ni chiffre)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: '2026-11-28'
+  query: 'flux Goodreads du blog d''Éric Zemmour, 2022-02-02 : titre « Le sujet n''est pas de mettre toujours plus de policiers dans la rue, mais d''y avoir moins de délinquants » (reprise d''un message de réseau social ; original non accessible)'
+  category: SOCIAL_MEDIA
+  tool: web_fetch
+- at: '2026-11-28'
+  query: '"Le sujet n''est pas de mettre toujours plus de policiers dans la rue, mais d''y avoir moins de délinquants" Zemmour (recherche d''une reprise de presse ou de l''original)'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-28'
+  query: 'https://www.publicsenat.fr/ … pour-eric-zemmour-la-delinquance-est-due-aux-immigres-ou-aux-enfants-d-immigres (matinale Public Sénat du 2022-01-26 : rien sur les effectifs de police)'
+  category: FULL_INTERVIEWS
+  tool: web_fetch
+- at: '2026-11-28'
+  query: Zemmour polices municipales pouvoirs police judiciaire proposition de loi
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour "polices municipales" entretien armer police municipale pouvoirs "police nationale"
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-11-28'
+  query: 'parti-reconquete.fr police municipale gendarmerie effectifs proposition sécurité Reconquête communiqué (ne remonte que les propositions municipales 2026 de Sarah Knafo à Paris, via Institut Montaigne : autre personne, autre élection)'
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour franchises médicales
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-28'
+  query: Éric Zemmour doublement franchises médicales Lecornu budget Sécurité sociale réaction Zemmour
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-28'
+  query: Reconquête Zemmour reste à charge assurance maladie ticket modérateur franchise mutuelle proposition santé
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour régulation installation médecins liberté d'installation déserts médicaux
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour déserts médicaux "liberté d'installation" médecins coercition 2022 OR 2025 OR 2026 interview
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-11-28'
+  query: 'https://www.lequotidiendumedecin.fr/actus-medicales/politique-de-sante/eric-zemmour-reconquete-un-conventionnement-preferentiel-pourra-etre-mis-en-place (entretien écrit, enregistré via data:source fetch ; date de publication lue sur la page : 01/04/2022)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: pnpm data:source fetch
+- at: '2026-11-28'
+  query: 'https://www.lequotidiendupharmacien.fr/exercice-pro/eric-zemmour-le-monopole-pharmaceutique-doit-etre-protege (08/03/2022 : article derrière paywall, chapeau seul lisible, aides à l''installation des pharmaciens : hors sujet)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: pnpm data:source fetch
+- at: '2026-11-28'
+  query: 'https://votons-2027.fr/candidats/zemmour/programme/sante (agrégateur : cinq mesures santé attribuées au PDF européennes 2024, aucune sur franchises, médicaments, installation)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: '2026-11-28'
+  query: 'https://assets.ericzemmour.fr/document/Programme Reconquête Européennes 2024.pdf (programme du parti aux européennes 2024 : recherche faciale, police, effectif, franchise, médicament, installation, taxe, plateforme, GAFAM : aucune occurrence pertinente)'
+  category: PARTY_SITE
+  tool: pnpm data:source fetch + grep
+- at: '2026-11-28'
+  query: Zemmour production publique médicaments pénuries souveraineté sanitaire (Reconquête)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour pénuries médicaments relocalisation industrie pharmaceutique entretien
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-11-28'
+  query: Éric Zemmour euthanasie "suicide assisté" OR "aide à mourir" déclaration CNews
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour aide active à mourir euthanasie loi fin de vie 2025 Reconquête position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour "fin de vie" loi Assemblée mai 2025 réaction Reconquête euthanasie
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour taxe GAFAM taxe numérique plateformes chiffre d'affaires
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-28'
+  query: Zemmour "taxer" Google Amazon Meta GAFAM impôt géants du numérique propose
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: '2026-11-28'
+  query: 'Sarah Knafo / Parlement européen : aucun vote ni amendement de Sarah Knafo n''est utilisé (position personnelle d''une autre personne) ; Zemmour n''a aucun mandat parlementaire'
+  category: EUROPEAN_PARLIAMENT
+  tool: reasoning
+categoriesExplored:
+- EXISTING_CORPUS
+- CAMPAIGN_SITE
+- PERSONAL_SITE
+- PARTY_SITE
+- NATIONAL_MEDIA
+- FULL_INTERVIEWS
+- TV_RADIO_DEBATES
+- SPECIALIZED_PUBLICATIONS
+- SOCIAL_MEDIA
+- EUROPEAN_PARLIAMENT
+categoriesNotExplored:
+- category: ASSEMBLEE_NATIONALE
+  reason: 'Aucun mandat parlementaire : pas d''activité parlementaire à consulter.'
+- category: SENAT
+  reason: Aucun mandat parlementaire.
+- category: ORIGINAL_VIDEOS
+  reason: 'Vidéos et passages télévisés non dépouillés : aucune transcription officielle ni manuelle ; une transcription automatique ne peut fonder un VERIFIED_QUOTE et l''agent n''écoute pas l''audio.'
+- category: SOCIAL_MEDIA
+  reason: Compte X de Zemmour non consultable de façon fiable ; seule la reprise d'un message par un flux Goodreads a été vue (texte absent du cache, non vérifiable).
+- category: EUROPEAN_PARLIAMENT
+  reason: Zemmour n'est pas eurodéputé ; les votes de Sarah Knafo ne sont pas sa position personnelle (catégorie explorée seulement pour l'écarter).
+exhaustive: false
+sourcesConsulted:
+- url: https://www.lequotidiendumedecin.fr/actus-medicales/politique-de-sante/eric-zemmour-reconquete-un-conventionnement-preferentiel-pourra-etre-mis-en-place
+  title: 'Éric Zemmour (Reconquête) : un conventionnement préférentiel pourra être mis en place (Le Quotidien du médecin, 2022-04-01)'
+  outcome: retained
+  source: eric-zemmour-eric-zemmour-reconquete-un-conventionnement-preferentiel-pou
+- url: https://xn--ambitionsant2022-mqb.fhf.fr/medias/ez-programme-2022-final6-compressed-623218e2a2ef4036050815.pdf
+  title: 'Pour que la France reste la France : mon programme (PDF hébergé par la FHF)'
+  outcome: retained
+  source: eric-zemmour-programme-2022-pdf
+- url: https://www.publicsenat.fr/actualites/non-classe/presidentielle-2022-eric-zemmour-detaille-son-programme-et-assume-le-terme
+  title: 'Présidentielle 2022 : Éric Zemmour détaille son programme et assume le terme « remigration » (Public Sénat, 2022-03-23)'
+  outcome: rejected
+  reason: Enregistrée (source eric-zemmour-presidentielle-2022-eric-zemmour-detaille-son-programme-et-a) ; compte rendu de la conférence de presse du 2022-03-22, aucune mention des effectifs, de la reconnaissance faciale, des franchises ni des médicaments ; seule la présomption de légitime défense (déjà au corpus) et les 1 000 médecins salariés.
+- url: https://www.publicsenat.fr/actualites/politique/pour-eric-zemmour-la-delinquance-est-due-aux-immigres-ou-aux-enfants-d-immigres
+  title: Pour Eric Zemmour, la délinquance est due aux « immigrés ou aux enfants d'immigrés » (Public Sénat, 2022-01-26)
+  outcome: rejected
+  reason: Enregistrée (source eric-zemmour-pour-eric-zemmour-la-delinquance-est-due-aux-immigres-ou-aux) ; aucun propos sur les effectifs de police.
+- url: https://www.lequotidiendupharmacien.fr/exercice-pro/eric-zemmour-le-monopole-pharmaceutique-doit-etre-protege
+  title: 'Éric Zemmour : le monopole pharmaceutique doit être protégé (Le Quotidien du pharmacien, 2022-03-08)'
+  outcome: inaccessible
+  reason: Enregistrée (source eric-zemmour-eric-zemmour-le-monopole-pharmaceutique-doit-etre-protege-le) avant de constater que la suite de l'article est réservée aux abonnés (paywall non contourné) ; le chapeau ne parle que d'aides à l'installation des pharmaciens.
+- url: https://www.goodreads.com/author_blog_posts/22195911-le-sujet-n-est-pas-de-mettre-toujours-plus-de-policiers-dans-la-rue-mai
+  title: 'Éric Zemmour''s Blog (flux Goodreads) : « Le sujet n''est pas de mettre toujours plus de policiers dans la rue… » (2022-02-02)'
+  outcome: rejected
+  reason: 'Enregistrée par erreur (source eric-zemmour-eric-zemmour-s-blog-le-sujet-n-est-pas-de-mettre-toujours-pl) : page rendue en JavaScript, le texte du message n''est pas dans le cache ; reprise d''un message de réseau social, original non accessible. Piste seulement (titre lu par WebFetch, non vérifié).'
+- url: https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf
+  title: Programme Reconquête ! Européennes 2024 (assets.ericzemmour.fr)
+  outcome: rejected
+  reason: Enregistrée (source eric-zemmour-programme-reconquete-europeennes-2024-assets-ericzemmour-fr) ; position de parti sur l'Europe, aucun passage sur les huit questions (recherche plein texte).
+- url: https://www.ericzemmour.fr/programme
+  title: Nos priorités pour les Français (ericzemmour.fr, 2026)
+  outcome: rejected
+  reason: Cinq priorités sans mesure sur les huit questions (« Agir contre les déserts médicaux… » seulement) ; page déjà enregistrée sous eric-zemmour-priorites.
+- url: https://leprogrammepourlafrance.fr/
+  title: Le programme pour la France (site de Sarah Knafo)
+  outcome: rejected
+  reason: 'Site d''une autre personnalité (Sarah Knafo) : sans valeur comme position personnelle de Zemmour.'
+- url: https://votons-2027.fr/candidats/zemmour/programme/sante
+  title: Santé & social, présidentielle 2027 (votons-2027.fr)
+  outcome: rejected
+  reason: 'Site de compilation : piste seulement ; renvoie au programme européennes 2024, sans mesure sur franchises, médicaments ni installation.'
+- url: https://www.elyseescope.com/le-radar/eric-zemmour-securite-et-ordre-public
+  title: Éric Zemmour et la sécurité (ÉlyséeScope, 2026-10-09)
+  outcome: rejected
+  reason: 'Site de compilation sans source primaire : « plusieurs milliers de policiers supplémentaires » non daté, non sourcé, non chiffré ; piste seulement.'
+- url: https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/recruter-3-000-magistrats-et-3-000-greffiers
+  title: Propositions 2022 de Zemmour, Sécurité et justice (Institut Montaigne)
+  outcome: rejected
+  reason: 'Contextualisation : pas de mesure sur les effectifs de police ni la reconnaissance faciale (magistrats, prisons, peines plancher).'
+- url: https://www.lepetitjournal.net/32-gers/2026/08/18/fin-de-vie-reaction-de-reconquete-32/
+  title: 'Fin de vie : réaction de Reconquête 32 (Le Petit Journal, 2026-08-18)'
+  outcome: rejected
+  reason: 'Communiqué d''un délégué départemental, position locale du parti (refus de l''euthanasie et du suicide assisté) : ne démontre pas une position personnelle de Zemmour ; non ouvert en texte brut ; PARTY_POSITION au mieux.'
+evidenceAdded:
+- eric-zemmour-sante-001
+- eric-zemmour-sante-002
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+- eric-zemmour-sante-001
+- eric-zemmour-sante-002
+toVerify:
+- 'Reprise Goodreads d''un message du 2022-02-02 : « Le sujet n''est pas de mettre toujours plus de policiers dans la rue, mais d''y avoir moins de délinquants » (titre lu par WebFetch, non vérifiable dans le cache) : à retrouver sur le compte X de Zemmour ; si confirmé, qualification possible QUALIFIED_OPPOSITION sur securite-hausse-effectifs-police (réticence à augmenter les effectifs, sans seuil).'
+- 'Entretiens et passages télévisés 2022-2026 (reconnaissance faciale, franchises, effectifs de police, aide à mourir) : à écouter ; transcription automatique seulement possible, donc UNVERIFIED_QUOTE.'
+- 'Livre « La France n''a pas dit son dernier mot » (2021) : non consulté (non librement accessible).'
+contradictions: []
+gaps:
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  note: 'Aucun propos ni mesure attribuable à Éric Zemmour sur l''énoncé après lecture du programme 2022, des priorités 2026, du discours de 2024, du programme européennes 2024 et du journal d''amorçage, et des requêtes web dans plusieurs catégories (NATIONAL_MEDIA, FULL_INTERVIEWS, TV_RADIO_DEBATES, SPECIALIZED_PUBLICATIONS, PARTY_SITE, PERSONAL_SITE) sans résultat le citant. Les deux sens ont été cherchés (soutien : « reconnaissance faciale » + Zemmour/Reconquête/JO 2024 ; opposition : vidéosurveillance algorithmique, atteinte aux libertés). Seules des sources de contexte (rapports, questions parlementaires) sont remontées, sans lien avec lui. Éléments voisins non retenus : aucune mesure de caméras ni de biométrie policière au programme 2022 (la carte Vitale biométrique est une mesure de fraude sociale).'
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: securite
+  question: securite-pouvoirs-polices-municipales
+  note: 'Aucun propos ni mesure attribuable à Éric Zemmour sur l''énoncé après lecture du programme 2022, des priorités 2026, du discours de 2024, du programme européennes 2024 et du journal d''amorçage, et des requêtes web dans plusieurs catégories (NATIONAL_MEDIA, FULL_INTERVIEWS, TV_RADIO_DEBATES, SPECIALIZED_PUBLICATIONS, PARTY_SITE, PERSONAL_SITE) sans résultat le citant. Éléments voisins non retenus : seule la généralisation de l''armement obligatoire des polices municipales (programme 2022, déjà au corpus sous securite-armer-polices-municipales), qui n''est pas un pouvoir d''enquête ; les propositions municipales 2026 de Sarah Knafo (polices municipales armées à Paris) sont celles d''une autre personne.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: eric-zemmour
+  theme: securite
+  question: securite-hausse-effectifs-police
+  note: 'Un message du 2022-02-02 repris par un flux Goodreads, titré « Le sujet n''est pas de mettre toujours plus de policiers dans la rue, mais d''y avoir moins de délinquants », irait dans le sens opposé à une hausse des effectifs ; texte absent du cache, original (réseau social) inaccessible : non enregistré comme preuve. Aucun chiffre d''effectifs de police ni de gendarmerie au programme 2022 (« Augmenter les moyens matériels des services de sécurité et de la Justice à travers le vote d''une grande loi de programmation » : moyens matériels, pas effectifs) ; l''agrégateur ÉlyséeScope parle de « plusieurs milliers de policiers » sans source.'
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: sante
+  question: sante-hausse-franchises-medicales
+  note: 'Aucun propos ni mesure attribuable à Éric Zemmour sur l''énoncé après lecture du programme 2022, des priorités 2026, du discours de 2024, du programme européennes 2024 et du journal d''amorçage, et des requêtes web dans plusieurs catégories (NATIONAL_MEDIA, FULL_INTERVIEWS, TV_RADIO_DEBATES, SPECIALIZED_PUBLICATIONS, PARTY_SITE, PERSONAL_SITE) sans résultat le citant. Les deux sens ont été cherchés (hausse ou doublement des franchises du PLFSS 2026 et de l''annonce de juillet 2026 ; opposition, reste à charge, ticket modérateur). Seul le débat budgétaire général est remonté (oppositions RN, LFI, LR, PS, écologistes citées sans Zemmour). Éléments voisins non retenus : aucun.'
+- kind: NO_PERSONAL_POSITION
+  personality: eric-zemmour
+  theme: sante
+  question: sante-production-publique-medicaments
+  note: 'Seule une mesure de souveraineté sanitaire du programme 2022 (rapatriement de la production de certains médicaments essentiels, preuve eric-zemmour-sante-002, NO_DIRECT_EVIDENCE) : l''opérateur public n''est ni affirmé ni exclu. Recherches complémentaires (pénuries, relocalisation, production publique) sans propos de Zemmour. Recherche non qualifiable de NOT_FOUND car une mesure voisine existe.'
+- kind: HISTORICAL_ONLY
+  personality: eric-zemmour
+  theme: sante
+  question: sante-regulation-installation-medecins
+  note: 'Une seule preuve, la campagne de 2022 (eric-zemmour-sante-001, HISTORICAL) : aucune source de 2025-2026 sur la proposition de loi Garot ni sur la régulation de l''installation (la page des priorités 2026 dit seulement « Agir contre les déserts médicaux pour faciliter l''accès aux soins et rendre le pouvoir aux soignants à l''hôpital »). Aucun propos dans le sens favorable à la régulation n''a été trouvé (NO_OPPOSING_EVIDENCE).'
+- kind: NO_PERSONAL_POSITION
+  personality: eric-zemmour
+  theme: societe
+  question: societe-aide-active-a-mourir
+  note: 'Bonus : seule une position locale de Reconquête (délégué du Gers, août 2026) refuse l''euthanasie et le suicide assisté et prône les soins palliatifs ; aucun propos personnel de Zemmour retrouvé en trois requêtes. Un site de compilation (ÉlyséeScope) lui prêterait une opposition et un vote « Pour » contradictoire : non fiable, Zemmour n''étant pas parlementaire. Programme 2022 : seule mesure voisine, des unités de soins palliatifs sur l''ensemble du territoire (sans prise de position sur l''aide à mourir).'
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: numerique
+  question: numerique-taxe-plateformes
+  note: 'Bonus : aucun propos ni mesure attribuable à Éric Zemmour sur l''énoncé après lecture du programme 2022, des priorités 2026, du discours de 2024, du programme européennes 2024 et du journal d''amorçage, et des requêtes web dans plusieurs catégories (NATIONAL_MEDIA, FULL_INTERVIEWS, TV_RADIO_DEBATES, SPECIALIZED_PUBLICATIONS, PARTY_SITE, PERSONAL_SITE) sans résultat le citant (deux requêtes dédiées taxe GAFAM/plateformes). Éléments voisins non retenus : le programme 2022 cite les GAFAM comme enjeu de souveraineté sans proposer de taxe.'
+signals: []

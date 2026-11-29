@@ -1,0 +1,139 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis, lot 5).
+id: 2026-11-28-campagne-marine-le-pen-lot-5
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Campagne de couverture 009, lot 5 (THEMATIC ciblé, une personnalité) : pour Marine Le Pen, chercher des
+  preuves personnelles sur sept questions encore sans position, dans les deux sens de la polarité de chaque
+  énoncé : santé (sante-hausse-franchises-medicales, sante-regulation-installation-medecins,
+  sante-production-publique-medicaments), société (societe-aide-active-a-mourir,
+  societe-signes-religieux-universite), sécurité (securite-pouvoirs-polices-municipales,
+  securite-reconnaissance-faciale-police). Pistes imposées : scrutins nominatifs de l'Assemblée nationale,
+  amendements et propositions de loi cosignés, programme 2022, entretiens 2025-2026. Un vote de groupe ne
+  vaut pas position personnelle. Aucune écriture dans positions/, questions/, personnalites.yaml ni
+  signalements.yaml.
+startedAt: 2026-11-28
+completedAt: 2026-11-28
+state: completed
+scope:
+  personalities: [marine-le-pen]
+  themes: [sante, societe, securite]
+  questions: [sante-hausse-franchises-medicales, sante-regulation-installation-medecins, sante-production-publique-medicaments, societe-aide-active-a-mourir, societe-signes-religieux-universite, securite-pouvoirs-polices-municipales, securite-reconnaissance-faciale-police]
+queries:
+  - { at: 2026-11-28, query: "lecture préalable : positions/marine-le-pen.yaml, sources/marine-le-pen.yaml, preuves/marine-le-pen.yaml, journaux du lot 4 (Philippot) et de l'amorçage, énoncés et polarités des 7 questions (questions/sante.yaml, societe.yaml, securite.yaml)", category: EXISTING_CORPUS, tool: read }
+  - { at: 2026-11-28, query: "grep du texte en cache du livret santé 2022 (franchise, installation, déserts médicaux, médicament, fin de vie, coercition, quota) et du livret sécurité 2022 (municipale, reconnaissance faciale, vidéo)", category: EXISTING_CORPUS, tool: grep }
+  - { at: 2026-11-28, query: "grep de tous les textes en cache de Marine Le Pen sur faciale, biométrie, vidéosurveillance, aide active à mourir, euthanasie, franchise, signes religieux, voile, université", category: EXISTING_CORPUS, tool: grep }
+  - { at: 2026-11-28, query: "scrutin aide à mourir 27 mai 2025 Assemblée nationale Marine Le Pen vote", category: ASSEMBLEE_NATIONALE, tool: web_search }
+  - { at: 2026-11-28, query: "https://www.assemblee-nationale.fr/dyn/17/scrutins/2107", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-11-28, query: "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip (10 175 scrutins de la 17e législature ; filtre sur l'identifiant PA720614 : 851 votes ; recherche par titre : franchises, déserts médicaux, médicaments, aide à mourir, polices municipales, reconnaissance faciale, biométrie, vidéoprotection, algorithmique, signes religieux, laïcité, voile)", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-11-28, query: "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280 et /1214 (pages officielles des scrutins, texte nominatif)", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-11-28, query: "Marine Le Pen proposition de loi Garot déserts médicaux régulation installation médecins vote", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "assemblee-nationale.fr scrutin public ensemble proposition de loi visant à lutter contre les déserts médicaux 7 mai 2025 Garot", category: ASSEMBLEE_NATIONALE, tool: web_search }
+  - { at: 2026-11-28, query: "Marine Le Pen 2026 candidate déserts médicaux liberté d'installation des médecins contrainte propositions santé présidentielle", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "Marine Le Pen Creutzwald table ronde santé 31 janvier 2026 déserts médicaux médecins installation", category: REGIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "Marine Le Pen déserts médicaux régulation de l'installation OR liberté d'installation RN opposé proposition de loi Garot vote", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "https://www.lequotidiendumedecin.fr/sante-societe/politique-de-sante/deserts-medicaux-numerus-clausus-debureaucratisation-de-lhopital-marine-le-pen-sempare-de-la-sante (2026-02-02)", category: SPECIALIZED_PUBLICATIONS, tool: curl }
+  - { at: 2026-11-28, query: "https://cardiologie.lequotidiendumedecin.fr/liberal/exercice/marine-le-pen-muscle-son-programme-sante-sans-promettre-la-lune-aux-medecins (2017)", category: SPECIALIZED_PUBLICATIONS, tool: curl }
+  - { at: 2026-11-28, query: "https://www.assemblee-nationale.fr/dyn/17/amendements/1907/AN/1663.pdf (amendement RN de suppression de l'article 18 du PLFSS 2026)", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-11-28, query: "assemblee-nationale.fr amendement suppression article franchises médicales projet de loi de financement de la sécurité sociale 2026 Mme Le Pen Rassemblement national", category: ASSEMBLEE_NATIONALE, tool: web_search }
+  - { at: 2026-11-28, query: "Marine Le Pen franchises médicales doublement PLFSS vote RN", category: ASSEMBLEE_NATIONALE, tool: web_search }
+  - { at: 2026-11-28, query: "Marine Le Pen franchises médicales hausse franchises doubler reste à charge déclaration", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/amendements_div_legis/Amendements.json.zip (151 812 amendements ; filtre sur le cosignataire PA720614 puis mots-clés par thème ; recherche des amendements du groupe RN mentionnant franchises ou participation forfaitaire)", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-11-28, query: "Marine Le Pen médicaments pénuries relocalisation production souveraineté sanitaire pôle public du médicament", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "Marine Le Pen Doliprane Sanofi souveraineté sanitaire médicaments produire en France État", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QG2688.pdf (question au Gouvernement de Marine Le Pen sur l'approvisionnement en médicaments, 2020)", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-11-28, query: "Marine Le Pen aide à mourir euthanasie fin de vie position référendum interview", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "Marine Le Pen aide à mourir contre la douleur contre la vie voterai contre mai 2025", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "Marine Le Pen fin de vie aide à mourir référendum OR voterai OR liberté de vote RN députés 2025", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1100_proposition-loi.pdf (texte déposé de la proposition de loi sur la fin de vie, article 2 et conditions d'accès)", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-11-28, query: "Marine Le Pen voile université interdiction étudiantes espace public", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "Marine Le Pen Objectif Élysée voile interdire universités fédérations sportives référendum idéologies totalitaires 15 octobre 2026", category: SPECIALIZED_PUBLICATIONS, tool: web_search }
+  - { at: 2026-11-28, query: "Marine Le Pen interdiction du voile à l'université décret progressive fédérations sportives sorties scolaires", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "LCI Marine Le Pen voile universités sorties scolaires fédérations sportives décret référendum 16 septembre 2026", category: PRESS_AGENCIES, tool: web_search }
+  - { at: 2026-11-28, query: "https://www.lagazettefrance.fr/article/interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progressive (dépêche AFP du 16 septembre 2026)", category: PRESS_AGENCIES, tool: curl }
+  - { at: 2026-11-28, query: "https://www.publicsenat.fr/actualites/politique/interdiction-du-voile-en-envisageant-la-piste-dun-referendum-marine-le-pen-met-la-pression-sur-le-conseil-constitutionnel (2026-07-16) et .../sanctionner-le-port-du-voile-par-une-amende-le-rn-maintient-sa-proposition-polemique-et-inconstitutionnelle (2026-08-31)", category: NATIONAL_MEDIA, tool: curl }
+  - { at: 2026-11-28, query: "Marine Le Pen polices municipales pouvoirs police nationale proposition de loi vote Assemblée 2025 2026", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "polices municipales projet de loi 2464 Assemblée amendement RN officier de police judiciaire policiers municipaux pouvoirs d'enquête qualité d'OPJ", category: ASSEMBLEE_NATIONALE, tool: web_search }
+  - { at: 2026-11-28, query: "Assemblée nationale adopte projet de loi polices municipales gardes champêtres vote solennel première lecture 2026 scrutin RN pour", category: ASSEMBLEE_NATIONALE, tool: web_search }
+  - { at: 2026-11-28, query: "polices municipales Assemblée nationale adopté septembre octobre 2026 projet de loi Nuñez députés ont adopté", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "https://www.assemblee-nationale.fr/dyn/16/textes/l16b1115_proposition-loi.pdf (proposition de loi n° 1115 sur les compétences de la police municipale)", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-11-28, query: "https://www.assemblee-nationale.fr/dyn/17/amendements/2464/CION_LOIS/CL136.pdf, CL207, CL14 et décodage des amendements n° 3, 9, 13, 18, 42, 133 à 136, 206, 208 du dossier 2464 (fichier de données ouvertes)", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-11-28, query: "Marine Le Pen reconnaissance faciale police espace public sécurité", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "Rassemblement national proposition de loi reconnaissance faciale temps réel police Marine Le Pen cosignée vidéosurveillance intelligence artificielle", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "Rassemblement national vote vidéosurveillance algorithmique loi JO 2024 Marine Le Pen reconnaissance faciale Le Pen favorable", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-28, query: "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1317_proposition-loi.pdf (PPL n° 1317 LFI visant à l'interdiction de la reconnaissance faciale) et amendements 2984/AN/941, 2984/AN/790, 2850/CION_LOIS/CL539 et CL458", category: ASSEMBLEE_NATIONALE, tool: curl }
+categoriesExplored: [EXISTING_CORPUS, ASSEMBLEE_NATIONALE, PARLIAMENTARY_ARCHIVES, NATIONAL_MEDIA, REGIONAL_MEDIA, SPECIALIZED_PUBLICATIONS, PRESS_AGENCIES]
+categoriesNotExplored:
+  - { category: FULL_INTERVIEWS, reason: "l'entretien LCI du 2026-09-16 et l'émission Objectif Élysée du 2026-10-15 n'ont été lus que par leurs comptes rendus (dépêche AFP, direct Europe 1) : l'agent n'écoute pas l'audio, pas de transcription officielle trouvée" }
+  - { category: ORIGINAL_VIDEOS, reason: "vidéos non écoutées ; lci.fr, lemonde.fr et tf1info.fr non accessibles à l'outil de recherche" }
+  - { category: SOCIAL_MEDIA, reason: "comptes X et vidéos non dépouillés : authentification, pas d'écoute audio" }
+  - { category: SENAT, reason: "Marine Le Pen n'a jamais siégé au Sénat ; les textes sénatoriaux (polices municipales, février 2026) ne portent pas de signature d'elle" }
+  - { category: EUROPEAN_PARLIAMENT, reason: "mandat d'eurodéputée 2004-2017 antérieur à 2022 : hors cible de la campagne, non exploré" }
+  - { category: PERSONAL_SITE, reason: "site personnel non dépouillé : le programme de 2026 n'est pas publié à la date de la recherche (les livrets de 2022 sont déjà au registre)" }
+exhaustive: false
+sourcesConsulted:
+  - { url: "https://www.assemblee-nationale.fr/dyn/17/scrutins/2107", title: "Analyse du scrutin n° 2107 (aide à mourir, première lecture, 2025-05-27)", outcome: retained, source: marine-le-pen-analyse-du-scrutin-n-2107-ensemble-de-la-proposition-de-loi }
+  - { url: "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280", title: "Analyse du scrutin n° 8280 (aide à mourir, lecture définitive, 2026-07-15)", outcome: retained, source: marine-le-pen-analyse-du-scrutin-n-8280-ensemble-de-la-proposition-de-loi }
+  - { url: "https://www.assemblee-nationale.fr/dyn/17/scrutins/1214", title: "Analyse du scrutin n° 1214 (amendement n° 55 de M. Garot, installation des médecins, 2025-04-02)", outcome: retained, source: marine-le-pen-analyse-du-scrutin-n-1214-amendement-n-55-de-m-garot-retabli }
+  - { url: "https://www.lagazettefrance.fr/article/interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progressive", title: "Interdiction du voile : Le Pen veut « le faire de manière progressive » (AFP, 2026-09-16)", outcome: retained, source: marine-le-pen-interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progre }
+  - { url: "https://www.assemblee-nationale.fr/dyn/16/textes/l16b1115_proposition-loi.pdf", title: "Proposition de loi n° 1115 visant à renforcer les compétences de la police municipale (2023-04-25)", outcome: retained, source: marine-le-pen-proposition-de-loi-n-1115-visant-a-renforcer-les-competences }
+  - { url: "https://www.assemblee-nationale.fr/dyn/17/amendements/2464/CION_LOIS/CL136.pdf", title: "Amendement n° CL136 au projet de loi n° 2464 (polices municipales, 2026-04-20)", outcome: retained, source: marine-le-pen-amendement-n-cl136-groupe-rassemblement-national-a-l-article }
+  - { url: "https://www.assemblee-nationale.fr/dyn/17/amendements/1907/AN/1663.pdf", title: "Amendement n° 1663 (groupe RN) à l'article 18 du PLFSS 2026 (2025-10-31)", outcome: retained, source: marine-le-pen-amendement-n-1663-groupe-rassemblement-national-a-l-article }
+  - { url: "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QG2688.pdf", title: "Question au Gouvernement n° 2688 de Marine Le Pen, approvisionnement en médicaments (2020-02-12)", outcome: retained, source: marine-le-pen-question-au-gouvernement-n-2688-de-marine-le-pen-approvision }
+  - { url: "https://mlafrance.fr/pdfs/projet-la-sante.pdf", title: "Livret santé du projet présidentiel 2022 (déjà au registre)", outcome: retained, source: marine-le-pen-livret-sante-projet-presidentiel-mlafrance-fr-campagne-2022 }
+  - { url: "https://europe1.fr/politique/en-direct-objectif-elysee-2027-blocus-des-lycees-marine-le-pen-veut-exclure-les-eleves-responsables-de-degradations-1151948", title: "Direct Europe 1, Objectif Élysée 2027 (2026-10-15, déjà au registre)", outcome: retained, source: marine-le-pen-objectif-elysee-europe1-2026-10 }
+  - { url: "https://mlafrance.fr/pdfs/projet-la-securite.pdf", title: "Livret sécurité du projet présidentiel 2022 (déjà au registre)", outcome: rejected, reason: "relu en texte brut : seule la police municipale obligatoire dans les communes de plus de 10 000 habitants, sans pouvoirs d'enquête ni reconnaissance faciale ; non retenu comme preuve" }
+  - { url: "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip", title: "Données ouvertes : scrutins de la 17e législature", outcome: rejected, reason: "outil de repérage et de contrôle (sens du vote, vote par délégation) ; les preuves s'appuient sur les pages officielles des scrutins" }
+  - { url: "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/amendements_div_legis/Amendements.json.zip", title: "Données ouvertes : amendements de la 17e législature", outcome: rejected, reason: "outil de repérage (cosignatures, texte des amendements n° 55 de M. Garot et des amendements cités dans CL136) ; seule la page PDF d'un amendement est enregistrée" }
+  - { url: "https://www.lequotidiendumedecin.fr/sante-societe/politique-de-sante/deserts-medicaux-numerus-clausus-debureaucratisation-de-lhopital-marine-le-pen-sempare-de-la-sante", title: "Déserts médicaux, numerus clausus, débureaucratisation de l'hôpital : Marine Le Pen s'empare de la santé (Le Quotidien du Médecin, 2026-02-02)", outcome: inaccessible, reason: "texte réservé aux abonnés, seul le chapeau est lisible (table ronde du 2026-01-31 à Creutzwald) ; paywall non contourné" }
+  - { url: "https://cardiologie.lequotidiendumedecin.fr/liberal/exercice/marine-le-pen-muscle-son-programme-sante-sans-promettre-la-lune-aux-medecins", title: "Marine Le Pen a musclé son programme santé (Le Quotidien du Médecin, 2017-04-27)", outcome: rejected, reason: "2017 : trop ancien et paraphrase de presse (« sans revenir sur la liberté d'installation ») ; piste seulement" }
+  - { url: "https://www.elyseescope.com/candidat/marine-le-pen/sante-q28-", title: "Que propose Marine Le Pen sur Santé (Q28) ? (agrégateur de candidats)", outcome: rejected, reason: "agrégateur : piste seulement, non ouvert ; aucune citation reprise" }
+  - { url: "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1100_proposition-loi.pdf", title: "Proposition de loi n° 1100 relative à la fin de vie (texte déposé)", outcome: rejected, reason: "lu pour décrire le texte voté (article 2, conditions d'accès) ; non enregistré : le texte adopté en 2025-2026 peut différer" }
+  - { url: "https://www.assemblee-nationale.fr/dyn/17/textes/l17b1317_proposition-loi.pdf", title: "Proposition de loi n° 1317 visant à l'interdiction de la reconnaissance faciale (LFI, 2025-04-17)", outcome: rejected, reason: "signée par des députés LFI ; Marine Le Pen n'en est pas signataire ; aucun lien avec elle" }
+  - { url: "https://www.publicsenat.fr/actualites/politique/interdiction-du-voile-en-envisageant-la-piste-dun-referendum-marine-le-pen-met-la-pression-sur-le-conseil-constitutionnel", title: "Interdiction du voile : Marine Le Pen envisage la piste d'un référendum (Public Sénat, 2026-07-16)", outcome: rejected, reason: "lu en texte brut : rapporte la formule de Bardella (universités, mairies) et celle de Marine Le Pen via Le Monde (loi soumise à référendum), sans propos personnel direct sur l'université ; non enregistré" }
+  - { url: "https://www.publicsenat.fr/actualites/politique/sanctionner-le-port-du-voile-par-une-amende-le-rn-maintient-sa-proposition-polemique-et-inconstitutionnelle", title: "Sanctionner le port du voile par une amende : le RN maintient sa proposition (Public Sénat, 2026-08-31)", outcome: rejected, reason: "parcouru : espace public en général, amende ; aucun propos personnel sur l'université" }
+  - { url: "https://www.assemblee-nationale.fr/dyn/16/amendements/0939/AN/148.pdf", title: "Amendements au projet de loi JO 2024 (vidéoprotection algorithmique, 2023)", outcome: rejected, reason: "le dispositif exclut l'identification biométrique ; vote de 2023 de la 16e législature non exploité (Scrutins.json de la 17e législature seulement) ; hors énoncé (reconnaissance faciale)" }
+evidenceAdded: [marine-le-pen-sante-001, marine-le-pen-sante-002, marine-le-pen-sante-003, marine-le-pen-sante-004, marine-le-pen-societe-001, marine-le-pen-societe-002, marine-le-pen-societe-003, marine-le-pen-securite-001, marine-le-pen-securite-002]
+evidenceCorroborated: [marine-le-pen-societe-003]
+evidenceCorrected: []
+duplicatesAvoided: []
+verified: [marine-le-pen-sante-001, marine-le-pen-sante-002, marine-le-pen-sante-003, marine-le-pen-sante-004, marine-le-pen-societe-001, marine-le-pen-societe-002, marine-le-pen-societe-003, marine-le-pen-securite-001, marine-le-pen-securite-002]
+toVerify:
+  - "Écouter l'entretien LCI du 2026-09-16 pour confirmer les propos rapportés par l'AFP (« universités, sorties scolaires, fédérations sportives, bâtiments publics ») et préciser s'il vise les étudiants ou les personnels ; transcription officielle non trouvée."
+  - "Lire le texte adopté de la proposition de loi sur l'aide à mourir (lecture définitive, 2026-07-15) pour confirmer que les conditions d'accès restent celles du texte déposé (affection grave et incurable en phase avancée ou terminale)."
+  - "Compte rendu du Quotidien du Médecin du 2026-02-02 (table ronde santé de Creutzwald, 2026-01-31) : réservé aux abonnés ; un propos personnel sur les déserts médicaux et l'installation s'y trouve peut-être (à lire depuis un compte abonné ou une couverture régionale)."
+  - "Vérifier, depuis un navigateur, les pages officielles des scrutins n° 5729 et n° 7894 (aide à mourir, 2026) : le sens « contre » n'est connu que par les données ouvertes."
+  - "Projet de loi n° 2464 sur les polices municipales : issue de la séance publique de l'automne 2026 non établie ; contrôler si un scrutin nominatif de Marine Le Pen existe (aucun dans les données ouvertes à la date de la recherche)."
+contradictions: []
+signals: []
+gaps:
+  - kind: PARTY_POSITION_ONLY
+    personality: marine-le-pen
+    theme: sante
+    question: sante-hausse-franchises-medicales
+    evidence: [marine-le-pen-sante-001]
+    note: "Seul l'amendement n° 1663 du groupe RN (suppression de l'article 18 du PLFSS 2026, dépôt « M. Lioret et les membres du groupe ») a été trouvé ; Marine Le Pen n'y est pas nommée, aucun vote nominatif ni propos personnel retrouvé après recherches presse nationale, Assemblée nationale (scrutins, amendements cosignés) et programme 2022 ; aucune position supposée."
+  - kind: PARTY_POSITION_ONLY
+    personality: marine-le-pen
+    theme: sante
+    question: sante-regulation-installation-medecins
+    evidence: [marine-le-pen-sante-002, marine-le-pen-sante-003]
+    note: "Seul le vote du groupe RN (50 contre sur 50 au scrutin n° 1214) a été trouvé ; elle ne figure dans aucun scrutin de la proposition de loi Garot ; le livret de 2022 ne propose que des incitations financières, sans traiter de régulation ; compte rendu de sa table ronde santé du 2026-01-31 inaccessible (paywall) ; aucune position supposée."
+  - kind: NOT_FOUND
+    personality: marine-le-pen
+    theme: sante
+    question: sante-production-publique-medicaments
+    evidence: [marine-le-pen-sante-004]
+    note: "Aucune prise de position sur une production publique de médicaments après recherches presse nationale (pôle public, Doliprane), Assemblée nationale (scrutins, amendements cosignés, question au Gouvernement de 2020) et livret santé de 2022 ; le seul propos proche (relocalisation pilotée par un État stratège, 2020) vise un autre instrument ; aucune position supposée."
+  - kind: NOT_FOUND
+    personality: marine-le-pen
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    note: "Aucun propos ni acte personnel : recherches presse nationale (trois requêtes), Assemblée nationale (scrutins de la 17e législature, amendements cosignés, propositions de loi sur la reconnaissance faciale), livrets de 2022 ; un amendement RN cosigné (mai 2025, caméras de l'OFB) interdit la reconnaissance faciale dans un contexte étranger à l'énoncé ; les votes sur la loi RIPOST (2026, vidéoprotection algorithmique) sont des votes d'ensemble sans lien établi ; aucune position supposée."
+  - kind: REPORTED_UNVERIFIABLE
+    personality: marine-le-pen
+    theme: societe
+    question: societe-signes-religieux-universite
+    evidence: [marine-le-pen-societe-003]
+    note: "Propos rapportés par l'AFP (LCI, 2026-09-16) et paraphrasés par Europe 1 (2026-10-15) ; enregistrement non écouté, aucune transcription officielle trouvée ; la portée (voile seul, étudiants ou personnels) n'est pas établie."

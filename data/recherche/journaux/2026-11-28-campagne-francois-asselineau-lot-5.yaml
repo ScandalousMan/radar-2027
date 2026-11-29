@@ -1,0 +1,164 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis, lot 5).
+id: 2026-11-28-campagne-francois-asselineau-lot-5
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Campagne de couverture 009, lot 5, François Asselineau : chercher une prise de position personnelle
+  en source primaire, dans les deux sens de polarité, sur securite-hausse-effectifs-police,
+  securite-pouvoirs-polices-municipales, securite-reconnaissance-faciale-police,
+  societe-aide-active-a-mourir, societe-signes-religieux-universite, sante-hausse-franchises-medicales,
+  sante-regulation-installation-medecins ; écrire seulement sous data/recherche/ et les sources ;
+  pas de commit.
+startedAt: 2026-11-29
+completedAt: 2026-11-29
+state: completed
+scope:
+  personalities: [francois-asselineau]
+  themes: [securite, societe, sante]
+  questions: [securite-hausse-effectifs-police, securite-pouvoirs-polices-municipales, securite-reconnaissance-faciale-police, societe-aide-active-a-mourir, societe-signes-religieux-universite, sante-hausse-franchises-medicales, sante-regulation-installation-medecins]
+queries:
+  - at: 2026-11-29
+    query: "lecture préalable : questions securite/societe/sante (7 énoncés), positions/francois-asselineau.yaml (5 positions sante/societe hors périmètre), sources, preuves, journaux 2026-11-22-amorcage-registre et 2026-11-27-campagne-asselineau-immigration"
+    category: EXISTING_CORPUS
+    tool: read
+  - at: 2026-11-29
+    query: "recherche plein texte dans les caches des 10 sources Asselineau : police, gendarmerie, effectifs, municipal, reconnaissance faciale, biométri, euthanasie, fin de vie, mourir, voile, universit, franchise, désert médical, médecin"
+    category: EXISTING_CORPUS
+    tool: grep
+  - at: 2026-11-29
+    query: "François Asselineau aide active à mourir euthanasie fin de vie position UPR"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "François Asselineau reconnaissance faciale vidéosurveillance algorithmique JO"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "François Asselineau police municipale pouvoirs effectifs police gendarmerie"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "upr.fr Asselineau euthanasie suicide assisté fin de vie"
+    category: PARTY_SITE
+    tool: web_search
+  - at: 2026-11-29
+    query: "upr.fr Asselineau sécurité police effectifs gendarmerie programme 2027"
+    category: CAMPAIGN_SITE
+    tool: web_search
+  - at: 2026-11-29
+    query: "upr.fr Asselineau déserts médicaux liberté d'installation médecins franchises médicales"
+    category: PARTY_SITE
+    tool: web_search
+  - at: 2026-11-29
+    query: "upr.fr Asselineau voile université laïcité étudiants signes religieux"
+    category: PARTY_SITE
+    tool: web_search
+  - at: 2026-11-29
+    query: "\"Asselineau\" \"franchises médicales\" OR \"déserts médicaux\" régulation installation médecins"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "\"Asselineau\" \"fin de vie\" OR \"euthanasie\" OR \"aide à mourir\" loi 2025 réaction candidat présidentielle 2027"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "\"Asselineau\" \"police municipale\" OR \"reconnaissance faciale\" OR \"vidéosurveillance\" sécurité interview"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "\"Asselineau\" voile université étudiantes interdiction signes religieux enseignement supérieur"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://upr.fr/notre-programme/programme-2017 (lecture : sécurité, santé, laïcité)"
+    category: CAMPAIGN_SITE
+    tool: data:source fetch
+  - at: 2026-11-29
+    query: "https://upr.fr/essentiels/pourquoi-lupr-ne-prend-elle-position-ni-sur-les-sujets-societaux-ni-sur-les-theories-du-complot"
+    category: PARTY_SITE
+    tool: data:source fetch
+  - at: 2026-11-29
+    query: "https://upr.fr/actualites/direct-n118-francois-asselineau-repond-a-vos-questions et direct-n124 (pages : questions d'internautes sur euthanasie et voile, réponses en vidéo sans transcription)"
+    category: ORIGINAL_VIDEOS
+    tool: curl
+categoriesExplored: [EXISTING_CORPUS, NATIONAL_MEDIA, PARTY_SITE, CAMPAIGN_SITE, ORIGINAL_VIDEOS]
+categoriesNotExplored:
+  - category: ASSEMBLEE_NATIONALE
+    reason: François Asselineau n'a jamais été député.
+  - category: SENAT
+    reason: François Asselineau n'a jamais été sénateur.
+  - category: EUROPEAN_PARLIAMENT
+    reason: François Asselineau n'a jamais siégé au Parlement européen.
+  - category: SOCIAL_MEDIA
+    reason: Comptes sous authentification (X), non contournés.
+exhaustive: false
+sourcesConsulted:
+  - url: https://upr.fr/notre-programme/programme-2022
+    title: "Programme 2022 (déjà enregistré)"
+    outcome: retained
+    source: francois-asselineau-programme-2022
+  - url: https://upr.fr/notre-programme/programme-2017
+    title: "Programme 2017"
+    outcome: retained
+    source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  - url: https://upr.fr/essentiels/pourquoi-lupr-ne-prend-elle-position-ni-sur-les-sujets-societaux-ni-sur-les-theories-du-complot
+    title: "Pourquoi l'UPR ne prend-elle position ni sur les sujets sociétaux (2013)"
+    outcome: retained
+    source: francois-asselineau-pourquoi-l-upr-ne-prend-elle-position-ni-sur-les-sujets-soci
+  - url: https://upr.fr/actualites/direct-n118-francois-asselineau-repond-a-vos-questions
+    title: "Direct n°118 (2 juillet 2026)"
+    outcome: inaccessible
+    reason: seules les questions des internautes sont en texte ; réponse en vidéo non transcrite
+  - url: https://upr.fr/actualites/direct-n124-francois-asselineau-repond-a-vos-questions
+    title: "Direct n°124"
+    outcome: inaccessible
+    reason: seules les questions des internautes sont en texte ; réponse en vidéo non transcrite
+evidenceAdded: [francois-asselineau-securite-001, francois-asselineau-securite-002, francois-asselineau-sante-001, francois-asselineau-societe-001]
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified: [francois-asselineau-securite-001, francois-asselineau-securite-002, francois-asselineau-sante-001, francois-asselineau-societe-001]
+toVerify:
+  - "Réponses de François Asselineau aux Directs n°118 (euthanasie) et n°124 (voile) : à écouter, aucune transcription officielle."
+contradictions: []
+gaps:
+  - kind: HISTORICAL_ONLY
+    personality: francois-asselineau
+    theme: securite
+    question: securite-hausse-effectifs-police
+    evidence: [francois-asselineau-securite-001, francois-asselineau-securite-002]
+    note: "Seules des hausses de budget de la police (2022 : +20 %) et de moyens police-gendarmerie (2017 : 20 milliards d'euros) ; aucun chiffre d'effectifs ; aucun texte 2026-2027 trouvé (programme 2027 absent d'upr.fr, entretiens Sud Radio non exploitables sur ce sujet)."
+  - kind: NOT_FOUND
+    personality: francois-asselineau
+    theme: securite
+    question: securite-pouvoirs-polices-municipales
+    note: "Aucune prise de position : programmes 2017 et 2022, recherches presse et upr.fr (13 requêtes, 5 catégories) sans résultat."
+  - kind: NOT_FOUND
+    personality: francois-asselineau
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    note: "Aucune prise de position sur la reconnaissance faciale ni la vidéosurveillance algorithmique : programmes, upr.fr et presse sans résultat ; réactions sur X non consultées (authentification)."
+  - kind: PARTY_POSITION_ONLY
+    personality: francois-asselineau
+    theme: societe
+    question: societe-aide-active-a-mourir
+    evidence: [francois-asselineau-societe-001]
+    note: "Seul texte du parti (2013) disant ne pas se prononcer sur l'euthanasie ; la question d'un internaute sur l'euthanasie (Direct n°118, 2 juillet 2026) est publiée sans la réponse, qui n'est qu'en vidéo non transcrite."
+  - kind: NOT_FOUND
+    personality: francois-asselineau
+    theme: societe
+    question: societe-signes-religieux-universite
+    note: "Aucune prise de position : programmes 2017 et 2022 (laïcité générale, rien sur l'université), upr.fr et presse sans résultat ; la réponse du Direct n°124 (voile) n'est qu'en vidéo non transcrite ; Radio Courtoisie 23-10-2026 non transcrit."
+  - kind: NOT_FOUND
+    personality: francois-asselineau
+    theme: sante
+    question: sante-hausse-franchises-medicales
+    note: "Aucune prise de position sur les franchises médicales : programmes 2017 et 2022, upr.fr et presse sans résultat ; propos sur X non consultés (authentification)."
+  - kind: NO_PERSONAL_POSITION
+    personality: francois-asselineau
+    theme: sante
+    question: sante-regulation-installation-medecins
+    evidence: [francois-asselineau-sante-001]
+    note: "Seule une incitation financière (majoration de 20 % des actes en désert médical, programme 2022) ; rien sur la régulation de l'installation dans les zones bien dotées. Le texte de 2017 sur le numerus clausus relève de l'outre-mer."
+signals: []

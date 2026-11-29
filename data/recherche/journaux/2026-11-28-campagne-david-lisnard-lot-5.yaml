@@ -1,0 +1,157 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis, lot 5).
+# Identifiant conservé du 2026-11-28 ; recherches effectuées le 2026-11-29.
+id: 2026-11-28-campagne-david-lisnard-lot-5
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Mission THEMATIC ciblée, campagne de couverture 009, lot 5, pour David Lisnard : chercher des preuves
+  personnelles, dans les deux sens de la polarité, sur quatre questions sans position : numerique-assouplir-regles-ia,
+  numerique-taxe-plateformes, sante-hausse-franchises-medicales, sante-production-publique-medicaments.
+  Ne rien écrire dans positions/, personnalites.yaml ni signalements.yaml ; pas de commit.
+startedAt: 2026-11-29
+completedAt: 2026-11-29
+state: completed
+scope:
+  personalities: [david-lisnard]
+  themes: [numerique, sante]
+  questions:
+    - numerique-assouplir-regles-ia
+    - numerique-taxe-plateformes
+    - sante-hausse-franchises-medicales
+    - sante-production-publique-medicaments
+queries:
+  - at: 2026-11-29
+    query: "lecture préalable : questions numerique et sante, positions/david-lisnard.yaml (aucune des 4 questions), sources (26), preuves, journaux 2026-11-22"
+    category: EXISTING_CORPUS
+    tool: read
+  - at: 2026-11-29
+    query: "recherche plein texte dans les 25 textes en cache : IA, AI Act, GAFAM, plateformes numériques, services numériques, franchise, reste à charge, médicament, pénurie, souveraineté, numérique"
+    category: EXISTING_CORPUS
+    tool: grep
+  - at: 2026-11-29
+    query: "David Lisnard \"AI Act\" intelligence artificielle régulation européenne"
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Lisnard \"règlement européen\" OR \"Bruxelles\" intelligence artificielle \"freine\" innovation tribune"
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "site:unenouvelleenergie.fr Lisnard intelligence artificielle règlement européen OR \"AI Act\" OR GAFAM OR \"taxe\""
+    category: CAMPAIGN_SITE
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "David Lisnard entretien 2026 numérique souveraineté géants américains Google Amazon Meta fiscalité"
+    category: FULL_INTERVIEWS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "David Lisnard taxe GAFAM taxe numérique plateformes"
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Lisnard taxe Gafam \"services numériques\" impôt géants du numérique Trump"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "David Lisnard franchises médicales doublement"
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Lisnard franchises médicales \"reste à charge\" budget Sécurité sociale responsabilisation patients"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "site:unenouvelleenergie.fr Lisnard franchises médicales OR \"reste à charge\" OR \"ticket modérateur\""
+    category: CAMPAIGN_SITE
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "David Lisnard tribune Le Figaro Sécurité sociale budget 2026 franchises"
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "David Lisnard pénurie médicaments production publique pôle public du médicament"
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "David Lisnard médicaments \"pôle public\" OR \"production publique\" OR \"relocaliser\" OR \"souveraineté pharmaceutique\" 2026"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "ouverture et lecture intégrale de https://souveraine.tech/david-lisnard/ (questionnaire du 21 juin 2024) : AI Act, régulation, fiscalité, impôt, taxe"
+    category: FULL_INTERVIEWS
+    tool: data:source fetch
+categoriesExplored: [EXISTING_CORPUS, NATIONAL_MEDIA, CAMPAIGN_SITE, FULL_INTERVIEWS, SPECIALIZED_PUBLICATIONS]
+categoriesNotExplored:
+  - category: SOCIAL_MEDIA
+    reason: moteur de recherche généraliste uniquement, comptes sous authentification non consultés
+  - category: SENAT
+    reason: non-parlementaire ; aucune recherche dédiée
+exhaustive: false
+sourcesConsulted:
+  - url: https://souveraine.tech/david-lisnard/
+    title: Entretien David Lisnard, souveraine.tech (21 juin 2024)
+    outcome: retained
+    source: david-lisnard-entretien-david-lisnard-souveraine-tech
+  - url: https://www.unenouvelleenergie.fr/api/media/file/Nouvelle_energie_Livre_noir_pages_20_24_inversees.pdf
+    title: Le livre noir de la bureaucratie
+    outcome: retained
+    source: david-lisnard-le-livre-noir-de-la-bureaucratie-nouvelle-energie-pdf
+  - url: https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/05/Livret-Sante-Nouvelle-Energie.pdf
+    title: Livret Santé
+    outcome: retained
+    source: david-lisnard-livret-sante-nouvelle-energie-pdf
+  - url: https://www.unenouvelleenergie.fr/notre-programme/sante/
+    title: Programme 2027 santé
+    outcome: retained
+    source: david-lisnard-programme-2027-sante-nouvelle-energie
+  - url: https://www.institutmolinari.org/wp-content/uploads/2026/05/2026-05-07-LA-LETTRE-DU-MADE-IN-FRANCE.pdf
+    title: Entretien Lettre du Made in France (7 mai 2026)
+    outcome: rejected
+    reason: "propos « l'Europe encadre ce qu'elle ne sait plus produire » (IA, 5G) : même idée que le Livre noir, pas de preuve distincte retenue"
+  - url: https://votons-2027.fr/candidats/lisnard/programme/sante
+    title: Santé et social, présidentielle 2027 (agrégateur)
+    outcome: rejected
+    reason: agrégateur, piste seulement, non ouvert
+evidenceAdded: [david-lisnard-numerique-001, david-lisnard-numerique-002, david-lisnard-sante-001, david-lisnard-sante-002]
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+  - Quatre citations retrouvées mot pour mot dans les textes bruts en cache.
+toVerify:
+  - Numéros de page des deux PDF (Livre noir, Livret Santé) non établis.
+  - "Réponses du questionnaire Souveraine Tech du 21 juin 2024 : auteur effectif non contresigné ailleurs."
+contradictions: []
+gaps:
+  - kind: NOT_FOUND
+    personality: david-lisnard
+    theme: numerique
+    question: numerique-taxe-plateformes
+    note: >-
+      Requêtes taxe GAFAM, taxe sur les services numériques, impôt sur le chiffre d'affaires des plateformes (presse nationale,
+      spécialisée, site de campagne, entretiens) et lecture complète des 26 sources et du questionnaire de 2024 : aucun propos de
+      David Lisnard sur la taxation des grandes plateformes.
+  - kind: NOT_FOUND
+    personality: david-lisnard
+    theme: sante
+    question: sante-hausse-franchises-medicales
+    note: >-
+      Requêtes doublement des franchises, reste à charge, tribune Sécurité sociale, site de campagne et lecture des 26 sources
+      (Livret Santé compris) : aucun propos de David Lisnard sur les franchises médicales.
+  - kind: NOT_FOUND
+    personality: david-lisnard
+    theme: sante
+    question: sante-production-publique-medicaments
+    evidence: [david-lisnard-sante-001, david-lisnard-sante-002]
+    note: >-
+      Aucun propos sur un établissement public producteur de médicaments ; seules deux propositions d'autre nature
+      (relocalisation par incitations, consortium européen) : sante-001 et sante-002, NO_DIRECT_EVIDENCE.
+  - kind: NO_OPPOSING_EVIDENCE
+    personality: david-lisnard
+    theme: numerique
+    question: numerique-assouplir-regles-ia
+    evidence: [david-lisnard-numerique-001, david-lisnard-numerique-002]
+    note: >-
+      Aucun propos contre l'assouplissement des règles européennes sur l'IA ; ses réserves de 2024 sont conditionnelles (numerique-001).
+signals: []

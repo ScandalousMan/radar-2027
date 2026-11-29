@@ -1,0 +1,257 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis, lot 5).
+# Identifiant conservé du 2026-11-28 ; recherches effectuées le 2026-11-29.
+id: 2026-11-28-campagne-fabien-roussel-lot-5
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Mission THEMATIC ciblée, campagne de couverture 009, lot 5, pour Fabien Roussel : chercher des
+  preuves personnelles (programme, scrutins et amendements parlementaires, entretiens), dans les deux
+  sens de la polarité, sur sept questions encore sans position : societe-aide-active-a-mourir,
+  societe-uniforme-ecole-publique, societe-signes-religieux-universite, securite-hausse-effectifs-police,
+  securite-reconnaissance-faciale-police, numerique-taxe-plateformes, numerique-assouplir-regles-ia.
+  Ne rien écrire dans positions/, personnalites.yaml ni signalements.yaml ; pas de commit.
+startedAt: 2026-11-29
+completedAt: 2026-11-29
+state: completed
+scope:
+  personalities: [fabien-roussel]
+  themes: [societe, securite, numerique]
+  questions:
+    - societe-aide-active-a-mourir
+    - societe-uniforme-ecole-publique
+    - societe-signes-religieux-universite
+    - securite-hausse-effectifs-police
+    - securite-reconnaissance-faciale-police
+    - numerique-taxe-plateformes
+    - numerique-assouplir-regles-ia
+queries:
+  - at: 2026-11-29
+    query: "lecture préalable : positions/fabien-roussel.yaml (aucune position sur les 7 questions sauf logiciels libres et polices municipales), preuves/fabien-roussel.yaml, sources/fabien-roussel.yaml, questions societe/securite/numerique, journaux 2026-11-22"
+    category: EXISTING_CORPUS
+    tool: read
+  - at: 2026-11-29
+    query: "recherche par mots-clés dans les textes en cache des 28 sources Roussel : uniforme, voile, ostensible, fin de vie, aide à mourir, euthanasie, intelligence artificielle, IA, GAFAM, reconnaissance faciale, vidéosurveillance, policiers, gendarmes, taxe numérique"
+    category: EXISTING_CORPUS
+    tool: grep
+  - at: 2026-11-29
+    query: "programme 2022 : policiers, gendarmes, police, laïcité, tenue, numérique, algorithme, surveillance numérique de masse, multinationales"
+    category: CAMPAIGN_SITE
+    tool: grep
+  - at: 2026-11-29
+    query: "Fabien Roussel aide active à mourir fin de vie vote proposition de loi"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "Fabien Roussel euthanasie OR aide active à mourir OR mourir dans la dignité entretien déclaration"
+    category: FULL_INTERVIEWS
+    tool: web_search
+  - at: 2026-11-29
+    query: "Fabien Roussel aide à mourir fin de vie favorable OR opposé OR soins palliatifs"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: web_search
+  - at: 2026-11-29
+    query: "amendement accompagnement des malades et de la fin de vie 2462 présenté par M. Fabien Roussel"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-11-29
+    query: "Roussel PCF aide à mourir soins palliatifs exception juin 2026"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "scrutins publics n°2107 (1re lecture), 5729 (2e lecture), 7894 (nouvelle lecture) sur l'ensemble de la PPL droit à l'aide à mourir : recherche de Fabien Roussel parmi les votants"
+    category: ASSEMBLEE_NATIONALE
+    tool: curl
+  - at: 2026-11-29
+    query: "Roussel aide à mourir vote communistes GDR scrutin loi fin de vie pour OR contre OR absent"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-11-29
+    query: "Fabien Roussel uniforme école uniforme obligatoire"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "Roussel Télématin uniforme à l'école décembre 2023 pas favorable"
+    category: TV_RADIO_DEBATES
+    tool: web_search
+  - at: 2026-11-29
+    query: "Fabien Roussel voile université étudiantes signes religieux interdiction laïcité enseignement supérieur"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "Fabien Roussel abaya école uniforme laïcité université voile j'approuve Sud Radio"
+    category: TV_RADIO_DEBATES
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.sudradio.fr/linvite-politique/interdiction-de-labaya-a-lecole-japprouve-affirme-fabien-roussel"
+    category: TV_RADIO_DEBATES
+    tool: curl
+  - at: 2026-11-29
+    query: "Fabien Roussel taxe GAFAM chiffre d'affaires plateformes numériques taxe services numériques vote"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/15/amendements/3522/AN/291.pdf et dyn/15/amendements/2272A/CION_FIN/CF1074.pdf (amendements Roussel établissement stable numérique et bénéfices)"
+    category: ASSEMBLEE_NATIONALE
+    tool: curl
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/deuxieme-seance-du-lundi-08-avril-2019.pdf (interventions de M. Fabien Roussel sur la taxe sur les services numériques)"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: curl
+  - at: 2026-11-29
+    query: "amendements PLF 2026 (1906A/AN/517, 3082, CION_FIN/CF674, CF1203 ; 2247/AN/1723, CF473, CF906) relevant la taxe GAFAM : recherche de la signature de Fabien Roussel"
+    category: ASSEMBLEE_NATIONALE
+    tool: curl
+  - at: 2026-11-29
+    query: "Fabien Roussel intelligence artificielle règlement européen IA AI Act régulation déclaration"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "Fabien Roussel IA intelligence artificielle PCF entretien travail numérique contrôle"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.lemondeinformatique.fr/les-dossiers/lire-presidentielle-2022-fabien-roussel-veut-un-numerique-mieux-regule-1335.html"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: curl
+  - at: 2026-11-29
+    query: "Fabien Roussel reconnaissance faciale OR vidéosurveillance algorithmique JO 2024 vote communiste"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-11-29
+    query: "scrutin public n°1274 (article 7 du projet de loi JO 2024, vidéosurveillance algorithmique, 23 mars 2023) : recherche de Fabien Roussel parmi les votants"
+    category: ASSEMBLEE_NATIONALE
+    tool: curl
+  - at: 2026-11-29
+    query: "Fabien Roussel candidat 2027 sécurité police policiers recrutement proposition présidentielle police de proximité"
+    category: NATIONAL_MEDIA
+    tool: web_search
+
+categoriesExplored:
+  - EXISTING_CORPUS
+  - CAMPAIGN_SITE
+  - NATIONAL_MEDIA
+  - FULL_INTERVIEWS
+  - TV_RADIO_DEBATES
+  - PARLIAMENTARY_ARCHIVES
+  - ASSEMBLEE_NATIONALE
+  - SPECIALIZED_PUBLICATIONS
+categoriesNotExplored:
+  - category: SOCIAL_MEDIA
+    reason: Publication X du 30 juin 2026 sur l'aide à mourir signalée par un agrégateur, mais sous authentification, non consultée (FR-049).
+  - category: ORIGINAL_VIDEOS
+    reason: Émission Télématin du 18 décembre 2023 (uniforme) non retrouvée en transcription ; l'agent n'écoute pas l'audio.
+  - category: EUROPEAN_PARLIAMENT
+    reason: Fabien Roussel n'a pas siégé au Parlement européen.
+  - category: SENAT
+    reason: Fabien Roussel n'a pas siégé au Sénat.
+  - category: FACT_CHECKING
+    reason: Non exploré.
+exhaustive: false
+sourcesConsulted:
+  - url: https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/deuxieme-seance-du-lundi-08-avril-2019.pdf
+    title: Assemblée nationale, 2e séance du 8 avril 2019, taxe sur les services numériques (compte rendu intégral)
+    outcome: retained
+    source: fabien-roussel-assemblee-nationale-2e-seance-du-8-avril-2019-projet-de-loi
+  - url: https://xn--ambitionsant2022-mqb.fhf.fr/medias/exe-la-france-des-jours-heureux-livre-stc-compressed-6232177c5af32228446743.pdf
+    title: Programme présidentiel 2022 « La France des Jours heureux » (déjà enregistré)
+    outcome: retained
+    source: fabien-roussel-programme-presidentielle-2022-la-france-des-jours-heureux-fa
+  - url: https://www.assemblee-nationale.fr/dyn/15/amendements/3522/AN/291.pdf
+    title: Amendement no 291 PLFR 2020 (présence numérique significative, impôt sur les sociétés)
+    outcome: rejected
+    reason: Vise une imposition des bénéfices (établissement stable numérique), pas un impôt sur le chiffre d'affaires ; piste conservée, non enregistrée comme preuve.
+  - url: https://www.assemblee-nationale.fr/dyn/15/amendements/2272A/CION_FIN/CF1074.pdf
+    title: Amendement I-CF1074 PLF 2020 (bénéfices selon la part du chiffre d'affaires du groupe)
+    outcome: rejected
+    reason: Impôt sur les bénéfices des groupes, pas un impôt sur le chiffre d'affaires ; piste non retenue.
+  - url: https://www.assemblee-nationale.fr/dyn/17/scrutins/2107
+    title: Scrutin n°2107, ensemble de la PPL droit à l'aide à mourir (première lecture)
+    outcome: rejected
+    reason: Fabien Roussel ne figure pas parmi les votants (idem scrutins 5729 et 7894) ; absence de vote enregistré, aucune position déductible.
+  - url: https://www.assemblee-nationale.fr/dyn/16/scrutins/1274
+    title: Scrutin n°1274, article 7 du projet de loi JO 2024 (vidéosurveillance algorithmique)
+    outcome: rejected
+    reason: Fabien Roussel ne figure pas parmi les votants.
+  - url: https://www.elyseescope.com/candidat/fabien-roussel/sante-q28-
+    title: ÉlyséeScope, fiche Roussel santé (agrégateur)
+    outcome: rejected
+    reason: Agrégateur tiers ; piste seulement (aide à mourir, X du 30 juin 2026), source primaire non retrouvée.
+  - url: https://www.elyseescope.com/candidat/fabien-roussel/education-q25-
+    title: ÉlyséeScope, fiche Roussel éducation (agrégateur)
+    outcome: rejected
+    reason: Agrégateur tiers ; piste seulement (Télématin du 18 décembre 2023, uniforme), source primaire non retrouvée.
+  - url: https://www.sudradio.fr/linvite-politique/interdiction-de-labaya-a-lecole-japprouve-affirme-fabien-roussel
+    title: Sud Radio, interdiction de l'abaya à l'école, Roussel approuve (28 août 2023)
+    outcome: rejected
+    reason: Concerne l'abaya à l'école, ni l'uniforme ni l'université ; hors énoncés.
+  - url: https://www.lemondeinformatique.fr/les-dossiers/lire-presidentielle-2022-fabien-roussel-veut-un-numerique-mieux-regule-1335.html
+    title: Le Monde Informatique, Roussel veut un numérique mieux régulé (10 avril 2022)
+    outcome: rejected
+    reason: Reformulation journalistique de 2022, sans propos de l'IA ni de l'AI Act (règlement de 2024) ; piste.
+evidenceAdded:
+  - fabien-roussel-numerique-001
+  - fabien-roussel-securite-001
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+  - fabien-roussel-numerique-001
+  - fabien-roussel-securite-001
+toVerify:
+  - "Télématin du 18 décembre 2023 : Fabien Roussel serait « pas pour l'uniforme à l'école » (agrégateur ÉlyséeScope, vidéo France Télévisions non retrouvée)."
+  - "Publication X du 30 juin 2026 : soutien à l'aide à mourir comme exception, regret sur les soins palliatifs (agrégateur ÉlyséeScope), non consultable."
+contradictions: []
+gaps:
+  - kind: NOT_FOUND
+    personality: fabien-roussel
+    theme: societe
+    question: societe-aide-active-a-mourir
+    note: >-
+      Aucune prise de position personnelle vérifiable après recherches presse, entretiens, Assemblée
+      nationale (scrutins 2107, 5729 et 7894 sur l'ensemble de la loi : Fabien Roussel ne figure pas
+      parmi les votants), amendements de la commission spéciale 2024 et programme 2022. Seule une piste
+      d'agrégateur (publication X du 30 juin 2026) sans source primaire consultable.
+  - kind: NOT_FOUND
+    personality: fabien-roussel
+    theme: societe
+    question: societe-uniforme-ecole-publique
+    note: >-
+      Aucune source primaire retrouvée ; seule une piste d'agrégateur (Télématin, 18 décembre 2023,
+      opposition à l'uniforme) sans transcription ni vidéo. Programme 2022 et textes en cache sans
+      mention de l'uniforme.
+  - kind: NOT_FOUND
+    personality: fabien-roussel
+    theme: societe
+    question: societe-signes-religieux-universite
+    note: >-
+      Aucun propos ni acte sur les signes religieux à l'université ; seule trouvée une approbation de
+      la circulaire sur l'abaya à l'école (Sud Radio, 28 août 2023), hors énoncé.
+  - kind: NOT_FOUND
+    personality: fabien-roussel
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    note: >-
+      Aucun propos ni vote personnel sur la reconnaissance faciale (Fabien Roussel absent du scrutin
+      1274 sur l'article 7 de la loi JO 2024). Le programme 2022 promet seulement une loi contre la
+      surveillance numérique de masse (formulation générale, sans lien direct avec l'énoncé).
+  - kind: NOT_FOUND
+    personality: fabien-roussel
+    theme: numerique
+    question: numerique-assouplir-regles-ia
+    note: >-
+      Aucun propos sur le règlement européen sur l'IA ni sur son assouplissement ; les textes du PCF
+      parlent de « maîtriser l'IA » (position de parti, document du congrès 2026) sans lien direct.
+  - kind: HISTORICAL_ONLY
+    personality: fabien-roussel
+    theme: numerique
+    question: numerique-taxe-plateformes
+    evidence: [fabien-roussel-numerique-001]
+    note: Seule une intervention d'avril 2019 trouvée ; aucune corroboration personnelle récente.
+  - kind: HISTORICAL_ONLY
+    personality: fabien-roussel
+    theme: securite
+    question: securite-hausse-effectifs-police
+    evidence: [fabien-roussel-securite-001]
+    note: Seul le programme 2022 trouvé ; aucune reprise 2027 retrouvée, effectifs de référence absents du texte.
+signals: []

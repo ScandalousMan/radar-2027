@@ -1,0 +1,299 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis).
+# Requêtes et sources effectivement consultées pour Édouard Philippe, lot 5 (santé, société, sécurité).
+id: 2026-11-28-campagne-edouard-philippe-lot-5
+mode: THEMATIC
+author: claude
+model: sonnet
+request: 'Mission THEMATIC ciblée, campagne de couverture 009 lot 5, personnalité edouard-philippe : au moins 2
+  positions par thème prioritaire sur sante-regulation-installation-medecins, sante-hausse-franchises-medicales,
+  sante-production-publique-medicaments, societe-aide-active-a-mourir, societe-signes-religieux-universite, securite-hausse-effectifs-police,
+  securite-pouvoirs-polices-municipales. Chercher dans les deux sens de la polarité de chaque énoncé ; VERIFIED_QUOTE
+  seulement après lecture mot pour mot dans le texte en cache ; aucune écriture de positions, questions, personnalites.yaml
+  ni signalements.yaml.'
+startedAt: '2026-11-29'
+completedAt: '2026-11-29'
+state: completed
+scope:
+  personalities:
+  - edouard-philippe
+  themes:
+  - sante
+  - societe
+  - securite
+  questions:
+  - sante-regulation-installation-medecins
+  - sante-hausse-franchises-medicales
+  - sante-production-publique-medicaments
+  - societe-aide-active-a-mourir
+  - societe-signes-religieux-universite
+  - securite-hausse-effectifs-police
+  - securite-pouvoirs-polices-municipales
+queries:
+- at: '2026-11-29'
+  query: 'lecture préalable : positions/edouard-philippe.yaml, questions sante/societe/securite (7 énoncés), sources
+    et preuves d''Édouard Philippe, journal droit-du-sol'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-11-29'
+  query: 'plein texte des 24 sources en cache : médecin, franchise, médicament, fin de vie, aide active, mourir,
+    voile, religieu, universit, policier, gendarm, police municipale, effectifs'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: '2026-11-29'
+  query: https://www.edouardphilippe.fr/programme/sante (version intégrale lue en ligne puis enregistrée)
+  category: CAMPAIGN_SITE
+  tool: web_fetch
+- at: '2026-11-29'
+  query: https://www.edouardphilippe.fr/programme/securite (version en ligne du 18 novembre 2026, lue pour effectifs,
+    polices municipales, pouvoirs des maires)
+  category: CAMPAIGN_SITE
+  tool: web_fetch
+- at: '2026-11-29'
+  query: Édouard Philippe fin de vie aide active à mourir "Philippe" entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-29'
+  query: Édouard Philippe "aider quelqu'un à mourir" "problèmes redoutablement complexes" janvier 2025
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-29'
+  query: Édouard Philippe "fin de vie" "mon père" aider à mourir loi candidat 2027 interview
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-29'
+  query: https://actu.orange.fr/politique/fin-de-vie-edouard-philippe-se-confie-sur-son-parcours-personnel-sans-etre-pour-une-inscription-dans-la-loi-magic-CNT000002hd3Ip.html
+  category: FULL_INTERVIEWS
+  tool: web_fetch
+- at: '2026-11-29'
+  query: Édouard Philippe voile université interdiction étudiantes signes religieux
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-29'
+  query: Édouard Philippe voile "à l'université" interdire étudiantes laïcité 2025 OR 2026 Horizons enseignement
+    supérieur
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-29'
+  query: https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/port-du-voile-edouard-philippe-juge-la-proposition-du-rn-inconstitutionnelle-et-scandaleuse-3410180.html
+  category: REGIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-11-29'
+  query: https://www.publicsenat.fr/actualites/politique/interdiction-du-voile-il-y-a-plus-important-a-faire-dans-la-lutte-contre-le
+    (Premier ministre, 16 octobre 2019)
+  category: HISTORICAL_ARCHIVES
+  tool: web_fetch
+- at: '2026-11-29'
+  query: Édouard Philippe franchises médicales augmentation reste à charge Horizons
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-29'
+  query: Édouard Philippe franchises médicales position candidat 2027 Assurance maladie "sans nouvel impôt" franchises
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: '2026-11-29'
+  query: Édouard Philippe pénuries médicaments production publique relocalisation pôle public
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-29'
+  query: Édouard Philippe souveraineté sanitaire médicaments essentiels pénuries relocaliser programme 2027 santé
+  category: GOVERNMENT
+  tool: web_search
+- at: '2026-11-29'
+  query: Édouard Philippe médicaments pénuries pôle public industrie pharmaceutique candidat présidentielle propositions
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: '2026-11-29'
+  query: https://www.lequotidiendupharmacien.fr/exercice-pro/politique-de-sante/le-plan-daction-dedouard-philippe
+    et Quotidien du médecin (Reims)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: '2026-11-29'
+  query: Édouard Philippe polices municipales pouvoirs police judiciaire proposition
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-29'
+  query: Édouard Philippe policiers municipaux maire du Havre "police municipale" armement pouvoirs élargis
+  category: REGIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-29'
+  query: Édouard Philippe "polices municipales" OR "policiers municipaux" Horizons proposition 2026 sécurité du
+    quotidien maires
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-11-29'
+  query: https://horizonsleparti.fr/wp-content/uploads/2026/01/Guide-des-Maires-HORIZONS-2026-148x210-V5.pdf (lu
+    en PDF, texte extrait hors dépôt)
+  category: PARTY_SITE
+  tool: web_fetch
+- at: '2026-11-29'
+  query: Édouard Philippe 2027 programme sécurité effectifs policiers gendarmes recrutement annonce
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-11-29'
+  query: horizonsleparti.fr propositions sécurité "10 000" policiers gendarmes supplémentaires Édouard Philippe
+  category: PARTY_SITE
+  tool: web_search
+categoriesExplored:
+- EXISTING_CORPUS
+- CAMPAIGN_SITE
+- NATIONAL_MEDIA
+- REGIONAL_MEDIA
+- FULL_INTERVIEWS
+- SPECIALIZED_PUBLICATIONS
+- GOVERNMENT
+- PARTY_SITE
+- HISTORICAL_ARCHIVES
+categoriesNotExplored:
+- category: ORIGINAL_VIDEOS
+  reason: L'agent n'écoute pas l'audio ; entretiens TF1 (janvier 2025) et France Inter (2 septembre 2026) non retrouvés
+    en transcription.
+- category: SOCIAL_MEDIA
+  reason: Comptes sous authentification, non contournés (FR-049).
+- category: ASSEMBLEE_NATIONALE
+  reason: 'Pas parlementaire depuis 2017 : aucun vote ni amendement récents ; discours de politique générale de
+    2017 et 2019 non relus pour ces questions.'
+- category: SENAT
+  reason: Jamais sénateur.
+- category: EUROPEAN_PARLIAMENT
+  reason: Jamais eurodéputé.
+- category: FACT_CHECKING
+  reason: Non exploré sur ces sept questions.
+- category: ACADEMIC
+  reason: Non pertinent pour ces questions.
+exhaustive: false
+sourcesConsulted:
+- url: https://www.edouardphilippe.fr/programme/sante#version-integrale
+  title: Programme Santé, version intégrale du 26 novembre 2026 (texte de la page extrait hors dépôt)
+  outcome: retained
+  source: edouard-philippe-programme-sante-complet
+- url: https://www.edouardphilippe.fr/programme/sante
+  title: 'Programme : sante (récupération automatique)'
+  outcome: retained
+  source: edouard-philippe-programme-sante-edouardphilippe-fr
+- url: https://actu.orange.fr/politique/fin-de-vie-edouard-philippe-se-confie-sur-son-parcours-personnel-sans-etre-pour-une-inscription-dans-la-loi-magic-CNT000002hd3Ip.html
+  title: 'Fin de vie : Édouard Philippe se confie sur son parcours personnel (Orange, d''après TF1)'
+  outcome: retained
+  source: edouard-philippe-fin-de-vie-edouard-philippe-se-confie-sur-son-parcours-perso
+- url: https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/port-du-voile-edouard-philippe-juge-la-proposition-du-rn-inconstitutionnelle-et-scandaleuse-3410180.html
+  title: 'Port du voile : Édouard Philippe juge la proposition du RN inconstitutionnelle et scandaleuse (France
+    3 Normandie)'
+  outcome: retained
+  source: edouard-philippe-port-du-voile-edouard-philippe-juge-la-proposition-du-rn-inc
+- url: https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/
+  title: Discours de Reims, 10 mai 2026 (déjà au registre)
+  outcome: retained
+  source: edouard-philippe-discours-reims-2026-05
+- url: https://www.edouardphilippe.fr/programme/securite
+  title: Programme Sécurité (version en ligne du 18 novembre 2026, plus récente que la version en cache)
+  outcome: rejected
+  reason: 'Lu en ligne : ni effectifs, ni polices municipales (seulement un pouvoir de sanction des maires contre
+    les incivilités) ; non réenregistré car sans passage utile pour ces questions.'
+- url: https://horizonsleparti.fr/wp-content/uploads/2026/01/Guide-des-Maires-HORIZONS-2026-148x210-V5.pdf
+  title: Guide des Maires Horizons 2026 (manifeste collectif, PDF)
+  outcome: rejected
+  reason: Manifeste « Nous, maires d'Horizons » (position collective, PARTY_POSITION) ; « véritable troisième force
+    de sécurité du pays » ne dit rien des pouvoirs d'enquête ; l'édito de Philippe ne parle pas des polices municipales.
+    Non enregistré.
+- url: https://www.publicsenat.fr/actualites/politique/interdiction-du-voile-il-y-a-plus-important-a-faire-dans-la-lutte-contre-le
+  title: Public Sénat, 16 octobre 2019, question au Gouvernement du Premier ministre
+  outcome: rejected
+  reason: Position de Premier ministre sur les accompagnatrices scolaires ; rappel que la loi de 2004 n'interdit
+    pas le voile à l'université (état du droit, pas une position) ; ancien (avant 2022) ; non enregistré.
+- url: https://www.elyseescope.com/candidat/edouard-philippe/sante-q28-
+  title: ÉlyséeScope, fiche santé (agrégateur)
+  outcome: rejected
+  reason: Agrégateur ; piste ayant mené à l'article Orange, jamais utilisé comme preuve.
+- url: https://votons-2027.fr/candidats/philippe/programme/securite
+  title: Votons 2027, sécurité (agrégateur)
+  outcome: rejected
+  reason: Agrégateur ; attribue 10 000 policiers et gendarmes supplémentaires à Horizons sans source primaire retrouvée
+    ; piste (lead) seulement.
+- url: https://www.lequotidiendupharmacien.fr/exercice-pro/politique-de-sante/le-plan-daction-dedouard-philippe
+  title: Le plan d'action d'Édouard Philippe (Quotidien du pharmacien)
+  outcome: inaccessible
+  reason: 'Article abonnés : seul le menu a été lu ; contenu non contourné.'
+evidenceAdded:
+- edouard-philippe-sante-001
+- edouard-philippe-sante-002
+- edouard-philippe-sante-003
+- edouard-philippe-societe-001
+- edouard-philippe-societe-002
+- edouard-philippe-securite-001
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+- edouard-philippe-sante-001
+- edouard-philippe-sante-002
+- edouard-philippe-sante-003
+- edouard-philippe-societe-001
+- edouard-philippe-societe-002
+- edouard-philippe-securite-001
+toVerify:
+- edouard-philippe-societe-001
+- edouard-philippe-societe-002
+contradictions: []
+gaps:
+- kind: NO_OPPOSING_EVIDENCE
+  personality: edouard-philippe
+  theme: sante
+  question: sante-regulation-installation-medecins
+  evidence:
+  - edouard-philippe-sante-001
+  note: Aucune déclaration contraire retrouvée ; une seule source (programme du 26 novembre 2026). Propos personnels
+    (entretien, discours) non retrouvés.
+- kind: PRIMARY_INACCESSIBLE
+  personality: edouard-philippe
+  theme: sante
+  question: sante-hausse-franchises-medicales
+  evidence:
+  - edouard-philippe-sante-002
+  note: Les franchises ne sont nommées dans aucune source lue ; seul « hausse du reste à charge » est écarté. Article
+    du Quotidien du pharmacien derrière un paywall, non contourné.
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: sante
+  question: sante-production-publique-medicaments
+  evidence:
+  - edouard-philippe-sante-003
+  note: 'Rien sur une production par un établissement public : programme santé intégral relu (réponse aux pénuries
+    = prime UE et simplification des essais), recherches presse, institutions et publications spécialisées sans
+    propos de Philippe sur un pôle public. Sa réponse relève d''un autre instrument. Un propos de 2020 (réquisition
+    « envisageable », Premier ministre) lu seulement dans un résumé de recherche, non retenu.'
+- kind: HISTORICAL_ONLY
+  personality: edouard-philippe
+  theme: societe
+  question: societe-aide-active-a-mourir
+  evidence:
+  - edouard-philippe-societe-001
+  note: 'Seul propos retrouvé : janvier 2025 (relayé par Orange d''après TF1) ; aucune réaction retrouvée à l''adoption
+    définitive de la loi en 2026 ni propos de campagne. Entretien TF1 non consulté.'
+- kind: NO_PERSONAL_POSITION
+  personality: edouard-philippe
+  theme: societe
+  question: societe-signes-religieux-universite
+  evidence:
+  - edouard-philippe-societe-002
+  note: Aucun propos personnel nommant l'université ou les étudiants depuis 2022 ; propos de septembre 2026 sur
+    le voile dans l'espace public seulement ; propos de 2019 sur l'état du droit seulement.
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: securite
+  question: securite-hausse-effectifs-police
+  evidence:
+  - edouard-philippe-securite-001
+  note: 'Aucun chiffre d''effectifs de police dans le programme (pages Sécurité et Justice en cache et page en ligne
+    du 18 novembre 2026), les discours de Reims et de l''Adidas Arena, ni la presse ouverte. Deux agrégateurs avancent
+    « 10 000 supplémentaires d''ici 2030 » sans source primaire : non vérifié. Le seul chiffre primaire (10 000
+    policiers et gendarmes, 2017-2022) est passé. Base de 10 % non établie, le seuil probablement non atteint.'
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: securite
+  question: securite-pouvoirs-polices-municipales
+  evidence: []
+  note: 'Aucune déclaration personnelle sur les pouvoirs d''enquête ou la compétence judiciaire des policiers municipaux
+    : programme sécurité (seulement un pouvoir de sanction des maires contre les incivilités), Guide des maires
+    Horizons 2026 (position collective, sans cet objet), presse nationale et régionale (Le Havre : armement en 2020,
+    contrat de sécurité intégrée), projet de loi sur les polices municipales (Sénat, février 2026) sans mention
+    de Philippe.'
+signals: []

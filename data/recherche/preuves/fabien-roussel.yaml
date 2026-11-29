@@ -531,3 +531,96 @@
   journal: 2026-11-22-campagne-roussel-immigration
   createdAt: 2026-11-23
   updatedAt: 2026-11-23
+
+- id: fabien-roussel-numerique-001
+  personality: fabien-roussel
+  kind: POSITION
+  theme: numerique
+  question: numerique-taxe-plateformes
+  qualification: EXPLICIT_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: "L'amendement no 11 est un amendement de repli, qui relève globalement le taux de la taxe de 3 % à 6 %, ce qui rapporterait le double de ce que vous prévoyez, c'est-à-dire 1 milliard d'euros à l'horizon 2020."
+  speaker: Fabien Roussel
+  context: >-
+    Projet de loi relatif à la taxe sur les services numériques (« taxe GAFA »), discussion des
+    articles à l'Assemblée nationale, 2e séance du 8 avril 2019. Fabien Roussel, député du Nord,
+    défend les amendements nos 10 et 11 (groupe GDR) : barème progressif de 3 %, 5 % puis 7 % selon le
+    chiffre d'affaires de l'entreprise (no 10) et, en repli, relèvement du taux de 3 % à 6 % (no 11).
+    Il dit aussi, pour l'amendement no 12 : « vous avez refusé de donner une grande ambition à votre
+    texte de loi en élargissant l'assiette de la taxe ou en augmentant son taux. »
+  verificationNotes: >-
+    Citation retrouvée mot pour mot dans le texte brut en cache du compte rendu intégral officiel
+    (PDF de l'Assemblée nationale), intervention de M. Fabien Roussel sur les amendements nos 10 et
+    11 ; la fin de la phrase (« 1 milliard d'euros à l'horizon 2020 ») est dans la même phrase de
+    l'orateur. Le résultat du scrutin sur ces amendements n'a pas été relevé (ils n'ont pas été
+    adoptés, la taxe votée restant à 3 %). La taxe visée porte sur le chiffre d'affaires réalisé en
+    France par les grandes entreprises du numérique (seuils 750 M€ mondial et 25 M€ France).
+  source: fabien-roussel-assemblee-nationale-2e-seance-du-8-avril-2019-projet-de-loi
+  publisher: Assemblée nationale
+  locator: { kind: passage, value: "PDF p. 15 : intervention de M. Fabien Roussel sur les amendements nos 10 et 11, article 1er" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: XVe législature (2019), avant la campagne 2022
+  rationale:
+    interpretation: >-
+      La taxe sur les services numériques (3 % du chiffre d'affaires numérique réalisé en France par
+      les très grandes entreprises) correspond à l'énoncé « impôt sur le chiffre d'affaires réalisé en
+      France » ; Fabien Roussel ne se contente pas de la voter : il demande de la doubler (6 %) ou de la
+      rendre progressive jusqu'à 7 %, et regrette son « petit taux » et sa « petite assiette ». Soutien
+      explicite au principe d'un impôt sur le chiffre d'affaires des grandes plateformes. Réserve : il
+      défend aussi, dans les mêmes débats, la taxation des bénéfices (établissement stable numérique,
+      amendements nos 13 et 14) ; il ne s'oppose pas à la taxe sur le chiffre d'affaires, qu'il juge
+      insuffisante.
+    temporalRelevance: >-
+      Propos d'avril 2019, avant 2022 : ancien. Aucune corroboration récente personnelle trouvée (les
+      amendements de 2025 relevant la taxe à 6 % ou 15 % ne portent pas sa signature).
+    attribution: Intervention en séance publique, nominative et au compte rendu officiel.
+  statedAt: { date: 2019-04-08, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-fabien-roussel-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: fabien-roussel-securite-001
+  personality: fabien-roussel
+  kind: POSITION
+  theme: securite
+  question: securite-hausse-effectifs-police
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Au service de la tranquillité publique, autant que de la lutte contre les violences sexistes ou sexuelles, 30 000 policier·e·s de proximité, sous statut de fonc- tionnaires, seront recruté·e·s."
+  speaker: Fabien Roussel
+  context: >-
+    Programme présidentiel 2022 « La France des Jours heureux », liste des créations d'emplois
+    publics (proposition 29). Le chapitre sécurité (proposition 141) « prolongera le recrutement de
+    30 000 agent·e·s publics formant une police de proximité (proposition 29) ».
+  verificationNotes: >-
+    Citation retrouvée mot pour mot dans le texte brut en cache du programme (la coupure « fonc-
+    tionnaires » est celle du texte extrait du PDF). Le texte ne donne ni les effectifs de référence,
+    ni le solde net (départs non compensés), ni la durée de mise en oeuvre ; il ne vise pas la
+    gendarmerie. Localisation précise (page du PDF) non relevée.
+  source: fabien-roussel-programme-presidentielle-2022-la-france-des-jours-heureux-fa
+  publisher: Fabien Roussel (programme présidentiel 2022)
+  locator: { kind: passage, value: "Proposition 29 (créations de postes dans les services publics) ; reprise dans la proposition 141" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: >-
+      Engagement chiffré de recruter 30 000 policiers de proximité fonctionnaires, soit de l'ordre de
+      12 % de ~250 000 policiers et gendarmes si les effectifs actuels sont ceux de la mission, mais ce
+      calcul repose sur des effectifs absents du texte, sur des recrutements bruts (non nets) et ne
+      concerne que la police : soutien qualifié (plus étroit que l'énoncé « police et gendarmerie, au
+      moins 10 % sur le quinquennat »), non explicite sur le seuil.
+    temporalRelevance: Programme de 2022, aucune reprise personnelle trouvée pour 2027.
+  statedAt: { date: 2022-01, precision: month }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-fabien-roussel-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
