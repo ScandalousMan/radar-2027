@@ -1369,12 +1369,30 @@
     temporalRelevance: >-
       Propos de ministre en 2024 ; le projet de loi qu'il a ensuite porté (2025) n'a pas été
       relu ici. Non corroboré comme position de candidat.
+  corroborations:
+    - source: bruno-retailleau-commission-des-lois-de-l-assemblee-nationale-compte-rendu-n
+      locator: { kind: passage, value: "compte rendu n° 2 de la commission des lois, audition du 2 octobre 2024, réponse à M. Éric Pauget sur les polices municipales" }
+      quoteStatus: PARAPHRASE
+      verifiedAt: 2026-11-28
+      journal: 2026-11-28-campagne-bruno-retailleau-lot-5
+      note: >-
+        Compte rendu officiel de l'audition (source primaire, niveau A), où le ministre dit : « Je suis
+        quant à moi favorable à une extension du rôle des polices municipales. » ; il ajoute « ne créons
+        pas de faux espoirs : lorsque ces policiers interviendront dans le champ de la police
+        judiciaire, ils seront sous le contrôle du procureur, et non plus du maire », « Les maires
+        doivent y consentir ; nous ne ferons rien sans l'avis de l'Association des maires de France »
+        et « Nous sommes favorables à la proposition de loi que vous avez déposée élargissant les
+        compétences judiciaires des polices municipales ». Statut PARAPHRASE parce que la phrase de la preuve (Maire-info) n'est pas reprise telle quelle ; les phrases ci-dessus sont lues mot pour mot dans le compte rendu en cache. Même audition et mêmes réserves que
+        l'article de Maire-info, mais formulation sensiblement différente (« favorable à une extension
+        du rôle » au lieu de « très favorable ») : c'est la forme du compte rendu officiel qui prime. La
+        corroboration est indépendante (institution contre média) quant au support, mais porte sur le
+        même événement.
   statedAt: { date: 2024-10, precision: month }
   researchedAt: 2026-11-27
   verifiedAt: 2026-11-27
   journal: 2026-11-27-campagne-retailleau-banque-active
   createdAt: 2026-11-27
-  updatedAt: 2026-11-27
+  updatedAt: 2026-11-28
 
 - id: bruno-retailleau-energie-001
   personality: bruno-retailleau
@@ -1815,5 +1833,565 @@
   researchedAt: 2026-11-28
   verifiedAt: 2026-11-28
   journal: 2026-11-28-campagne-bruno-retailleau-lot-4
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: bruno-retailleau-securite-002
+  personality: bruno-retailleau
+  kind: POSITION
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: "La reconnaissance des personnes physiques sur la base de leurs données biométriques en temps réel dans l'espace public et dans les espaces accessibles au public est interdite."
+  speaker: Bruno Retailleau
+  context: >-
+    Article 1er de la proposition de loi n° 505 (Sénat, 2022-2023) relative à la reconnaissance
+    biométrique dans l'espace public, enregistrée le 5 avril 2023, dont Bruno Retailleau est le
+    troisième signataire (après Marc-Philippe Daubresse et Arnaud de Belenet). Les articles 5 et 6 du
+    même texte prévoient, par dérogation et à titre expérimental, que des officiers de police
+    judiciaire puissent identifier des personnes préalablement énumérées par traitement biométrique
+    (grands événements exposés au terrorisme ; enquêtes sur des infractions graves), avec autorisation
+    préalable et contrôle de la CNIL.
+  verificationNotes: >-
+    Phrase retrouvée mot pour mot dans le texte en cache du dépôt n° 505 (article 1er, nouvel alinéa
+    de l'article 95 de la loi du 6 janvier 1978). Liste des signataires lue dans le même texte
+    (« présentée Par MM. Marc-Philippe DAUBRESSE, Arnaud de BELENET, Bruno RETAILLEAU, … »). Le texte
+    adopté par le Sénat le 12 juin 2023 (n° 128) a une rédaction différente (nouvel article 6-1 de la
+    loi de 1978 : interdiction du traitement de données biométriques « aux fins d'identifier une
+    personne à distance dans l'espace public », sauf consentement ou dérogations expérimentales
+    d'exceptionnelle gravité) ; la signature porte sur le texte déposé.
+  source: bruno-retailleau-proposition-de-loi-n-505-2022-2023-relative-a-la-reconnaissa
+  publisher: Sénat
+  locator: { kind: article, value: "article 1er (art. 95 de la loi n° 78-17), second alinéa ajouté ; dérogations expérimentales aux articles 5 et 6" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: MEDIUM
+  actionScope: >-
+    Cosignature, en troisième position, de la proposition de loi collective n° 505 (Sénat, session
+    2022-2023, enregistrée le 5 avril 2023, plus de soixante-dix signataires, dont le président du
+    groupe LR) ; portée de l'acte : dépôt d'un texte avant toute discussion en séance. L'acte
+    établit qu'il a soutenu par sa signature un régime d'interdiction de principe de la
+    reconnaissance biométrique en temps réel dans l'espace public, assorti de dérogations
+    expérimentales étroites pour la police judiciaire ; il n'établit pas qu'il a rédigé ou défendu
+    personnellement chaque article ni quelle était sa motivation.
+  temporalRelevance: DATED
+  period: travaux sénatoriaux 2023, président du groupe LR au Sénat
+  rationale:
+    sourceQuality: >-
+      Texte législatif publié par le Sénat : source primaire ouverte et lue (signataires, articles 1,
+      5 et 6).
+    attribution: >-
+      Acte individuel documenté (signature) sur un texte collectif dont il n'est pas le premier
+      signataire : confiance moyenne quant à la paternité du détail.
+    interpretation: >-
+      L'énoncé demande que la reconnaissance faciale en temps réel soit autorisée dans l'espace
+      public pour la police. Le texte signé pose l'inverse comme règle (interdiction), avec des
+      exceptions expérimentales, limitées à des personnes préalablement désignées, sous autorisation
+      préalable (48 heures renouvelables pour les grands événements) et contrôle de la CNIL. Ce n'est
+      pas un soutien à l'autorisation générale ; ce n'est pas non plus une opposition totale puisque
+      le texte autorise, à titre expérimental, certains usages policiers en temps réel. Opposition
+      qualifiée. Une lecture « soutien étroit » est défendable ; à arbitrer.
+    temporalRelevance: >-
+      Texte d'avril 2023, plus de douze mois avant la vérification. Corroboré par le livret LR de
+      juillet 2026 (bruno-retailleau-securite-004), qui maintient l'interdiction de la
+      reconnaissance faciale en temps réel dans l'espace public à des fins de surveillance de
+      masse.
+  statedAt: { date: 2023-04-05, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-bruno-retailleau-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: bruno-retailleau-securite-003
+  personality: bruno-retailleau
+  kind: POSITION
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: "M. Bruno Retailleau, Mme Marie-Pierre Richer"
+  speaker: Bruno Retailleau
+  context: >-
+    Scrutin public n° 299 du 12 juin 2023 au Sénat, sur l'ensemble de la proposition de loi relative
+    à la reconnaissance biométrique dans l'espace public (adoptée par 226 voix contre 117, sur
+    343 suffrages exprimés). Le nom de Bruno Retailleau figure dans la liste nominative « Pour » du
+    groupe Les Républicains (143 pour, 0 contre).
+  verificationNotes: >-
+    La « citation » est l'inscription nominative dans la liste « Pour » du scrutin, retrouvée mot pour
+    mot dans le texte en cache (« …Mme Évelyne Renaud-Garabedian, M. Bruno Retailleau, Mme
+    Marie-Pierre Richer… », premier bloc « Pour » de l'analyse par groupes). L'intitulé du groupe et
+    le décompte (« Groupe Les Républicains : 145 sénateurs, Pour : 143 ») sont lus sur la page en ligne
+    et ne figurent pas dans le texte en cache. Texte voté : texte adopté n° 128 (2022-2023), lu et
+    enregistré (bruno-retailleau-texte-adopte-n-128-2022-2023-par-le-senat-le-12-juin-2023-re).
+  source: bruno-retailleau-scrutin-public-n-299-du-12-juin-2023-au-senat-proposition-de
+  publisher: Sénat
+  locator: { kind: passage, value: "analyse par groupes politiques, groupe Les Républicains, liste « Pour »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: >-
+    Vote nominatif « pour » en première lecture au Sénat, le 12 juin 2023, sur l'ensemble de la
+    proposition de loi relative à la reconnaissance biométrique dans l'espace public, dans la
+    rédaction de la commission (texte adopté n° 128) : article 1er créant un article 6-1 de la loi
+    de 1978 qui interdit, sauf consentement explicite ou dérogations expérimentales d'exceptionnelle
+    gravité, le traitement de données biométriques aux fins d'identifier une personne à distance dans
+    l'espace public ; article 6 autorisant à titre expérimental les officiers de police judiciaire à
+    identifier par traitement biométrique des personnes préalablement énumérées sur des images de
+    caméras dédiées, pour des enquêtes graves ; article 5 autorisant à titre expérimental les
+    services de renseignement pour les grands événements exposés au terrorisme. Un vote ne prouve ni
+    la motivation individuelle ni l'adhésion à l'argumentaire du groupe (vote massif du groupe LR).
+  temporalRelevance: DATED
+  period: travaux sénatoriaux 2023, président du groupe LR au Sénat
+  rationale:
+    sourceQuality: >-
+      Scrutin public officiel du Sénat, page ouverte et liste nominative lue.
+    attribution: >-
+      Vote nominatif individuel : attribution personnelle certaine ; la portée est limitée à ce
+      texte et à cette lecture.
+    interpretation: >-
+      Même lecture que bruno-retailleau-securite-002 (même texte, rédaction ultérieure de la
+      commission) : interdiction de principe de la reconnaissance biométrique à distance dans
+      l'espace public, exceptions expérimentales étroites pour la police judiciaire et le
+      renseignement. Opposition qualifiée à l'énoncé (autorisation de la reconnaissance faciale en
+      temps réel dans l'espace public pour la police).
+    temporalRelevance: >-
+      Vote de juin 2023, plus de douze mois ; confirmé dans le sens général par le livret LR de
+      juillet 2026 (bruno-retailleau-securite-004).
+  statedAt: { date: 2023-06-12, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-bruno-retailleau-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: bruno-retailleau-securite-004
+  personality: bruno-retailleau
+  kind: POSITION
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: "interdiction de la reconnaissance faciale en temps réel dans l'espace public à des fins de surveillance de masse"
+  speaker: Les Républicains
+  context: >-
+    Livret « Nos propositions pour la France : l'IA au service des Français » (Les Républicains, PDF,
+    juillet 2026), volet sécurité intérieure : « nous autoriserons, dans un cadre légal et contrôlé,
+    l'usage de la vision par ordinateur pour certains objectifs de sécurité et de protection » avec
+    des garanties parmi lesquelles cette interdiction, et la phrase « Mais refuser a priori ces
+    technologies quand nos voisins les utilisent, c'est accepter d'être moins bien protégés
+    qu'eux. »
+  verificationNotes: >-
+    Fragment retrouvé mot pour mot dans le texte en cache du PDF (même source que les positions
+    numerique-assouplir-regles-ia et numerique-faciliter-centres-donnees). Le livret est rédigé à
+    la première personne du pluriel au nom du parti ; aucun nom de signataire ni page personnelle de
+    Bruno Retailleau ne reprend ce passage (le thème « Sécurité » de son site de campagne est
+    « à venir »). Numéro de page non vérifié.
+  source: bruno-retailleau-nos-propositions-pour-la-france-l-ia-au-service-des-francais
+  publisher: Les Républicains
+  locator: { kind: passage, value: "proposition 11, « Garantir la résilience et la sécurité de la nation », paragraphe sur la sécurité intérieure et la vision par ordinateur" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARTY_POSITION
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: précampagne présidentielle 2027
+  rationale:
+    sourceQuality: >-
+      Document officiel du parti, ouvert et lu dans son contexte ; primaire pour la position du
+      parti.
+    attribution: >-
+      Document de parti, non signé personnellement. Le corpus traite déjà ce livret comme le
+      programme du candidat (positions du numérique), ce qui justifie une confiance moyenne et non
+      une attribution personnelle.
+    interpretation: >-
+      Le livret autorise la vision par ordinateur (analyse d'images) mais maintient l'interdiction de
+      la reconnaissance faciale en temps réel dans l'espace public « à des fins de surveillance de
+      masse ». Il ne se prononce pas sur un usage policier ciblé de la reconnaissance faciale ;
+      opposition qualifiée à l'énoncé, plus étroite qu'une opposition totale. Cohérent avec le texte
+      signé en 2023 (securite-002).
+  statedAt: { date: 2026-07, precision: month }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-bruno-retailleau-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: bruno-retailleau-sante-001
+  personality: bruno-retailleau
+  kind: POSITION
+  theme: sante
+  question: sante-hausse-franchises-medicales
+  qualification: EXPLICIT_OPPOSITION
+  quoteStatus: PARAPHRASE
+  paraphrase: >-
+    Public Sénat rapporte que, le 2 septembre 2025, à la sortie d'un entretien avec le Premier ministre
+    François Bayrou, Bruno Retailleau (président de LR et ministre de l'Intérieur) a affiché son refus
+    de voir les franchises médicales relevées, et a pressé le gouvernement de diminuer plutôt les
+    crédits de l'Aide médicale d'État.
+  speaker: Bruno Retailleau
+  context: >-
+    Article de Public Sénat du 5 septembre 2025 sur la méthode du gouvernement Bayrou (doublement des
+    franchises par décret : boîtes de médicaments de 1 à 2 euros, plafond annuel de 50 à 100 euros).
+    Le journaliste résume la prise de position ; l'article ne contient aucune phrase de
+    Bruno Retailleau entre guillemets.
+  verificationNotes: >-
+    Paraphrase journalistique retrouvée dans le texte en cache (« Le 2 septembre, à la sortie d'un
+    entretien avec le Premier ministre, le président de LR et ministre de l'Intérieur Bruno Retailleau
+    avait affiché son refus de voir ces franchises médicales relevées, pressant le gouvernement de
+    diminuer plutôt les crédits de l'Aide médicale d'Etat (AME). »). Aucune citation exacte n'a pu
+    être retrouvée : ni transcription de la sortie de Matignon, ni communiqué ou entretien primaire
+    (six requêtes). La phrase du journaliste n'est pas une citation de l'intéressé et n'est pas
+    présentée comme telle.
+  source: bruno-retailleau-hausse-des-franchises-medicales-la-methode-bayrou-heurte-ega
+  publisher: Public Sénat
+  locator: { kind: paragraph, value: "paragraphe commençant par « Le 2 septembre, à la sortie d'un entretien avec le Premier ministre… »" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: DATED
+  period: gouvernement Bayrou, septembre 2025 (avant sa candidature déclarée)
+  rationale:
+    sourceQuality: >-
+      Média parlementaire reconnu, mais propos rapportés au style indirect ; source primaire non
+      retrouvée.
+    attribution: >-
+      Le journaliste attribue le refus à Bruno Retailleau lui-même, à une date et dans un lieu
+      précis ; confiance moyenne faute de citation.
+    interpretation: >-
+      L'énoncé : « Les franchises médicales payées par les patients doivent être augmentées. »
+      Le refus du relèvement, avec proposition d'économies alternatives (AME), s'oppose directement à
+      l'énoncé. Position de ministre-chef de parti dans un débat budgétaire précis (doublement par
+      décret), pas un engagement de programme : une position de campagne reste à établir.
+    temporalRelevance: >-
+      Propos de septembre 2025, plus de douze mois avant la vérification, non corroborés par un propos
+      récent de candidat ; le thème Santé de son site de campagne est « à venir ».
+  statedAt: { date: 2025-09-02, precision: day }
+  publishedAt: { date: 2025-09-05, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-bruno-retailleau-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: bruno-retailleau-sante-002
+  personality: bruno-retailleau
+  kind: POSITION
+  theme: sante
+  question: sante-regulation-installation-medecins
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: "MM. Bruno Retailleau, Hervé Reynaud"
+  speaker: Bruno Retailleau
+  context: >-
+    Scrutin public n° 10 du 24 octobre 2023 au Sénat sur l'amendement n° 185 rect. (Anne Souyris et le
+    groupe Écologiste-Solidarité et Territoires) à la proposition de loi visant à améliorer l'accès aux
+    soins par l'engagement territorial des professionnels (loi Valletoux) : amendement rejeté par
+    210 voix contre 53 (79 abstentions). Bruno Retailleau figure dans la liste « Contre » du groupe
+    Les Républicains (130 contre, 2 pour).
+  verificationNotes: >-
+    Inscription nominative retrouvée mot pour mot dans le texte en cache du scrutin (liste « Contre »,
+    juste après Mme Évelyne Renaud-Garabedian). L'intitulé du groupe et les décomptes sont lus sur la
+    page en ligne. Texte de l'amendement lu dans sa page officielle et enregistré
+    (bruno-retailleau-amendement-n-185-rect-souyris-ppl-acces-aux-soins-senat-text).
+  source: bruno-retailleau-scrutin-public-n-10-du-24-octobre-2023-au-senat-amendement-n
+  publisher: Sénat
+  locator: { kind: passage, value: "analyse par groupes politiques, groupe Les Républicains, liste « Contre »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: >-
+    Vote nominatif « contre », en séance publique au Sénat le 24 octobre 2023 (première lecture), sur
+    l'amendement n° 185 rect. portant article additionnel après l'article 2 bis : toute nouvelle
+    installation d'un médecin ou d'un chirurgien-dentiste en ville serait subordonnée à l'autorisation
+    de l'ARS ; délivrée de droit en zone sous-dotée, et, dans les autres zones, seulement si un
+    praticien de la même spécialité cesse son activité dans la même zone. Ce texte correspond
+    exactement à l'instrument visé par l'énoncé. Un vote contre un amendement ne dit pas la
+    motivation individuelle (fond, forme, opportunité) et ne prouve pas que Bruno Retailleau partage
+    l'argumentaire de la rapporteure LR, qui s'opposait aussi à la régulation.
+  temporalRelevance: DATED
+  period: travaux sénatoriaux 2023, président du groupe LR au Sénat
+  rationale:
+    sourceQuality: >-
+      Scrutin public officiel du Sénat et texte officiel de l'amendement, ouverts et lus.
+    attribution: >-
+      Vote nominatif individuel : attribution personnelle certaine.
+    interpretation: >-
+      Vote contre un amendement qui instaure précisément la régulation de l'installation dans les
+      zones bien dotées (autorisation de l'ARS, installation subordonnée à une cessation d'activité).
+      Opposition personnelle à l'instrument, qualifiée parce qu'il s'agit d'un vote et non d'une
+      déclaration. Même sens aux scrutins n° 11 (amendement n° 128 rect.) et n° 12 (amendement n° 44
+      rect. bis, version expérimentale portée par des sénateurs LR) du même jour
+      (bruno-retailleau-sante-003, bruno-retailleau-sante-004). Voir aussi la FAQ de 2026
+      (bruno-retailleau-sante-005), plus ambiguë.
+    temporalRelevance: >-
+      Vote d'octobre 2023, plus de douze mois ; la FAQ du projet 2026 évoque « la régulation de
+      l'installation là où l'offre manque » sans trancher sur les zones bien dotées : évolution possible
+      à arbitrer.
+  statedAt: { date: 2023-10-24, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-bruno-retailleau-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: bruno-retailleau-sante-003
+  personality: bruno-retailleau
+  kind: POSITION
+  theme: sante
+  question: sante-regulation-installation-medecins
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: "MM. Bruno Retailleau, Hervé Reynaud"
+  speaker: Bruno Retailleau
+  context: >-
+    Scrutin public n° 11 du 24 octobre 2023 au Sénat sur l'amendement n° 128 rect. (Céline Brulin et
+    le groupe Communiste Républicain Citoyen et Écologiste - Kanaky) à la proposition de loi Valletoux :
+    rejeté par 216 voix contre 107 (19 abstentions). Bruno Retailleau figure dans la liste « Contre »
+    du groupe Les Républicains (132 contre, 0 pour).
+  verificationNotes: >-
+    Inscription nominative retrouvée mot pour mot dans le texte en cache (liste « Contre »). Groupe et
+    décomptes lus sur la page en ligne. Texte de l'amendement lu et enregistré
+    (bruno-retailleau-amendement-n-128-rect-brulin-ppl-acces-aux-soins-senat-texte).
+  source: bruno-retailleau-scrutin-public-n-11-du-24-octobre-2023-au-senat-amendement-n
+  publisher: Sénat
+  locator: { kind: passage, value: "analyse par groupes politiques, groupe Les Républicains, liste « Contre »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: >-
+    Vote nominatif « contre », en séance publique au Sénat le 24 octobre 2023, sur l'amendement
+    n° 128 rect. portant article additionnel après l'article 2 bis : dans les zones où l'offre de
+    soins est « particulièrement élevée », le conventionnement d'un médecin libéral ne pourrait
+    intervenir qu'en concomitance avec la cessation d'activité libérale d'un médecin exerçant dans des
+    conditions équivalentes dans la même zone (modalités par décret en Conseil d'État). Instrument
+    visé par l'énoncé (régulation dans les zones bien dotées). Le vote ne dit pas la motivation
+    individuelle.
+  temporalRelevance: DATED
+  period: travaux sénatoriaux 2023, président du groupe LR au Sénat
+  rationale:
+    attribution: >-
+      Vote nominatif individuel : attribution personnelle certaine.
+    interpretation: >-
+      Vote contre un amendement de régulation par conventionnement sélectif dans les zones
+      surdotées : opposition à l'instrument. Voir bruno-retailleau-sante-002 pour l'ensemble du faisceau.
+    temporalRelevance: >-
+      Vote de 2023, plus de douze mois ; voir la nuance 2026 (bruno-retailleau-sante-005).
+  statedAt: { date: 2023-10-24, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-bruno-retailleau-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: bruno-retailleau-sante-004
+  personality: bruno-retailleau
+  kind: POSITION
+  theme: sante
+  question: sante-regulation-installation-medecins
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: "MM. Bruno Retailleau, Hervé Reynaud"
+  speaker: Bruno Retailleau
+  context: >-
+    Scrutin public n° 12 du 24 octobre 2023 au Sénat sur l'amendement n° 44 rect. bis (Stéphane Sautarel
+    et plusieurs collègues, majoritairement LR) à la proposition de loi Valletoux : rejeté par 188 voix
+    contre 124 (29 abstentions). Au sein du groupe Les Républicains : 11 pour, 121 contre ; Bruno
+    Retailleau figure dans la liste « Contre ».
+  verificationNotes: >-
+    Inscription nominative retrouvée mot pour mot dans le texte en cache (liste « Contre »). Groupe et
+    décomptes lus sur la page en ligne. Texte de l'amendement lu et enregistré
+    (bruno-retailleau-amendement-n-44-rect-bis-sautarel-ppl-acces-aux-soins-senat).
+  source: bruno-retailleau-scrutin-public-n-12-du-24-octobre-2023-au-senat-amendement-n
+  publisher: Sénat
+  locator: { kind: passage, value: "analyse par groupes politiques, groupe Les Républicains, liste « Contre »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: >-
+    Vote nominatif « contre », en séance publique au Sénat le 24 octobre 2023, sur l'amendement
+    n° 44 rect. bis portant article additionnel après l'article 2 bis : à titre expérimental pendant
+    trois ans, l'ARS détermine après concertation les zones en fort excédent d'offre de soins, où le
+    conventionnement d'un médecin libéral ne pourrait intervenir qu'en concomitance avec la cessation
+    d'activité d'un médecin de la même zone. Version expérimentale et limitée de la régulation,
+    défendue par une fraction du groupe LR (11 sénateurs LR ont voté pour) ; Bruno Retailleau a voté
+    contre, comme la majorité du groupe. Le vote ne dit pas la motivation individuelle.
+  temporalRelevance: DATED
+  period: travaux sénatoriaux 2023, président du groupe LR au Sénat
+  rationale:
+    attribution: >-
+      Vote nominatif individuel : attribution personnelle certaine.
+    interpretation: >-
+      Vote contre la version la plus modérée (expérimentale, concertée) de la régulation de
+      l'installation dans les zones surdotées : opposition à l'instrument, même sous forme
+      expérimentale. Voir bruno-retailleau-sante-002.
+    temporalRelevance: >-
+      Vote de 2023, plus de douze mois ; voir la nuance 2026 (bruno-retailleau-sante-005).
+  statedAt: { date: 2023-10-24, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-bruno-retailleau-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: bruno-retailleau-sante-005
+  personality: bruno-retailleau
+  kind: POSITION
+  theme: sante
+  question: sante-regulation-installation-medecins
+  qualification: AMBIGUOUS
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Le projet mise sur la régulation de l'installation là où l'offre manque, la revalorisation des carrières hospitalières et le soutien aux maisons de santé pluriprofessionnelles."
+  speaker: Bruno Retailleau
+  context: >-
+    Réponse à la question « Et la santé, les déserts médicaux ? » de la FAQ du site officiel de
+    campagne « Mon projet pour la France » (avecretailleau.fr), qui commence par « Aucun territoire ne
+    doit rester sans médecin. » et se termine par « La proximité du soin est une exigence
+    républicaine, pas une variable d'ajustement budgétaire. » Le thème « Santé » du projet est encore
+    marqué « à venir » : aucune mesure détaillée n'est publiée.
+  verificationNotes: >-
+    Phrase retrouvée mot pour mot dans le texte en cache de la source bruno-retailleau-faq-projet-
+    retailleau-2027-reponses, enregistrée avec la transcription du texte complet de la page (le texte
+    d'abord mis en cache par la source bruno-retailleau-projet-retailleau-2027-questions-frequentes-
+    faq-60-questions est tronqué : les réponses y sont repliées). Date de la FAQ non indiquée sur la
+    page (année 2026, la page annonce 60 questions « à ce jour »).
+  source: bruno-retailleau-faq-projet-retailleau-2027-reponses
+  publisher: Bruno Retailleau 2027 (site de campagne)
+  locator: { kind: passage, value: "Q9 « Et la santé, les déserts médicaux ? »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: UNDETERMINED
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: >-
+      Site officiel de campagne du candidat, texte intégral lu ; primaire.
+    attribution: >-
+      Document de campagne publié par le candidat (« Ce projet est le mien »).
+    interpretation: >-
+      Le projet « mise sur la régulation de l'installation là où l'offre manque » : la formule parle
+      des zones où l'offre manque, alors que l'énoncé vise les zones déjà bien dotées. On ne peut pas
+      déterminer si « régulation » désigne une limitation de l'installation en zone bien dotée,
+      une obligation ou une incitation à s'installer en zone sous-dotée (une source secondaire
+      agrégatrice, non retenue, évoque dix ans d'exercice obligatoire en zone sous-dotée). Propos
+      qui ne permet pas de conclure sur l'énoncé ; à rapprocher des trois votes contre de 2023
+      (bruno-retailleau-sante-002 à -004) : évolution possible, non établie.
+    temporalRelevance: >-
+      Date de la FAQ inconnue (statedAt: unknown), d'où UNDETERMINED ; la page fait partie du site
+      de campagne ouvert en 2026.
+  statedAt: unknown
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-bruno-retailleau-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: bruno-retailleau-numerique-001
+  personality: bruno-retailleau
+  kind: POSITION
+  theme: numerique
+  question: numerique-logiciels-libres-administration
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Appliquer à l'IA et au numérique le principe de Buy European First, en le ciblant sur les fonctions régaliennes et les couches critiques."
+  speaker: Bruno Retailleau
+  context: >-
+    Mesure 10.12 « Acheter européen pour les besoins numériques essentiels de l'État » du projet de
+    campagne (thème 10 « L'IA »), rubrique « L'engagement ». Elle prévoit aussi de publier une liste
+    des solutions critiques extra-européennes à remplacer en priorité sur le périmètre régalien, avec
+    calendrier de substitution, et un « pourcentage de souveraineté » applicable à tout logiciel ou
+    équipement, devenant un critère d'attribution des marchés ; ce score intègre notamment la « part de
+    code ouvert et maîtrise du code » et la « localisation de l'exploitation et du support ».
+  verificationNotes: >-
+    Phrase retrouvée mot pour mot dans le texte en cache de la page. La mention de la mise à jour
+    (« Mis à jour le 15 octobre 2026 ») figure sur la page en ligne, pas dans le texte en cache ; elle
+    date la page, pas nécessairement la rédaction de la mesure. Le livret LR de juillet 2026
+    (bruno-retailleau-nos-propositions-pour-la-france-l-ia-au-service-des-francais, proposition 9)
+    reprend la même mesure en « nous appliquerons » et ajoute « exigences d'interopérabilité et de
+    réversibilité pour éviter le verrouillage propriétaire » ; non indépendant (même campagne).
+  source: bruno-retailleau-projet-retailleau-2027-mesure-10-12-acheter-europeen-pour-le
+  publisher: Bruno Retailleau 2027 (site de campagne)
+  locator: { kind: passage, value: "mesure 10.12, rubrique « L'engagement », premier alinéa" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  corroborations:
+    - source: bruno-retailleau-nos-propositions-pour-la-france-l-ia-au-service-des-francais
+      locator: { kind: passage, value: "proposition 9, « Buy European First : faire de la commande publique une arme »" }
+      quoteStatus: PARAPHRASE
+      verifiedAt: 2026-11-28
+      journal: 2026-11-28-campagne-bruno-retailleau-lot-5
+      note: >-
+        Livret LR de juillet 2026 : « Nous appliquerons à l'IA et au numérique le principe de Buy
+        European First que notre projet économique défend pour l'ensemble de la commande publique
+        (cf. Produire Plus), en le ciblant sur les fonctions régaliennes et les couches critiques,
+        bureautique souveraine, cybersécurité, … ». Formulation voisine, même mesure : source du
+        même camp, non indépendante.
+  rationale:
+    sourceQuality: >-
+      Site officiel de campagne du candidat, texte lu ; primaire.
+    attribution: >-
+      Document de campagne publié par le candidat.
+    interpretation: >-
+      L'énoncé : « Les administrations doivent utiliser en priorité des logiciels libres ou hébergés
+      en Europe. » La mesure instaure une priorité européenne (Buy European First) pour les achats
+      numériques de l'État, ciblée sur les fonctions régaliennes et les couches critiques, avec une
+      liste de substitution et un score de souveraineté qui valorise le code ouvert : proche de la
+      moitié « hébergés / fournis en Europe » de l'énoncé. Elle ne fait pas du logiciel libre une
+      priorité en soi (le code ouvert n'est qu'un critère du score) et ne s'applique pas à toutes les
+      administrations : soutien qualifié, plus étroit que l'énoncé.
+    temporalRelevance: >-
+      Page mise à jour le 15 octobre 2026, soit moins de douze mois avant la vérification ; confirmée
+      par le livret de juillet 2026.
+  statedAt: { date: 2026-10, precision: month }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-bruno-retailleau-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: bruno-retailleau-numerique-002
+  personality: bruno-retailleau
+  kind: POSITION
+  theme: numerique
+  question: numerique-logiciels-libres-administration
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "toutes les applications d'IA liées aux fonctions régaliennes, aux fonctions sensibles des opérateurs d'importance vitale et aux infrastructures critiques devront être hébergées sur des offres de type SecNumCloud, intégralement sous juridiction européenne"
+  speaker: Bruno Retailleau
+  context: >-
+    Mesure 10.01 « Protéger les données sensibles sous juridiction européenne » du projet de campagne
+    (thème 10 « L'IA »), rubrique « L'engagement » : « Sanctuariser l'hébergement des usages
+    sensibles », avec création d'espaces de données souverains (EuroDatas). Le financement « couvre
+    le seul surcoût de souveraineté » ; l'hébergement courant de l'État n'est pas concerné.
+  verificationNotes: >-
+    Fragment retrouvé mot pour mot dans le texte en cache de la page (la phrase complète commence par
+    « Sanctuariser l'hébergement des usages sensibles : »). Date de mise à jour de la page (15 octobre
+    2026) lue en ligne.
+  source: bruno-retailleau-projet-retailleau-2027-mesure-10-01-proteger-les-donnees-sen
+  publisher: Bruno Retailleau 2027 (site de campagne)
+  locator: { kind: passage, value: "mesure 10.01, rubrique « L'engagement », première phrase" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: >-
+      Obligation d'hébergement sous juridiction européenne, mais seulement pour les applications d'IA
+      régaliennes, sensibles ou critiques, et à propos d'hébergement (pas de logiciel libre). L'énoncé
+      vise l'ensemble des administrations et un usage « en priorité » ; soutien qualifié à la moitié
+      « hébergés en Europe », sans lien avec les logiciels libres.
+    temporalRelevance: >-
+      Page mise à jour le 15 octobre 2026, moins de douze mois avant la vérification.
+  statedAt: { date: 2026-10, precision: month }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-bruno-retailleau-lot-5
   createdAt: 2026-11-28
   updatedAt: 2026-11-28

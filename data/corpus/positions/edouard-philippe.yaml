@@ -1041,3 +1041,40 @@
   reviewer: adrien
   reviewedAt: 2026-11-15
   reviewedHash: sha256:ba097acd4311e129f3844ce064ec2835b7bf38b9fd75a44f7517feee4362e34f
+
+# Campagne de couverture 009, lot 5 (2026-11-29) : positions transcrites par l'agent depuis les preuves
+# primaires de data/recherche (journaux 2026-11-28-campagne-*-lot-5).
+
+- question: sante-regulation-installation-medecins
+  value: 1
+  evidence: programme
+  sources:
+    - edouard-philippe-programme-sante-complet
+  quote: "En cas d'échec, toute nouvelle installation dans les territoires où les médecins sont nombreux sera conditionnée au départ d'un confrère, comme dans d'autres professions de santé."
+  quoteSource: edouard-philippe-programme-sante-complet
+  justification: "Programme santé (novembre 2026) : régulation des installations en zones bien dotées, mais seulement après l'échec d'une négociation d'un an ; soutien conditionnel."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-11-29
+  reviewer: adrien
+  reviewedAt: 2026-11-29
+  reviewedHash: sha256:2a9c49345abf3d27d9972eb8517df90290e20bc0c4fee404c060b1d12a515352
+
+- question: sante-hausse-franchises-medicales
+  value: -1
+  evidence: programme
+  sources:
+    - edouard-philippe-programme-sante-complet
+  quote: "Non. Édouard Philippe ne propose ni déremboursement général, ni hausse du reste à charge."
+  quoteSource: edouard-philippe-programme-sante-complet
+  justification: "Programme santé (novembre 2026) : refus d'une hausse du reste à charge, dont les franchises font partie, sans que celles-ci soient nommées ; opposition partielle."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-11-29
+  reviewer: adrien
+  reviewedAt: 2026-11-29
+  reviewedHash: sha256:d8021c3f8ed97c57293fd3e80ef0f98dce6e9ad6f273e060bb1eea7fb15f70bd

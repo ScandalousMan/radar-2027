@@ -145,3 +145,274 @@
   journal: 2026-11-22-thematique-droit-du-sol
   createdAt: 2026-11-22
   updatedAt: 2026-11-22
+
+- id: edouard-philippe-sante-001
+  personality: edouard-philippe
+  kind: POSITION
+  theme: sante
+  question: sante-regulation-installation-medecins
+  qualification: CONDITIONAL_POSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "En cas d'échec, toute nouvelle installation dans les territoires où les médecins sont nombreux sera conditionnée au départ d'un confrère, comme dans d'autres professions de santé."
+  speaker: Édouard Philippe
+  context: >-
+    Page « Santé » du programme de campagne « Avec Édouard 2027 » (mise à jour du 26 novembre 2026),
+    réponse à « Édouard Philippe va-t-il réguler l'installation des médecins ? ». La phrase précède :
+    « Édouard Philippe donnera un an aux médecins pour construire, par la négociation, une méthode de
+    meilleure répartition du temps médical sur le territoire ». La liste des propositions phares dit
+    aussi « Régulation de l'installation des médecins si la concertation échoue. »
+  verificationNotes: >-
+    Phrase retrouvée mot pour mot dans le texte en cache de la source edouard-philippe-programme-sante-complet.
+    Cette source a été enregistrée avec --from-file (texte de la page intégrale extrait hors dépôt) car la
+    récupération automatique (edouard-philippe-programme-sante-edouardphilippe-fr) avait tronqué les
+    sections repliées de la page ; l'adresse porte un fragment « #version-integrale » uniquement pour
+    contourner le dédoublonnage par URL. Mesure phare relue dans le même texte.
+  source: edouard-philippe-programme-sante-complet
+  publisher: Avec Édouard 2027 (edouardphilippe.fr)
+  locator: { kind: passage, value: "Questions-réponses, « Édouard Philippe va-t-il réguler l'installation des médecins ? »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: Document de campagne publié sur le site du candidat, texte intégral lu.
+    attribution: Programme publié par le candidat à la première personne du récit (« Édouard Philippe veut… »), site de campagne officiel.
+    interpretation: >-
+      L'énoncé (« doit être régulée dans les zones déjà bien dotées ») vise une régulation de l'installation
+      dans les zones bien dotées. Le programme la prévoit sous une condition explicite (échec d'une négociation
+      d'un an) et sous une forme précise (installation conditionnée au départ d'un confrère). D'où
+      CONDITIONAL_POSITION, proche d'un soutien : la régulation est annoncée comme un recours, pas comme
+      le choix premier. Sens proposé +1 (soutien conditionnel, instrument conforme à l'énoncé).
+    temporalRelevance: Page mise à jour le 26 novembre 2026 (lue le 2026-11-29).
+  statedAt: { date: 2026-11-26, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-edouard-philippe-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: edouard-philippe-sante-002
+  personality: edouard-philippe
+  kind: POSITION
+  theme: sante
+  question: sante-hausse-franchises-medicales
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Non. Édouard Philippe ne propose ni déremboursement général, ni hausse du reste à charge."
+  speaker: Édouard Philippe
+  context: >-
+    Page « Santé » du programme « Avec Édouard 2027 » (mise à jour du 26 novembre 2026), réponse à « Les
+    Français seront-ils moins bien remboursés avec Édouard Philippe ? ». Elle poursuit : « Les ménages paient
+    aujourd'hui de leur poche 9,3 % des dépenses de santé, contre 15,5 % en moyenne dans l'Union européenne. »
+    Les franchises médicales ne sont pas nommées sur la page (aucune occurrence du mot « franchise »).
+  verificationNotes: >-
+    Phrase retrouvée mot pour mot dans le texte en cache de edouard-philippe-programme-sante-complet (voir
+    la note sur l'enregistrement dans edouard-philippe-sante-001). Recherche du mot « franchise » dans la page
+    et dans la presse : aucune déclaration personnelle nommant les franchises trouvée.
+  source: edouard-philippe-programme-sante-complet
+  publisher: Avec Édouard 2027 (edouardphilippe.fr)
+  locator: { kind: passage, value: "Questions-réponses, « Les Français seront-ils moins bien remboursés avec Édouard Philippe ? »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: Document de campagne publié sur le site du candidat, texte intégral lu.
+    attribution: Programme officiel du candidat.
+    interpretation: >-
+      Les franchises médicales sont une part du reste à charge des patients : refuser toute « hausse du reste à
+      charge » exclut en pratique de les augmenter, mais le texte ne nomme pas les franchises. Opposition
+      qualifiée (indirecte, par l'instrument « reste à charge »), pas explicite. Sens proposé -1 ; -2 serait
+      justifié seulement si une déclaration nommait les franchises.
+    temporalRelevance: Page mise à jour le 26 novembre 2026.
+  statedAt: { date: 2026-11-26, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-edouard-philippe-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: edouard-philippe-sante-003
+  personality: edouard-philippe
+  kind: POSITION
+  theme: sante
+  question: sante-production-publique-medicaments
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Édouard Philippe veut accorder une prime aux médicaments dont les principes actifs sont fabriqués dans l'Union européenne et simplifier massivement les essais cliniques, sans rien céder sur la sécurité des patients."
+  speaker: Édouard Philippe
+  context: >-
+    Page « Santé » du programme « Avec Édouard 2027 » (mise à jour du 26 novembre 2026), réponse à « Comment
+    Édouard Philippe veut-il mettre fin aux pénuries de médicaments ? ». La page ne mentionne ni établissement
+    public, ni pharmacie centrale, ni production publique de médicaments.
+  verificationNotes: >-
+    Phrase retrouvée mot pour mot dans le texte en cache de edouard-philippe-programme-sante-complet. Recherche
+    de « établissement public », « production publique », « pharmacie centrale » dans la page : aucune occurrence.
+  source: edouard-philippe-programme-sante-complet
+  publisher: Avec Édouard 2027 (edouardphilippe.fr)
+  locator: { kind: passage, value: "Questions-réponses, « Comment Édouard Philippe veut-il mettre fin aux pénuries de médicaments ? »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: Document de campagne publié sur le site du candidat, texte intégral lu.
+    attribution: Programme officiel du candidat.
+    interpretation: >-
+      Réponse du candidat aux pénuries : un instrument d'incitation (prime à la fabrication de principes actifs
+      dans l'UE) et d'allègement des essais. L'énoncé porte sur un autre instrument (production par un
+      établissement public lorsque l'offre privée fait défaut) ; le texte ne le mentionne ni pour ni contre. Le
+      silence n'est ni opposition ni neutralité : NO_DIRECT_EVIDENCE, aucun sens proposé.
+    temporalRelevance: Page mise à jour le 26 novembre 2026.
+  statedAt: { date: 2026-11-26, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-edouard-philippe-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: edouard-philippe-societe-001
+  personality: edouard-philippe
+  kind: POSITION
+  theme: societe
+  question: societe-aide-active-a-mourir
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Autant j'ai une conviction intime sur le fait qu'il peut y avoir et il peut être normal et il peut être sain d'aider à mourir quelqu'un, autant je trouve que l'inscrire dans la loi pose des problèmes qui sont redoutablement complexes et qu'il faut entendre"
+  speaker: Édouard Philippe
+  context: >-
+    Interview d'Édouard Philippe à TF1 (janvier 2025), reprise par Orange (6Médias, publié le 27 janvier 2025)
+    le jour de la reprise des débats à l'Assemblée sur le projet de loi fin de vie. Le même article rapporte,
+    entre guillemets, « Ce n'est pas parce que je crois quelque chose, ou même parfois parce que je fais
+    quelque chose, que je suis certain que c'est l'équilibre qui devrait être celui de la loi », et attribue à
+    TF1 que la loi « ne passera pas ». Il appelle à écouter les médecins « directement concernés ».
+  verificationNotes: >-
+    Phrase retrouvée mot pour mot (texte en cache). Source secondaire : l'entretien TF1 n'a pas été visionné ni
+    retrouvé en transcription ; la phrase est une citation journalistique entre guillemets. La date de publication
+    du registre (2025-01-26) diffère d'un jour de celle de l'article (27 janvier 2025) ; le fichier de sources
+    n'est pas édité à la main. Candidature : déclarée dès septembre 2024 (edouard-philippe-candidature-001).
+  source: edouard-philippe-fin-de-vie-edouard-philippe-se-confie-sur-son-parcours-perso
+  publisher: Orange Actualités (6Médias, d'après TF1)
+  locator: { kind: passage, value: "section « Son histoire personnelle », dernier paragraphe cité" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: débat parlementaire de janvier 2025
+  rationale:
+    sourceQuality: Média établi relayant un entretien télévisé ; original non consulté, donc secondaire.
+    quote: Citation entre guillemets, retrouvée telle quelle ; propos oraux (« il peut y avoir et il peut être normal ») non corrigés.
+    attribution: Propos à la première personne, nettement personnels (« conviction intime »).
+    interpretation: >-
+      Deux plans distincts : conviction personnelle favorable à l'aide à mourir dans certains cas, mais réserve
+      forte sur son inscription dans la loi. L'énoncé demande une autorisation légale pour les adultes atteints
+      d'une maladie incurable : le propos s'oppose à l'inscription dans la loi sans la rejeter définitivement
+      (« redoutablement complexes ») : QUALIFIED_OPPOSITION. Sens proposé -1 (réserve sur l'instrument légal,
+      conviction personnelle ouverte). Propos antérieurs à l'adoption définitive de la loi (le vote de juillet
+      2026 est cité dans d'autres journaux) : aucune réaction postérieure retrouvée.
+    temporalRelevance: Propos de janvier 2025 (date exacte de l'entretien TF1 inconnue, article publié le 27 janvier 2025), plus de 12 mois avant la vérification et non corroboré récemment (DATED).
+  statedAt: { date: 2025-01, precision: month }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-edouard-philippe-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: edouard-philippe-societe-002
+  personality: edouard-philippe
+  kind: POSITION
+  theme: societe
+  question: societe-signes-religieux-universite
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Je peux ne pas être à l'aise avec le port du voile, mais ça ne veut pas dire que je veux l'interdire."
+  speaker: Édouard Philippe
+  context: >-
+    Invité de France Inter le mercredi 2 septembre 2026, Édouard Philippe réagit à la proposition du RN de
+    sanctionner le port du voile islamique dans l'espace public (« Je la combats »). Il défend « l'absolue
+    neutralité de la puissance publique » et la « stricte neutralité » des fonctionnaires. L'université n'est
+    pas évoquée dans l'article.
+  verificationNotes: >-
+    Phrase retrouvée mot pour mot (texte en cache). Source secondaire (France 3 Normandie, avec Radio France) ;
+    l'émission France Inter n'a pas été écoutée ni retrouvée en transcription. La phrase est collée à une
+    citation voisine dans le texte brut (mise en forme de l'article) ; elle est présentée seule, attribuée
+    à Édouard Philippe dans l'encart de citation.
+  source: edouard-philippe-port-du-voile-edouard-philippe-juge-la-proposition-du-rn-inc
+  publisher: France 3 Normandie (franceinfo, avec Radio France)
+  locator: { kind: passage, value: "encart de citation final de l'article" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: précampagne présidentielle 2027
+  rationale:
+    sourceQuality: Média régional de service public relayant un entretien radiophonique ; original non écouté.
+    attribution: Propos tenus à la première personne lors d'un entretien.
+    interpretation: >-
+      Propos sur le voile dans l'espace public, pas sur l'université ; l'énoncé vise l'interdiction de tous les
+      signes religieux ostensibles aux étudiants. Le refus d'interdire le voile et l'attachement à la liberté
+      religieuse de personnes qui ne sont pas des agents publics (les étudiants sont des usagers) vont
+      dans le sens d'une opposition à l'énoncé, mais l'extension à l'université est déduite, non dite :
+      QUALIFIED_OPPOSITION (plus large que l'énoncé sur le lieu, plus étroit sur le signe). Sens proposé -1 ;
+      à confirmer par un propos nommant l'université. Le propos de 2019 (Premier ministre, « la loi de 2004 n'a pas
+      dit que le voile était interdit à l'université ») décrit l'état du droit et n'est pas retenu.
+    temporalRelevance: Propos de moins de 12 mois (septembre 2026).
+  statedAt: { date: 2026-09-02, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-edouard-philippe-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: edouard-philippe-securite-001
+  personality: edouard-philippe
+  kind: POSITION
+  theme: securite
+  question: securite-hausse-effectifs-police
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Je suis fier d'avoir commencé à recruter 10 000 policiers et gendarmes, parce qu'il y avait urgence et il y avait nécessité."
+  speaker: Édouard Philippe
+  context: >-
+    Discours d'Édouard Philippe au Conseil national d'Horizons à Reims, 10 mai 2026, dans le bilan de son
+    passage à Matignon (2017-2020). La phrase vise un recrutement passé, pas une proposition pour le
+    quinquennat 2027-2032. Les pages Sécurité et Justice du programme de campagne en cache ne contiennent aucun
+    chiffre d'effectifs de police.
+  verificationNotes: >-
+    Phrase retrouvée mot pour mot dans le texte en cache du discours. Le chiffre de 10 000 recrutements pendant
+    le précédent quinquennat n'a pas été vérifié ici dans un document gouvernemental. Un agrégateur
+    (votons-2027.fr) et ÉlyséeScope attribuent à Horizons « 10 000 policiers et gendarmes supplémentaires d'ici
+    2030 » sans source primaire retrouvée : pistes seulement, non utilisées.
+  source: edouard-philippe-discours-reims-2026-05
+  publisher: Horizons (horizonsleparti.fr)
+  locator: { kind: passage, value: "bilan de Matignon, phrase « Je suis fier d'avoir commencé à recruter 10 000 policiers et gendarmes »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: gouvernement 2017-2020
+  lead:
+    url: https://votons-2027.fr/candidats/philippe/programme/securite
+    title: Sécurité · présidentielle 2027 (votons-2027.fr)
+  rationale:
+    sourceQuality: Discours publié par le parti du candidat, texte lu en cache.
+    attribution: Propos personnels à la première personne ; décrit une action de gouvernement passée.
+    interpretation: >-
+      Fait passé (2017-2020), pas un engagement 2027 ni un seuil de +10 % sur le quinquennat : l'énoncé exige
+      une hausse d'au moins 10 % des effectifs. NO_DIRECT_EVIDENCE, aucun sens proposé.
+    temporalRelevance: Période révolue (autre fonction), rappelée en mai 2026 pour un bilan.
+  statedAt: { date: 2026-05-10, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-edouard-philippe-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29

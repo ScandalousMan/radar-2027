@@ -25,3 +25,102 @@
   verifiedAt: 2026-11-22
   createdAt: 2026-11-22
   updatedAt: 2026-11-22
+
+- id: raphael-glucksmann-societe-001
+  personality: raphael-glucksmann
+  kind: POSITION
+  theme: societe
+  question: societe-aide-active-a-mourir
+  qualification: EXPLICIT_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Je ne vois pas au nom de quoi on empêcherait quelqu'un de choisir la manière dont il part"
+  speaker: Raphaël Glucksmann
+  context: >-
+    Quotidien (TMC), 11 mars 2024, rapporté par Toutelatele (Ouest-France). Interrogé par Yann Barthès sur le
+    projet de loi sur « l'aide à mourir » soutenu par Emmanuel Macron, que Toutelatele décrit comme assorti de
+    « conditions strictes » (formulation du journaliste), Glucksmann évoque l'accompagnement de ses parents
+    en fin de vie (« la souffrance de gens qui se savent condamnés et qui doivent l'endurer jusqu'au bout »)
+    et poursuit : « je crois que c'est un moment important, un progrès supplémentaire de la liberté quand on
+    peut laisser le choix aux gens de finir ». Il dit aussi « comprendre les peurs ». Il parle alors comme candidat
+    Place publique-PS aux élections européennes.
+  verificationNotes: >-
+    Citation retrouvée mot pour mot dans le texte en cache de l'article (avec apostrophes droites). Il s'agit d'un
+    compte rendu de presse d'une émission de télévision : ni la vidéo ni une transcription officielle n'ont été
+    ouvertes, la phrase est donc celle que l'article met entre guillemets, pas une transcription vérifiée à
+    l'écoute. Le texte du projet de loi de 2024 n'a pas été relu ici : l'adéquation précise avec l'énoncé
+    (adultes, maladie incurable) repose sur le contexte donné par l'article (« gens qui se savent condamnés »).
+    Aucun propos plus récent trouvé (votes de l'Assemblée de 2025-2026 : Glucksmann n'est pas député).
+  source: raphael-glucksmann-quotidien-raphael-glucksmann-emeut-yann-barthes-en-evoquant
+  publisher: Toutelatele (Ouest-France)
+  locator: { kind: passage, value: "paragraphe « Raphaël Glucksmann salue la décision d'Emmanuel Macron »" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: campagne des européennes 2024, projet de loi Macron sur l'aide à mourir
+  rationale:
+    sourceQuality: "Article de presse rapportant un entretien télévisé : secondaire ; l'original (émission) n'a pas été consulté."
+    quote: "Phrase entre guillemets dans l'article, retrouvée à l'identique dans le cache ; contexte relu en entier."
+    attribution: "Propos tenus en son nom propre, à la première personne, sur un plateau de télévision."
+    interpretation: "Soutien explicite à ce que le choix de mourir soit ouvert aux personnes condamnées, dans le cadre du projet de loi de 2024 ; ni condition ni opposition exprimées par lui, hors « comprendre les peurs »."
+    temporalRelevance: "Mars 2024, plus de douze mois, non corroboré par un propos récent (le programme et la lettre aux Français de 2026 n'abordent pas le sujet) : DATED."
+  statedAt: { date: 2024-03-11, precision: day }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-raphael-glucksmann-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28
+
+- id: raphael-glucksmann-securite-001
+  personality: raphael-glucksmann
+  kind: POSITION
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  qualification: EXPLICIT_OPPOSITION
+  quoteStatus: PARAPHRASE
+  paraphrase: >-
+    Selon Next (5 décembre 2023), qui s'appuie sur Le Monde, Raphaël Glucksmann figure parmi les signataires
+    de la lettre ouverte de 45 eurodéputés (groupes écologistes, socio-démocrates ou de gauche) adressée à
+    Emmanuel Macron, Élisabeth Borne et Gérald Darmanin, qui demande de défendre dans le règlement européen
+    sur l'intelligence artificielle l'interdiction stricte et complète de l'utilisation des technologies de
+    surveillance biométrique dans les espaces publics accessibles, la France ayant jusqu'ici réclamé une
+    exemption pour les forces de l'ordre.
+  speaker: Raphaël Glucksmann
+  context: >-
+    Lettre ouverte écrite à l'occasion des révélations de Disclose sur l'usage du logiciel BriefCam par la
+    police française, pendant les négociations (trilogue) sur l'AI Act. Next précise que figurent parmi les
+    signataires « plusieurs eurodéputés français (Raphaël Glucksmann, Sylvie Guillaume, Pierre Larrouturou,
+    Damien Carême…) » et six négociateurs du Parlement pour le règlement.
+  verificationNotes: >-
+    Lecture du texte en cache de l'article de Next. La lettre originale (DocumentCloud, bloquée par Cloudflare) et
+    l'article du Monde (payant) n'ont pas pu être ouverts : la liste des signataires est donc connue par la
+    seule reprise de Next, d'où la confiance MEDIUM. Les extraits de la lettre cités par Next sont en français
+    (traduction de presse) et ne sont pas recopiés comme citation. Procès-verbaux du Parlement européen
+    (votes nominatifs : résolution du 5 octobre 2021 sur l'IA en droit pénal, vote final de l'AI Act en
+    mars 2024) inaccessibles (HTTP 403, protection du site) : aucun vote nominatif enregistré.
+  source: raphael-glucksmann-ai-act-et-reconnaissance-faciale-la-france-interpelee-par-45
+  publisher: Next
+  locator: { kind: passage, value: "section « Une étape cruciale des négociations sur l'AI Act », premier paragraphe" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_ACTION
+  attributionConfidence: MEDIUM
+  actionScope: >-
+    Cosignature, parmi 45 eurodéputés, d'une lettre ouverte (début décembre 2023) demandant aux autorités
+    françaises de soutenir l'interdiction stricte et complète des technologies de surveillance biométrique
+    dans les espaces publics accessibles dans le cadre de l'AI Act. Portée de l'acte : prise de position
+    collective, antérieure à l'accord final sur l'AI Act ; elle établit son opposition à une autorisation de la
+    reconnaissance faciale par les forces de l'ordre dans l'espace public, pas la position de son groupe
+    ni un vote nominatif.
+  temporalRelevance: DATED
+  period: négociations de l'AI Act, fin 2023
+  rationale:
+    sourceQuality: "Presse spécialisée (Next) relayant Le Monde ; ni la lettre ni Le Monde n'ont été lus."
+    attribution: "Liste de signataires rapportée par un tiers, pas par le texte original : MEDIUM."
+    interpretation: "L'énoncé veut autoriser la reconnaissance faciale en temps réel pour la police ; la lettre demande l'interdiction de l'identification biométrique dans l'espace public sans exemption policière : opposition explicite (l'identification biométrique à distance couvre la reconnaissance faciale)."
+    temporalRelevance: "Décembre 2023, aucune corroboration récente (ni programme 2026 ni déclaration trouvée) : DATED."
+  statedAt: { date: 2023-12, precision: month }
+  researchedAt: 2026-11-28
+  verifiedAt: 2026-11-28
+  journal: 2026-11-28-campagne-raphael-glucksmann-lot-5
+  createdAt: 2026-11-28
+  updatedAt: 2026-11-28

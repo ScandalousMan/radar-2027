@@ -1,0 +1,362 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis).
+# Requêtes et sources effectivement consultées pour Gabriel Attal, lot 5 (société, santé, sécurité).
+id: 2026-11-28-campagne-gabriel-attal-lot-5
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Mission THEMATIC ciblée, campagne de couverture 009, lot 5, personnalité gabriel-attal : chercher des
+  preuves personnelles (propos, vote nominatif, cosignature) sur huit questions encore sans position
+  (societe-uniforme-ecole-publique, societe-aide-active-a-mourir, societe-signes-religieux-universite,
+  sante-hausse-franchises-medicales, sante-regulation-installation-medecins,
+  sante-production-publique-medicaments, securite-hausse-effectifs-police,
+  securite-reconnaissance-faciale-police), dans les deux sens de la polarité ; décision gouvernementale
+  distinguée de position personnelle ; aucune écriture dans positions/, questions/, personnalites.yaml ni
+  signalements.yaml ; pas de commit.
+startedAt: 2026-11-28
+completedAt: 2026-11-29
+state: completed
+scope:
+  personalities: [gabriel-attal]
+  themes: [societe, sante, securite]
+  questions:
+    - societe-uniforme-ecole-publique
+    - societe-aide-active-a-mourir
+    - societe-signes-religieux-universite
+    - sante-hausse-franchises-medicales
+    - sante-regulation-installation-medecins
+    - sante-production-publique-medicaments
+    - securite-hausse-effectifs-police
+    - securite-reconnaissance-faciale-police
+queries:
+  - at: 2026-11-29
+    query: "lecture préalable : positions/gabriel-attal.yaml (aucune position sur les 8 questions ; 1 position sécurité hors lot), preuves/gabriel-attal.yaml, sources/gabriel-attal.yaml, énoncés des 8 questions, journaux 2026-11-27-campagne-attal-immigration et 2026-11-22-thematique-droit-du-sol"
+    category: EXISTING_CORPUS
+    tool: read
+  - at: 2026-11-29
+    query: "recherche plein texte (grep) dans les textes en cache des sources d'Attal : uniforme, tenue unique, abaya, fin de vie, aide à mourir, franchise, installation des médecins, effectifs, policiers, reconnaissance faciale, médicaments"
+    category: EXISTING_CORPUS
+    tool: grep
+  - at: 2026-11-29
+    query: "Gabriel Attal uniforme école \"tenue unique\" expérimentation"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "Attal candidat 2027 uniforme à l'école généraliser \"uniforme\" Attal 2026 programme"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://attalpresident.fr/programme/education, /publics/enseignants, /publics/parents, /publics/jeunes-et-etudiants (recherche de uniforme, tenue)"
+    category: CAMPAIGN_SITE
+    tool: curl
+  - at: 2026-11-29
+    query: "Déclaration de politique générale du 30 janvier 2024 (texte en cache) : uniforme, fin de vie"
+    category: GOVERNMENT
+    tool: grep
+  - at: 2026-11-29
+    query: "Gabriel Attal vote aide à mourir 27 mai 2025 scrutin"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/17/scrutins/2107 (code HTML de la page, liste des votes du groupe EPR)"
+    category: ASSEMBLEE_NATIONALE
+    tool: curl
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/17/scrutins/5729 et /8280 (deuxième lecture et lecture définitive du droit à l'aide à mourir)"
+    category: ASSEMBLEE_NATIONALE
+    tool: curl
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0243_texte-adopte-provisoire.pdf (texte adopté en deuxième lecture, article 2)"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: curl
+  - at: 2026-11-29
+    query: "Gabriel Attal aide à mourir \"fin de vie\" position personnelle favorable"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "Gabriel Attal fin de vie aide à mourir 2026 \"Attal\" deuxième lecture Sénat vote Assemblée février 2026"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-11-29
+    query: "Attal tribune Line Renaud \"Tribune Dimanche\" aide à mourir \"liberté de choix\" texte intégral"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.europe1.fr/politique/aide-a-mourir-retailleau-soppose-au-texte-line-renaud-et-gabriel-attal-le-defendent-736337 (récupération : HTTP 403)"
+    category: NATIONAL_MEDIA
+    tool: web_fetch
+  - at: 2026-11-29
+    query: "Gabriel Attal voile université étudiantes signes religieux interdire université Attal"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "proposition de loi interdire signes religieux ostensibles enseignement supérieur université vote Assemblée nationale 2025 OR 2026 scrutin"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-11-29
+    query: "Attal laïcité université \"enseignement supérieur\" voile étudiants Attal \"université\" signes religieux déclaration"
+    category: SPEECHES_PRESS_CONFERENCES
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/17/textes/l17b0886_proposition-loi.pdf (PPL RN n° 886, cadre scolaire et universitaire : lecture du titre, pas de scrutin trouvé)"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: curl
+  - at: 2026-11-29
+    query: "Gabriel Attal franchises médicales doublement 2024 annonce Premier ministre"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "\"Attal\" franchises médicales \"franchises\" déclaration Gabriel Attal défend OR critique plafond 200 euros Rist 2026"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-11-29
+    query: "Attal \"franchises médicales\" Premier ministre répond \"franchises\" hausse \"Gabriel Attal\" assume OR justifie OR défend mars 2024"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-11-29
+    query: "Gabriel Attal Renaissance plafond franchises médicales doublement \"Attal\" réagit 2026 reste à charge patients"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "Attal \"installation des médecins\" régulation proposition de loi Garot vote \"coercition\" OR \"liberté d'installation\""
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-11-29
+    query: "scrutin public ensemble proposition de loi Garot médecins 7 mai 2025 assemblee-nationale.fr scrutins"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/17/scrutins/1213, 1214, 1607 (déserts médicaux, article 1er et ensemble) : nom d'Attal absent des listes"
+    category: ASSEMBLEE_NATIONALE
+    tool: curl
+  - at: 2026-11-29
+    query: "Gabriel Attal déserts médicaux médecins installation \"Attal\" régulation contre OR pour interview"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG1791.pdf (question au gouvernement n° 1791, avril 2024), QG1763 et QG639 (réponse de M. Neuder)"
+    category: ASSEMBLEE_NATIONALE
+    tool: curl
+  - at: 2026-11-29
+    query: "Gabriel Attal pôle public du médicament production publique médicaments pénuries Attal annonce"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "proposition de loi pôle public du médicament Maudet scrutin Assemblée nationale vote Ensemble pour la République"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-11-29
+    query: "Gabriel Attal \"pôle public\" médicaments OR \"production publique de médicaments\" OR \"médicaments essentiels\" Attal position"
+    category: GOVERNMENT
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://attalpresident.fr/programme/mesures/relocaliser-productions-critiques et /programme/thematiques/sante (mesures de santé de la campagne)"
+    category: CAMPAIGN_SITE
+    tool: curl
+  - at: 2026-11-29
+    query: "Gabriel Attal police effectifs \"policiers\" recrutement annonce candidat 2027 propose"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "Gabriel Attal \"policiers\" \"gendarmes\" supplémentaires recruter recrutement sécurité candidat entretien 2026"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://attalpresident.fr/programme?thematique=securite-et-ordre-public et /programme/mesures/sanctuariser-budgets-regaliens"
+    category: CAMPAIGN_SITE
+    tool: curl
+  - at: 2026-11-29
+    query: "Gabriel Attal reconnaissance faciale police espace public \"reconnaissance faciale\" Attal"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "\"Attal\" \"reconnaissance faciale\" Premier ministre OR candidat déclaration sécurité \"reconnaissance faciale en temps réel\""
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-11-29
+    query: "site:assemblee-nationale.fr Attal \"reconnaissance faciale\" amendement OR question OR scrutin loi JO 2024 vidéoprotection"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-11-29
+    query: "Gabriel Attal vidéosurveillance algorithmique reconnaissance faciale \"pas de reconnaissance faciale\" OR \"reconnaissance faciale\" entretien Attal"
+    category: SPEECHES_PRESS_CONFERENCES
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://attalpresident.fr/programme?thematique=securite-et-ordre-public (aucune mesure sur la reconnaissance faciale ni la vidéosurveillance dans la liste)"
+    category: CAMPAIGN_SITE
+    tool: curl
+categoriesExplored:
+  - EXISTING_CORPUS
+  - NATIONAL_MEDIA
+  - SPECIALIZED_PUBLICATIONS
+  - CAMPAIGN_SITE
+  - GOVERNMENT
+  - ASSEMBLEE_NATIONALE
+  - PARLIAMENTARY_ARCHIVES
+  - SPEECHES_PRESS_CONFERENCES
+categoriesNotExplored:
+  - category: ORIGINAL_VIDEOS
+    reason: Vidéos et entretiens audiovisuels non transcrits ; l'agent n'écoute pas l'audio et aucun outil de sous-titres n'était disponible.
+  - category: FULL_INTERVIEWS
+    reason: Entretiens intégraux 2026 non retrouvés en texte libre ; l'article Europe 1 sur la tribune (HTTP 403) n'a pas été contourné.
+  - category: SOCIAL_MEDIA
+    reason: Publications sous authentification, non contournée (FR-049).
+  - category: SENAT
+    reason: Gabriel Attal n'a jamais siégé au Sénat.
+  - category: EUROPEAN_PARLIAMENT
+    reason: Gabriel Attal n'a pas siégé au Parlement européen.
+  - category: FACT_CHECKING
+    reason: Non exploré sur ces huit questions.
+exhaustive: false
+sourcesConsulted:
+  - url: https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-30-janvier-2024
+    title: Déclaration de politique générale du 30 janvier 2024 (texte en cache)
+    outcome: retained
+    source: gabriel-attal-an-dpg-2024-01-30
+  - url: https://questions.assemblee-nationale.fr/dyn/17/scrutins/2107
+    title: Scrutin public n° 2107, droit à l'aide à mourir, première lecture (27 mai 2025), texte extrait du code HTML de la page
+    outcome: retained
+    source: gabriel-attal-analyse-du-scrutin-public-n-2107-ensemble-de-la-proposition
+  - url: https://questions.assemblee-nationale.fr/dyn/17/scrutins/5729
+    title: Scrutin public n° 5729, droit à l'aide à mourir, deuxième lecture (25 février 2026), texte extrait du code HTML de la page
+    outcome: retained
+    source: gabriel-attal-analyse-du-scrutin-public-n-5729-ensemble-de-la-proposition
+  - url: https://questions.assemblee-nationale.fr/dyn/17/scrutins/8280
+    title: Scrutin public n° 8280, droit à l'aide à mourir, lecture définitive (15 juillet 2026), texte extrait du code HTML de la page
+    outcome: retained
+    source: gabriel-attal-analyse-du-scrutin-public-n-8280-ensemble-de-la-proposition
+  - url: https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG1791.pdf
+    title: Question au Gouvernement n° 1791, Lutte contre les déserts médicaux (avril 2024), réponse de Gabriel Attal
+    outcome: retained
+    source: gabriel-attal-question-au-gouvernement-n-1791-lutte-contre-les-deserts-med
+  - url: https://attalpresident.fr/programme/mesures/sanctuariser-budgets-regaliens
+    title: "Mesure : sanctuariser les budgets et les effectifs du régalien et de l'éducation (attalpresident.fr)"
+    outcome: retained
+    source: gabriel-attal-mesure-sanctuariser-les-budgets-et-les-effectifs-du-regalien
+  - url: https://questions.assemblee-nationale.fr/dyn/17/scrutins/2107 (récupération automatique par data:source fetch)
+    title: Scrutin public n° 2107, première récupération automatique
+    outcome: rejected
+    reason: >-
+      Texte récupéré limité à l'en-tête de la page (402 caractères, sans liste de votes) ; entrée retirée
+      par un retour à l'état précédent du fichier de sources puis remplacée par l'enregistrement du texte
+      extrait du code HTML de la page.
+  - url: https://www.europe1.fr/politique/aide-a-mourir-retailleau-soppose-au-texte-line-renaud-et-gabriel-attal-le-defendent-736337
+    title: "Aide à mourir : Retailleau s'oppose au texte, Line Renaud et Gabriel Attal le défendent (Europe 1)"
+    outcome: inaccessible
+    reason: HTTP 403 (téléchargement et lecture refusés), non contourné ; tribune d'origine non trouvée.
+  - url: https://www.assemblee-nationale.fr/dyn/17/textes/l17t0243_texte-adopte-provisoire.pdf
+    title: Texte adopté n° 243 (deuxième lecture, droit à l'aide à mourir), lu pour décrire les conditions d'accès
+    outcome: rejected
+    reason: Lu pour la description du texte mais non enregistré au registre (version provisoire) ; non utilisé comme source de preuve.
+  - url: https://questions.assemblee-nationale.fr/dyn/17/scrutins/1214
+    title: Scrutin public n° 1214 (déserts médicaux, rétablissement de l'article premier) et n° 1607 (ensemble)
+    outcome: rejected
+    reason: Nom d'Attal absent de toutes les listes (pour, contre, abstention) ; non-participation au vote, non interprétable.
+  - url: https://attalpresident.fr/programme/mesures/relocaliser-productions-critiques
+    title: "Mesure : relocaliser nos productions critiques (attalpresident.fr)"
+    outcome: rejected
+    reason: Relocalisation de productions critiques (dont médicaments) et diversification des fournisseurs ; ne parle ni d'établissement public ni de production publique ; non enregistrée.
+  - url: https://www.elyseescope.com/le-radar/gabriel-attal-securite-violences
+    title: ÉlyséeScope, fiche sécurité de Gabriel Attal
+    outcome: rejected
+    reason: Agrégateur sans source citée ni chiffre ; non ouvert, jamais utilisé comme preuve.
+evidenceAdded:
+  - gabriel-attal-societe-001
+  - gabriel-attal-societe-002
+  - gabriel-attal-societe-003
+  - gabriel-attal-societe-004
+  - gabriel-attal-societe-005
+  - gabriel-attal-societe-006
+  - gabriel-attal-sante-001
+  - gabriel-attal-securite-001
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+  - gabriel-attal-societe-001
+  - gabriel-attal-societe-002
+  - gabriel-attal-societe-003
+  - gabriel-attal-societe-004
+  - gabriel-attal-societe-006
+  - gabriel-attal-sante-001
+  - gabriel-attal-securite-001
+toVerify:
+  - gabriel-attal-societe-005
+contradictions: []
+gaps:
+  - kind: HISTORICAL_ONLY
+    personality: gabriel-attal
+    theme: societe
+    question: societe-uniforme-ecole-publique
+    evidence: [gabriel-attal-societe-001]
+    note: >-
+      Seule la déclaration de politique générale du 30 janvier 2024 (position gouvernementale, généralisation
+      conditionnelle) a été lue ; aucun propos de candidat 2027 sur l'uniforme retrouvé (programme éducation,
+      pages publics, presse). L'annonce personnelle de 2023 comme ministre de l'Éducation n'a pas été lue en
+      source primaire.
+  - kind: NO_OPPOSING_EVIDENCE
+    personality: gabriel-attal
+    theme: societe
+    question: societe-aide-active-a-mourir
+    evidence: [gabriel-attal-societe-002, gabriel-attal-societe-003, gabriel-attal-societe-004]
+    note: >-
+      Aucun propos ni vote contre l'aide à mourir retrouvé (recherches presse et votes nominatifs des trois
+      lectures). La tribune cosignée avec Line Renaud reste inaccessible (gabriel-attal-societe-005).
+  - kind: NOT_FOUND
+    personality: gabriel-attal
+    theme: societe
+    question: societe-signes-religieux-universite
+    note: >-
+      Rien sur les signes religieux à l'université après trois recherches presse, une recherche de
+      scrutins et de propositions de loi à l'Assemblée et la lecture de la proposition de loi n° 886
+      (cadre scolaire et universitaire, sans scrutin trouvé). Les propos d'Attal sur l'abaya concernent
+      l'école (loi de 2004), non l'université, et ne sont pas extrapolés.
+  - kind: NOT_FOUND
+    personality: gabriel-attal
+    theme: sante
+    question: sante-hausse-franchises-medicales
+    note: >-
+      Aucun propos personnel d'Attal sur les franchises médicales : le doublement des montants unitaires
+      (mars 2024) est une décision du gouvernement qu'il dirigeait, sans citation de lui retrouvée ; la
+      déclaration de politique générale du 30 janvier 2024 ne le mentionne que dans les interventions de
+      députés d'opposition ; le plafond de 2026 relève de la ministre de la Santé. Aucun propos du
+      candidat sur la hausse de 2026. Quatre recherches presse, parlement et campagne.
+  - kind: NO_PERSONAL_POSITION
+    personality: gabriel-attal
+    theme: sante
+    question: sante-regulation-installation-medecins
+    evidence: [gabriel-attal-sante-001]
+    note: >-
+      Seule réponse de Premier ministre (avril 2024), ambiguë ; aucun propos de candidat. Attal n'apparaît
+      dans aucune liste des scrutins 1213, 1214 et 1607 de la proposition de loi Garot (avril-mai 2025) :
+      aucun vote nominatif à interpréter. La fiche santé de la campagne ne contient pas de mesure sur
+      l'installation.
+  - kind: NOT_FOUND
+    personality: gabriel-attal
+    theme: sante
+    question: sante-production-publique-medicaments
+    note: >-
+      Aucun propos ni vote d'Attal sur une production publique de médicaments. Seules existent des mesures
+      de relocalisation et de souveraineté (stratégie gouvernementale de février 2024, mesure de campagne
+      « relocaliser nos productions critiques »), qui ne portent pas sur un établissement public. Cinq
+      recherches, trois catégories.
+  - kind: NO_PERSONAL_POSITION
+    personality: gabriel-attal
+    theme: securite
+    question: securite-hausse-effectifs-police
+    evidence: [gabriel-attal-securite-001]
+    note: >-
+      Seule mesure de campagne retrouvée : exclure l'Intérieur de la baisse des effectifs (maintien, pas de
+      hausse chiffrée). La restitution Renaissance « Une République ferme » parle d'une augmentation
+      « massive » passée des effectifs, position de parti. Aucun chiffre de campagne sur les effectifs de
+      police et de gendarmerie ; fiches d'agrégateurs écartées.
+  - kind: NOT_FOUND
+    personality: gabriel-attal
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    note: >-
+      Rien trouvé sur la reconnaissance faciale en temps réel pour la police après quatre recherches
+      (presse, spécialisée, Assemblée nationale, propos publics) et la lecture de la liste des mesures de
+      sécurité de la campagne. La vidéosurveillance algorithmique de la loi JO n'est pas la reconnaissance
+      faciale et n'a pas été prise comme preuve.
+signals: []

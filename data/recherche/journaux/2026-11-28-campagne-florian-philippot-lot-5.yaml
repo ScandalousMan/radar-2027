@@ -1,0 +1,58 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 § 13 bis, lot 5).
+id: 2026-11-28-campagne-florian-philippot-lot-5
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Campagne de couverture 009, lot 5 (THEMATIC ciblé) : pour Florian Philippot, chercher une position
+  personnelle sur sante-hausse-franchises-medicales, sante-production-publique-medicaments,
+  sante-regulation-installation-medecins, numerique-taxe-plateformes, numerique-assouplir-regles-ia, dans
+  les deux sens de la polarité, par des catégories nouvelles (Parlement européen, communiqués et pétitions
+  des Patriotes 2023-2026, tribunes). Sources déjà explorées aux lots précédents non relues.
+startedAt: 2026-11-29
+completedAt: 2026-11-29
+state: completed
+scope:
+  personalities: [florian-philippot]
+  themes: [sante, numerique]
+  questions: [sante-hausse-franchises-medicales, sante-production-publique-medicaments, sante-regulation-installation-medecins, numerique-taxe-plateformes, numerique-assouplir-regles-ia]
+queries:
+  - { at: 2026-11-29, query: "lecture préalable : journaux banque-active et lot 4, positions et preuves de florian-philippot, énoncés des 5 questions", category: EXISTING_CORPUS, tool: read }
+  - { at: 2026-11-29, query: "Philippot Patriotes franchises médicales doublement communiqué", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-29, query: "Philippot Patriotes pénurie médicaments nationaliser laboratoires production publique", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-29, query: "Philippot Patriotes taxe GAFAM plateformes numériques chiffre d'affaires", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-29, query: "Philippot intelligence artificielle AI Act règlement européen Patriotes", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-29, query: "Philippot déserts médicaux médecins installation liberté coercition Patriotes", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-29, query: "les-patriotes.fr recherche interne : franchises, médicaments, GAFAM, intelligence artificielle, médecins", category: PARTY_SITE, tool: curl }
+  - { at: 2026-11-29, query: "les-patriotes.fr recherche interne : pénurie, santé, numérique, plateformes, hôpital, déserts médicaux", category: PARTY_SITE, tool: curl }
+  - { at: 2026-11-29, query: "les-patriotes.fr recherche interne : médicament, laboratoires, taxe, IA, GAFAM taxe, souveraineté sanitaire", category: PARTY_SITE, tool: curl }
+  - { at: 2026-11-29, query: "https://les-patriotes.fr/denoncons-la-directive-europeenne-sur-les-services-numeriques-qui-va-installer-la-censure/", category: PARTY_SITE, tool: curl }
+  - { at: 2026-11-29, query: "https://les-patriotes.fr/non-au-paquet-pharmaceutique-europeen/", category: PARTY_SITE, tool: curl }
+  - { at: 2026-11-29, query: "https://les-patriotes.fr/ni-veran-ni-malhuret-au-ministere-de-la-sante/", category: PARTY_SITE, tool: curl }
+  - { at: 2026-11-29, query: "https://les-patriotes.fr/doliprane-doit-rester-francais/", category: PARTY_SITE, tool: curl }
+  - { at: 2026-11-29, query: "europarl.europa.eu fiche de Florian Philippot et explications de vote écrites (HTTP 403, non contourné)", category: EUROPEAN_PARLIAMENT, tool: curl }
+categoriesExplored: [EXISTING_CORPUS, PARTY_SITE, NATIONAL_MEDIA, EUROPEAN_PARLIAMENT]
+categoriesNotExplored:
+  - { category: FULL_INTERVIEWS, reason: "Déjà explorés aux lots 3 et 4 (consigne de ne pas les relire)." }
+  - { category: ORIGINAL_VIDEOS, reason: "Pas de transcription officielle accessible ; l'agent n'écoute pas l'audio." }
+exhaustive: false
+sourcesConsulted:
+  - { url: "https://les-patriotes.fr/doliprane-doit-rester-francais/", title: "Doliprane doit rester français ! (pétition, 15 octobre 2024)", outcome: retained, source: florian-philippot-doliprane-doit-rester-francais-les-patriotes-petition }
+  - { url: "https://les-patriotes.fr/denoncons-la-directive-europeenne-sur-les-services-numeriques-qui-va-installer-la-censure/", title: "Pétition contre le DSA (2023)", outcome: rejected, reason: "Porte sur la censure des réseaux sociaux, aucun lien avec l'encadrement de l'IA." }
+  - { url: "https://les-patriotes.fr/non-au-paquet-pharmaceutique-europeen/", title: "Pétition paquet pharmaceutique européen (2026)", outcome: rejected, reason: "Porte sur les vaccins ARNm et les pouvoirs de la Commission ; aucun lien avec les trois énoncés santé." }
+  - { url: "https://les-patriotes.fr/ni-veran-ni-malhuret-au-ministere-de-la-sante/", title: "Pétition Ni Véran ni Malhuret", outcome: rejected, reason: "Aucun lien avec les énoncés." }
+  - { url: "https://www.europarl.europa.eu/meps/fr/124831/FLORIAN_PHILIPPOT/home", title: "Fiche eurodéputé", outcome: inaccessible, reason: "HTTP 403 (CloudFront), non contourné." }
+evidenceAdded: [florian-philippot-sante-001]
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified: [florian-philippot-sante-001]
+toVerify:
+  - "Explications de vote écrites de Philippot au Parlement européen 2014-2019 (taxation du numérique) : site europarl en 403."
+contradictions: []
+signals: []
+gaps:
+  - { kind: NOT_FOUND, personality: florian-philippot, theme: sante, question: sante-hausse-franchises-medicales, note: "Aucun propos : recherche de presse, recherche interne du site des Patriotes (franchises, santé, hôpital), plus lots précédents (projet 2026, programme 2022, charte, entretiens) ; aucune position supposée." }
+  - { kind: NOT_FOUND, personality: florian-philippot, theme: sante, question: sante-regulation-installation-medecins, note: "Aucun propos : recherche de presse, recherche interne du site (médecins, déserts médicaux), lots précédents ; seule une pétition sur l'Ordre des médecins existe, sans lien avec l'installation ; aucune position supposée." }
+  - { kind: NOT_FOUND, personality: florian-philippot, theme: numerique, question: numerique-taxe-plateformes, note: "Aucun propos : recherche de presse, recherche interne du site (GAFAM, taxe, plateformes, numérique), Parlement européen en 403 ; aucune position supposée." }
+  - { kind: NOT_FOUND, personality: florian-philippot, theme: numerique, question: numerique-assouplir-regles-ia, note: "Aucun propos sur l'encadrement de l'IA : recherche de presse, site du parti (IA, intelligence artificielle) ; seule la pétition DSA (liberté d'expression) existe, sans lien ; aucune position supposée." }

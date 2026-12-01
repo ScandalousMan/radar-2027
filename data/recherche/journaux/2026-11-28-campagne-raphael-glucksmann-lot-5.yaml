@@ -1,0 +1,251 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis).
+# Raphaël Glucksmann × questions Société et Sécurité (lot 5).
+id: 2026-11-28-campagne-raphael-glucksmann-lot-5
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Campagne de couverture 009, lot 5, mode THEMATIC ciblé : pour Raphaël Glucksmann, chercher des preuves de
+  position personnelle sur societe-aide-active-a-mourir, societe-signes-religieux-universite,
+  societe-uniforme-ecole-publique, securite-reconnaissance-faciale-police, securite-hausse-effectifs-police,
+  puis en bonus numerique-assouplir-regles-ia et sante-regulation-installation-medecins ; les deux sens de la
+  polarité ; votes nominatifs du Parlement européen en piste ; écrire seulement data/recherche/preuves/raphael-glucksmann.yaml,
+  les journaux et les sources via data:source fetch ; jamais personnalites.yaml, signalements.yaml, positions ni questions.
+startedAt: 2026-11-28
+completedAt: 2026-11-28
+state: completed
+scope:
+  personalities: [raphael-glucksmann]
+  themes: [societe, securite, numerique, sante]
+  questions:
+    - societe-aide-active-a-mourir
+    - societe-signes-religieux-universite
+    - societe-uniforme-ecole-publique
+    - securite-reconnaissance-faciale-police
+    - securite-hausse-effectifs-police
+    - numerique-assouplir-regles-ia
+    - sante-regulation-installation-medecins
+queries:
+  - at: 2026-11-28
+    query: "lecture préalable : positions/raphael-glucksmann.yaml (aucune position sur les 7 questions ; securite-pouvoirs-polices-municipales à -1), preuves/raphael-glucksmann.yaml, sources/raphael-glucksmann.yaml, énoncés et polarités des 7 questions, journal 2026-11-22-amorcage-registre"
+    category: EXISTING_CORPUS
+    tool: read
+  - at: 2026-11-28
+    query: "recherche plein texte dans le cache des sources Glucksmann (Acte 1 de Place publique, Réveiller l'Europe 2024, LCP 2026, lettre aux Français, débat franceinfo 2026-11-12) : mourir, fin de vie, religieu, laïcité, uniforme, reconnaissance faciale, biométri, vidéosurveillance, policiers, gendarmes, effectifs, installation des médecins, intelligence artificielle, AI Act, omnibus ; relecture des passages laïcité, police et santé de l'Acte 1"
+    category: CAMPAIGN_SITE
+    tool: grep
+  - at: 2026-11-28
+    query: "Raphaël Glucksmann aide à mourir loi fin de vie vote position"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-28
+    query: "Glucksmann \"aide active à mourir\" OR \"fin de vie\" \"Glucksmann\" interview"
+    category: FULL_INTERVIEWS
+    tool: web_search
+  - at: 2026-11-28
+    query: "Glucksmann \"aide à mourir\" Place publique soutient loi Falorni euthanasie"
+    category: PARTY_SITE
+    tool: web_search
+  - at: 2026-11-28
+    query: "Raphaël Glucksmann fin de vie aide à mourir \"je suis favorable\" OR \"je suis pour\" OR \"je voterai\" (mode étendu)"
+    category: FULL_INTERVIEWS
+    tool: web_search
+  - at: 2026-11-28
+    query: "Glucksmann \"aide à mourir\" 2025 réagit adoption Assemblée nationale (mode étendu) ; lecture de nouvelhay.com (15 juillet 2026) et aleteia.org (30 juin 2026) : aucune mention de Glucksmann"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search+curl
+  - at: 2026-11-28
+    query: "Glucksmann Quotidien 11 mars 2024 fin de vie \"choisir la manière dont il part\" vidéo TMC"
+    category: TV_RADIO_DEBATES
+    tool: web_search
+  - at: 2026-11-28
+    query: "https://toutelatele.ouest-france.fr/quotidien-raphael-glucksmann-emeut-yann-barthes-en-evoquant-la-triste-fin-de-vie-de-ses-parents-163554 (lecture intégrale, enregistrée au registre)"
+    category: NATIONAL_MEDIA
+    tool: curl+data:source
+  - at: 2026-11-28
+    query: "Raphaël Glucksmann reconnaissance faciale espace public interdiction Parlement européen vote"
+    category: EUROPEAN_PARLIAMENT
+    tool: web_search
+  - at: 2026-11-28
+    query: "open letter 45 MEPs Macron Borne Darmanin facial recognition BriefCam AI Act December 2023 signatories Glucksmann"
+    category: EUROPEAN_PARLIAMENT
+    tool: web_search
+  - at: 2026-11-28
+    query: "https://next.ink/118951/45-eurodeputes-france-interdire-reconnaissance-faciale-espace-public/ (lecture intégrale, enregistrée au registre) ; https://siecledigital.fr/2023/12/04/des-eurodeputes-sinquietent-de-lusage-illegal-de-la-reconnaissance-faciale-en-france/"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: curl+data:source
+  - at: 2026-11-28
+    query: "https://www.documentcloud.org/documents/24179768-mep-open-letter-regarding-the-revelations-of-illegal-use-of-facial-recognition-in-france-1 (lettre originale) : HTTP 403 Cloudflare ; https://www.lemonde.fr/pixels/article/2023/12/01/... : HTTP 402 (payant) ; non contournés"
+    category: PERSONAL_SITE
+    tool: curl
+  - at: 2026-11-28
+    query: "europarl.europa.eu PV-9-2021-10-05-RCV (FR xml/pdf/html et EN html), PV-9-2021-10-06-RCV_FR et PV-9-2024-03-13-RCV_FR (votes nominatifs : résolution sur l'IA en droit pénal, vote final de l'AI Act) : HTTP 403, protection du site, non contournée ; howtheyvote.eu/api/votes/135949 (piste seulement : date du vote 2021-10-05, référence A9-0232/2021, pas d'accès aux votes individuels)"
+    category: EUROPEAN_PARLIAMENT
+    tool: curl+WebFetch
+  - at: 2026-11-28
+    query: "Glucksmann \"reconnaissance faciale\" présidentielle 2027 programme police vidéosurveillance algorithmique"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-28
+    query: "Glucksmann reconnaissance faciale \"vidéosurveillance algorithmique\" JO 2024 vote eurodéputé OR candidat"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-11-28
+    query: "Glucksmann uniforme à l'école \"uniforme\" Glucksmann"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-28
+    query: "\"Glucksmann\" \"uniforme\" école \"tenue unique\" OR \"uniforme scolaire\" OR \"port de l'uniforme\""
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-11-28
+    query: "Glucksmann voile université étudiantes interdiction signes religieux enseignement supérieur"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-28
+    query: "\"Glucksmann\" voile \"à l'université\" laïcité \"ne faut pas\" interdire étudiantes interview"
+    category: FULL_INTERVIEWS
+    tool: web_search
+  - at: 2026-11-28
+    query: "Glucksmann laïcité \"signes religieux\" liberté usagers neutralité État voile loi 2004 école (mode étendu)"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-11-28
+    query: "https://www.frontieresmedia.fr/politique/la-laicite-ce-nest-pas-la-police-des-vetements-raphael-glucksmann-soppose-a-linterdiction---19648 : HTTP 429 (contrôle Vercel), non contourné"
+    category: NATIONAL_MEDIA
+    tool: curl
+  - at: 2026-11-28
+    query: "Glucksmann LCI \"l'école doit être un sanctuaire\" signes religieux ostentatoires laïcité novembre 2025 (mode étendu)"
+    category: TV_RADIO_DEBATES
+    tool: web_search
+  - at: 2026-11-28
+    query: "Glucksmann police gendarmerie effectifs \"policiers\" embauche présidentielle 2027 sécurité propositions"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-28
+    query: "\"Glucksmann\" \"plus de policiers\" OR \"recruter des policiers\" OR \"effectifs de police\" OR \"policiers supplémentaires\""
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-11-28
+    query: "Raphaël Glucksmann sécurité programme 2026 police de proximité recrutement policiers entretien (mode étendu)"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-11-28
+    query: "Glucksmann site officiel campagne présidentielle 2027 projet programme mesures fin de vie sécurité (mode étendu)"
+    category: CAMPAIGN_SITE
+    tool: web_search
+  - at: 2026-11-28
+    query: "https://monvote2027.fr/candidat/glucksmann (agrégateur : aide à mourir, signes religieux, uniforme, reconnaissance faciale) ; https://politiwiki.fr/wiki/Rapha%C3%ABl_Glucksmann ; https://www.elyseescope.com/le-radar/raphael-glucksmann-securite-2027"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_fetch+curl
+  - at: 2026-11-28
+    query: "Glucksmann \"omnibus numérique\" OR \"report de l'AI Act\" OR \"simplification\" règles IA européennes position affaiblir AI Act"
+    category: EUROPEAN_PARLIAMENT
+    tool: web_search
+  - at: 2026-11-28
+    query: "Glucksmann régulation installation des médecins déserts médicaux zones surdotées proposition Garot"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+categoriesExplored: [EXISTING_CORPUS, CAMPAIGN_SITE, PARTY_SITE, NATIONAL_MEDIA, FULL_INTERVIEWS, TV_RADIO_DEBATES, EUROPEAN_PARLIAMENT, ASSEMBLEE_NATIONALE, SPECIALIZED_PUBLICATIONS, PERSONAL_SITE]
+categoriesNotExplored:
+  - category: ORIGINAL_VIDEOS
+    reason: "Émission Quotidien du 2024-03-11 et interview LCI de novembre 2025 repérées mais sans transcription officielle ; l'agent n'écoute pas l'audio."
+  - category: SOCIAL_MEDIA
+    reason: "Messages X de Glucksmann ou de LCI non ouverts : sous authentification ou non indexés."
+exhaustive: false
+sourcesConsulted:
+  - url: https://toutelatele.ouest-france.fr/quotidien-raphael-glucksmann-emeut-yann-barthes-en-evoquant-la-triste-fin-de-vie-de-ses-parents-163554
+    title: "Quotidien : Raphaël Glucksmann émeut Yann Barthès en évoquant la triste fin de vie de ses parents (Toutelatele, 2024-03-11)"
+    outcome: retained
+    source: raphael-glucksmann-quotidien-raphael-glucksmann-emeut-yann-barthes-en-evoquant
+  - url: https://next.ink/118951/45-eurodeputes-france-interdire-reconnaissance-faciale-espace-public/
+    title: "AI Act et reconnaissance faciale : la France interpelée par 45 eurodéputés (Next, 2023-12-05)"
+    outcome: retained
+    source: raphael-glucksmann-ai-act-et-reconnaissance-faciale-la-france-interpelee-par-45
+  - url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+    title: "Acte un, notre vision pour la France (Place publique, 2025) : relecture ciblée"
+    outcome: retained
+    source: raphael-glucksmann-place-publique-acte-1
+  - url: https://siecledigital.fr/2023/12/04/des-eurodeputes-sinquietent-de-lusage-illegal-de-la-reconnaissance-faciale-en-france/
+    title: "Des eurodéputés s'inquiètent de l'usage illégal de la reconnaissance faciale en France (Siècle Digital, 2023-12-04)"
+    outcome: rejected
+    reason: "Reprend la même lettre sans liste de signataires : n'apporte rien sur Glucksmann."
+  - url: https://www.documentcloud.org/documents/24179768-mep-open-letter-regarding-the-revelations-of-illegal-use-of-facial-recognition-in-france-1
+    title: "Lettre ouverte des eurodéputés (DocumentCloud)"
+    outcome: inaccessible
+    reason: "HTTP 403 (Cloudflare) ; non contourné."
+  - url: https://www.lemonde.fr/pixels/article/2023/12/01/videosurveillance-et-reconnaissance-faciale-des-deputes-europeens-interpellent-macron-dans-une-lettre-ouverte_6203349_4408996.html
+    title: "Vidéosurveillance et reconnaissance faciale : des députés européens interpellent Macron (Le Monde, 2023-12-01)"
+    outcome: inaccessible
+    reason: "HTTP 402, article payant ; non contourné."
+  - url: https://www.europarl.europa.eu/doceo/document/PV-9-2021-10-05-RCV_FR.html
+    title: "Résultats des votes par appel nominal du 2021-10-05 (résolution sur l'IA en droit pénal, A9-0232/2021)"
+    outcome: inaccessible
+    reason: "HTTP 403 (protection du site, également pour PV-9-2021-10-06 et PV-9-2024-03-13) ; non contourné."
+  - url: https://howtheyvote.eu/api/votes/135949
+    title: "HowTheyVote.eu : vote final A9-0232/2021 (piste)"
+    outcome: rejected
+    reason: "Base tierce : confirme la date du vote (2021-10-05) et renvoie au PV officiel, mais ne donne pas les votes individuels ; jamais preuve."
+  - url: https://monvote2027.fr/candidat/glucksmann
+    title: "Raphaël Glucksmann : programme et positions (MonVote2027)"
+    outcome: rejected
+    reason: "Agrégateur (aggregatorDomains) : piste seulement. Attribue « tout à fait pour » à l'aide à mourir sur la base d'un vote du groupe socialiste à l'Assemblée (LCP), non d'un propos personnel, et lit comme « pour » une lettre demandant l'interdiction de la reconnaissance faciale (polarité inversée)."
+  - url: https://politiwiki.fr/wiki/Rapha%C3%ABl_Glucksmann
+    title: "Raphaël Glucksmann (PolitiWiki)"
+    outcome: rejected
+    reason: "Compilation de type wiki : piste. Attribue à Glucksmann « L'école doit être un sanctuaire où il n'y a pas de manifestation de signes religieux ou ostentatoires » (renvoi à un message X de LCI, novembre 2025), propos sur l'école et non sur l'université ; original non retrouvé."
+  - url: https://www.frontieresmedia.fr/politique/la-laicite-ce-nest-pas-la-police-des-vetements-raphael-glucksmann-soppose-a-linterdiction---19648
+    title: "« La laïcité, ce n'est pas la police des vêtements » (Frontières)"
+    outcome: inaccessible
+    reason: "HTTP 429 (contrôle anti-robot Vercel) ; non contourné. Piste : titre portant sur l'opposition à l'interdiction générale du voile proposée par le RN (date et contenu non vérifiés)."
+  - url: https://www.elyseescope.com/le-radar/raphael-glucksmann-securite-2027
+    title: "Raphaël Glucksmann et la sécurité : ses positions pour 2027 (Elysée Scope)"
+    outcome: rejected
+    reason: "Synthèse tierce non sourcée : parle d'une « augmentation des budgets » de la police sans chiffre ni source, rien sur les effectifs ni sur un pourcentage."
+  - url: https://www.nouvelhay.com/fr/2026/07/lassemblee-nationale-adopte-une-loi-historique-sur-laide-a-mourir-reactions-en-cascade-des-differents-bords-politiques-ce-mercredi-15-juillet-2026-avec-291-deputes-pour-et-241-deputes-contre/
+    title: "Adoption de la loi sur l'aide à mourir : réactions (Nouvel Hay, 2026-07-15)"
+    outcome: rejected
+    reason: "Aucune mention de Glucksmann."
+evidenceAdded:
+  - raphael-glucksmann-societe-001
+  - raphael-glucksmann-securite-001
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+  - raphael-glucksmann-societe-001
+  - raphael-glucksmann-securite-001
+toVerify:
+  - "raphael-glucksmann-securite-001 : lire la lettre originale des 45 eurodéputés (DocumentCloud, bloqué) ou l'article du Monde du 2023-12-01 (payant) pour confirmer la signature de Glucksmann ; relever ses votes nominatifs au Parlement européen dans les PV officiels (résolution A9-0232/2021 du 2021-10-05 ; AI Act, vote final de mars 2024 et amendements sur l'identification biométrique ; omnibus numérique 2026) : europarl.europa.eu renvoie 403 aux requêtes automatiques."
+  - "raphael-glucksmann-societe-001 : écouter l'émission Quotidien du 2024-03-11 (TMC) ou obtenir une transcription ; chercher un propos de 2025-2026 sur la loi d'aide à mourir pour corroborer (CURRENT)."
+  - "Pistes : message X de LCI (novembre 2025) rapportant « L'école doit être un sanctuaire où il n'y a pas de manifestation de signes religieux ou ostentatoires » (école, pas université) ; article Frontières sur l'opposition à l'interdiction générale du voile (date et contenu inconnus)."
+contradictions: []
+gaps:
+  - kind: HISTORICAL_ONLY
+    personality: raphael-glucksmann
+    theme: societe
+    question: societe-aide-active-a-mourir
+    evidence: [raphael-glucksmann-societe-001]
+    note: "Un seul propos, mars 2024, rapporté par la presse ; aucun propos récent (2025-2026) trouvé après les votes de l'Assemblée (il n'est pas député) ni dans le programme, le livre ou la lettre aux Français 2026."
+  - kind: NOT_FOUND
+    personality: raphael-glucksmann
+    theme: societe
+    question: societe-signes-religieux-universite
+    note: "Aucun propos sur les étudiants ou l'enseignement supérieur dans le cache (Acte 1 : « Garantir la laïcité à l'école » ; débat franceinfo : éducation primaire/secondaire) ni dans 8 requêtes sur 6 catégories. Seule une piste secondaire (wiki) porte sur l'école, non vérifiée. Cette absence ne vaut ni neutralité ni opposition."
+  - kind: NOT_FOUND
+    personality: raphael-glucksmann
+    theme: societe
+    question: societe-uniforme-ecole-publique
+    note: "Aucun propos trouvé après 7 requêtes sur 5 catégories (Acte 1, débat franceinfo du 2026-11-12 sur l'école, presse, agrégateurs) ; MonVote2027 lui-même indique « position inconnue »."
+  - kind: PRIMARY_INACCESSIBLE
+    personality: raphael-glucksmann
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    evidence: [raphael-glucksmann-securite-001]
+    note: "Lettre originale (DocumentCloud), article du Monde et procès-verbaux de votes nominatifs du Parlement européen inaccessibles (403/402) ; seule la reprise de Next (décembre 2023) établit la cosignature. Aucun propos de campagne 2026 trouvé."
+  - kind: NOT_FOUND
+    personality: raphael-glucksmann
+    theme: securite
+    question: securite-hausse-effectifs-police
+    note: "Acte 1 : améliorer les conditions de travail, recentrer les missions et revaloriser les carrières des policiers et gendarmes, renforts ciblés (narcotrafic), mais aucune hausse chiffrée ni générale des effectifs ; aucune mesure en pourcentage trouvée en 8 requêtes sur 5 catégories. Une synthèse tierce (Elysée Scope) parle d'une hausse des budgets, non sourcée."
+signals: []

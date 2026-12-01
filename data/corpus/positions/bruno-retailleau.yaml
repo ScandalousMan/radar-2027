@@ -1447,3 +1447,41 @@
   reviewer: adrien
   reviewedAt: 2026-11-28
   reviewedHash: sha256:3efeafd6126e033aad8619859007c07dbf9002665cfdf45fa6b94a315c52a030
+
+# Campagne de couverture 009, lot 5 (2026-11-29) : positions transcrites par l'agent depuis les preuves
+# primaires de data/recherche (journaux 2026-11-28-campagne-*-lot-5).
+
+- question: securite-reconnaissance-faciale-police
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - bruno-retailleau-proposition-de-loi-n-505-2022-2023-relative-a-la-reconnaissa
+    - bruno-retailleau-scrutin-public-n-299-du-12-juin-2023-au-senat-proposition-de
+  quote: "La reconnaissance des personnes physiques sur la base de leurs données biométriques en temps réel dans l'espace public et dans les espaces accessibles au public est interdite."
+  quoteSource: bruno-retailleau-proposition-de-loi-n-505-2022-2023-relative-a-la-reconnaissa
+  justification: "Cosignataire de la PPL Sénat n° 505 (avril 2023), dont l'article 1er pose l'interdiction de principe, et vote « pour » au scrutin n° 299 (12 juin 2023) ; le texte ouvre des dérogations expérimentales étroites, d'où −1 et non −2."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-11-29
+  reviewer: adrien
+  reviewedAt: 2026-11-29
+  reviewedHash: sha256:f815bf526ecb1386e13f927e24e0bd583c1485206edbeaf5073571f93ddbba16
+
+- question: numerique-logiciels-libres-administration
+  value: 1
+  evidence: programme
+  sources:
+    - bruno-retailleau-projet-retailleau-2027-mesure-10-01-proteger-les-donnees-sen
+  quote: "toutes les applications d'IA liées aux fonctions régaliennes, aux fonctions sensibles des opérateurs d'importance vitale et aux infrastructures critiques devront être hébergées sur des offres de type SecNumCloud, intégralement sous juridiction européenne"
+  quoteSource: bruno-retailleau-projet-retailleau-2027-mesure-10-01-proteger-les-donnees-sen
+  justification: "Projet 2027 (mesure 10.01, octobre 2026) : hébergement sous juridiction européenne imposé, mais seulement aux applications d'IA régaliennes et critiques, donc plus étroit que l'énoncé."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-11-29
+  reviewer: adrien
+  reviewedAt: 2026-11-29
+  reviewedHash: sha256:fc3d79b57f4e61de3403d2536ae4c4dce0c44db8f7aaf152b53a46ecb6c6056e

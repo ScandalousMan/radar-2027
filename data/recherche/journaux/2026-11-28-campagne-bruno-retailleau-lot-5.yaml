@@ -1,0 +1,559 @@
+# Journal de mission (spec 008, FR-029 ; campagne de couverture spec 009, lot 5).
+# Requêtes et sources effectivement consultées. Mode THEMATIC ciblé sur Sécurité, Santé et Numérique.
+id: 2026-11-28-campagne-bruno-retailleau-lot-5
+mode: THEMATIC
+author: claude
+model: sonnet
+request: 'Mission THEMATIC ciblée, campagne de couverture 009, lot 5, pour Bruno Retailleau : chercher
+  des preuves de position personnelle (VERIFIED_QUOTE de qualité A ou B, lien direct avec l''énoncé) sur
+  huit questions encore sans position ou presque (securite-hausse-effectifs-police, securite-pouvoirs-polices-municipales,
+  securite-reconnaissance-faciale-police, sante-hausse-franchises-medicales, sante-production-publique-medicaments,
+  sante-regulation-installation-medecins, numerique-logiciels-libres-administration, numerique-taxe-plateformes),
+  dans les deux sens de la polarité, avec les angles nouveaux du Sénat (scrutins nominatifs, cosignatures,
+  explications de vote), du ministère de l''Intérieur 2024-2025, des programmes et livrets 2026 ; chercher
+  le compte rendu officiel de l''audition d''octobre 2024 pour corroborer securite-001. Ne pas écrire
+  dans personnalites.yaml, signalements.yaml, positions/ ni questions/ ; pas de commit.'
+startedAt: '2026-11-28'
+completedAt: '2026-11-28'
+state: completed
+scope:
+  personalities:
+  - bruno-retailleau
+  themes:
+  - securite
+  - sante
+  - numerique
+  questions:
+  - securite-hausse-effectifs-police
+  - securite-pouvoirs-polices-municipales
+  - securite-reconnaissance-faciale-police
+  - sante-hausse-franchises-medicales
+  - sante-production-publique-medicaments
+  - sante-regulation-installation-medecins
+  - numerique-logiciels-libres-administration
+  - numerique-taxe-plateformes
+queries:
+- at: '2026-11-28'
+  query: 'lecture préalable : positions/bruno-retailleau.yaml, preuves/bruno-retailleau.yaml (preuve securite-001
+    et sante-regulation lot 4), journaux 2026-11-27 (banque active) et 2026-11-28 (lot 4), questions securite/sante/numerique
+    (énoncés exacts), sources/bruno-retailleau.yaml'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-11-28'
+  query: 'recherche plein texte dans les textes en cache des sources Retailleau : reconnaissance faciale,
+    franchises, polices municipales, logiciels libres, taxe sur les services numériques, plateformes numériques,
+    installation des médecins, médicaments'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: '2026-11-28'
+  query: Retailleau polices municipales projet de loi Assemblée nationale compte rendu commission des
+    lois audition ministre de l'Intérieur octobre 2024
+  category: ASSEMBLEE_NATIONALE
+  tool: WebSearch
+- at: '2026-11-28'
+  query: '"Audition de M. Bruno Retailleau, ministre de l''Intérieur" commission des lois Assemblée nationale
+    compte rendu octobre 2024 policiers municipaux (site assemblee-nationale.fr)'
+  category: ASSEMBLEE_NATIONALE
+  tool: WebSearch
+- at: '2026-11-28'
+  query: 'https://www.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2025PO59051N002.html (compte rendu
+    n° 2 de la commission des lois, audition du 2 octobre 2024 : passage sur les polices municipales)'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:source fetch
+- at: '2026-11-28'
+  query: 'https://www.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2025PO59051N007.html (audition du
+    22 octobre 2024 sur le PLF 2025 : effectifs police, reconnaissance faciale, polices municipales)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl + lecture
+- at: '2026-11-28'
+  query: Retailleau polices municipales Beauvau 2025 "polices municipales" pouvoirs judiciaires projet
+    de loi ministre de l'Intérieur annonce OPJ APJ
+  category: GOVERNMENT
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Retailleau candidat police municipale pouvoirs "police municipale" entretien 2026 sécurité proposition
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Retailleau polices municipales Sartrouville 2 septembre 2025 discours projet de loi interieur.gouv.fr
+  category: GOVERNMENT
+  tool: WebSearch
+- at: '2026-11-28'
+  query: https://www.banquedesterritoires.fr/bruno-retailleau-donne-un-cap-la-securite-du-quotidien (discours
+    du 25 octobre 2024)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebFetch
+- at: '2026-11-28'
+  query: 'https://www.vie-publique.fr/discours/298589-bruno-retailleau-14052025-cnews-ordre-public (entretien
+    CNews du 14 mai 2025 : page vide à la récupération)'
+  category: GOVERNMENT
+  tool: WebFetch
+- at: '2026-11-28'
+  query: https://www.vie-publique.fr/discours/295644-bruno-retailleau-02102024-ordre-public (page vide
+    à la récupération)
+  category: GOVERNMENT
+  tool: curl
+- at: '2026-11-28'
+  query: Retailleau reconnaissance faciale police espace public vidéosurveillance algorithmique
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Retailleau "reconnaissance faciale" sénateur OR ministre OR candidat
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Sénat proposition de loi reconnaissance biométrique espace public Daubresse de Belenet 2023 signataires
+  category: SENAT
+  tool: WebSearch
+- at: '2026-11-28'
+  query: https://www.senat.fr/leg/ppl22-505.html (texte déposé, signataires, articles 1 à 6)
+  category: SENAT
+  tool: data:source fetch
+- at: '2026-11-28'
+  query: https://www.senat.fr/scrutin-public/2022/scr2022-299.html (scrutin n° 299 du 12 juin 2023, ensemble
+    de la PPL reconnaissance biométrique)
+  category: SENAT
+  tool: data:source fetch
+- at: '2026-11-28'
+  query: https://www.senat.fr/leg/tas22-128.html (texte adopté par le Sénat le 12 juin 2023)
+  category: SENAT
+  tool: data:source fetch
+- at: '2026-11-28'
+  query: https://www.senat.fr/cra/s20230612/s20230612_0.html (compte rendu de la séance du 12 juin 2023,
+    interventions et numéro de scrutin)
+  category: SENAT
+  tool: WebFetch
+- at: '2026-11-28'
+  query: 'livret LR « L''IA au service des Français » (juillet 2026), texte en cache : passage sur la
+    vision par ordinateur et l''interdiction de la reconnaissance faciale en temps réel'
+  category: PARTY_SITE
+  tool: lecture du cache
+- at: '2026-11-28'
+  query: Retailleau candidat 2027 sécurité programme "policiers" "gendarmes" supplémentaires recruter
+    effectifs police augmenter
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Retailleau loi cadre sécurité 2027 mesures police nationale effectifs "pas d'augmentation" OR
+    "recruter" OR "création de postes"
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Retailleau "10 000" OR "10 %" policiers gendarmes supplémentaires effectifs police quinquennat
+    promesse candidat présidentielle
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Retailleau plan renforcement police justice mai 2026 "10 000" postes police nationale réduction
+    effectifs administration centrale
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-28'
+  query: 'avecretailleau.fr/projet : pages des 12 thèmes publiés et FAQ (60 questions) téléchargées et
+    lues ; thèmes Sécurité et Santé « à venir »'
+  category: CAMPAIGN_SITE
+  tool: curl + lecture
+- at: '2026-11-28'
+  query: https://www.avecretailleau.fr/projet/mesure/acheter-europeen-pour-les-besoins-numeriques-essentiels-de
+    (mesure 10.12)
+  category: CAMPAIGN_SITE
+  tool: data:source fetch
+- at: '2026-11-28'
+  query: https://www.avecretailleau.fr/projet/mesure/proteger-les-donnees-sensibles-sous-juridiction-europeenne
+    (mesure 10.01)
+  category: CAMPAIGN_SITE
+  tool: data:source fetch
+- at: '2026-11-28'
+  query: https://www.avecretailleau.fr/projet/faq (FAQ, Q9 santé) ; texte complet des réponses enregistré
+    avec --from-file car le cache automatique est tronqué
+  category: CAMPAIGN_SITE
+  tool: data:source fetch
+- at: '2026-11-28'
+  query: 'https://votons-2027.fr/candidats/retailleau/programme/sante et /programme (piste d''agrégateur
+    : thèmes santé et sécurité « à venir », renvoi vers avecretailleau.fr)'
+  category: CAMPAIGN_SITE
+  tool: WebFetch
+- at: '2026-11-28'
+  query: 'https://www.elyseescope.com/le-radar/bruno-retailleau-sante-2027 (piste d''agrégateur : aucune
+    URL primaire, rien sur les franchises)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebFetch
+- at: '2026-11-28'
+  query: Retailleau franchises médicales doublement PLFSS Sénat explication de vote groupe LR
+  category: SENAT
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Retailleau franchises médicales "je ne suis pas favorable" OR "pas question" OR "contre" doublement
+    franchises AME 2 septembre Matignon
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Retailleau "franchises" santé "les Français" "AME" Bayrou Matignon déclaration sortie
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Retailleau "franchises médicales" Français "pas" augmenter déclaration président LR Bayrou septembre
+    2025 AME économies
+  category: NATIONAL_MEDIA
+  tool: WebSearch (extended)
+- at: '2026-11-28'
+  query: '"Retailleau" "franchises" "médicales" "je suis opposé" OR "je refuse" OR "nous refusons" OR
+    "pas aux Français" AME plutôt'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-28'
+  query: republicains.fr Retailleau franchises médicales AME communiqué Les Républicains refus doublement
+    franchises
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-11-28'
+  query: https://www.publicsenat.fr/actualites/sante/hausse-des-franchises-medicales-la-methode-bayrou-heurte-egalement-au-senat
+    (5 septembre 2025)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: data:source fetch
+- at: '2026-11-28'
+  query: https://www.lequotidiendumedecin.fr/sante-societe/politique-de-sante/franchises-ame-fraudes-trois-dossiers-sensibles-trancher
+    (derrière paywall, non contourné)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebFetch
+- at: '2026-11-28'
+  query: Sénat PLFSS 2024 franchises médicales amendement doublement franchises scrutin public sénateurs
+    LR vote novembre 2023
+  category: SENAT
+  tool: WebSearch
+- at: '2026-11-28'
+  query: 'https://www.publicsenat.fr/actualites/sante/le-gouvernement-na-pas-tranche-la-piste-dune-hausse-des-franchises-medicales-enflamme-le-senat
+    (amendement n° 273 : consultation des commissions avant toute modification des franchises)'
+  category: SENAT
+  tool: WebFetch
+- at: '2026-11-28'
+  query: 'balayage des titres des scrutins publics du Sénat des sessions 2022-2023 (n° 1 à 330) et 2023-2024
+    (n° 1 à 260) pour les amendements et textes portant sur franchises, numérique, polices municipales,
+    biométrie : aucun scrutin nominatif sur les franchises (l''amendement n° 273 de novembre 2023 n''a
+    pas fait l''objet d''un scrutin public)'
+  category: SENAT
+  tool: curl + lecture
+- at: '2026-11-28'
+  query: Retailleau régulation installation des médecins coercition "liberté d'installation" déserts médicaux
+    déclaration
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Sénat scrutin proposition de loi Valletoux accès aux soins régulation installation médecins vote
+    Les Républicains Sénat 2023 2024 scrutin public
+  category: SENAT
+  tool: WebSearch
+- at: '2026-11-28'
+  query: https://www.publicsenat.fr/actualites/sante/acces-aux-soins-le-senat-ferme-la-porte-a-la-regulation-de-linstallation-des-medecins
+    (24 octobre 2023)
+  category: SENAT
+  tool: WebFetch
+- at: '2026-11-28'
+  query: 'https://www.senat.fr/scrutin-public/2023/scr2023-9.html à scr2023-13.html et scr2023-15.html
+    (scrutins du 24 et 25 octobre 2023 sur les amendements d''installation) : lecture des listes nominatives
+    du groupe LR'
+  category: SENAT
+  tool: curl + lecture
+- at: '2026-11-28'
+  query: https://www.senat.fr/amendements/2023-2024/49/Amdt_185.html, Amdt_128.html, Amdt_44.html, Amdt_2.html,
+    Amdt_78.html (texte des amendements)
+  category: SENAT
+  tool: data:source fetch / curl
+- at: '2026-11-28'
+  query: Retailleau jeunes médecins "dix ans" zone sous-dotée obligation exercer déserts médicaux republicains.fr
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Les Républicains livret santé 2026 Retailleau propositions franchises médicaments déserts médicaux
+    "Nos propositions pour la France" santé
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Retailleau pénurie médicaments relocalisation production "pôle public" OR "établissement public"
+    OR "souveraineté sanitaire" médicaments essentiels
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Retailleau "pôle public du médicament" OR "production publique de médicaments" OR "médicaments
+    essentiels" Sénat vote proposition de loi communiste
+  category: SENAT
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Retailleau taxe GAFA taxe sur les services numériques position Sénat LR PLF 2026 hausse TSN
+  category: SENAT
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Sénat scrutin public taxe sur les services numériques 2019 projet de loi GAFA vote sénateurs
+    Retailleau
+  category: SENAT
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Bruno Retailleau "géants du numérique" taxer OR taxe OR impôt chiffre d'affaires
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Retailleau "taxe Gafa" OR "taxe GAFA" OR "taxe sur les services numériques" Trump droits de douane
+    réponse
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Sénat projet de loi de finances 2024 amendement taxe sur les services numériques relèvement taux
+    scrutin public rejeté OR adopté novembre 2023
+  category: SENAT
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Retailleau logiciels libres administration souveraineté numérique Microsoft Cloud Act sénateur
+    commission d'enquête commande publique
+  category: SENAT
+  tool: WebSearch
+- at: '2026-11-28'
+  query: Retailleau logiciels libres OR "open source" administration "cloud souverain" OR "préférence
+    européenne" numérique État commande publique déclaration
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+categoriesExplored:
+- EXISTING_CORPUS
+- ASSEMBLEE_NATIONALE
+- SENAT
+- GOVERNMENT
+- CAMPAIGN_SITE
+- PARTY_SITE
+- NATIONAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+categoriesNotExplored:
+- category: FULL_INTERVIEWS
+  reason: Aucun entretien intégral de 2026 sur la sécurité, la santé ou le numérique retrouvé en texte
+    ; l'entretien CNews du 14 mai 2025 (vie-publique.fr) n'a pas pu être récupéré (page vide).
+- category: ORIGINAL_VIDEOS
+  reason: L'agent n'écoute pas l'audio ; la sortie de Matignon du 2 septembre 2025 (franchises) n'existe
+    ici que comme paraphrase de presse.
+- category: SOCIAL_MEDIA
+  reason: 'Réseaux sociaux (X) non consultés : réactions probables de septembre 2025 sur les franchises
+    non retrouvées.'
+- category: PERSONAL_SITE
+  reason: Pas de site personnel distinct du site de campagne avecretailleau.fr, consulté en CAMPAIGN_SITE.
+- category: EUROPEAN_PARLIAMENT
+  reason: Sans objet pour les huit questions.
+exhaustive: false
+sourcesConsulted:
+- url: https://www.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2025PO59051N002.html
+  title: 'Commission des lois de l''Assemblée nationale, compte rendu n° 2 : audition de M. Bruno Retailleau
+    (2 octobre 2024)'
+  outcome: retained
+  source: bruno-retailleau-commission-des-lois-de-l-assemblee-nationale-compte-rendu-n
+- url: https://www.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2025PO59051N007.html
+  title: 'Commission des lois, compte rendu n° 7 : audition du 22 octobre 2024 sur le PLF 2025 (aucune
+    hausse d''effectifs de police annoncée ; « nous avons déjà atteint 80 % de l''objectif fixé par la
+    LOPMI » ; pas de propos sur la reconnaissance faciale en temps réel)'
+  outcome: rejected
+- url: https://www.senat.fr/leg/ppl22-505.html
+  title: Proposition de loi n° 505 (2022-2023) relative à la reconnaissance biométrique dans l'espace
+    public
+  outcome: retained
+  source: bruno-retailleau-proposition-de-loi-n-505-2022-2023-relative-a-la-reconnaissa
+- url: https://www.senat.fr/scrutin-public/2022/scr2022-299.html
+  title: Scrutin public n° 299 du 12 juin 2023 au Sénat
+  outcome: retained
+  source: bruno-retailleau-scrutin-public-n-299-du-12-juin-2023-au-senat-proposition-de
+- url: https://www.senat.fr/leg/tas22-128.html
+  title: Texte adopté n° 128 (2022-2023) par le Sénat
+  outcome: retained
+  source: bruno-retailleau-texte-adopte-n-128-2022-2023-par-le-senat-le-12-juin-2023-re
+- url: https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf
+  title: Livret LR « L'IA au service des Français » (juillet 2026), déjà au registre
+  outcome: retained
+  source: bruno-retailleau-nos-propositions-pour-la-france-l-ia-au-service-des-francais
+- url: https://www.publicsenat.fr/actualites/sante/hausse-des-franchises-medicales-la-methode-bayrou-heurte-egalement-au-senat
+  title: 'Hausse des franchises médicales : la méthode Bayrou heurte également au Sénat (Public Sénat,
+    5 septembre 2025)'
+  outcome: retained
+  source: bruno-retailleau-hausse-des-franchises-medicales-la-methode-bayrou-heurte-ega
+- url: https://www.senat.fr/scrutin-public/2023/scr2023-10.html
+  title: Scrutin public n° 10 du 24 octobre 2023 au Sénat (amendement n° 185 rect.)
+  outcome: retained
+  source: bruno-retailleau-scrutin-public-n-10-du-24-octobre-2023-au-senat-amendement-n
+- url: https://www.senat.fr/scrutin-public/2023/scr2023-11.html
+  title: Scrutin public n° 11 du 24 octobre 2023 au Sénat (amendement n° 128 rect.)
+  outcome: retained
+  source: bruno-retailleau-scrutin-public-n-11-du-24-octobre-2023-au-senat-amendement-n
+- url: https://www.senat.fr/scrutin-public/2023/scr2023-12.html
+  title: Scrutin public n° 12 du 24 octobre 2023 au Sénat (amendement n° 44 rect. bis)
+  outcome: retained
+  source: bruno-retailleau-scrutin-public-n-12-du-24-octobre-2023-au-senat-amendement-n
+- url: https://www.senat.fr/amendements/2023-2024/49/Amdt_185.html
+  title: Amendement n° 185 rect. (Souyris), texte officiel
+  outcome: retained
+  source: bruno-retailleau-amendement-n-185-rect-souyris-ppl-acces-aux-soins-senat-text
+- url: https://www.senat.fr/amendements/2023-2024/49/Amdt_128.html
+  title: Amendement n° 128 rect. (Brulin), texte officiel
+  outcome: retained
+  source: bruno-retailleau-amendement-n-128-rect-brulin-ppl-acces-aux-soins-senat-texte
+- url: https://www.senat.fr/amendements/2023-2024/49/Amdt_44.html
+  title: Amendement n° 44 rect. bis (Sautarel), texte officiel
+  outcome: retained
+  source: bruno-retailleau-amendement-n-44-rect-bis-sautarel-ppl-acces-aux-soins-senat
+- url: https://www.avecretailleau.fr/projet/mesure/acheter-europeen-pour-les-besoins-numeriques-essentiels-de
+  title: Projet Retailleau 2027, mesure 10.12 Acheter européen pour les besoins numériques essentiels
+    de l'État
+  outcome: retained
+  source: bruno-retailleau-projet-retailleau-2027-mesure-10-12-acheter-europeen-pour-le
+- url: https://www.avecretailleau.fr/projet/mesure/proteger-les-donnees-sensibles-sous-juridiction-europeenne
+  title: Projet Retailleau 2027, mesure 10.01 Protéger les données sensibles sous juridiction européenne
+  outcome: retained
+  source: bruno-retailleau-projet-retailleau-2027-mesure-10-01-proteger-les-donnees-sen
+- url: https://www.avecretailleau.fr/projet/faq#q9
+  title: Projet Retailleau 2027, FAQ (texte complet des réponses, Q9 santé)
+  outcome: retained
+  source: bruno-retailleau-faq-projet-retailleau-2027-reponses
+- url: https://www.avecretailleau.fr/projet/faq
+  title: 'Projet Retailleau 2027, FAQ : première source enregistrée, texte en cache tronqué (réponses
+    repliées) ; doublon de fait de la précédente, à ne pas utiliser pour une citation'
+  outcome: retained
+  source: bruno-retailleau-projet-retailleau-2027-questions-frequentes-faq-60-questions
+- url: https://votons-2027.fr/candidats/retailleau/programme/sante
+  title: 'Votons 2027, programme Retailleau (agrégateur) : piste seulement ; santé « à venir »'
+  outcome: rejected
+- url: https://www.elyseescope.com/le-radar/bruno-retailleau-sante-2027
+  title: 'ÉlyséeScope, Retailleau et la santé (agrégateur) : piste seulement, aucune URL primaire'
+  outcome: rejected
+- url: https://www.elyseescope.com/candidat/bruno-retailleau/plan-de-renforcement-de-la-police-et-de-la-justice-mai-2026
+  title: 'ÉlyséeScope, « Plan de renforcement de la police et de la justice mai 2026 » (agrégateur) :
+    piste (10 000 postes de police nationale sur cinq ans, renvoi non vérifié au Figaro) ; non ouvert'
+  outcome: rejected
+- url: https://www.lequotidiendumedecin.fr/sante-societe/politique-de-sante/franchises-ame-fraudes-trois-dossiers-sensibles-trancher
+  title: Le Quotidien du médecin, 12 septembre 2025 (franchises, AME, fraudes)
+  outcome: inaccessible
+  reason: Article derrière un abonnement, non contourné ; seul le chapeau est lisible et ne cite pas Retailleau.
+- url: https://www.lequotidiendumedecin.fr/sante-societe/politique-de-sante/economies-le-contre-budget-lr-sinteresse-la-sante
+  title: Le Quotidien du médecin, 1er décembre 2023 (contre-budget LR, santé)
+  outcome: inaccessible
+  reason: Article derrière un abonnement, non contourné.
+- url: https://www.vie-publique.fr/discours/298589-bruno-retailleau-14052025-cnews-ordre-public
+  title: Vie-publique, entretien CNews du 14 mai 2025
+  outcome: inaccessible
+  reason: Contenu vide à la récupération automatique (page non rendue).
+- url: https://www.banquedesterritoires.fr/bruno-retailleau-donne-un-cap-la-securite-du-quotidien
+  title: Banque des Territoires, discours du 25 octobre 2024 (montée en puissance des polices municipales)
+  outcome: rejected
+- url: https://www.publicsenat.fr/actualites/sante/acces-aux-soins-le-senat-ferme-la-porte-a-la-regulation-de-linstallation-des-medecins
+  title: 'Public Sénat, 24 octobre 2023 : piste ayant conduit aux scrutins n° 9 à 13 ; ne cite pas Retailleau'
+  outcome: rejected
+evidenceAdded:
+- bruno-retailleau-securite-002
+- bruno-retailleau-securite-003
+- bruno-retailleau-securite-004
+- bruno-retailleau-sante-001
+- bruno-retailleau-sante-002
+- bruno-retailleau-sante-003
+- bruno-retailleau-sante-004
+- bruno-retailleau-sante-005
+- bruno-retailleau-numerique-001
+- bruno-retailleau-numerique-002
+evidenceCorroborated:
+- bruno-retailleau-securite-001
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: bruno-retailleau-securite-001
+  note: 'L''audition du 2 octobre 2024 rapportée par Maire-info n''est pas rouverte comme nouvelle preuve
+    : le compte rendu officiel est ajouté en corroboration (source primaire, formulation différente :
+    « favorable à une extension du rôle »).'
+verified:
+- bruno-retailleau-securite-002
+- bruno-retailleau-securite-003
+- bruno-retailleau-securite-004
+- bruno-retailleau-sante-002
+- bruno-retailleau-sante-003
+- bruno-retailleau-sante-004
+- bruno-retailleau-sante-005
+- bruno-retailleau-numerique-001
+- bruno-retailleau-numerique-002
+toVerify:
+- 'Franchises : retrouver la phrase exacte de la sortie de Matignon du 2 septembre 2025 (flux vidéo ou
+  dépêche AFP) pour remplacer la paraphrase de sante-001 par une citation vérifiable.'
+- 'Sécurité : retrouver le document de campagne du 25 mai 2026 (plan police et justice, Le Figaro ?) évoqué
+  par un agrégateur (10 000 postes de police nationale sur cinq ans, soit environ +4 % des effectifs police
+  et gendarmerie, donc inférieur au seuil de 10 % de l''énoncé) ; non vérifié.'
+- 'Santé : date exacte de la FAQ du site de campagne et sens de « la régulation de l''installation là
+  où l''offre manque » (obligation d''exercice en zone sous-dotée ou limitation en zone surdotée) ; le
+  thème Santé du projet est « à venir ».'
+- 'Polices municipales : texte du discours de Sartrouville du 2 septembre 2025 (projet de loi, ministre
+  de l''Intérieur) sur interieur.gouv.fr, non retrouvé ; position de candidat 2026 non établie.'
+contradictions:
+- evidence:
+  - bruno-retailleau-sante-002
+  - bruno-retailleau-sante-005
+  note: 'Évolution possible, non établie : trois votes nominatifs contre la régulation de l''installation
+    en zones surdotées (24 octobre 2023) ; la FAQ du projet 2026 (bruno-retailleau-sante-005) « mise sur
+    la régulation de l''installation là où l''offre manque », formule ambiguë quant aux zones. Les preuves
+    sont conservées toutes les deux, sans requalification en CONTRADICTORY_EVIDENCE faute de contradiction
+    établie.'
+gaps:
+- kind: NOT_FOUND
+  personality: bruno-retailleau
+  theme: securite
+  question: securite-hausse-effectifs-police
+  note: Aucune hausse d'effectifs de police et de gendarmerie chiffrée à au moins 10 % exprimée par M.
+    Retailleau lui-même retrouvée après lecture des comptes rendus de l'audition du 2 octobre 2024 et
+    du 22 octobre 2024 (le ministre y affirme avoir atteint 80 % de l'objectif LOPMI et y défend un schéma
+    d'emploi à débloquer, sans hausse de 10 %), du site de campagne (thèmes Sécurité et Santé « à venir
+    »), du livret IA, de la presse nationale et d'Acteurs publics (18 000 policiers et gendarmes « rendus
+    » au terrain par redéploiement, non une hausse d'effectifs). Une piste d'agrégateur non ouverte évoque
+    10 000 postes de police nationale sur cinq ans (mai 2026), inférieure au seuil.
+- kind: NOT_FOUND
+  personality: bruno-retailleau
+  theme: sante
+  question: sante-production-publique-medicaments
+  note: Aucune prise de position personnelle sur la production de médicaments essentiels par un établissement
+    public retrouvée après lecture du site de campagne (thème Santé « à venir », FAQ), du livret IA, de
+    recherches presse et Sénat (PPL communiste de 2020 sur un pôle public du médicament, rejetée en séance
+    sans mention de M. Retailleau dans les sources ouvertes) ; seul le mot « pénurie de médicaments »
+    apparaît dans un entretien de 2026 sans proposition.
+- kind: NOT_FOUND
+  personality: bruno-retailleau
+  theme: numerique
+  question: numerique-taxe-plateformes
+  note: Aucune prise de position personnelle sur un impôt sur le chiffre d'affaires des grandes plateformes
+    numériques retrouvée après recherches presse (taxe GAFA 2019, TSN du PLF 2024 à 2026, menaces américaines
+    de 2025 et 2026), Sénat (la taxe de 2019 a été votée à main levée, sans scrutin nominatif ; les amendements
+    de 2023 sur le taux n'apparaissent pas dans les titres des scrutins publics) et site de campagne (aucune
+    mesure sur ce sujet ; M. Retailleau n'était plus sénateur lors des PLF 2025 et 2026).
+- kind: REPORTED_UNVERIFIABLE
+  personality: bruno-retailleau
+  theme: sante
+  question: sante-hausse-franchises-medicales
+  evidence:
+  - bruno-retailleau-sante-001
+  note: 'Le refus de relèvement des franchises (2 septembre 2025) n''est connu que par une paraphrase
+    de Public Sénat ; aucune citation, transcription ni communiqué primaire retrouvé (six requêtes) ;
+    aucun vote nominatif sur les franchises (PLFSS 2024 au Sénat : amendement n° 273 adopté sans scrutin
+    public).'
+- kind: PARTY_POSITION_ONLY
+  personality: bruno-retailleau
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  evidence:
+  - bruno-retailleau-securite-004
+  note: Pour 2026, seul le livret LR (« nous ») maintient l'interdiction de la reconnaissance faciale
+    en temps réel « à des fins de surveillance de masse » ; aucun propos personnel de candidat. Les preuves
+    personnelles (cosignature et vote) datent de 2023.
+- kind: HISTORICAL_ONLY
+  personality: bruno-retailleau
+  theme: sante
+  question: sante-regulation-installation-medecins
+  evidence:
+  - bruno-retailleau-sante-002
+  - bruno-retailleau-sante-003
+  - bruno-retailleau-sante-004
+  note: Les trois votes nominatifs contre des amendements de régulation sont de 2023 ; la FAQ 2026 est
+    ambiguë (bruno-retailleau-sante-005).
+- kind: HISTORICAL_ONLY
+  personality: bruno-retailleau
+  theme: securite
+  question: securite-pouvoirs-polices-municipales
+  evidence:
+  - bruno-retailleau-securite-001
+  note: Propos de ministre en octobre 2024 (compte rendu officiel et Maire-info) ; aucun propos de candidat
+    en 2026 retrouvé sur les pouvoirs des polices municipales ; le projet de loi de 2025 a été présenté
+    en Conseil des ministres le 29 octobre 2025 par son successeur.
+signals:
+  - sig-2026-11-28-retailleau-installation-medecins-evolution

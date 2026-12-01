@@ -516,3 +516,370 @@
   journal: 2026-11-27-campagne-attal-immigration
   createdAt: 2026-11-27
   updatedAt: 2026-11-27
+
+# Lot 5 de la campagne de couverture 009 (société, santé, sécurité) : journal 2026-11-28-campagne-gabriel-attal-lot-5.
+- id: gabriel-attal-societe-001
+  personality: gabriel-attal
+  kind: POSITION
+  theme: societe
+  question: societe-uniforme-ecole-publique
+  qualification: CONDITIONAL_POSITION
+  candidacyStatus: INTENTION_EXPRESSED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "symbole d'égalité républicaine. Et comme l'a annoncé le Président de la République, si cette expérimentation est concluante, nous généraliserons l'uniforme en France à la rentrée 2026."
+  speaker: Gabriel Attal
+  context: >-
+    Déclaration de politique générale du Premier ministre, 30 janvier 2024. La phrase commence par
+    « C'est pourquoi le Gouvernement soutient l'expérimentation de l'uniforme à l'école,… » ; la
+    suite de la phrase est reprise après une interruption (M. Thomas Ménagé) et avant une
+    exclamation de la LFI-NUPES. La généralisation annoncée est expressément subordonnée au
+    caractère concluant de l'expérimentation.
+  verificationNotes: >-
+    Passage retrouvé mot pour mot dans le texte en cache du compte rendu de la deuxième séance du
+    30 janvier 2024 (Assemblée nationale). Le début « C'est pourquoi le Gouvernement soutient
+    l'expérimentation de l'uniforme à l'école,… » est tout de suite avant ; il n'est pas fusionné
+    dans la citation. Le texte parle d'« uniforme » généralisé, jamais d'obligation expresse.
+  source: gabriel-attal-an-dpg-2024-01-30
+  publisher: Assemblée nationale
+  locator: { kind: passage, value: "Déclaration de politique générale, passage sur les « mais » et l'uniforme à l'école" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: GOVERNMENT_POSITION
+  attributionConfidence: MEDIUM
+  temporalRelevance: HISTORICAL
+  period: Premier ministre, janvier 2024
+  rationale:
+    attribution: >-
+      Discours prononcé par Attal, mais au nom du gouvernement (« le Gouvernement soutient ») et en
+      reprenant une annonce du chef de l'État (« comme l'a annoncé le Président de la République ») :
+      position gouvernementale, pas un propos personnel de candidat. Sa paternité de la « tenue unique »
+      comme ministre de l'Éducation (automne 2023) n'est attestée ici que par des articles de presse
+      non ouverts.
+    interpretation: >-
+      L'énoncé exige un uniforme obligatoire dans toute l'école publique. Attal annonce une
+      généralisation de l'uniforme à la rentrée 2026, mais seulement si l'expérimentation est
+      concluante, et sans dire qu'il serait obligatoire : CONDITIONAL_POSITION.
+    temporalRelevance: >-
+      Janvier 2024 (autre fonction). L'expérimentation est close en 2026, le financement national
+      n'ayant pas été reconduit selon la presse (non vérifié en source primaire) ; aucun propos de
+      candidat 2027 retrouvé. Pas de corroboration récente.
+  statedAt: { date: 2024-01-30, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-gabriel-attal-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: gabriel-attal-societe-002
+  personality: gabriel-attal
+  kind: POSITION
+  theme: societe
+  question: societe-aide-active-a-mourir
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: PARAPHRASE
+  paraphrase: >-
+    Gabriel Attal figure parmi les 64 députés du groupe Ensemble pour la République (94 membres)
+    ayant voté « Pour » dans le scrutin public n° 2107 sur l'ensemble de la proposition de loi
+    relative au droit à l'aide à mourir (première lecture, Assemblée nationale, 27 mai 2025), adoptée
+    par 305 voix pour, 199 contre et 57 abstentions.
+  speaker: Gabriel Attal
+  context: >-
+    Vote solennel sur l'ensemble de la proposition de loi (Olivier Falorni) créant un droit à l'aide à
+    mourir. Attal était alors député et président du groupe EPR. La presse (Europe 1, non ouvert
+    faute d'accès) rapporte qu'il a cosigné avec Line Renaud une tribune en faveur du texte avant le
+    débat (voir gabriel-attal-societe-005). Il a voté de la même façon en deuxième lecture
+    (25 février 2026, société-003) et en lecture définitive (15 juillet 2026, société-004).
+  verificationNotes: >-
+    Nom « M. Gabriel Attal » retrouvé dans la liste « Pour : 64 » du groupe EPR sur la page officielle
+    du scrutin n° 2107 (texte extrait du code HTML de la page). Le texte de la première lecture n'a
+    pas été relu ; les conditions d'accès sont décrites d'après le texte adopté en deuxième lecture.
+  source: gabriel-attal-analyse-du-scrutin-public-n-2107-ensemble-de-la-proposition
+  publisher: Assemblée nationale
+  locator: { kind: passage, value: "Ensemble pour la République (94 membres), Pour : 64" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: >-
+    Scrutin public n° 2107 du 27 mai 2025, vote sur l'ensemble de la proposition de loi relative au
+    droit à l'aide à mourir, première lecture ; sens du vote : pour. Le texte (version lue en deuxième
+    lecture) réserve l'aide à mourir aux personnes majeures atteintes d'une affection grave et
+    incurable engageant le pronostic vital, en phase avancée ou terminale, avec une souffrance
+    constante réfractaire ou insupportable, conditions plus étroites que l'énoncé. Le vote ne prouve
+    pas qu'il partage l'argumentaire de son groupe.
+  temporalRelevance: CURRENT
+  period: député, président du groupe EPR, mai 2025 puis votes de 2026
+  rationale:
+    attribution: Vote nominatif personnel ; 64 des 94 membres du groupe ont voté pour.
+    interpretation: >-
+      L'énoncé autorise l'aide active à mourir pour les adultes atteints d'une maladie incurable. Le
+      texte voté l'autorise, mais pour un sous-ensemble plus étroit (pronostic vital, phase avancée ou
+      terminale, souffrance) : soutien qui va dans le sens de l'énoncé, plus étroit que lui,
+      donc QUALIFIED_SUPPORT et non EXPLICIT_SUPPORT.
+    temporalRelevance: >-
+      Vote de mai 2025, de plus de douze mois, mais répété le 25 février 2026 et le 15 juillet 2026.
+  statedAt: { date: 2025-05-27, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-gabriel-attal-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: gabriel-attal-societe-003
+  personality: gabriel-attal
+  kind: POSITION
+  theme: societe
+  question: societe-aide-active-a-mourir
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: PARAPHRASE
+  paraphrase: >-
+    Gabriel Attal figure parmi les 64 députés du groupe Ensemble pour la République (92 membres)
+    ayant voté « Pour » dans le scrutin public n° 5729 sur l'ensemble de la proposition de loi
+    relative au droit à l'aide à mourir (deuxième lecture, Assemblée nationale, 25 février 2026),
+    adoptée par 299 voix pour, 226 contre et 37 abstentions.
+  speaker: Gabriel Attal
+  context: >-
+    Deuxième lecture de la même proposition de loi. Texte adopté n° 243 lu : article 2 (art.
+    L. 1111-12-2 du code de la santé publique) : dix-huit ans, nationalité française ou résidence
+    stable et régulière, affection grave et incurable engageant le pronostic vital en phase avancée
+    ou terminale, souffrance physique ou psychologique constante liée à l'affection, aptitude à
+    manifester sa volonté ; la souffrance psychologique seule ne suffit pas.
+  verificationNotes: >-
+    Nom « M. Gabriel Attal » retrouvé dans la liste « Pour : 64 » du groupe EPR sur la page officielle
+    du scrutin n° 5729. Texte adopté n° 243 (version provisoire) lu sur assemblee-nationale.fr ; non
+    enregistré au registre.
+  source: gabriel-attal-analyse-du-scrutin-public-n-5729-ensemble-de-la-proposition
+  publisher: Assemblée nationale
+  locator: { kind: passage, value: "Ensemble pour la République (92 membres), Pour : 64" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: >-
+    Scrutin public n° 5729 du 25 février 2026, ensemble de la proposition de loi relative au droit à
+    l'aide à mourir, deuxième lecture ; vote pour. Texte aux conditions d'accès plus étroites que
+    l'énoncé (voir context). Le vote ne prouve pas qu'il partage l'argumentaire de son groupe.
+  temporalRelevance: CURRENT
+  period: député, président du groupe EPR, février 2026
+  rationale:
+    attribution: Vote nominatif personnel.
+    interpretation: >-
+      Même analyse que gabriel-attal-societe-002 : vote pour un régime d'aide à mourir plus étroit
+      que l'énoncé, d'où QUALIFIED_SUPPORT. Il confirme, moins de douze mois avant la vérification,
+      le vote de mai 2025.
+    temporalRelevance: Vote du 25 février 2026, moins de douze mois.
+  statedAt: { date: 2026-02-25, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-gabriel-attal-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: gabriel-attal-societe-004
+  personality: gabriel-attal
+  kind: POSITION
+  theme: societe
+  question: societe-aide-active-a-mourir
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: PARAPHRASE
+  paraphrase: >-
+    Gabriel Attal figure parmi les 64 députés du groupe Ensemble pour la République (91 membres)
+    ayant voté « Pour » dans le scrutin public n° 8280 sur l'ensemble de la proposition de loi
+    relative au droit à l'aide à mourir (lecture définitive, Assemblée nationale, 15 juillet 2026),
+    adoptée par 291 voix pour, 241 contre et 29 abstentions.
+  speaker: Gabriel Attal
+  context: >-
+    Lecture définitive après trois rejets par le Sénat. Le texte définitif n'a pas été relu ; on
+    suppose les mêmes conditions d'accès que celles du texte de deuxième lecture lu (hypothèse).
+  verificationNotes: >-
+    Nom « M. Gabriel Attal » retrouvé dans la liste « Pour : 64 » du groupe EPR sur la page officielle
+    du scrutin n° 8280.
+  source: gabriel-attal-analyse-du-scrutin-public-n-8280-ensemble-de-la-proposition
+  publisher: Assemblée nationale
+  locator: { kind: passage, value: "Ensemble pour la République (91 membres), Pour : 64" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: >-
+    Scrutin public n° 8280 du 15 juillet 2026, ensemble de la proposition de loi relative au droit à
+    l'aide à mourir, lecture définitive ; vote pour. Texte définitif non relu. Le vote ne prouve pas
+    qu'il partage l'argumentaire de son groupe.
+  temporalRelevance: CURRENT
+  period: député, président du groupe EPR, juillet 2026
+  rationale:
+    attribution: Vote nominatif personnel.
+    interpretation: >-
+      Même analyse que gabriel-attal-societe-002 ; vote le plus récent, qui confirme les précédents.
+    temporalRelevance: Vote du 15 juillet 2026, moins de douze mois.
+  statedAt: { date: 2026-07-15, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-gabriel-attal-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: gabriel-attal-societe-005
+  personality: gabriel-attal
+  kind: POSITION
+  theme: societe
+  question: societe-aide-active-a-mourir
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: SOURCE_INACCESSIBLE
+  speaker: Gabriel Attal
+  context: >-
+    Selon Europe 1 (et la presse), Gabriel Attal et Line Renaud ont cosigné une tribune publiée par La
+    Tribune Dimanche, la veille de l'ouverture des débats à l'Assemblée (mai 2025), défendant le
+    texte sur l'aide à mourir et la « liberté de choix » des malades. Ni l'article (HTTP 403) ni la
+    tribune n'ont pu être lus ; le texte de la tribune n'a pas été retrouvé.
+  verificationNotes: >-
+    Piste seulement : aucune phrase n'est reproduite, rien n'a été lu. Texte à retrouver dans les
+    archives de La Tribune Dimanche (11 mai 2025 d'après la presse, non vérifié).
+  publisher: Europe 1
+  unregisteredSource:
+    url: https://www.europe1.fr/politique/aide-a-mourir-retailleau-soppose-au-texte-line-renaud-et-gabriel-attal-le-defendent-736337
+    title: "Aide à mourir : Retailleau s'oppose au texte, Line Renaud et Gabriel Attal le défendent (Europe 1)"
+    publisher: Europe 1
+    reason: Téléchargement refusé (HTTP 403), non contourné ; tribune d'origine non trouvée en accès libre.
+  sourceQuality: D_UNVERIFIED_OR_INACCESSIBLE
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: LOW
+  temporalRelevance: DATED
+  period: mai 2025, avant le débat en première lecture
+  rationale:
+    attribution: Cosignature rapportée par la presse, non vérifiée à l'original.
+    interpretation: >-
+      Le contenu rapporté (défense du texte et de la liberté de choix) irait dans le sens de l'énoncé ;
+      non vérifié, donc à ne pas utiliser seul.
+    temporalRelevance: Mai 2025, plus de douze mois ; corroboré par les votes de 2026 (société-003 et 004).
+  statedAt: { date: 2025-05, precision: month }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-gabriel-attal-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: gabriel-attal-societe-006
+  personality: gabriel-attal
+  kind: POSITION
+  theme: societe
+  question: societe-aide-active-a-mourir
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: INTENTION_EXPRESSED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Avant l'été, nous examinerons un projet de loi concernant l'aide active à mourir. Ce débat animera notre société, je le sais. Je souhaite qu'il puisse se tenir dans une volonté d'équilibre et dans le respect des convictions de chacun."
+  speaker: Gabriel Attal
+  context: >-
+    Déclaration de politique générale du 30 janvier 2024, paragraphe sur la fin de vie. Juste avant :
+    « Aujourd'hui, nos compatriotes nous appellent clairement à revoir notre droit. C'est une demande
+    des familles, une demande des malades. C'est un appel grave, auquel nous devons répondre. Nous y
+    répondrons. » (suivi d'une phrase sur les soins palliatifs, d'où l'absence de fusion dans la
+    citation).
+  verificationNotes: >-
+    Passage retrouvé mot pour mot dans le texte en cache du compte rendu de la deuxième séance du
+    30 janvier 2024. Les phrases « Aujourd'hui, nos compatriotes… Nous y répondrons. » sont lues dans
+    le même paragraphe, séparées par une phrase sur les soins palliatifs.
+  source: gabriel-attal-an-dpg-2024-01-30
+  publisher: Assemblée nationale
+  locator: { kind: passage, value: "Déclaration de politique générale, paragraphe « Conquérir de nouveaux droits » (fin de vie)" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: GOVERNMENT_POSITION
+  attributionConfidence: MEDIUM
+  temporalRelevance: HISTORICAL
+  period: Premier ministre, janvier 2024
+  rationale:
+    attribution: >-
+      Programme de gouvernement annoncé par le Premier ministre ; Attal ne dit pas ici ce qu'il pense
+      lui-même du contenu de la loi.
+    interpretation: >-
+      Il annonce un projet de loi sur l'aide active à mourir et dit que « nos compatriotes nous
+      appellent à revoir notre droit », sans fixer le périmètre (maladies, conditions) : soutien à une
+      évolution, plus vague que l'énoncé.
+    temporalRelevance: Janvier 2024, autre fonction ; les votes de 2025 et 2026 l'ont depuis précisé.
+  statedAt: { date: 2024-01-30, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-gabriel-attal-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: gabriel-attal-sante-001
+  personality: gabriel-attal
+  kind: POSITION
+  theme: sante
+  question: sante-regulation-installation-medecins
+  qualification: AMBIGUOUS
+  candidacyStatus: INTENTION_EXPRESSED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Le problème est donc le nombre de médecins. Il faut en former davantage, comme nous le faisons."
+  speaker: Gabriel Attal
+  context: >-
+    Réponse du Premier ministre à une question au gouvernement de M. Yannick Favennec-Bécot (LIOT) qui
+    demandait des « mesures fortes et efficaces, telles que la régulation de l'installation des
+    médecins » (QAG n° 1791, avril 2024). Attal avait dit avant : « le problème n'est pas seulement le
+    lieu d'installation » et « En quelques décennies, la liberté d'installation est malheureusement
+    devenue un sujet secondaire - je le déplore. » Il n'a dit ni oui ni non à la régulation.
+  verificationNotes: >-
+    Passage retrouvé mot pour mot dans le texte en cache du PDF de la question n° 1791 (réponse de
+    M. Attal). Date de séance non lue ; publication au Journal officiel le 11 avril 2024.
+  source: gabriel-attal-question-au-gouvernement-n-1791-lutte-contre-les-deserts-med
+  publisher: Assemblée nationale
+  locator: { kind: passage, value: "Réponse de M. Gabriel Attal, Premier ministre, 3e paragraphe" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: GOVERNMENT_POSITION
+  attributionConfidence: MEDIUM
+  temporalRelevance: HISTORICAL
+  period: Premier ministre, avril 2024
+  rationale:
+    attribution: Réponse donnée en qualité de Premier ministre à une question au gouvernement.
+    interpretation: >-
+      Il oppose à la régulation la formation de médecins, les assistants médicaux et la délégation de
+      tâches, et regrette que la liberté d'installation soit devenue secondaire sans dire qu'il veut
+      la restreindre ni qu'il l'écarte : AMBIGUOUS. Aucune opposition ni soutien explicite à l'énoncé.
+    temporalRelevance: Avril 2024, autre fonction, sans corroboration récente ; aucun propos de candidat retrouvé.
+  statedAt: { date: 2024-04, precision: month }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-gabriel-attal-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: gabriel-attal-securite-001
+  personality: gabriel-attal
+  kind: POSITION
+  theme: securite
+  question: securite-hausse-effectifs-police
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Gabriel Attal veut exclure quatre ministères de la baisse des effectifs demandée au reste de l'État : l'Éducation nationale, les Armées, la Justice et l'Intérieur."
+  speaker: Gabriel Attal
+  context: >-
+    Fiche de mesure de la campagne « Sanctuariser les budgets et les effectifs du régalien et de
+    l'éducation » (annonce du 3 juillet 2026, d'après la page, dans Le Parisien), liée à la mesure
+    de 100 000 postes en moins dans l'État et les collectivités. Il s'agit de protéger les effectifs
+    de l'Intérieur d'une baisse, non de les accroître.
+  verificationNotes: >-
+    Phrase retrouvée mot pour mot dans le texte en cache de la fiche de campagne ; rédigée à la
+    troisième personne par la campagne. Aucune cible chiffrée de hausse des effectifs de police.
+  source: gabriel-attal-mesure-sanctuariser-les-budgets-et-les-effectifs-du-regalien
+  publisher: attalpresident.fr (campagne de Gabriel Attal)
+  locator: { kind: paragraph, value: "1er paragraphe, 2e phrase" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    attribution: Document publié par la campagne, qui reformule les propos du candidat, d'où MEDIUM.
+    interpretation: >-
+      L'énoncé veut une hausse d'au moins 10 % des effectifs de police et de gendarmerie sur le
+      quinquennat. La mesure les exclut seulement de la baisse des effectifs, et la fiche évoque
+      des « moyens sanctuarisés » : maintien, sans hausse chiffrée : NO_DIRECT_EVIDENCE.
+    temporalRelevance: Annonce du 3 juillet 2026, moins de douze mois.
+  statedAt: { date: 2026-07-03, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-gabriel-attal-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29

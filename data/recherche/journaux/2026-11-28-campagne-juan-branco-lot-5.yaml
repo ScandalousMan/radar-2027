@@ -1,0 +1,170 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis).
+# Juan Branco x questions societe, securite, numerique (lot 5).
+id: 2026-11-28-campagne-juan-branco-lot-5
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Campagne de couverture 009, lot 5, mode THEMATIC ciblé : pour Juan Branco, chercher des preuves de position personnelle sur 8 questions (societe, securite, numerique) par des catégories nouvelles (entretiens intégraux écrits, tribunes, site personnel, Substack/Medium, presse régionale), dans les deux sens de la polarité ; pistes déjà épuisées exclues ; écritures limitées à data/recherche/ ; pas de commit.
+startedAt: 2026-11-29
+completedAt: 2026-11-29
+state: completed
+scope:
+  personalities: [juan-branco]
+  themes: [societe, securite, numerique]
+  questions:
+    - societe-aide-active-a-mourir
+    - societe-signes-religieux-universite
+    - societe-uniforme-ecole-publique
+    - securite-hausse-effectifs-police
+    - securite-pouvoirs-polices-municipales
+    - securite-reconnaissance-faciale-police
+    - numerique-assouplir-regles-ia
+    - numerique-taxe-plateformes
+queries:
+  - at: 2026-11-29
+    query: "lecture préalable : journaux 2026-11-27-campagne-branco-banque-active et 2026-11-28-campagne-juan-branco-lot-4, preuves/juan-branco.yaml, positions/juan-branco.yaml, énoncés des 8 questions"
+    category: EXISTING_CORPUS
+    tool: read
+  - at: 2026-11-29
+    query: "Juan Branco entretien fin de vie aide active à mourir euthanasie"
+    category: FULL_INTERVIEWS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: '"Juan Branco" "fin de vie" OR "euthanasie" OR "suicide assisté"'
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Juan Branco candidat présidentielle police effectifs police municipale reconnaissance faciale"
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: '"Juan Branco" Ruches police municipalisation BAC proposition candidat interview'
+    category: FULL_INTERVIEWS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Juan Branco intelligence artificielle taxe GAFAM plateformes numériques entretien 2026"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "Juan Branco uniforme école voile université laïcité entretien"
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: '"Juan Branco" entretien Le Média OR Blast OR Frontières OR Off-Investigation présidentielle 2027 programme'
+    category: FULL_INTERVIEWS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: '"Juan Branco" substack OR medium police "reconnaissance faciale" OR "intelligence artificielle"'
+    category: SOCIAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: '"Branco" candidat Ruches taxe OR intelligence artificielle OR numérique Sud Radio OR Mediapart OR Libération OR Marianne entretien 2026'
+    category: NATIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "juan-branco.fr recherche interne « police »"
+    category: PERSONAL_SITE
+    tool: curl
+  - at: 2026-11-29
+    query: "juan-branco.fr recherche interne « intelligence artificielle », « euthanasie », « uniforme », « reconnaissance faciale »"
+    category: PERSONAL_SITE
+    tool: curl
+  - at: 2026-11-29
+    query: "juan-branco.fr/des-politiques-de-la-surveillance-entretien-entre-juan-branco-et-noam-chomsky (2014, lecture : police, GAFA, Google, régulation, reconnaissance faciale)"
+    category: PERSONAL_SITE
+    tool: curl
+  - at: 2026-11-29
+    query: "juan-branco.fr/discours-a-lecole-polytechnique (lecture : uniforme, taxe, police, numérique)"
+    category: PERSONAL_SITE
+    tool: curl
+  - at: 2026-11-29
+    query: '"Juan Branco" "Treize pas vers la tyrannie" OR "Crépuscule" police numérique surveillance extrait texte intégral'
+    category: SPECIALIZED_PUBLICATIONS
+    tool: WebSearch
+  - at: 2026-11-29
+    query: '"Juan Branco" candidat présidentielle entretien intégral transcription police OR écoles OR numérique 2026 Ouest-France OR La Dépêche OR Le Télégramme OR Sud Ouest'
+    category: REGIONAL_MEDIA
+    tool: WebSearch
+  - at: 2026-11-29
+    query: "breizh-info.com/tag/juan-branco (titres) ; sudradio.fr annonce de candidature (relecture : police, faciale, école, uniforme, mourir, taxe)"
+    category: REGIONAL_MEDIA
+    tool: curl
+categoriesExplored: [EXISTING_CORPUS, FULL_INTERVIEWS, NATIONAL_MEDIA, REGIONAL_MEDIA, SPECIALIZED_PUBLICATIONS, SOCIAL_MEDIA, PERSONAL_SITE]
+categoriesNotExplored:
+  - category: TV_RADIO_DEBATES
+    reason: aucune transcription officielle trouvée ; l'agent n'écoute pas l'audio
+  - category: ORIGINAL_VIDEOS
+    reason: vidéos sans transcription officielle ; l'agent n'écoute pas l'audio
+exhaustive: false
+sourcesConsulted:
+  - url: https://votons-2027.fr/candidats/branco/programme/securite
+    title: Sécurité · présidentielle 2027 (agrégateur)
+    outcome: rejected
+    reason: agrégateur, piste seulement (municipalisation de la police nationale, suppression des BAC, sans chiffre d'effectifs)
+  - url: https://juan-branco.fr/des-politiques-de-la-surveillance-entretien-entre-juan-branco-et-noam-chomsky/
+    title: Des politiques de la surveillance, entretien Juan Branco et Noam Chomsky (2014)
+    outcome: rejected
+    reason: lu, aucun passage sur reconnaissance faciale, plateformes ou police nationale ; hors périmètre temporel
+  - url: https://juan-branco.fr/discours-a-lecole-polytechnique/
+    title: Discours à l'École Polytechnique
+    outcome: rejected
+    reason: lu, aucun passage pertinent
+  - url: https://www.sudradio.fr/sud-radio/lavocat-juan-branco-candidat-a-la-presidentielle
+    title: L'avocat Juan Branco candidat à la présidentielle (Sud Radio)
+    outcome: rejected
+    reason: relu, aucun passage sur les 8 questions
+  - url: https://www.jungewelt.de/artikel/pdf.php?id=519029
+    title: Junge Welt, 2026-03-12
+    outcome: rejected
+    reason: résultat de recherche seulement, non ouvert, presse étrangère de contexte
+evidenceAdded: []
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified: []
+toVerify:
+  - "Entretiens vidéo ou audio 2025-2026 (Le Média, Blast, QG, Frontières) non transcrits officiellement : non écoutés."
+contradictions: []
+gaps:
+  - kind: NOT_FOUND
+    personality: juan-branco
+    theme: societe
+    question: societe-aide-active-a-mourir
+    note: "Sur catégories nouvelles (FULL_INTERVIEWS, NATIONAL_MEDIA, REGIONAL_MEDIA, SPECIALIZED_PUBLICATIONS, SOCIAL_MEDIA, PERSONAL_SITE : site juan-branco.fr, entretien Chomsky 2014, discours Polytechnique), 16 requêtes ; propos sur la fin de vie, l'euthanasie ou le suicide assisté : aucun résultat citant Juan Branco. Les pistes déjà épuisées (programme v9, ruches.org, entretien Aurores) ne sont pas relues."
+  - kind: NOT_FOUND
+    personality: juan-branco
+    theme: societe
+    question: societe-uniforme-ecole-publique
+    note: "Sur catégories nouvelles (FULL_INTERVIEWS, NATIONAL_MEDIA, REGIONAL_MEDIA, SPECIALIZED_PUBLICATIONS, SOCIAL_MEDIA, PERSONAL_SITE : site juan-branco.fr, entretien Chomsky 2014, discours Polytechnique), 16 requêtes ; uniforme scolaire (seule occurrence : « uniforme » comme adjectif dans le discours de Polytechnique, sans rapport) : aucun propos. Les pistes déjà épuisées (programme v9, ruches.org, entretien Aurores) ne sont pas relues."
+  - kind: NOT_FOUND
+    personality: juan-branco
+    theme: securite
+    question: securite-hausse-effectifs-police
+    note: "Sur catégories nouvelles (FULL_INTERVIEWS, NATIONAL_MEDIA, REGIONAL_MEDIA, SPECIALIZED_PUBLICATIONS, SOCIAL_MEDIA, PERSONAL_SITE : site juan-branco.fr, entretien Chomsky 2014, discours Polytechnique), 16 requêtes ; effectifs de police (l'agrégateur votons-2027 cite municipalisation de la police nationale et suppression des BAC, sans chiffre ; piste seulement, rejetée) : aucun propos primaire. Les pistes déjà épuisées (programme v9, ruches.org, entretien Aurores) ne sont pas relues."
+  - kind: NOT_FOUND
+    personality: juan-branco
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    note: "Sur catégories nouvelles (FULL_INTERVIEWS, NATIONAL_MEDIA, REGIONAL_MEDIA, SPECIALIZED_PUBLICATIONS, SOCIAL_MEDIA, PERSONAL_SITE : site juan-branco.fr, entretien Chomsky 2014, discours Polytechnique), 16 requêtes ; reconnaissance faciale (aucune occurrence sur juan-branco.fr ni dans l'entretien avec N. Chomsky de 2014) : aucun propos. Les pistes déjà épuisées (programme v9, ruches.org, entretien Aurores) ne sont pas relues."
+  - kind: NOT_FOUND
+    personality: juan-branco
+    theme: numerique
+    question: numerique-assouplir-regles-ia
+    note: "Sur catégories nouvelles (FULL_INTERVIEWS, NATIONAL_MEDIA, REGIONAL_MEDIA, SPECIALIZED_PUBLICATIONS, SOCIAL_MEDIA, PERSONAL_SITE : site juan-branco.fr, entretien Chomsky 2014, discours Polytechnique), 16 requêtes ; régulation de l'intelligence artificielle : aucun propos. Les pistes déjà épuisées (programme v9, ruches.org, entretien Aurores) ne sont pas relues."
+  - kind: NOT_FOUND
+    personality: juan-branco
+    theme: numerique
+    question: numerique-taxe-plateformes
+    note: "Sur catégories nouvelles (FULL_INTERVIEWS, NATIONAL_MEDIA, REGIONAL_MEDIA, SPECIALIZED_PUBLICATIONS, SOCIAL_MEDIA, PERSONAL_SITE : site juan-branco.fr, entretien Chomsky 2014, discours Polytechnique), 16 requêtes ; taxe sur les plateformes ou GAFAM (nationalisation de Doctolib citée par l'agrégateur, sans lien avec l'énoncé) : aucun propos. Les pistes déjà épuisées (programme v9, ruches.org, entretien Aurores) ne sont pas relues."
+  - kind: NO_PERSONAL_POSITION
+    personality: juan-branco
+    theme: securite
+    question: securite-pouvoirs-polices-municipales
+    note: "preuve existante juan-branco-securite-001 (AMBIGUOUS) : aucune position personnelle nouvelle ; les catégories nouvelles n'apportent rien. 16 requêtes sur 6 catégories nouvelles."
+  - kind: NO_PERSONAL_POSITION
+    personality: juan-branco
+    theme: societe
+    question: societe-signes-religieux-universite
+    note: "preuve existante juan-branco-societe-001 (AMBIGUOUS) : aucune position personnelle nouvelle ; les catégories nouvelles n'apportent rien. 16 requêtes sur 6 catégories nouvelles."
+signals: []

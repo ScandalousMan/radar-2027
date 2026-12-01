@@ -338,3 +338,146 @@
   journal: 2026-11-27-campagne-asselineau-immigration
   createdAt: 2026-11-27
   updatedAt: 2026-11-27
+- id: francois-asselineau-securite-001
+  personality: francois-asselineau
+  kind: POSITION
+  theme: securite
+  question: securite-hausse-effectifs-police
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Nous augmenterons de 20% le budget de la justice et de 20% le budget de la police pour renforcer la chaîne pénale, afin que toute condamnation prononcée soit exécutée."
+  speaker: François Asselineau
+  context: >-
+    Programme présidentiel 2022, section « 23 - Sécurité : renforcement police et justice » ; suite
+    du texte : « l'augmentation des budgets de la police permettra de remettre en place une police de
+    proximité dans les quartiers ». Le texte ne chiffre aucun effectif.
+  verificationNotes: Passage relu mot pour mot dans le texte brut en cache de la source déjà enregistrée.
+  source: francois-asselineau-programme-2022
+  publisher: François Asselineau, campagne présidentielle 2022 (site de l'UPR)
+  locator: { kind: passage, value: "section 23 - Sécurité : renforcement police et justice" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: >-
+      Soutien à un instrument voisin (hausse de 20 % du budget de la police, avec rétablissement
+      d'une police de proximité), pas à l'objectif de l'énoncé (effectifs police et gendarmerie
+      +10 % sur le quinquennat) : ni effectifs, ni gendarmerie, ni seuil. Soutien plus étroit que
+      l'énoncé ; un humain peut préférer ne pas en tirer de position.
+    temporalRelevance: Programme de 2022, non corroboré par un texte récent.
+  statedAt: { date: 2022-02, precision: month }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-francois-asselineau-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+- id: francois-asselineau-securite-002
+  personality: francois-asselineau
+  kind: POSITION
+  theme: securite
+  question: securite-hausse-effectifs-police
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Plan quinquennal police-gendarmerie de redressement des moyens et des conditions de vie. Porter à 20 milliards d'euros le budget pour la police et la gendarmerie."
+  speaker: François Asselineau
+  context: >-
+    Programme présidentiel 2017, mesure 183 (section sur la défense et la sécurité nationale). La
+    mention « Augmenter les effectifs de la gendarmerie et des surveillants de prison » du même
+    texte figure dans la partie consacrée à l'outre-mer (mesure 177) et n'est pas retenue.
+  verificationNotes: Passage relu mot pour mot dans le texte brut en cache de la source enregistrée ce jour.
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: François Asselineau, campagne présidentielle 2017 (site de l'UPR)
+  locator: { kind: passage, value: "mesure 183" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: >-
+      Objectif de moyens budgétaires pour police et gendarmerie, sans mention d'effectifs :
+      aucun lien direct avec l'énoncé (effectifs +10 %). Ancien (2017).
+    temporalRelevance: Programme de 2017, antérieur à 2022 ; la période révolue.
+  statedAt: { date: "2017", precision: year }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-francois-asselineau-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+- id: francois-asselineau-sante-001
+  personality: francois-asselineau
+  kind: POSITION
+  theme: sante
+  question: sante-regulation-installation-medecins
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "nous dresserons une cartographie des déserts médicaux pour lesquels les médecins bénéficieront d'une majoration de 20% sur les actes qu'ils réaliseront, prise en charge par la Sécurité sociale."
+  speaker: François Asselineau
+  context: >-
+    Programme présidentiel 2022, section santé, paragraphe « Médecine de proximité » : incitation
+    financière dans les déserts médicaux, suivie d'un moratoire sur la fermeture d'hôpitaux et de
+    maternités.
+  verificationNotes: Passage relu mot pour mot dans le texte brut en cache de la source déjà enregistrée.
+  source: francois-asselineau-programme-2022
+  publisher: François Asselineau, campagne présidentielle 2022 (site de l'UPR)
+  locator: { kind: passage, value: "paragraphe « Médecine de proximité »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: >-
+      Propose une incitation dans les zones sous-dotées ; ne dit rien d'une régulation de
+      l'installation dans les zones bien dotées. Ni soutien ni opposition à l'énoncé : on ne
+      conclut pas.
+    temporalRelevance: Programme de 2022, non corroboré par un texte récent.
+  statedAt: { date: 2022-02, precision: month }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-francois-asselineau-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+- id: francois-asselineau-societe-001
+  personality: francois-asselineau
+  kind: POSITION
+  theme: societe
+  question: societe-aide-active-a-mourir
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "L'UPR n'a donc pas vocation à s'exprimer sur des sujets non directement stratégiques et prioritaires"
+  speaker: UPR
+  context: >-
+    Texte non signé du site de l'UPR, daté du 1er décembre 2013, qui cite « l'euthanasie » parmi
+    les « questions sociétales » sur lesquelles le parti ne prend pas position, en renvoyant à sa Charte
+    fondatrice.
+  verificationNotes: >-
+    Passage relu mot pour mot dans le texte brut en cache ; la liste « ... l'euthanasie, la prostitution,
+    etc. » figure plus loin dans le même texte. Texte de 2013, le parti d'alors ; aucune opinion
+    personnelle de François Asselineau.
+  source: francois-asselineau-pourquoi-l-upr-ne-prend-elle-position-ni-sur-les-sujets-soci
+  publisher: UPR (site officiel)
+  locator: { kind: paragraph, value: "1" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARTY_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: ligne du parti en 2013
+  rationale:
+    attribution: Position du parti, non signée ; pas de position personnelle déduite.
+    interpretation: >-
+      Le parti s'interdit de prendre position sur l'euthanasie : aucune prise de position ni pour ni
+      contre l'aide active à mourir. Ancien (2013) ; la ligne a pu évoluer.
+    temporalRelevance: Texte de 2013, aucune corroboration récente.
+  statedAt: { date: 2013-12-01, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-28-campagne-francois-asselineau-lot-5
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
