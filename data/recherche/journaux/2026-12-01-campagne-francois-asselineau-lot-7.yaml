@@ -1,0 +1,173 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis, lot 7).
+id: 2026-12-01-campagne-francois-asselineau-lot-7
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Campagne de couverture 009, lot 7, François Asselineau, thème securite : chercher des prises de
+  position personnelles en source primaire, dans les deux sens de polarité, sur
+  securite-hausse-effectifs-police, securite-pouvoirs-polices-municipales et
+  securite-reconnaissance-faciale-police, par des angles nouveaux (programme ou projet UPR 2027,
+  communiqués et vidéos UPR, VSA des JO, AI Act, surveillance, polices municipales, effectifs) ; ne
+  pas refaire les programmes 2017 et 2022 lus au lot 5 ; écrire seulement sous data/recherche/
+  (preuves et journal) et les sources ; pas de commit ; personnalites.yaml et signalements.yaml
+  réservés à l'orchestrateur.
+startedAt: 2026-12-01
+completedAt: 2026-12-01
+state: completed
+scope:
+  personalities: [francois-asselineau]
+  themes: [securite]
+  questions: [securite-hausse-effectifs-police, securite-pouvoirs-polices-municipales, securite-reconnaissance-faciale-police]
+queries:
+  - at: 2026-12-01
+    query: "lecture préalable : journal 2026-11-28-campagne-francois-asselineau-lot-5 (yaml), preuves francois-asselineau-securite-001/002, sources francois-asselineau.yaml"
+    category: EXISTING_CORPUS
+    tool: read
+  - at: 2026-12-01
+    query: "UPR communiqué vidéosurveillance algorithmique JO 2024 pérennisation Asselineau société de surveillance"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-12-01
+    query: "upr.fr reconnaissance faciale police Asselineau"
+    category: PARTY_SITE
+    tool: web_search
+  - at: 2026-12-01
+    query: "upr.fr polices municipales projet de loi 2026 UPR communiqué"
+    category: PARTY_SITE
+    tool: web_search
+  - at: 2026-12-01
+    query: "Asselineau \"policiers\" recruter effectifs police gendarmerie programme présidentielle 2027"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-12-01
+    query: "Asselineau \"reconnaissance faciale\" allocution 22 février 2019 UPR TV libertés transcription"
+    category: ORIGINAL_VIDEOS
+    tool: web_search
+  - at: 2026-12-01
+    query: "\"Asselineau\" \"reconnaissance faciale\" OR \"vidéosurveillance algorithmique\" UPR candidat 2027"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-12-01
+    query: "\"Asselineau\" \"police municipale\" OR \"polices municipales\" armement pouvoirs UPR"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-12-01
+    query: "Asselineau sécurité programme 2027 \"policiers\" \"gendarmes\" augmenter nombre effectifs entretien"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-12-01
+    query: "https://upr.fr/notre-programme et https://upr.fr/ (pages d'accueil et programme : seuls les programmes 2012, 2017 et 2022 sont publiés, aucun programme ou projet 2027)"
+    category: CAMPAIGN_SITE
+    tool: curl
+  - at: 2026-12-01
+    query: "https://upr.fr/sitemap.xml : 4 660 pages téléchargées et recherche plein texte (reconnaissance faciale, vidéosurveillance, biométri, caméras, algorithm, AI Act, société de surveillance, surveillance de masse, Big Brother)"
+    category: PARTY_SITE
+    tool: curl
+  - at: 2026-12-01
+    query: "même corpus upr.fr, recherche plein texte : police municipale, polices municipales, effectifs de la police/gendarmerie, recruter policiers/gendarmes, police de proximité, augmenter les effectifs, moyens de la police"
+    category: PARTY_SITE
+    tool: curl
+  - at: 2026-12-01
+    query: "pages upr.fr 2025-2026 (entretiens et communiqués, 78 pages) : police, gendarmerie, faciale, biométrie, surveillance, municipal, sécurité, insécurité, délinquance"
+    category: ORIGINAL_VIDEOS
+    tool: curl
+  - at: 2026-12-01
+    query: "https://upr.fr/analyses/liberte-la-reconnaissance-faciale (allocution de François Asselineau du 22 février 2019, vidéo YouTube EmSls8kUI34 et MP3, sans texte ; sous-titres YouTube non récupérables)"
+    category: ORIGINAL_VIDEOS
+    tool: curl
+  - at: 2026-12-01
+    query: "https://upr.fr/communiques-de-presse/upr-exprime-sa-totale-opposition-au-projet-de-loi-dit-renseignement (2015)"
+    category: HISTORICAL_ARCHIVES
+    tool: data:source fetch
+  - at: 2026-12-01
+    query: "https://upr.fr/communiques-de-presse/communique-de-francois-asselineau-a-suite-de-lattentat-commis-jeudi-20-avril-2017-soir-a-paris"
+    category: HISTORICAL_ARCHIVES
+    tool: data:source fetch
+  - at: 2026-12-01
+    query: "pistes agrégateur : https://www.elyseescope.com/questions/francois-asselineau-securite-2027 et https://votons-2027.fr/candidats/asselineau/programme/securite (lecture comme pistes seulement)"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: curl
+categoriesExplored: [EXISTING_CORPUS, NATIONAL_MEDIA, PARTY_SITE, CAMPAIGN_SITE, ORIGINAL_VIDEOS, HISTORICAL_ARCHIVES, SPECIALIZED_PUBLICATIONS]
+categoriesNotExplored:
+  - category: ASSEMBLEE_NATIONALE
+    reason: François Asselineau n'a jamais été député.
+  - category: SENAT
+    reason: François Asselineau n'a jamais été sénateur.
+  - category: EUROPEAN_PARLIAMENT
+    reason: François Asselineau n'a jamais siégé au Parlement européen.
+  - category: SOCIAL_MEDIA
+    reason: Comptes sous authentification (X), non contournés.
+  - category: FULL_INTERVIEWS
+    reason: Les entretiens 2025-2026 sont en vidéo YouTube ; l'agent n'écoute pas l'audio et les sous-titres automatiques ne sont pas exploitables ; seuls les résumés rédigés par l'UPR (troisième personne) sont lisibles.
+exhaustive: false
+sourcesConsulted:
+  - url: https://upr.fr/notre-programme
+    title: "Programme de l'UPR (index : 2012, 2017, 2022 ; aucun 2027)"
+    outcome: rejected
+  - url: https://upr.fr/communiques-de-presse/communique-de-francois-asselineau-a-suite-de-lattentat-commis-jeudi-20-avril-2017-soir-a-paris
+    title: "Communiqué de François Asselineau à la suite de l'attentat du 20 avril 2017 à Paris"
+    outcome: retained
+    source: francois-asselineau-communique-de-francois-asselineau-a-la-suite-de-l-attentat-d
+  - url: https://upr.fr/communiques-de-presse/upr-exprime-sa-totale-opposition-au-projet-de-loi-dit-renseignement
+    title: "L'UPR exprime sa totale opposition au projet de loi dit Renseignement (2015)"
+    outcome: retained
+    source: francois-asselineau-l-upr-exprime-sa-totale-opposition-au-projet-de-loi-dit-rens
+  - url: https://upr.fr/analyses/liberte-la-reconnaissance-faciale
+    title: "Liberté : la reconnaissance faciale, allocution de François Asselineau (22 février 2019)"
+    outcome: inaccessible
+    reason: vidéo YouTube et MP3 sans transcription ; sous-titres automatiques non récupérables ; l'agent n'écoute pas l'audio
+  - url: https://upr.fr/analyses/lespace-public-sous-surveillance-privee
+    title: "L'espace public sous surveillance privée (2009)"
+    outcome: rejected
+    reason: texte signé de deux militants (pas d'Asselineau), 2009, sur des écrans publicitaires de la RATP ; aucun lien avec la police ni la reconnaissance faciale
+  - url: https://upr.fr/essentiels/retablir-des-controles-aux-frontieres
+    title: "Rétablir des contrôles aux frontières (2011)"
+    outcome: rejected
+    reason: texte non signé de 2011 citant en passant les caméras de vidéosurveillance et les passeports biométriques ; sans lien direct avec l'énoncé
+  - url: https://upr.fr/medias/francois-asselineau-invite-de-f-grimal-r-despalungue-sur-tocsin-30-10-2026
+    title: "Asselineau invité sur Tocsin, 30/10/2026 (résumé UPR)"
+    outcome: rejected
+    reason: résumé rédigé à la troisième personne ; mentionne l'insécurité et la surpopulation carcérale, aucun effectif ni polices municipales ni reconnaissance faciale
+  - url: https://upr.fr/actualites/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026
+    title: "Asselineau invité sur TV Finance, 30/11/2026 (résumé UPR)"
+    outcome: rejected
+    reason: résumé à la troisième personne, manque de moyens dans les services régaliens et refus des suppressions massives de postes de fonctionnaires, sans chiffre ni mention de la police
+  - url: https://www.elyseescope.com/questions/francois-asselineau-securite-2027
+    title: "ÉlyséeScope, François Asselineau et la sécurité (26 octobre 2026)"
+    outcome: rejected
+    reason: agrégateur secondaire sans citation ni source ; affirme une hausse des effectifs et des « systèmes de surveillance intelligents » sans aucune référence primaire ; piste non confirmée, aucune preuve
+  - url: https://votons-2027.fr/candidats/asselineau/programme/securite
+    title: "Votons-2027, sécurité (François Asselineau)"
+    outcome: rejected
+    reason: agrégateur ; ses 19 mesures « programme 2027 » reprennent le programme 2022 de upr.fr (déjà lu au lot 5)
+evidenceAdded: [francois-asselineau-securite-003, francois-asselineau-securite-004]
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+  - evidence: francois-asselineau-securite-002
+    note: "Le communiqué du 21 avril 2017 (+33 % de budget police-gendarmerie) est enregistré comme preuve distincte securite-003, pas comme corroboration : formulation et chiffre différents de la mesure 183 (20 Md€)."
+verified: [francois-asselineau-securite-003, francois-asselineau-securite-004]
+toVerify:
+  - "Allocution « Liberté : la reconnaissance faciale » de François Asselineau, 22 février 2019 (https://upr.fr/analyses/liberte-la-reconnaissance-faciale, vidéo YouTube EmSls8kUI34 d'environ 1 minute) : à écouter ; sens non connu, ancien (2019)."
+  - "Réponses de François Asselineau sur la sécurité dans les entretiens vidéo de fin 2026 (Tocsin 30/10, TV Finance 30/11 questions citoyennes, Thinkerview 30/11, Kaotik747 28/11 dont la mise en ligne est prévue le 4 décembre) : à écouter, aucune transcription."
+contradictions: []
+gaps:
+  - kind: HISTORICAL_ONLY
+    personality: francois-asselineau
+    theme: securite
+    question: securite-hausse-effectifs-police
+    evidence: [francois-asselineau-securite-001, francois-asselineau-securite-002, francois-asselineau-securite-003]
+    note: "Seules des hausses de budget de la police et de la gendarmerie (2022 : +20 % ; 2017 : 20 Md€ et +33 %), aucun chiffre d'effectifs ; aucun programme ni projet 2027 sur upr.fr (index : 2012, 2017, 2022) ; entretiens 2025-2026 publiés seulement en résumé tiers, sans effectifs. Pas de calcul de comparaison possible : aucun nombre d'agents."
+  - kind: NOT_FOUND
+    personality: francois-asselineau
+    theme: securite
+    question: securite-pouvoirs-polices-municipales
+    note: "Aucune prise de position : recherche plein texte sur l'ensemble des 4 660 pages du sitemap de upr.fr (police municipale, polices municipales), presse et sites institutionnels, programmes 2017 et 2022 (lot 5) ; 12 requêtes sur 5 catégories (PARTY_SITE, NATIONAL_MEDIA, CAMPAIGN_SITE, ORIGINAL_VIDEOS, HISTORICAL_ARCHIVES), aucun communiqué sur le projet de loi de 2026. Réactions sur X non consultées."
+  - kind: NOT_FOUND
+    personality: francois-asselineau
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    evidence: [francois-asselineau-securite-004]
+    note: "Aucune prise de position sur la reconnaissance faciale par la police, la vidéosurveillance algorithmique des JO, l'AI Act ni la société de surveillance en 2023-2026 : recherche plein texte sur 4 660 pages de upr.fr, presse et sites institutionnels, 12 requêtes sur 5 catégories. Seuls éléments : une allocution de 2019 de François Asselineau intitulée « Liberté : la reconnaissance faciale » (vidéo sans transcription, non exploitable) et un communiqué UPR de 2015 sur les caméras de surveillance (sans lien direct, NO_DIRECT_EVIDENCE). Sens opposé (hostilité à la surveillance) cherché explicitement ; non établi pour l'énoncé."
+signals: []

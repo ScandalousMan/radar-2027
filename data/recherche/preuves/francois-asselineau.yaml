@@ -481,3 +481,91 @@
   journal: 2026-11-28-campagne-francois-asselineau-lot-5
   createdAt: 2026-11-29
   updatedAt: 2026-11-29
+- id: francois-asselineau-securite-003
+  personality: francois-asselineau
+  kind: POSITION
+  theme: securite
+  question: securite-hausse-effectifs-police
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "en augmentant le budget de la police et de la gendarmerie de 33% sur la durée du quinquennat"
+  speaker: François Asselineau
+  context: >-
+    Communiqué du 21 avril 2017 publié sur upr.fr après l'attentat du 20 avril 2017 à Paris. Rédigé à
+    la troisième personne : « François Asselineau rappelle qu'il a prévu, dans son programme, une
+    politique préventive et curative du terrorisme : [...] Curative, en restaurant l'autorité de
+    l'État, en augmentant le budget de la police et de la gendarmerie de 33% sur la durée du
+    quinquennat ». Aucun effectif chiffré. Même mesure que la preuve securite-002 (programme 2017,
+    mesure 183), exprimée en pourcentage plutôt qu'en milliards d'euros : [Hypothèse] non établie
+    par le texte.
+  verificationNotes: >-
+    Passage relu mot pour mot dans le texte brut en cache de la source enregistrée ce jour (page
+    unique, sans paragraphes distincts). Pas une corroboration de securite-002 : la formulation et le
+    chiffre diffèrent, l'identité de la mesure n'est pas démontrée.
+  source: francois-asselineau-communique-de-francois-asselineau-a-la-suite-de-l-attentat-d
+  publisher: UPR (site officiel)
+  locator: { kind: passage, value: "dernière phrase du communiqué, après « François Asselineau rappelle qu'il a prévu, dans son programme »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: MEDIUM
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    attribution: >-
+      Communiqué officiel de l'UPR intitulé « Communiqué de François Asselineau », rapportant son
+      programme à la troisième personne : document publié en son nom, non signé de sa main ; confiance
+      moyenne.
+    interpretation: >-
+      Hausse de budget (+33 % pour police et gendarmerie), pas d'effectifs : aucun lien direct avec
+      l'énoncé (effectifs +10 %). Qualification alignée sur securite-002 ; elle est plus stricte que celle
+      de securite-001 (QUALIFIED_SUPPORT pour +20 % de budget de la police en 2022), à arbitrer par
+      l'orchestrateur.
+    temporalRelevance: Campagne de 2017, antérieure à 2022 ; période révolue.
+  statedAt: { date: 2017-04-21, precision: day }
+  researchedAt: 2026-12-01
+  verifiedAt: 2026-12-01
+  journal: 2026-12-01-campagne-francois-asselineau-lot-7
+  createdAt: 2026-12-01
+  updatedAt: 2026-12-01
+- id: francois-asselineau-securite-004
+  personality: francois-asselineau
+  kind: POSITION
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Les mesures sécuritaires en tout genre prises depuis plusieurs années, notamment la multiplication des caméras de surveillance et l'instauration de fichiers centralisés de renseignement, ne produisent pas de résultat convaincant"
+  speaker: UPR
+  context: >-
+    Communiqué non signé de l'UPR du 21 avril 2015, qui exprime « sa totale opposition au projet de
+    loi dit Renseignement » ; la phrase rappelle ce que le parti avait exprimé après les attentats de
+    janvier 2015. Il n'y est question ni de reconnaissance faciale ni de police en particulier.
+  verificationNotes: >-
+    Passage relu mot pour mot dans le texte brut en cache de la source enregistrée ce jour (page
+    unique, sans paragraphes distincts). L'apostrophe de « l'instauration » est droite dans le cache
+    (typographique sur la page).
+  source: francois-asselineau-l-upr-exprime-sa-totale-opposition-au-projet-de-loi-dit-rens
+  publisher: UPR (site officiel)
+  locator: { kind: passage, value: "conclusion du communiqué, deuxième puce après « L'UPR ne peut que répéter, en conclusion »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARTY_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: ligne du parti en 2015
+  rationale:
+    attribution: >-
+      Communiqué non signé, position du parti ; aucune position personnelle de François Asselineau déduite.
+    interpretation: >-
+      Scepticisme sur l'efficacité de la vidéosurveillance et des fichiers de renseignement (sens
+      opposé à une extension des outils de surveillance), mais l'instrument visé n'est pas la
+      reconnaissance faciale en temps réel par la police : aucun lien direct avec l'énoncé, aucune
+      position déduite d'une politique voisine. Ancien (2015).
+    temporalRelevance: Texte de 2015, aucune corroboration récente.
+  statedAt: { date: 2015-04-21, precision: day }
+  researchedAt: 2026-12-01
+  verifiedAt: 2026-12-01
+  journal: 2026-12-01-campagne-francois-asselineau-lot-7
+  createdAt: 2026-12-01
+  updatedAt: 2026-12-01

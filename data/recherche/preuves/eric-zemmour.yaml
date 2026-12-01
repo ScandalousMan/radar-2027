@@ -88,3 +88,130 @@
   journal: 2026-11-28-campagne-eric-zemmour-lot-5
   createdAt: 2026-11-28
   updatedAt: 2026-11-28
+- id: eric-zemmour-securite-001
+  personality: eric-zemmour
+  kind: POSITION
+  theme: securite
+  question: securite-hausse-effectifs-police
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: UNVERIFIED_QUOTE
+  quote: "Le sujet n'est pas de mettre toujours plus de policiers dans la rue, mais d'y avoir moins de délinquants. S'il y a moins d'immigration, il y aura moins de délinquance."
+  speaker: Éric Zemmour
+  context: "Message daté du 2022-02-02 05:14 (heure du flux), signé du hashtag #AllianceZemmour, repris par le flux « Éric Zemmour's Blog » de Goodreads (miroir du compte de réseau social du candidat). Le jour même, le candidat passait le grand oral de la sécurité organisé par le syndicat de police Alliance et était l'invité de Public Sénat. L'original sur le réseau social n'a pas été ouvert (compte non consultable de façon fiable)."
+  verificationNotes: "Texte lu dans le HTML brut de la page Goodreads (balises og:title et description : phrase complète, hashtag #AllianceZemmour, date 2022-02-02 05:14), téléchargée hors du dépôt. Le texte n'est PAS dans le cache du registre (le cache de la source contient seulement la navigation du site, page rendue en JavaScript) : citation non vérifiable par la validation, donc UNVERIFIED_QUOTE. Miroir tiers, pas l'original ; à confirmer sur le compte d'origine. Un second message du flux, daté du 2022-05-23 (« La solution n'est pas « toujours plus de police »… », titre tronqué dans la page), va dans le même sens mais son texte complet n'est pas lisible : non retenu."
+  source: eric-zemmour-eric-zemmour-s-blog-le-sujet-n-est-pas-de-mettre-toujours-pl
+  publisher: Goodreads (flux du compte de réseau social d'Éric Zemmour)
+  locator: { kind: passage, value: "message du 2022-02-02, première phrase" }
+  sourceQuality: C_CONTEXTUAL_ONLY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: "Miroir tiers d'un message de réseau social ; original non ouvert : qualité contextuelle seulement."
+    quote: "Phrase lue dans le HTML brut du miroir, absente du cache du registre : non vérifiée par la validation."
+    attribution: "Message publié sous le nom du candidat sur son flux (hashtag de campagne) ; confiance moyenne car l'original n'a pas été ouvert."
+    interpretation: "L'énoncé demande une hausse d'au moins 10 % des effectifs de police et de gendarmerie. Le message réfute l'idée que la solution soit « toujours plus de policiers » et renvoie à la baisse de la délinquance par la baisse de l'immigration : réserve sur l'instrument « plus d'effectifs », sans refus explicite de toute hausse ni seuil chiffré. Sens indicatif -1 (opposition avec réserves) ; ne pas convertir en position tant que l'original n'est pas retrouvé. Le programme 2022 (eric-zemmour-securite-002) ne promet que des moyens matériels."
+    temporalRelevance: "Propos de la campagne de 2022, non corroboré par une source récente directe ; la source de novembre 2026 (eric-zemmour-securite-003) montre seulement que les policiers sont épargnés par les suppressions de postes."
+  statedAt: { date: 2022-02-02, precision: day }
+  researchedAt: 2026-12-01
+  verifiedAt: 2026-12-01
+  journal: 2026-12-01-campagne-eric-zemmour-lot-7
+  createdAt: 2026-12-01
+  updatedAt: 2026-12-01
+- id: eric-zemmour-securite-002
+  personality: eric-zemmour
+  kind: POSITION
+  theme: securite
+  question: securite-hausse-effectifs-police
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Augmenter les moyens matériels des services de sécurité et de la Justice à travers le vote d'une grande loi de programmation de la Justice et de la Sécurité sur 5 ans"
+  speaker: Éric Zemmour
+  context: "Programme présidentiel 2022 « Pour que la France reste la France », chapitre Sécurité, rubrique « Je renforcerai et soutiendrai notre police » (dernière des six mesures). Dans une rubrique « Sécurité » consacrée aux territoires ruraux du même programme : « Renforcer la présence de la gendarmerie nationale des territoires en mettant fin à la fermeture des brigades dans nos villages » (maintien de brigades, aucun chiffre). Le programme déplore aussi que l'État dépense « trop peu dans la sphère régalienne (armées, police, gendarmerie, justice) » sans objectif d'effectifs."
+  verificationNotes: "Passage retrouvé mot pour mot dans le texte brut en cache du PDF (registre eric-zemmour-programme-2022-pdf), pas de pagination dans le texte en cache : localisation par rubrique. Recherche de « effectif », « recruter », chiffres de policiers et de gendarmes dans le texte : aucun objectif chiffré pour la police ou la gendarmerie (seuls 3 000 magistrats, 10 000 places de prison et des moyens matériels). La fiche thématique Sécurité de l'ancien site programme.zemmour2022.fr (visuels « Assurer la sécurité et la tranquillité des Français », archives) reprend les mêmes mesures, sans plus."
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne, PDF hébergé par la FHF)
+  locator: { kind: passage, value: "chapitre Sécurité, rubrique « Je renforcerai et soutiendrai notre police », dernière mesure" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: "Programme de campagne officiel du candidat, copie hébergée par un tiers (FHF) ; texte conforme à celui du registre."
+    quote: "Texte identique à celui du cache (apostrophes droites)."
+    attribution: "Programme signé par le candidat (« Je renforcerai… »)."
+    interpretation: "Calcul de référence pour le seuil de 10 % : environ 150 000 policiers et 100 000 gendarmes, soit environ 250 000 agents ; +10 % équivaut à environ 25 000 emplois supplémentaires (ordre de grandeur fourni par la demande de mission, non sourcé dans le programme). Le programme 2022 promet une loi de programmation « moyens matériels » (équipement, budget) et le maintien des brigades de gendarmerie, mais aucun effectif ni pourcentage : aucun lien direct avec l'énoncé. Pas de position à écrire."
+    temporalRelevance: "Programme 2022 (publié le 2022-03-16), aucune corroboration récente."
+  statedAt: { date: 2022-03-16, precision: day }
+  researchedAt: 2026-12-01
+  verifiedAt: 2026-12-01
+  journal: 2026-12-01-campagne-eric-zemmour-lot-7
+  createdAt: 2026-12-01
+  updatedAt: 2026-12-01
+- id: eric-zemmour-securite-003
+  personality: eric-zemmour
+  kind: POSITION
+  theme: securite
+  question: securite-hausse-effectifs-police
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: PARAPHRASE
+  paraphrase: "Invité du grand oral « Nos services publics » du 12 novembre 2026, Éric Zemmour vise 800 000 suppressions de postes en cinq ans en sanctuarisant les enseignants, les policiers, les militaires et les soignants (résumé du journaliste de Public Sénat, non une citation de Zemmour sur la police)."
+  speaker: Éric Zemmour
+  context: "Compte rendu de Public Sénat du grand oral des candidats sur les services publics (journée spéciale de Radio France/franceinfo). Seule la phrase « Il n'y a pas trop de médecins, il y a trop d'emplois publics » est mise entre guillemets, sans lien avec la police. Le même article attribue à Zemmour 40 000 recrutements de surveillants pénitentiaires, mais aucun recrutement de policiers ou de gendarmes."
+  verificationNotes: "Texte brut lu dans le cache du registre (source eric-zemmour-presidentielle-2027-que-retenir-du-grand-oral-des-candidats). Résumé journalistique : aucun propos de Zemmour sur la police entre guillemets. L'enregistrement de l'émission (YouTube lxUYRSdmSQw, créneau de Zemmour à 13h10 selon la programmation) n'a pas été dépouillé : aucune transcription exploitable pour le passage sécurité."
+  source: eric-zemmour-presidentielle-2027-que-retenir-du-grand-oral-des-candidats
+  publisher: Public Sénat
+  locator: { kind: paragraph, value: "section sur la fonction publique, paragraphe sur Éric Zemmour" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: "Presse parlementaire reconnue, compte rendu secondaire d'une émission."
+    attribution: "Objectif présenté comme celui du candidat par le journaliste ; paroles exactes non retrouvées."
+    interpretation: "Sanctuariser les policiers dans un plan de 800 000 suppressions de postes signifie les épargner des coupes ; ce n'est ni un engagement d'augmentation de 10 % ni un refus de hausse. Aucun effectif chiffré : pas de lien direct avec l'énoncé. Pas de position à écrire."
+    temporalRelevance: "Propos de novembre 2026 (moins de 12 mois)."
+  statedAt: { date: 2026-11-12, precision: day }
+  researchedAt: 2026-12-01
+  verifiedAt: 2026-12-01
+  journal: 2026-12-01-campagne-eric-zemmour-lot-7
+  createdAt: 2026-12-01
+  updatedAt: 2026-12-01
+- id: eric-zemmour-securite-004
+  personality: eric-zemmour
+  kind: POSITION
+  theme: securite
+  question: securite-pouvoirs-polices-municipales
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Ramener la paix dans nos villes en généralisant progressivement l'armement obligatoire des polices municipales"
+  speaker: Éric Zemmour
+  context: "Programme présidentiel 2022 « Pour que la France reste la France », chapitre Sécurité, rubrique « Je renforcerai et soutiendrai notre police »."
+  verificationNotes: "Passage retrouvé mot pour mot dans le texte brut en cache du PDF (registre eric-zemmour-programme-2022-pdf), sans pagination : localisation par rubrique. Même mesure que celle déjà enregistrée en position (armer-polices-municipales). Le programme ne contient aucun passage sur les pouvoirs d'enquête, la qualité d'officier de police judiciaire ou les compétences judiciaires des policiers municipaux (recherche plein texte)."
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne, PDF hébergé par la FHF)
+  locator: { kind: passage, value: "chapitre Sécurité, rubrique « Je renforcerai et soutiendrai notre police », quatrième mesure" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: "Programme de campagne officiel du candidat, copie hébergée par un tiers (FHF)."
+    quote: "Texte identique à celui du cache."
+    attribution: "Programme signé du candidat."
+    interpretation: "L'énoncé vise l'alignement des pouvoirs d'enquête des polices municipales sur ceux de la police nationale. L'armement obligatoire est un autre instrument (équipement) : il ne démontre ni soutien ni opposition à des pouvoirs d'enquête. Pas de position à écrire."
+    temporalRelevance: "Programme 2022, aucune corroboration récente."
+  statedAt: { date: 2022-03-16, precision: day }
+  researchedAt: 2026-12-01
+  verifiedAt: 2026-12-01
+  journal: 2026-12-01-campagne-eric-zemmour-lot-7
+  createdAt: 2026-12-01
+  updatedAt: 2026-12-01

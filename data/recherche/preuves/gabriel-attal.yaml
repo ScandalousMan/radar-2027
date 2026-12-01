@@ -935,3 +935,62 @@
   journal: 2026-11-29-campagne-gabriel-attal-lot-6
   createdAt: 2026-11-29
   updatedAt: 2026-11-29
+
+# Lot 7 de la campagne de couverture 009 (sécurité) : journal 2026-12-01-campagne-gabriel-attal-lot-7.
+- id: gabriel-attal-securite-002
+  personality: gabriel-attal
+  kind: POSITION
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: UNVERIFIED_QUOTE
+  quote: "On a un retard en France sur l'usage de la reconnaissance faciale et de l'IA"
+  speaker: Gabriel Attal
+  context: >-
+    Titre d'une vidéo de 32 secondes de BFM TV (19 octobre 2026, 19h56), deux jours après les violences
+    du 17 octobre : Gabriel Attal, candidat Renaissance, est présenté comme l'auteur de la phrase. La
+    page ne publie ni transcription ni texte de l'intervention, seulement un chapeau sur les violences
+    et la démission refusée de Laurent Nuñez. Le même jour (RTL Matin, 9 min 52, article rtl.fr du
+    19 octobre 2026 à 07h55), le texte de RTL ne reprend pas ce propos ; un site militant américain
+    (Reclaim The Net) en rapporte, en anglais, une version dans le contexte de l'identification a
+    posteriori de casseurs sur des vidéos de surveillance ou publiées en ligne.
+  verificationNotes: >-
+    Phrase lue dans le titre de la page BFM TV (HTML brut), non retrouvée dans le texte extrait en
+    cache (chapeau seul) ; vidéo non écoutée, donc propos non confirmé à l'oral : UNVERIFIED_QUOTE, à
+    confirmer à l'écoute. La page RTL de l'entretien du 19 octobre 2026 (texte brut lu) ne contient pas
+    les mots « reconnaissance faciale » ; l'audio RTL n'a pas été écouté. La version anglaise de
+    Reclaim The Net (« We will have to be able to use facial recognition and artificial intelligence to
+    identify people via video, whether from surveillance footage or videos that are posted online »)
+    est une traduction secondaire, jamais retenue comme citation. Un tweet de l'intéressé est rapporté
+    (« Nous devons très rapidement donner l'exemple en utilisant la reconnaissance faciale et
+    l'intelligence artificielle », d'après un relais français non fiable) : non retrouvé en primaire.
+  source: gabriel-attal-bfm-tv-video-pillages-casseurs-on-a-un-retard-en-france-sur
+  publisher: BFM TV
+  locator: { kind: passage, value: "titre de la vidéo" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027 (après les violences du 17 octobre 2026)
+  rationale:
+    sourceQuality: >-
+      Média national établi, mais page de vidéo sans texte ni transcription, donc secondaire pour une citation rapportée en titre.
+    quote: >-
+      Le titre met la phrase entre guillemets ; l'oral n'a pas été écouté et le texte de la page ne la reprend pas.
+    attribution: >-
+      Titre de BFM TV attribuant la phrase à Gabriel Attal invité du média ; MEDIUM faute de transcription.
+    interpretation: >-
+      L'énoncé exige une autorisation de la reconnaissance faciale en temps réel dans l'espace public
+      pour la police. Le propos déplore un retard dans l'usage de la reconnaissance faciale et de l'IA,
+      dans un contexte d'identification de casseurs (d'après RTL et BFM, identification après coup sur
+      des images) : soutien à un recours accru, sans mention du temps réel, de l'espace public ni du
+      cadre légal : QUALIFIED_SUPPORT, plus étroit que l'énoncé. Valeur à ne proposer qu'après
+      confirmation à l'écoute (+1 défendable, 0 ou +2 non justifiés).
+    temporalRelevance: Propos du 19 octobre 2026, moins de douze mois.
+  statedAt: { date: 2026-10-19, precision: day }
+  researchedAt: 2026-12-01
+  verifiedAt: 2026-12-01
+  journal: 2026-12-01-campagne-gabriel-attal-lot-7
+  createdAt: 2026-12-01
+  updatedAt: 2026-12-01

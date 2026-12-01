@@ -1,0 +1,90 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis, lot 7).
+id: 2026-12-01-campagne-marine-le-pen-lot-7
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Campagne de couverture 009, lot 7 (THEMATIC ciblé, une personnalité) : pour Marine Le Pen, thème société,
+  question societe-signes-religieux-universite, chercher une source primaire (transcription officielle de
+  l'entretien LCI du 2026-09-16, propositions de loi signées ou cosignées, scrutins nominatifs, programme,
+  discours), dans les deux sens de la polarité. Écritures permises : preuves/marine-le-pen.yaml, ce journal,
+  sources via data:source fetch ; ni personnalites.yaml ni signalements.yaml ni positions.
+startedAt: 2026-12-01
+completedAt: 2026-12-01
+state: completed
+scope:
+  personalities: [marine-le-pen]
+  themes: [societe]
+  questions: [societe-signes-religieux-universite]
+queries:
+  - { at: 2026-12-01, query: "lecture préalable : journal et compte rendu du lot 5 de Marine Le Pen, preuves/marine-le-pen.yaml (societe-001 à 003), questions/societe.yaml (énoncé et polarité +), positions/marine-le-pen.yaml (aucune position sur la question)", category: EXISTING_CORPUS, tool: read }
+  - { at: 2026-12-01, query: "Marine Le Pen LCI 16 septembre 2026 voile interdiction par décret universités référendum entretien", category: PRESS_AGENCIES, tool: web_search }
+  - { at: 2026-12-01, query: "tf1info.fr Marine Le Pen LCI voile interdire universités fédérations sportives retranscription intégrale", category: FULL_INTERVIEWS, tool: web_search }
+  - { at: 2026-12-01, query: "Marine Le Pen invitée LCI mercredi 16 septembre 2026 interview voile référendum tf1info (mode étendu)", category: FULL_INTERVIEWS, tool: web_search }
+  - { at: 2026-12-01, query: "proposition de loi Rassemblement national interdiction voile espace public université Marine Le Pen cosignataire", category: ASSEMBLEE_NATIONALE, tool: web_search }
+  - { at: 2026-12-01, query: "site:assemblee-nationale.fr proposition de loi signes religieux ostensibles enseignement supérieur étudiants Le Pen", category: ASSEMBLEE_NATIONALE, tool: web_search }
+  - { at: 2026-12-01, query: "https://www.assemblee-nationale.fr/15/pdf/propositions/pion0227.pdf (PPL n° 227, 2017, enseignement supérieur)", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-12-01, query: "https://www.assemblee-nationale.fr/15/pdf/propositions/pion2379.pdf (PPL n° 2379, 2019, sorties scolaires)", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-12-01, query: "https://www.assemblee-nationale.fr/15/pdf/propositions/pion3844.pdf (PPL n° 3844, 2021, combattre les idéologies islamistes, article 10)", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-12-01, query: "https://www.assemblee-nationale.fr/dyn/17/textes/l17b0886_proposition-loi.pdf et PIONANR5L17B2277.pdf (PPL Odoul 2025, liste des signataires)", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-12-01, query: "https://www.assemblee-nationale.fr/dyn/15/textes/l15b3559 et l15b1009 (PPL LR enseignement supérieur et services publics, signataires)", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-12-01, query: "Le Pen université voile étudiantes interdire RN décret référendum majeures OR adultes déclaration", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-01, query: "amendement interdire signes religieux ostensibles université loi séparatisme 2021 scrutin Rassemblement national vote Marine Le Pen", category: ASSEMBLEE_NATIONALE, tool: web_search }
+  - { at: 2026-12-01, query: "https://www.assemblee-nationale.fr/dyn/15/scrutins/3352 (amendement n° 20 Genevard, 3 février 2021, liste nominative) et amendement n° 235 CSPRINCREP", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-12-01, query: "https://www.letudiant.fr/educpros/entretiens/marine-le-pen-seul-le-merite-scolaire-doit-etre-un-critere-de-selection.html (entretien 2017)", category: FULL_INTERVIEWS, tool: curl }
+  - { at: 2026-12-01, query: "https://www.letudiant.fr/educpros/actualite/propositions-2017-marine-le-pen-enseignement-superieur.html", category: SPECIALIZED_PUBLICATIONS, tool: curl }
+  - { at: 2026-12-01, query: "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE75489.pdf (question écrite n° 75489)", category: ASSEMBLEE_NATIONALE, tool: curl }
+  - { at: 2026-12-01, query: "https://www.publicsenat.fr/actualites/non-classe/l-interdiction-du-port-du-voile-est-toujours-d-actualite-assure-le-rassemblement et https://www.bladi.net/voile-interdiction-france-pen,92202.html", category: NATIONAL_MEDIA, tool: curl }
+  - { at: 2026-12-01, query: "Marine Le Pen voile université j'étendrai la loi de 2004 OR voile à l'université RN programme 2027 projet présidentiel laïcité", category: NATIONAL_MEDIA, tool: web_search }
+categoriesExplored: [EXISTING_CORPUS, ASSEMBLEE_NATIONALE, PRESS_AGENCIES, FULL_INTERVIEWS, NATIONAL_MEDIA, SPECIALIZED_PUBLICATIONS]
+categoriesNotExplored:
+  - { category: PARTY_SITE, reason: "rassemblementnational.fr non interrogé directement (discours de rentrée, projet 2027 : recherche web seulement, rien de publié trouvé)" }
+  - { category: ORIGINAL_VIDEOS, reason: "enregistrement LCI « Objectif 2027 » du 2026-09-16 signalé sur la chaîne YouTube de LCI (environ 1 h 37) mais l'agent n'écoute pas l'audio ; une transcription automatique ne vaut jamais VERIFIED_QUOTE" }
+exhaustive: false
+sourcesConsulted:
+  - { url: "https://www.assemblee-nationale.fr/15/pdf/propositions/pion0227.pdf", title: "PPL n° 227 (2017) interdire les signes religieux ostensibles dans l'enseignement supérieur", outcome: retained, source: marine-le-pen-proposition-de-loi-n-227-visant-a-interdire-le-port-de-signe }
+  - { url: "https://www.letudiant.fr/educpros/entretiens/marine-le-pen-seul-le-merite-scolaire-doit-etre-un-critere-de-selection.html", title: "Marine Le Pen : « Seul le mérite doit être un critère de sélection » (L'Etudiant, 2017-03-31)", outcome: retained, source: marine-le-pen-marine-le-pen-seul-le-merite-doit-etre-un-critere-de-selecti }
+  - { url: "https://www.assemblee-nationale.fr/15/pdf/propositions/pion2379.pdf", title: "PPL n° 2379 (2019) signes religieux dans les sorties scolaires", outcome: rejected, reason: "lu : cosignée par Marine Le Pen mais vise les sorties scolaires et activités scolaires, pas l'université ; non enregistré" }
+  - { url: "https://www.assemblee-nationale.fr/15/pdf/propositions/pion3844.pdf", title: "PPL n° 3844 (2021) visant à combattre les idéologies islamistes", outcome: rejected, reason: "lu : signée par Marine Le Pen seule ; l'article 10 interdit « dans l'espace public » (voies publiques, lieux ouverts au public ou affectés à un service public) les signes affirmant les idéologies islamistes ; l'université n'est pas citée et l'instrument (idéologies islamistes) diffère de l'énoncé ; non enregistré" }
+  - { url: "https://www.assemblee-nationale.fr/dyn/17/textes/l17b0886_proposition-loi.pdf", title: "PPL n° 886 (2025) signes religieux ou politiques dans le cadre scolaire et universitaire", outcome: rejected, reason: "lu : signataires RN (Odoul et autres) ; Marine Le Pen n'est pas dans la liste" }
+  - { url: "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B2277.pdf", title: "PPL n° 2277 (2025) neutralité dans l'enseignement supérieur public", outcome: rejected, reason: "lu : liste de signataires RN complète lue, Marine Le Pen absente" }
+  - { url: "https://www.assemblee-nationale.fr/dyn/15/textes/l15b3559_proposition-loi.pdf", title: "PPL n° 3559 (2020) laïcité des usagers des services publics", outcome: rejected, reason: "lu : signataires LR, Marine Le Pen absente" }
+  - { url: "https://www.assemblee-nationale.fr/dyn/15/textes/l15b1009_proposition-loi.pdf", title: "PPL n° 1009 (2018) laïcité dans l'enseignement supérieur", outcome: rejected, reason: "lu : signataires LR, Marine Le Pen absente" }
+  - { url: "https://www.assemblee-nationale.fr/dyn/15/scrutins/3352", title: "Scrutin n° 3352 du 2021-02-03 (amendement n° 20 Genevard, signes religieux, loi séparatisme)", outcome: rejected, reason: "lu : liste nominative des votants ; Marine Le Pen n'a pas pris part au vote (pour : Meizonnet, Ménard parmi les non-inscrits)" }
+  - { url: "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE75489.pdf", title: "Question écrite n° 75489 sur la laïcité dans les universités", outcome: rejected, reason: "lu : auteure Marion Maréchal-Le Pen, autre personne ; hors périmètre" }
+  - { url: "https://www.letudiant.fr/educpros/actualite/propositions-2017-marine-le-pen-enseignement-superieur.html", title: "Propositions 2017 de Marine Le Pen pour l'enseignement supérieur (L'Etudiant, 2017-02-09)", outcome: rejected, reason: "parcouru : présentation des 144 engagements ; pas de propos direct sur les signes religieux à l'université ; non enregistré" }
+  - { url: "https://www.publicsenat.fr/actualites/non-classe/l-interdiction-du-port-du-voile-est-toujours-d-actualite-assure-le-rassemblement", title: "L'interdiction du port du voile est toujours d'actualité, assure le RN (Public Sénat)", outcome: rejected, reason: "parcouru : sans propos personnel sur l'université ; non enregistré" }
+  - { url: "https://www.bladi.net/voile-interdiction-france-pen,92202.html", title: "« Le voile sera interdit en France », affirme Marine Le Pen (Bladi)", outcome: rejected, reason: "parcouru : article de reprise sans propos sur l'université" }
+  - { url: "https://www.elyseescope.com/questions/marine-le-pen-voile-islamique", title: "ÉlyséeScope, Marine Le Pen et l'interdiction progressive du voile", outcome: rejected, reason: "agrégateur : piste seulement, non ouvert comme source" }
+  - { url: "https://afk.live/fr/journal-de-campagne/personnalite/marine-le-pen/", title: "AFK.live Journal de campagne", outcome: rejected, reason: "agrégateur : piste seulement (mention de l'émission LCI Objectif 2027)" }
+evidenceAdded: [marine-le-pen-societe-004, marine-le-pen-societe-005]
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+  - { evidence: marine-le-pen-societe-003, note: "Aucun nouvel élément de 2026 en source primaire : la dépêche AFP du 2026-09-16 reste la seule source de la formule « par décret… dans les universités » ; non rajoutée." }
+verified:
+  - "PPL n° 227 : texte intégral, liste des signataires (Marine Le Pen en 2e position), exposé des motifs et article unique."
+  - "Entretien L'Etudiant du 2017-03-31 : phrase « j'étendrai la loi de 2004 à l'enseignement supérieur » retrouvée mot pour mot."
+toVerify:
+  - "Écouter l'entretien LCI « Objectif 2027 » du 2026-09-16 (enregistrement YouTube de LCI) pour confirmer la formule rapportée par l'AFP et préciser étudiants ou personnels ; aucune transcription officielle TF1Info/LCI trouvée."
+  - "Rechercher le texte du programme présidentiel 2027 et le texte du référendum « idéologies islamistes » quand ils seront publiés."
+contradictions: []
+gaps:
+  - kind: REPORTED_UNVERIFIABLE
+    personality: marine-le-pen
+    theme: societe
+    question: societe-signes-religieux-universite
+    evidence: [marine-le-pen-societe-003]
+    note: "Propos de 2026 (LCI, 16 septembre) toujours connus seulement par la dépêche AFP et des reprises ; aucune transcription officielle TF1Info/LCI trouvée après trois recherches ; enregistrement non écouté."
+  - kind: HISTORICAL_ONLY
+    personality: marine-le-pen
+    theme: societe
+    question: societe-signes-religieux-universite
+    evidence: [marine-le-pen-societe-004, marine-le-pen-societe-005]
+    note: "Les deux preuves de source primaire (PPL de 2017 et entretien de 2017) sont anciennes ; la seule preuve récente (2026) est secondaire et plus étroite (voile seul, sous condition d'un référendum)."
+  - kind: NO_OPPOSING_EVIDENCE
+    personality: marine-le-pen
+    theme: societe
+    question: societe-signes-religieux-universite
+    note: "Aucune réserve de sa part sur l'interdiction à l'université (étudiants majeurs, liberté de conscience) trouvée dans la presse, l'Assemblée nationale (PPL 2017, 2019, 2021, 2025, scrutin n° 3352) ni l'entretien de 2017, qui évoque et écarte l'objection de la liberté religieuse des étudiants ; aucune position supposée."
+signals: []
