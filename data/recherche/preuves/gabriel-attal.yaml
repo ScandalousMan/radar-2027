@@ -883,3 +883,55 @@
   journal: 2026-11-28-campagne-gabriel-attal-lot-5
   createdAt: 2026-11-29
   updatedAt: 2026-11-29
+
+# Lot 6 de la campagne de couverture 009 (sécurité, société) : journal 2026-11-29-campagne-gabriel-attal-lot-6.
+- id: gabriel-attal-societe-007
+  personality: gabriel-attal
+  kind: POSITION
+  theme: societe
+  question: societe-uniforme-ecole-publique
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: INTENTION_EXPRESSED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "je suis favorable à une expérimentation de grande ampleur du port de l'uniforme dans les écoles françaises. Cela permettra de mesurer s'il y a un apport réel, s'agissant du climat scolaire et de l'élévation du niveau."
+  speaker: Gabriel Attal
+  context: >-
+    Réponse du ministre de l'éducation nationale et de la jeunesse à la question au Gouvernement n° 1441
+    de M. Hadrien Ghomi (Renaissance), séance du 12 décembre 2023. La phrase commence par « C'est la
+    raison pour laquelle, comme j'ai eu l'occasion de le dire, » ; il précise ensuite que « La meilleure
+    manière de faire progresser un débat qui dure depuis des décennies est de tester différentes
+    dispositions » et que les conditions et le cadre de l'expérimentation seront annoncés prochainement.
+  verificationNotes: >-
+    Passage retrouvé mot pour mot dans le texte en cache de la question au Gouvernement (PDF officiel de
+    l'Assemblée nationale, page 2) ; date de séance (mardi 12 décembre 2023, deuxième séance) confirmée
+    par le compte rendu intégral du Journal officiel du 13 décembre 2023 (lu hors dépôt, non enregistré).
+    Le cache normalise les apostrophes typographiques en apostrophes droites.
+  source: gabriel-attal-question-au-gouvernement-n-1441-experimentation-de-l-uniform
+  publisher: Assemblée nationale
+  locator: { kind: page, value: "2 (réponse de M. Gabriel Attal, ministre)" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: ministre de l'Éducation nationale, décembre 2023
+  rationale:
+    attribution: >-
+      Propos à la première personne (« je suis favorable », « comme j'ai eu l'occasion de le dire »)
+      tenus par Attal en séance : position personnelle, même si elle s'inscrit dans l'action du ministre.
+    interpretation: >-
+      L'énoncé exige un uniforme obligatoire à l'école publique. Attal se dit favorable à une
+      expérimentation de grande ampleur du port de l'uniforme, dont l'objet est de mesurer l'effet sur
+      le climat scolaire et le niveau. Il ne dit pas que l'uniforme devrait être obligatoire ni généralisé
+      (aucune obligation expresse) : soutien à un test, plus étroit que l'énoncé, donc QUALIFIED_SUPPORT
+      et non EXPLICIT_SUPPORT. Aucun propos contraire retrouvé (opposition à l'uniforme).
+    temporalRelevance: >-
+      Décembre 2023, autre fonction ; l'expérimentation s'est achevée en 2026 sans généralisation d'après
+      la presse (non vérifié en source primaire) ; aucun propos de candidat 2027 retrouvé. Complète la
+      déclaration de politique générale du 30 janvier 2024 (gabriel-attal-societe-001, position
+      gouvernementale conditionnelle) avec un propos personnel antérieur.
+  statedAt: { date: 2023-12-12, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-29-campagne-gabriel-attal-lot-6
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29

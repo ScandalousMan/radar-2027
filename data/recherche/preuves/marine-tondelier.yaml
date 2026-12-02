@@ -138,3 +138,109 @@
   journal: 2026-11-22-comparaison-regularisation-retailleau-tondelier
   createdAt: 2026-11-22
   updatedAt: 2026-11-22
+
+- id: marine-tondelier-securite-001
+  personality: marine-tondelier
+  kind: POSITION
+  theme: securite
+  question: securite-hausse-effectifs-police
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Mettre la priorité sur le renforcement des effectifs de terrain, formés à la médiation et à la prévention."
+  speaker: Les Écologistes
+  context: >-
+    Programme « Pour une prospérité écologique » des Écologistes (juillet 2026), chapitre 50
+    « Refonder une police républicaine », proposition 5 « Encadrer la vidéosurveillance et renforcer la
+    présence humaine ». La phrase suit « Interdire la reconnaissance faciale et évaluer de manière
+    indépendante les dispositifs de vidéosurveillance en lien avec la Défenseure des droits. » Le même
+    chapitre propose, en proposition 1, de « Créer une police nationale de proximité » pour « sortir de la
+    politique bureaucratique du chiffre ».
+  verificationNotes: >-
+    Phrase retrouvée mot pour mot (une occurrence) dans le texte en cache de la copie Wayback du PDF. Le
+    texte en cache ne porte pas de numéro de page fiable : la place de la phrase (après le folio « 165 » et
+    avant le folio « 166 » dans l'ordre du texte) suggère le folio 166, non vérifié dans le PDF. Aucun
+    chiffre dans le chapitre (ni nombre d'agents, ni pourcentage) : le seuil de 10 % de l'énoncé n'est ni
+    atteint ni écarté. Le chapitre ne parle pas non plus de gendarmerie dans cette phrase.
+  source: marine-tondelier-programme-ecologistes-2026
+  publisher: Les Écologistes
+  locator: { kind: passage, value: "chapitre 50 « Refonder une police républicaine », proposition 5 (folio 166 d'après l'ordre du texte, non vérifié)" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARTY_POSITION
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: programme des Écologistes, juillet 2026
+  rationale:
+    sourceQuality: >-
+      Programme du parti ouvert et lu en texte brut (copie Wayback du PDF publié sur lesecologistes.fr) :
+      document primaire pour la position du parti.
+    quote: >-
+      Texte retrouvé mot pour mot dans le cache du registre ; typographie d'origine conservée.
+    attribution: >-
+      Document du parti, non signé par Marine Tondelier : PARTY_POSITION, pas PERSONAL_DOCUMENT. Elle en
+      est la secrétaire nationale et la candidate, mais aucune reprise personnelle de cette proposition
+      précise n'a été trouvée (la liste de 21 priorités de son site parle de « police de proximité » sans
+      évoquer les effectifs). Confiance MEDIUM : la position du parti n'est pas automatiquement la sienne.
+    interpretation: >-
+      L'énoncé : « Les effectifs de police et de gendarmerie doivent augmenter d'au moins 10 % sur le
+      quinquennat. » La phrase demande de donner la priorité au renforcement des effectifs de terrain : sens
+      cohérent avec une hausse, mais (1) aucun chiffre, donc le seuil de 10 % n'est pas établi, (2) elle
+      vise les effectifs « de terrain » formés à la médiation, pas l'ensemble police et gendarmerie, (3)
+      « priorité » peut recouvrir un redéploiement (cf. police nationale de proximité, proposition 1) et
+      non une augmentation nette. Ce n'est pas un soutien explicite ; QUALIFIED_SUPPORT au plus (plus
+      étroit que l'énoncé, sans seuil). Valeur à ne pas porter au-delà de +1 si un évaluateur la retient ;
+      attribution de parti seulement.
+    temporalRelevance: Programme publié en juillet 2026, moins de douze mois avant la vérification.
+  statedAt: { date: 2026-07, precision: month }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-29-campagne-marine-tondelier-lot-6
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29
+
+- id: marine-tondelier-securite-002
+  personality: marine-tondelier
+  kind: POSITION
+  theme: securite
+  question: securite-hausse-effectifs-police
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Réinstaurer une police de proximité au service de la population"
+  speaker: Marine Tondelier
+  context: >-
+    Page « 21 priorités communes qui devraient pouvoir nous rassembler » du site de Marine Tondelier
+    (17 avril 2026), liste de 21 priorités proposées à la gauche pour une candidature commune. La priorité
+    figure entre « Planifier la renaissance industrielle de la France, en priorisant les secteurs
+    stratégiques » et « Assurer un revenu digne à nos agriculteurs, agricultrices ». La page ne contient
+    aucun autre mot sur la police, les effectifs ou les gendarmes.
+  verificationNotes: >-
+    Phrase retrouvée mot pour mot (une occurrence) dans le texte en cache de la page, où les puces sont
+    aplaties (aucune ponctuation entre les priorités). Aucun chiffre sur les effectifs.
+  source: marine-tondelier-21-priorites-2026-04
+  publisher: Marine Tondelier (marinetondelier.fr)
+  locator: { kind: passage, value: "liste des 21 priorités, douzième priorité" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: précampagne présidentielle 2027 (avril 2026)
+  rationale:
+    sourceQuality: >-
+      Page publiée sur le site personnel de la candidate, ouverte et lue dans le texte en cache.
+    attribution: >-
+      Liste publiée sous son nom sur son site, première personne dans le texte d'introduction (« Je suis
+      persuadée que… ») : document officiellement publié par elle. La liste est présentée comme une base
+      commune pour la gauche, ce qui n'en fait pas moins un document publié par elle.
+    interpretation: >-
+      L'énoncé exige une hausse d'au moins 10 % des effectifs de police et de gendarmerie. « Police de
+      proximité » désigne une doctrine d'emploi (ou une réorientation des moyens), pas une hausse des
+      effectifs : aucun chiffre, aucune mention des effectifs ni de la gendarmerie. Propos sur le sujet
+      sans lien direct avec l'énoncé : NO_DIRECT_EVIDENCE, ni soutien ni opposition.
+    temporalRelevance: Page du 17 avril 2026, moins de douze mois avant la vérification.
+  statedAt: { date: 2026-04-17, precision: day }
+  researchedAt: 2026-11-29
+  verifiedAt: 2026-11-29
+  journal: 2026-11-29-campagne-marine-tondelier-lot-6
+  createdAt: 2026-11-29
+  updatedAt: 2026-11-29

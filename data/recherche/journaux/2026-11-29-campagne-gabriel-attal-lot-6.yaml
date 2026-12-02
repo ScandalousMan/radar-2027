@@ -1,0 +1,250 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis).
+# Gabriel Attal, lot 6 (sécurité, société) : quatre questions ciblées après le lot 5.
+id: 2026-11-29-campagne-gabriel-attal-lot-6
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Mission THEMATIC ciblée, campagne de couverture 009, lot 6, personnalité gabriel-attal : chercher des
+  preuves personnelles (propos, vote nominatif, amendement) sur securite-hausse-effectifs-police,
+  securite-reconnaissance-faciale-police, societe-uniforme-ecole-publique et
+  societe-signes-religieux-universite, dans les deux sens de la polarité, en variant les approches par
+  rapport au lot 5 ; décision gouvernementale distinguée de position personnelle ; aucune écriture dans
+  positions/, questions/, personnalites.yaml ni signalements.yaml ; pas de commit.
+startedAt: 2026-11-29
+completedAt: 2026-11-29
+state: completed
+scope:
+  personalities: [gabriel-attal]
+  themes: [securite, societe]
+  questions:
+    - securite-hausse-effectifs-police
+    - securite-reconnaissance-faciale-police
+    - societe-uniforme-ecole-publique
+    - societe-signes-religieux-universite
+queries:
+  - at: 2026-11-29
+    query: "lecture préalable : journal et compte rendu du lot 5, preuves/gabriel-attal.yaml, positions/gabriel-attal.yaml, énoncés des quatre questions"
+    category: EXISTING_CORPUS
+    tool: read
+  - at: 2026-11-29
+    query: "Gabriel Attal \"tenue unique\" ministre Éducation 2023 \"uniforme\" entretien \"je suis favorable\" (pour et contre)"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG1441.pdf (question au Gouvernement n° 1441, réponse d'Attal, lue en texte brut)"
+    category: ASSEMBLEE_NATIONALE
+    tool: curl
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-12-decembre-2023.pdf (date de séance)"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: curl
+  - at: 2026-11-29
+    query: "https://www.vie-publique.fr/discours/290986-gabriel-attal-04092023-rentree-scolaire-tenue-enseignement-harcelement (HTTP 403 après redirection, non contourné)"
+    category: GOVERNMENT
+    tool: curl
+  - at: 2026-11-29
+    query: "Attal \"uniforme\" candidat 2027 OR \"président de Renaissance\" école \"obligatoire\" OR \"généraliser\" 2026 propos"
+    category: SPEECHES_PRESS_CONFERENCES
+    tool: web_search
+  - at: 2026-11-29
+    query: "senat.fr compte rendu questions d'actualité au Gouvernement Attal ministre éducation nationale uniforme expérimentation décembre 2023"
+    category: SENAT
+    tool: web_search
+  - at: 2026-11-29
+    query: "Attal RTL 4 septembre 2023 \"uniforme\" OR \"tenue unique\" transcription"
+    category: FULL_INTERVIEWS
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QG1538.pdf (QAG n° 1538, uniforme, 17e législature : question d'un député, aucun propos d'Attal)"
+    category: ASSEMBLEE_NATIONALE
+    tool: curl
+  - at: 2026-11-29
+    query: "https://attalpresident.fr/programme, /programme/mesures/{renforts-zones-grand-passage,cent-mille-postes-en-moins,sanctuariser-budgets-regaliens} (recherche de police, effectifs, uniforme, reconnaissance faciale, université)"
+    category: CAMPAIGN_SITE
+    tool: curl
+  - at: 2026-11-29
+    query: "https://attalpresident.fr/actualites et les 20 pages d'actualités de la campagne (recherche de police, gendarmes, faciale, uniforme, voile, université, laïcité)"
+    category: CAMPAIGN_SITE
+    tool: curl
+  - at: 2026-11-29
+    query: "Gabriel Attal candidat 2027 police gendarmerie effectifs recruter policiers supplémentaires programme"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "Attal \"policiers\" \"gendarmes\" \"10 %\" OR \"10%\" effectifs hausse quinquennat Renaissance proposition 2027"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-11-29
+    query: "Gabriel Attal \"policiers\" \"plus de policiers\" OR \"recruter\" interview LCI OR RTL OR \"Le Parisien\" 2026 sécurité candidat"
+    category: FULL_INTERVIEWS
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QG1724.pdf (QAG n° 1724, volet régalien : question d'un député, aucun propos d'Attal)"
+    category: ASSEMBLEE_NATIONALE
+    tool: curl
+  - at: 2026-11-29
+    query: "https://www.europe1.fr/politique/gabriel-attal-les-francais-sont-dans-lattente-que-nous-poursuivions-cet-effort-absolu-pour-leur-securite-4224402 (HTTP 403, non contourné)"
+    category: NATIONAL_MEDIA
+    tool: curl
+  - at: 2026-11-29
+    query: "Attal \"reconnaissance faciale\" vidéoprotection algorithmique Assemblée député vote 2025 transports"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/844.pdf (amendement n° 844 cosigné par Attal, VSA dans le commerce, exclusion expresse de la reconnaissance faciale, 2 juillet 2026)"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: curl
+  - at: 2026-11-29
+    query: "Gabriel Attal \"reconnaissance faciale\" \"je suis\" OR \"favorable\" OR \"opposé\" OR \"contre\" police espace public interview"
+    category: SPEECHES_PRESS_CONFERENCES
+    tool: web_search
+  - at: 2026-11-29
+    query: "proposition de loi \"reconnaissance faciale\" temps réel espace public police Assemblée nationale 2026 vote scrutin députés Renaissance"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: web_search
+  - at: 2026-11-29
+    query: "Attal Renaissance \"reconnaissance faciale\" Jeux olympiques OR vidéosurveillance OR VSA \"ligne rouge\" OR interdire"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-11-29
+    query: "Gabriel Attal étudiants voile université interdire université laïcité enseignement supérieur Attal déclare"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-11-29
+    query: "proposition de loi interdire signes religieux ostensibles université étudiants scrutin Assemblée nationale vote résultat groupe Ensemble pour la République"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-11-29
+    query: "niche parlementaire RN voile université interdiction signes religieux étudiants vote députés rejeté OR adopté 2025 OR 2026"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: web_search
+  - at: 2026-11-29
+    query: "https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG1650.pdf (QAG n° 1650, laïcité à l'école, Attal Premier ministre : école, loi de 2004, abaya ; rien sur l'université)"
+    category: ASSEMBLEE_NATIONALE
+    tool: curl
+categoriesExplored:
+  - EXISTING_CORPUS
+  - NATIONAL_MEDIA
+  - SPECIALIZED_PUBLICATIONS
+  - CAMPAIGN_SITE
+  - GOVERNMENT
+  - ASSEMBLEE_NATIONALE
+  - PARLIAMENTARY_ARCHIVES
+  - SPEECHES_PRESS_CONFERENCES
+  - SENAT
+  - FULL_INTERVIEWS
+categoriesNotExplored:
+  - category: ORIGINAL_VIDEOS
+    reason: Vidéos et entretiens audiovisuels non transcrits ; l'agent n'écoute pas l'audio.
+  - category: SOCIAL_MEDIA
+    reason: Publications sous authentification, non contournée (FR-049).
+  - category: EUROPEAN_PARLIAMENT
+    reason: Gabriel Attal n'a pas siégé au Parlement européen.
+exhaustive: false
+sourcesConsulted:
+  - url: https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG1441.pdf
+    title: Question au Gouvernement n° 1441, Expérimentation de l'uniforme (réponse de Gabriel Attal, 12 décembre 2023)
+    outcome: retained
+    source: gabriel-attal-question-au-gouvernement-n-1441-experimentation-de-l-uniform
+  - url: https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-12-decembre-2023.pdf
+    title: Compte rendu intégral, deuxième séance du mardi 12 décembre 2023
+    outcome: rejected
+    reason: Lu uniquement pour confirmer la date de séance ; même texte que la question au Gouvernement, non enregistré.
+  - url: https://www.vie-publique.fr/discours/290986-gabriel-attal-04092023-rentree-scolaire-tenue-enseignement-harcelement
+    title: Gabriel Attal, entretien RTL du 4 septembre 2023 (vie-publique.fr)
+    outcome: inaccessible
+    reason: Redirection puis HTTP 403, non contourné ; transcription non lue, aucune citation reprise des synthèses de presse.
+  - url: https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QG1538.pdf
+    title: Question au Gouvernement n° 1538, Port de l'uniforme dans les établissements scolaires
+    outcome: rejected
+    reason: Question d'un député qui évoque l'expérimentation lancée « à l'instigation » d'Attal ; aucun propos d'Attal.
+  - url: https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QG1724.pdf
+    title: Question au Gouvernement n° 1724, Volet régalien de l'action du gouvernement
+    outcome: rejected
+    reason: Question d'un député DR ; Attal n'intervient pas.
+  - url: https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG1650.pdf
+    title: Question au Gouvernement n° 1650, laïcité à l'école (Attal Premier ministre)
+    outcome: rejected
+    reason: Concerne l'école (loi de 2004, abaya) ; rien sur l'université, non extrapolé.
+  - url: https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/844.pdf
+    title: Amendement n° 844 (PPL n° 2984), VSA dans les commerces, 2 juillet 2026, cosigné par Attal
+    outcome: rejected
+    reason: >-
+      Porte sur des traitements algorithmiques de vidéoprotection dans les commerces et exclut expressément la
+      reconnaissance faciale (IV) ; ni police, ni espace public, ni soutien ni opposition à l'énoncé. Relève de
+      securite-videosurveillance-algorithmique (hors périmètre du lot).
+  - url: https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins
+    title: "Mesure : supprimer 100 000 postes sans licencier personne (attalpresident.fr)"
+    outcome: rejected
+    reason: >-
+      Redit que l'Intérieur est épargné de la baisse (« la police sanctuarisée »), que gabriel-attal-securite-001, même site, pas une corroboration indépendante.
+  - url: https://attalpresident.fr/programme/mesures/renforts-zones-grand-passage
+    title: "Mesure : police et gendarmerie renforcées pour les grands passages (attalpresident.fr)"
+    outcome: rejected
+    reason: Affectation de policiers et gendarmes « supplémentaires » aux zones de grand passage, sans chiffre ; portée locale, sans lien avec une hausse de 10 % des effectifs.
+  - url: https://votons-2027.fr/candidats/attal/programme/securite
+    title: Comparateur votons-2027, sécurité (Attal)
+    outcome: rejected
+    reason: Agrégateur ; piste seulement (« achever le doublement de la présence des forces de l'ordre sur la voie publique »), à remonter à une source primaire non retrouvée.
+  - url: https://www.elyseescope.com/le-radar/gabriel-attal-reconnaissance-faciale
+    title: ÉlyséeScope, Attal et la reconnaissance faciale
+    outcome: rejected
+    reason: Agrégateur sans propos cité ni source ; affirmation invérifiée, jamais utilisée.
+  - url: https://huggingface.co/datasets/linagora/FREDSum/blob/main/train/Autain_Attal_Bardella--Partie_7_1_Police.json
+    title: Jeu de données FREDSum, débat Autain-Attal-Bardella, partie police
+    outcome: rejected
+    reason: Jeu de données secondaire, non ouvert, date et émission non établies ; piste non exploitable.
+  - url: https://www.europe1.fr/politique/gabriel-attal-les-francais-sont-dans-lattente-que-nous-poursuivions-cet-effort-absolu-pour-leur-securite-4224402
+    title: Europe 1, Gabriel Attal, sécurité
+    outcome: inaccessible
+    reason: HTTP 403, non contourné.
+evidenceAdded:
+  - gabriel-attal-societe-007
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+  - evidence: gabriel-attal-securite-001
+    note: La mesure « cent mille postes en moins » reprend l'exclusion de l'Intérieur de la baisse des effectifs ; même site et même sens, non enregistrée comme corroboration.
+verified:
+  - gabriel-attal-societe-007
+toVerify: []
+contradictions: []
+gaps:
+  - kind: NO_PERSONAL_POSITION
+    personality: gabriel-attal
+    theme: securite
+    question: securite-hausse-effectifs-police
+    evidence: [gabriel-attal-securite-001]
+    note: >-
+      Après sept requêtes sur plusieurs catégories (campagne, presse, Assemblée, entretiens) : aucun chiffre
+      d'Attal sur les effectifs de police et de gendarmerie, aucun propos de hausse chiffrée ; seules
+      subsistent la sanctuarisation de l'Intérieur et l'affectation de renforts locaux. Les entretiens
+      Europe 1 et vie-publique.fr sont restés inaccessibles (403).
+  - kind: NOT_FOUND
+    personality: gabriel-attal
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    note: >-
+      Rien trouvé après huit requêtes sur six catégories (presse, spécialisée, Assemblée, archives, campagne,
+      propos publics). L'amendement n° 844 cosigné par Attal (2 juillet 2026) exclut expressément la
+      reconnaissance faciale d'une VSA commerciale : ce n'est ni un soutien ni une opposition à l'énoncé. Aucun
+      scrutin nominatif identifié sur une reconnaissance faciale en temps réel pour la police.
+  - kind: HISTORICAL_ONLY
+    personality: gabriel-attal
+    theme: societe
+    question: societe-uniforme-ecole-publique
+    evidence: [gabriel-attal-societe-001, gabriel-attal-societe-007]
+    note: >-
+      Propos personnel de décembre 2023 (expérimentation) et position gouvernementale de janvier 2024
+      (généralisation conditionnelle) ; aucun propos de candidat 2027 retrouvé. Entretien RTL du
+      4 septembre 2023 non lu (403).
+  - kind: NOT_FOUND
+    personality: gabriel-attal
+    theme: societe
+    question: societe-signes-religieux-universite
+    note: >-
+      Rien après cinq requêtes sur quatre catégories (presse, Assemblée, archives, campagne : vingt pages
+      d'actualités lues). Les propos d'Attal portent sur l'école (abaya, loi de 2004) ; les propositions de
+      loi n° 807, 886 et 2277 visent l'université mais aucun scrutin nominatif retrouvé.
+signals: []

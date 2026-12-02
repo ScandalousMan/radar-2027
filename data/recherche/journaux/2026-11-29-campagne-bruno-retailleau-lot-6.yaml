@@ -1,0 +1,336 @@
+# Journal de mission (spec 008, FR-029 ; campagne de couverture spec 009, lot 6).
+# Requêtes et sources effectivement consultées. Mode THEMATIC ciblé sur deux questions de Sécurité.
+id: 2026-11-29-campagne-bruno-retailleau-lot-6
+mode: THEMATIC
+author: claude
+model: sonnet
+request: 'Mission THEMATIC ciblée, campagne de couverture 009, lot 6, pour Bruno Retailleau : sur securite-hausse-effectifs-police
+  (seuil de 10 % sur le quinquennat) et securite-pouvoirs-polices-municipales, chercher dans les deux
+  sens de la polarité une preuve de position personnelle (VERIFIED_QUOTE ou vote nominatif avec actionScope)
+  ; ne pas refaire les pistes mortes des lots 3 et 5 ; ne pas écrire dans personnalites.yaml, signalements.yaml,
+  positions, questions, candidates ; pas de commit.'
+startedAt: '2026-11-29'
+completedAt: '2026-11-29'
+state: completed
+scope:
+  personalities:
+  - bruno-retailleau
+  themes:
+  - securite
+  questions:
+  - securite-hausse-effectifs-police
+  - securite-pouvoirs-polices-municipales
+queries:
+- at: '2026-11-29'
+  query: 'lecture préalable : journaux lot 5 et banque active de Retailleau, preuves/bruno-retailleau.yaml
+    (52 preuves, securite-001 à -004), positions/bruno-retailleau.yaml, questions/securite.yaml (énoncés
+    exacts)'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-11-29'
+  query: 'recherche plein texte dans .cache/sources : « 18 000 », « voie publique », « policier », « gendarme
+    » (livret LR IA, FAQ du site de campagne)'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: '2026-11-29'
+  query: Retailleau polices municipales projet de loi pouvoirs judiciaires Sénat 2025 ministre de l'Intérieur
+  category: SENAT
+  tool: WebSearch
+- at: '2026-11-29'
+  query: Retailleau 2027 projet policiers gendarmes effectifs supplémentaires avecretailleau.fr sécurité
+  category: CAMPAIGN_SITE
+  tool: WebSearch
+- at: '2026-11-29'
+  query: 'https://www.avecretailleau.fr/projet (+ thèmes comptes-publics, institutions, l-ia, justice
+    ; mesure 01.07 droit à la sécurité ; mesures 09.02 à 09.05 ; FAQ) : recherche de « policier », « gendarme
+    », « effectifs »'
+  category: CAMPAIGN_SITE
+  tool: curl
+- at: '2026-11-29'
+  query: Retailleau candidat plan sécurité police justice mai 2026 postes de policiers supplémentaires
+    10 000
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-29'
+  query: Retailleau ministre Intérieur « effectifs » police gendarmerie budget 2025 Sénat audition création
+    de postes LOPMI
+  category: GOVERNMENT
+  tool: WebSearch
+- at: '2026-11-29'
+  query: 'https://acteurspublics.fr/articles/presidentielle-bruno-retailleau-souhaite-redeployer-125-000-fonctionnaires-sur-le-terrain-grace-a-lia/
+    (8 juillet 2026 : 18 000 policiers et gendarmes « rendus à la voie publique et à l''enquête », à effectif
+    constant)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: curl
+- at: '2026-11-29'
+  query: Retailleau « 250 000 » fonctionnaires supprimer policiers OR gendarmes OR forces de l'ordre exception
+    régalien candidat 2027
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: '2026-11-29'
+  query: Retailleau non-remplacement 400 000 agents publics hors police gendarmerie justice défense épargnés
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-29'
+  query: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu
+    (non-remplacement de 400 000 agents ; aucune exception police/gendarmerie mentionnée)
+  category: NATIONAL_MEDIA
+  tool: curl
+- at: '2026-11-29'
+  query: Retailleau « plus de policiers » OR « davantage de policiers » OR « recruter des policiers »
+    OR « policiers supplémentaires » candidat présidentielle 2027 entretien
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: '2026-11-29'
+  query: 'Retailleau ancien ministre « effectifs de police » OR « effectifs de la police » OR « effectifs
+    de gendarmerie » 2026 déclaration (sens inverse : « pas besoin », « pas d''augmentation »)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-11-29'
+  query: https://www.publicsenat.fr/actualites/politique/budget-de-la-gendarmerie-aucun-recrutement-net-en-2025-confirme-le-nouveau-directeur-general
+    (schéma d'emploi nul 2025)
+  category: NATIONAL_MEDIA
+  tool: curl
+- at: '2026-11-29'
+  query: 'https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_fin/l17cion_fin2425123_compte-rendu.pdf
+    (audition du 3 juin 2025, commission des finances : aucun propos de M. Retailleau sur une hausse d''effectifs
+    police/gendarmerie)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-11-29'
+  query: 'https://www.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2025PO59051N007.html (audition du
+    22 octobre 2024, PLF 2025 : relecture intégrale, réponse à M. Houlié sur le schéma d''emploi)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-11-29'
+  query: Sénat scrutin public ensemble projet de loi d'orientation et de programmation du ministère de
+    l'Intérieur LOPMI 2022 scrutin n°
+  category: SENAT
+  tool: WebSearch
+- at: '2026-11-29'
+  query: 'https://www.senat.fr/scrutin-public/2022/scr2022-3.html (scrutin n° 3 du 18 octobre 2022, ensemble
+    de la LOPMI) et https://www.senat.fr/leg/tas22-002.html (texte adopté : rapport annexé non reproduit)'
+  category: SENAT
+  tool: curl
+- at: '2026-11-29'
+  query: Bruno Retailleau Sartrouville 2 septembre 2025 discours police municipale « la tranquillité du
+    quotidien » criminalité interieur.gouv.fr
+  category: GOVERNMENT
+  tool: WebSearch
+- at: '2026-11-29'
+  query: interieur.gouv.fr Bruno Retailleau Sartrouville police municipale projet de loi « Beauvau des
+    polices municipales » discours 2 septembre 2025 prérogatives judiciaires
+  category: SPEECHES_PRESS_CONFERENCES
+  tool: WebSearch
+- at: '2026-11-29'
+  query: 'https://www.interieur.gouv.fr/Actualites/Communiques-de-presse (accès direct à des pages de
+    communiqué : page non trouvée)'
+  category: GOVERNMENT
+  tool: curl
+- at: '2026-11-29'
+  query: https://actu17.fr/societe/de-nouvelles-prerogatives-bruno-retailleau-veut-elargir-le-role-des-polices-municipales.html
+    et https://actuforcesdelordre.fr/2025/09/03/bruno-retailleau-veut-elargir-les-pouvoirs-des-policiers-municipaux/
+    (variantes de la citation du 2 septembre 2025)
+  category: NATIONAL_MEDIA
+  tool: curl
+- at: '2026-11-29'
+  query: https://lessor.org/societe/vers-un-renforcement-des-pouvoirs-des-polices-municipales/ (citation
+    du 2 septembre 2025, d'après l'AFP)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: curl
+- at: '2026-11-29'
+  query: https://www.aefinfo.fr/depeche/736634-polices-municipales-bruno-retailleau-souhaite-un-projet-de-loi-vote-definitivement-avant-les-elections-municipales
+    (dépêche réservée aux abonnés, non contournée)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: curl
+- at: '2026-11-29'
+  query: https://www.banquedesterritoires.fr/congres-des-maires-les-maires-et-la-securite-ni-sherifs-ni-naifs
+    ; https://www.banquedesterritoires.fr/bruno-retailleau-donne-un-cap-la-securite-du-quotidien (contexte
+    ; aucune citation utile pour l'énoncé)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: curl
+- at: '2026-11-29'
+  query: 'https://www.senat.fr/cra/s20260203/s20260203_2.html (compte rendu analytique du 3 février 2026,
+    projet de loi polices municipales : contenu des articles et amendements des scrutins 179 à 182)'
+  category: SENAT
+  tool: curl
+- at: '2026-11-29'
+  query: https://www.senat.fr/cra/s20260204/s20260204_2.html (suite de la discussion ; vote sur l'ensemble
+    fixé au 10 février)
+  category: SENAT
+  tool: curl
+- at: '2026-11-29'
+  query: 'scrutins publics du Sénat n° 179, 180, 181, 182 (3 février 2026) et n° 184 (10 février 2026)
+    : listes nominatives du groupe LR (Retailleau redevenu sénateur)'
+  category: SENAT
+  tool: curl
+- at: '2026-11-29'
+  query: 'sens inverse (opposition à l''assimilation) : refus d''accès aux fichiers, séparation des rôles
+    police municipale / police nationale, amendements écartés (scrutins n° 180 et 181)'
+  category: SENAT
+  tool: curl
+categoriesExplored:
+- EXISTING_CORPUS
+- CAMPAIGN_SITE
+- SENAT
+- ASSEMBLEE_NATIONALE
+- GOVERNMENT
+- NATIONAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+- SPEECHES_PRESS_CONFERENCES
+- FULL_INTERVIEWS
+categoriesNotExplored:
+- category: ORIGINAL_VIDEOS
+  reason: L'agent n'écoute pas l'audio ; le discours de Sartrouville (2 septembre 2025) n'existe ici que
+    comme reprise de presse.
+- category: SOCIAL_MEDIA
+  reason: Comptes sous authentification ou non accessibles à la recherche automatisée.
+exhaustive: false
+sourcesConsulted:
+- url: https://www.senat.fr/scrutin-public/2025/scr2025-184.html
+  title: Scrutin n° 184 du 10 février 2026 (ensemble du projet de loi polices municipales)
+  outcome: retained
+  source: bruno-retailleau-scrutin-public-n-184-du-10-fevrier-2026-au-senat-ensemble-du
+- url: https://www.senat.fr/scrutin-public/2025/scr2025-182.html
+  title: Scrutin n° 182 du 3 février 2026 (article 2)
+  outcome: retained
+  source: bruno-retailleau-scrutin-public-n-182-du-3-fevrier-2026-au-senat-article-2-du
+- url: https://www.senat.fr/scrutin-public/2025/scr2025-179.html
+  title: Scrutin n° 179 du 3 février 2026 (amendements 193 rect. bis et 207, accès au TAJ)
+  outcome: retained
+  source: bruno-retailleau-scrutin-public-n-179-du-3-fevrier-2026-au-senat-amendements
+- url: https://www.senat.fr/scrutin-public/2025/scr2025-180.html
+  title: Scrutin n° 180 du 3 février 2026 (amendement n° 15 rect., fichier des personnes recherchées)
+  outcome: retained
+  source: bruno-retailleau-scrutin-public-n-180-du-3-fevrier-2026-au-senat-amendement-n
+- url: https://www.senat.fr/cra/s20260203/s20260203_2.html
+  title: Compte rendu analytique officiel du Sénat du 3 février 2026 (contexte des votes)
+  outcome: retained
+  source: bruno-retailleau-compte-rendu-analytique-officiel-du-senat-du-3-fevrier-2026
+- url: https://www.assemblee-nationale.fr/dyn/opendata/CRCANR5L17S2025PO59051N007.html
+  title: 'Commission des lois de l''Assemblée nationale, compte rendu n° 7 : audition du 22 octobre 2024
+    (PLF 2025)'
+  outcome: retained
+  source: bruno-retailleau-commission-des-lois-de-l-assemblee-nationale-compte-rendu-n-2
+- url: https://lessor.org/societe/vers-un-renforcement-des-pouvoirs-des-polices-municipales/
+  title: 'L''Essor, 6 septembre 2025 : Vers un renforcement des pouvoirs des polices municipales'
+  outcome: retained
+  source: bruno-retailleau-vers-un-renforcement-des-pouvoirs-des-polices-municipales-l
+- url: https://actu17.fr/societe/de-nouvelles-prerogatives-bruno-retailleau-veut-elargir-le-role-des-polices-municipales.html
+  title: Actu17, 3 septembre 2025
+  outcome: rejected
+  reason: Reprise de la même citation avec une variante ; non enregistrée (non indépendante de L'Essor).
+- url: https://actuforcesdelordre.fr/2025/09/03/bruno-retailleau-veut-elargir-les-pouvoirs-des-policiers-municipaux/
+  title: ActuForcesdelOrdre, 3 septembre 2025
+  outcome: rejected
+  reason: Autre variante de la citation ; même dépêche vraisemblable.
+- url: https://www.aefinfo.fr/depeche/736634-polices-municipales-bruno-retailleau-souhaite-un-projet-de-loi-vote-definitivement-avant-les-elections-municipales
+  title: AEF info, dépêche du 2 septembre 2025
+  outcome: inaccessible
+  reason: Réservé aux abonnés, non contourné.
+- url: https://www.vie-publique.fr/discours/295993-bruno-retailleau-22102024-budget-2025-du-ministere-de-linterieur
+  title: vie-publique.fr, discours du 22 octobre 2024
+  outcome: inaccessible
+  reason: Page vide à la récupération.
+- url: https://www.vie-publique.fr/discours/296288-bruno-retailleau-12112024-budget-2025
+  title: vie-publique.fr, discours du 12 novembre 2024
+  outcome: inaccessible
+  reason: Page vide à la récupération.
+- url: https://www.interieur.gouv.fr/Actualites/Communiques-de-presse
+  title: interieur.gouv.fr, communiqués
+  outcome: rejected
+  reason: Aucune page retrouvée pour le discours de Sartrouville.
+- url: https://acteurspublics.fr/articles/presidentielle-bruno-retailleau-souhaite-redeployer-125-000-fonctionnaires-sur-le-terrain-grace-a-lia/
+  title: Acteurs publics, 8 juillet 2026
+  outcome: rejected
+  reason: 'Redéploiement de 18 000 policiers et gendarmes « à effectif constant » : n''est pas une hausse
+    d''effectifs ; texte déjà lu dans le livret LR IA (document de parti).'
+- url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu
+  title: Public Sénat, plan d'économies de Retailleau
+  outcome: rejected
+  reason: Non-remplacement de 400 000 agents publics ; aucune mention de police ou gendarmerie.
+- url: https://www.senat.fr/scrutin-public/2022/scr2022-3.html
+  title: Scrutin n° 3 du 18 octobre 2022, ensemble de la LOPMI (vote pour de Retailleau)
+  outcome: rejected
+  reason: Texte adopté sans chiffre d'ETP (rapport annexé non reproduit) ; chiffres cités seulement par
+    d'autres sénateurs ; trop indirect pour l'énoncé.
+- url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_fin/l17cion_fin2425123_compte-rendu.pdf
+  title: Commission des finances, audition du 3 juin 2025
+  outcome: rejected
+  reason: Aucun propos du ministre sur les effectifs de police et de gendarmerie.
+- url: https://www.avecretailleau.fr/projet
+  title: Site de campagne, projet (thèmes Sécurité et Justice « à venir »)
+  outcome: rejected
+  reason: "Consulté, sans objet — aucun chiffre d'effectifs de police ou de gendarmerie au 29 novembre 2026 (thème Sécurité à venir)."
+- url: https://www.elyseescope.com/questions/programme-retailleau-lr-2027-securite-immigration
+  title: ÉlyséeScope (agrégateur)
+  outcome: rejected
+  reason: 'Agrégateur déclaré : piste seulement, non ouvert comme source.'
+- url: https://www.banquedesterritoires.fr/congres-des-maires-les-maires-et-la-securite-ni-sherifs-ni-naifs
+  title: Banque des Territoires, Congrès des maires 2025
+  outcome: rejected
+  reason: Contexte sans propos de M. Retailleau.
+evidenceAdded:
+- bruno-retailleau-securite-005
+- bruno-retailleau-securite-006
+- bruno-retailleau-securite-007
+- bruno-retailleau-securite-008
+- bruno-retailleau-securite-009
+- bruno-retailleau-securite-010
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: bruno-retailleau-securite-001
+  note: L'audition du 2 octobre 2024 (polices municipales) est déjà couverte par securite-001 et sa corroboration
+    ; non rouverte.
+verified:
+- bruno-retailleau-securite-005
+- bruno-retailleau-securite-006
+- bruno-retailleau-securite-007
+- bruno-retailleau-securite-008
+- bruno-retailleau-securite-009
+toVerify:
+- 'securite-010 : retrouver le discours de Sartrouville (2 septembre 2025) sur interieur.gouv.fr ou la
+  vidéo pour établir la forme exacte de la citation.'
+- 'Chiffre d''effectifs police + gendarmerie (dénominateur) : non établi dans une source citée ; nécessaire
+  pour comparer une hausse chiffrée au seuil de 10 %.'
+- 'Plan « police et justice » de mai 2026 évoqué par un agrégateur : aucun texte primaire retrouvé.'
+contradictions:
+- evidence:
+  - bruno-retailleau-securite-006
+  - bruno-retailleau-securite-009
+  note: 'Évolution et nuances sur securite-pouvoirs-polices-municipales, non contradictoires : soutien
+    à l''extension partielle (securite-001, -006, -007, -008) et refus d''aligner les outils sur la police
+    nationale (securite-009, -010). Aucune qualification CONTRADICTORY_EVIDENCE ; à arbitrer par un humain.'
+gaps:
+- kind: NOT_FOUND
+  personality: bruno-retailleau
+  theme: securite
+  question: securite-hausse-effectifs-police
+  note: 'Aucune hausse chiffrée des effectifs de police et de gendarmerie (agents supplémentaires, pourcentage,
+    durée) exprimée par M. Retailleau, comme ministre ou candidat. Recherches : site de campagne (thème
+    Sécurité « à venir »), livret LR IA (18 000 policiers et gendarmes redéployés, effectifs constants),
+    Acteurs publics, Public Sénat (non-remplacement de 400 000 agents sans mention de la police), comptes
+    rendus des auditions des 2 octobre 2024, 22 octobre 2024 et 3 juin 2025. Seule preuve : securite-005
+    (poursuite de la trajectoire LOPMI, non chiffrée). Dénominateur des effectifs non établi.'
+- kind: NO_OPPOSING_EVIDENCE
+  personality: bruno-retailleau
+  theme: securite
+  question: securite-hausse-effectifs-police
+  note: Aucune opposition explicite à une hausse des effectifs ; seulement un redéploiement à effectif
+    constant (livret LR IA, document de parti) et un schéma d'emploi nul en 2025 défendu comme ministre
+    (budget gouvernemental).
+- kind: PRIMARY_INACCESSIBLE
+  personality: bruno-retailleau
+  theme: securite
+  question: securite-pouvoirs-polices-municipales
+  note: 'Discours de Sartrouville (2 septembre 2025) : texte primaire non retrouvé ; la citation n''existe
+    que dans des reprises de presse aux variantes divergentes (securite-010, UNVERIFIED_QUOTE).'
+- kind: NO_PERSONAL_POSITION
+  personality: bruno-retailleau
+  theme: securite
+  question: securite-pouvoirs-polices-municipales
+  note: Aucun propos personnel de candidat (2026) sur l'identité des pouvoirs d'enquête des polices municipales
+    ; les votes de février 2026 sont des votes de groupe unanimes, sans explication de vote de M. Retailleau
+    retrouvée.
+signals: []

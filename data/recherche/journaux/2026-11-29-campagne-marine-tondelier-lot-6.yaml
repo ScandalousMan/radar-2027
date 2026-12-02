@@ -1,0 +1,80 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis, lot 6).
+id: 2026-11-29-campagne-marine-tondelier-lot-6
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Campagne de couverture 009, lot 6 (THEMATIC ciblé, une personnalité) : pour Marine Tondelier, chercher des
+  preuves personnelles sur deux questions de sécurité sans position, dans les deux sens de la polarité de
+  chaque énoncé : securite-hausse-effectifs-police (hausse d'au moins 10 % ; une demande sans chiffre ou
+  inférieure n'est pas un soutien explicite) et securite-pouvoirs-polices-municipales (pouvoirs d'enquête
+  ou de police judiciaire, pas l'armement ni les effectifs). Aucune écriture dans positions/, questions/,
+  personnalites.yaml ni signalements.yaml.
+startedAt: 2026-11-29
+completedAt: 2026-11-29
+state: completed
+scope:
+  personalities: [marine-tondelier]
+  themes: [securite]
+  questions: [securite-hausse-effectifs-police, securite-pouvoirs-polices-municipales]
+queries:
+  - { at: 2026-11-29, query: "lecture préalable : énoncés et polarités des deux questions (questions/securite.yaml), positions/marine-tondelier.yaml, sources/marine-tondelier.yaml, preuves/marine-tondelier.yaml, journaux du lot 5", category: EXISTING_CORPUS, tool: read }
+  - { at: 2026-11-29, query: "grep du texte en cache des 11 sources de Marine Tondelier (programme des Écologistes juillet 2026, livrets, carnet international, discours JDE, 21 priorités, dossier de presse, vidéos) sur police, gendarm, effectifs, municipal, armer, verbalis", category: EXISTING_CORPUS, tool: grep }
+  - { at: 2026-11-29, query: "Marine Tondelier police municipale pouvoirs policiers municipaux projet de loi", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-29, query: "Marine Tondelier effectifs police gendarmerie embauche policiers police de proximité présidentielle 2027", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-29, query: "Marine Tondelier sécurité \"police de proximité\" candidate écologiste entretien 2026", category: FULL_INTERVIEWS, tool: web_search }
+  - { at: 2026-11-29, query: "\"Tondelier\" \"policiers municipaux\" OR \"polices municipales\" écologistes position", category: SPECIALIZED_PUBLICATIONS, tool: web_search }
+  - { at: 2026-11-29, query: "\"Tondelier\" \"10 000\" OR \"10 %\" OR \"recruter\" policiers gendarmes plus de policiers écologistes candidate", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-29, query: "https://www.publicsenat.fr/actualites/societe/il-y-a-un-probleme-systemique-dans-la-police-declare-lecologiste-marine-tondelier (2023-07-03)", category: NATIONAL_MEDIA, tool: curl }
+  - { at: 2026-11-29, query: "https://www.politis.fr/articles/2025/04/cibles-par-la-droite-les-ecologistes-cherchent-un-chemin-securitaire (2025-04-09) et https://www.politis.fr/articles/2026/03/politique-entretien-marine-tondelier-ce-nest-pas-parce-quon-a-subi-des-revers-electoraux-quon-va-baisser-les-bras/", category: SPECIALIZED_PUBLICATIONS, tool: curl }
+  - { at: 2026-11-29, query: "https://marinetondelier.fr/ (site personnel : /journal-de-campagne, /dossiers-actu, /carnets-de-doctrine, /manifeste ; /le-programme derrière un contrôle anti-robot, non contourné) et journal-de-campagne/17-octobre, nos-services-publics, trappes-debout, 800000-dans-la-rue, etat-providence-climatique-salon-des-maires, grand-oral-construction", category: PERSONAL_SITE, tool: curl }
+  - { at: 2026-11-29, query: "https://marinetondelier.fr/s/Carnet-de-doctrine-Etat-de-droit.pdf (PDF converti en texte hors dépôt : police, gendarm, effectif, municipal)", category: PERSONAL_SITE, tool: curl }
+  - { at: 2026-11-29, query: "https://votons-2027.fr/candidats/tondelier/programme/securite et https://www.elyseescope.com/le-radar/marine-tondelier-critique-maintien-ordre (agrégateurs : pistes seulement)", category: NATIONAL_MEDIA, tool: curl }
+  - { at: 2026-11-29, query: "Marine Tondelier Hénin-Beaumont police municipale armement RN opposition conseil municipal", category: REGIONAL_MEDIA, tool: web_search }
+  - { at: 2026-11-29, query: "Marine Tondelier \"plus de policiers\" OR \"moyens humains\" OR \"recrutements\" police nationale proximité nombre de policiers", category: ASSEMBLEE_NATIONALE, tool: web_search }
+  - { at: 2026-11-29, query: "Marine Tondelier entretien sécurité insécurité \"police\" candidate présidentielle novembre 2026 \"polices municipales\" OR \"policiers municipaux\"", category: TV_RADIO_DEBATES, tool: web_search }
+  - { at: 2026-11-29, query: "https://www.aefinfo.fr/depeche/714963-non-on-ne-va-pas-desarmer-tous-les-policiers-marine-tondelier-nfp-eelv (dépêche AEF du 2024-07-04 sur l'interview BFM TV du 2024-07-03)", category: PRESS_AGENCIES, tool: curl }
+  - { at: 2026-11-29, query: "Marine Tondelier opposée extension pouvoirs polices municipales \"supplétifs\" écologistes projet de loi Nuñez", category: SENAT, tool: web_search }
+  - { at: 2026-11-29, query: "Marine Tondelier \"police de proximité\" combien de policiers supplémentaires moratoire effectifs \"chiffre\" programme écologiste 2027 sécurité", category: PARTY_SITE, tool: web_search }
+categoriesExplored: [EXISTING_CORPUS, NATIONAL_MEDIA, FULL_INTERVIEWS, SPECIALIZED_PUBLICATIONS, PERSONAL_SITE, REGIONAL_MEDIA, ASSEMBLEE_NATIONALE, TV_RADIO_DEBATES, PRESS_AGENCIES, SENAT, PARTY_SITE]
+categoriesNotExplored:
+  - { category: ORIGINAL_VIDEOS, reason: "l'agent n'écoute pas l'audio ; interview BFM TV du 2024-07-03 connue seulement par la dépêche AEF" }
+  - { category: SOCIAL_MEDIA, reason: "comptes X et Bluesky non dépouillés : authentification, pas d'écoute audio" }
+  - { category: EUROPEAN_PARLIAMENT, reason: "Marine Tondelier n'a jamais siégé au Parlement européen" }
+  - { category: PARLIAMENTARY_ARCHIVES, reason: "n'a jamais été députée ni sénatrice : ni vote nominatif, ni amendement, ni question à rechercher à son nom ; les amendements du groupe écologiste (projet de loi n° 2464) sont des actes de groupe, non attribuables à elle" }
+exhaustive: false
+sourcesConsulted:
+  - { url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf", title: "Programme des Écologistes, juillet 2026 (copie Wayback, déjà au registre), chapitre 50", outcome: retained, source: marine-tondelier-programme-ecologistes-2026 }
+  - { url: "https://marinetondelier.fr/blog/21-priorites-gouverner-ensemble-demain", title: "21 priorités communes (site de Marine Tondelier, 2026-04-17, déjà au registre)", outcome: retained, source: marine-tondelier-21-priorites-2026-04 }
+  - { url: "https://marinetondelier.fr/s/Carnet-de-doctrine-Etat-de-droit.pdf", title: "Carnet de doctrine « État de droit » (novembre 2026, hébergé sur le site de Marine Tondelier)", outcome: rejected, reason: "lu en texte brut : « donner aux policiers les moyens matériels, humains et professionnels d'exercer leurs missions avec discernement » (folio 23) et regret des « restrictions d'effectifs » des CRS et gendarmes mobiles (folio 10), sans chiffre, sans question d'effectifs globaux ; texte collectif (« nous », renvoi à lesecologistes.fr), non signé ; rien sur les polices municipales ; non enregistré" }
+  - { url: "https://www.aefinfo.fr/depeche/714963-non-on-ne-va-pas-desarmer-tous-les-policiers-marine-tondelier-nfp-eelv", title: "« Non, on ne va pas désarmer tous les policiers » (AEF info, 2024-07-04)", outcome: rejected, reason: "lu en texte brut : propos de Marine Tondelier sur BFM TV (2024-07-03) sur l'armement et la formation des polices municipales (« Je fais confiance aux maires […] mais par contre il faut former ») ; armement exclu de l'énoncé, aucun pouvoir d'enquête ; non enregistré" }
+  - { url: "https://www.publicsenat.fr/actualites/societe/il-y-a-un-probleme-systemique-dans-la-police-declare-lecologiste-marine-tondelier", title: "« Il y a un problème systémique dans la police » (Public Sénat, 2023-07-03)", outcome: rejected, reason: "lu en texte brut : récépissé de contrôle d'identité et loi de 2017 sur l'usage des armes ; ni effectifs ni polices municipales" }
+  - { url: "https://www.politis.fr/articles/2025/04/cibles-par-la-droite-les-ecologistes-cherchent-un-chemin-securitaire", title: "Ciblés par la droite, les écolos cherchent un chemin sécuritaire (Politis, 2025-04-09)", outcome: inaccessible, reason: "texte réservé aux abonnés, seul le début est lisible (citation de Tondelier sur « toutes les sécurités ») ; paywall non contourné" }
+  - { url: "https://www.politis.fr/articles/2026/03/politique-entretien-marine-tondelier-ce-nest-pas-parce-quon-a-subi-des-revers-electoraux-quon-va-baisser-les-bras/", title: "Entretien Marine Tondelier (Politis, 2026-03)", outcome: inaccessible, reason: "texte réservé aux abonnés, seul le chapeau est lisible ; paywall non contourné" }
+  - { url: "https://marinetondelier.fr/le-programme", title: "Page « Le programme » du site de Marine Tondelier", outcome: inaccessible, reason: "page derrière un contrôle anti-robot (« Just a moment… »), non contourné" }
+  - { url: "https://votons-2027.fr/candidats/tondelier/programme/securite", title: "Sécurité · présidentielle 2027 (Votons 2027, comparateur)", outcome: rejected, reason: "agrégateur : piste seulement ; ses mesures reprennent le programme des Écologistes (proposition 50-1, etc.) déjà lu à la source" }
+  - { url: "https://www.elyseescope.com/le-radar/marine-tondelier-critique-maintien-ordre", title: "Marine Tondelier critique la doctrine de maintien de l'ordre (ÉlyséeScope, 2026-10-17)", outcome: rejected, reason: "agrégateur sans citations sourcées, maintien de l'ordre et technologies vertes, rien sur les effectifs ni les polices municipales" }
+evidenceAdded: [marine-tondelier-securite-001, marine-tondelier-securite-002]
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified: [marine-tondelier-securite-001, marine-tondelier-securite-002]
+toVerify:
+  - "Écouter l'interview BFM TV du 2024-07-03 (propos sur les polices municipales armées ou non) : sans objet pour l'énoncé des pouvoirs d'enquête, mais utile si une question d'armement entre un jour dans la banque."
+  - "Lire depuis un compte abonné l'analyse Politis du 2026-11-25 « Maintien de l'ordre, police, sécurité : les alternatives à gauche » et l'entretien de mars 2026 : elles contiennent peut-être un propos personnel sur les effectifs (paywall non contourné)."
+  - "Page « Le programme » de marinetondelier.fr (contrôle anti-robot) : vérifier depuis un navigateur si le programme de campagne personnel de la candidate reprend la proposition 50-5 du programme des Écologistes."
+  - "Folio exact de la proposition 50-5 dans le PDF du programme (folio 166 supposé d'après l'ordre du texte en cache)."
+contradictions: []
+signals: []
+gaps:
+  - kind: PARTY_POSITION_ONLY
+    personality: marine-tondelier
+    theme: securite
+    question: securite-hausse-effectifs-police
+    evidence: [marine-tondelier-securite-001, marine-tondelier-securite-002]
+    note: "Seul le programme des Écologistes (proposition 50-5, « renforcement des effectifs de terrain ») évoque les effectifs, sans chiffre ni gendarmerie ; la page personnelle des 21 priorités ne cite que « police de proximité » ; aucun chiffre (agents ou pourcentage) trouvé après recherches presse nationale, entretiens, site personnel, carnet de doctrine, presse régionale ; aucune position supposée."
+  - kind: NOT_FOUND
+    personality: marine-tondelier
+    theme: securite
+    question: securite-pouvoirs-polices-municipales
+    note: "Aucun propos ni acte personnel sur les pouvoirs d'enquête ou de police judiciaire des polices municipales : recherches presse nationale, presse spécialisée, presse régionale, dépêche AEF (2024, armement seulement), site personnel et carnet de doctrine, Sénat et Assemblée (débat du projet de loi n° 2464 : ni vote ni amendement à son nom, elle n'est pas parlementaire), programme des Écologistes (seule mention : l'organisme indépendant remplaçant l'IGPN serait compétent pour les polices municipales, sans rapport avec leurs pouvoirs) ; aucune position supposée."
