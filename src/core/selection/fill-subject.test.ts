@@ -230,7 +230,7 @@ const bank3Arb = (opts: { distinct: boolean; minOwn: number }) =>
 
 function run3(bank: BankVersion, mode: Mode, prio: readonly number[]) {
   const quotas = computeQuotas(bank, mode, prio);
-  return { quotas, picked: fillQuotasBySubject(bank, quotas, prio, TARGET_COUNT[mode], byCoverage) };
+  return { quotas, picked: fillQuotasBySubject(bank, quotas, prio, TARGET_COUNT[mode], byCoverage, QUOTA_FLOOR[mode]) };
 }
 
 describe('règles 3 (009 US1) : propriétés', () => {
@@ -275,6 +275,8 @@ describe('règles 3 (009 US1) : propriétés', () => {
             for (const q of bank.questions) {
               if (!q.themeIndices.includes(p.anchorThemeIndex) || q.id === p.question.id) continue;
               if (selected.has(q.id) || used.has(q.subject)) continue;
+              // Passage de plancher : une question propre passe avant une question partagée mieux couverte.
+              if (p.question.themeIndices.length === 1 && q.themeIndices.length > 1) continue;
               expect(q.coverage).toBeLessThanOrEqual(p.question.coverage);
             }
           }
@@ -301,6 +303,23 @@ describe('règles 3 (009 US1) : propriétés', () => {
 });
 
 describe('règles 3 (009 US1) : cas d’acceptation', () => {
+  it('passage de plancher : une question partagée ne prive pas un thème de son enjeu propre (SC-003)', () => {
+    // Thème 0 prioritaire, mieux couvert sur la question partagée ; thème 1 n'a qu'une question propre, de même enjeu.
+    const bank = bankOf(
+      2,
+      [
+        ['a-partagee', [0, 1], 's-x', 1, 13],
+        ['a-propre', [0], 's-a', 1, 9],
+        ['b-propre', [1], 's-x', 1, 8],
+      ],
+      3,
+    );
+    const ids = (floor: number) => fillQuotasBySubject(bank, [1, 1], [0], 2, byCoverage, floor).map((p) => `${p.question.id}@${p.anchorThemeIndex}`);
+    // Sans plancher, le thème 1 perd son enjeu et le thème 0 prend le reste au second passage.
+    expect(ids(0)).toEqual(['a-partagee@0', 'a-propre@0']);
+    expect(ids(1)).toEqual(['a-propre@0', 'b-propre@1']);
+  });
+
   it('n° 1 : couvertures 13 contre 7, enjeux différents → 13, quel que soit D_q', () => {
     for (const [d13, d7] of [
       [0.1, 1.9],

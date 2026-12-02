@@ -2,7 +2,10 @@
 // Renvois : FR-008 (une question n'est éligible que si son enjeu est libre), FR-009 et FR-010
 // (une question ne crédite que son thème d'ancrage, les quotas s'appliquent à l'ancrage),
 // FR-011 (second passage par tours d'une question par thème), FR-012 (déterminisme, N ou épuisement).
-// Règles 3 (009 R1) : même algorithme, seul l'ordre de préférence dans un thème change (`byCoverage`).
+// Règles 3 (009 R1) : même algorithme avec `byCoverage` comme ordre de préférence dans un thème, et un
+// passage de plancher préalable (`floor`, 009 SC-003) : chaque thème reçoit d'abord son plancher, en
+// prenant ses questions propres (un seul thème) avant les questions partagées. Sans lui, dans la banque
+// resserrée, une question partagée ancrée ailleurs pouvait prendre l'enjeu dont un thème avait besoin.
 // Pur et déterministe : lit `themeIndices`, `discriminant`, `coverage`, `subject` et `id` des questions.
 import type { BankQuestion, BankVersion } from '../bank';
 import { byDiscriminant, questionsByTheme, rotationOrder, type Picked, type QuestionComparator } from './fill';
@@ -13,6 +16,7 @@ export function fillQuotasBySubject(
   priorityIndices: readonly number[],
   target: number,
   compare: QuestionComparator = byDiscriminant,
+  floor = 0,
 ): readonly Picked[] {
   const byTheme = questionsByTheme(bank, compare);
   const rotation = rotationOrder(bank.themes.length, priorityIndices);
@@ -38,6 +42,20 @@ export function fillQuotasBySubject(
     anchored[anchorThemeIndex]! += 1;
     picked.push({ question, anchorThemeIndex, pass });
   };
+
+  /** Meilleure question éligible propre au thème (un seul thème), sans toucher au curseur. */
+  const bestOwn = (t: number): BankQuestion | undefined => byTheme[t]!.find((q) => q.themeIndices.length === 1 && eligible(q));
+
+  // Passage de plancher (règles 3 seulement) : min(plancher, quota) questions ancrées par thème.
+  if (floor > 0) {
+    for (const t of rotation) {
+      while (anchored[t]! < Math.min(floor, quotas[t]!) && picked.length < target) {
+        const q = bestOwn(t) ?? best(t);
+        if (!q) break;
+        take(q, t, 1);
+      }
+    }
+  }
 
   // Premier passage : le quota de chaque thème en questions ancrées sur lui.
   for (const t of rotation) {
