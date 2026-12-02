@@ -1,0 +1,313 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis).
+# Éric Zemmour × questions Sécurité (lot 7, THEMATIC).
+id: 2026-12-01-campagne-eric-zemmour-lot-7
+mode: THEMATIC
+author: claude
+model: sonnet
+request: 'Campagne de couverture 009, lot 7, mode THEMATIC ciblé pour Éric Zemmour, thème sécurité : chercher
+  des preuves de position personnelle sur securite-hausse-effectifs-police (seuil de 10 %), securite-pouvoirs-polices-municipales
+  et securite-reconnaissance-faciale-police, dans les deux sens de la polarité, avec des angles nouveaux
+  par rapport au lot 5 (programme 2022 et livret sécurité, archives, projet 2026-2027, livres, tribunes,
+  débats, discours) ; écrire seulement preuves/eric-zemmour.yaml, les journaux et les sources via data:source
+  fetch ; ni personnalites.yaml ni signalements.yaml ni positions ; pas de commit.'
+startedAt: '2026-12-01'
+completedAt: '2026-12-01'
+state: completed
+scope:
+  personalities:
+  - eric-zemmour
+  themes:
+  - securite
+  questions:
+  - securite-hausse-effectifs-police
+  - securite-pouvoirs-polices-municipales
+  - securite-reconnaissance-faciale-police
+queries:
+- at: '2026-12-01'
+  query: 'lecture préalable : questions/securite.yaml (3 énoncés, polarité +), positions/eric-zemmour.yaml,
+    sources/eric-zemmour.yaml, preuves/eric-zemmour.yaml, journal 2026-11-28-campagne-eric-zemmour-lot-5
+    (pistes mortes)'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-01'
+  query: 'relecture plein texte du cache de toutes les sources enregistrées de Zemmour (programme 2022,
+    profession de foi, discours défense, UdT 2024, européennes 2024, Acteurs publics, Europe 1, priorités
+    2026) : policier, gendarm, police municipale, reconnaissance faciale, vidéosurveillance, caméra, effectif,
+    biométrie ; extraction des mesures « Je renforcerai et soutiendrai notre police » et brigades de gendarmerie'
+  category: CAMPAIGN_SITE
+  tool: grep
+- at: '2026-12-01'
+  query: Zemmour 2022 programme sécurité policiers gendarmes recrutement nombre effectifs loi de programmation
+    Justice Sécurité
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-01'
+  query: Zemmour « La France n'a pas dit son dernier mot » police municipale pouvoirs policiers effectifs
+    extrait
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-01'
+  query: Zemmour reconnaissance faciale Jeux olympiques OR Big Brother OR vidéosurveillance tribune OR
+    discours Reconquête
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-01'
+  query: 'https://lcp.fr/actualites/presidentielle-des-philosophies-tres-differentes-en-matiere-de-securite-et-de-justice
+    (propositions sécurité 2022 : légitime défense, force anti-drogue, 3 000 magistrats ; rien sur effectifs,
+    polices municipales, reconnaissance faciale)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: '2026-12-01'
+  query: Zemmour police municipale OR polices municipales Reconquête 2026 OR 2025 proposition police nationale
+    pouvoirs
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-01'
+  query: Zemmour policiers effectifs « plus de policiers » OR « moins de délinquants » OR doubler 2022
+    réseau social citation
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-01'
+  query: 'https://www.goodreads.com/author_blog_posts/22195911-… (flux Goodreads du compte de Zemmour)
+    : texte intégral du message du 2022-02-02 lu dans le HTML brut (og:title) ; second message du 2022-05-23
+    (22566253), titre tronqué'
+  category: SOCIAL_MEDIA
+  tool: curl
+- at: '2026-12-01'
+  query: « S'il y a moins d'immigration, il y aura moins de délinquance » Zemmour policiers février 2022
+    ; Zemmour 2 février 2022 « toujours plus de policiers » délinquants immigration entretien (recherche
+    de l'original ou d'un compte rendu)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-01'
+  query: Reconquête projet 2027 sécurité polices municipales OR police municipale Zemmour police judiciaire
+    OR pouvoirs candidat programme (mode étendu)
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-01'
+  query: 'https://www.epochtimes.fr/presidentielle-2027-eric-zemmour-veut-40-000-gardiens-… (grand oral
+    franceinfo du 2026-11-12 : gardiens de prison seulement, rien sur police, gendarmerie, caméras)'
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-01'
+  query: 'https://www.elyseescope.com/le-radar/eric-zemmour-securite-2027 (agrégateur : formulations conditionnelles,
+    aucune source primaire, aucune mention de polices municipales ni de reconnaissance faciale)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: '2026-12-01'
+  query: Zemmour grand oral franceinfo « Nos services publics » police gendarmerie policiers recrutement
+    polices municipales 12 novembre 2026 (mode étendu)
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: '2026-12-01'
+  query: 'https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
+    (enregistré via data:source fetch ; lu en texte brut : 800 000 suppressions de postes, policiers sanctuarisés,
+    40 000 surveillants)'
+  category: NATIONAL_MEDIA
+  tool: pnpm data:source fetch
+- at: '2026-12-01'
+  query: 'Zemmour 800.000 OR 800 000 suppressions postes fonction publique policiers sanctuariser grand
+    oral franceinfo ; Zemmour grand oral services publics franceinfo transcription forces de l''ordre
+    (recherche d''une transcription : aucune)'
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-01'
+  query: Zemmour syndicat Alliance grand oral sécurité 2 février 2022 propositions policiers polices municipales
+    OR effectifs OR caméras compte rendu (mode étendu)
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: '2026-12-01'
+  query: 'https://www.cnews.fr/france/2022-02-02/grand-oral-de-la-securite-… ; https://www.ouest-france.fr/societe/securite/securite-operation-seduction-pour-les-candidats-de-droite-…
+    (compte rendus du grand oral Alliance : HTTP 403, non contourné)'
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-01'
+  query: 'https://atlantico.fr/article/pepite/election-presidentielle---valerie-pecresse-eric-zemmour-et-marine-le-pen-…
+    (grand oral Alliance : suite réservée aux abonnés, paywall non contourné)'
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-01'
+  query: Zemmour vidéoprotection OR vidéosurveillance OR caméras de surveillance « il faut » candidat
+    sécurité propos
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-01'
+  query: Zemmour police municipale pouvoirs OR armée OR armer entretien 2021 OR 2022 polices municipales
+    police nationale
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-01'
+  query: Zemmour recruter policiers OR gendarmes 2026 candidat « plus de policiers » moyens police Reconquête
+    annonce effectifs
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-01'
+  query: 'web.archive.org CDX ericzemmour.fr et zemmour2022.fr (2021-2023) : pages programme ; découverte
+    de programme.zemmour2022.fr/securite (snapshots 2022-01-25 à 2022-04-10)'
+  category: HISTORICAL_ARCHIVES
+  tool: curl
+- at: '2026-12-01'
+  query: 'https://programme.zemmour2022.fr/securite (archive 2022-04-10) : liens vers les visuels et la
+    fiche programme_pdf-securite2.pdf, 17 pages d''infographies (statistiques, définitions) sans texte
+    extractible ; visuels « Assurer la sécurité et la tranquillité des Français » 1/4 et 2/4 lus à l''image
+    : mêmes mesures que le programme 2022, aucun effectif, aucune reconnaissance faciale'
+  category: HISTORICAL_ARCHIVES
+  tool: curl
+categoriesExplored:
+- EXISTING_CORPUS
+- CAMPAIGN_SITE
+- NATIONAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+- SOCIAL_MEDIA
+- PARTY_SITE
+- TV_RADIO_DEBATES
+- FULL_INTERVIEWS
+- HISTORICAL_ARCHIVES
+categoriesNotExplored:
+- category: ASSEMBLEE_NATIONALE
+  reason: Aucun mandat parlementaire.
+- category: SENAT
+  reason: Aucun mandat parlementaire.
+- category: EUROPEAN_PARLIAMENT
+  reason: Zemmour n'est pas eurodéputé.
+- category: ORIGINAL_VIDEOS
+  reason: 'Grand oral franceinfo du 2026-11-12 (YouTube lxUYRSdmSQw) et débats 2022 non dépouillés : aucune
+    transcription officielle ou manuelle ; l''agent n''écoute pas l''audio.'
+- category: PERSONAL_SITE
+  reason: Priorités 2026 déjà lues au lot 5 (aucune mesure sur les trois questions) ; non re-consultées.
+exhaustive: false
+sourcesConsulted:
+- url: https://xn--ambitionsant2022-mqb.fhf.fr/medias/ez-programme-2022-final6-compressed-623218e2a2ef4036050815.pdf
+  title: 'Pour que la France reste la France : mon programme (PDF hébergé par la FHF)'
+  outcome: retained
+  source: eric-zemmour-programme-2022-pdf
+- url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
+  title: 'Présidentielle 2027 : que retenir du grand oral des candidats sur les services publics (Public
+    Sénat, 2026-11-12)'
+  outcome: retained
+  source: eric-zemmour-presidentielle-2027-que-retenir-du-grand-oral-des-candidats
+- url: https://www.goodreads.com/author_blog_posts/22195911-le-sujet-n-est-pas-de-mettre-toujours-plus-de-policiers-dans-la-rue-mai
+  title: 'Éric Zemmour''s Blog (flux Goodreads) : message du 2022-02-02'
+  outcome: retained
+  source: eric-zemmour-eric-zemmour-s-blog-le-sujet-n-est-pas-de-mettre-toujours-pl
+- url: https://www.goodreads.com/author_blog_posts/22566253-la-solution-n-est-pas-toujours-plus-de-police-la-solution-n-est-pa
+  title: 'Éric Zemmour''s Blog (flux Goodreads) : message du 2022-05-23'
+  outcome: rejected
+  reason: 'Titre tronqué, texte complet non lisible, miroir tiers : mentionné seulement dans les notes
+    de la preuve eric-zemmour-securite-001.'
+- url: https://www.cnews.fr/france/2022-02-02/grand-oral-de-la-securite-le-probleme-de-la-police-cest-la-justice-laxiste-lance
+  title: 'Grand oral de la sécurité : « le problème de la police c''est la justice laxiste » (CNews, 2022-02-02)'
+  outcome: inaccessible
+  reason: HTTP 403, accès refusé, non contourné ; titre seul connu par la recherche web.
+- url: https://www.ouest-france.fr/societe/securite/securite-operation-seduction-pour-les-candidats-de-droite-devant-les-policiers-du-syndicat-alliance-3e15eeac-8430-11ec-af89-f91e4c8991b6
+  title: Opération séduction pour les candidats de droite devant les policiers du syndicat Alliance (Ouest-France)
+  outcome: inaccessible
+  reason: HTTP 403, accès refusé, non contourné.
+- url: https://atlantico.fr/article/pepite/election-presidentielle---valerie-pecresse-eric-zemmour-et-marine-le-pen-ont-devoile-leurs-propositions-sur-la-securite-face-au-syndicat-de-police-alliance-les-republicains-rassemblement-national-reconquete
+  title: Valérie Pécresse, Éric Zemmour et Marine Le Pen face au syndicat Alliance (Atlantico)
+  outcome: inaccessible
+  reason: Suite réservée aux abonnés, paywall non contourné.
+- url: https://lcp.fr/actualites/presidentielle-des-philosophies-tres-differentes-en-matiere-de-securite-et-de-justice
+  title: 'Présidentielle : des philosophies très différentes en matière de sécurité et de justice (LCP)'
+  outcome: rejected
+  reason: 'Contextualisation 2022 : légitime défense, force anti-drogue, 3 000 magistrats, 10 000 places
+    de prison ; rien sur effectifs de police, polices municipales, reconnaissance faciale. Non enregistrée.'
+- url: https://www.epochtimes.fr/presidentielle-2027-eric-zemmour-veut-40-000-gardiens-et-200-000-places-de-prison-en-prefabrique-3392332.html
+  title: Zemmour veut 40 000 gardiens et 200 000 places de prison en préfabriqué (Epoch Times, 2026-11-13)
+  outcome: rejected
+  reason: Personnel pénitentiaire seulement ; aucune mention de police, gendarmerie, polices municipales
+    ni de reconnaissance faciale. Non enregistrée.
+- url: https://www.elyseescope.com/le-radar/eric-zemmour-securite-2027
+  title: 'Éric Zemmour et la sécurité : ses positions pour 2027 (ÉlyséeScope, 2026-07-27)'
+  outcome: rejected
+  reason: Agrégateur sans source primaire, formulations conditionnelles (« envisage », « pourrait être
+    question ») sur effectifs et vidéosurveillance ; piste seulement.
+- url: https://programme.zemmour2022.fr/securite
+  title: 'Sécurité : le programme d''Éric Zemmour (ancien site de campagne, archive Wayback 2022-04-10)'
+  outcome: rejected
+  reason: 'Page lue (HTML brut) : visuels et fiche PDF d''infographies (statistiques de délinquance, justice
+    européenne, définitions) sans texte extractible ni OCR ; visuels de mesures identiques au programme
+    2022 déjà enregistré. Non enregistrée comme source (aucun apport).'
+- url: https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf
+  title: Programme Reconquête européennes 2024
+  outcome: rejected
+  reason: 'Déjà écarté au lot 5 ; relu en plein texte (cache) : rien sur police, reconnaissance faciale,
+    effectifs.'
+evidenceAdded:
+- eric-zemmour-securite-001
+- eric-zemmour-securite-002
+- eric-zemmour-securite-003
+- eric-zemmour-securite-004
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: eric-zemmour-sante-001
+  note: 'Aucun doublon : les quatre preuves du lot sont nouvelles. Le programme 2022 (armement des polices
+    municipales, présomption de légitime défense) recoupe des positions existantes (securite-armer-polices-municipales,
+    présomption), enregistrées ici seulement comme NO_DIRECT_EVIDENCE sur d''autres questions.'
+verified:
+- eric-zemmour-securite-002
+- eric-zemmour-securite-004
+toVerify:
+- 'Message du 2022-02-02 (eric-zemmour-securite-001) : retrouver l''original sur le compte de réseau social
+  de Zemmour (ou un compte rendu de presse) ; si confirmé et lu dans une source de qualité A ou B, qualification
+  QUALIFIED_OPPOSITION (sens -1) sur securite-hausse-effectifs-police.'
+- 'Grand oral de la sécurité du syndicat Alliance du 2022-02-02 (CNews, Ouest-France : HTTP 403 ; Atlantico
+  : paywall) : propos de Zemmour sur les effectifs et les polices municipales, à lire par un humain ou
+  par une autre voie licite.'
+- 'Grand oral franceinfo « Nos services publics » du 2026-11-12 (Zemmour, créneau de 13h10) : propos sur
+  les policiers, à écouter ; transcription automatique seulement possible.'
+- 'Boîte à outils programmatique de Reconquête pour les municipales 2026 : une recherche web indique qu''elle
+  prévoirait de « refuser l''armement létal des policiers municipaux » (résumé d''outil, non ouvert) ;
+  à vérifier, car ce serait une position de parti en tension avec l''armement obligatoire du programme
+  2022 ; ne pas attribuer à Zemmour.'
+- 'Livre « La France n''a pas dit son dernier mot » (2021) : aucun extrait public sur ces trois sujets
+  ; livre non consulté.'
+contradictions: []
+gaps:
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  note: 'Aucun propos ni mesure attribuable à Zemmour après quatre requêtes web sur NATIONAL_MEDIA (reconnaissance
+    faciale, JO 2024, Big Brother, vidéosurveillance, vidéoprotection, caméras) et SPECIALIZED_PUBLICATIONS,
+    la relecture plein texte de toutes les sources enregistrées (CAMPAIGN_SITE), la lecture de l''ancien
+    site programme.zemmour2022.fr/securite (HISTORICAL_ARCHIVES) et la recherche d''un projet 2027 (PARTY_SITE)
+    : ensemble 8 requêtes sur 5 catégories, en s''ajoutant aux 5 requêtes du lot 5. Les deux sens ont
+    été cherchés (soutien : reconnaissance faciale, intelligence artificielle, caméras ; opposition :
+    Big Brother, libertés publiques, surveillance biométrique) ; seules des sources de contexte sont remontées
+    (CNCDH, Amnesty, textes de loi), sans lui. Aucune mesure de caméras ni de biométrie policière dans
+    le programme 2022 ni dans les visuels sécurité.'
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: securite
+  question: securite-pouvoirs-polices-municipales
+  note: 'Aucun propos ni mesure attribuable à Zemmour sur les pouvoirs d''enquête des polices municipales
+    après sept requêtes sur NATIONAL_MEDIA (livre de 2021, 2021-2022, 2025-2026), PARTY_SITE (projet 2027),
+    SPECIALIZED_PUBLICATIONS, CAMPAIGN_SITE (plein texte), HISTORICAL_ARCHIVES, TV_RADIO_DEBATES (grand
+    oral Alliance 2022, compte rendus inaccessibles). Seule mesure voisine : la généralisation progressive
+    de l''armement obligatoire (programme 2022, preuve eric-zemmour-securite-004, NO_DIRECT_EVIDENCE).
+    Les propositions municipales 2026 (doubler les effectifs, Paris) sont celles de Sarah Knafo, autre
+    personne.'
+- kind: NO_PERSONAL_POSITION
+  personality: eric-zemmour
+  theme: securite
+  question: securite-hausse-effectifs-police
+  evidence:
+  - eric-zemmour-securite-001
+  - eric-zemmour-securite-002
+  - eric-zemmour-securite-003
+  note: Aucun objectif d'effectifs de police ou de gendarmerie dans le programme 2022 (loi de programmation
+    « moyens matériels », maintien des brigades, 3 000 magistrats) ni dans les sources de 2026 (800 000
+    suppressions de postes avec sanctuarisation des policiers, 40 000 surveillants pénitentiaires). Un
+    message de 2022-02-02 lu sur un miroir tiers réfute « toujours plus de policiers » (UNVERIFIED_QUOTE,
+    original non ouvert). Aucune preuve ne permet de situer Zemmour au regard du seuil de 10 %. Aucune
+    preuve favorable à une hausse chiffrée (NO_OPPOSING_EVIDENCE dans le sens inverse du message).
+- kind: PRIMARY_INACCESSIBLE
+  personality: eric-zemmour
+  theme: securite
+  question: securite-hausse-effectifs-police
+  note: 'Comptes rendus du grand oral du syndicat Alliance du 2022-02-02 : CNews et Ouest-France en HTTP
+    403, Atlantico en paywall ; non contournés. Le passage de ce grand oral sur les effectifs, les polices
+    municipales et les caméras reste donc inconnu.'
+signals: []

@@ -1,0 +1,194 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis).
+# Raphaël Glucksmann × thème Sécurité (lot 7).
+id: 2026-12-01-campagne-raphael-glucksmann-lot-7
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Campagne de couverture 009, lot 7, mode THEMATIC ciblé : pour Raphaël Glucksmann, thème sécurité. Priorité à
+  securite-reconnaissance-faciale-police (votes nominatifs au Parlement européen : vote final de l'AI Act du
+  13 mars 2024, votes par appel nominal sur les amendements relatifs à l'identification biométrique à distance en
+  temps réel du 14 juin 2023, résolution A9-0232/2021 ; original de la lettre de 45 eurodéputés de décembre 2023),
+  puis securite-hausse-effectifs-police (angles nouveaux) ; securite-pouvoirs-polices-municipales seulement si
+  rencontrée. Les deux sens de la polarité. Écritures : preuves/raphael-glucksmann.yaml, journaux, sources via
+  data:source fetch ; jamais personnalites.yaml, signalements.yaml, positions, questions.
+startedAt: 2026-12-01
+completedAt: 2026-12-01
+state: completed
+scope:
+  personalities: [raphael-glucksmann]
+  themes: [securite]
+  questions:
+    - securite-reconnaissance-faciale-police
+    - securite-hausse-effectifs-police
+    - securite-pouvoirs-polices-municipales
+queries:
+  - at: 2026-12-01
+    query: "lecture préalable : journaux lots 5 et 6, preuves/raphael-glucksmann.yaml (securite-001), positions/raphael-glucksmann.yaml (securite-pouvoirs-polices-municipales à -1 ; aucune position sur les deux autres), énoncés et polarités de securite.yaml, cache des sources Glucksmann (recherche « effectifs de police », « policiers et gendarmes supplémentaires » : aucun résultat)"
+    category: EXISTING_CORPUS
+    tool: read+grep
+  - at: 2026-12-01
+    query: "https://www.europarl.europa.eu/doceo/document/PV-9-2023-06-14-RCV_FR.xml, .pdf, _EN.xml, _FR.html ; PV-9-2024-03-13-RCV_FR.xml/.pdf/_EN.xml ; PV-9-2021-10-06-RCV_FR.xml ; PV-9-2021-10-05-RCV_EN.xml (en-tête User-Agent de navigateur et sans) : HTTP 202 corps vide, en-tête x-amzn-waf-action: challenge (défi anti-robot) ; TA-9-2023-0236_EN.html, A-9-2023-0188_EN.html, amendements PDF : même défi ; non contourné"
+    category: EUROPEAN_PARLIAMENT
+    tool: curl
+  - at: 2026-12-01
+    query: "https://data.europarl.europa.eu/api/v2/ (portail officiel de données ouvertes du Parlement européen, API publique) : meps/197694, meetings/MTG-PL-2021-10-05|2023-06-14|2024-03-13/decisions (votes nominatifs par personne), documents/PV-9-…-RCV, TA-9-2023-0236, TA-9-2021-0405, A-9-2023-0188-AM-* (adresses de distribution des documents officiels)"
+    category: EUROPEAN_PARLIAMENT
+    tool: curl
+  - at: 2026-12-01
+    query: "https://data.europarl.europa.eu/distribution/doc/PV-9-2023-06-14-RCV_fr.xml, PV-9-2024-03-13-RCV_fr.xml, PV-9-2021-10-05-RCV_fr.xml (procès-verbaux officiels des votes par appel nominal, XML) : HTTP 200 ; extraction des votes retenus, lecture de la position de PersId 197694"
+    category: EUROPEAN_PARLIAMENT
+    tool: curl+python
+  - at: 2026-12-01
+    query: "https://data.europarl.europa.eu/distribution/reds_iPlRp_Amd/A-9-2023-0188-AM-772-773, -774-783, -800-801, -803-807 (PDF EN) et A-9-2023-0188-AM-001-771 (amendements 220-227) : lecture du texte des amendements ; recherche des cosignataires « Glucksmann » (cosignataire des seuls amendements 772 et 773, hors sujet : IA en asile, migration et frontières)"
+    category: EUROPEAN_PARLIAMENT
+    tool: curl+pdftotext
+  - at: 2026-12-01
+    query: "https://data.europarl.europa.eu/distribution/reds_iPlTa_Itm/TA-9-2021-0405 (résolution du 6 octobre 2021, FR/EN PDF) paragraphes 26, 27, 31 ; http://publications.europa.eu/resource/celex/32024R1689 (règlement 2024/1689, XHTML FR) article 5 ; TA-9-2024-0138 (résolution législative du 13 mars 2024, EN)"
+    category: EUROPEAN_PARLIAMENT
+    tool: curl+pdftotext
+  - at: 2026-12-01
+    query: "https://howtheyvote.eu/api/votes/135949, 156152, 156157-156165, 156138, 156146, 156149, 156022, 166051, 135877 (base tierce, piste) : recoupement des positions « FOR/AGAINST/ABSTENTION » de Glucksmann avec le PV officiel"
+    category: EUROPEAN_PARLIAMENT
+    tool: curl
+  - at: 2026-12-01
+    query: "open letter 45 MEPs facial recognition France BriefCam AI Act December 2023 signatories Glucksmann EDRi Reclaim Your Face"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-12-01
+    query: "https://patrick-breyer.de/?p=600688 (lettre de 41 eurodéputés au Parlement français, autre lettre) : recherche « Glucksmann » dans la page : absent"
+    category: PERSONAL_SITE
+    tool: curl
+  - at: 2026-12-01
+    query: "Glucksmann sécurité présidentielle 2027 policiers gendarmes effectifs recrutement entretien 2026"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-12-01
+    query: "Glucksmann \"Nous avons encore envie\" livre police gendarmerie sécurité chapitre policiers"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-12-01
+    query: "Place publique programme présidentielle 2027 sécurité \"policiers\" \"gendarmes\" embauche Glucksmann Grand Jury RTL"
+    category: PARTY_SITE
+    tool: web_search
+  - at: 2026-12-01
+    query: "https://votons-2027.fr/candidats/glucksmann/programme/securite (agrégateur, lecture) ; https://www.publicsenat.fr/actualites/politique/narcotrafic-raphael-glucksmann-defend-une-politique-sans-naivete-aucune-sur-la-securite ; https://lcp.fr/index.php/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme : recherche policiers, gendarmes, effectifs, police municipale, reconnaissance faciale"
+    category: NATIONAL_MEDIA
+    tool: curl
+  - at: 2026-12-01
+    query: "Glucksmann \"police municipale\" armement pouvoirs police judiciaire maires position"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-12-01
+    query: "Glucksmann \"reconnaissance faciale\" OR \"vidéosurveillance algorithmique\" 2025 OR 2026 candidat position police"
+    category: NATIONAL_MEDIA
+    tool: web_search
+categoriesExplored: [EXISTING_CORPUS, EUROPEAN_PARLIAMENT, SPECIALIZED_PUBLICATIONS, PERSONAL_SITE, NATIONAL_MEDIA, PARTY_SITE]
+categoriesNotExplored:
+  - category: ORIGINAL_VIDEOS
+    reason: "Entretiens oraux 2026 sur la sécurité non localisés ; l'agent n'écoute pas l'audio."
+  - category: SOCIAL_MEDIA
+    reason: "Messages X non ouverts : sous authentification ou non indexés."
+exhaustive: false
+sourcesConsulted:
+  - url: https://data.europarl.europa.eu/distribution/doc/PV-9-2023-06-14-RCV_fr.xml
+    title: "Parlement européen, résultats des votes par appel nominal du 14 juin 2023 (extrait)"
+    outcome: retained
+    source: raphael-glucksmann-parlement-europeen-resultats-des-votes-par-appel-nominal-du
+  - url: https://data.europarl.europa.eu/distribution/doc/PV-9-2024-03-13-RCV_fr.xml
+    title: "Parlement européen, résultats des votes par appel nominal du 13 mars 2024 (extrait)"
+    outcome: retained
+    source: raphael-glucksmann-parlement-europeen-resultats-des-votes-par-appel-nominal-du-2
+  - url: https://data.europarl.europa.eu/distribution/doc/PV-9-2021-10-05-RCV_fr.xml
+    title: "Parlement européen, résultats des votes par appel nominal du 5 octobre 2021 (extrait)"
+    outcome: retained
+    source: raphael-glucksmann-parlement-europeen-resultats-des-votes-par-appel-nominal-du-3
+  - url: https://data.europarl.europa.eu/distribution/reds_iPlRp_Amd/A-9-2023-0188-AM-800-801/A-9-2023-0188-AM-800-801_en.pdf
+    title: "A9-0188/2023, amendements 800 et 801 (PPE)"
+    outcome: retained
+    source: raphael-glucksmann-parlement-europeen-a9-0188-2023-amendements-800-et-801-ppe-a
+  - url: https://data.europarl.europa.eu/distribution/reds_iPlRp_Amd/A-9-2023-0188-AM-001-771/A-9-2023-0188-AM-001-771_en.pdf
+    title: "A9-0188/2023, amendements 220 à 223 de la commission compétente"
+    outcome: retained
+    source: raphael-glucksmann-parlement-europeen-a9-0188-2023-amendements-220-a-223-de-la
+  - url: http://publications.europa.eu/resource/celex/32024R1689
+    title: "Règlement (UE) 2024/1689, article 5"
+    outcome: retained
+    source: raphael-glucksmann-reglement-ue-2024-1689-loi-sur-l-ia-article-5-paragraphe-1-p
+  - url: https://data.europarl.europa.eu/distribution/reds_iPlTa_Itm/TA-9-2021-0405/TA-9-2021-0405-FNL_fr.pdf
+    title: "Résolution du 6 octobre 2021 sur l'IA en droit pénal, paragraphes 26-27"
+    outcome: retained
+    source: raphael-glucksmann-parlement-europeen-resolution-du-6-octobre-2021-sur-l-ia-en
+  - url: https://www.europarl.europa.eu/doceo/document/PV-9-2023-06-14-RCV_FR.xml
+    title: "Même PV, forme doceo du site du Parlement européen"
+    outcome: inaccessible
+    reason: "HTTP 202, corps vide, défi anti-robot (x-amzn-waf-action: challenge), pour toutes les formes et langues testées ; non contourné. Le même document officiel a été obtenu sur le portail de données ouvertes (API publique)."
+  - url: https://howtheyvote.eu/api/votes/156152
+    title: "HowTheyVote.eu, vote Am 220-223 (piste)"
+    outcome: rejected
+    reason: "Base tierce, piste seulement ; ses positions (FOR/AGAINST) concordent avec le PV officiel pour les 14 votes recoupés ; jamais source."
+  - url: https://www.documentcloud.org/documents/24179768-mep-open-letter-regarding-the-revelations-of-illegal-use-of-facial-recognition-in-france-1
+    title: "Lettre ouverte de 45 eurodéputés (décembre 2023), original"
+    outcome: inaccessible
+    reason: "Bloqué (403, lot 5) ; l'original n'a été trouvé ni chez EDRi, ni chez Reclaim Your Face, ni chez Patrick Breyer, ni chez les Verts/ALE (recherche web) ; non contourné."
+  - url: https://votons-2027.fr/candidats/glucksmann/programme/securite
+    title: "Raphaël Glucksmann, programme sécurité (Votons 2027)"
+    outcome: rejected
+    reason: "Agrégateur (piste) : reproduit les mesures de l'Acte 1 déjà enregistré (conditions de travail des policiers et gendarmes, narcotrafic, police municipale centrée sur la proximité) ; aucune hausse chiffrée des effectifs."
+  - url: https://www.publicsenat.fr/actualites/politique/narcotrafic-raphael-glucksmann-defend-une-politique-sans-naivete-aucune-sur-la-securite
+    title: "Narcotrafic : Raphaël Glucksmann défend « une politique sans naïveté aucune sur la sécurité » (Public Sénat)"
+    outcome: rejected
+    reason: "Texte lu (page ouverte) : aucune mention d'effectifs de police, de police municipale ni de reconnaissance faciale."
+  - url: https://lcp.fr/index.php/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme
+    title: "Présidentielle : Raphaël Glucksmann dévoile les premières lignes de son possible programme (LCP)"
+    outcome: rejected
+    reason: "Texte lu : rien sur les effectifs de police ni la reconnaissance faciale."
+evidenceAdded:
+  - raphael-glucksmann-securite-002
+  - raphael-glucksmann-securite-003
+  - raphael-glucksmann-securite-004
+  - raphael-glucksmann-securite-005
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+  - evidence: raphael-glucksmann-securite-001
+    note: "La cosignature de la lettre de décembre 2023 n'est pas réenregistrée ; elle reste sur la seule reprise de Next (original introuvable). Les votes nominatifs sont des actes distincts."
+verified:
+  - raphael-glucksmann-securite-002
+  - raphael-glucksmann-securite-003
+  - raphael-glucksmann-securite-004
+  - raphael-glucksmann-securite-005
+toVerify:
+  - "Signalement POSITION_REVIEW sig-2026-12-01-glucksmann-securite-reconnaissance-faciale non inscrit : la règle RECH-REF exige une position existante pour le couple (raphael-glucksmann, securite-reconnaissance-faciale-police), et il n'y en a pas ; l'arbitrage de valeur passe par la transcription des preuves VERIFIED_QUOTE en position draft."
+  - "securite-002 : le vote 156165 porte sur « Am 801/1 », première partie d'un vote par division ; le contenu exact de cette partie n'est pas établi (liste de vote de séance non lue)."
+  - "securite-001 : original de la lettre des 45 eurodéputés toujours introuvable (DocumentCloud 403, Le Monde payant)."
+  - "securite-004 : relire le texte adopté le 13 mars 2024 avant corrigendum (le PDF de TA-9-2024-0138 ne contient que la résolution législative ; l'article 5 a été lu dans le règlement publié)."
+  - "Vote de 2021 : chercher un vote nominatif par paragraphe sur le § 27 (moratoire) ; seul le vote du § 6/1 (135877) est nominatif et Glucksmann y a voté pour."
+  - "Autres votes nominatifs de juin 2023 non qualifiés ici : Am 227 (identification a posteriori sous autorisation judiciaire, Pour), Am 776 (Gauche, surveillance comportementale en espace public, Pour), Am 772-773 (IA, asile et frontières ; cosignataire)."
+contradictions:
+  - evidence: [raphael-glucksmann-securite-003, raphael-glucksmann-securite-004]
+    note: "Juin 2023 : il vote pour la suppression de toute exception policière au temps réel (003) et contre la dérogation PPE (002). Mars 2024 : il vote pour le texte final, qui admet des exceptions encadrées (004). Pas de contradiction établie : vote final sur un texte global de compromis, mandat de juin 2023 devenu minoritaire en trilogue. Qualification AMBIGUOUS pour 004, sans signalement UNRESOLVED_CONTRADICTION ; à arbitrer par l'orchestrateur."
+gaps:
+  - kind: HISTORICAL_ONLY
+    personality: raphael-glucksmann
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    evidence: [raphael-glucksmann-securite-001, raphael-glucksmann-securite-002, raphael-glucksmann-securite-003, raphael-glucksmann-securite-005]
+    note: "Seuls des actes de 2021 et 2023 (votes, lettre) sont établis ; aucun propos personnel ni programme 2025-2026 sur la reconnaissance faciale n'a été trouvé (Acte 1, lettre aux Français, Public Sénat, LCP, agrégateur lus)."
+  - kind: NO_OPPOSING_EVIDENCE
+    personality: raphael-glucksmann
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    note: "Aucun acte ni propos favorable à l'autorisation de la reconnaissance faciale policière en temps réel n'a été trouvé ; le seul acte de sens ambigu est le vote final de l'AI Act (004)."
+  - kind: PRIMARY_INACCESSIBLE
+    personality: raphael-glucksmann
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    evidence: [raphael-glucksmann-securite-001]
+    note: "Original de la lettre de décembre 2023 introuvable (DocumentCloud 403, Le Monde payant, pas de reprise chez EDRi, Reclaim Your Face, Breyer ou les Verts/ALE trouvée) ; la cosignature repose sur Next."
+  - kind: NOT_FOUND
+    personality: raphael-glucksmann
+    theme: securite
+    question: securite-hausse-effectifs-police
+    note: "Angles nouveaux de ce lot : requête sur les effectifs et entretiens 2026, livre « Nous avons encore envie », programme Place publique et Grand Jury, lecture de Public Sénat, LCP et de l'agrégateur Votons 2027, recherche plein texte dans le cache. Aucune hausse chiffrée ni générale des effectifs ; les mesures publiées portent sur les conditions de travail, le recentrage des missions et le narcotrafic. Cette absence ne vaut ni neutralité ni opposition."
+signals: []

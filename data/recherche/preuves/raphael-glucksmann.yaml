@@ -124,3 +124,212 @@
   journal: 2026-11-28-campagne-raphael-glucksmann-lot-5
   createdAt: 2026-11-28
   updatedAt: 2026-11-28
+
+- id: raphael-glucksmann-securite-002
+  personality: raphael-glucksmann
+  kind: POSITION
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  qualification: EXPLICIT_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Geier ; Glucksmann ; González"
+  speaker: Parlement européen
+  context: >-
+    Vote par appel nominal du 14 juin 2023 (séance plénière, mandat de négociation sur la législation sur l'IA,
+    rapport A9-0188/2023 Benifei-Tudorache), identifiant de vote 156165 : « Après l'article 5 - Am 801/1 ».
+    L'amendement 801, déposé par Jeroen Lenaers au nom du groupe PPE, insérait un article 5 bis (nouveau)
+    « Derogations from prohibitions » : « Member States may [...] authorise the use of real-time remote biometric
+    identification system in publicly accessible spaces subject to the prejudicial authorisation in case it is
+    strictly necessary for » la recherche ciblée de personnes disparues, la prévention d'une attaque terroriste, ou
+    l'identification d'auteurs d'infractions passibles d'au moins trois ans. L'amendement a été rejeté
+    (268 pour, 300 contre, 48 abstentions). Raphaël Glucksmann (S&D) figure dans la liste « Contre ».
+  verificationNotes: >-
+    Nom retrouvé dans la liste « Contre » (groupe S&D) du vote 156165, dans le texte en cache du procès-verbal
+    officiel RCV du 14 juin 2023 (XML FR obtenu sur le portail de données ouvertes du Parlement européen,
+    data.europarl.europa.eu, après 202/403 sur la forme doceo du site ; extrait restitué par l'agent : listes de noms
+    inchangées, une ligne par groupe). Le texte de l'amendement 801 est lu dans le document officiel
+    A9-0188/2023 AM 800-801 (source raphael-glucksmann-parlement-europeen-a9-0188-2023-amendements-800-et-801-ppe-a).
+    Recoupé avec HowTheyVote.eu (piste, base tierce) : « AGAINST ». Les pages du PV ne sont pas numérotées dans le XML :
+    localisation par identifiant de vote. La mention « 801/1 » (vote par division) a été prise telle quelle dans le PV ;
+    la division du texte n'a pas été relue : le vote 156165 porte sur la première partie (« 801/1 ») d'un vote par division, dont le contenu exact n'est pas établi (liste de vote de séance non lue) ; le texte entier de l'amendement 801 a été lu.
+  source: raphael-glucksmann-parlement-europeen-resultats-des-votes-par-appel-nominal-du
+  publisher: Parlement européen
+  locator: { kind: passage, value: "vote 156165 (Am 801/1), liste « Contre », groupe S&D" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: >-
+    Vote nominatif « contre » l'amendement 801 (PPE) au rapport A9-0188/2023, le 14 juin 2023, en séance plénière :
+    article 5 bis nouveau autorisant les États membres à permettre l'identification biométrique à distance en
+    temps réel dans les espaces accessibles au public pour des finalités policières listées (personnes disparues,
+    terrorisme, infractions d'au moins trois ans), sous autorisation judiciaire préalable. Amendement rejeté, mandat
+    de négociation du Parlement sans cette dérogation à ce stade. Le vote ne dit rien de ses motivations.
+  temporalRelevance: DATED
+  period: mandat du Parlement européen sur l'AI Act, juin 2023
+  rationale:
+    sourceQuality: "Procès-verbal officiel des votes par appel nominal, source primaire ouverte (texte en cache) ; texte de l'amendement lu dans le document parlementaire officiel."
+    attribution: "Vote individuel nominatif ; il ne prouve pas qu'il partage l'argumentaire de son groupe ni d'un autre signataire."
+    interpretation: "L'énoncé veut autoriser la reconnaissance faciale en temps réel dans l'espace public pour la police. L'amendement 801 créait précisément cette autorisation (avec garde-fous) : voter contre est une opposition explicite par l'acte, plus précise que la cosignature de lettre de la preuve 001."
+    temporalRelevance: "Juin 2023, plus de douze mois ; corroboré seulement par des actes de 2023-2024, pas par un propos récent : DATED."
+  statedAt: { date: 2023-06-14, precision: day }
+  researchedAt: 2026-12-01
+  verifiedAt: 2026-12-01
+  journal: 2026-12-01-campagne-raphael-glucksmann-lot-7
+  createdAt: 2026-12-01
+  history:
+    - at: 2026-12-01
+      field: verificationNotes
+      previous: "réserve sur la division « 801/1 » formulée sans préciser que le contenu de la première partie n'est pas établi"
+      reason: Précision demandée après contrôle indépendant du PV et du texte de l'amendement 801.
+      journal: 2026-12-01-campagne-raphael-glucksmann-lot-7
+  updatedAt: 2026-12-01
+
+- id: raphael-glucksmann-securite-003
+  personality: raphael-glucksmann
+  kind: POSITION
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  qualification: EXPLICIT_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: "VOTE 156152 (2023-06-14 12:35:30) : A9-0188/2023 - Brando Benifei, Dragoş Tudorache - Article 5, § 1, point d - Am 220-223"
+  speaker: Parlement européen
+  context: >-
+    Vote par appel nominal du 14 juin 2023 (mandat de négociation sur la législation sur l'IA, rapport
+    A9-0188/2023), identifiant 156152 : « Article 5, § 1, point d - Am 220-223 ». Ces amendements de la commission
+    compétente (IMCO-LIBE) modifient la proposition de la Commission : l'amendement 220 supprime les mots « for the
+    purpose of law enforcement, unless and in as far as such use is strictly necessary for one of the following
+    objectives » (le texte devient « the use of 'real-time' remote biometric identification systems in publicly
+    accessible spaces »), et les amendements 221 à 223 suppriment les trois exceptions (victimes de crime, menace
+    terroriste ou vitale, auteurs d'infractions graves) : interdiction sans exception policière. Adoptés par
+    335 voix contre 235 et 49 abstentions. Glucksmann (S&D) figure dans la liste « Pour ».
+  verificationNotes: >-
+    La citation est l'intitulé du vote dans le texte en cache (la liste de noms de Glucksmann, identique à celle de securite-002, y figure sous « Pour » du même vote : « Geier ; Glucksmann ; González »). Nom retrouvé dans la liste « Pour » (S&D) du vote 156152 du PV officiel RCV du 14 juin 2023 (même obtention et même
+    réserve de localisation que pour securite-002). Texte des amendements 220-223 lu dans le document officiel
+    A9-0188/2023 AM 001-771, pages PE748.701/134-136 (source
+    raphael-glucksmann-parlement-europeen-a9-0188-2023-amendements-220-a-223-de-la). L'intitulé du vote ne contient pas
+    la mention de division ; l'identification du vote aux amendements 220-223 repose sur la concordance de l'intitulé
+    « Article 5, § 1, point d - Am 220-223 » avec ces amendements. HowTheyVote.eu (piste) : « FOR ».
+  source: raphael-glucksmann-parlement-europeen-resultats-des-votes-par-appel-nominal-du
+  publisher: Parlement européen
+  locator: { kind: passage, value: "vote 156152 (Article 5, § 1, point d - Am 220-223), liste « Pour », groupe S&D" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: >-
+    Vote nominatif « pour » les amendements 220 à 223 de la commission compétente au rapport A9-0188/2023
+    (14 juin 2023, séance plénière) : interdiction de l'identification biométrique à distance en temps réel dans les
+    espaces accessibles au public, sans les exceptions policières de la proposition de la Commission. Amendements adoptés
+    (position de négociation du Parlement). Le vote ne dit rien de ses motivations ; il ne porte ni sur l'identification a
+    posteriori ni sur les autres usages de la reconnaissance faciale.
+  temporalRelevance: DATED
+  period: mandat du Parlement européen sur l'AI Act, juin 2023
+  rationale:
+    sourceQuality: "Procès-verbal officiel, source primaire ouverte ; texte des amendements lu dans le document parlementaire officiel."
+    attribution: "Vote nominatif individuel."
+    interpretation: "Voter pour la suppression de toute exception policière à l'interdiction du temps réel en espace public est le contraire d'autoriser cet usage pour la police : opposition explicite, la plus nette des preuves du dossier, à convergence avec securite-002."
+    temporalRelevance: "Juin 2023, plus de douze mois, non corroboré par un propos récent : DATED."
+  statedAt: { date: 2023-06-14, precision: day }
+  researchedAt: 2026-12-01
+  verifiedAt: 2026-12-01
+  journal: 2026-12-01-campagne-raphael-glucksmann-lot-7
+  createdAt: 2026-12-01
+  updatedAt: 2026-12-01
+
+- id: raphael-glucksmann-securite-004
+  personality: raphael-glucksmann
+  kind: POSITION
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  qualification: AMBIGUOUS
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Glanzelius ; Glucksmann ; González"
+  speaker: Parlement européen
+  context: >-
+    Vote par appel nominal du 13 mars 2024 (séance plénière), identifiant 166051 : « A9-0188/2023 - Brando Benifei,
+    Dragoş Tudorache - Accord provisoire - Am 808 », soit le vote final sur la législation sur l'intelligence
+    artificielle (accord conclu en trilogue). Adopté par 523 voix contre 46 et 49 abstentions. Glucksmann (S&D)
+    figure dans la liste « Pour ». Le règlement publié (UE) 2024/1689 interdit l'identification biométrique à distance
+    en temps réel dans l'espace public à des fins répressives « sauf si et dans la mesure où cette utilisation est
+    strictement nécessaire » pour la recherche de victimes d'enlèvement ou de personnes disparues, la prévention d'une
+    menace imminente (dont terroriste) et l'identification de suspects d'infractions graves (article 5, § 1, point h),
+    sous autorisation préalable d'une autorité judiciaire ou administrative indépendante (§ 3).
+  verificationNotes: >-
+    Nom retrouvé dans la liste « Pour » du vote 166051 du PV officiel RCV du 13 mars 2024. Le texte de l'article 5 du
+    règlement a été lu dans la version FR publiée au Journal officiel (source
+    raphael-glucksmann-reglement-ue-2024-1689-loi-sur-l-ia-article-5-paragraphe-1-p) ; le texte exact soumis au vote du
+    13 mars 2024 (avant corrigendum) n'a pas été relu séparément (PDF du texte adopté non obtenu) : la description de
+    l'article 5 est celle du texte final publié. Le vote porte sur l'ensemble du règlement, non sur l'article 5.
+  source: raphael-glucksmann-parlement-europeen-resultats-des-votes-par-appel-nominal-du-2
+  publisher: Parlement européen
+  locator: { kind: passage, value: "vote 166051 (accord provisoire, Am 808), liste « Pour », groupe S&D" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: >-
+    Vote nominatif « pour » l'adoption de la position du Parlement en première lecture sur la législation sur l'IA
+    (accord provisoire), 13 mars 2024. Vote sur un texte global, qui comprend l'interdiction de principe de
+    l'identification biométrique en temps réel dans l'espace public pour la police avec exceptions encadrées. Il ne
+    prouve ni qu'il approuve ces exceptions, ni qu'il les rejette ; aucune motivation individuelle n'en est déduite.
+  temporalRelevance: DATED
+  period: adoption de l'AI Act, mars 2024
+  rationale:
+    sourceQuality: "Procès-verbal officiel, source primaire ouverte ; texte du règlement publié lu."
+    attribution: "Vote individuel nominatif sur un texte de compromis global."
+    interpretation: "Le vote final ne peut être qualifié de soutien à l'énoncé : il approuve un compromis global qui interdit en principe l'usage policier en temps réel mais admet des exceptions. Il n'est pas lu comme un revirement par rapport aux votes de juin 2023 (securite-002, 003) : un vote final sur un paquet n'est pas un vote sur l'article 5. AMBIGUOUS, sans valeur propre pour la position."
+    temporalRelevance: "Mars 2024, plus de douze mois : DATED."
+  statedAt: { date: 2024-03-13, precision: day }
+  researchedAt: 2026-12-01
+  verifiedAt: 2026-12-01
+  journal: 2026-12-01-campagne-raphael-glucksmann-lot-7
+  createdAt: 2026-12-01
+  updatedAt: 2026-12-01
+
+- id: raphael-glucksmann-securite-005
+  personality: raphael-glucksmann
+  kind: POSITION
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Geier ; Glucksmann ; González"
+  speaker: Parlement européen
+  context: >-
+    Vote par appel nominal du 5 octobre 2021 (horodaté 22:35 ; résolution datée du 6 octobre 2021), identifiant 135949 :
+    proposition de résolution (ensemble du texte), « L'intelligence artificielle en droit pénal et son utilisation par
+    les autorités policières et judiciaires » (A9-0232/2021, rapporteur Petar Vitanov). Adoptée par 377 voix contre 248 et
+    62 abstentions. Le paragraphe 27 du texte « demande toutefois un moratoire sur le déploiement des systèmes de
+    reconnaissance faciale à des fins répressives destinés à l'identification, à moins qu'ils ne soient utilisés qu'aux
+    fins de l'identification des victimes de la criminalité », jusqu'à des conditions de conformité aux droits fondamentaux,
+    et le paragraphe 31 invite la Commission à mettre en œuvre « l'interdiction de tout traitement des données
+    biométriques, y compris des images faciales, à des fins répressives conduisant à une surveillance de masse dans les
+    espaces accessibles au public ». Glucksmann (S&D) figure dans la liste « Pour ».
+  verificationNotes: >-
+    Nom retrouvé dans la liste « Pour » du vote 135949 du PV officiel RCV du 5 octobre 2021. Les paragraphes 26-27 ont été
+    lus dans la résolution adoptée (texte FR, source raphael-glucksmann-parlement-europeen-resolution-du-6-octobre-2021-sur-l-ia-en) ;
+    le paragraphe 31 a été lu dans le même PDF mais n'est pas dans l'extrait en cache. Vote sur l'ensemble du texte : pas de
+    vote nominatif par paragraphe retrouvé sur le paragraphe 27 (seul le vote 135877, § 6/1, existe pour ce rapport ; Glucksmann
+    « Pour »). Antérieur à 2022 : ancien.
+  source: raphael-glucksmann-parlement-europeen-resultats-des-votes-par-appel-nominal-du-3
+  publisher: Parlement européen
+  locator: { kind: passage, value: "vote 135949 (ensemble du texte), liste « Pour », groupe S&D" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: >-
+    Vote nominatif « pour » la résolution A9-0232/2021 prise dans son ensemble (5 octobre 2021) : texte non législatif
+    qui demande un moratoire sur la reconnaissance faciale policière d'identification (hors victimes) et l'interdiction de la
+    surveillance de masse biométrique en espace public. Vote sur un ensemble de 36 paragraphes ; il ne prouve pas
+    l'adhésion à chaque paragraphe.
+  temporalRelevance: HISTORICAL
+  period: résolution du Parlement européen d'octobre 2021
+  rationale:
+    sourceQuality: "Procès-verbal officiel, source primaire ouverte ; résolution adoptée lue pour les paragraphes 26-27."
+    attribution: "Vote individuel sur le texte entier."
+    interpretation: "Moratoire (provisoire, conditionnel) et non interdiction définitive, et pas de vote par paragraphe : opposition qualifiée à l'autorisation de la reconnaissance faciale par la police."
+    temporalRelevance: "Octobre 2021, avant 2022, confirmé en direction par les votes de 2023 mais non récent : HISTORICAL."
+  statedAt: { date: 2021-10-05, precision: day }
+  researchedAt: 2026-12-01
+  verifiedAt: 2026-12-01
+  journal: 2026-12-01-campagne-raphael-glucksmann-lot-7
+  createdAt: 2026-12-01
+  updatedAt: 2026-12-01

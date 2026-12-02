@@ -1,0 +1,98 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis, lot 7).
+id: 2026-12-01-campagne-marine-tondelier-lot-7
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Campagne de couverture 009, lot 7 (THEMATIC ciblé, une personnalité) : pour Marine Tondelier, chercher une
+  preuve personnelle sur securite-reconnaissance-faciale-police (jamais cherchée ; position relue à -2 fondée
+  sur le seul programme du parti), dans les deux sens de la polarité ; puis, par angles nouveaux seulement,
+  securite-hausse-effectifs-police et securite-pouvoirs-polices-municipales. Aucune écriture dans positions/,
+  questions/, personnalites.yaml ni signalements.yaml.
+startedAt: 2026-12-01
+completedAt: 2026-12-01
+state: completed
+scope:
+  personalities: [marine-tondelier]
+  themes: [securite]
+  questions: [securite-reconnaissance-faciale-police, securite-hausse-effectifs-police, securite-pouvoirs-polices-municipales]
+queries:
+  - { at: 2026-12-01, query: "lecture préalable : questions/securite.yaml, positions/marine-tondelier.yaml, sources/marine-tondelier.yaml, preuves/marine-tondelier.yaml, journal du lot 6", category: EXISTING_CORPUS, tool: read }
+  - { at: 2026-12-01, query: "grep du texte en cache des 12 sources de Marine Tondelier sur reconnaissance faciale, biométri, vidéosurveillance, vidéoprotection, algorithm, surveillance (seul le programme des Écologistes contient « reconnaissance faciale », deux passages)", category: EXISTING_CORPUS, tool: grep }
+  - { at: 2026-12-01, query: "Marine Tondelier reconnaissance faciale", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-01, query: "Marine Tondelier vidéosurveillance algorithmique JO 2024 pérennisation", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-01, query: "Tondelier \"reconnaissance faciale\" écologistes police surveillance \"Tondelier\"", category: SPECIALIZED_PUBLICATIONS, tool: web_search }
+  - { at: 2026-12-01, query: "Marine Tondelier interdire reconnaissance faciale programme sécurité candidate 2027 entretien", category: FULL_INTERVIEWS, tool: web_search }
+  - { at: 2026-12-01, query: "Marine Tondelier vidéosurveillance caméras intelligence artificielle surveillance de masse Technopolice", category: SPECIALIZED_PUBLICATIONS, tool: web_search }
+  - { at: 2026-12-01, query: "Attal reconnaissance faciale réactions Tondelier Mélenchon octobre 2026", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-01, query: "Tondelier \"reconnaissance faciale\" \"Attal\" \"société de surveillance\" écologiste réagit", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-01, query: "https://www.elyseescope.com/le-radar/gabriel-attal-reconnaissance-faciale (agrégateur, piste seulement : sections « réactions des autres candidats » sans citation de Tondelier)", category: NATIONAL_MEDIA, tool: curl }
+  - { at: 2026-12-01, query: "https://marinetondelier.fr/blog, /journal-de-campagne, /dossiers-actu, /carnets-de-doctrine, /livrets-thematiques et flux RSS du journal de campagne (liste des pages, grep reconnaissance faciale, surveillance, police : aucun passage utile dans le texte des pages)", category: PERSONAL_SITE, tool: curl }
+  - { at: 2026-12-01, query: "https://marinetondelier.fr/s/Carnet-de-doctrine-Etat-de-droit.pdf (pdftotext hors dépôt : mention incidente « surveillance algorithmique », texte collectif non signé)", category: PERSONAL_SITE, tool: curl }
+  - { at: 2026-12-01, query: "https://www.amnesty.fr/actualites/tribune-reconnaissance-faciale-doit-rester-une-ligne-rouge (tribune du 2025-05-30 : Tondelier absente du texte)", category: SPECIALIZED_PUBLICATIONS, tool: curl }
+  - { at: 2026-12-01, query: "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027 (page chargée dynamiquement : aucun texte exploitable)", category: PARTY_SITE, tool: curl }
+  - { at: 2026-12-01, query: "API publique Bluesky (getAuthorFeed, compte marinetondelier.fr, 3 792 posts et réponses du 2023-10-18 au 2026-12-01) : grep reconnaissance, facial, biométri, vidéosurveill, caméra, VSA, algorithm, Technopolice, surveillance, fichier, JO, effectif, recrut, municipa", category: SOCIAL_MEDIA, tool: curl }
+  - { at: 2026-12-01, query: "Marine Tondelier vidéoprotection caméras Hénin-Beaumont conseil municipal opposition Steeve Briois vidéosurveillance", category: REGIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-01, query: "Tondelier \"reconnaissance faciale\" interview \"je suis contre\" OR \"il faut interdire\" OR \"nous voulons interdire\" OR \"favorable\"", category: FULL_INTERVIEWS, tool: web_search }
+  - { at: 2026-12-01, query: "Marine Tondelier loi Jeux olympiques vidéosurveillance algorithmique tweet VSA surveillance", category: SOCIAL_MEDIA, tool: web_search }
+  - { at: 2026-12-01, query: "loi sûreté dans les transports vidéosurveillance algorithmique écologistes Tondelier surveillance 2026 communiqué Les Écologistes", category: ASSEMBLEE_NATIONALE, tool: web_search }
+  - { at: 2026-12-01, query: "Tondelier vidéosurveillance OR vidéoprotection caméras police candidate écologiste sécurité villes écologistes", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-01, query: "Marine Tondelier France Inter RTL franceinfo entretien sécurité reconnaissance faciale OR vidéosurveillance OR caméras novembre 2026", category: TV_RADIO_DEBATES, tool: web_search }
+  - { at: 2026-12-01, query: "Tondelier reconnaissance faciale Quadrature du Net questionnaire candidats présidentielle 2027 réponses", category: SPECIALIZED_PUBLICATIONS, tool: web_search }
+  - { at: 2026-12-01, query: "https://monvote2027.fr/candidat/tondelier et https://lhemicycle.com/candidat/marine-tondelier/ (agrégateurs : pour la question 70, seule source citée = programme des Écologistes, p. 165)", category: NATIONAL_MEDIA, tool: curl }
+  - { at: 2026-12-01, query: "Marine Tondelier Sonia Mabrouk entretien police de proximité 13 000 postes policiers supprimés Sarkozy effectifs", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-01, query: "projet de loi polices municipales 2026 Assemblée écologistes position vote pouvoirs police judiciaire policiers municipaux Tondelier réaction", category: ASSEMBLEE_NATIONALE, tool: web_search }
+  - { at: 2026-12-01, query: "Marine Tondelier policiers 10 % OR 10 000 OR 20 000 recruter embaucher police nationale promesse écologiste 2027", category: NATIONAL_MEDIA, tool: web_search }
+categoriesExplored: [EXISTING_CORPUS, NATIONAL_MEDIA, SPECIALIZED_PUBLICATIONS, FULL_INTERVIEWS, PERSONAL_SITE, PARTY_SITE, SOCIAL_MEDIA, REGIONAL_MEDIA, TV_RADIO_DEBATES, ASSEMBLEE_NATIONALE]
+categoriesNotExplored:
+  - { category: ORIGINAL_VIDEOS, reason: "l'agent n'écoute pas l'audio ; vidéos Bluesky et interviews non transcrites" }
+  - { category: EUROPEAN_PARLIAMENT, reason: "Marine Tondelier n'a jamais siégé au Parlement européen" }
+  - { category: PARLIAMENTARY_ARCHIVES, reason: "jamais députée ni sénatrice : ni vote, ni amendement, ni question à son nom ; amendements du groupe écologiste (VSA, reconnaissance faciale, projet de loi n° 2464) = actes de groupe non attribuables à elle" }
+  - { category: SENAT, reason: "même raison ; débat du Sénat sur les polices municipales (2026-02) sans lien avec elle" }
+exhaustive: false
+sourcesConsulted:
+  - { url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf", title: "Programme des Écologistes, juillet 2026 (copie Wayback, déjà au registre), chapitre 21 proposition 1 et chapitre 50 proposition 5", outcome: retained, source: marine-tondelier-programme-ecologistes-2026 }
+  - { url: "https://marinetondelier.fr/s/Carnet-de-doctrine-Etat-de-droit.pdf", title: "Carnet de doctrine « État de droit » (novembre 2026, site de Marine Tondelier)", outcome: rejected, reason: "lu en texte brut : « le droit au respect de la vie privée, remis en cause par des dispositifs étatiques (écoutes, surveillance algorithmique…) » ; mention incidente, ni reconnaissance faciale ni police, texte collectif non signé ; non enregistré" }
+  - { url: "https://marinetondelier.fr/s/Carnet-numerique.pdf", title: "Carnet de doctrine numérique (cache du registre)", outcome: rejected, reason: "lu en texte brut : « Ni surveillance d'État » sans mention de reconnaissance faciale, de vidéosurveillance ni de police ; NO_DIRECT_EVIDENCE, non enregistré" }
+  - { url: "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=marinetondelier.fr", title: "Flux public Bluesky de Marine Tondelier (3 792 posts)", outcome: rejected, reason: "aucun post sur la reconnaissance faciale, la VSA ou les polices municipales ; sur les effectifs, seulement des critiques de la suppression de « 13 000 postes » sous Sarkozy (2026-01-11, 2026-01-30, 2026-10-18) sans engagement chiffré ; non enregistré" }
+  - { url: "https://www.amnesty.fr/actualites/tribune-reconnaissance-faciale-doit-rester-une-ligne-rouge/", title: "Tribune Amnesty, 2025-05-30", outcome: rejected, reason: "Tondelier absente du texte" }
+  - { url: "https://www.elyseescope.com/le-radar/gabriel-attal-reconnaissance-faciale", title: "Gabriel Attal et la reconnaissance faciale (ÉlyséeScope, 2026-10-19)", outcome: rejected, reason: "agrégateur généré, aucune citation de Tondelier ; piste seulement" }
+  - { url: "https://monvote2027.fr/candidat/tondelier", title: "Marine Tondelier : programme et positions (MonVote2027)", outcome: rejected, reason: "agrégateur ; pour la reconnaissance faciale, ne cite que le programme des Écologistes" }
+  - { url: "https://lhemicycle.com/candidat/marine-tondelier/", title: "Marine Tondelier présidentielle 2027 (L'Hémicycle)", outcome: rejected, reason: "agrégateur ; reprend le programme des Écologistes" }
+  - { url: "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027", title: "Projet 2027 (site des Écologistes)", outcome: inaccessible, reason: "page chargée dynamiquement, aucun texte exploitable par curl ; non contourné" }
+evidenceAdded: [marine-tondelier-securite-003]
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+  - { evidence: marine-tondelier-securite-001, note: "Même source que la position relue (programme des Écologistes) mais autre passage : chapitre 21 au lieu de la proposition 5 du chapitre 50 ; ajouté comme preuve distincte (formule « en temps réel »), pas comme corroboration indépendante" }
+verified: [marine-tondelier-securite-003]
+toVerify:
+  - "Vérifier dans le PDF le folio exact de la proposition 1 du chapitre 21 (80 ou 81 d'après l'ordre du texte) et du chapitre 50 proposition 5 (165 selon les agrégateurs)."
+  - "Entretiens intégraux 2026 (France Inter, RTL, BFMTV, LCI, franceinfo) : aucune transcription publiée contenant « reconnaissance faciale » ou « polices municipales » retrouvée ; à contrôler à l'écoute si des enregistrements existent."
+  - "Réponse éventuelle de Marine Tondelier ou de la campagne à un questionnaire des candidats (La Quadrature du Net, Amnesty, CNIL) : non trouvée."
+  - "Compte rendu des conseils municipaux d'Hénin-Beaumont (site de la ville, La Voix du Nord) : interventions de l'élue d'opposition sur la vidéoprotection non trouvées."
+contradictions: []
+signals: []
+gaps:
+  - kind: PARTY_POSITION_ONLY
+    personality: marine-tondelier
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    evidence: [marine-tondelier-securite-003]
+    note: "Seul le programme des Écologistes (chapitre 50 proposition 5 ; chapitre 21 proposition 1) interdit la reconnaissance faciale ; aucun propos, post, tribune, entretien ni acte personnel trouvé après recherches presse nationale, presse spécialisée, entretiens, site personnel, carnets de doctrine, flux Bluesky complet, presse régionale (Hénin-Beaumont), Assemblée nationale ; aucun propos dans le sens de l'autorisation non plus ; aucune position supposée."
+  - kind: NO_OPPOSING_EVIDENCE
+    personality: marine-tondelier
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    note: "Recherches orientées vers un soutien à l'autorisation (« favorable », caméras, vidéoprotection, villes écologistes, VSA des JO) : aucun propos de sens opposé à la position à -2 ; aucune position supposée."
+  - kind: PARTY_POSITION_ONLY
+    personality: marine-tondelier
+    theme: securite
+    question: securite-hausse-effectifs-police
+    evidence: [marine-tondelier-securite-001, marine-tondelier-securite-002]
+    note: "Angles nouveaux sans résultat : flux Bluesky complet (critiques des « 13 000 postes » supprimés sous Sarkozy, « nous n'avons jamais demandé moins de fonctionnaires », sans chiffre ni engagement de hausse), recherches de chiffres (10 %, 10 000), entretien Mabrouk (2026-10-18, vidéo non transcrite) ; aucune position supposée."
+  - kind: NOT_FOUND
+    personality: marine-tondelier
+    theme: securite
+    question: securite-pouvoirs-polices-municipales
+    note: "Angles nouveaux sans résultat : débats 2026 sur le projet de loi n° 2464 (comptes rendus de commission et du Sénat : aucune mention d'elle, actes de groupe), flux Bluesky complet (aucun post sur les polices municipales hors soutien aux policiers municipaux blessés à Mulhouse, 2025-02-22), presse nationale ; en ajoutant les 19 requêtes du lot 6, aucune position supposée."

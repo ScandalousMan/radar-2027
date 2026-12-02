@@ -1,0 +1,271 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis).
+# Gabriel Attal, lot 7 (sécurité) : polices municipales, reconnaissance faciale, effectifs de police.
+id: 2026-12-01-campagne-gabriel-attal-lot-7
+mode: THEMATIC
+author: claude
+model: sonnet
+request: >-
+  Mission THEMATIC ciblée, campagne de couverture 009, lot 7, personnalité gabriel-attal, thème sécurité :
+  (1) securite-pouvoirs-polices-municipales, chercher le vote nominatif à l'Assemblée nationale sur le projet de
+  loi relatif aux polices municipales (projet n° 2464) et lire le texte voté ; (2)
+  securite-reconnaissance-faciale-police, votes nominatifs sur des amendements relatifs à la reconnaissance
+  faciale (loi JO 2024) et propos personnels de Premier ministre ou de président de groupe ; (3)
+  securite-hausse-effectifs-police, angle nouveau seulement. Deux sens de la polarité ; pistes mortes des lots 5
+  et 6 non refaites ; aucune écriture dans positions/, questions/, candidates, personnalites.yaml ni
+  signalements.yaml ; pas de commit.
+startedAt: 2026-12-01
+completedAt: 2026-12-01
+state: completed
+scope:
+  personalities: [gabriel-attal]
+  themes: [securite]
+  questions:
+    - securite-pouvoirs-polices-municipales
+    - securite-reconnaissance-faciale-police
+    - securite-hausse-effectifs-police
+queries:
+  - at: 2026-12-01
+    query: "lecture préalable : journaux et comptes rendus des lots 5 et 6, preuves/gabriel-attal.yaml, positions/gabriel-attal.yaml, énoncés des trois questions de securite.yaml"
+    category: EXISTING_CORPUS
+    tool: read
+  - at: 2026-12-01
+    query: "scrutin public solennel projet de loi polices municipales Assemblée nationale 2026 ensemble du projet de loi n° 2464 résultat"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-12-01
+    query: "open data Assemblée nationale, Scrutins.json.zip de la 17e législature (10 215 scrutins, jusqu'au 30 novembre 2026), recherche des titres contenant polices municipales, gardes champêtres, prérogatives, police municipale"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: curl
+  - at: 2026-12-01
+    query: "projet de loi polices municipales gardes champêtres Assemblée nationale examen commission des lois séance 2026"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-12-01
+    query: "polices municipales projet de loi Assemblée nationale séance publique décembre 2026 vote députés Nuñez"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-12-01
+    query: "maire-info polices municipales projet de loi Assemblée nationale inscrit à l'ordre du jour reporté"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-12-01
+    query: "https://www.publicsenat.fr/actualites/parlementaire/parlementaires-et-elus-locaux-craignent-que-le-projet-de-loi-sur-les-polices-municipales-passe-a-la-trappe (10 septembre 2026) et maire-info article 31047, lus ; amendements de séance https://www.assemblee-nationale.fr/dyn/17/amendements/2732/AN/{1,2,10,50}.pdf : HTTP 404 (texte non inscrit en séance)"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: curl
+  - at: 2026-12-01
+    query: "Attal polices municipales \"officier de police judiciaire\" OR \"pouvoirs\" Renaissance EPR proposition 2026"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-12-01
+    query: "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_lois/l17cion_lois2526053_compte-rendu.pdf (commission des lois, 27 avril 2026, projet n° 2464 : recherche du nom d'Attal)"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: curl
+  - at: 2026-12-01
+    query: "open data Assemblée nationale 17e législature : recherche, dans les titres et objets des 10 215 scrutins, de reconnaissance faciale, biométrie, algorithmique, caméras, drones ; liste des scrutins du projet de loi n° 2984 (Ripost) et de la PPL n° 636 (sûreté dans les transports)"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: curl
+  - at: 2026-12-01
+    query: "open data Assemblée nationale 16e législature (Scrutins.json.zip, 4 106 scrutins) : participation de l'acteur PA722190 (Gabriel Attal) et scrutins de la loi JO 2024"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: curl
+  - at: 2026-12-01
+    query: "https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/{813,843,941,1055}.pdf (article 15 du projet Ripost, LAPI, reconnaissance faciale ; n° 843 cosigné par Attal)"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: curl
+  - at: 2026-12-01
+    query: "https://www.assemblee-nationale.fr/dyn/17/amendements/0636/AN/{34,36,50,75}.pdf (PPL n° 636 sûreté dans les transports, article 1er : palpations de sécurité, aucun lien avec la reconnaissance faciale)"
+    category: PARLIAMENTARY_ARCHIVES
+    tool: curl
+  - at: 2026-12-01
+    query: "projet de loi \"réponses immédiates\" ordre public juillet 2026 reconnaissance faciale amendement Assemblée polices municipales"
+    category: ASSEMBLEE_NATIONALE
+    tool: web_search
+  - at: 2026-12-01
+    query: "Attal \"reconnaissance faciale\" Renaissance proposition espace public police 2026"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-12-01
+    query: "Gabriel Attal \"reconnaissance faciale\" \"Attal\" interview vidéosurveillance \"caméras\" sécurité JO Premier ministre déclare (pour et contre)"
+    category: FULL_INTERVIEWS
+    tool: web_search
+  - at: 2026-12-01
+    query: "Renaissance Ensemble pour la République proposition de loi reconnaissance faciale temps réel espace public Ripost débat groupe EPR position"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-12-01
+    query: "Attal RTL Matin 19 octobre 2026 Céline Landreau reconnaissance faciale casseurs pillages intelligence artificielle"
+    category: FULL_INTERVIEWS
+    tool: web_search
+  - at: 2026-12-01
+    query: "https://www.rtl.fr/actu/politique/pas-une-nuit-de-plus-sur-rtl-gabriel-attal-constate-une-faillite-dans-l-anticipation-du-17-octobre-et-exige-qu-il-y-ait-tres-vite-des-exemples-des-images-7900686597 (texte brut lu : aucune mention de la reconnaissance faciale ; audio de 9 min 52 non écouté)"
+    category: FULL_INTERVIEWS
+    tool: curl
+  - at: 2026-12-01
+    query: "Attal \"reconnaissance faciale\" \"intelligence artificielle\" identifier vidéos \"plaidé\" OR \"plaide\" OR \"depuis longtemps\" 17 octobre casseurs RTL"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-12-01
+    query: "https://www.bfmtv.com/politique/video-pillages-casseurs-on-a-un-retard-en-france-sur-l-usage-de-la-reconnaissance-faciale-et-de-l-ia-observe-gabriel-attal-candidat-renaissance-a-la-presidentielle_VN-202610190819.html (page de la vidéo, titre seul)"
+    category: NATIONAL_MEDIA
+    tool: curl
+  - at: 2026-12-01
+    query: "https://reclaimthenet.org/gabriel-attal-social-media-block-facial-recognition-riots et https://cryptoast.fr/17-octobre-blocage-reseaux-sociaux-ia-cameras-mesures-gouvernement/ (relais de l'entretien RTL et du message sur X du 19 octobre 2026)"
+    category: SOCIAL_MEDIA
+    tool: curl
+  - at: 2026-12-01
+    query: "\"Gabriel Attal\" X \"faire des exemples\" \"reconnaissance faciale et l'intelligence artificielle\" 19 octobre 2026 tweet"
+    category: SOCIAL_MEDIA
+    tool: web_search
+  - at: 2026-12-01
+    query: "Gabriel Attal programme présidentielle 2027 sécurité policiers gendarmes recrutement \"postes\" police annonce"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: web_search
+  - at: 2026-12-01
+    query: "Attal candidat \"policiers\" \"gendarmes\" \"supplémentaires\" OR \"recruter\" OR \"embaucher\" OR \"effectifs\" sécurité propositions novembre 2026"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-12-01
+    query: "https://attalpresident.fr/programme (liste des mesures : recherche de municipal, policier, gendarm, reconnaissance) ; /programme/securite et /programme/mesures/police-municipale : HTTP 404"
+    category: CAMPAIGN_SITE
+    tool: curl
+  - at: 2026-12-01
+    query: "https://poligraph.fr/elections/presidentielle-2027/candidats/gabriel-attal : HTTP 429, non lu"
+    category: SPECIALIZED_PUBLICATIONS
+    tool: curl
+categoriesExplored:
+  - EXISTING_CORPUS
+  - ASSEMBLEE_NATIONALE
+  - PARLIAMENTARY_ARCHIVES
+  - NATIONAL_MEDIA
+  - SPECIALIZED_PUBLICATIONS
+  - FULL_INTERVIEWS
+  - SOCIAL_MEDIA
+  - CAMPAIGN_SITE
+categoriesNotExplored:
+  - category: ORIGINAL_VIDEOS
+    reason: Vidéos et audio (RTL 9 min 52, BFM 32 s) non écoutés ; l'agent n'écoute pas l'audio.
+  - category: SENAT
+    reason: Gabriel Attal n'est pas sénateur ; seul le texte transmis par le Sénat (février 2026) intéresse la question 1.
+  - category: EUROPEAN_PARLIAMENT
+    reason: Gabriel Attal n'a pas siégé au Parlement européen.
+exhaustive: false
+sourcesConsulted:
+  - url: https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip
+    title: Open data Assemblée nationale, scrutins de la 17e législature (10 215 scrutins jusqu'au 30 novembre 2026)
+    outcome: rejected
+    reason: Lu en entier ; aucun scrutin sur le projet de loi n° 2464 ni sur la reconnaissance faciale en temps réel. Absence de résultat, rien à enregistrer.
+  - url: https://data.assemblee-nationale.fr/static/openData/repository/16/loi/scrutins/Scrutins.json.zip
+    title: Open data Assemblée nationale, scrutins de la 16e législature
+    outcome: rejected
+    reason: Gabriel Attal (PA722190) ne figure que dans le scrutin n° 1 (11 juillet 2022) ; aucun vote en 2023 sur la loi JO (ministre).
+  - url: https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/843.pdf
+    title: Amendement n° 843 (projet n° 2984, Ripost), rétablissement de l'article 15 (LAPI), cosigné par Attal, retiré
+    outcome: rejected
+    reason: >-
+      Amendement retiré ; porte sur la lecture automatisée de plaques et précise que les traitements « ne comportent aucune technique de reconnaissance faciale » ;
+      ni soutien ni opposition à l'énoncé (même logique que l'amendement n° 844 du lot 6).
+  - url: https://www.assemblee-nationale.fr/dyn/17/amendements/2984/AN/941.pdf
+    title: Sous-amendements n° 941 (LFI) et n° 1055 (écologistes) à l'amendement n° 901 du Gouvernement
+    outcome: rejected
+    reason: Sous-amendements excluant la reconnaissance faciale du dispositif LAPI, rejetés ; aucun scrutin public nominatif identifié et aucun propos d'Attal.
+  - url: https://www.assemblee-nationale.fr/dyn/17/amendements/0636/AN/36.pdf
+    title: PPL n° 636 sûreté dans les transports, amendements n° 34, 36, 50, 75 (scrutins 750 à 753)
+    outcome: rejected
+    reason: Palpations de sécurité des agents SNCF et RATP ; sans lien avec la reconnaissance faciale.
+  - url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_lois/l17cion_lois2526053_compte-rendu.pdf
+    title: Commission des lois, compte rendu du 27 avril 2026 (projet n° 2464)
+    outcome: rejected
+    reason: Le nom d'Attal n'y figure pas ; commission dont il n'est pas membre.
+  - url: https://www.publicsenat.fr/actualites/parlementaire/parlementaires-et-elus-locaux-craignent-que-le-projet-de-loi-sur-les-polices-municipales-passe-a-la-trappe
+    title: Public Sénat, 10 septembre 2026, le projet de loi sur les polices municipales risque de passer à la trappe
+    outcome: rejected
+    reason: Contextualisation (examen en séance publique non tenu, report) ; aucun propos d'Attal.
+  - url: https://www.maire-info.com/polices-municipales/le-projet-de-loi-sur-les-polices-municipales-va-t-il-etre-enterre--article-31047
+    title: Maire-info, Le projet de loi sur les polices municipales va-t-il être enterré ?
+    outcome: rejected
+    reason: Contextualisation (report de l'examen en séance publique) ; aucun propos d'Attal.
+  - url: https://www.rtl.fr/actu/politique/pas-une-nuit-de-plus-sur-rtl-gabriel-attal-constate-une-faillite-dans-l-anticipation-du-17-octobre-et-exige-qu-il-y-ait-tres-vite-des-exemples-des-images-7900686597
+    title: RTL, Pas une nuit de plus, Gabriel Attal constate une faillite (19 octobre 2026)
+    outcome: rejected
+    reason: Texte brut lu ; ne reprend pas les propos sur la reconnaissance faciale, que seul l'audio (9 min 52, non écouté) contiendrait.
+  - url: https://www.bfmtv.com/politique/video-pillages-casseurs-on-a-un-retard-en-france-sur-l-usage-de-la-reconnaissance-faciale-et-de-l-ia-observe-gabriel-attal-candidat-renaissance-a-la-presidentielle_VN-202610190819.html
+    title: BFM TV, vidéo Pillages, casseurs, On a un retard en France sur l'usage de la reconnaissance faciale et de l'IA (19 octobre 2026)
+    outcome: retained
+    source: gabriel-attal-bfm-tv-video-pillages-casseurs-on-a-un-retard-en-france-sur
+  - url: https://reclaimthenet.org/gabriel-attal-social-media-block-facial-recognition-riots
+    title: Reclaim The Net, Gabriel Attal Wants Social Media Blocked During Riots
+    outcome: rejected
+    reason: Média militant anglophone ; traduction en anglais d'un propos oral, jamais retenue comme citation ; sert de piste vers l'audio RTL.
+  - url: https://cryptoast.fr/17-octobre-blocage-reseaux-sociaux-ia-cameras-mesures-gouvernement/
+    title: Cryptoast, Violences du 17 octobre, Attal veut pouvoir couper les réseaux sociaux
+    outcome: rejected
+    reason: Cite le message de blocage des plateformes sur X, rien sur la reconnaissance faciale d'Attal ; précise que la loi Ripost n'autorise pas la reconnaissance faciale en temps réel.
+  - url: https://www.titrespresse.com/25787382603/ia-gabriel-attal
+    title: Titres Presse, relais du titre BFM TV
+    outcome: rejected
+    reason: Agrégateur de titres, simple relais ; remonté à la page BFM TV d'origine.
+  - url: https://www.elyseescope.com/questions/gabriel-attal-reconnaissance-faciale
+    title: ÉlyséeScope, Attal et la reconnaissance faciale
+    outcome: rejected
+    reason: Agrégateur sans propos cité, écarté (déjà écarté au lot 6).
+  - url: https://monvote2027.fr/candidat/attal
+    title: MonVote2027, Gabriel Attal
+    outcome: rejected
+    reason: Agrégateur déclaré (aggregatorDomains), piste seulement ; attribue deux positions contradictoires sans source.
+  - url: https://poligraph.fr/elections/presidentielle-2027/candidats/gabriel-attal
+    title: Poligraph, Gabriel Attal
+    outcome: inaccessible
+    reason: HTTP 429 (limitation de débit), non contourné ; évoquerait une école nationale des policiers municipaux et la réserve de la Police nationale, sans rapport avec l'énoncé.
+evidenceAdded:
+  - gabriel-attal-securite-002
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified: []
+toVerify:
+  - gabriel-attal-securite-002
+contradictions: []
+gaps:
+  - kind: NOT_FOUND
+    personality: gabriel-attal
+    theme: securite
+    question: securite-pouvoirs-polices-municipales
+    note: >-
+      Après plus de dix requêtes sur cinq catégories (Assemblée, archives parlementaires, presse nationale,
+      presse spécialisée, corpus) : aucun vote nominatif possible, car le projet de loi n° 2464 (adopté par le
+      Sénat le 10 février 2026, par la commission des lois de l'Assemblée le 29 avril 2026 sous le n° 2732) n'a
+      pas été examiné en séance publique à l'Assemblée nationale ; le jeu de données des scrutins de la 17e
+      législature, à jour au 30 novembre 2026, ne contient aucun scrutin portant sur ce texte, et les
+      amendements de séance n'existent pas. L'examen a été ajourné (Public Sénat, 10 septembre 2026 ;
+      Maire-info) ; un examen en janvier-février 2027 est une hypothèse de presse. Le projet n° 2984 (Ripost)
+      ne contient aucune disposition sur les polices municipales. Aucun propos d'Attal sur le texte retrouvé.
+  - kind: REPORTED_UNVERIFIABLE
+    personality: gabriel-attal
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    evidence: [gabriel-attal-securite-002]
+    note: >-
+      Un titre de BFM TV (19 octobre 2026) cite Attal (« On a un retard en France sur l'usage de la
+      reconnaissance faciale et de l'IA ») ; l'entretien RTL du même jour la mentionnerait, d'après un média
+      secondaire en anglais, dans le cadre de l'identification a posteriori de casseurs sur des vidéos. Ni la
+      vidéo BFM (32 s) ni l'audio RTL (9 min 52) n'ont été écoutés et aucune transcription n'est publiée :
+      citation non vérifiée, à confirmer à l'écoute. Aucun vote nominatif : Attal, ministre en 2023, ne figure
+      dans aucun scrutin de la loi JO ; l'amendement n° 843 du projet Ripost (retiré), qu'il a cosigné, exclut
+      la reconnaissance faciale des traitements LAPI sans traiter de l'énoncé. Aucun propos d'opposition
+      retrouvé (polarité opposée cherchée : « interdire », « ligne rouge », « contre »).
+  - kind: NO_OPPOSING_EVIDENCE
+    personality: gabriel-attal
+    theme: securite
+    question: securite-reconnaissance-faciale-police
+    note: >-
+      Requêtes dans le sens de l'opposition (interdire, ligne rouge, contre, amendements d'exclusion), seul l'amendement n° 843, sans portée sur l'énoncé.
+  - kind: NO_PERSONAL_POSITION
+    personality: gabriel-attal
+    theme: securite
+    question: securite-hausse-effectifs-police
+    evidence: [gabriel-attal-securite-001]
+    note: >-
+      Angle nouveau (projet 2027, chiffres de recrutement) : cinq requêtes supplémentaires, liste des mesures
+      de attalpresident.fr relue, aucun chiffre d'Attal sur les effectifs de police et de gendarmerie ;
+      seules des synthèses d'agrégateurs parlent d'une hausse sans chiffre. Poligraph non lu (HTTP 429).
+signals: []
