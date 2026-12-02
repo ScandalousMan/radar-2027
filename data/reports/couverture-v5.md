@@ -1,6 +1,6 @@
 # Rapport de couverture — version 5
 
-Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ; 98 questions actives (plafond 120), 212 en réserve.
+Généré le 2026-12-02. Minimum de couverture de la banque active : **k = 7** ; 98 questions actives (plafond 120), 212 en réserve.
 
 ## Critères de succès
 
@@ -26,7 +26,7 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Fiscalité | 9 | 11 | 9 |  |
 | Immigration | 14 | 4 | 13 |  |
 | Santé | 3 | 14 | 3 |  |
-| Sécurité | 3 | 17 | 3 | oui |
+| Sécurité | 3 | 17 | 3 |  |
 | Justice | 7 | 10 | 7 |  |
 | Institutions | 3 | 15 | 3 | oui |
 | Démocratie | 4 | 15 | 3 |  |
@@ -41,7 +41,6 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 
 ## Avertissements
 
-- Thème securite complété : 2 enjeu(x) à k = 7, 1 question(s) ajoutée(s) sous le minimum pour atteindre 3 enjeux.
 - Thème institutions complété : 2 enjeu(x) à k = 7, 1 question(s) ajoutée(s) sous le minimum pour atteindre 3 enjeux.
 
 ## Couverture des candidats sur la banque active
@@ -49,8 +48,8 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Candidat | Couverture |
 |---|---|
 | Jean-Luc Mélenchon | 75,5 % |
+| Marine Le Pen | 74,5 % |
 | Marine Tondelier | 74,5 % |
-| Marine Le Pen | 73,5 % |
 | Éric Zemmour | 69,4 % |
 | Nicolas Dupont-Aignan | 69,4 % |
 | Fabien Roussel | 66,3 % |
@@ -58,8 +57,8 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Florian Philippot | 65,3 % |
 | David Lisnard | 62,2 % |
 | Juan Branco | 59,2 % |
+| Raphaël Glucksmann | 50 % |
 | Gabriel Attal | 49 % |
-| Raphaël Glucksmann | 49 % |
 | Édouard Philippe | 45,9 % |
 | François Asselineau | 43,9 % |
 | Anasse Kazib | 28,6 % |
@@ -72,20 +71,20 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 |---|---|---|
 | International, Société, Économie | 12 | 10 |
 | International, Société, Fiscalité | 12 | 10 |
-| International, Société, Immigration | 13 | 10 |
+| International, Société, Immigration | 12 | 10 |
 | International, Société, Santé | 12 | 10 |
-| International, Société, Sécurité | 10 | 10 |
-| International, Société, Justice | 12 | 10 |
+| International, Société, Sécurité | 11 | 10 |
+| International, Société, Justice | 11 | 10 |
 | International, Société, Institutions | 12 | 10 |
 | International, Société, Démocratie | 12 | 10 |
-| International, Société, Numérique | 13 | 10 |
+| International, Société, Numérique | 12 | 10 |
 | International, Société, Agriculture | 11 | 10 |
-| International, Société, Travail | 13 | 10 |
+| International, Société, Travail | 12 | 10 |
 | International, Société, Défense | 11 | 10 |
 | International, Société, Environnement | 12 | 10 |
 | International, Société, Transport | 11 | 10 |
 | International, Société, Énergie | 12 | 10 |
-| International, Société, Éducation | 12 | 10 |
+| International, Société, Éducation | 11 | 10 |
 | International, Économie, Fiscalité | 12 | 10 |
 | International, Économie, Immigration | 12 | 10 |
 | International, Économie, Santé | 12 | 10 |
@@ -140,15 +139,15 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | International, Santé, Transport | 12 | 10 |
 | International, Santé, Énergie | 12 | 10 |
 | International, Santé, Éducation | 12 | 10 |
-| International, Sécurité, Justice | 11 | 10 |
+| International, Sécurité, Justice | 12 | 10 |
 | International, Sécurité, Institutions | 12 | 10 |
 | International, Sécurité, Démocratie | 12 | 10 |
 | International, Sécurité, Numérique | 12 | 10 |
 | International, Sécurité, Agriculture | 11 | 10 |
 | International, Sécurité, Travail | 12 | 10 |
-| International, Sécurité, Défense | 11 | 10 |
+| International, Sécurité, Défense | 12 | 10 |
 | International, Sécurité, Environnement | 12 | 10 |
-| International, Sécurité, Transport | 11 | 10 |
+| International, Sécurité, Transport | 12 | 10 |
 | International, Sécurité, Énergie | 12 | 10 |
 | International, Sécurité, Éducation | 11 | 10 |
 | International, Justice, Institutions | 12 | 10 |
@@ -328,7 +327,7 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Société, Énergie, Éducation | 11 | 10 |
 | Économie, Fiscalité, Immigration | 12 | 10 |
 | Économie, Fiscalité, Santé | 12 | 10 |
-| Économie, Fiscalité, Sécurité | 11 | 10 |
+| Économie, Fiscalité, Sécurité | 12 | 10 |
 | Économie, Fiscalité, Justice | 11 | 10 |
 | Économie, Fiscalité, Institutions | 12 | 10 |
 | Économie, Fiscalité, Démocratie | 12 | 10 |
@@ -341,7 +340,7 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Économie, Fiscalité, Énergie | 11 | 10 |
 | Économie, Fiscalité, Éducation | 12 | 10 |
 | Économie, Immigration, Santé | 12 | 10 |
-| Économie, Immigration, Sécurité | 11 | 10 |
+| Économie, Immigration, Sécurité | 12 | 10 |
 | Économie, Immigration, Justice | 12 | 10 |
 | Économie, Immigration, Institutions | 12 | 10 |
 | Économie, Immigration, Démocratie | 12 | 10 |
@@ -353,7 +352,7 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Économie, Immigration, Transport | 11 | 10 |
 | Économie, Immigration, Énergie | 12 | 10 |
 | Économie, Immigration, Éducation | 13 | 10 |
-| Économie, Santé, Sécurité | 11 | 10 |
+| Économie, Santé, Sécurité | 12 | 10 |
 | Économie, Santé, Justice | 11 | 10 |
 | Économie, Santé, Institutions | 12 | 10 |
 | Économie, Santé, Démocratie | 12 | 10 |
@@ -366,16 +365,16 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Économie, Santé, Énergie | 11 | 10 |
 | Économie, Santé, Éducation | 12 | 10 |
 | Économie, Sécurité, Justice | 11 | 10 |
-| Économie, Sécurité, Institutions | 11 | 10 |
-| Économie, Sécurité, Démocratie | 11 | 10 |
-| Économie, Sécurité, Numérique | 11 | 10 |
+| Économie, Sécurité, Institutions | 12 | 10 |
+| Économie, Sécurité, Démocratie | 12 | 10 |
+| Économie, Sécurité, Numérique | 12 | 10 |
 | Économie, Sécurité, Agriculture | 12 | 10 |
-| Économie, Sécurité, Travail | 11 | 10 |
-| Économie, Sécurité, Défense | 11 | 10 |
-| Économie, Sécurité, Environnement | 11 | 10 |
+| Économie, Sécurité, Travail | 12 | 10 |
+| Économie, Sécurité, Défense | 12 | 10 |
+| Économie, Sécurité, Environnement | 12 | 10 |
 | Économie, Sécurité, Transport | 11 | 10 |
 | Économie, Sécurité, Énergie | 11 | 10 |
-| Économie, Sécurité, Éducation | 11 | 10 |
+| Économie, Sécurité, Éducation | 12 | 10 |
 | Économie, Justice, Institutions | 11 | 10 |
 | Économie, Justice, Démocratie | 11 | 10 |
 | Économie, Justice, Numérique | 12 | 10 |
@@ -432,7 +431,7 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Économie, Transport, Éducation | 11 | 10 |
 | Économie, Énergie, Éducation | 12 | 10 |
 | Fiscalité, Immigration, Santé | 12 | 10 |
-| Fiscalité, Immigration, Sécurité | 11 | 10 |
+| Fiscalité, Immigration, Sécurité | 12 | 10 |
 | Fiscalité, Immigration, Justice | 13 | 10 |
 | Fiscalité, Immigration, Institutions | 12 | 10 |
 | Fiscalité, Immigration, Démocratie | 12 | 10 |
@@ -444,7 +443,7 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Fiscalité, Immigration, Transport | 11 | 10 |
 | Fiscalité, Immigration, Énergie | 13 | 10 |
 | Fiscalité, Immigration, Éducation | 13 | 10 |
-| Fiscalité, Santé, Sécurité | 10 | 10 |
+| Fiscalité, Santé, Sécurité | 11 | 10 |
 | Fiscalité, Santé, Justice | 11 | 10 |
 | Fiscalité, Santé, Institutions | 12 | 10 |
 | Fiscalité, Santé, Démocratie | 12 | 10 |
@@ -457,16 +456,16 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Fiscalité, Santé, Énergie | 12 | 10 |
 | Fiscalité, Santé, Éducation | 11 | 10 |
 | Fiscalité, Sécurité, Justice | 12 | 10 |
-| Fiscalité, Sécurité, Institutions | 10 | 10 |
+| Fiscalité, Sécurité, Institutions | 11 | 10 |
 | Fiscalité, Sécurité, Démocratie | 12 | 10 |
-| Fiscalité, Sécurité, Numérique | 10 | 10 |
+| Fiscalité, Sécurité, Numérique | 11 | 10 |
 | Fiscalité, Sécurité, Agriculture | 11 | 10 |
-| Fiscalité, Sécurité, Travail | 12 | 10 |
-| Fiscalité, Sécurité, Défense | 11 | 10 |
-| Fiscalité, Sécurité, Environnement | 10 | 10 |
+| Fiscalité, Sécurité, Travail | 13 | 10 |
+| Fiscalité, Sécurité, Défense | 12 | 10 |
+| Fiscalité, Sécurité, Environnement | 11 | 10 |
 | Fiscalité, Sécurité, Transport | 10 | 10 |
-| Fiscalité, Sécurité, Énergie | 11 | 10 |
-| Fiscalité, Sécurité, Éducation | 10 | 10 |
+| Fiscalité, Sécurité, Énergie | 12 | 10 |
+| Fiscalité, Sécurité, Éducation | 11 | 10 |
 | Fiscalité, Justice, Institutions | 11 | 10 |
 | Fiscalité, Justice, Démocratie | 12 | 10 |
 | Fiscalité, Justice, Numérique | 13 | 10 |
@@ -522,7 +521,7 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Fiscalité, Transport, Énergie | 11 | 10 |
 | Fiscalité, Transport, Éducation | 10 | 10 |
 | Fiscalité, Énergie, Éducation | 12 | 10 |
-| Immigration, Santé, Sécurité | 10 | 10 |
+| Immigration, Santé, Sécurité | 11 | 10 |
 | Immigration, Santé, Justice | 13 | 10 |
 | Immigration, Santé, Institutions | 12 | 10 |
 | Immigration, Santé, Démocratie | 12 | 10 |
@@ -536,9 +535,9 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Immigration, Santé, Éducation | 12 | 10 |
 | Immigration, Sécurité, Justice | 13 | 10 |
 | Immigration, Sécurité, Institutions | 10 | 10 |
-| Immigration, Sécurité, Démocratie | 11 | 10 |
+| Immigration, Sécurité, Démocratie | 12 | 10 |
 | Immigration, Sécurité, Numérique | 10 | 10 |
-| Immigration, Sécurité, Agriculture | 10 | 10 |
+| Immigration, Sécurité, Agriculture | 11 | 10 |
 | Immigration, Sécurité, Travail | 12 | 10 |
 | Immigration, Sécurité, Défense | 11 | 10 |
 | Immigration, Sécurité, Environnement | 10 | 10 |
@@ -601,16 +600,16 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Immigration, Transport, Éducation | 11 | 10 |
 | Immigration, Énergie, Éducation | 12 | 10 |
 | Santé, Sécurité, Justice | 11 | 10 |
-| Santé, Sécurité, Institutions | 10 | 10 |
+| Santé, Sécurité, Institutions | 11 | 10 |
 | Santé, Sécurité, Démocratie | 11 | 9 |
-| Santé, Sécurité, Numérique | 10 | 10 |
+| Santé, Sécurité, Numérique | 11 | 10 |
 | Santé, Sécurité, Agriculture | 11 | 10 |
-| Santé, Sécurité, Travail | 10 | 10 |
-| Santé, Sécurité, Défense | 11 | 10 |
-| Santé, Sécurité, Environnement | 10 | 10 |
+| Santé, Sécurité, Travail | 11 | 10 |
+| Santé, Sécurité, Défense | 12 | 10 |
+| Santé, Sécurité, Environnement | 11 | 10 |
 | Santé, Sécurité, Transport | 9 | 9 |
-| Santé, Sécurité, Énergie | 11 | 10 |
-| Santé, Sécurité, Éducation | 9 | 10 |
+| Santé, Sécurité, Énergie | 12 | 10 |
+| Santé, Sécurité, Éducation | 10 | 10 |
 | Santé, Justice, Institutions | 11 | 10 |
 | Santé, Justice, Démocratie | 12 | 10 |
 | Santé, Justice, Numérique | 12 | 10 |
@@ -677,33 +676,33 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Sécurité, Justice, Énergie | 12 | 10 |
 | Sécurité, Justice, Éducation | 12 | 10 |
 | Sécurité, Institutions, Démocratie | 11 | 10 |
-| Sécurité, Institutions, Numérique | 11 | 10 |
+| Sécurité, Institutions, Numérique | 12 | 10 |
 | Sécurité, Institutions, Agriculture | 11 | 10 |
-| Sécurité, Institutions, Travail | 11 | 10 |
-| Sécurité, Institutions, Défense | 11 | 10 |
-| Sécurité, Institutions, Environnement | 11 | 10 |
+| Sécurité, Institutions, Travail | 12 | 10 |
+| Sécurité, Institutions, Défense | 12 | 10 |
+| Sécurité, Institutions, Environnement | 12 | 10 |
 | Sécurité, Institutions, Transport | 11 | 10 |
-| Sécurité, Institutions, Énergie | 11 | 10 |
-| Sécurité, Institutions, Éducation | 10 | 10 |
-| Sécurité, Démocratie, Numérique | 11 | 10 |
+| Sécurité, Institutions, Énergie | 12 | 10 |
+| Sécurité, Institutions, Éducation | 11 | 10 |
+| Sécurité, Démocratie, Numérique | 12 | 10 |
 | Sécurité, Démocratie, Agriculture | 12 | 10 |
-| Sécurité, Démocratie, Travail | 10 | 10 |
-| Sécurité, Démocratie, Défense | 11 | 10 |
-| Sécurité, Démocratie, Environnement | 11 | 10 |
+| Sécurité, Démocratie, Travail | 11 | 10 |
+| Sécurité, Démocratie, Défense | 12 | 10 |
+| Sécurité, Démocratie, Environnement | 12 | 10 |
 | Sécurité, Démocratie, Transport | 11 | 10 |
-| Sécurité, Démocratie, Énergie | 11 | 10 |
-| Sécurité, Démocratie, Éducation | 10 | 10 |
+| Sécurité, Démocratie, Énergie | 12 | 10 |
+| Sécurité, Démocratie, Éducation | 11 | 10 |
 | Sécurité, Numérique, Agriculture | 11 | 10 |
 | Sécurité, Numérique, Travail | 12 | 10 |
 | Sécurité, Numérique, Défense | 11 | 10 |
-| Sécurité, Numérique, Environnement | 11 | 10 |
+| Sécurité, Numérique, Environnement | 12 | 10 |
 | Sécurité, Numérique, Transport | 11 | 10 |
 | Sécurité, Numérique, Énergie | 11 | 10 |
 | Sécurité, Numérique, Éducation | 10 | 10 |
 | Sécurité, Agriculture, Travail | 11 | 10 |
 | Sécurité, Agriculture, Défense | 11 | 10 |
 | Sécurité, Agriculture, Environnement | 11 | 10 |
-| Sécurité, Agriculture, Transport | 10 | 10 |
+| Sécurité, Agriculture, Transport | 11 | 10 |
 | Sécurité, Agriculture, Énergie | 11 | 10 |
 | Sécurité, Agriculture, Éducation | 11 | 10 |
 | Sécurité, Travail, Défense | 11 | 10 |
@@ -717,7 +716,7 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Sécurité, Défense, Éducation | 10 | 10 |
 | Sécurité, Environnement, Transport | 11 | 10 |
 | Sécurité, Environnement, Énergie | 11 | 10 |
-| Sécurité, Environnement, Éducation | 10 | 10 |
+| Sécurité, Environnement, Éducation | 11 | 10 |
 | Sécurité, Transport, Énergie | 11 | 10 |
 | Sécurité, Transport, Éducation | 10 | 10 |
 | Sécurité, Énergie, Éducation | 10 | 10 |
@@ -833,24 +832,24 @@ Généré le 2026-11-29. Minimum de couverture de la banque active : **k = 7** ;
 | Numérique, Agriculture, Travail | 14 | 10 |
 | Numérique, Agriculture, Défense | 12 | 10 |
 | Numérique, Agriculture, Environnement | 11 | 10 |
-| Numérique, Agriculture, Transport | 10 | 10 |
+| Numérique, Agriculture, Transport | 11 | 10 |
 | Numérique, Agriculture, Énergie | 12 | 10 |
 | Numérique, Agriculture, Éducation | 12 | 10 |
-| Numérique, Travail, Défense | 12 | 10 |
-| Numérique, Travail, Environnement | 12 | 10 |
+| Numérique, Travail, Défense | 13 | 10 |
+| Numérique, Travail, Environnement | 13 | 10 |
 | Numérique, Travail, Transport | 12 | 10 |
-| Numérique, Travail, Énergie | 13 | 10 |
-| Numérique, Travail, Éducation | 12 | 10 |
-| Numérique, Défense, Environnement | 10 | 10 |
+| Numérique, Travail, Énergie | 14 | 10 |
+| Numérique, Travail, Éducation | 13 | 10 |
+| Numérique, Défense, Environnement | 11 | 10 |
 | Numérique, Défense, Transport | 10 | 10 |
-| Numérique, Défense, Énergie | 11 | 10 |
-| Numérique, Défense, Éducation | 12 | 10 |
+| Numérique, Défense, Énergie | 12 | 10 |
+| Numérique, Défense, Éducation | 13 | 10 |
 | Numérique, Environnement, Transport | 10 | 10 |
 | Numérique, Environnement, Énergie | 12 | 10 |
-| Numérique, Environnement, Éducation | 11 | 10 |
+| Numérique, Environnement, Éducation | 12 | 10 |
 | Numérique, Transport, Énergie | 11 | 10 |
 | Numérique, Transport, Éducation | 11 | 10 |
-| Numérique, Énergie, Éducation | 12 | 10 |
+| Numérique, Énergie, Éducation | 13 | 10 |
 | Agriculture, Travail, Défense | 13 | 10 |
 | Agriculture, Travail, Environnement | 13 | 10 |
 | Agriculture, Travail, Transport | 13 | 10 |

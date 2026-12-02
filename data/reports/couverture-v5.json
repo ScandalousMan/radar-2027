@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-12-02",
   "minQuestionCoverage": 7,
   "maxActiveQuestions": 120,
   "themes": [
@@ -51,7 +51,7 @@
       "active": 3,
       "reserve": 17,
       "subjects": 3,
-      "completed": true
+      "completed": false
     },
     {
       "id": "justice",
@@ -133,11 +133,6 @@
   ],
   "warnings": [
     {
-      "theme": "securite",
-      "subjects": 3,
-      "message": "Thème securite complété : 2 enjeu(x) à k = 7, 1 question(s) ajoutée(s) sous le minimum pour atteindre 3 enjeux."
-    },
-    {
       "theme": "institutions",
       "subjects": 3,
       "message": "Thème institutions complété : 2 enjeu(x) à k = 7, 1 question(s) ajoutée(s) sous le minimum pour atteindre 3 enjeux."
@@ -198,11 +193,11 @@
     },
     {
       "id": "marine-le-pen",
-      "coverage": 0.735
+      "coverage": 0.745
     },
     {
       "id": "raphael-glucksmann",
-      "coverage": 0.49
+      "coverage": 0.5
     },
     {
       "id": "fabien-roussel",
@@ -249,7 +244,7 @@
           "societe",
           "immigration"
         ],
-        "short": 13,
+        "short": 12,
         "full": 10
       },
       {
@@ -267,7 +262,7 @@
           "societe",
           "securite"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -276,7 +271,7 @@
           "societe",
           "justice"
         ],
-        "short": 12,
+        "short": 11,
         "full": 10
       },
       {
@@ -303,7 +298,7 @@
           "societe",
           "numerique"
         ],
-        "short": 13,
+        "short": 12,
         "full": 10
       },
       {
@@ -321,7 +316,7 @@
           "societe",
           "travail"
         ],
-        "short": 13,
+        "short": 12,
         "full": 10
       },
       {
@@ -366,7 +361,7 @@
           "societe",
           "education"
         ],
-        "short": 12,
+        "short": 11,
         "full": 10
       },
       {
@@ -861,7 +856,7 @@
           "securite",
           "justice"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -915,7 +910,7 @@
           "securite",
           "defense"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -933,7 +928,7 @@
           "securite",
           "transport"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -2553,7 +2548,7 @@
           "fiscalite",
           "securite"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -2670,7 +2665,7 @@
           "immigration",
           "securite"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -2778,7 +2773,7 @@
           "sante",
           "securite"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -2895,7 +2890,7 @@
           "securite",
           "institutions"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -2904,7 +2899,7 @@
           "securite",
           "democratie"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -2913,7 +2908,7 @@
           "securite",
           "numerique"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -2931,7 +2926,7 @@
           "securite",
           "travail"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -2940,7 +2935,7 @@
           "securite",
           "defense"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -2949,7 +2944,7 @@
           "securite",
           "environnement"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -2976,7 +2971,7 @@
           "securite",
           "education"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -3489,7 +3484,7 @@
           "immigration",
           "securite"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -3597,7 +3592,7 @@
           "sante",
           "securite"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -3714,7 +3709,7 @@
           "securite",
           "institutions"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -3732,7 +3727,7 @@
           "securite",
           "numerique"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -3750,7 +3745,7 @@
           "securite",
           "travail"
         ],
-        "short": 12,
+        "short": 13,
         "full": 10
       },
       {
@@ -3759,7 +3754,7 @@
           "securite",
           "defense"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -3768,7 +3763,7 @@
           "securite",
           "environnement"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -3786,7 +3781,7 @@
           "securite",
           "energie"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -3795,7 +3790,7 @@
           "securite",
           "education"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -4299,7 +4294,7 @@
           "sante",
           "securite"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -4425,7 +4420,7 @@
           "securite",
           "democratie"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -4443,7 +4438,7 @@
           "securite",
           "agriculture"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -5010,7 +5005,7 @@
           "securite",
           "institutions"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -5028,7 +5023,7 @@
           "securite",
           "numerique"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -5046,7 +5041,7 @@
           "securite",
           "travail"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -5055,7 +5050,7 @@
           "securite",
           "defense"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -5064,7 +5059,7 @@
           "securite",
           "environnement"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -5082,7 +5077,7 @@
           "securite",
           "energie"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -5091,7 +5086,7 @@
           "securite",
           "education"
         ],
-        "short": 9,
+        "short": 10,
         "full": 10
       },
       {
@@ -5694,7 +5689,7 @@
           "institutions",
           "numerique"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -5712,7 +5707,7 @@
           "institutions",
           "travail"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -5721,7 +5716,7 @@
           "institutions",
           "defense"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -5730,7 +5725,7 @@
           "institutions",
           "environnement"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -5748,7 +5743,7 @@
           "institutions",
           "energie"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -5757,7 +5752,7 @@
           "institutions",
           "education"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -5766,7 +5761,7 @@
           "democratie",
           "numerique"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -5784,7 +5779,7 @@
           "democratie",
           "travail"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -5793,7 +5788,7 @@
           "democratie",
           "defense"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -5802,7 +5797,7 @@
           "democratie",
           "environnement"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -5820,7 +5815,7 @@
           "democratie",
           "energie"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -5829,7 +5824,7 @@
           "democratie",
           "education"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -5865,7 +5860,7 @@
           "numerique",
           "environnement"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -5928,7 +5923,7 @@
           "agriculture",
           "transport"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -6054,7 +6049,7 @@
           "environnement",
           "education"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -7098,7 +7093,7 @@
           "agriculture",
           "transport"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -7125,7 +7120,7 @@
           "travail",
           "defense"
         ],
-        "short": 12,
+        "short": 13,
         "full": 10
       },
       {
@@ -7133,24 +7128,6 @@
           "numerique",
           "travail",
           "environnement"
-        ],
-        "short": 12,
-        "full": 10
-      },
-      {
-        "priorities": [
-          "numerique",
-          "travail",
-          "transport"
-        ],
-        "short": 12,
-        "full": 10
-      },
-      {
-        "priorities": [
-          "numerique",
-          "travail",
-          "energie"
         ],
         "short": 13,
         "full": 10
@@ -7159,9 +7136,27 @@
         "priorities": [
           "numerique",
           "travail",
-          "education"
+          "transport"
         ],
         "short": 12,
+        "full": 10
+      },
+      {
+        "priorities": [
+          "numerique",
+          "travail",
+          "energie"
+        ],
+        "short": 14,
+        "full": 10
+      },
+      {
+        "priorities": [
+          "numerique",
+          "travail",
+          "education"
+        ],
+        "short": 13,
         "full": 10
       },
       {
@@ -7170,7 +7165,7 @@
           "defense",
           "environnement"
         ],
-        "short": 10,
+        "short": 11,
         "full": 10
       },
       {
@@ -7188,7 +7183,7 @@
           "defense",
           "energie"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -7197,7 +7192,7 @@
           "defense",
           "education"
         ],
-        "short": 12,
+        "short": 13,
         "full": 10
       },
       {
@@ -7224,7 +7219,7 @@
           "environnement",
           "education"
         ],
-        "short": 11,
+        "short": 12,
         "full": 10
       },
       {
@@ -7251,7 +7246,7 @@
           "energie",
           "education"
         ],
-        "short": 12,
+        "short": 13,
         "full": 10
       },
       {
