@@ -309,3 +309,58 @@
     single-claim: true
     both-ends-defensible: true
   introducedIn: 1
+
+# Spec 010 (2026-12-05) : sujet largement débattu absent de la banque, dossier data/relectures/2026-12-05-sujets-debattus.md
+- id: international-utiliser-avoirs-russes-geles
+  text: "Les avoirs de la banque centrale russe gelés en Europe doivent être utilisés pour financer l'Ukraine."
+  themes:
+    - international
+    - defense
+  subject: international-utiliser-avoirs-russes-geles
+  polarity: "+"
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-05
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+  introducedIn: 6
+- id: international-reconnaissance-etat-palestine
+  text: "La France a eu raison de reconnaître l'État de Palestine en septembre 2025."
+  themes:
+    - international
+  subject: international-reconnaissance-etat-palestine
+  polarity: "+"
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-05
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+  introducedIn: 6
+- id: international-sortir-marche-europeen-electricite
+  text: "La France doit sortir du marché européen de l'électricité."
+  themes:
+    - international
+    - energie
+  subject: international-sortir-marche-europeen-electricite
+  polarity: "-"
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-05
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+  introducedIn: 6

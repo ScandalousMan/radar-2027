@@ -341,3 +341,40 @@
     single-claim: true
     both-ends-defensible: true
   introducedIn: 1
+
+# Spec 010 (2026-12-05) : sujet largement débattu absent de la banque, dossier data/relectures/2026-12-05-sujets-debattus.md
+- id: immigration-denoncer-accord-franco-algerien-1968
+  text: "La France doit dénoncer l'accord franco-algérien de 1968 sur la circulation, l'emploi et le séjour des ressortissants algériens."
+  themes:
+    - immigration
+    - international
+  subject: immigration-denoncer-accord-franco-algerien-1968
+  polarity: "-"
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-05
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+  introducedIn: 6
+- id: immigration-francais-prioritaires-logement-social
+  text: "Les ressortissants français doivent être prioritaires pour l'attribution des logements sociaux."
+  themes:
+    - immigration
+  subject: immigration-francais-prioritaires-logement-social
+  polarity: "-"
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-05
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+  introducedIn: 6

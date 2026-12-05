@@ -313,3 +313,23 @@
     single-claim: true
     both-ends-defensible: true
   introducedIn: 1
+
+# Spec 010 (2026-12-05) : sujet largement débattu absent de la banque, dossier data/relectures/2026-12-05-sujets-debattus.md
+- id: agriculture-opposition-accord-mercosur
+  text: "La France doit s'opposer à l'accord commercial entre l'Union européenne et le Mercosur."
+  themes:
+    - agriculture
+    - international
+  subject: agriculture-opposition-accord-mercosur
+  polarity: "+"
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-05
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+  introducedIn: 6
