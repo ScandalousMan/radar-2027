@@ -569,3 +569,935 @@
   journal: 2026-12-01-campagne-francois-asselineau-lot-7
   createdAt: 2026-12-01
   updatedAt: 2026-12-01
+
+- id: francois-asselineau-institutions-001
+  personality: francois-asselineau
+  kind: POSITION
+  theme: institutions
+  question: institutions-supprimer-senat
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Réduire de 35% le nombre de parlementaires en portant le nombre de députés de 577 à 500 et le nombre de sénateurs de 348 à environ 100"
+  speaker: François Asselineau
+  context: "Programme 2022, section 13 « Le RIC et la démocratisation » : modifications constitutionnelles proposées aux Français. Le programme 2017 (point 46) propose déjà de ramener les sénateurs de 348 à 101, « soit 1 par département »."
+  verificationNotes: "Passage relu mot pour mot dans le texte en cache. Le Sénat est maintenu avec environ 100 membres."
+  source: francois-asselineau-programme-2022
+  publisher: "François Asselineau, campagne présidentielle 2022 (site de l'UPR)"
+  locator: { kind: passage, value: "section 13 - Le RIC et la démocratisation, liste des modifications constitutionnelles" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: "Le programme réduit fortement le Sénat (348 à environ 100) mais le conserve : opposition à sa suppression, nuancée par la réduction drastique de ses effectifs. Valeur suggérée -1."
+  statedAt: { date: 2022-02, precision: month }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-democratie-001
+  personality: francois-asselineau
+  kind: POSITION
+  theme: democratie
+  question: democratie-referendum-politique-immigration
+  qualification: EXPLICIT_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Nous rendrons le débat migratoire à la démocratie en ayant recours, en tant que de besoin, au référendum. Un référendum organisé avant la fin de l'année 2022 demandera notamment aux Français de trancher"
+  speaker: François Asselineau
+  context: "Programme présidentiel 2022, section « 22 - Contrôler l'immigration » : engagement d'un référendum sur la politique migratoire (regroupement familial, droit du sol)."
+  verificationNotes: "Passage relu mot pour mot dans le texte en cache. Même passage que celui des preuves immigration-00x (regroupement, droit du sol), ici cité pour l'engagement référendaire lui-même. Le programme 2017 (point 199) prévoyait déjà trois référendums, dont « le troisième sur l'immigration » (même auteur, non indépendant, non enregistré comme corroboration car la citation diffère)."
+  source: francois-asselineau-programme-2022
+  publisher: "François Asselineau, campagne présidentielle 2022 (site de l'UPR)"
+  locator: { kind: passage, value: "section 22 - Contrôler l'immigration, dernier paragraphe" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: "Engagement explicite d'organiser un référendum sur la politique d'immigration. Programme 2022 (échéance 2022 passée) : actualité à corroborer pour 2027. Valeur suggérée +2."
+  statedAt: { date: 2022-02, precision: month }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-fiscalite-001
+  personality: francois-asselineau
+  kind: POSITION
+  theme: fiscalite
+  question: fiscalite-impot-fortune-retabli
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "d'un impôt exceptionnel de solidarité pour les quelques dizaines de très grandes fortunes s'étant accrues pendant la crise de la Covid-19"
+  speaker: François Asselineau
+  context: "Programme 2022, section « 5 - Fin de l'évasion fiscale et des délocalisations », mesure 4 d'une réforme de la fiscalité : deux nouvelles tranches d'impôt sur le revenu et un impôt exceptionnel sur les très grandes fortunes."
+  verificationNotes: "Passage relu mot pour mot dans le texte en cache."
+  source: francois-asselineau-programme-2022
+  publisher: "François Asselineau, campagne présidentielle 2022 (site de l'UPR)"
+  locator: { kind: passage, value: "section 5 (réforme de la fiscalité), mesure 4" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: "Impôt exceptionnel (non pérenne) visant quelques dizaines de très grandes fortunes, sans mention des actifs financiers ni d'un rétablissement de l'impôt sur la fortune : plus étroit que l'énoncé. Valeur suggérée +1."
+  statedAt: { date: 2022-02, precision: month }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-agriculture-001
+  personality: francois-asselineau
+  kind: POSITION
+  theme: agriculture
+  question: agriculture-pesticides-moitie-2030
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Nous interdirons les pesticides dangereux pour la santé humaine et la biodiversité tels le glyphosate, en nous assurant qu'il n'y ait pas de perte de revenus pour les agriculteurs"
+  speaker: François Asselineau
+  context: "Programme 2022, section agriculture : interdiction des pesticides dangereux (déjà évaluée sur la question agriculture-interdire-glyphosate)."
+  verificationNotes: "Passage relu mot pour mot dans le texte en cache. Aucun objectif chiffré ni échéance (moitié, 2030) dans le programme."
+  source: francois-asselineau-programme-2022
+  publisher: "François Asselineau, campagne présidentielle 2022 (site de l'UPR)"
+  locator: { kind: passage, value: "section agriculture, paragraphe sur les pesticides" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: "Réduction ciblée sur les pesticides dangereux (interdiction), avec condition de maintien du revenu des agriculteurs ; ni objectif de -50 % ni date : plus étroit que l'énoncé. Valeur suggérée +1."
+  statedAt: { date: 2022-02, precision: month }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-agriculture-002
+  personality: francois-asselineau
+  kind: POSITION
+  theme: agriculture
+  question: agriculture-prix-plancher-agricoles
+  qualification: EXPLICIT_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Assurer, pour les agriculteurs, un prix minimum de viabilité en dessous duquel la grande distribution ne pourra pas descendre."
+  speaker: François Asselineau
+  context: "Programme présidentiel 2017, volet agriculture."
+  verificationNotes: "Passage relu mot pour mot dans le texte en cache."
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: "François Asselineau, campagne présidentielle 2017 (site de l'UPR)"
+  locator: { kind: passage, value: "volet agriculture (mesure sur les marges de la filière)" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: "Prix minimum de viabilité garanti aux agriculteurs, opposable à la grande distribution : correspond à des prix plancher. Texte de 2017, non corroboré récemment. Valeur suggérée +2."
+  statedAt: { date: 2017, precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-defense-001
+  personality: francois-asselineau
+  kind: POSITION
+  theme: defense
+  question: defense-renoncer-modernisation-dissuasion
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "il est indispensable de donner les moyens nécessaires à notre force de dissuasion et à son exercice dans de bonnes conditions"
+  speaker: François Asselineau
+  context: "Programme 2022, section défense : budget des armées porté à au moins 3 % du PIB, justifié notamment par les moyens de la dissuasion."
+  verificationNotes: "Passage relu mot pour mot dans le texte en cache. Le terme « moderniser » n'apparaît pas."
+  source: francois-asselineau-programme-2022
+  publisher: "François Asselineau, campagne présidentielle 2022 (site de l'UPR)"
+  locator: { kind: passage, value: "section défense, premier paragraphe" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: "Attachement à la dissuasion et à ses moyens : opposé à y renoncer, sans que la modernisation soit nommée. Valeur suggérée -1."
+  statedAt: { date: 2022-02, precision: month }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-international-001
+  personality: francois-asselineau
+  kind: POSITION
+  theme: international
+  question: international-aide-developpement-0-7
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Moi, je suis favorable à certaines aides au développement, mais qui bénéficient à l'économie française."
+  speaker: François Asselineau
+  context: "Entretien avec André Bercoff sur Sud Radio, 30 octobre 2026, passage sur les pistes pour relancer la croissance : parmi les dépenses « envoyées à l'étranger » à attaquer en premier, il cite « plusieurs milliards d'euros dans l'aide au développement »."
+  verificationNotes: "Article de Sud Radio ouvert ; passage retrouvé mot pour mot dans le texte en cache (la phrase figure aussi, sans « Moi, », en intertitre). Enregistrement non écouté."
+  source: francois-asselineau-sud-radio-bercoff-2026-10-30
+  publisher: "Sud Radio"
+  locator: { kind: passage, value: "passage « Sur les pistes à explorer pour relancer la croissance »" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: "Aide au développement ciblée sur l'intérêt économique français et rangée parmi les dépenses à réduire : opposé à une hausse à 0,7 % du RNB, sans chiffre cité. Valeur suggérée -1."
+  statedAt: { date: 2026-10-30, precision: day }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-education-001
+  personality: francois-asselineau
+  kind: POSITION
+  theme: education
+  question: education-universite-sans-selection
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "156 Sauvegarder le faible coût des études et l'accès à l'université pour tous"
+  speaker: François Asselineau
+  context: "Programme 2017, volet recherche et université, mesure 156."
+  verificationNotes: "Passage relu mot pour mot dans le texte en cache."
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: "François Asselineau, campagne présidentielle 2017 (site de l'UPR)"
+  locator: { kind: passage, value: "mesure 156 (recherche et université)" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: "« Accès à l'université pour tous » est défendu sans mention explicite de l'absence de sélection ni du choix de la formation : soutien indirect et plus étroit. Valeur suggérée +1, à confirmer."
+  statedAt: { date: 2017, precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-immigration-009
+  personality: francois-asselineau
+  kind: POSITION
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "107 Lutter contre le favoritisme local d'accès au logement social"
+  speaker: François Asselineau
+  context: "Programme 2017, volet logement, mesure 107."
+  verificationNotes: "Passage relu mot pour mot dans le texte en cache."
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: "François Asselineau, campagne présidentielle 2017 (site de l'UPR)"
+  locator: { kind: passage, value: "mesure 107 (logement)" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: "Vise le favoritisme local dans l'attribution, sans critère de nationalité : aucun lien direct avec une priorité aux ressortissants français."
+  statedAt: { date: 2017, precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-economie-001
+  personality: francois-asselineau
+  kind: POSITION
+  theme: economie
+  question: economie-baisse-depense-publique
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Pour cela, il faut couper dans un certain nombre de dépenses publiques."
+  speaker: François Asselineau
+  context: "Entretien Sud Radio du 30 octobre 2026 : « pour réduire la dette, le vecteur numéro un, c'est la croissance » ; premières dépenses visées : celles envoyées à l'étranger (UE, Ukraine, aide au développement). Son programme 2022 prévoit par ailleurs des hausses (police +20 %, hôpital +15 %, défense 3 % du PIB)."
+  verificationNotes: "Article de Sud Radio ouvert ; passage retrouvé mot pour mot dans le texte en cache. Enregistrement non écouté."
+  source: francois-asselineau-sud-radio-bercoff-2026-10-30
+  publisher: "Sud Radio"
+  locator: { kind: passage, value: "passage « Sur les pistes à explorer pour relancer la croissance »" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: "Coupes ciblées dans certaines dépenses publiques, sans objectif global de baisse en proportion du PIB. Valeur suggérée +1, à relire au regard des hausses programmées."
+  statedAt: { date: 2026-10-30, precision: day }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-economie-002
+  personality: francois-asselineau
+  kind: POSITION
+  theme: economie
+  question: economie-reduire-nombre-fonctionnaires
+  qualification: AMBIGUOUS
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Quand vous avez un fonctionnaire qui dépense de l'argent en France, il fait quand même tourner la machine."
+  speaker: François Asselineau
+  context: "Entretien Sud Radio du 30 octobre 2026 : argument pour dire que les premières économies ne portent pas sur la dépense intérieure de l'État."
+  verificationNotes: "Article de Sud Radio ouvert ; passage retrouvé mot pour mot dans le texte en cache. Enregistrement non écouté."
+  source: francois-asselineau-sud-radio-bercoff-2026-10-30
+  publisher: "Sud Radio"
+  locator: { kind: passage, value: "passage « Sur les pistes à explorer pour relancer la croissance »" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: "Propos sur l'effet économique de la dépense publique, sans position sur le nombre de fonctionnaires ; le programme 2022 supprime en revanche des élus (régions, 35 % des parlementaires). Aucune déduction."
+  statedAt: { date: 2026-10-30, precision: day }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-energie-001
+  personality: francois-asselineau
+  kind: POSITION
+  theme: energie
+  question: energie-supprimer-aides-solaire-eolien
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Dans l'attente, un moratoire sera imposé sur leur installation."
+  speaker: François Asselineau
+  context: "Réponse signée au questionnaire de The Shift Project (début 2022) : bilan complet de l'énergie éolienne, puis moratoire sur l'installation d'éoliennes (voir la position energie-suspendre-nouvelles-eoliennes)."
+  verificationNotes: "Passage relu mot pour mot dans le texte en cache du PDF ; page du PDF non vérifiée."
+  source: francois-asselineau-reponse-de-francois-asselineau-au-questionnaire-de-the-shift
+  publisher: "The Shift Project (PDF de la réponse du candidat)"
+  locator: { kind: passage, value: "paragraphe sur le bilan de l'énergie éolienne" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: "Moratoire sur l'installation d'éoliennes ; rien sur les aides publiques à la production solaire ou éolienne (instrument différent)."
+  statedAt: { date: 2022, precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-energie-002
+  personality: francois-asselineau
+  kind: POSITION
+  theme: energie
+  question: energie-petits-reacteurs-modulaires
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "je prévois de développer la filière nucléaire française en lançant la construction de dix nouvelles centrales"
+  speaker: François Asselineau
+  context: "Réponse signée au questionnaire de The Shift Project (début 2022) : nucléaire, dix nouvelles centrales, fusion, coopération sur les réacteurs de 4e génération."
+  verificationNotes: "Passage relu mot pour mot dans le texte en cache du PDF ; page du PDF non vérifiée."
+  source: francois-asselineau-reponse-de-francois-asselineau-au-questionnaire-de-the-shift
+  publisher: "The Shift Project (PDF de la réponse du candidat)"
+  locator: { kind: passage, value: "point 2, nucléaire" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: "Soutien au nucléaire en général, sans mention de petits réacteurs modulaires ni de leur financement par l'État."
+  statedAt: { date: 2022, precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-societe-002
+  personality: francois-asselineau
+  kind: POSITION
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Le port de vêtements neutres pour les élèves sera favorisé"
+  speaker: François Asselineau
+  context: "Programme 2022, section éducation : discipline à l'école."
+  verificationNotes: "Passage relu mot pour mot dans le texte en cache."
+  source: francois-asselineau-programme-2022
+  publisher: "François Asselineau, campagne présidentielle 2022 (site de l'UPR)"
+  locator: { kind: passage, value: "section éducation" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: "Vêtements neutres favorisés à l'école, sans interdiction du voile dans l'espace public pour les mineures."
+  statedAt: { date: 2022-02, precision: month }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-fiscalite-002
+  personality: francois-asselineau
+  kind: POSITION
+  theme: fiscalite
+  question: fiscalite-reduire-allegements-cotisations
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Nous diminuerons les charges patronales de 50% pour les petites et moyennes entreprises"
+  speaker: "François Asselineau"
+  context: "Programme 2022, mesure 2. Le même texte prévoit la « Suppression du CICE pour les grandes entreprises (10 milliards d'euros) » (section 5, fiscalité)."
+  verificationNotes: "Passage relu mot pour mot dans le texte brut en cache de la source enregistrée."
+  source: francois-asselineau-programme-2022
+  publisher: "François Asselineau, campagne présidentielle 2022 (site de l'UPR)"
+  locator: { kind: passage, value: "section 2 - Charges patronales PME -50%" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: "Baisse supplémentaire de 50 % des charges patronales pour les PME : extension des allègements, à rebours de l'énoncé, mais sans position sur les allègements actuels ; la suppression du CICE pour les grandes entreprises (instrument différent) tire dans l'autre sens. Valeur suggérée -1, à relire."
+  statedAt: { date: 2022-02, precision: month }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-fiscalite-003
+  personality: francois-asselineau
+  kind: POSITION
+  theme: fiscalite
+  question: fiscalite-baisse-impot-societes
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Tranches plus progressives pour l'impôt sur les sociétés."
+  speaker: "François Asselineau"
+  context: "Programme 2017, mesure 77 (PME et TPE) : « Limiter l'effet de seuil. Tranches plus progressives pour l'impôt sur les sociétés. Taxation des bénéfices réalisés en France. »"
+  verificationNotes: "Passage relu mot pour mot dans le texte brut en cache de la source enregistrée."
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: "François Asselineau, campagne présidentielle 2017 (site de l'UPR)"
+  locator: { kind: passage, value: "mesure 77" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: "Barème plus progressif de l'IS sans indication de taux ni de baisse du taux général : aucun lien direct avec l'énoncé. Ancien (2017)."
+  statedAt: { date: "2017", precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-economie-003
+  personality: francois-asselineau
+  kind: POSITION
+  theme: economie
+  question: economie-privatiser-audiovisuel-public
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Mobiliser le service public de l'audiovisuel pour promouvoir la culture."
+  speaker: "François Asselineau"
+  context: "Programme 2017, volet éducation et culture. La mesure 58 du même programme prévoit en outre le « retour à la nation » (nationalisation) de TF1 et de TDF."
+  verificationNotes: "Passage relu mot pour mot dans le texte brut en cache de la source enregistrée."
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: "François Asselineau, campagne présidentielle 2017 (site de l'UPR)"
+  locator: { kind: passage, value: "passage « Mobiliser le service public de l'audiovisuel » (éducation et culture)" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: "Le texte emploie le service public de l'audiovisuel comme outil culturel sans se prononcer sur son statut ; la nationalisation de TF1 va à l'inverse d'une privatisation, sans viser l'audiovisuel public. Aucune déduction. Ancien (2017)."
+  statedAt: { date: "2017", precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-economie-004
+  personality: francois-asselineau
+  kind: POSITION
+  theme: economie
+  question: economie-nationaliser-arcelormittal
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: 'Organiser le " retour à la nation " (c''est-à-dire une nationalisation totale ou partielle, selon les cas) des entreprises'
+  speaker: "François Asselineau"
+  context: "Programme 2017, mesure 58 : liste EDF et Enedis, Engie, Orange, sociétés d'autoroute, de réseau d'eau, TF1, TDF, établissements financiers secourus ; ArcelorMittal n'y figure pas. Le texte en cache de la réponse « Direct n°89 » ne contient que les questions des téléspectateurs (dont une sur la loi de nationalisation d'ArcelorMittal), pas les réponses."
+  verificationNotes: "Passage relu mot pour mot dans le texte brut en cache de la source enregistrée."
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: "François Asselineau, campagne présidentielle 2017 (site de l'UPR)"
+  locator: { kind: passage, value: "mesure 58" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: "Principe de nationalisation totale ou partielle d'une liste d'entreprises ne comprenant pas ArcelorMittal ; aucune position personnelle sur la loi de nationalisation d'ArcelorMittal trouvée. Ancien (2017)."
+  statedAt: { date: "2017", precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-institutions-002
+  personality: francois-asselineau
+  kind: POSITION
+  theme: institutions
+  question: institutions-autonomie-fiscale-collectivites
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Le retour à la dotation globale de fonctionnement versée par l'État (DGF) d'avant 2014."
+  speaker: "François Asselineau"
+  context: "Programme 2017 : engagements sur les communes (référendum pour les fusions, défusion, DGF d'avant 2014, inscription des communes et départements dans la Constitution)."
+  verificationNotes: "Passage relu mot pour mot dans le texte brut en cache de la source enregistrée."
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: "François Asselineau, campagne présidentielle 2017 (site de l'UPR)"
+  locator: { kind: passage, value: "présentation du programme présidentiel, liste des engagements sur les communes" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: "Concours financiers de l'État aux communes ; rien sur le pouvoir fiscal des collectivités : aucun lien direct avec l'énoncé. Ancien (2017)."
+  statedAt: { date: "2017", precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-institutions-003
+  personality: francois-asselineau
+  kind: POSITION
+  theme: institutions
+  question: institutions-competences-retour-etat-v2
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Retour aux 22 Régions de France métropolitaine d'avant la réforme Hollande et leur réduction au rang d'établissements publics régionaux comme avant la réforme Defferre de 1982"
+  speaker: "François Asselineau"
+  context: "Programme 2017, mesure 47 (réduction du nombre d'élus). Le texte non signé de l'UPR du 30 septembre 2026 sur le discours de rentrée mentionne la suppression pure et simple des régions."
+  verificationNotes: "Passage relu mot pour mot dans le texte brut en cache de la source enregistrée."
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: "François Asselineau, campagne présidentielle 2017 (site de l'UPR)"
+  locator: { kind: passage, value: "mesure 47" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: "Retrait du statut de collectivité des régions : implique un recentrage des compétences régionales, mais le texte ne dit pas qu'elles sont transférées à l'État. Soutien plus étroit et indirect ; valeur suggérée +1, à confirmer."
+  statedAt: { date: "2017", precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-justice-001
+  personality: francois-asselineau
+  kind: POSITION
+  theme: justice
+  question: justice-arret-construction-prisons
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Lancer des expériences de détentions alternatives à des fins d'intérêt général et pour réduire la surpopulation carcérale."
+  speaker: "François Asselineau"
+  context: "Programme 2017, mesure 192 « Restaurer la prison et transformer l'univers carcéral » ; le même texte demande de mettre les établissements aux normes d'habitabilité. Le programme 2022 ne traite pas des places de prison."
+  verificationNotes: "Passage relu mot pour mot dans le texte brut en cache de la source enregistrée."
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: "François Asselineau, campagne présidentielle 2017 (site de l'UPR)"
+  locator: { kind: passage, value: "mesure 192" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: "Détention alternative contre la surpopulation, sans position sur la construction de places : aucun lien direct. Ancien (2017)."
+  statedAt: { date: "2017", precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-education-002
+  personality: francois-asselineau
+  kind: POSITION
+  theme: education
+  question: education-postes-baisse-demographique
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "en adoptant des mesures d'urgence destinées à assurer la couverture de tous les besoins tant que le nombre d'enseignants restera insuffisant"
+  speaker: "François Asselineau"
+  context: "Programme 2017, volet éducation, avant la mesure 149 (attractivité du métier d'enseignant, hausse de la rémunération)."
+  verificationNotes: "Passage relu mot pour mot dans le texte brut en cache de la source enregistrée."
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: "François Asselineau, campagne présidentielle 2017 (site de l'UPR)"
+  locator: { kind: passage, value: "passage précédant la mesure 149 (éducation)" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: "Constat d'insuffisance du nombre d'enseignants en 2017, sans position sur le maintien des postes face à la baisse démographique des élèves. Ancien (2017)."
+  statedAt: { date: "2017", precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-numerique-001
+  personality: francois-asselineau
+  kind: POSITION
+  theme: numerique
+  question: numerique-donnees-sante-hebergeurs-europeens
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Assurer le transfert des données de santé par un réseau chiffré national."
+  speaker: "François Asselineau"
+  context: "Programme 2017, volet numérique. Le programme 2022 (mesure 25) promeut les solutions informatiques françaises ou libres pour l'administration et les entreprises publiques, sans viser les données de santé."
+  verificationNotes: "Passage relu mot pour mot dans le texte brut en cache de la source enregistrée."
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: "François Asselineau, campagne présidentielle 2017 (site de l'UPR)"
+  locator: { kind: passage, value: "volet numérique, passage précédant la mesure 196" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: "Réseau chiffré national pour le transfert des données de santé : sécurité, sans règle sur l'hébergeur ni sur sa nationalité européenne. Ancien (2017)."
+  statedAt: { date: "2017", precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-environnement-001
+  personality: francois-asselineau
+  kind: POSITION
+  theme: environnement
+  question: environnement-calendrier-logements-mal-isoles
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Soutenir le secteur des économies d'énergie, avec en particulier l'accent porté sur la rénovation énergétique des bâtiments anciens."
+  speaker: "François Asselineau"
+  context: "Programme 2017, volet écologie."
+  verificationNotes: "Passage relu mot pour mot dans le texte brut en cache de la source enregistrée."
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: "François Asselineau, campagne présidentielle 2017 (site de l'UPR)"
+  locator: { kind: passage, value: "passage « Soutenir le secteur des économies d'énergie » (écologie)" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: "Soutien à la rénovation énergétique des bâtiments anciens, sans mention de l'interdiction de louer ni de son calendrier. Ancien (2017)."
+  statedAt: { date: "2017", precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-international-002
+  personality: francois-asselineau
+  kind: POSITION
+  theme: international
+  question: international-renegocier-traites-competences
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "à prévoir d'utiliser l'article 50 du traité sur l'Union européenne (TUE) pour sortir de l'Union européenne et l'article 13 du traité de l'Atlantique Nord pour sortir de l'OTAN"
+  speaker: "François Asselineau"
+  context: "Programme 2017. Le texte non signé de l'UPR du 30 septembre 2026 rapporte le même engagement pour 2027 : notification de l'article 50 dès la première semaine du mandat. Le même point 5 dit vouloir dénoncer les candidats qui proposent de désobéir aux traités européens."
+  verificationNotes: "Passage relu mot pour mot dans le texte brut en cache de la source enregistrée."
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: "François Asselineau, campagne présidentielle 2017 (site de l'UPR)"
+  locator: { kind: passage, value: "présentation du programme présidentiel, point 5 « Le garant du respect des traités »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: "Position de sortie de l'UE par l'article 50, non de renégociation pour rendre des compétences : instrument différent, la renégociation n'est pas explicitement rejetée dans les textes lus. Valeur suggérée -1, à relire."
+  statedAt: { date: "2017", precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-international-003
+  personality: francois-asselineau
+  kind: POSITION
+  theme: international
+  question: international-utiliser-avoirs-russes-geles
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Guerre en Ukraine : arrêt immédiat de tout versement d'aides financières et militaires à l'Ukraine dès sa prise de fonction."
+  speaker: "Union Populaire Républicaine (UPR)"
+  context: "Texte non signé du site de l'UPR (30 septembre 2026) résumant le discours de rentrée ; la vidéo du discours n'a pas été écoutée."
+  verificationNotes: "Passage relu mot pour mot dans le texte brut en cache de la source enregistrée."
+  source: francois-asselineau-discours-rentree-2026
+  publisher: "Union Populaire Républicaine (site de l'UPR), compte rendu du discours de rentrée 2026"
+  locator: { kind: passage, value: "section « Souveraineté et politique étrangère »" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PARTY_POSITION
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: "Arrêt des versements français à l'Ukraine : position de parti, rien sur l'usage des avoirs gelés de la banque centrale russe. Aucune déduction."
+  statedAt: { date: 2026-09-30, precision: day }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-defense-002
+  personality: francois-asselineau
+  kind: POSITION
+  theme: defense
+  question: defense-dissuasion-protection-europe-v2
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Réviser l'article 53 de la Constitution en interdisant à la France d'adhérer à une alliance militaire permanente."
+  speaker: "François Asselineau"
+  context: "Programme 2017 : le même passage fixe le statut de la dissuasion nucléaire par loi organique."
+  verificationNotes: "Passage relu mot pour mot dans le texte brut en cache de la source enregistrée."
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: "François Asselineau, campagne présidentielle 2017 (site de l'UPR)"
+  locator: { kind: passage, value: "mesure sur la défense, juste avant la mesure 183" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: "Interdiction d'adhérer à une alliance militaire permanente ; aucune mention d'une extension explicite de la dissuasion aux partenaires européens. Ne pas en déduire une opposition. Ancien (2017)."
+  statedAt: { date: "2017", precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-agriculture-003
+  personality: francois-asselineau
+  kind: POSITION
+  theme: agriculture
+  question: agriculture-alleger-normes-agricoles
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "afin de refuser une partie de ces normes dans la production nationale et pour certains produits importés"
+  speaker: "François Asselineau"
+  context: "Programme 2017, mesure 134 : négociations sur les règles FAO liées au Codex Alimentarius ; le même point prévoit la modification des normes des fruits et légumes. La question n°5 du « Direct n°89 » sur les normes agricoles européennes est une question de téléspectateur, sans réponse dans le texte."
+  verificationNotes: "Passage relu mot pour mot dans le texte brut en cache de la source enregistrée."
+  source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  publisher: "François Asselineau, campagne présidentielle 2017 (site de l'UPR)"
+  locator: { kind: passage, value: "mesure 134" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale:
+    interpretation: "Normes alimentaires internationales (Codex), non les normes environnementales imposées aux agriculteurs : aucun lien direct. Ancien (2017)."
+  statedAt: { date: "2017", precision: year }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-international-004
+  personality: francois-asselineau
+  kind: POSITION
+  theme: international
+  question: international-reconnaissance-etat-palestine
+  qualification: EXPLICIT_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: PARAPHRASE
+  paraphrase: "Salue la reconnaissance de l'État palestinien par la France (formulation du compte rendu de l'UPR, pas ses mots) ; paraphrase, enregistrement non écouté, à confirmer à l'écoute."
+  speaker: François Asselineau
+  context: "Compte rendu non signé du site de l'UPR de l'émission « Comprendre le monde » (TV Finance, 30 novembre 2026) : sur le conflit israélo-palestinien, il condamne les attentats du 7 octobre, dénonce l'ampleur des victimes civiles à Gaza, appelle au respect du droit international et de la solution à deux États, et salue la reconnaissance de l'État palestinien par la France, tout en reprochant à Israël de ne pas appliquer les résolutions du Conseil de sécurité."
+  verificationNotes: "Compte rendu relu dans le texte brut en cache ; reformulation du site de l'UPR, non citation ; l'entretien vidéo (https://www.youtube.com/watch?v=FY8lYF4zHE4) n'a pas été écouté."
+  source: francois-asselineau-upr-francois-asselineau-invite-de-f-lissak-et-j-delamorte-su
+  publisher: "Union Populaire Républicaine (site de l'UPR), compte rendu d'entretien"
+  locator: { kind: passage, value: "passage « Ukraine, Russie et politique internationale », phrase sur le conflit israélo-palestinien" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: "Soutien à la reconnaissance rapporté en termes de « salue » ; le compte rendu ne dit pas qu'il juge la décision de septembre 2025 justifiée sur le fond ni son calendrier. Valeur suggérée +1 à +2, à confirmer à l'écoute de l'entretien."
+    sourceQuality: "Compte rendu non signé publié par le parti de l'intéressé : source proche mais non indépendante ; le propos exact n'est pas disponible sans écoute."
+  statedAt: { date: 2026-11-30, precision: day }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-economie-005
+  personality: francois-asselineau
+  kind: POSITION
+  theme: economie
+  question: economie-reduire-nombre-fonctionnaires
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: PARAPHRASE
+  paraphrase: "Juge contre-productive la suppression massive de centaines de milliers de postes de fonctionnaires (formulation du compte rendu de l'UPR) ; paraphrase, enregistrement non écouté, à confirmer à l'écoute."
+  speaker: François Asselineau
+  context: "Compte rendu non signé du site de l'UPR (TV Finance, 30 novembre 2026) : sur l'emploi public, il propose de supprimer les conseils régionaux et des structures jugées superflues (CESER), de réduire le nombre de sénateurs et de députés et de diviser par deux celui des conseillers départementaux ; en revanche il juge économiquement contre-productives les promesses de suppression massive de centaines de milliers de postes de fonctionnaires (coûts d'indemnisation, hausse du chômage, baisse des recettes fiscales)."
+  verificationNotes: "Compte rendu relu dans le texte brut en cache ; reformulation du site de l'UPR, non citation ; l'entretien vidéo (https://www.youtube.com/watch?v=FY8lYF4zHE4) n'a pas été écouté."
+  source: francois-asselineau-upr-francois-asselineau-invite-de-f-lissak-et-j-delamorte-su
+  publisher: "Union Populaire Républicaine (site de l'UPR), compte rendu d'entretien"
+  locator: { kind: passage, value: "passage « Finances publiques, institutions et cohésion nationale »" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: "Opposition à des suppressions massives de postes de fonctionnaires, avec suppression d'élus et de structures en parallèle : n'établit pas un refus de toute baisse du nombre de fonctionnaires, mais va à l'encontre de l'énoncé tel qu'il est le plus souvent porté. Précise la preuve économie-002 (ambiguë). Valeur suggérée -1, à confirmer à l'écoute."
+    sourceQuality: "Compte rendu non signé publié par le parti de l'intéressé : source proche mais non indépendante ; le propos exact n'est pas disponible sans écoute."
+  statedAt: { date: 2026-11-30, precision: day }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-economie-006
+  personality: francois-asselineau
+  kind: POSITION
+  theme: economie
+  question: economie-supprimer-agences-etat
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: PARAPHRASE
+  paraphrase: "Propose de supprimer les conseils régionaux et des structures jugées superflues, comme les CESER (formulation du compte rendu de l'UPR) ; paraphrase, à confirmer à l'écoute."
+  speaker: François Asselineau
+  context: "Même passage : il propose de supprimer les conseils régionaux et des structures jugées superflues (comme les CESER)."
+  verificationNotes: "Compte rendu relu dans le texte brut en cache ; reformulation du site de l'UPR, non citation ; l'entretien vidéo (https://www.youtube.com/watch?v=FY8lYF4zHE4) n'a pas été écouté."
+  source: francois-asselineau-upr-francois-asselineau-invite-de-f-lissak-et-j-delamorte-su
+  publisher: "Union Populaire Républicaine (site de l'UPR), compte rendu d'entretien"
+  locator: { kind: passage, value: "passage « Finances publiques, institutions et cohésion nationale »" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: "Les CESER sont des assemblées consultatives régionales, non des agences ou opérateurs de l'État ; aucune position sur les agences de l'État."
+    sourceQuality: "Compte rendu non signé publié par le parti de l'intéressé : source proche mais non indépendante ; le propos exact n'est pas disponible sans écoute."
+  statedAt: { date: 2026-11-30, precision: day }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
+
+- id: francois-asselineau-justice-002
+  personality: francois-asselineau
+  kind: POSITION
+  theme: justice
+  question: justice-arret-construction-prisons
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: PARAPHRASE
+  paraphrase: "Souligne la surcharge des établissements pénitentiaires et le manque de moyens des services régaliens, attribués à une pénurie budgétaire (formulation du compte rendu de l'UPR) ; paraphrase, à confirmer à l'écoute."
+  speaker: François Asselineau
+  context: "Même passage : il souligne la surcharge des établissements pénitentiaires et le manque de moyens dans les services publics régaliens, l'hôpital ou l'éducation, qu'il attribue à une pénurie budgétaire entretenue par des dépenses extérieures et des charges financières croissantes."
+  verificationNotes: "Compte rendu relu dans le texte brut en cache ; reformulation du site de l'UPR, non citation ; l'entretien vidéo (https://www.youtube.com/watch?v=FY8lYF4zHE4) n'a pas été écouté."
+  source: francois-asselineau-upr-francois-asselineau-invite-de-f-lissak-et-j-delamorte-su
+  publisher: "Union Populaire Républicaine (site de l'UPR), compte rendu d'entretien"
+  locator: { kind: passage, value: "passage « Finances publiques, institutions et cohésion nationale »" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: "Constat de surcharge carcérale imputée au manque de moyens, sans position sur la construction ou l'arrêt de la construction de places : aucun lien direct avec l'énoncé."
+    sourceQuality: "Compte rendu non signé publié par le parti de l'intéressé : source proche mais non indépendante ; le propos exact n'est pas disponible sans écoute."
+  statedAt: { date: 2026-11-30, precision: day }
+  researchedAt: 2026-12-05
+  verifiedAt: 2026-12-05
+  journal: 2026-12-05-coeur-francois-asselineau-lot-1
+  createdAt: 2026-12-05
+  updatedAt: 2026-12-05
