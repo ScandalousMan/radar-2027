@@ -3,7 +3,8 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { MainDatasetSchema, VersionRegistrySchema, type MainDataset, type VersionRegistry } from '@/core/dataset';
 import { hasCache, openCache } from './cache';
-import type { DataPaths } from './cli';
+import { versionedReportsDir, type DataPaths } from './cli';
+import { CORE_REPORT_FILE_NAME } from './core-bank';
 import { loadCorpus } from './corpus';
 import { GLOSSARY_FILE_NAME } from './glossary';
 import { loadResearch } from './research';
@@ -105,5 +106,7 @@ export function buildContext(paths: DataPaths, options: ContextOptions = {}): { 
   };
   const glossaryFile = join(paths.publishedDir, GLOSSARY_FILE_NAME);
   if (existsSync(glossaryFile)) ctx.publishedGlossary = readFileSync(glossaryFile, 'utf8');
+  const coreReportFile = join(versionedReportsDir(paths), CORE_REPORT_FILE_NAME);
+  if (existsSync(coreReportFile)) ctx.coreReport = readFileSync(coreReportFile, 'utf8');
   return { ctx, loadViolations };
 }

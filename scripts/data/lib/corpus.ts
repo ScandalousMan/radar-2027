@@ -8,6 +8,7 @@ import type { z } from 'zod';
 import {
   CandidateSchema,
   ContributorSchema,
+  CoreBankEntrySchema,
   GlossaryEntrySchema,
   GovernanceFileSchema,
   PositionSchema,
@@ -138,6 +139,9 @@ export function loadCorpus(corpusDir: string): LoadedCorpus {
   // Glossaire (spec 009) : facultatif ; chaque terme est validé séparément (violations SCHEMA).
   const glossaryFile = join(corpusDir, 'glossaire.yaml');
   if (existsSync(glossaryFile)) corpus.glossary = loadList(glossaryFile, 'glossaire.yaml', GlossaryEntrySchema, violations);
+  // Banque cœur (spec 010) : facultative.
+  const coreBankFile = join(corpusDir, 'banque-coeur.yaml');
+  if (existsSync(coreBankFile)) corpus.coreBank = loadList(coreBankFile, 'banque-coeur.yaml', CoreBankEntrySchema, violations);
   return { corpus, violations };
 }
 
