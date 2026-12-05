@@ -1,0 +1,36 @@
+# Journal de mission (spec 008, FR-029) : ajout d'un candidat déclaré absent du registre.
+id: 2026-12-05-ajout-dominique-de-villepin
+mode: PERSONALITY
+author: claude
+model: opus
+request: >-
+  Le propriétaire signale que Dominique de Villepin a annoncé sa candidature et ne figure pas dans la
+  liste des candidats (2026-12-05). Vérifier la déclaration et l'enregistrer selon le critère
+  declaration-publique-personnelle ; repérer d'autres déclarations postérieures au 2026-11-08.
+startedAt: 2026-12-05
+completedAt: 2026-12-05
+state: completed
+scope:
+  personalities: [dominique-de-villepin]
+  themes: []
+  questions: []
+queries:
+  - { at: 2026-12-05, query: "Dominique de Villepin candidat présidentielle 2027 annonce candidature", category: NATIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-05, query: "liste des candidats déclarés présidentielle 2027 décembre 2026", category: NATIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-05, query: "Xavier Bertrand déclare candidature présidentielle 2027", category: NATIONAL_MEDIA, tool: WebSearch }
+categoriesExplored: [NATIONAL_MEDIA, EXISTING_CORPUS]
+categoriesNotExplored:
+  - { category: ORIGINAL_VIDEOS, reason: "enregistrement de la conférence de presse non visionné" }
+  - { category: PERSONAL_SITE, reason: "déclaration attestée mot pour mot par LCP ; site de La France humaniste non ouvert" }
+exhaustive: false
+sourcesConsulted:
+  - { url: "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372", title: "Présidentielle 2027 : Dominique de Villepin officiellement candidat à l'Élysée (LCP)", outcome: retained, source: dominique-de-villepin-declaration-candidature }
+evidenceAdded:
+  - dominique-de-villepin-candidature-001
+verified:
+  - "Citation d'annonce retrouvée mot pour mot dans le texte en cache de la source de statut."
+toVerify:
+  - "Xavier Bertrand : déclaration annoncée pour la fin 2026, aucune déclaration datée trouvée au 2026-12-05."
+  - "Natacha Polony (annonce rapportée au 2026-10-14) et Karim Bouamrane : laissés à l'arbitrage du propriétaire depuis le 2026-11-08 (tableau C)."
+gaps: []
+signals: []
