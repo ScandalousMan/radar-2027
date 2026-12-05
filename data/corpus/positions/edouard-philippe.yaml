@@ -1098,3 +1098,151 @@
   reviewer: adrien
   reviewedAt: 2026-11-29
   reviewedHash: sha256:b96c5bf8c7e6d889288dd463b2aa7f6761c0f304c12cc5be3a1f035b7fce5882
+
+# Banque cœur 010, lot 1 (2026-12-06) : positions transcrites par l'agent depuis les preuves primaires
+# de data/recherche (journal 2026-12-05-coeur-edouard-philippe-lot-1).
+
+- question: democratie-referendum-initiative-citoyenne
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - edouard-philippe-grand-debat-pour-philippe-un-referendum-ne-peut-pas-etre-le
+  quote: "Ce que je crois compliqué dans le RIC, c'est qu'il me semble être un instrument qui permet de revenir de façon systématique sur des décisions qui sont prises dans le cadre de la démocratie représentative"
+  quoteSource: edouard-philippe-grand-debat-pour-philippe-un-referendum-ne-peut-pas-etre-le
+  justification: "Public Sénat (janvier 2019) : Édouard Philippe redit son opposition au RIC, qui permettrait de revenir systématiquement sur les décisions du Parlement ; il suggère d'assouplir le RIP ; ancien"
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: economie-controle-rachats-etrangers
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - edouard-philippe-le-moment-gaullien-de-l-europe-edouard-philippe-le-grand-con
+  quote: "L'Europe n'a rien à gagner au protectionnisme, mais tout à la réciprocité : traquer les aides d'État dissimulées, imposer des droits correcteurs lorsque le dumping est avéré, protéger nos marchés publics, sécuriser nos chaînes de valeur, filtrer les investissements dans les secteurs stratégiques."
+  quoteSource: edouard-philippe-le-moment-gaullien-de-l-europe-edouard-philippe-le-grand-con
+  justification: "Le Grand Continent (18 juin 2026) : Édouard Philippe plaide pour « filtrer les investissements dans les secteurs stratégiques » au niveau européen ; soutien partiel à un contrôle renforcé."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: energie-petits-reacteurs-modulaires
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - edouard-philippe-le-moment-gaullien-de-l-europe-edouard-philippe-le-grand-con
+  quote: "Les prolonger, les moderniser, construire de nouveaux réacteurs, développer les SMR, renforcer les réseaux, produire davantage d'électricité bas carbone, sont autant de priorités qui devraient faire consensus dans un pays comme le nôtre"
+  quoteSource: edouard-philippe-le-moment-gaullien-de-l-europe-edouard-philippe-le-grand-con
+  justification: "Le Grand Continent (18 juin 2026) : Édouard Philippe place le développement des SMR parmi les priorités énergétiques et plaide pour les soutenir ; soutien sans précision du financement public."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: environnement-calendrier-logements-mal-isoles
+  value: -2
+  evidence: programme
+  sources:
+    - edouard-philippe-programme-logement-edouardphilippe-fr
+  quote: "Édouard Philippe veut un moratoire sur les paliers de la RE2020 et un moratoire sur l'interdiction de location des passoires thermiques pendant la durée du quinquennat."
+  quoteSource: edouard-philippe-programme-logement-edouardphilippe-fr
+  justification: "Programme d'Édouard Philippe (12 novembre 2026) : il veut un « moratoire sur l'interdiction de location des passoires thermiques » pendant le quinquennat, donc s'oppose au calendrier prévu."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: fiscalite-baisse-prelevements-obligatoires
+  value: 1
+  evidence: programme
+  sources:
+    - edouard-philippe-programme-entreprises-edouardphilippe-fr
+  quote: "Édouard Philippe propose de baisser de 50 milliards d'euros les impôts de production, en supprimant autant d'aides publiques improductives."
+  quoteSource: edouard-philippe-programme-entreprises-edouardphilippe-fr
+  justification: "Programme d'Édouard Philippe (2026) : il propose 50 Md€ d'impôts de production en moins et aucun nouvel impôt ; baisse de prélèvements ciblée, sans objectif global affiché, d'où soutien partiel."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: fiscalite-reduire-droits-succession
+  value: 1
+  evidence: programme
+  sources:
+    - edouard-philippe-programme-entreprises-edouardphilippe-fr
+  quote: "Édouard Philippe veut doubler les plafonds de donation du vivant aux enfants et aux petits-enfants pendant les trois premières années du quinquennat."
+  quoteSource: edouard-philippe-programme-entreprises-edouardphilippe-fr
+  justification: "Programme d'Édouard Philippe (2026) : il veut « doubler les plafonds de donation » aux enfants et petits-enfants pendant trois ans ; allègement partiel de la fiscalité des transmissions familiales."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: immigration-denoncer-accord-franco-algerien-1968
+  value: 2
+  evidence: programme
+  sources:
+    - edouard-philippe-programme-immigration-edouardphilippe-fr
+    - edouard-philippe-discours-reims-2026-05
+  quote: "Édouard Philippe veut dénoncer cet accord pour reprendre le contrôle des flux migratoires et appliquer les mêmes règles à tous."
+  quoteSource: edouard-philippe-programme-immigration-edouardphilippe-fr
+  justification: "Programme d'Édouard Philippe (2026) : il veut « dénoncer cet accord » franco-algérien de 1968 pour reprendre le contrôle des flux migratoires ; adhésion pleine à l'énoncé."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: institutions-proportionnelle-legislatives
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - edouard-philippe-une-dose-de-proportionnelle-est-indispensable-pour-edouard-p
+  quote: "Chacun peut comprendre qu'on ne peut pas durablement mettre à extérieur de l'Assemblée des courants politiques puissants"
+  quoteSource: edouard-philippe-une-dose-de-proportionnelle-est-indispensable-pour-edouard-p
+  justification: "Public Sénat (20 juin 2017) : Édouard Philippe juge « indispensable » une dose de proportionnelle aux législatives, sans en préciser le niveau ; soutien partiel ; ancien"
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: transport-petites-lignes-maintenues
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - edouard-philippe-sncf-le-gouvernement-veut-la-fin-du-statut-de-cheminot-pas-d
+  quote: "Ce n'est pas une réforme des petites lignes. Je ne suivrai pas le rapport Spinetta sur ce point. On ne décide pas la fermeture de 9.000 km de lignes depuis Paris sur des critères administratifs et comptables."
+  quoteSource: edouard-philippe-sncf-le-gouvernement-veut-la-fin-du-statut-de-cheminot-pas-d
+  justification: "Public Sénat (26 février 2018) : Édouard Philippe, Premier ministre, refuse de suivre le rapport Spinetta et la fermeture de 9 000 km de lignes sur critères comptables ; soutien nuancé ; ancien"
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: travail-smic-au-dela-inflation
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - edouard-philippe-smic-revalorisation-legale-au-1er-janvier-mais-pas-de-coup-d
+  quote: "Notre politique, c'est pas de faire des coups de pouce au Smic, notre politique c'est de faire en sorte que le travail paye"
+  quoteSource: edouard-philippe-smic-revalorisation-legale-au-1er-janvier-mais-pas-de-coup-d
+  justification: "Public Sénat (décembre 2018) : Édouard Philippe refuse tout « coup de pouce » au Smic au-delà de la revalorisation légale, donc s'oppose à une hausse supérieure à l'inflation ; ancien"
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06

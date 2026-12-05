@@ -1230,3 +1230,121 @@
   reviewer: adrien
   reviewedAt: 2026-11-27
   reviewedHash: sha256:8e0bbe60af59cb46125cf9ca48043557e0408751e281671032c37ac53738a5e5
+
+# Banque cœur 010, lot 1 (2026-12-06) : positions transcrites par l'agent depuis les preuves primaires
+# de data/recherche (journal 2026-12-05-coeur-francois-asselineau-lot-1).
+
+- question: agriculture-pesticides-moitie-2030
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - francois-asselineau-programme-2022
+  quote: "Nous interdirons les pesticides dangereux pour la santé humaine et la biodiversité tels le glyphosate, en nous assurant qu'il n'y ait pas de perte de revenus pour les agriculteurs"
+  quoteSource: francois-asselineau-programme-2022
+  justification: "UPR, programme 2022 (février 2022) : François Asselineau propose d'interdire les pesticides dangereux comme le glyphosate, sans perte de revenus pour les agriculteurs, sans objectif chiffré de réduction."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: agriculture-prix-plancher-agricoles
+  value: 2
+  evidence: programme
+  sources:
+    - francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  quote: "Assurer, pour les agriculteurs, un prix minimum de viabilité en dessous duquel la grande distribution ne pourra pas descendre."
+  quoteSource: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  justification: "UPR, programme 2017 (2017) : François Asselineau propose d'assurer aux agriculteurs un prix minimum de viabilité en dessous duquel la grande distribution ne pourrait pas descendre ; ancien"
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: defense-renoncer-modernisation-dissuasion
+  value: -2
+  evidence: livre_plateforme
+  sources:
+    - francois-asselineau-programme-2022
+  quote: "il est indispensable de donner les moyens nécessaires à notre force de dissuasion et à son exercice dans de bonnes conditions"
+  quoteSource: francois-asselineau-programme-2022
+  justification: "UPR, programme 2022 (février 2022) : François Asselineau juge indispensable de donner les moyens nécessaires à la force de dissuasion, avec un budget de défense à 3 % du PIB, ce qui s'oppose à y renoncer."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: democratie-referendum-politique-immigration
+  value: 2
+  evidence: livre_plateforme
+  sources:
+    - francois-asselineau-programme-2022
+  quote: "Nous rendrons le débat migratoire à la démocratie en ayant recours, en tant que de besoin, au référendum. Un référendum organisé avant la fin de l'année 2022 demandera notamment aux Français de trancher"
+  quoteSource: francois-asselineau-programme-2022
+  justification: "UPR, programme 2022 (février 2022) : François Asselineau propose un référendum sur la politique migratoire, notamment sur le regroupement familial et le droit du sol."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: education-universite-sans-selection
+  value: 1
+  evidence: programme
+  sources:
+    - francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  quote: "156 Sauvegarder le faible coût des études et l'accès à l'université pour tous"
+  quoteSource: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  justification: "UPR, programme 2017 (2017) : François Asselineau propose de sauvegarder le faible coût des études et l'accès à l'université pour tous, sans mention explicite de la sélection ; ancien"
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: fiscalite-reduire-allegements-cotisations
+  value: -1
+  evidence: livre_plateforme
+  sources:
+    - francois-asselineau-programme-2022
+  quote: "Nous diminuerons les charges patronales de 50% pour les petites et moyennes entreprises"
+  quoteSource: francois-asselineau-programme-2022
+  justification: "UPR, programme 2022 (février 2022) : François Asselineau propose de diminuer de 50 % les charges patronales des PME, soit un allègement accru, ce qui s'oppose à leur réduction."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: institutions-competences-retour-etat-v2
+  value: 1
+  evidence: programme
+  sources:
+    - francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  quote: "Retour aux 22 Régions de France métropolitaine d'avant la réforme Hollande et leur réduction au rang d'établissements publics régionaux comme avant la réforme Defferre de 1982"
+  quoteSource: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau
+  justification: "UPR, programme 2017 (2017) : François Asselineau propose de ramener les Régions au rang d'établissements publics régionaux comme avant 1982, soit une recentralisation partielle ; ancien"
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: institutions-supprimer-senat
+  value: -1
+  evidence: livre_plateforme
+  sources:
+    - francois-asselineau-programme-2022
+  quote: "Réduire de 35% le nombre de parlementaires en portant le nombre de députés de 577 à 500 et le nombre de sénateurs de 348 à environ 100"
+  quoteSource: francois-asselineau-programme-2022
+  justification: "UPR, programme 2022 (février 2022) : François Asselineau propose de réduire le Sénat de 348 à environ 100 sénateurs, donc de le conserver, ce qui s'oppose à sa suppression."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06

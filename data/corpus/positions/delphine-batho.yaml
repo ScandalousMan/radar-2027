@@ -350,3 +350,353 @@
   reviewer: adrien
   reviewedAt: 2026-11-14
   reviewedHash: sha256:e0d365e3c4911f89de2e581a55edcf87bd352f48d0f7a2b5f0c84d5b1bb07783
+
+# Banque cœur 010, lot 1 (2026-12-06) : positions transcrites par l'agent depuis les preuves primaires
+# de data/recherche (journal 2026-12-05-coeur-delphine-batho-lot-1).
+
+- question: defense-reduire-budget-armees
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-reporterre-2026-10
+    - delphine-batho-an-scrutin-17-7905-lpm-cmp
+  quote: "J'assume l'effort de défense. Je suis la seule écologiste à avoir voté la révision de la loi de programmation militaire, ainsi que la loi sur le narcotrafic."
+  quoteSource: delphine-batho-reporterre-2026-10
+  justification: "Reporterre (16 octobre 2026) : elle déclare assumer l'effort de défense et avoir voté la révision de la loi de programmation militaire, ce qui s'oppose à une baisse du budget des armées."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: economie-controle-rachats-etrangers
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-am-3389-38-investissements-etrangers
+  quote: "Cet amendement propose un critère que le ministre chargé de l'économie devra prendre en compte lorsqu'il examine un investissement étranger dans un transporteur aérien titulaire d'une licence française."
+  quoteSource: delphine-batho-am-3389-38-investissements-etrangers
+  justification: "Assemblée nationale (26 octobre 2026) : elle cosigne un amendement ajoutant un critère d'examen des investissements étrangers dans les transporteurs aériens, renforcement de contrôle plus étroit que l'énoncé."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: economie-participations-etat-industrie
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-audition-souverainete-energetique-2023-02
+  quote: "L'Arenh fait partie des sujets qui me confirment qu'il faut sortir EDF du statut de société anonyme et organiser sa reprise en main par la nation."
+  quoteSource: delphine-batho-audition-souverainete-energetique-2023-02
+  justification: "Audition à l'Assemblée nationale (9 février 2023) : elle veut sortir EDF du statut de société anonyme et sa reprise en main par la nation, soutien limité à un seul groupe stratégique."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: economie-reduire-nombre-fonctionnaires
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-audition-souverainete-energetique-2023-02
+  quote: "On ne peut pas avoir un État fort, stratège et agile en supprimant un poste de fonctionnaire partant à la retraite sur deux."
+  quoteSource: delphine-batho-audition-souverainete-energetique-2023-02
+  justification: "Audition à l'Assemblée nationale (9 février 2023) : elle estime qu'on ne peut avoir un État fort en supprimant un poste de fonctionnaire sur deux à la retraite."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: education-universite-sans-selection
+  value: 2
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-amendement-n-109-art-1er-projet-de-loi-orientation-et-reussi
+  quote: "Par cet amendement, nous souhaitons rappeler notre attachement au principe de non sélection à l'Université."
+  quoteSource: delphine-batho-amendement-n-109-art-1er-projet-de-loi-orientation-et-reussi
+  justification: "Assemblée nationale (8 décembre 2017) : elle cosigne un amendement excluant toute sélection à l'université et rappelant le principe de libre accès ; ancien"
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: energie-nouveaux-reacteurs-au-dela-epr2
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-reporterre-2021-09
+    - delphine-batho-audition-souverainete-energetique-2023-02
+  quote: "D'abord en mettant un coup d'arrêt au projet de construction d'un nouveau parc nucléaire de six EPR en France."
+  quoteSource: delphine-batho-reporterre-2021-09
+  justification: "Reporterre (11 septembre 2021) : elle veut mettre un coup d'arrêt au projet de six nouveaux EPR, position opposée à de nouveaux réacteurs."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: energie-reduire-part-nucleaire
+  value: 2
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-reporterre-2021-09
+  quote: "la troisième est la réduction de la part du nucléaire et la diversification des moyens de production énergétique."
+  quoteSource: delphine-batho-reporterre-2021-09
+  justification: "Reporterre (11 septembre 2021) : elle prône une sortie progressive du nucléaire et place la réduction de sa part parmi ses priorités énergétiques ; ancien"
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: energie-supprimer-aides-solaire-eolien
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-qe-4417-photovoltaique
+  quote: "elle lui demande s'il entend reconsidérer ce projet et maintenir un soutien efficace aux petites installations photovoltaïques"
+  quoteSource: delphine-batho-qe-4417-photovoltaique
+  justification: "Assemblée nationale (25 février 2025) : dans sa question écrite, elle demande de maintenir un soutien efficace aux petites installations photovoltaïques, ce qui s'oppose à la suppression des aides."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: environnement-calendrier-logements-mal-isoles
+  value: 2
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-am-0278-3-dpe-calendrier
+  quote: "Le maintien des échéance et de la trajectoire en matière de rénovation énergétique des logement est une nécessité pour réduire les émissions de gaz à effet de serre"
+  quoteSource: delphine-batho-am-0278-3-dpe-calendrier
+  justification: "Assemblée nationale (25 octobre 2024) : elle cosigne l'amendement supprimant la PPL qui abrogeait le calendrier d'interdiction de location des passoires, et défend le maintien des échéances."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: environnement-supprimer-zfe
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-amendement-n-cd2-de-suppression-de-l-article-2-de-la-ppl-vis
+  quote: "Il va de pair avec l'instauration des ZFE-m et constitue une contrepartie juste aux restrictions de circulation dans ces agglomérations."
+  quoteSource: delphine-batho-amendement-n-cd2-de-suppression-de-l-article-2-de-la-ppl-vis
+  justification: "Assemblée nationale (6 décembre 2022) : elle cosigne un amendement maintenant l'accompagnement des ménages qui accompagne l'instauration des ZFE-m, sans les remettre en cause."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: environnement-taxe-carbone-importations
+  value: 2
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-reporterre-2021-09
+  quote: "Par contre, je suis pour une taxe carbone aux frontières, pour entraver l'importation de produits issus d'industries délocalisées."
+  quoteSource: delphine-batho-reporterre-2021-09
+  justification: "Reporterre (11 septembre 2021) : elle se dit pour une taxe carbone aux frontières afin d'entraver l'importation de produits d'industries délocalisées ; ancien"
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: fiscalite-impot-fortune-retabli
+  value: 2
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-reporterre-2021-09
+  quote: "Je suis aussi pour un rétablissement d'un impôt de solidarité sur la fortune au bénéfice de l'écologie."
+  quoteSource: delphine-batho-reporterre-2021-09
+  justification: "Reporterre (11 septembre 2021) : elle se dit pour le rétablissement d'un impôt de solidarité sur la fortune au bénéfice de l'écologie ; ancien"
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: fiscalite-reduire-allegements-cotisations
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-am-plfss-2026-303-allegements
+  quote: "vise à supprimer les réductions de cotisations patronales sur les salaires dépassant 2,2 SMIC"
+  quoteSource: delphine-batho-am-plfss-2026-303-allegements
+  justification: "Assemblée nationale (28 octobre 2025) : elle cosigne un amendement supprimant les réductions de cotisations patronales au-delà de 2,2 SMIC, soutien partiel (limité aux hauts salaires)."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: fiscalite-supprimer-impots-production
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-amendement-n-i-2066-art-3-plf-2021-excluant-les-grandes-entr
+  quote: "Cet amendement vise à exclure les grandes entreprises du dispositif de baisse de la cotisation sur la valeur ajoutée des entreprises (CVAE) prévue dans le plan de relance."
+  quoteSource: delphine-batho-amendement-n-i-2066-art-3-plf-2021-excluant-les-grandes-entr
+  justification: "Assemblée nationale (8 octobre 2020) : elle cosigne un amendement excluant les grandes entreprises de la baisse de la CVAE, opposition partielle à la baisse des impôts de production ; ancien"
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: institutions-autonomie-fiscale-collectivites
+  value: 1
+  evidence: programme
+  sources:
+    - delphine-batho-priorite-republique-terrestre-complet
+  quote: "Les territoires auront les moyens d'agir par des ressources autonomes."
+  quoteSource: delphine-batho-priorite-republique-terrestre-complet
+  justification: "Site de campagne (2 novembre 2026) : elle propose que les territoires aient les moyens d'agir par des ressources autonomes, sans préciser un pouvoir fiscal propre."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: international-aide-developpement-0-7
+  value: 2
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-amendement-n-ae508-art-1er-projet-de-loi-de-programmation-lu
+  quote: "Cet amendement vise à inscrire l'objectif d'une aide publique au développement (APD) représentant 0,7 % du revenu national brut (RNB), à atteindre au plus tard d'ici 2025."
+  quoteSource: delphine-batho-amendement-n-ae508-art-1er-projet-de-loi-de-programmation-lu
+  justification: "Assemblée nationale (6 février 2021) : elle cosigne un amendement inscrivant dans la loi l'objectif d'une aide publique au développement de 0,7 % du RNB d'ici 2025 ; ancien"
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: international-utiliser-avoirs-russes-geles
+  value: 2
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-proposition-de-resolution-n-2225-relative-a-l-utilisation-de
+  quote: "Appelle à l'utilisation dès à présent des actifs russes gelés et immobilisés pour soutenir l'effort de guerre ainsi que la reconstruction en Ukraine"
+  quoteSource: delphine-batho-proposition-de-resolution-n-2225-relative-a-l-utilisation-de
+  justification: "Assemblée nationale (15 février 2024) : elle cosigne la proposition de résolution appelant à utiliser dès à présent les actifs russes gelés pour l'effort de guerre et la reconstruction de l'Ukraine."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: justice-peines-minimales-recidive
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-decision-n-2007-554-dc-du-9-aout-2007-loi-renforcant-la-lutt
+  quote: "qu'ils contestent notamment la conformité à la Constitution de ses dispositions relatives aux peines minimales en cas de récidive"
+  quoteSource: delphine-batho-decision-n-2007-554-dc-du-9-aout-2007-loi-renforcant-la-lutt
+  justification: "Conseil constitutionnel (9 août 2007) : elle est parmi les députés saisissant le Conseil contre les peines minimales en cas de récidive, opposition à cette mesure ; ancien"
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: sante-centres-sante-publics
+  value: 1
+  evidence: programme
+  sources:
+    - delphine-batho-priorite-pleine-sante-complet
+  quote: "Une proposition de loi détaillée est prête, pour réguler l'installation des médecins et créer des centres de santé, soutenue par 86 % de la population."
+  quoteSource: delphine-batho-priorite-pleine-sante-complet
+  justification: "Site de campagne (8 octobre 2026) : elle annonce une proposition de loi pour réguler l'installation des médecins et créer des centres de santé, sans préciser statut public ni salariat."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: securite-recepisse-controles-identite
+  value: 2
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-amendement-n-812-art-1er-rapport-annexe-lopmi-tracabilite-de
+  quote: "souhaitent instaurer un dispositif de récépissé d'identité afin de lutter contre les contrôles discriminatoires et restaurer la relation entre la police et les citoyens"
+  quoteSource: delphine-batho-amendement-n-812-art-1er-rapport-annexe-lopmi-tracabilite-de
+  justification: "Assemblée nationale (9 novembre 2022) : elle cosigne un amendement instaurant un dispositif de traçabilité (récépissé) des contrôles d'identité."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: securite-reconnaissance-faciale-police
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-amendement-n-943-art-22-ppl-securite-globale-interdisant-la
+  quote: "Le présent amendement vise à interdire l'usage de la reconnaissance faciale par drones pour identifier les individus sans le consentement préalable et éclairé des intéressés."
+  quoteSource: delphine-batho-amendement-n-943-art-22-ppl-securite-globale-interdisant-la
+  justification: "Assemblée nationale (13 novembre 2020) : elle cosigne un amendement interdisant la reconnaissance faciale par drones sans consentement, opposition partielle à l'énoncé ; ancien"
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: societe-aide-active-a-mourir
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-an-scrutin-17-8280-aide-a-mourir-definitive
+    - delphine-batho-an-scrutin-17-2107-aide-a-mourir-1re
+  quote: "Écologiste et Social (38 membres) Pour : 33 M. Pouria Amirshahi Mme Christine Arrighi Mme Clémentine Autain Mme Léa Balage El Mariky Mme Delphine Batho"
+  quoteSource: delphine-batho-an-scrutin-17-8280-aide-a-mourir-definitive
+  justification: "Assemblée nationale (15 juillet 2026) : elle figure parmi les votes « Pour » de la loi relative au droit à l'aide à mourir (lecture définitive) ; vote déjà acquis en première lecture."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: travail-durcir-indemnisation-chomage
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-am-2805-as1-assurance-chomage
+  quote: "Le groupe Ecologiste et social s'oppose à la réduction de la durée d'indemnisation des demandeurs d'emploi suite à une rupture conventionnelle."
+  quoteSource: delphine-batho-am-2805-as1-assurance-chomage
+  justification: "Assemblée nationale (19 mai 2026) : elle cosigne l'amendement de suppression de l'avenant réduisant l'indemnisation après rupture conventionnelle, ce qui s'oppose à un durcissement des règles."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: travail-retraite-au-dela-64-ans
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-an-scrutin-17-468-retraite-64
+  quote: "Contre : 33 M. Pouria Amirshahi Mme Clémentine Autain Mme Léa Balage El Mariky Mme Delphine Batho"
+  quoteSource: delphine-batho-an-scrutin-17-468-retraite-64
+  justification: "Assemblée nationale (28 novembre 2024) : elle vote « Contre » l'amendement supprimant l'article d'abrogation de la retraite à 64 ans, ce qui s'oppose à un âge légal supérieur."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
