@@ -1,5 +1,6 @@
 // Liste ordonnée des règles (ordre du tableau de contracts/corpus-files.md).
 import { AXIS_DIM } from './AXIS-DIM';
+import { CORE } from './CORE';
 import { FR_003 } from './FR-003';
 import { FR_004 } from './FR-004';
 import { FR_005 } from './FR-005';
@@ -55,6 +56,8 @@ export const RULES: Rule[] = [
   FR_019,
   FR_020,
   SCALE,
+  // Banque cœur (spec 010) : muette si data/corpus/banque-coeur.yaml est absent.
+  CORE,
   // Corpus de preuves de la recherche (spec 008) : muettes si data/recherche/ est absent.
   RECH_ID,
   RECH_REF,
