@@ -2,20 +2,22 @@
   "declared": 18,
   "target": 15,
   "size": 100,
-  "atTarget": 0,
+  "atTarget": 3,
   "saturated": 0,
   "distribution": {
-    "0": 10,
-    "5": 2,
+    "0": 4,
+    "1": 3,
+    "2": 3,
     "6": 3,
-    "7": 11,
-    "8": 18,
-    "9": 21,
-    "10": 14,
-    "11": 6,
-    "12": 8,
-    "13": 2,
-    "14": 5
+    "7": 6,
+    "8": 15,
+    "9": 14,
+    "10": 22,
+    "11": 10,
+    "12": 6,
+    "13": 6,
+    "14": 5,
+    "15": 3
   },
   "candidates": [
     {
@@ -27,38 +29,24 @@
     },
     {
       "id": "delphine-batho",
-      "known": 11,
-      "review": 24,
+      "known": 35,
+      "review": 0,
       "exhausted": 58,
       "open": 7
     },
     {
       "id": "nathalie-arthaud",
-      "known": 22,
-      "review": 16,
+      "known": 38,
+      "review": 0,
       "exhausted": 28,
       "open": 34
     },
     {
       "id": "anasse-kazib",
-      "known": 23,
-      "review": 16,
+      "known": 39,
+      "review": 0,
       "exhausted": 50,
       "open": 11
-    },
-    {
-      "id": "francois-asselineau",
-      "known": 39,
-      "review": 8,
-      "exhausted": 31,
-      "open": 22
-    },
-    {
-      "id": "edouard-philippe",
-      "known": 40,
-      "review": 10,
-      "exhausted": 42,
-      "open": 8
     },
     {
       "id": "gabriel-attal",
@@ -73,6 +61,20 @@
       "review": 0,
       "exhausted": 3,
       "open": 53
+    },
+    {
+      "id": "francois-asselineau",
+      "known": 47,
+      "review": 0,
+      "exhausted": 31,
+      "open": 22
+    },
+    {
+      "id": "edouard-philippe",
+      "known": 50,
+      "review": 0,
+      "exhausted": 42,
+      "open": 8
     },
     {
       "id": "juan-branco",
@@ -157,16 +159,16 @@
     {
       "id": "agriculture-pesticides-moitie-2030",
       "theme": "agriculture",
-      "coverage": 9,
-      "review": 1,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 3,
       "open": 5
     },
     {
       "id": "agriculture-prix-plancher-agricoles",
       "theme": "agriculture",
-      "coverage": 9,
-      "review": 1,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 3,
       "open": 5
     },
@@ -181,8 +183,8 @@
     {
       "id": "defense-armes-ukraine",
       "theme": "defense",
-      "coverage": 9,
-      "review": 1,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 0,
       "open": 8
     },
@@ -197,16 +199,16 @@
     {
       "id": "defense-reduire-budget-armees",
       "theme": "defense",
-      "coverage": 13,
-      "review": 1,
+      "coverage": 14,
+      "review": 0,
       "exhausted": 0,
       "open": 4
     },
     {
       "id": "defense-renoncer-modernisation-dissuasion",
       "theme": "defense",
-      "coverage": 8,
-      "review": 1,
+      "coverage": 9,
+      "review": 0,
       "exhausted": 1,
       "open": 8
     },
@@ -229,16 +231,16 @@
     {
       "id": "democratie-referendum-initiative-citoyenne",
       "theme": "democratie",
-      "coverage": 11,
-      "review": 2,
+      "coverage": 13,
+      "review": 0,
       "exhausted": 2,
       "open": 3
     },
     {
       "id": "democratie-referendum-politique-immigration",
       "theme": "democratie",
-      "coverage": 0,
-      "review": 1,
+      "coverage": 1,
+      "review": 0,
       "exhausted": 4,
       "open": 13
     },
@@ -269,24 +271,24 @@
     {
       "id": "economie-controle-rachats-etrangers",
       "theme": "economie",
-      "coverage": 9,
-      "review": 2,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 3,
       "open": 4
     },
     {
       "id": "economie-nationaliser-arcelormittal",
       "theme": "economie",
-      "coverage": 0,
-      "review": 1,
+      "coverage": 1,
+      "review": 0,
       "exhausted": 3,
       "open": 14
     },
     {
       "id": "economie-participations-etat-industrie",
       "theme": "economie",
-      "coverage": 12,
-      "review": 2,
+      "coverage": 14,
+      "review": 0,
       "exhausted": 1,
       "open": 3
     },
@@ -309,8 +311,8 @@
     {
       "id": "economie-reduire-nombre-fonctionnaires",
       "theme": "economie",
-      "coverage": 8,
-      "review": 2,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 0,
       "open": 8
     },
@@ -349,8 +351,8 @@
     {
       "id": "education-universite-sans-selection",
       "theme": "education",
-      "coverage": 11,
-      "review": 2,
+      "coverage": 13,
+      "review": 0,
       "exhausted": 1,
       "open": 4
     },
@@ -365,32 +367,32 @@
     {
       "id": "energie-nouveaux-reacteurs-au-dela-epr2",
       "theme": "energie",
-      "coverage": 12,
-      "review": 2,
+      "coverage": 14,
+      "review": 0,
       "exhausted": 0,
       "open": 4
     },
     {
       "id": "energie-petits-reacteurs-modulaires",
       "theme": "energie",
-      "coverage": 9,
-      "review": 1,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 3,
       "open": 5
     },
     {
       "id": "energie-reduire-part-nucleaire",
       "theme": "energie",
-      "coverage": 14,
-      "review": 1,
+      "coverage": 15,
+      "review": 0,
       "exhausted": 0,
       "open": 3
     },
     {
       "id": "energie-supprimer-aides-solaire-eolien",
       "theme": "energie",
-      "coverage": 9,
-      "review": 1,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 3,
       "open": 5
     },
@@ -405,24 +407,24 @@
     {
       "id": "environnement-calendrier-logements-mal-isoles",
       "theme": "environnement",
-      "coverage": 7,
-      "review": 2,
+      "coverage": 9,
+      "review": 0,
       "exhausted": 2,
       "open": 7
     },
     {
       "id": "environnement-supprimer-zfe",
       "theme": "environnement",
-      "coverage": 10,
-      "review": 1,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 4,
       "open": 3
     },
     {
       "id": "environnement-taxe-carbone-importations",
       "theme": "environnement",
-      "coverage": 9,
-      "review": 1,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 3,
       "open": 5
     },
@@ -437,64 +439,64 @@
     {
       "id": "fiscalite-baisse-prelevements-obligatoires",
       "theme": "fiscalite",
-      "coverage": 10,
-      "review": 1,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 2,
       "open": 5
     },
     {
       "id": "fiscalite-impot-fortune-retabli",
       "theme": "fiscalite",
-      "coverage": 10,
-      "review": 1,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 0,
       "open": 7
     },
     {
       "id": "fiscalite-reduire-allegements-cotisations",
       "theme": "fiscalite",
-      "coverage": 8,
-      "review": 3,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 1,
       "open": 6
     },
     {
       "id": "fiscalite-reduire-droits-succession",
       "theme": "fiscalite",
-      "coverage": 12,
-      "review": 1,
+      "coverage": 13,
+      "review": 0,
       "exhausted": 2,
       "open": 3
     },
     {
       "id": "fiscalite-supprimer-impots-production",
       "theme": "fiscalite",
-      "coverage": 8,
-      "review": 1,
+      "coverage": 9,
+      "review": 0,
       "exhausted": 4,
       "open": 5
     },
     {
       "id": "fiscalite-taxe-benefices-exceptionnels",
       "theme": "fiscalite",
-      "coverage": 10,
-      "review": 1,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 2,
       "open": 5
     },
     {
       "id": "immigration-ame-soins-urgents",
       "theme": "immigration",
-      "coverage": 9,
-      "review": 1,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 4,
       "open": 4
     },
     {
       "id": "immigration-amende-sejour-irregulier",
       "theme": "immigration",
-      "coverage": 8,
-      "review": 2,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 4,
       "open": 4
     },
@@ -517,16 +519,16 @@
     {
       "id": "immigration-denoncer-accord-franco-algerien-1968",
       "theme": "immigration",
-      "coverage": 0,
-      "review": 2,
+      "coverage": 2,
+      "review": 0,
       "exhausted": 3,
       "open": 13
     },
     {
       "id": "immigration-francais-prioritaires-logement-social",
       "theme": "immigration",
-      "coverage": 0,
-      "review": 2,
+      "coverage": 2,
+      "review": 0,
       "exhausted": 3,
       "open": 13
     },
@@ -541,8 +543,8 @@
     {
       "id": "immigration-regroupement-familial-ressources",
       "theme": "immigration",
-      "coverage": 11,
-      "review": 2,
+      "coverage": 13,
+      "review": 0,
       "exhausted": 1,
       "open": 4
     },
@@ -557,80 +559,80 @@
     {
       "id": "immigration-supprimer-droit-du-sol",
       "theme": "immigration",
-      "coverage": 12,
-      "review": 1,
+      "coverage": 13,
+      "review": 0,
       "exhausted": 3,
       "open": 2
     },
     {
       "id": "immigration-titre-sejour-longue-duree",
       "theme": "immigration",
-      "coverage": 8,
-      "review": 1,
+      "coverage": 9,
+      "review": 0,
       "exhausted": 5,
       "open": 4
     },
     {
       "id": "immigration-visas-professions-qualifiees-v2",
       "theme": "immigration",
-      "coverage": 7,
-      "review": 1,
+      "coverage": 8,
+      "review": 0,
       "exhausted": 4,
       "open": 6
     },
     {
       "id": "immigration-voies-legales-travail-ue",
       "theme": "immigration",
-      "coverage": 7,
-      "review": 1,
+      "coverage": 8,
+      "review": 0,
       "exhausted": 6,
       "open": 4
     },
     {
       "id": "immigration-vote-local-etrangers-v2",
       "theme": "immigration",
-      "coverage": 7,
-      "review": 1,
+      "coverage": 8,
+      "review": 0,
       "exhausted": 7,
       "open": 3
     },
     {
       "id": "institutions-autonomie-fiscale-collectivites",
       "theme": "institutions",
-      "coverage": 5,
-      "review": 1,
+      "coverage": 6,
+      "review": 0,
       "exhausted": 2,
       "open": 10
     },
     {
       "id": "institutions-competences-retour-etat-v2",
       "theme": "institutions",
-      "coverage": 9,
-      "review": 1,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 2,
       "open": 6
     },
     {
       "id": "institutions-proportionnelle-legislatives",
       "theme": "institutions",
-      "coverage": 9,
-      "review": 2,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 2,
       "open": 5
     },
     {
       "id": "institutions-supprimer-senat",
       "theme": "institutions",
-      "coverage": 6,
-      "review": 1,
+      "coverage": 7,
+      "review": 0,
       "exhausted": 3,
       "open": 8
     },
     {
       "id": "international-aide-developpement-0-7",
       "theme": "international",
-      "coverage": 8,
-      "review": 1,
+      "coverage": 9,
+      "review": 0,
       "exhausted": 2,
       "open": 7
     },
@@ -677,8 +679,8 @@
     {
       "id": "international-utiliser-avoirs-russes-geles",
       "theme": "international",
-      "coverage": 0,
-      "review": 1,
+      "coverage": 1,
+      "review": 0,
       "exhausted": 2,
       "open": 15
     },
@@ -717,8 +719,8 @@
     {
       "id": "justice-peines-minimales-recidive",
       "theme": "justice",
-      "coverage": 9,
-      "review": 1,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 2,
       "open": 6
     },
@@ -773,8 +775,8 @@
     {
       "id": "sante-centres-sante-publics",
       "theme": "sante",
-      "coverage": 6,
-      "review": 2,
+      "coverage": 8,
+      "review": 0,
       "exhausted": 3,
       "open": 7
     },
@@ -797,8 +799,8 @@
     {
       "id": "sante-regulation-installation-medecins",
       "theme": "sante",
-      "coverage": 7,
-      "review": 1,
+      "coverage": 8,
+      "review": 0,
       "exhausted": 5,
       "open": 5
     },
@@ -821,32 +823,32 @@
     {
       "id": "securite-recepisse-controles-identite",
       "theme": "securite",
-      "coverage": 5,
-      "review": 1,
+      "coverage": 6,
+      "review": 0,
       "exhausted": 4,
       "open": 8
     },
     {
       "id": "securite-reconnaissance-faciale-police",
       "theme": "securite",
-      "coverage": 7,
-      "review": 1,
+      "coverage": 8,
+      "review": 0,
       "exhausted": 7,
       "open": 3
     },
     {
       "id": "societe-aide-active-a-mourir",
       "theme": "societe",
-      "coverage": 9,
-      "review": 1,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 4,
       "open": 4
     },
     {
       "id": "societe-interdire-voile-mineures-espace-public",
       "theme": "societe",
-      "coverage": 0,
-      "review": 2,
+      "coverage": 2,
+      "review": 0,
       "exhausted": 3,
       "open": 13
     },
@@ -877,8 +879,8 @@
     {
       "id": "transport-autoroutes-concedees-v2",
       "theme": "transport",
-      "coverage": 9,
-      "review": 1,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 1,
       "open": 7
     },
@@ -893,56 +895,56 @@
     {
       "id": "transport-petites-lignes-maintenues",
       "theme": "transport",
-      "coverage": 11,
-      "review": 1,
+      "coverage": 12,
+      "review": 0,
       "exhausted": 1,
       "open": 5
     },
     {
       "id": "transport-subventionner-fret-ferroviaire",
       "theme": "transport",
-      "coverage": 8,
-      "review": 1,
+      "coverage": 9,
+      "review": 0,
       "exhausted": 1,
       "open": 8
     },
     {
       "id": "travail-durcir-indemnisation-chomage",
       "theme": "travail",
-      "coverage": 14,
-      "review": 1,
+      "coverage": 15,
+      "review": 0,
       "exhausted": 0,
       "open": 3
     },
     {
       "id": "travail-duree-travail-accord-entreprise",
       "theme": "travail",
-      "coverage": 8,
-      "review": 2,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 3,
       "open": 5
     },
     {
       "id": "travail-retraite-au-dela-64-ans",
       "theme": "travail",
-      "coverage": 14,
-      "review": 1,
+      "coverage": 15,
+      "review": 0,
       "exhausted": 1,
       "open": 2
     },
     {
       "id": "travail-retraite-capitalisation",
       "theme": "travail",
-      "coverage": 10,
-      "review": 2,
+      "coverage": 12,
+      "review": 0,
       "exhausted": 3,
       "open": 3
     },
     {
       "id": "travail-smic-au-dela-inflation",
       "theme": "travail",
-      "coverage": 10,
-      "review": 1,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 1,
       "open": 6
     }
@@ -1090,7 +1092,7 @@
     {
       "question": "agriculture-pesticides-moitie-2030",
       "candidate": "francois-asselineau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "agriculture-pesticides-moitie-2030",
@@ -1183,7 +1185,7 @@
     {
       "question": "agriculture-prix-plancher-agricoles",
       "candidate": "francois-asselineau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "agriculture-prix-plancher-agricoles",
@@ -1322,7 +1324,7 @@
     {
       "question": "defense-armes-ukraine",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "defense-armes-ukraine",
@@ -1522,7 +1524,7 @@
     {
       "question": "defense-reduire-budget-armees",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "defense-reduire-budget-armees",
@@ -1643,7 +1645,7 @@
     {
       "question": "defense-renoncer-modernisation-dissuasion",
       "candidate": "francois-asselineau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "defense-renoncer-modernisation-dissuasion",
@@ -1902,7 +1904,7 @@
     {
       "question": "democratie-referendum-initiative-citoyenne",
       "candidate": "edouard-philippe",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "democratie-referendum-initiative-citoyenne",
@@ -1952,7 +1954,7 @@
     {
       "question": "democratie-referendum-initiative-citoyenne",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "democratie-referendum-initiative-citoyenne",
@@ -2015,7 +2017,7 @@
     {
       "question": "democratie-referendum-politique-immigration",
       "candidate": "francois-asselineau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "democratie-referendum-politique-immigration",
@@ -2354,7 +2356,7 @@
     {
       "question": "economie-controle-rachats-etrangers",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-controle-rachats-etrangers",
@@ -2364,7 +2366,7 @@
     {
       "question": "economie-controle-rachats-etrangers",
       "candidate": "edouard-philippe",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-controle-rachats-etrangers",
@@ -2508,7 +2510,7 @@
     {
       "question": "economie-nationaliser-arcelormittal",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-nationaliser-arcelormittal",
@@ -2538,7 +2540,7 @@
     {
       "question": "economie-participations-etat-industrie",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-participations-etat-industrie",
@@ -2599,7 +2601,7 @@
     {
       "question": "economie-participations-etat-industrie",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-participations-etat-industrie",
@@ -2801,7 +2803,7 @@
     {
       "question": "economie-reduire-nombre-fonctionnaires",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-reduire-nombre-fonctionnaires",
@@ -2816,7 +2818,7 @@
     {
       "question": "economie-reduire-nombre-fonctionnaires",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-reduire-nombre-fonctionnaires",
@@ -3279,7 +3281,7 @@
     {
       "question": "education-universite-sans-selection",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "education-universite-sans-selection",
@@ -3310,7 +3312,7 @@
     {
       "question": "education-universite-sans-selection",
       "candidate": "francois-asselineau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "education-universite-sans-selection",
@@ -3447,7 +3449,7 @@
     {
       "question": "energie-nouveaux-reacteurs-au-dela-epr2",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "energie-nouveaux-reacteurs-au-dela-epr2",
@@ -3462,7 +3464,7 @@
     {
       "question": "energie-nouveaux-reacteurs-au-dela-epr2",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "energie-nouveaux-reacteurs-au-dela-epr2",
@@ -3563,7 +3565,7 @@
     {
       "question": "energie-petits-reacteurs-modulaires",
       "candidate": "edouard-philippe",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "energie-petits-reacteurs-modulaires",
@@ -3645,7 +3647,7 @@
     {
       "question": "energie-reduire-part-nucleaire",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "energie-reduire-part-nucleaire",
@@ -3736,7 +3738,7 @@
     {
       "question": "energie-supprimer-aides-solaire-eolien",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "energie-supprimer-aides-solaire-eolien",
@@ -3923,7 +3925,7 @@
     {
       "question": "environnement-calendrier-logements-mal-isoles",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "environnement-calendrier-logements-mal-isoles",
@@ -3933,7 +3935,7 @@
     {
       "question": "environnement-calendrier-logements-mal-isoles",
       "candidate": "edouard-philippe",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "environnement-calendrier-logements-mal-isoles",
@@ -4015,7 +4017,7 @@
     {
       "question": "environnement-supprimer-zfe",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "environnement-supprimer-zfe",
@@ -4109,7 +4111,7 @@
     {
       "question": "environnement-taxe-carbone-importations",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "environnement-taxe-carbone-importations",
@@ -4306,7 +4308,7 @@
     {
       "question": "fiscalite-baisse-prelevements-obligatoires",
       "candidate": "edouard-philippe",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-baisse-prelevements-obligatoires",
@@ -4386,7 +4388,7 @@
     {
       "question": "fiscalite-impot-fortune-retabli",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-impot-fortune-retabli",
@@ -4461,7 +4463,7 @@
     {
       "question": "fiscalite-reduire-allegements-cotisations",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-reduire-allegements-cotisations",
@@ -4476,7 +4478,7 @@
     {
       "question": "fiscalite-reduire-allegements-cotisations",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-reduire-allegements-cotisations",
@@ -4507,7 +4509,7 @@
     {
       "question": "fiscalite-reduire-allegements-cotisations",
       "candidate": "francois-asselineau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-reduire-allegements-cotisations",
@@ -4579,7 +4581,7 @@
     {
       "question": "fiscalite-reduire-droits-succession",
       "candidate": "edouard-philippe",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-reduire-droits-succession",
@@ -4660,7 +4662,7 @@
     {
       "question": "fiscalite-supprimer-impots-production",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-supprimer-impots-production",
@@ -4738,7 +4740,7 @@
     {
       "question": "fiscalite-taxe-benefices-exceptionnels",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-taxe-benefices-exceptionnels",
@@ -4909,7 +4911,7 @@
     {
       "question": "immigration-ame-soins-urgents",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-ame-soins-urgents",
@@ -4924,7 +4926,7 @@
     {
       "question": "immigration-amende-sejour-irregulier",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-amende-sejour-irregulier",
@@ -5003,7 +5005,7 @@
     {
       "question": "immigration-amende-sejour-irregulier",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-amende-sejour-irregulier",
@@ -5237,7 +5239,7 @@
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
       "candidate": "edouard-philippe",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
@@ -5288,7 +5290,7 @@
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
@@ -5303,7 +5305,7 @@
     {
       "question": "immigration-francais-prioritaires-logement-social",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-francais-prioritaires-logement-social",
@@ -5381,7 +5383,7 @@
     {
       "question": "immigration-francais-prioritaires-logement-social",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-francais-prioritaires-logement-social",
@@ -5490,7 +5492,7 @@
     {
       "question": "immigration-regroupement-familial-ressources",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-regroupement-familial-ressources",
@@ -5566,7 +5568,7 @@
     {
       "question": "immigration-regroupement-familial-ressources",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-regroupement-familial-ressources",
@@ -5750,7 +5752,7 @@
     {
       "question": "immigration-supprimer-droit-du-sol",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-supprimer-droit-du-sol",
@@ -5765,7 +5767,7 @@
     {
       "question": "immigration-titre-sejour-longue-duree",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-titre-sejour-longue-duree",
@@ -5860,7 +5862,7 @@
     {
       "question": "immigration-visas-professions-qualifiees-v2",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-visas-professions-qualifiees-v2",
@@ -5954,7 +5956,7 @@
     {
       "question": "immigration-voies-legales-travail-ue",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-voies-legales-travail-ue",
@@ -6132,7 +6134,7 @@
     {
       "question": "immigration-vote-local-etrangers-v2",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-vote-local-etrangers-v2",
@@ -6163,7 +6165,7 @@
     {
       "question": "institutions-autonomie-fiscale-collectivites",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "institutions-autonomie-fiscale-collectivites",
@@ -6285,7 +6287,7 @@
     {
       "question": "institutions-competences-retour-etat-v2",
       "candidate": "francois-asselineau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "institutions-competences-retour-etat-v2",
@@ -6358,7 +6360,7 @@
     {
       "question": "institutions-proportionnelle-legislatives",
       "candidate": "edouard-philippe",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "institutions-proportionnelle-legislatives",
@@ -6408,7 +6410,7 @@
     {
       "question": "institutions-proportionnelle-legislatives",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "institutions-proportionnelle-legislatives",
@@ -6470,7 +6472,7 @@
     {
       "question": "institutions-supprimer-senat",
       "candidate": "francois-asselineau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "institutions-supprimer-senat",
@@ -6531,7 +6533,7 @@
     {
       "question": "international-aide-developpement-0-7",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "international-aide-developpement-0-7",
@@ -7086,7 +7088,7 @@
     {
       "question": "international-utiliser-avoirs-russes-geles",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "international-utiliser-avoirs-russes-geles",
@@ -7552,7 +7554,7 @@
     {
       "question": "justice-peines-minimales-recidive",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "justice-peines-minimales-recidive",
@@ -8212,7 +8214,7 @@
     {
       "question": "sante-centres-sante-publics",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "sante-centres-sante-publics",
@@ -8274,7 +8276,7 @@
     {
       "question": "sante-centres-sante-publics",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "sante-centres-sante-publics",
@@ -8564,7 +8566,7 @@
     {
       "question": "sante-regulation-installation-medecins",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "sante-regulation-installation-medecins",
@@ -8790,7 +8792,7 @@
     {
       "question": "securite-recepisse-controles-identite",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "securite-recepisse-controles-identite",
@@ -8883,7 +8885,7 @@
     {
       "question": "securite-reconnaissance-faciale-police",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "securite-reconnaissance-faciale-police",
@@ -8981,7 +8983,7 @@
     {
       "question": "societe-aide-active-a-mourir",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "societe-aide-active-a-mourir",
@@ -9059,7 +9061,7 @@
     {
       "question": "societe-interdire-voile-mineures-espace-public",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "societe-interdire-voile-mineures-espace-public",
@@ -9137,7 +9139,7 @@
     {
       "question": "societe-interdire-voile-mineures-espace-public",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "societe-interdire-voile-mineures-espace-public",
@@ -9437,7 +9439,7 @@
     {
       "question": "transport-autoroutes-concedees-v2",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "transport-autoroutes-concedees-v2",
@@ -9647,7 +9649,7 @@
     {
       "question": "transport-petites-lignes-maintenues",
       "candidate": "edouard-philippe",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "transport-petites-lignes-maintenues",
@@ -9712,7 +9714,7 @@
     {
       "question": "transport-subventionner-fret-ferroviaire",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "transport-subventionner-fret-ferroviaire",
@@ -9818,7 +9820,7 @@
     {
       "question": "travail-durcir-indemnisation-chomage",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "travail-durcir-indemnisation-chomage",
@@ -9893,7 +9895,7 @@
     {
       "question": "travail-duree-travail-accord-entreprise",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "travail-duree-travail-accord-entreprise",
@@ -9971,7 +9973,7 @@
     {
       "question": "travail-duree-travail-accord-entreprise",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "travail-duree-travail-accord-entreprise",
@@ -10001,7 +10003,7 @@
     {
       "question": "travail-retraite-au-dela-64-ans",
       "candidate": "delphine-batho",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "travail-retraite-au-dela-64-ans",
@@ -10077,7 +10079,7 @@
     {
       "question": "travail-retraite-capitalisation",
       "candidate": "anasse-kazib",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "travail-retraite-capitalisation",
@@ -10155,7 +10157,7 @@
     {
       "question": "travail-retraite-capitalisation",
       "candidate": "nathalie-arthaud",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "travail-retraite-capitalisation",
@@ -10196,7 +10198,7 @@
     {
       "question": "travail-smic-au-dela-inflation",
       "candidate": "edouard-philippe",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "travail-smic-au-dela-inflation",
@@ -10265,13 +10267,13 @@
       "theme": "immigration",
       "questions": [
         "immigration-regularisation-metiers-tension",
-        "immigration-supprimer-droit-du-sol",
         "immigration-regroupement-familial-ressources",
+        "immigration-supprimer-droit-du-sol",
         "immigration-ame-soins-urgents",
+        "immigration-amende-sejour-irregulier",
         "immigration-asile-examen-hors-europe-v2",
         "immigration-condamnes-perte-titre-sejour",
         "immigration-prestations-duree-residence",
-        "immigration-amende-sejour-irregulier",
         "immigration-titre-sejour-longue-duree",
         "immigration-visas-professions-qualifiees-v2",
         "immigration-voies-legales-travail-ue",
@@ -10284,14 +10286,14 @@
       "candidate": "dominique-de-villepin",
       "theme": "economie",
       "questions": [
+        "economie-participations-etat-industrie",
         "economie-accords-libre-echange",
         "economie-baisse-depense-publique",
-        "economie-participations-etat-industrie",
+        "economie-controle-rachats-etrangers",
         "economie-prix-energie-reglementes",
         "economie-alleger-regles-entreprises",
-        "economie-supprimer-agences-etat",
-        "economie-controle-rachats-etrangers",
         "economie-reduire-nombre-fonctionnaires",
+        "economie-supprimer-agences-etat",
         "economie-nationaliser-arcelormittal",
         "economie-privatiser-audiovisuel-public"
       ]
@@ -10303,9 +10305,9 @@
         "fiscalite-reduire-droits-succession",
         "fiscalite-baisse-prelevements-obligatoires",
         "fiscalite-impot-fortune-retabli",
+        "fiscalite-reduire-allegements-cotisations",
         "fiscalite-taxe-benefices-exceptionnels",
         "fiscalite-baisse-impot-societes",
-        "fiscalite-reduire-allegements-cotisations",
         "fiscalite-supprimer-impots-production"
       ]
     },
@@ -10314,12 +10316,12 @@
       "theme": "international",
       "questions": [
         "international-primaute-loi-nationale-v2",
-        "international-renegocier-traites-competences",
         "international-aide-developpement-0-7",
+        "international-renegocier-traites-competences",
         "international-quitter-commandement-otan",
+        "international-utiliser-avoirs-russes-geles",
         "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite",
-        "international-utiliser-avoirs-russes-geles"
+        "international-sortir-marche-europeen-electricite"
       ]
     },
     {
@@ -10328,9 +10330,9 @@
       "questions": [
         "justice-arret-construction-prisons",
         "justice-courtes-peines-alternatives",
+        "justice-peines-minimales-recidive",
         "justice-supprimer-reductions-automatiques",
         "justice-comparution-immediate-mineurs",
-        "justice-peines-minimales-recidive",
         "justice-majorite-penale-16-ans",
         "justice-sanction-financiere-parents"
       ]
@@ -10340,8 +10342,8 @@
       "theme": "energie",
       "questions": [
         "energie-reduire-part-nucleaire",
-        "energie-accelerer-eolien-terrestre",
         "energie-nouveaux-reacteurs-au-dela-epr2",
+        "energie-accelerer-eolien-terrestre",
         "energie-petits-reacteurs-modulaires",
         "energie-supprimer-aides-solaire-eolien"
       ]
@@ -10350,8 +10352,8 @@
       "candidate": "dominique-de-villepin",
       "theme": "societe",
       "questions": [
-        "societe-uniforme-ecole-publique",
         "societe-aide-active-a-mourir",
+        "societe-uniforme-ecole-publique",
         "societe-signes-religieux-universite",
         "societe-interdire-voile-mineures-espace-public",
         "societe-signes-religieux-competitions-sportives"
@@ -10373,9 +10375,9 @@
       "theme": "agriculture",
       "questions": [
         "agriculture-alleger-normes-agricoles",
-        "agriculture-retenues-eau-irrigation",
         "agriculture-pesticides-moitie-2030",
-        "agriculture-prix-plancher-agricoles"
+        "agriculture-prix-plancher-agricoles",
+        "agriculture-retenues-eau-irrigation"
       ]
     },
     {
@@ -10392,8 +10394,8 @@
       "candidate": "dominique-de-villepin",
       "theme": "democratie",
       "questions": [
-        "democratie-referendum-exceptionnel",
         "democratie-referendum-initiative-citoyenne",
+        "democratie-referendum-exceptionnel",
         "democratie-champ-referendum-inchange",
         "democratie-referendum-politique-immigration"
       ]
@@ -10402,8 +10404,8 @@
       "candidate": "dominique-de-villepin",
       "theme": "education",
       "questions": [
-        "education-salaires-enseignants-15-pourcent",
         "education-universite-sans-selection",
+        "education-salaires-enseignants-15-pourcent",
         "education-postes-baisse-demographique",
         "education-groupes-de-niveau-college"
       ]
@@ -10413,8 +10415,8 @@
       "theme": "environnement",
       "questions": [
         "environnement-supprimer-zfe",
-        "environnement-assouplir-artificialisation",
         "environnement-taxe-carbone-importations",
+        "environnement-assouplir-artificialisation",
         "environnement-calendrier-logements-mal-isoles"
       ]
     },
@@ -10422,8 +10424,8 @@
       "candidate": "dominique-de-villepin",
       "theme": "institutions",
       "questions": [
-        "institutions-competences-retour-etat-v2",
         "institutions-proportionnelle-legislatives",
+        "institutions-competences-retour-etat-v2",
         "institutions-supprimer-senat",
         "institutions-autonomie-fiscale-collectivites"
       ]
@@ -10442,19 +10444,19 @@
       "candidate": "dominique-de-villepin",
       "theme": "sante",
       "questions": [
+        "sante-centres-sante-publics",
         "sante-hausse-franchises-medicales",
         "sante-production-publique-medicaments",
-        "sante-regulation-installation-medecins",
-        "sante-centres-sante-publics"
+        "sante-regulation-installation-medecins"
       ]
     },
     {
       "candidate": "dominique-de-villepin",
       "theme": "securite",
       "questions": [
+        "securite-reconnaissance-faciale-police",
         "securite-hausse-effectifs-police",
         "securite-pouvoirs-polices-municipales",
-        "securite-reconnaissance-faciale-police",
         "securite-recepisse-controles-identite"
       ]
     },
@@ -10464,8 +10466,8 @@
       "questions": [
         "transport-petites-lignes-maintenues",
         "transport-autoroutes-concedees-v2",
-        "transport-concurrence-ferroviaire",
-        "transport-subventionner-fret-ferroviaire"
+        "transport-subventionner-fret-ferroviaire",
+        "transport-concurrence-ferroviaire"
       ]
     },
     {
@@ -10522,8 +10524,8 @@
       "theme": "energie",
       "questions": [
         "energie-reduire-part-nucleaire",
-        "energie-accelerer-eolien-terrestre",
         "energie-nouveaux-reacteurs-au-dela-epr2",
+        "energie-accelerer-eolien-terrestre",
         "energie-petits-reacteurs-modulaires",
         "energie-supprimer-aides-solaire-eolien"
       ]
@@ -10552,16 +10554,16 @@
       "theme": "economie",
       "questions": [
         "economie-accords-libre-echange",
-        "economie-prix-energie-reglementes",
-        "economie-controle-rachats-etrangers"
+        "economie-controle-rachats-etrangers",
+        "economie-prix-energie-reglementes"
       ]
     },
     {
       "candidate": "nathalie-arthaud",
       "theme": "education",
       "questions": [
-        "education-salaires-enseignants-15-pourcent",
         "education-universite-sans-selection",
+        "education-salaires-enseignants-15-pourcent",
         "education-groupes-de-niveau-college"
       ]
     },
@@ -10579,8 +10581,8 @@
       "theme": "justice",
       "questions": [
         "justice-arret-construction-prisons",
-        "justice-comparution-immediate-mineurs",
-        "justice-peines-minimales-recidive"
+        "justice-peines-minimales-recidive",
+        "justice-comparution-immediate-mineurs"
       ]
     },
     {
@@ -10646,8 +10648,8 @@
       "theme": "international",
       "questions": [
         "international-primaute-loi-nationale-v2",
-        "international-renegocier-traites-competences",
         "international-aide-developpement-0-7",
+        "international-renegocier-traites-competences",
         "international-quitter-commandement-otan"
       ]
     },
@@ -10689,168 +10691,24 @@
       ]
     },
     {
-      "candidate": "francois-asselineau",
-      "theme": "economie",
-      "questions": [
-        "economie-baisse-depense-publique",
-        "economie-supprimer-agences-etat",
-        "economie-reduire-nombre-fonctionnaires",
-        "economie-nationaliser-arcelormittal",
-        "economie-privatiser-audiovisuel-public"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "international",
-      "questions": [
-        "international-renegocier-traites-competences",
-        "international-aide-developpement-0-7",
-        "international-reconnaissance-etat-palestine",
-        "international-utiliser-avoirs-russes-geles"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "fiscalite",
-      "questions": [
-        "fiscalite-impot-fortune-retabli",
-        "fiscalite-baisse-impot-societes"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "immigration",
-      "questions": [
-        "immigration-regroupement-familial-ressources",
-        "immigration-prestations-duree-residence"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "agriculture",
-      "questions": [
-        "agriculture-alleger-normes-agricoles"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "defense",
-      "questions": [
-        "defense-dissuasion-protection-europe-v2"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "education",
-      "questions": [
-        "education-postes-baisse-demographique"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "environnement",
-      "questions": [
-        "environnement-calendrier-logements-mal-isoles"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "institutions",
-      "questions": [
-        "institutions-autonomie-fiscale-collectivites"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "justice",
-      "questions": [
-        "justice-arret-construction-prisons"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "numerique",
-      "questions": [
-        "numerique-donnees-sante-hebergeurs-europeens"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "securite",
-      "questions": [
-        "securite-hausse-effectifs-police"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "societe",
-      "questions": [
-        "societe-aide-active-a-mourir"
-      ]
-    },
-    {
-      "candidate": "edouard-philippe",
-      "theme": "immigration",
-      "questions": [
-        "immigration-regularisation-metiers-tension",
-        "immigration-titre-sejour-longue-duree"
-      ]
-    },
-    {
-      "candidate": "edouard-philippe",
-      "theme": "international",
-      "questions": [
-        "international-reconnaissance-etat-palestine",
-        "international-utiliser-avoirs-russes-geles"
-      ]
-    },
-    {
-      "candidate": "edouard-philippe",
-      "theme": "defense",
-      "questions": [
-        "defense-armes-ukraine"
-      ]
-    },
-    {
-      "candidate": "edouard-philippe",
-      "theme": "democratie",
-      "questions": [
-        "democratie-referendum-exceptionnel"
-      ]
-    },
-    {
-      "candidate": "edouard-philippe",
-      "theme": "institutions",
-      "questions": [
-        "institutions-competences-retour-etat-v2"
-      ]
-    },
-    {
-      "candidate": "edouard-philippe",
-      "theme": "societe",
-      "questions": [
-        "societe-aide-active-a-mourir"
-      ]
-    },
-    {
       "candidate": "gabriel-attal",
       "theme": "international",
       "questions": [
         "international-primaute-loi-nationale-v2",
-        "international-renegocier-traites-competences",
         "international-aide-developpement-0-7",
+        "international-renegocier-traites-competences",
         "international-quitter-commandement-otan",
+        "international-utiliser-avoirs-russes-geles",
         "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite",
-        "international-utiliser-avoirs-russes-geles"
+        "international-sortir-marche-europeen-electricite"
       ]
     },
     {
       "candidate": "gabriel-attal",
       "theme": "democratie",
       "questions": [
-        "democratie-referendum-exceptionnel",
         "democratie-referendum-initiative-citoyenne",
+        "democratie-referendum-exceptionnel",
         "democratie-champ-referendum-inchange",
         "democratie-referendum-politique-immigration"
       ]
@@ -10869,8 +10727,8 @@
       "candidate": "gabriel-attal",
       "theme": "institutions",
       "questions": [
-        "institutions-competences-retour-etat-v2",
         "institutions-proportionnelle-legislatives",
+        "institutions-competences-retour-etat-v2",
         "institutions-supprimer-senat",
         "institutions-autonomie-fiscale-collectivites"
       ]
@@ -10881,8 +10739,8 @@
       "questions": [
         "transport-petites-lignes-maintenues",
         "transport-autoroutes-concedees-v2",
-        "transport-concurrence-ferroviaire",
-        "transport-subventionner-fret-ferroviaire"
+        "transport-subventionner-fret-ferroviaire",
+        "transport-concurrence-ferroviaire"
       ]
     },
     {
@@ -10890,8 +10748,8 @@
       "theme": "fiscalite",
       "questions": [
         "fiscalite-impot-fortune-retabli",
-        "fiscalite-taxe-benefices-exceptionnels",
-        "fiscalite-reduire-allegements-cotisations"
+        "fiscalite-reduire-allegements-cotisations",
+        "fiscalite-taxe-benefices-exceptionnels"
       ]
     },
     {
@@ -10988,11 +10846,11 @@
       "candidate": "raphael-glucksmann",
       "theme": "economie",
       "questions": [
-        "economie-baisse-depense-publique",
         "economie-participations-etat-industrie",
+        "economie-baisse-depense-publique",
         "economie-alleger-regles-entreprises",
-        "economie-supprimer-agences-etat",
         "economie-reduire-nombre-fonctionnaires",
+        "economie-supprimer-agences-etat",
         "economie-nationaliser-arcelormittal",
         "economie-privatiser-audiovisuel-public"
       ]
@@ -11003,9 +10861,9 @@
       "questions": [
         "immigration-supprimer-droit-du-sol",
         "immigration-ame-soins-urgents",
+        "immigration-amende-sejour-irregulier",
         "immigration-condamnes-perte-titre-sejour",
         "immigration-prestations-duree-residence",
-        "immigration-amende-sejour-irregulier",
         "immigration-denoncer-accord-franco-algerien-1968",
         "immigration-francais-prioritaires-logement-social"
       ]
@@ -11016,9 +10874,9 @@
       "questions": [
         "justice-arret-construction-prisons",
         "justice-courtes-peines-alternatives",
+        "justice-peines-minimales-recidive",
         "justice-supprimer-reductions-automatiques",
         "justice-comparution-immediate-mineurs",
-        "justice-peines-minimales-recidive",
         "justice-majorite-penale-16-ans",
         "justice-sanction-financiere-parents"
       ]
@@ -11029,9 +10887,9 @@
       "questions": [
         "international-primaute-loi-nationale-v2",
         "international-quitter-commandement-otan",
+        "international-utiliser-avoirs-russes-geles",
         "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite",
-        "international-utiliser-avoirs-russes-geles"
+        "international-sortir-marche-europeen-electricite"
       ]
     },
     {
@@ -11039,8 +10897,8 @@
       "theme": "fiscalite",
       "questions": [
         "fiscalite-baisse-prelevements-obligatoires",
-        "fiscalite-baisse-impot-societes",
         "fiscalite-reduire-allegements-cotisations",
+        "fiscalite-baisse-impot-societes",
         "fiscalite-supprimer-impots-production"
       ]
     },
@@ -11048,8 +10906,8 @@
       "candidate": "raphael-glucksmann",
       "theme": "education",
       "questions": [
-        "education-salaires-enseignants-15-pourcent",
         "education-universite-sans-selection",
+        "education-salaires-enseignants-15-pourcent",
         "education-groupes-de-niveau-college"
       ]
     },
@@ -11114,8 +10972,8 @@
       "candidate": "raphael-glucksmann",
       "theme": "sante",
       "questions": [
-        "sante-regulation-installation-medecins",
-        "sante-centres-sante-publics"
+        "sante-centres-sante-publics",
+        "sante-regulation-installation-medecins"
       ]
     },
     {
@@ -11134,6 +10992,150 @@
       ]
     },
     {
+      "candidate": "francois-asselineau",
+      "theme": "economie",
+      "questions": [
+        "economie-baisse-depense-publique",
+        "economie-reduire-nombre-fonctionnaires",
+        "economie-supprimer-agences-etat",
+        "economie-nationaliser-arcelormittal",
+        "economie-privatiser-audiovisuel-public"
+      ]
+    },
+    {
+      "candidate": "francois-asselineau",
+      "theme": "international",
+      "questions": [
+        "international-aide-developpement-0-7",
+        "international-renegocier-traites-competences",
+        "international-utiliser-avoirs-russes-geles",
+        "international-reconnaissance-etat-palestine"
+      ]
+    },
+    {
+      "candidate": "francois-asselineau",
+      "theme": "fiscalite",
+      "questions": [
+        "fiscalite-impot-fortune-retabli",
+        "fiscalite-baisse-impot-societes"
+      ]
+    },
+    {
+      "candidate": "francois-asselineau",
+      "theme": "immigration",
+      "questions": [
+        "immigration-regroupement-familial-ressources",
+        "immigration-prestations-duree-residence"
+      ]
+    },
+    {
+      "candidate": "francois-asselineau",
+      "theme": "agriculture",
+      "questions": [
+        "agriculture-alleger-normes-agricoles"
+      ]
+    },
+    {
+      "candidate": "francois-asselineau",
+      "theme": "defense",
+      "questions": [
+        "defense-dissuasion-protection-europe-v2"
+      ]
+    },
+    {
+      "candidate": "francois-asselineau",
+      "theme": "education",
+      "questions": [
+        "education-postes-baisse-demographique"
+      ]
+    },
+    {
+      "candidate": "francois-asselineau",
+      "theme": "environnement",
+      "questions": [
+        "environnement-calendrier-logements-mal-isoles"
+      ]
+    },
+    {
+      "candidate": "francois-asselineau",
+      "theme": "institutions",
+      "questions": [
+        "institutions-autonomie-fiscale-collectivites"
+      ]
+    },
+    {
+      "candidate": "francois-asselineau",
+      "theme": "justice",
+      "questions": [
+        "justice-arret-construction-prisons"
+      ]
+    },
+    {
+      "candidate": "francois-asselineau",
+      "theme": "numerique",
+      "questions": [
+        "numerique-donnees-sante-hebergeurs-europeens"
+      ]
+    },
+    {
+      "candidate": "francois-asselineau",
+      "theme": "securite",
+      "questions": [
+        "securite-hausse-effectifs-police"
+      ]
+    },
+    {
+      "candidate": "francois-asselineau",
+      "theme": "societe",
+      "questions": [
+        "societe-aide-active-a-mourir"
+      ]
+    },
+    {
+      "candidate": "edouard-philippe",
+      "theme": "immigration",
+      "questions": [
+        "immigration-regularisation-metiers-tension",
+        "immigration-titre-sejour-longue-duree"
+      ]
+    },
+    {
+      "candidate": "edouard-philippe",
+      "theme": "international",
+      "questions": [
+        "international-utiliser-avoirs-russes-geles",
+        "international-reconnaissance-etat-palestine"
+      ]
+    },
+    {
+      "candidate": "edouard-philippe",
+      "theme": "defense",
+      "questions": [
+        "defense-armes-ukraine"
+      ]
+    },
+    {
+      "candidate": "edouard-philippe",
+      "theme": "democratie",
+      "questions": [
+        "democratie-referendum-exceptionnel"
+      ]
+    },
+    {
+      "candidate": "edouard-philippe",
+      "theme": "institutions",
+      "questions": [
+        "institutions-competences-retour-etat-v2"
+      ]
+    },
+    {
+      "candidate": "edouard-philippe",
+      "theme": "societe",
+      "questions": [
+        "societe-aide-active-a-mourir"
+      ]
+    },
+    {
       "candidate": "juan-branco",
       "theme": "economie",
       "questions": [
@@ -11146,9 +11148,9 @@
       "candidate": "juan-branco",
       "theme": "international",
       "questions": [
+        "international-utiliser-avoirs-russes-geles",
         "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite",
-        "international-utiliser-avoirs-russes-geles"
+        "international-sortir-marche-europeen-electricite"
       ]
     },
     {
@@ -11206,12 +11208,12 @@
       "candidate": "bruno-retailleau",
       "theme": "international",
       "questions": [
-        "international-renegocier-traites-competences",
         "international-aide-developpement-0-7",
+        "international-renegocier-traites-competences",
         "international-quitter-commandement-otan",
+        "international-utiliser-avoirs-russes-geles",
         "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite",
-        "international-utiliser-avoirs-russes-geles"
+        "international-sortir-marche-europeen-electricite"
       ]
     },
     {
@@ -11240,8 +11242,8 @@
       "questions": [
         "transport-petites-lignes-maintenues",
         "transport-autoroutes-concedees-v2",
-        "transport-concurrence-ferroviaire",
-        "transport-subventionner-fret-ferroviaire"
+        "transport-subventionner-fret-ferroviaire",
+        "transport-concurrence-ferroviaire"
       ]
     },
     {
@@ -11334,9 +11336,9 @@
       "questions": [
         "international-aide-developpement-0-7",
         "international-quitter-commandement-otan",
+        "international-utiliser-avoirs-russes-geles",
         "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite",
-        "international-utiliser-avoirs-russes-geles"
+        "international-sortir-marche-europeen-electricite"
       ]
     },
     {
@@ -11345,8 +11347,8 @@
       "questions": [
         "transport-petites-lignes-maintenues",
         "transport-autoroutes-concedees-v2",
-        "transport-concurrence-ferroviaire",
-        "transport-subventionner-fret-ferroviaire"
+        "transport-subventionner-fret-ferroviaire",
+        "transport-concurrence-ferroviaire"
       ]
     },
     {
@@ -11354,8 +11356,8 @@
       "theme": "fiscalite",
       "questions": [
         "fiscalite-impot-fortune-retabli",
-        "fiscalite-taxe-benefices-exceptionnels",
-        "fiscalite-reduire-allegements-cotisations"
+        "fiscalite-reduire-allegements-cotisations",
+        "fiscalite-taxe-benefices-exceptionnels"
       ]
     },
     {
@@ -11403,8 +11405,8 @@
       "candidate": "david-lisnard",
       "theme": "environnement",
       "questions": [
-        "environnement-assouplir-artificialisation",
-        "environnement-taxe-carbone-importations"
+        "environnement-taxe-carbone-importations",
+        "environnement-assouplir-artificialisation"
       ]
     },
     {
@@ -11462,9 +11464,9 @@
       "theme": "economie",
       "questions": [
         "economie-baisse-depense-publique",
+        "economie-controle-rachats-etrangers",
         "economie-alleger-regles-entreprises",
         "economie-supprimer-agences-etat",
-        "economie-controle-rachats-etrangers",
         "economie-nationaliser-arcelormittal",
         "economie-privatiser-audiovisuel-public"
       ]
@@ -11473,9 +11475,9 @@
       "candidate": "fabien-roussel",
       "theme": "justice",
       "questions": [
+        "justice-peines-minimales-recidive",
         "justice-supprimer-reductions-automatiques",
         "justice-comparution-immediate-mineurs",
-        "justice-peines-minimales-recidive",
         "justice-majorite-penale-16-ans",
         "justice-sanction-financiere-parents"
       ]
@@ -11503,9 +11505,9 @@
       "candidate": "fabien-roussel",
       "theme": "international",
       "questions": [
+        "international-utiliser-avoirs-russes-geles",
         "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite",
-        "international-utiliser-avoirs-russes-geles"
+        "international-sortir-marche-europeen-electricite"
       ]
     },
     {
@@ -11588,9 +11590,9 @@
       "candidate": "florian-philippot",
       "theme": "international",
       "questions": [
+        "international-utiliser-avoirs-russes-geles",
         "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite",
-        "international-utiliser-avoirs-russes-geles"
+        "international-sortir-marche-europeen-electricite"
       ]
     },
     {
@@ -11711,9 +11713,9 @@
       "candidate": "eric-zemmour",
       "theme": "international",
       "questions": [
+        "international-utiliser-avoirs-russes-geles",
         "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite",
-        "international-utiliser-avoirs-russes-geles"
+        "international-sortir-marche-europeen-electricite"
       ]
     },
     {
@@ -11787,11 +11789,11 @@
       "candidate": "nicolas-dupont-aignan",
       "theme": "international",
       "questions": [
-        "international-renegocier-traites-competences",
         "international-aide-developpement-0-7",
+        "international-renegocier-traites-competences",
+        "international-utiliser-avoirs-russes-geles",
         "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite",
-        "international-utiliser-avoirs-russes-geles"
+        "international-sortir-marche-europeen-electricite"
       ]
     },
     {
@@ -11800,8 +11802,8 @@
       "questions": [
         "fiscalite-baisse-prelevements-obligatoires",
         "fiscalite-impot-fortune-retabli",
-        "fiscalite-taxe-benefices-exceptionnels",
-        "fiscalite-reduire-allegements-cotisations"
+        "fiscalite-reduire-allegements-cotisations",
+        "fiscalite-taxe-benefices-exceptionnels"
       ]
     },
     {
@@ -11827,17 +11829,17 @@
       "candidate": "nicolas-dupont-aignan",
       "theme": "sante",
       "questions": [
+        "sante-centres-sante-publics",
         "sante-hausse-franchises-medicales",
-        "sante-regulation-installation-medecins",
-        "sante-centres-sante-publics"
+        "sante-regulation-installation-medecins"
       ]
     },
     {
       "candidate": "nicolas-dupont-aignan",
       "theme": "agriculture",
       "questions": [
-        "agriculture-retenues-eau-irrigation",
-        "agriculture-pesticides-moitie-2030"
+        "agriculture-pesticides-moitie-2030",
+        "agriculture-retenues-eau-irrigation"
       ]
     },
     {
@@ -11962,18 +11964,18 @@
       "candidate": "marine-le-pen",
       "theme": "international",
       "questions": [
+        "international-utiliser-avoirs-russes-geles",
         "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite",
-        "international-utiliser-avoirs-russes-geles"
+        "international-sortir-marche-europeen-electricite"
       ]
     },
     {
       "candidate": "marine-le-pen",
       "theme": "sante",
       "questions": [
+        "sante-centres-sante-publics",
         "sante-hausse-franchises-medicales",
-        "sante-regulation-installation-medecins",
-        "sante-centres-sante-publics"
+        "sante-regulation-installation-medecins"
       ]
     },
     {
@@ -11981,8 +11983,8 @@
       "theme": "transport",
       "questions": [
         "transport-petites-lignes-maintenues",
-        "transport-concurrence-ferroviaire",
-        "transport-subventionner-fret-ferroviaire"
+        "transport-subventionner-fret-ferroviaire",
+        "transport-concurrence-ferroviaire"
       ]
     },
     {
@@ -12005,8 +12007,8 @@
       "candidate": "marine-le-pen",
       "theme": "environnement",
       "questions": [
-        "environnement-assouplir-artificialisation",
-        "environnement-taxe-carbone-importations"
+        "environnement-taxe-carbone-importations",
+        "environnement-assouplir-artificialisation"
       ]
     },
     {
@@ -12051,10 +12053,10 @@
       "theme": "immigration",
       "questions": [
         "immigration-regroupement-familial-ressources",
+        "immigration-amende-sejour-irregulier",
         "immigration-asile-examen-hors-europe-v2",
         "immigration-condamnes-perte-titre-sejour",
         "immigration-prestations-duree-residence",
-        "immigration-amende-sejour-irregulier",
         "immigration-voies-legales-travail-ue",
         "immigration-denoncer-accord-franco-algerien-1968",
         "immigration-francais-prioritaires-logement-social"
@@ -12083,9 +12085,9 @@
       "candidate": "jean-luc-melenchon",
       "theme": "international",
       "questions": [
+        "international-utiliser-avoirs-russes-geles",
         "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite",
-        "international-utiliser-avoirs-russes-geles"
+        "international-sortir-marche-europeen-electricite"
       ]
     },
     {
@@ -12155,8 +12157,8 @@
       "questions": [
         "economie-baisse-depense-publique",
         "economie-alleger-regles-entreprises",
-        "economie-supprimer-agences-etat",
         "economie-reduire-nombre-fonctionnaires",
+        "economie-supprimer-agences-etat",
         "economie-nationaliser-arcelormittal",
         "economie-privatiser-audiovisuel-public"
       ]
@@ -12165,9 +12167,9 @@
       "candidate": "marine-tondelier",
       "theme": "immigration",
       "questions": [
+        "immigration-amende-sejour-irregulier",
         "immigration-condamnes-perte-titre-sejour",
         "immigration-prestations-duree-residence",
-        "immigration-amende-sejour-irregulier",
         "immigration-visas-professions-qualifiees-v2",
         "immigration-denoncer-accord-franco-algerien-1968",
         "immigration-francais-prioritaires-logement-social"
@@ -12179,9 +12181,9 @@
       "questions": [
         "international-primaute-loi-nationale-v2",
         "international-quitter-commandement-otan",
+        "international-utiliser-avoirs-russes-geles",
         "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite",
-        "international-utiliser-avoirs-russes-geles"
+        "international-sortir-marche-europeen-electricite"
       ]
     },
     {
@@ -12189,8 +12191,8 @@
       "theme": "justice",
       "questions": [
         "justice-courtes-peines-alternatives",
-        "justice-supprimer-reductions-automatiques",
         "justice-peines-minimales-recidive",
+        "justice-supprimer-reductions-automatiques",
         "justice-sanction-financiere-parents"
       ]
     },
