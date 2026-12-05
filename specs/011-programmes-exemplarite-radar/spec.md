@@ -10,6 +10,8 @@
 
 Décisions du propriétaire (2026-12-05) : l'Exemplarité n'entre jamais dans le score (rubrique à part) ; une suspicion commence à l'enquête annoncée officiellement par le parquet.
 
+Décisions du propriétaire (2026-12-06, cadrage du plan) : confrontation **par critère** (chaque question d'Exemplarité porte un critère fermé ; une exigence exprimée fait apparaître, par candidat, les faits qui en relèvent, sans total ni classement) ; questions d'Exemplarité en **bloc final facultatif**, proposé en mode court comme complet avant les résultats.
+
 Contexte : le propriétaire annonce une **pause** du projet après cette spec ; elle sert de cadre de reprise. Elle ne remet pas en cause les specs 001 à 010, sauf mention explicite.
 
 ## Vocabulaire
