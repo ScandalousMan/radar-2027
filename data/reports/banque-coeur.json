@@ -2,31 +2,25 @@
   "declared": 18,
   "target": 15,
   "size": 100,
-  "atTarget": 3,
-  "saturated": 0,
+  "atTarget": 5,
+  "saturated": 4,
   "distribution": {
-    "0": 4,
-    "1": 3,
-    "2": 3,
-    "6": 3,
-    "7": 6,
-    "8": 15,
-    "9": 14,
-    "10": 22,
-    "11": 10,
-    "12": 6,
-    "13": 6,
-    "14": 5,
-    "15": 3
+    "0": 1,
+    "1": 4,
+    "2": 2,
+    "3": 3,
+    "6": 1,
+    "7": 4,
+    "8": 17,
+    "9": 9,
+    "10": 19,
+    "11": 12,
+    "12": 7,
+    "13": 8,
+    "14": 8,
+    "15": 5
   },
   "candidates": [
-    {
-      "id": "dominique-de-villepin",
-      "known": 0,
-      "review": 0,
-      "exhausted": 0,
-      "open": 100
-    },
     {
       "id": "delphine-batho",
       "known": 35,
@@ -35,11 +29,11 @@
       "open": 7
     },
     {
-      "id": "nathalie-arthaud",
+      "id": "dominique-de-villepin",
       "known": 38,
       "review": 0,
-      "exhausted": 28,
-      "open": 34
+      "exhausted": 51,
+      "open": 11
     },
     {
       "id": "anasse-kazib",
@@ -49,25 +43,18 @@
       "open": 11
     },
     {
+      "id": "nathalie-arthaud",
+      "known": 40,
+      "review": 0,
+      "exhausted": 58,
+      "open": 2
+    },
+    {
       "id": "gabriel-attal",
-      "known": 44,
+      "known": 49,
       "review": 0,
-      "exhausted": 12,
-      "open": 44
-    },
-    {
-      "id": "raphael-glucksmann",
-      "known": 44,
-      "review": 0,
-      "exhausted": 3,
-      "open": 53
-    },
-    {
-      "id": "francois-asselineau",
-      "known": 47,
-      "review": 0,
-      "exhausted": 31,
-      "open": 22
+      "exhausted": 45,
+      "open": 6
     },
     {
       "id": "edouard-philippe",
@@ -75,6 +62,20 @@
       "review": 0,
       "exhausted": 42,
       "open": 8
+    },
+    {
+      "id": "francois-asselineau",
+      "known": 50,
+      "review": 0,
+      "exhausted": 50,
+      "open": 0
+    },
+    {
+      "id": "raphael-glucksmann",
+      "known": 51,
+      "review": 0,
+      "exhausted": 43,
+      "open": 6
     },
     {
       "id": "juan-branco",
@@ -153,776 +154,776 @@
       "theme": "agriculture",
       "coverage": 10,
       "review": 0,
-      "exhausted": 1,
-      "open": 7
+      "exhausted": 3,
+      "open": 5
     },
     {
       "id": "agriculture-pesticides-moitie-2030",
       "theme": "agriculture",
-      "coverage": 10,
+      "coverage": 11,
       "review": 0,
-      "exhausted": 3,
-      "open": 5
+      "exhausted": 4,
+      "open": 3
     },
     {
       "id": "agriculture-prix-plancher-agricoles",
       "theme": "agriculture",
       "coverage": 10,
       "review": 0,
-      "exhausted": 3,
-      "open": 5
+      "exhausted": 4,
+      "open": 4
     },
     {
       "id": "agriculture-retenues-eau-irrigation",
       "theme": "agriculture",
       "coverage": 10,
       "review": 0,
-      "exhausted": 4,
-      "open": 4
+      "exhausted": 5,
+      "open": 3
     },
     {
       "id": "defense-armes-ukraine",
       "theme": "defense",
-      "coverage": 10,
+      "coverage": 11,
       "review": 0,
       "exhausted": 0,
-      "open": 8
+      "open": 7
     },
     {
       "id": "defense-dissuasion-protection-europe-v2",
       "theme": "defense",
-      "coverage": 7,
+      "coverage": 8,
       "review": 0,
-      "exhausted": 5,
-      "open": 6
+      "exhausted": 6,
+      "open": 4
     },
     {
       "id": "defense-reduire-budget-armees",
       "theme": "defense",
-      "coverage": 14,
-      "review": 0,
-      "exhausted": 0,
-      "open": 4
-    },
-    {
-      "id": "defense-renoncer-modernisation-dissuasion",
-      "theme": "defense",
-      "coverage": 9,
-      "review": 0,
-      "exhausted": 1,
-      "open": 8
-    },
-    {
-      "id": "democratie-champ-referendum-inchange",
-      "theme": "democratie",
-      "coverage": 8,
-      "review": 0,
-      "exhausted": 4,
-      "open": 6
-    },
-    {
-      "id": "democratie-referendum-exceptionnel",
-      "theme": "democratie",
-      "coverage": 12,
-      "review": 0,
-      "exhausted": 3,
-      "open": 3
-    },
-    {
-      "id": "democratie-referendum-initiative-citoyenne",
-      "theme": "democratie",
-      "coverage": 13,
-      "review": 0,
-      "exhausted": 2,
-      "open": 3
-    },
-    {
-      "id": "democratie-referendum-politique-immigration",
-      "theme": "democratie",
-      "coverage": 1,
-      "review": 0,
-      "exhausted": 4,
-      "open": 13
-    },
-    {
-      "id": "economie-accords-libre-echange",
-      "theme": "economie",
-      "coverage": 13,
-      "review": 0,
-      "exhausted": 2,
-      "open": 3
-    },
-    {
-      "id": "economie-alleger-regles-entreprises",
-      "theme": "economie",
-      "coverage": 10,
-      "review": 0,
-      "exhausted": 3,
-      "open": 5
-    },
-    {
-      "id": "economie-baisse-depense-publique",
-      "theme": "economie",
-      "coverage": 12,
-      "review": 0,
-      "exhausted": 1,
-      "open": 5
-    },
-    {
-      "id": "economie-controle-rachats-etrangers",
-      "theme": "economie",
-      "coverage": 11,
-      "review": 0,
-      "exhausted": 3,
-      "open": 4
-    },
-    {
-      "id": "economie-nationaliser-arcelormittal",
-      "theme": "economie",
-      "coverage": 1,
-      "review": 0,
-      "exhausted": 3,
-      "open": 14
-    },
-    {
-      "id": "economie-participations-etat-industrie",
-      "theme": "economie",
-      "coverage": 14,
-      "review": 0,
-      "exhausted": 1,
-      "open": 3
-    },
-    {
-      "id": "economie-privatiser-audiovisuel-public",
-      "theme": "economie",
-      "coverage": 0,
-      "review": 0,
-      "exhausted": 4,
-      "open": 14
-    },
-    {
-      "id": "economie-prix-energie-reglementes",
-      "theme": "economie",
-      "coverage": 11,
-      "review": 0,
-      "exhausted": 3,
-      "open": 4
-    },
-    {
-      "id": "economie-reduire-nombre-fonctionnaires",
-      "theme": "economie",
-      "coverage": 10,
-      "review": 0,
-      "exhausted": 0,
-      "open": 8
-    },
-    {
-      "id": "economie-supprimer-agences-etat",
-      "theme": "economie",
-      "coverage": 10,
-      "review": 0,
-      "exhausted": 3,
-      "open": 5
-    },
-    {
-      "id": "education-groupes-de-niveau-college",
-      "theme": "education",
-      "coverage": 7,
-      "review": 0,
-      "exhausted": 6,
-      "open": 5
-    },
-    {
-      "id": "education-postes-baisse-demographique",
-      "theme": "education",
-      "coverage": 9,
-      "review": 0,
-      "exhausted": 3,
-      "open": 6
-    },
-    {
-      "id": "education-salaires-enseignants-15-pourcent",
-      "theme": "education",
-      "coverage": 12,
-      "review": 0,
-      "exhausted": 1,
-      "open": 5
-    },
-    {
-      "id": "education-universite-sans-selection",
-      "theme": "education",
-      "coverage": 13,
-      "review": 0,
-      "exhausted": 1,
-      "open": 4
-    },
-    {
-      "id": "energie-accelerer-eolien-terrestre",
-      "theme": "energie",
-      "coverage": 12,
-      "review": 0,
-      "exhausted": 2,
-      "open": 4
-    },
-    {
-      "id": "energie-nouveaux-reacteurs-au-dela-epr2",
-      "theme": "energie",
-      "coverage": 14,
-      "review": 0,
-      "exhausted": 0,
-      "open": 4
-    },
-    {
-      "id": "energie-petits-reacteurs-modulaires",
-      "theme": "energie",
-      "coverage": 10,
-      "review": 0,
-      "exhausted": 3,
-      "open": 5
-    },
-    {
-      "id": "energie-reduire-part-nucleaire",
-      "theme": "energie",
       "coverage": 15,
       "review": 0,
       "exhausted": 0,
       "open": 3
     },
     {
-      "id": "energie-supprimer-aides-solaire-eolien",
-      "theme": "energie",
-      "coverage": 10,
-      "review": 0,
-      "exhausted": 3,
-      "open": 5
-    },
-    {
-      "id": "environnement-assouplir-artificialisation",
-      "theme": "environnement",
-      "coverage": 9,
-      "review": 0,
-      "exhausted": 4,
-      "open": 5
-    },
-    {
-      "id": "environnement-calendrier-logements-mal-isoles",
-      "theme": "environnement",
-      "coverage": 9,
+      "id": "defense-renoncer-modernisation-dissuasion",
+      "theme": "defense",
+      "coverage": 12,
       "review": 0,
       "exhausted": 2,
-      "open": 7
-    },
-    {
-      "id": "environnement-supprimer-zfe",
-      "theme": "environnement",
-      "coverage": 11,
-      "review": 0,
-      "exhausted": 4,
-      "open": 3
-    },
-    {
-      "id": "environnement-taxe-carbone-importations",
-      "theme": "environnement",
-      "coverage": 10,
-      "review": 0,
-      "exhausted": 3,
-      "open": 5
-    },
-    {
-      "id": "fiscalite-baisse-impot-societes",
-      "theme": "fiscalite",
-      "coverage": 9,
-      "review": 0,
-      "exhausted": 3,
-      "open": 6
-    },
-    {
-      "id": "fiscalite-baisse-prelevements-obligatoires",
-      "theme": "fiscalite",
-      "coverage": 11,
-      "review": 0,
-      "exhausted": 2,
-      "open": 5
-    },
-    {
-      "id": "fiscalite-impot-fortune-retabli",
-      "theme": "fiscalite",
-      "coverage": 11,
-      "review": 0,
-      "exhausted": 0,
-      "open": 7
-    },
-    {
-      "id": "fiscalite-reduire-allegements-cotisations",
-      "theme": "fiscalite",
-      "coverage": 11,
-      "review": 0,
-      "exhausted": 1,
-      "open": 6
-    },
-    {
-      "id": "fiscalite-reduire-droits-succession",
-      "theme": "fiscalite",
-      "coverage": 13,
-      "review": 0,
-      "exhausted": 2,
-      "open": 3
-    },
-    {
-      "id": "fiscalite-supprimer-impots-production",
-      "theme": "fiscalite",
-      "coverage": 9,
-      "review": 0,
-      "exhausted": 4,
-      "open": 5
-    },
-    {
-      "id": "fiscalite-taxe-benefices-exceptionnels",
-      "theme": "fiscalite",
-      "coverage": 11,
-      "review": 0,
-      "exhausted": 2,
-      "open": 5
-    },
-    {
-      "id": "immigration-ame-soins-urgents",
-      "theme": "immigration",
-      "coverage": 10,
-      "review": 0,
-      "exhausted": 4,
       "open": 4
     },
     {
-      "id": "immigration-amende-sejour-irregulier",
-      "theme": "immigration",
-      "coverage": 10,
-      "review": 0,
-      "exhausted": 4,
-      "open": 4
-    },
-    {
-      "id": "immigration-asile-examen-hors-europe-v2",
-      "theme": "immigration",
+      "id": "democratie-champ-referendum-inchange",
+      "theme": "democratie",
       "coverage": 9,
-      "review": 0,
-      "exhausted": 7,
-      "open": 2
-    },
-    {
-      "id": "immigration-condamnes-perte-titre-sejour",
-      "theme": "immigration",
-      "coverage": 9,
-      "review": 0,
-      "exhausted": 5,
-      "open": 4
-    },
-    {
-      "id": "immigration-denoncer-accord-franco-algerien-1968",
-      "theme": "immigration",
-      "coverage": 2,
-      "review": 0,
-      "exhausted": 3,
-      "open": 13
-    },
-    {
-      "id": "immigration-francais-prioritaires-logement-social",
-      "theme": "immigration",
-      "coverage": 2,
-      "review": 0,
-      "exhausted": 3,
-      "open": 13
-    },
-    {
-      "id": "immigration-prestations-duree-residence",
-      "theme": "immigration",
-      "coverage": 9,
-      "review": 0,
-      "exhausted": 4,
-      "open": 5
-    },
-    {
-      "id": "immigration-regroupement-familial-ressources",
-      "theme": "immigration",
-      "coverage": 13,
-      "review": 0,
-      "exhausted": 1,
-      "open": 4
-    },
-    {
-      "id": "immigration-regularisation-metiers-tension",
-      "theme": "immigration",
-      "coverage": 14,
-      "review": 0,
-      "exhausted": 1,
-      "open": 3
-    },
-    {
-      "id": "immigration-supprimer-droit-du-sol",
-      "theme": "immigration",
-      "coverage": 13,
-      "review": 0,
-      "exhausted": 3,
-      "open": 2
-    },
-    {
-      "id": "immigration-titre-sejour-longue-duree",
-      "theme": "immigration",
-      "coverage": 9,
-      "review": 0,
-      "exhausted": 5,
-      "open": 4
-    },
-    {
-      "id": "immigration-visas-professions-qualifiees-v2",
-      "theme": "immigration",
-      "coverage": 8,
-      "review": 0,
-      "exhausted": 4,
-      "open": 6
-    },
-    {
-      "id": "immigration-voies-legales-travail-ue",
-      "theme": "immigration",
-      "coverage": 8,
       "review": 0,
       "exhausted": 6,
-      "open": 4
-    },
-    {
-      "id": "immigration-vote-local-etrangers-v2",
-      "theme": "immigration",
-      "coverage": 8,
-      "review": 0,
-      "exhausted": 7,
       "open": 3
     },
     {
-      "id": "institutions-autonomie-fiscale-collectivites",
-      "theme": "institutions",
-      "coverage": 6,
-      "review": 0,
-      "exhausted": 2,
-      "open": 10
-    },
-    {
-      "id": "institutions-competences-retour-etat-v2",
-      "theme": "institutions",
-      "coverage": 10,
-      "review": 0,
-      "exhausted": 2,
-      "open": 6
-    },
-    {
-      "id": "institutions-proportionnelle-legislatives",
-      "theme": "institutions",
-      "coverage": 11,
-      "review": 0,
-      "exhausted": 2,
-      "open": 5
-    },
-    {
-      "id": "institutions-supprimer-senat",
-      "theme": "institutions",
-      "coverage": 7,
-      "review": 0,
-      "exhausted": 3,
-      "open": 8
-    },
-    {
-      "id": "international-aide-developpement-0-7",
-      "theme": "international",
-      "coverage": 9,
-      "review": 0,
-      "exhausted": 2,
-      "open": 7
-    },
-    {
-      "id": "international-primaute-loi-nationale-v2",
-      "theme": "international",
-      "coverage": 10,
-      "review": 0,
-      "exhausted": 3,
-      "open": 5
-    },
-    {
-      "id": "international-quitter-commandement-otan",
-      "theme": "international",
-      "coverage": 8,
-      "review": 0,
-      "exhausted": 2,
-      "open": 8
-    },
-    {
-      "id": "international-reconnaissance-etat-palestine",
-      "theme": "international",
-      "coverage": 0,
-      "review": 0,
-      "exhausted": 2,
-      "open": 16
-    },
-    {
-      "id": "international-renegocier-traites-competences",
-      "theme": "international",
-      "coverage": 9,
-      "review": 0,
-      "exhausted": 2,
-      "open": 7
-    },
-    {
-      "id": "international-sortir-marche-europeen-electricite",
-      "theme": "international",
-      "coverage": 0,
-      "review": 0,
-      "exhausted": 3,
-      "open": 15
-    },
-    {
-      "id": "international-utiliser-avoirs-russes-geles",
-      "theme": "international",
-      "coverage": 1,
-      "review": 0,
-      "exhausted": 2,
-      "open": 15
-    },
-    {
-      "id": "justice-arret-construction-prisons",
-      "theme": "justice",
-      "coverage": 11,
-      "review": 0,
-      "exhausted": 2,
-      "open": 5
-    },
-    {
-      "id": "justice-comparution-immediate-mineurs",
-      "theme": "justice",
-      "coverage": 9,
-      "review": 0,
-      "exhausted": 3,
-      "open": 6
-    },
-    {
-      "id": "justice-courtes-peines-alternatives",
-      "theme": "justice",
-      "coverage": 10,
-      "review": 0,
-      "exhausted": 3,
-      "open": 5
-    },
-    {
-      "id": "justice-majorite-penale-16-ans",
-      "theme": "justice",
-      "coverage": 8,
-      "review": 0,
-      "exhausted": 6,
-      "open": 4
-    },
-    {
-      "id": "justice-peines-minimales-recidive",
-      "theme": "justice",
-      "coverage": 10,
-      "review": 0,
-      "exhausted": 2,
-      "open": 6
-    },
-    {
-      "id": "justice-sanction-financiere-parents",
-      "theme": "justice",
-      "coverage": 8,
-      "review": 0,
-      "exhausted": 4,
-      "open": 6
-    },
-    {
-      "id": "justice-supprimer-reductions-automatiques",
-      "theme": "justice",
-      "coverage": 10,
-      "review": 0,
-      "exhausted": 3,
-      "open": 5
-    },
-    {
-      "id": "numerique-assouplir-regles-ia",
-      "theme": "numerique",
-      "coverage": 7,
-      "review": 0,
-      "exhausted": 6,
-      "open": 5
-    },
-    {
-      "id": "numerique-donnees-sante-hebergeurs-europeens",
-      "theme": "numerique",
-      "coverage": 6,
-      "review": 0,
-      "exhausted": 4,
-      "open": 8
-    },
-    {
-      "id": "numerique-logiciels-libres-administration",
-      "theme": "numerique",
+      "id": "democratie-referendum-exceptionnel",
+      "theme": "democratie",
       "coverage": 14,
       "review": 0,
       "exhausted": 3,
       "open": 1
     },
     {
-      "id": "numerique-taxe-plateformes",
-      "theme": "numerique",
-      "coverage": 8,
-      "review": 0,
-      "exhausted": 8,
-      "open": 2
-    },
-    {
-      "id": "sante-centres-sante-publics",
-      "theme": "sante",
-      "coverage": 8,
+      "id": "democratie-referendum-initiative-citoyenne",
+      "theme": "democratie",
+      "coverage": 14,
       "review": 0,
       "exhausted": 3,
-      "open": 7
+      "open": 1
     },
     {
-      "id": "sante-hausse-franchises-medicales",
-      "theme": "sante",
-      "coverage": 8,
+      "id": "democratie-referendum-politique-immigration",
+      "theme": "democratie",
+      "coverage": 1,
       "review": 0,
       "exhausted": 7,
-      "open": 3
+      "open": 10
     },
     {
-      "id": "sante-production-publique-medicaments",
-      "theme": "sante",
-      "coverage": 8,
-      "review": 0,
-      "exhausted": 8,
-      "open": 2
-    },
-    {
-      "id": "sante-regulation-installation-medecins",
-      "theme": "sante",
-      "coverage": 8,
-      "review": 0,
-      "exhausted": 5,
-      "open": 5
-    },
-    {
-      "id": "securite-hausse-effectifs-police",
-      "theme": "securite",
-      "coverage": 7,
-      "review": 0,
-      "exhausted": 7,
-      "open": 4
-    },
-    {
-      "id": "securite-pouvoirs-polices-municipales",
-      "theme": "securite",
-      "coverage": 7,
-      "review": 0,
-      "exhausted": 8,
-      "open": 3
-    },
-    {
-      "id": "securite-recepisse-controles-identite",
-      "theme": "securite",
-      "coverage": 6,
-      "review": 0,
-      "exhausted": 4,
-      "open": 8
-    },
-    {
-      "id": "securite-reconnaissance-faciale-police",
-      "theme": "securite",
-      "coverage": 8,
-      "review": 0,
-      "exhausted": 7,
-      "open": 3
-    },
-    {
-      "id": "societe-aide-active-a-mourir",
-      "theme": "societe",
-      "coverage": 10,
-      "review": 0,
-      "exhausted": 4,
-      "open": 4
-    },
-    {
-      "id": "societe-interdire-voile-mineures-espace-public",
-      "theme": "societe",
-      "coverage": 2,
+      "id": "economie-accords-libre-echange",
+      "theme": "economie",
+      "coverage": 14,
       "review": 0,
       "exhausted": 3,
-      "open": 13
+      "open": 1
     },
     {
-      "id": "societe-signes-religieux-competitions-sportives",
-      "theme": "societe",
-      "coverage": 0,
-      "review": 0,
-      "exhausted": 3,
-      "open": 15
-    },
-    {
-      "id": "societe-signes-religieux-universite",
-      "theme": "societe",
-      "coverage": 8,
-      "review": 0,
-      "exhausted": 7,
-      "open": 3
-    },
-    {
-      "id": "societe-uniforme-ecole-publique",
-      "theme": "societe",
+      "id": "economie-alleger-regles-entreprises",
+      "theme": "economie",
       "coverage": 10,
       "review": 0,
       "exhausted": 5,
       "open": 3
     },
     {
-      "id": "transport-autoroutes-concedees-v2",
-      "theme": "transport",
-      "coverage": 10,
+      "id": "economie-baisse-depense-publique",
+      "theme": "economie",
+      "coverage": 13,
+      "review": 0,
+      "exhausted": 3,
+      "open": 2
+    },
+    {
+      "id": "economie-controle-rachats-etrangers",
+      "theme": "economie",
+      "coverage": 12,
+      "review": 0,
+      "exhausted": 4,
+      "open": 2
+    },
+    {
+      "id": "economie-nationaliser-arcelormittal",
+      "theme": "economie",
+      "coverage": 1,
+      "review": 0,
+      "exhausted": 7,
+      "open": 10
+    },
+    {
+      "id": "economie-participations-etat-industrie",
+      "theme": "economie",
+      "coverage": 15,
       "review": 0,
       "exhausted": 1,
-      "open": 7
+      "open": 2
     },
     {
-      "id": "transport-concurrence-ferroviaire",
-      "theme": "transport",
-      "coverage": 8,
+      "id": "economie-privatiser-audiovisuel-public",
+      "theme": "economie",
+      "coverage": 2,
       "review": 0,
-      "exhausted": 3,
-      "open": 7
+      "exhausted": 6,
+      "open": 10
     },
     {
-      "id": "transport-petites-lignes-maintenues",
-      "theme": "transport",
+      "id": "economie-prix-energie-reglementes",
+      "theme": "economie",
+      "coverage": 12,
+      "review": 0,
+      "exhausted": 5,
+      "open": 1
+    },
+    {
+      "id": "economie-reduire-nombre-fonctionnaires",
+      "theme": "economie",
       "coverage": 12,
       "review": 0,
       "exhausted": 1,
       "open": 5
     },
     {
+      "id": "economie-supprimer-agences-etat",
+      "theme": "economie",
+      "coverage": 10,
+      "review": 0,
+      "exhausted": 6,
+      "open": 2
+    },
+    {
+      "id": "education-groupes-de-niveau-college",
+      "theme": "education",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 8,
+      "open": 2
+    },
+    {
+      "id": "education-postes-baisse-demographique",
+      "theme": "education",
+      "coverage": 10,
+      "review": 0,
+      "exhausted": 4,
+      "open": 4
+    },
+    {
+      "id": "education-salaires-enseignants-15-pourcent",
+      "theme": "education",
+      "coverage": 14,
+      "review": 0,
+      "exhausted": 2,
+      "open": 2
+    },
+    {
+      "id": "education-universite-sans-selection",
+      "theme": "education",
+      "coverage": 13,
+      "review": 0,
+      "exhausted": 4,
+      "open": 1
+    },
+    {
+      "id": "energie-accelerer-eolien-terrestre",
+      "theme": "energie",
+      "coverage": 13,
+      "review": 0,
+      "exhausted": 3,
+      "open": 2
+    },
+    {
+      "id": "energie-nouveaux-reacteurs-au-dela-epr2",
+      "theme": "energie",
+      "coverage": 14,
+      "review": 0,
+      "exhausted": 2,
+      "open": 2
+    },
+    {
+      "id": "energie-petits-reacteurs-modulaires",
+      "theme": "energie",
+      "coverage": 10,
+      "review": 0,
+      "exhausted": 6,
+      "open": 2
+    },
+    {
+      "id": "energie-reduire-part-nucleaire",
+      "theme": "energie",
+      "coverage": 15,
+      "review": 0,
+      "exhausted": 3,
+      "open": 0
+    },
+    {
+      "id": "energie-supprimer-aides-solaire-eolien",
+      "theme": "energie",
+      "coverage": 11,
+      "review": 0,
+      "exhausted": 5,
+      "open": 2
+    },
+    {
+      "id": "environnement-assouplir-artificialisation",
+      "theme": "environnement",
+      "coverage": 10,
+      "review": 0,
+      "exhausted": 5,
+      "open": 3
+    },
+    {
+      "id": "environnement-calendrier-logements-mal-isoles",
+      "theme": "environnement",
+      "coverage": 9,
+      "review": 0,
+      "exhausted": 7,
+      "open": 2
+    },
+    {
+      "id": "environnement-supprimer-zfe",
+      "theme": "environnement",
+      "coverage": 11,
+      "review": 0,
+      "exhausted": 6,
+      "open": 1
+    },
+    {
+      "id": "environnement-taxe-carbone-importations",
+      "theme": "environnement",
+      "coverage": 11,
+      "review": 0,
+      "exhausted": 3,
+      "open": 4
+    },
+    {
+      "id": "fiscalite-baisse-impot-societes",
+      "theme": "fiscalite",
+      "coverage": 9,
+      "review": 0,
+      "exhausted": 6,
+      "open": 3
+    },
+    {
+      "id": "fiscalite-baisse-prelevements-obligatoires",
+      "theme": "fiscalite",
+      "coverage": 12,
+      "review": 0,
+      "exhausted": 3,
+      "open": 3
+    },
+    {
+      "id": "fiscalite-impot-fortune-retabli",
+      "theme": "fiscalite",
+      "coverage": 13,
+      "review": 0,
+      "exhausted": 1,
+      "open": 4
+    },
+    {
+      "id": "fiscalite-reduire-allegements-cotisations",
+      "theme": "fiscalite",
+      "coverage": 12,
+      "review": 0,
+      "exhausted": 3,
+      "open": 3
+    },
+    {
+      "id": "fiscalite-reduire-droits-succession",
+      "theme": "fiscalite",
+      "coverage": 13,
+      "review": 0,
+      "exhausted": 3,
+      "open": 2
+    },
+    {
+      "id": "fiscalite-supprimer-impots-production",
+      "theme": "fiscalite",
+      "coverage": 10,
+      "review": 0,
+      "exhausted": 5,
+      "open": 3
+    },
+    {
+      "id": "fiscalite-taxe-benefices-exceptionnels",
+      "theme": "fiscalite",
+      "coverage": 11,
+      "review": 0,
+      "exhausted": 3,
+      "open": 4
+    },
+    {
+      "id": "immigration-ame-soins-urgents",
+      "theme": "immigration",
+      "coverage": 10,
+      "review": 0,
+      "exhausted": 6,
+      "open": 2
+    },
+    {
+      "id": "immigration-amende-sejour-irregulier",
+      "theme": "immigration",
+      "coverage": 10,
+      "review": 0,
+      "exhausted": 6,
+      "open": 2
+    },
+    {
+      "id": "immigration-asile-examen-hors-europe-v2",
+      "theme": "immigration",
+      "coverage": 10,
+      "review": 0,
+      "exhausted": 7,
+      "open": 1
+    },
+    {
+      "id": "immigration-condamnes-perte-titre-sejour",
+      "theme": "immigration",
+      "coverage": 9,
+      "review": 0,
+      "exhausted": 7,
+      "open": 2
+    },
+    {
+      "id": "immigration-denoncer-accord-franco-algerien-1968",
+      "theme": "immigration",
+      "coverage": 3,
+      "review": 0,
+      "exhausted": 5,
+      "open": 10
+    },
+    {
+      "id": "immigration-francais-prioritaires-logement-social",
+      "theme": "immigration",
+      "coverage": 3,
+      "review": 0,
+      "exhausted": 5,
+      "open": 10
+    },
+    {
+      "id": "immigration-prestations-duree-residence",
+      "theme": "immigration",
+      "coverage": 9,
+      "review": 0,
+      "exhausted": 7,
+      "open": 2
+    },
+    {
+      "id": "immigration-regroupement-familial-ressources",
+      "theme": "immigration",
+      "coverage": 13,
+      "review": 0,
+      "exhausted": 3,
+      "open": 2
+    },
+    {
+      "id": "immigration-regularisation-metiers-tension",
+      "theme": "immigration",
+      "coverage": 14,
+      "review": 0,
+      "exhausted": 2,
+      "open": 2
+    },
+    {
+      "id": "immigration-supprimer-droit-du-sol",
+      "theme": "immigration",
+      "coverage": 14,
+      "review": 0,
+      "exhausted": 4,
+      "open": 0
+    },
+    {
+      "id": "immigration-titre-sejour-longue-duree",
+      "theme": "immigration",
+      "coverage": 9,
+      "review": 0,
+      "exhausted": 7,
+      "open": 2
+    },
+    {
+      "id": "immigration-visas-professions-qualifiees-v2",
+      "theme": "immigration",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 6,
+      "open": 4
+    },
+    {
+      "id": "immigration-voies-legales-travail-ue",
+      "theme": "immigration",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 7,
+      "open": 3
+    },
+    {
+      "id": "immigration-vote-local-etrangers-v2",
+      "theme": "immigration",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 8,
+      "open": 2
+    },
+    {
+      "id": "institutions-autonomie-fiscale-collectivites",
+      "theme": "institutions",
+      "coverage": 7,
+      "review": 0,
+      "exhausted": 5,
+      "open": 6
+    },
+    {
+      "id": "institutions-competences-retour-etat-v2",
+      "theme": "institutions",
+      "coverage": 10,
+      "review": 0,
+      "exhausted": 3,
+      "open": 5
+    },
+    {
+      "id": "institutions-proportionnelle-legislatives",
+      "theme": "institutions",
+      "coverage": 11,
+      "review": 0,
+      "exhausted": 4,
+      "open": 3
+    },
+    {
+      "id": "institutions-supprimer-senat",
+      "theme": "institutions",
+      "coverage": 7,
+      "review": 0,
+      "exhausted": 6,
+      "open": 5
+    },
+    {
+      "id": "international-aide-developpement-0-7",
+      "theme": "international",
+      "coverage": 10,
+      "review": 0,
+      "exhausted": 4,
+      "open": 4
+    },
+    {
+      "id": "international-primaute-loi-nationale-v2",
+      "theme": "international",
+      "coverage": 11,
+      "review": 0,
+      "exhausted": 5,
+      "open": 2
+    },
+    {
+      "id": "international-quitter-commandement-otan",
+      "theme": "international",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 6,
+      "open": 4
+    },
+    {
+      "id": "international-reconnaissance-etat-palestine",
+      "theme": "international",
+      "coverage": 1,
+      "review": 0,
+      "exhausted": 5,
+      "open": 12
+    },
+    {
+      "id": "international-renegocier-traites-competences",
+      "theme": "international",
+      "coverage": 10,
+      "review": 0,
+      "exhausted": 3,
+      "open": 5
+    },
+    {
+      "id": "international-sortir-marche-europeen-electricite",
+      "theme": "international",
+      "coverage": 1,
+      "review": 0,
+      "exhausted": 6,
+      "open": 11
+    },
+    {
+      "id": "international-utiliser-avoirs-russes-geles",
+      "theme": "international",
+      "coverage": 3,
+      "review": 0,
+      "exhausted": 4,
+      "open": 11
+    },
+    {
+      "id": "justice-arret-construction-prisons",
+      "theme": "justice",
+      "coverage": 11,
+      "review": 0,
+      "exhausted": 6,
+      "open": 1
+    },
+    {
+      "id": "justice-comparution-immediate-mineurs",
+      "theme": "justice",
+      "coverage": 9,
+      "review": 0,
+      "exhausted": 6,
+      "open": 3
+    },
+    {
+      "id": "justice-courtes-peines-alternatives",
+      "theme": "justice",
+      "coverage": 11,
+      "review": 0,
+      "exhausted": 3,
+      "open": 4
+    },
+    {
+      "id": "justice-majorite-penale-16-ans",
+      "theme": "justice",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 9,
+      "open": 1
+    },
+    {
+      "id": "justice-peines-minimales-recidive",
+      "theme": "justice",
+      "coverage": 10,
+      "review": 0,
+      "exhausted": 5,
+      "open": 3
+    },
+    {
+      "id": "justice-sanction-financiere-parents",
+      "theme": "justice",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 6,
+      "open": 4
+    },
+    {
+      "id": "justice-supprimer-reductions-automatiques",
+      "theme": "justice",
+      "coverage": 10,
+      "review": 0,
+      "exhausted": 5,
+      "open": 3
+    },
+    {
+      "id": "numerique-assouplir-regles-ia",
+      "theme": "numerique",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 7,
+      "open": 3
+    },
+    {
+      "id": "numerique-donnees-sante-hebergeurs-europeens",
+      "theme": "numerique",
+      "coverage": 6,
+      "review": 0,
+      "exhausted": 8,
+      "open": 4
+    },
+    {
+      "id": "numerique-logiciels-libres-administration",
+      "theme": "numerique",
+      "coverage": 14,
+      "review": 0,
+      "exhausted": 4,
+      "open": 0
+    },
+    {
+      "id": "numerique-taxe-plateformes",
+      "theme": "numerique",
+      "coverage": 9,
+      "review": 0,
+      "exhausted": 9,
+      "open": 0
+    },
+    {
+      "id": "sante-centres-sante-publics",
+      "theme": "sante",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 5,
+      "open": 5
+    },
+    {
+      "id": "sante-hausse-franchises-medicales",
+      "theme": "sante",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 8,
+      "open": 2
+    },
+    {
+      "id": "sante-production-publique-medicaments",
+      "theme": "sante",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 10,
+      "open": 0
+    },
+    {
+      "id": "sante-regulation-installation-medecins",
+      "theme": "sante",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 7,
+      "open": 3
+    },
+    {
+      "id": "securite-hausse-effectifs-police",
+      "theme": "securite",
+      "coverage": 7,
+      "review": 0,
+      "exhausted": 8,
+      "open": 3
+    },
+    {
+      "id": "securite-pouvoirs-polices-municipales",
+      "theme": "securite",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 8,
+      "open": 2
+    },
+    {
+      "id": "securite-recepisse-controles-identite",
+      "theme": "securite",
+      "coverage": 7,
+      "review": 0,
+      "exhausted": 5,
+      "open": 6
+    },
+    {
+      "id": "securite-reconnaissance-faciale-police",
+      "theme": "securite",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 8,
+      "open": 2
+    },
+    {
+      "id": "societe-aide-active-a-mourir",
+      "theme": "societe",
+      "coverage": 11,
+      "review": 0,
+      "exhausted": 6,
+      "open": 1
+    },
+    {
+      "id": "societe-interdire-voile-mineures-espace-public",
+      "theme": "societe",
+      "coverage": 2,
+      "review": 0,
+      "exhausted": 5,
+      "open": 11
+    },
+    {
+      "id": "societe-signes-religieux-competitions-sportives",
+      "theme": "societe",
+      "coverage": 0,
+      "review": 0,
+      "exhausted": 7,
+      "open": 11
+    },
+    {
+      "id": "societe-signes-religieux-universite",
+      "theme": "societe",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 9,
+      "open": 1
+    },
+    {
+      "id": "societe-uniforme-ecole-publique",
+      "theme": "societe",
+      "coverage": 10,
+      "review": 0,
+      "exhausted": 6,
+      "open": 2
+    },
+    {
+      "id": "transport-autoroutes-concedees-v2",
+      "theme": "transport",
+      "coverage": 11,
+      "review": 0,
+      "exhausted": 3,
+      "open": 4
+    },
+    {
+      "id": "transport-concurrence-ferroviaire",
+      "theme": "transport",
+      "coverage": 8,
+      "review": 0,
+      "exhausted": 6,
+      "open": 4
+    },
+    {
+      "id": "transport-petites-lignes-maintenues",
+      "theme": "transport",
+      "coverage": 13,
+      "review": 0,
+      "exhausted": 2,
+      "open": 3
+    },
+    {
       "id": "transport-subventionner-fret-ferroviaire",
       "theme": "transport",
       "coverage": 9,
       "review": 0,
-      "exhausted": 1,
-      "open": 8
+      "exhausted": 3,
+      "open": 6
     },
     {
       "id": "travail-durcir-indemnisation-chomage",
       "theme": "travail",
       "coverage": 15,
       "review": 0,
-      "exhausted": 0,
-      "open": 3
+      "exhausted": 1,
+      "open": 2
     },
     {
       "id": "travail-duree-travail-accord-entreprise",
       "theme": "travail",
       "coverage": 10,
       "review": 0,
-      "exhausted": 3,
-      "open": 5
+      "exhausted": 4,
+      "open": 4
     },
     {
       "id": "travail-retraite-au-dela-64-ans",
@@ -935,18 +936,18 @@
     {
       "id": "travail-retraite-capitalisation",
       "theme": "travail",
-      "coverage": 12,
+      "coverage": 13,
       "review": 0,
-      "exhausted": 3,
-      "open": 3
+      "exhausted": 4,
+      "open": 1
     },
     {
       "id": "travail-smic-au-dela-inflation",
       "theme": "travail",
-      "coverage": 11,
+      "coverage": 12,
       "review": 0,
-      "exhausted": 1,
-      "open": 6
+      "exhausted": 2,
+      "open": 4
     }
   ],
   "pairs": [
@@ -999,7 +1000,8 @@
     {
       "question": "agriculture-alleger-normes-agricoles",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "agriculture-alleger-normes-agricoles",
@@ -1029,7 +1031,8 @@
     {
       "question": "agriculture-alleger-normes-agricoles",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "agriculture-alleger-normes-agricoles",
@@ -1065,7 +1068,7 @@
     {
       "question": "agriculture-pesticides-moitie-2030",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "agriculture-pesticides-moitie-2030",
@@ -1122,7 +1125,8 @@
     {
       "question": "agriculture-pesticides-moitie-2030",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "agriculture-pesticides-moitie-2030",
@@ -1215,7 +1219,8 @@
     {
       "question": "agriculture-prix-plancher-agricoles",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "agriculture-prix-plancher-agricoles",
@@ -1251,7 +1256,8 @@
     {
       "question": "agriculture-retenues-eau-irrigation",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-d"
     },
     {
       "question": "agriculture-retenues-eau-irrigation",
@@ -1344,7 +1350,7 @@
     {
       "question": "defense-armes-ukraine",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "defense-armes-ukraine",
@@ -1436,7 +1442,7 @@
     {
       "question": "defense-dissuasion-protection-europe-v2",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "defense-dissuasion-protection-europe-v2",
@@ -1462,7 +1468,8 @@
     {
       "question": "defense-dissuasion-protection-europe-v2",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "defense-dissuasion-protection-europe-v2",
@@ -1529,7 +1536,7 @@
     {
       "question": "defense-reduire-budget-armees",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "defense-reduire-budget-armees",
@@ -1620,7 +1627,7 @@
     {
       "question": "defense-renoncer-modernisation-dissuasion",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "defense-renoncer-modernisation-dissuasion",
@@ -1650,7 +1657,7 @@
     {
       "question": "defense-renoncer-modernisation-dissuasion",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "defense-renoncer-modernisation-dissuasion",
@@ -1675,7 +1682,8 @@
     {
       "question": "defense-renoncer-modernisation-dissuasion",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "defense-renoncer-modernisation-dissuasion",
@@ -1685,7 +1693,7 @@
     {
       "question": "defense-renoncer-modernisation-dissuasion",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "democratie-champ-referendum-inchange",
@@ -1712,7 +1720,7 @@
     {
       "question": "democratie-champ-referendum-inchange",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "democratie-champ-referendum-inchange",
@@ -1743,7 +1751,8 @@
     {
       "question": "democratie-champ-referendum-inchange",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "democratie-champ-referendum-inchange",
@@ -1779,7 +1788,8 @@
     {
       "question": "democratie-champ-referendum-inchange",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "democratie-referendum-exceptionnel",
@@ -1806,7 +1816,7 @@
     {
       "question": "democratie-referendum-exceptionnel",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "democratie-referendum-exceptionnel",
@@ -1836,7 +1846,7 @@
     {
       "question": "democratie-referendum-exceptionnel",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "democratie-referendum-exceptionnel",
@@ -1899,7 +1909,7 @@
     {
       "question": "democratie-referendum-initiative-citoyenne",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "democratie-referendum-initiative-citoyenne",
@@ -1929,7 +1939,8 @@
     {
       "question": "democratie-referendum-initiative-citoyenne",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "democratie-referendum-initiative-citoyenne",
@@ -1991,7 +2002,8 @@
     {
       "question": "democratie-referendum-politique-immigration",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-a"
     },
     {
       "question": "democratie-referendum-politique-immigration",
@@ -2022,7 +2034,8 @@
     {
       "question": "democratie-referendum-politique-immigration",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "democratie-referendum-politique-immigration",
@@ -2058,7 +2071,8 @@
     {
       "question": "democratie-referendum-politique-immigration",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "economie-accords-libre-echange",
@@ -2115,7 +2129,8 @@
     {
       "question": "economie-accords-libre-echange",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "economie-accords-libre-echange",
@@ -2140,7 +2155,7 @@
     {
       "question": "economie-accords-libre-echange",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-accords-libre-echange",
@@ -2177,7 +2192,8 @@
     {
       "question": "economie-alleger-regles-entreprises",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-b"
     },
     {
       "question": "economie-alleger-regles-entreprises",
@@ -2243,7 +2259,8 @@
     {
       "question": "economie-alleger-regles-entreprises",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "economie-baisse-depense-publique",
@@ -2269,7 +2286,7 @@
     {
       "question": "economie-baisse-depense-publique",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-baisse-depense-publique",
@@ -2294,7 +2311,8 @@
     {
       "question": "economie-baisse-depense-publique",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "economie-baisse-depense-publique",
@@ -2334,7 +2352,8 @@
     {
       "question": "economie-baisse-depense-publique",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "economie-controle-rachats-etrangers",
@@ -2361,7 +2380,7 @@
     {
       "question": "economie-controle-rachats-etrangers",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-controle-rachats-etrangers",
@@ -2417,7 +2436,8 @@
     {
       "question": "economie-controle-rachats-etrangers",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "economie-controle-rachats-etrangers",
@@ -2454,7 +2474,8 @@
     {
       "question": "economie-nationaliser-arcelormittal",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-b"
     },
     {
       "question": "economie-nationaliser-arcelormittal",
@@ -2480,12 +2501,14 @@
     {
       "question": "economie-nationaliser-arcelormittal",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "economie-nationaliser-arcelormittal",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "economie-nationaliser-arcelormittal",
@@ -2520,7 +2543,8 @@
     {
       "question": "economie-nationaliser-arcelormittal",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "economie-participations-etat-industrie",
@@ -2545,7 +2569,7 @@
     {
       "question": "economie-participations-etat-industrie",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-participations-etat-industrie",
@@ -2638,7 +2662,7 @@
     {
       "question": "economie-privatiser-audiovisuel-public",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-privatiser-audiovisuel-public",
@@ -2664,12 +2688,14 @@
     {
       "question": "economie-privatiser-audiovisuel-public",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "economie-privatiser-audiovisuel-public",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "economie-privatiser-audiovisuel-public",
@@ -2705,7 +2731,7 @@
     {
       "question": "economie-privatiser-audiovisuel-public",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-prix-energie-reglementes",
@@ -2732,7 +2758,7 @@
     {
       "question": "economie-prix-energie-reglementes",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-prix-energie-reglementes",
@@ -2763,7 +2789,8 @@
     {
       "question": "economie-prix-energie-reglementes",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "economie-prix-energie-reglementes",
@@ -2788,7 +2815,8 @@
     {
       "question": "economie-prix-energie-reglementes",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "economie-prix-energie-reglementes",
@@ -2823,7 +2851,7 @@
     {
       "question": "economie-reduire-nombre-fonctionnaires",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-reduire-nombre-fonctionnaires",
@@ -2848,7 +2876,7 @@
     {
       "question": "economie-reduire-nombre-fonctionnaires",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-reduire-nombre-fonctionnaires",
@@ -2888,7 +2916,8 @@
     {
       "question": "economie-reduire-nombre-fonctionnaires",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "economie-supprimer-agences-etat",
@@ -2915,7 +2944,8 @@
     {
       "question": "economie-supprimer-agences-etat",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-b"
     },
     {
       "question": "economie-supprimer-agences-etat",
@@ -2940,7 +2970,8 @@
     {
       "question": "economie-supprimer-agences-etat",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "economie-supprimer-agences-etat",
@@ -2981,7 +3012,8 @@
     {
       "question": "economie-supprimer-agences-etat",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "education-groupes-de-niveau-college",
@@ -3008,7 +3040,7 @@
     {
       "question": "education-groupes-de-niveau-college",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "education-groupes-de-niveau-college",
@@ -3067,7 +3099,8 @@
     {
       "question": "education-groupes-de-niveau-college",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "education-groupes-de-niveau-college",
@@ -3077,7 +3110,8 @@
     {
       "question": "education-groupes-de-niveau-college",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "education-postes-baisse-demographique",
@@ -3103,7 +3137,8 @@
     {
       "question": "education-postes-baisse-demographique",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-d"
     },
     {
       "question": "education-postes-baisse-demographique",
@@ -3130,7 +3165,7 @@
     {
       "question": "education-postes-baisse-demographique",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "education-postes-baisse-demographique",
@@ -3196,7 +3231,7 @@
     {
       "question": "education-salaires-enseignants-15-pourcent",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "education-salaires-enseignants-15-pourcent",
@@ -3226,7 +3261,8 @@
     {
       "question": "education-salaires-enseignants-15-pourcent",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "education-salaires-enseignants-15-pourcent",
@@ -3261,7 +3297,7 @@
     {
       "question": "education-salaires-enseignants-15-pourcent",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "education-universite-sans-selection",
@@ -3286,7 +3322,8 @@
     {
       "question": "education-universite-sans-selection",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-d"
     },
     {
       "question": "education-universite-sans-selection",
@@ -3342,7 +3379,8 @@
     {
       "question": "education-universite-sans-selection",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "education-universite-sans-selection",
@@ -3352,7 +3390,8 @@
     {
       "question": "education-universite-sans-selection",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "energie-accelerer-eolien-terrestre",
@@ -3378,7 +3417,7 @@
     {
       "question": "energie-accelerer-eolien-terrestre",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "energie-accelerer-eolien-terrestre",
@@ -3434,7 +3473,8 @@
     {
       "question": "energie-accelerer-eolien-terrestre",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "energie-accelerer-eolien-terrestre",
@@ -3524,7 +3564,8 @@
     {
       "question": "energie-nouveaux-reacteurs-au-dela-epr2",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "energie-nouveaux-reacteurs-au-dela-epr2",
@@ -3534,7 +3575,8 @@
     {
       "question": "energie-nouveaux-reacteurs-au-dela-epr2",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "energie-petits-reacteurs-modulaires",
@@ -3560,7 +3602,8 @@
     {
       "question": "energie-petits-reacteurs-modulaires",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-a"
     },
     {
       "question": "energie-petits-reacteurs-modulaires",
@@ -3617,7 +3660,8 @@
     {
       "question": "energie-petits-reacteurs-modulaires",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "energie-petits-reacteurs-modulaires",
@@ -3627,7 +3671,8 @@
     {
       "question": "energie-petits-reacteurs-modulaires",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "energie-reduire-part-nucleaire",
@@ -3652,7 +3697,8 @@
     {
       "question": "energie-reduire-part-nucleaire",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-a"
     },
     {
       "question": "energie-reduire-part-nucleaire",
@@ -3682,7 +3728,8 @@
     {
       "question": "energie-reduire-part-nucleaire",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "energie-reduire-part-nucleaire",
@@ -3707,7 +3754,8 @@
     {
       "question": "energie-reduire-part-nucleaire",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "energie-reduire-part-nucleaire",
@@ -3743,7 +3791,8 @@
     {
       "question": "energie-supprimer-aides-solaire-eolien",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-a"
     },
     {
       "question": "energie-supprimer-aides-solaire-eolien",
@@ -3775,7 +3824,7 @@
     {
       "question": "energie-supprimer-aides-solaire-eolien",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "energie-supprimer-aides-solaire-eolien",
@@ -3800,7 +3849,8 @@
     {
       "question": "energie-supprimer-aides-solaire-eolien",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "energie-supprimer-aides-solaire-eolien",
@@ -3836,7 +3886,7 @@
     {
       "question": "environnement-assouplir-artificialisation",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "environnement-assouplir-artificialisation",
@@ -3868,7 +3918,8 @@
     {
       "question": "environnement-assouplir-artificialisation",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "environnement-assouplir-artificialisation",
@@ -3930,7 +3981,8 @@
     {
       "question": "environnement-calendrier-logements-mal-isoles",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-d"
     },
     {
       "question": "environnement-calendrier-logements-mal-isoles",
@@ -3955,12 +4007,14 @@
     {
       "question": "environnement-calendrier-logements-mal-isoles",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "environnement-calendrier-logements-mal-isoles",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "environnement-calendrier-logements-mal-isoles",
@@ -3986,7 +4040,8 @@
     {
       "question": "environnement-calendrier-logements-mal-isoles",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "environnement-calendrier-logements-mal-isoles",
@@ -3996,7 +4051,8 @@
     {
       "question": "environnement-calendrier-logements-mal-isoles",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "environnement-supprimer-zfe",
@@ -4022,7 +4078,8 @@
     {
       "question": "environnement-supprimer-zfe",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-d"
     },
     {
       "question": "environnement-supprimer-zfe",
@@ -4090,7 +4147,8 @@
     {
       "question": "environnement-supprimer-zfe",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "environnement-taxe-carbone-importations",
@@ -4116,7 +4174,7 @@
     {
       "question": "environnement-taxe-carbone-importations",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "environnement-taxe-carbone-importations",
@@ -4209,7 +4267,8 @@
     {
       "question": "fiscalite-baisse-impot-societes",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-b"
     },
     {
       "question": "fiscalite-baisse-impot-societes",
@@ -4235,7 +4294,8 @@
     {
       "question": "fiscalite-baisse-impot-societes",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "fiscalite-baisse-impot-societes",
@@ -4276,7 +4336,8 @@
     {
       "question": "fiscalite-baisse-impot-societes",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "fiscalite-baisse-prelevements-obligatoires",
@@ -4303,7 +4364,7 @@
     {
       "question": "fiscalite-baisse-prelevements-obligatoires",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "fiscalite-baisse-prelevements-obligatoires",
@@ -4368,7 +4429,8 @@
     {
       "question": "fiscalite-baisse-prelevements-obligatoires",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "fiscalite-impot-fortune-retabli",
@@ -4393,7 +4455,7 @@
     {
       "question": "fiscalite-impot-fortune-retabli",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "fiscalite-impot-fortune-retabli",
@@ -4418,7 +4480,8 @@
     {
       "question": "fiscalite-impot-fortune-retabli",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "fiscalite-impot-fortune-retabli",
@@ -4448,7 +4511,7 @@
     {
       "question": "fiscalite-impot-fortune-retabli",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "fiscalite-impot-fortune-retabli",
@@ -4483,7 +4546,7 @@
     {
       "question": "fiscalite-reduire-allegements-cotisations",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "fiscalite-reduire-allegements-cotisations",
@@ -4514,7 +4577,8 @@
     {
       "question": "fiscalite-reduire-allegements-cotisations",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "fiscalite-reduire-allegements-cotisations",
@@ -4549,7 +4613,8 @@
     {
       "question": "fiscalite-reduire-allegements-cotisations",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "fiscalite-reduire-droits-succession",
@@ -4631,7 +4696,8 @@
     {
       "question": "fiscalite-reduire-droits-succession",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "fiscalite-reduire-droits-succession",
@@ -4667,7 +4733,7 @@
     {
       "question": "fiscalite-supprimer-impots-production",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "fiscalite-supprimer-impots-production",
@@ -4735,7 +4801,8 @@
     {
       "question": "fiscalite-supprimer-impots-production",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "fiscalite-taxe-benefices-exceptionnels",
@@ -4760,7 +4827,8 @@
     {
       "question": "fiscalite-taxe-benefices-exceptionnels",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-b"
     },
     {
       "question": "fiscalite-taxe-benefices-exceptionnels",
@@ -4853,7 +4921,8 @@
     {
       "question": "immigration-ame-soins-urgents",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "immigration-ame-soins-urgents",
@@ -4921,7 +4990,8 @@
     {
       "question": "immigration-ame-soins-urgents",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "immigration-amende-sejour-irregulier",
@@ -4947,7 +5017,8 @@
     {
       "question": "immigration-amende-sejour-irregulier",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "immigration-amende-sejour-irregulier",
@@ -5015,7 +5086,8 @@
     {
       "question": "immigration-amende-sejour-irregulier",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "immigration-asile-examen-hors-europe-v2",
@@ -5042,7 +5114,7 @@
     {
       "question": "immigration-asile-examen-hors-europe-v2",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "immigration-asile-examen-hors-europe-v2",
@@ -5139,7 +5211,8 @@
     {
       "question": "immigration-condamnes-perte-titre-sejour",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "immigration-condamnes-perte-titre-sejour",
@@ -5207,7 +5280,8 @@
     {
       "question": "immigration-condamnes-perte-titre-sejour",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
@@ -5234,7 +5308,8 @@
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
@@ -5265,7 +5340,7 @@
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
@@ -5300,7 +5375,8 @@
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "immigration-francais-prioritaires-logement-social",
@@ -5326,7 +5402,7 @@
     {
       "question": "immigration-francais-prioritaires-logement-social",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "immigration-francais-prioritaires-logement-social",
@@ -5358,7 +5434,8 @@
     {
       "question": "immigration-francais-prioritaires-logement-social",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "immigration-francais-prioritaires-logement-social",
@@ -5393,7 +5470,8 @@
     {
       "question": "immigration-francais-prioritaires-logement-social",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "immigration-prestations-duree-residence",
@@ -5419,7 +5497,8 @@
     {
       "question": "immigration-prestations-duree-residence",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "immigration-prestations-duree-residence",
@@ -5445,7 +5524,8 @@
     {
       "question": "immigration-prestations-duree-residence",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "immigration-prestations-duree-residence",
@@ -5487,7 +5567,8 @@
     {
       "question": "immigration-prestations-duree-residence",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "immigration-regroupement-familial-ressources",
@@ -5513,7 +5594,8 @@
     {
       "question": "immigration-regroupement-familial-ressources",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "immigration-regroupement-familial-ressources",
@@ -5538,7 +5620,8 @@
     {
       "question": "immigration-regroupement-familial-ressources",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "immigration-regroupement-familial-ressources",
@@ -5603,7 +5686,8 @@
     {
       "question": "immigration-regularisation-metiers-tension",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "immigration-regularisation-metiers-tension",
@@ -5696,7 +5780,7 @@
     {
       "question": "immigration-supprimer-droit-du-sol",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "immigration-supprimer-droit-du-sol",
@@ -5762,7 +5846,8 @@
     {
       "question": "immigration-supprimer-droit-du-sol",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "immigration-titre-sejour-longue-duree",
@@ -5789,7 +5874,8 @@
     {
       "question": "immigration-titre-sejour-longue-duree",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "immigration-titre-sejour-longue-duree",
@@ -5847,7 +5933,8 @@
     {
       "question": "immigration-titre-sejour-longue-duree",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "immigration-titre-sejour-longue-duree",
@@ -5884,7 +5971,8 @@
     {
       "question": "immigration-visas-professions-qualifiees-v2",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "immigration-visas-professions-qualifiees-v2",
@@ -5941,7 +6029,8 @@
     {
       "question": "immigration-visas-professions-qualifiees-v2",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "immigration-visas-professions-qualifiees-v2",
@@ -5978,7 +6067,8 @@
     {
       "question": "immigration-voies-legales-travail-ue",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "immigration-voies-legales-travail-ue",
@@ -6074,7 +6164,8 @@
     {
       "question": "immigration-vote-local-etrangers-v2",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "immigration-vote-local-etrangers-v2",
@@ -6170,7 +6261,7 @@
     {
       "question": "institutions-autonomie-fiscale-collectivites",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "institutions-autonomie-fiscale-collectivites",
@@ -6196,12 +6287,14 @@
     {
       "question": "institutions-autonomie-fiscale-collectivites",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "institutions-autonomie-fiscale-collectivites",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "institutions-autonomie-fiscale-collectivites",
@@ -6226,7 +6319,8 @@
     {
       "question": "institutions-autonomie-fiscale-collectivites",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "institutions-autonomie-fiscale-collectivites",
@@ -6292,7 +6386,8 @@
     {
       "question": "institutions-competences-retour-etat-v2",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "institutions-competences-retour-etat-v2",
@@ -6355,7 +6450,8 @@
     {
       "question": "institutions-proportionnelle-legislatives",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-a"
     },
     {
       "question": "institutions-proportionnelle-legislatives",
@@ -6385,7 +6481,8 @@
     {
       "question": "institutions-proportionnelle-legislatives",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "institutions-proportionnelle-legislatives",
@@ -6446,7 +6543,8 @@
     {
       "question": "institutions-supprimer-senat",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-a"
     },
     {
       "question": "institutions-supprimer-senat",
@@ -6477,7 +6575,8 @@
     {
       "question": "institutions-supprimer-senat",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "institutions-supprimer-senat",
@@ -6513,7 +6612,8 @@
     {
       "question": "institutions-supprimer-senat",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "international-aide-developpement-0-7",
@@ -6538,7 +6638,7 @@
     {
       "question": "international-aide-developpement-0-7",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "international-aide-developpement-0-7",
@@ -6564,12 +6664,14 @@
     {
       "question": "international-aide-developpement-0-7",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "international-aide-developpement-0-7",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "international-aide-developpement-0-7",
@@ -6624,107 +6726,110 @@
     },
     {
       "question": "international-primaute-loi-nationale-v2",
-      "candidate": "delphine-batho",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-delphine-batho-lot-1"
-    },
-    {
-      "question": "international-primaute-loi-nationale-v2",
-      "candidate": "dominique-de-villepin",
-      "state": "open"
-    },
-    {
-      "question": "international-primaute-loi-nationale-v2",
-      "candidate": "edouard-philippe",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-edouard-philippe-lot-1"
-    },
-    {
-      "question": "international-primaute-loi-nationale-v2",
-      "candidate": "eric-zemmour",
-      "state": "known"
-    },
-    {
-      "question": "international-primaute-loi-nationale-v2",
-      "candidate": "fabien-roussel",
-      "state": "known"
-    },
-    {
-      "question": "international-primaute-loi-nationale-v2",
-      "candidate": "florian-philippot",
-      "state": "known"
-    },
-    {
-      "question": "international-primaute-loi-nationale-v2",
-      "candidate": "francois-asselineau",
-      "state": "known"
-    },
-    {
-      "question": "international-primaute-loi-nationale-v2",
-      "candidate": "gabriel-attal",
-      "state": "open"
-    },
-    {
-      "question": "international-primaute-loi-nationale-v2",
-      "candidate": "jean-luc-melenchon",
-      "state": "known"
-    },
-    {
-      "question": "international-primaute-loi-nationale-v2",
-      "candidate": "juan-branco",
-      "state": "known"
-    },
-    {
-      "question": "international-primaute-loi-nationale-v2",
-      "candidate": "marine-le-pen",
-      "state": "known"
-    },
-    {
-      "question": "international-primaute-loi-nationale-v2",
-      "candidate": "marine-tondelier",
-      "state": "open"
-    },
-    {
-      "question": "international-primaute-loi-nationale-v2",
-      "candidate": "nathalie-arthaud",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-nathalie-arthaud-lot-1"
-    },
-    {
-      "question": "international-primaute-loi-nationale-v2",
-      "candidate": "nicolas-dupont-aignan",
-      "state": "known"
-    },
-    {
-      "question": "international-primaute-loi-nationale-v2",
-      "candidate": "raphael-glucksmann",
-      "state": "open"
-    },
-    {
-      "question": "international-quitter-commandement-otan",
-      "candidate": "anasse-kazib",
-      "state": "open"
-    },
-    {
-      "question": "international-quitter-commandement-otan",
-      "candidate": "bruno-retailleau",
-      "state": "open"
-    },
-    {
-      "question": "international-quitter-commandement-otan",
-      "candidate": "david-lisnard",
-      "state": "open"
-    },
-    {
-      "question": "international-quitter-commandement-otan",
       "candidate": "delphine-batho",
       "state": "exhausted",
       "journal": "2026-12-05-coeur-delphine-batho-lot-1"
     },
     {
+      "question": "international-primaute-loi-nationale-v2",
+      "candidate": "dominique-de-villepin",
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-a"
+    },
+    {
+      "question": "international-primaute-loi-nationale-v2",
+      "candidate": "edouard-philippe",
+      "state": "exhausted",
+      "journal": "2026-12-05-coeur-edouard-philippe-lot-1"
+    },
+    {
+      "question": "international-primaute-loi-nationale-v2",
+      "candidate": "eric-zemmour",
+      "state": "known"
+    },
+    {
+      "question": "international-primaute-loi-nationale-v2",
+      "candidate": "fabien-roussel",
+      "state": "known"
+    },
+    {
+      "question": "international-primaute-loi-nationale-v2",
+      "candidate": "florian-philippot",
+      "state": "known"
+    },
+    {
+      "question": "international-primaute-loi-nationale-v2",
+      "candidate": "francois-asselineau",
+      "state": "known"
+    },
+    {
+      "question": "international-primaute-loi-nationale-v2",
+      "candidate": "gabriel-attal",
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
+    },
+    {
+      "question": "international-primaute-loi-nationale-v2",
+      "candidate": "jean-luc-melenchon",
+      "state": "known"
+    },
+    {
+      "question": "international-primaute-loi-nationale-v2",
+      "candidate": "juan-branco",
+      "state": "known"
+    },
+    {
+      "question": "international-primaute-loi-nationale-v2",
+      "candidate": "marine-le-pen",
+      "state": "known"
+    },
+    {
+      "question": "international-primaute-loi-nationale-v2",
+      "candidate": "marine-tondelier",
+      "state": "open"
+    },
+    {
+      "question": "international-primaute-loi-nationale-v2",
+      "candidate": "nathalie-arthaud",
+      "state": "exhausted",
+      "journal": "2026-12-05-coeur-nathalie-arthaud-lot-1"
+    },
+    {
+      "question": "international-primaute-loi-nationale-v2",
+      "candidate": "nicolas-dupont-aignan",
+      "state": "known"
+    },
+    {
+      "question": "international-primaute-loi-nationale-v2",
+      "candidate": "raphael-glucksmann",
+      "state": "known"
+    },
+    {
+      "question": "international-quitter-commandement-otan",
+      "candidate": "anasse-kazib",
+      "state": "open"
+    },
+    {
+      "question": "international-quitter-commandement-otan",
+      "candidate": "bruno-retailleau",
+      "state": "open"
+    },
+    {
+      "question": "international-quitter-commandement-otan",
+      "candidate": "david-lisnard",
+      "state": "open"
+    },
+    {
+      "question": "international-quitter-commandement-otan",
+      "candidate": "delphine-batho",
+      "state": "exhausted",
+      "journal": "2026-12-05-coeur-delphine-batho-lot-1"
+    },
+    {
       "question": "international-quitter-commandement-otan",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-a"
     },
     {
       "question": "international-quitter-commandement-otan",
@@ -6755,7 +6860,8 @@
     {
       "question": "international-quitter-commandement-otan",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "international-quitter-commandement-otan",
@@ -6780,7 +6886,8 @@
     {
       "question": "international-quitter-commandement-otan",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "international-quitter-commandement-otan",
@@ -6790,7 +6897,8 @@
     {
       "question": "international-quitter-commandement-otan",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "international-reconnaissance-etat-palestine",
@@ -6817,7 +6925,7 @@
     {
       "question": "international-reconnaissance-etat-palestine",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "international-reconnaissance-etat-palestine",
@@ -6842,12 +6950,14 @@
     {
       "question": "international-reconnaissance-etat-palestine",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "international-reconnaissance-etat-palestine",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "international-reconnaissance-etat-palestine",
@@ -6872,7 +6982,8 @@
     {
       "question": "international-reconnaissance-etat-palestine",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "international-reconnaissance-etat-palestine",
@@ -6933,7 +7044,7 @@
     {
       "question": "international-renegocier-traites-competences",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "international-renegocier-traites-competences",
@@ -6964,7 +7075,8 @@
     {
       "question": "international-renegocier-traites-competences",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "international-renegocier-traites-competences",
@@ -7000,7 +7112,8 @@
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-a"
     },
     {
       "question": "international-sortir-marche-europeen-electricite",
@@ -7032,7 +7145,8 @@
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "international-sortir-marche-europeen-electricite",
@@ -7057,7 +7171,8 @@
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "international-sortir-marche-europeen-electricite",
@@ -7067,7 +7182,7 @@
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "international-utiliser-avoirs-russes-geles",
@@ -7093,7 +7208,8 @@
     {
       "question": "international-utiliser-avoirs-russes-geles",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-a"
     },
     {
       "question": "international-utiliser-avoirs-russes-geles",
@@ -7118,12 +7234,13 @@
     {
       "question": "international-utiliser-avoirs-russes-geles",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "international-utiliser-avoirs-russes-geles",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "international-utiliser-avoirs-russes-geles",
@@ -7159,7 +7276,7 @@
     {
       "question": "international-utiliser-avoirs-russes-geles",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "justice-arret-construction-prisons",
@@ -7186,7 +7303,8 @@
     {
       "question": "justice-arret-construction-prisons",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "justice-arret-construction-prisons",
@@ -7211,7 +7329,8 @@
     {
       "question": "justice-arret-construction-prisons",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "justice-arret-construction-prisons",
@@ -7241,7 +7360,8 @@
     {
       "question": "justice-arret-construction-prisons",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "justice-arret-construction-prisons",
@@ -7251,7 +7371,8 @@
     {
       "question": "justice-arret-construction-prisons",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "justice-comparution-immediate-mineurs",
@@ -7277,7 +7398,8 @@
     {
       "question": "justice-comparution-immediate-mineurs",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "justice-comparution-immediate-mineurs",
@@ -7334,7 +7456,8 @@
     {
       "question": "justice-comparution-immediate-mineurs",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "justice-comparution-immediate-mineurs",
@@ -7344,7 +7467,8 @@
     {
       "question": "justice-comparution-immediate-mineurs",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "justice-courtes-peines-alternatives",
@@ -7370,7 +7494,7 @@
     {
       "question": "justice-courtes-peines-alternatives",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "justice-courtes-peines-alternatives",
@@ -7465,7 +7589,8 @@
     {
       "question": "justice-majorite-penale-16-ans",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "justice-majorite-penale-16-ans",
@@ -7496,7 +7621,8 @@
     {
       "question": "justice-majorite-penale-16-ans",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "justice-majorite-penale-16-ans",
@@ -7533,7 +7659,8 @@
     {
       "question": "justice-majorite-penale-16-ans",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "justice-peines-minimales-recidive",
@@ -7559,7 +7686,8 @@
     {
       "question": "justice-peines-minimales-recidive",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "justice-peines-minimales-recidive",
@@ -7615,7 +7743,8 @@
     {
       "question": "justice-peines-minimales-recidive",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "justice-peines-minimales-recidive",
@@ -7625,7 +7754,8 @@
     {
       "question": "justice-peines-minimales-recidive",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "justice-sanction-financiere-parents",
@@ -7651,7 +7781,8 @@
     {
       "question": "justice-sanction-financiere-parents",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "justice-sanction-financiere-parents",
@@ -7719,7 +7850,8 @@
     {
       "question": "justice-sanction-financiere-parents",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "justice-supprimer-reductions-automatiques",
@@ -7746,7 +7878,8 @@
     {
       "question": "justice-supprimer-reductions-automatiques",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "justice-supprimer-reductions-automatiques",
@@ -7812,7 +7945,8 @@
     {
       "question": "justice-supprimer-reductions-automatiques",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "numerique-assouplir-regles-ia",
@@ -7838,7 +7972,7 @@
     {
       "question": "numerique-assouplir-regles-ia",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "numerique-assouplir-regles-ia",
@@ -7908,7 +8042,8 @@
     {
       "question": "numerique-assouplir-regles-ia",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "numerique-donnees-sante-hebergeurs-europeens",
@@ -7935,7 +8070,8 @@
     {
       "question": "numerique-donnees-sante-hebergeurs-europeens",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-b"
     },
     {
       "question": "numerique-donnees-sante-hebergeurs-europeens",
@@ -7961,12 +8097,14 @@
     {
       "question": "numerique-donnees-sante-hebergeurs-europeens",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "numerique-donnees-sante-hebergeurs-europeens",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "numerique-donnees-sante-hebergeurs-europeens",
@@ -8002,7 +8140,8 @@
     {
       "question": "numerique-donnees-sante-hebergeurs-europeens",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "numerique-logiciels-libres-administration",
@@ -8029,7 +8168,8 @@
     {
       "question": "numerique-logiciels-libres-administration",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-b"
     },
     {
       "question": "numerique-logiciels-libres-administration",
@@ -8124,7 +8264,7 @@
     {
       "question": "numerique-taxe-plateformes",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "numerique-taxe-plateformes",
@@ -8183,7 +8323,8 @@
     {
       "question": "numerique-taxe-plateformes",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "numerique-taxe-plateformes",
@@ -8219,7 +8360,8 @@
     {
       "question": "sante-centres-sante-publics",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-d"
     },
     {
       "question": "sante-centres-sante-publics",
@@ -8251,7 +8393,8 @@
     {
       "question": "sante-centres-sante-publics",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "sante-centres-sante-publics",
@@ -8314,7 +8457,8 @@
     {
       "question": "sante-hausse-franchises-medicales",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-d"
     },
     {
       "question": "sante-hausse-franchises-medicales",
@@ -8411,7 +8555,8 @@
     {
       "question": "sante-production-publique-medicaments",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-d"
     },
     {
       "question": "sante-production-publique-medicaments",
@@ -8471,7 +8616,8 @@
     {
       "question": "sante-production-publique-medicaments",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "sante-production-publique-medicaments",
@@ -8508,7 +8654,8 @@
     {
       "question": "sante-regulation-installation-medecins",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-d"
     },
     {
       "question": "sante-regulation-installation-medecins",
@@ -8576,7 +8723,8 @@
     {
       "question": "sante-regulation-installation-medecins",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "securite-hausse-effectifs-police",
@@ -8629,7 +8777,8 @@
     {
       "question": "securite-hausse-effectifs-police",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "securite-hausse-effectifs-police",
@@ -8700,7 +8849,7 @@
     {
       "question": "securite-pouvoirs-polices-municipales",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "securite-pouvoirs-polices-municipales",
@@ -8797,7 +8946,7 @@
     {
       "question": "securite-recepisse-controles-identite",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "securite-recepisse-controles-identite",
@@ -8829,7 +8978,8 @@
     {
       "question": "securite-recepisse-controles-identite",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "securite-recepisse-controles-identite",
@@ -8890,7 +9040,8 @@
     {
       "question": "securite-reconnaissance-faciale-police",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
     },
     {
       "question": "securite-reconnaissance-faciale-police",
@@ -8988,7 +9139,8 @@
     {
       "question": "societe-aide-active-a-mourir",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-d"
     },
     {
       "question": "societe-aide-active-a-mourir",
@@ -9015,7 +9167,8 @@
     {
       "question": "societe-aide-active-a-mourir",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
     },
     {
       "question": "societe-aide-active-a-mourir",
@@ -9056,7 +9209,7 @@
     {
       "question": "societe-aide-active-a-mourir",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "societe-interdire-voile-mineures-espace-public",
@@ -9114,7 +9267,8 @@
     {
       "question": "societe-interdire-voile-mineures-espace-public",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "societe-interdire-voile-mineures-espace-public",
@@ -9149,7 +9303,8 @@
     {
       "question": "societe-interdire-voile-mineures-espace-public",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "societe-signes-religieux-competitions-sportives",
@@ -9175,7 +9330,8 @@
     {
       "question": "societe-signes-religieux-competitions-sportives",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-d"
     },
     {
       "question": "societe-signes-religieux-competitions-sportives",
@@ -9207,7 +9363,8 @@
     {
       "question": "societe-signes-religieux-competitions-sportives",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "societe-signes-religieux-competitions-sportives",
@@ -9232,7 +9389,8 @@
     {
       "question": "societe-signes-religieux-competitions-sportives",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "societe-signes-religieux-competitions-sportives",
@@ -9242,7 +9400,8 @@
     {
       "question": "societe-signes-religieux-competitions-sportives",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "societe-signes-religieux-universite",
@@ -9268,7 +9427,8 @@
     {
       "question": "societe-signes-religieux-universite",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-d"
     },
     {
       "question": "societe-signes-religieux-universite",
@@ -9328,7 +9488,8 @@
     {
       "question": "societe-signes-religieux-universite",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "societe-signes-religieux-universite",
@@ -9366,7 +9527,8 @@
     {
       "question": "societe-uniforme-ecole-publique",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-d"
     },
     {
       "question": "societe-uniforme-ecole-publique",
@@ -9459,7 +9621,7 @@
     {
       "question": "transport-autoroutes-concedees-v2",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "transport-autoroutes-concedees-v2",
@@ -9490,7 +9652,8 @@
     {
       "question": "transport-autoroutes-concedees-v2",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "transport-autoroutes-concedees-v2",
@@ -9525,7 +9688,8 @@
     {
       "question": "transport-autoroutes-concedees-v2",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "transport-concurrence-ferroviaire",
@@ -9552,7 +9716,8 @@
     {
       "question": "transport-concurrence-ferroviaire",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-d"
     },
     {
       "question": "transport-concurrence-ferroviaire",
@@ -9583,7 +9748,8 @@
     {
       "question": "transport-concurrence-ferroviaire",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "transport-concurrence-ferroviaire",
@@ -9618,7 +9784,8 @@
     {
       "question": "transport-concurrence-ferroviaire",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "transport-petites-lignes-maintenues",
@@ -9644,7 +9811,7 @@
     {
       "question": "transport-petites-lignes-maintenues",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "transport-petites-lignes-maintenues",
@@ -9674,7 +9841,8 @@
     {
       "question": "transport-petites-lignes-maintenues",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "transport-petites-lignes-maintenues",
@@ -9765,7 +9933,8 @@
     {
       "question": "transport-subventionner-fret-ferroviaire",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "transport-subventionner-fret-ferroviaire",
@@ -9790,7 +9959,8 @@
     {
       "question": "transport-subventionner-fret-ferroviaire",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-nathalie-arthaud-lot-2"
     },
     {
       "question": "transport-subventionner-fret-ferroviaire",
@@ -9825,7 +9995,8 @@
     {
       "question": "travail-durcir-indemnisation-chomage",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-b"
     },
     {
       "question": "travail-durcir-indemnisation-chomage",
@@ -9916,7 +10087,8 @@
     {
       "question": "travail-duree-travail-accord-entreprise",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-b"
     },
     {
       "question": "travail-duree-travail-accord-entreprise",
@@ -10100,7 +10272,7 @@
     {
       "question": "travail-retraite-capitalisation",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "travail-retraite-capitalisation",
@@ -10167,7 +10339,8 @@
     {
       "question": "travail-retraite-capitalisation",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
     },
     {
       "question": "travail-smic-au-dela-inflation",
@@ -10193,7 +10366,7 @@
     {
       "question": "travail-smic-au-dela-inflation",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "travail-smic-au-dela-inflation",
@@ -10223,7 +10396,8 @@
     {
       "question": "travail-smic-au-dela-inflation",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
     },
     {
       "question": "travail-smic-au-dela-inflation",
@@ -10262,214 +10436,6 @@
     }
   ],
   "missions": [
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "immigration",
-      "questions": [
-        "immigration-regularisation-metiers-tension",
-        "immigration-regroupement-familial-ressources",
-        "immigration-supprimer-droit-du-sol",
-        "immigration-ame-soins-urgents",
-        "immigration-amende-sejour-irregulier",
-        "immigration-asile-examen-hors-europe-v2",
-        "immigration-condamnes-perte-titre-sejour",
-        "immigration-prestations-duree-residence",
-        "immigration-titre-sejour-longue-duree",
-        "immigration-visas-professions-qualifiees-v2",
-        "immigration-voies-legales-travail-ue",
-        "immigration-vote-local-etrangers-v2",
-        "immigration-denoncer-accord-franco-algerien-1968",
-        "immigration-francais-prioritaires-logement-social"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "economie",
-      "questions": [
-        "economie-participations-etat-industrie",
-        "economie-accords-libre-echange",
-        "economie-baisse-depense-publique",
-        "economie-controle-rachats-etrangers",
-        "economie-prix-energie-reglementes",
-        "economie-alleger-regles-entreprises",
-        "economie-reduire-nombre-fonctionnaires",
-        "economie-supprimer-agences-etat",
-        "economie-nationaliser-arcelormittal",
-        "economie-privatiser-audiovisuel-public"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "fiscalite",
-      "questions": [
-        "fiscalite-reduire-droits-succession",
-        "fiscalite-baisse-prelevements-obligatoires",
-        "fiscalite-impot-fortune-retabli",
-        "fiscalite-reduire-allegements-cotisations",
-        "fiscalite-taxe-benefices-exceptionnels",
-        "fiscalite-baisse-impot-societes",
-        "fiscalite-supprimer-impots-production"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "international",
-      "questions": [
-        "international-primaute-loi-nationale-v2",
-        "international-aide-developpement-0-7",
-        "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
-        "international-utiliser-avoirs-russes-geles",
-        "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "justice",
-      "questions": [
-        "justice-arret-construction-prisons",
-        "justice-courtes-peines-alternatives",
-        "justice-peines-minimales-recidive",
-        "justice-supprimer-reductions-automatiques",
-        "justice-comparution-immediate-mineurs",
-        "justice-majorite-penale-16-ans",
-        "justice-sanction-financiere-parents"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "energie",
-      "questions": [
-        "energie-reduire-part-nucleaire",
-        "energie-nouveaux-reacteurs-au-dela-epr2",
-        "energie-accelerer-eolien-terrestre",
-        "energie-petits-reacteurs-modulaires",
-        "energie-supprimer-aides-solaire-eolien"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "societe",
-      "questions": [
-        "societe-aide-active-a-mourir",
-        "societe-uniforme-ecole-publique",
-        "societe-signes-religieux-universite",
-        "societe-interdire-voile-mineures-espace-public",
-        "societe-signes-religieux-competitions-sportives"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "travail",
-      "questions": [
-        "travail-durcir-indemnisation-chomage",
-        "travail-retraite-au-dela-64-ans",
-        "travail-retraite-capitalisation",
-        "travail-smic-au-dela-inflation",
-        "travail-duree-travail-accord-entreprise"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "agriculture",
-      "questions": [
-        "agriculture-alleger-normes-agricoles",
-        "agriculture-pesticides-moitie-2030",
-        "agriculture-prix-plancher-agricoles",
-        "agriculture-retenues-eau-irrigation"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "defense",
-      "questions": [
-        "defense-reduire-budget-armees",
-        "defense-armes-ukraine",
-        "defense-renoncer-modernisation-dissuasion",
-        "defense-dissuasion-protection-europe-v2"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "democratie",
-      "questions": [
-        "democratie-referendum-initiative-citoyenne",
-        "democratie-referendum-exceptionnel",
-        "democratie-champ-referendum-inchange",
-        "democratie-referendum-politique-immigration"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "education",
-      "questions": [
-        "education-universite-sans-selection",
-        "education-salaires-enseignants-15-pourcent",
-        "education-postes-baisse-demographique",
-        "education-groupes-de-niveau-college"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "environnement",
-      "questions": [
-        "environnement-supprimer-zfe",
-        "environnement-taxe-carbone-importations",
-        "environnement-assouplir-artificialisation",
-        "environnement-calendrier-logements-mal-isoles"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "institutions",
-      "questions": [
-        "institutions-proportionnelle-legislatives",
-        "institutions-competences-retour-etat-v2",
-        "institutions-supprimer-senat",
-        "institutions-autonomie-fiscale-collectivites"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "numerique",
-      "questions": [
-        "numerique-logiciels-libres-administration",
-        "numerique-taxe-plateformes",
-        "numerique-assouplir-regles-ia",
-        "numerique-donnees-sante-hebergeurs-europeens"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "sante",
-      "questions": [
-        "sante-centres-sante-publics",
-        "sante-hausse-franchises-medicales",
-        "sante-production-publique-medicaments",
-        "sante-regulation-installation-medecins"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "securite",
-      "questions": [
-        "securite-reconnaissance-faciale-police",
-        "securite-hausse-effectifs-police",
-        "securite-pouvoirs-polices-municipales",
-        "securite-recepisse-controles-identite"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "transport",
-      "questions": [
-        "transport-petites-lignes-maintenues",
-        "transport-autoroutes-concedees-v2",
-        "transport-subventionner-fret-ferroviaire",
-        "transport-concurrence-ferroviaire"
-      ]
-    },
     {
       "candidate": "delphine-batho",
       "theme": "defense",
@@ -10520,127 +10486,74 @@
       ]
     },
     {
-      "candidate": "nathalie-arthaud",
-      "theme": "energie",
-      "questions": [
-        "energie-reduire-part-nucleaire",
-        "energie-nouveaux-reacteurs-au-dela-epr2",
-        "energie-accelerer-eolien-terrestre",
-        "energie-petits-reacteurs-modulaires",
-        "energie-supprimer-aides-solaire-eolien"
-      ]
-    },
-    {
-      "candidate": "nathalie-arthaud",
-      "theme": "international",
-      "questions": [
-        "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
-        "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite"
-      ]
-    },
-    {
-      "candidate": "nathalie-arthaud",
+      "candidate": "dominique-de-villepin",
       "theme": "agriculture",
       "questions": [
         "agriculture-alleger-normes-agricoles",
-        "agriculture-pesticides-moitie-2030",
         "agriculture-prix-plancher-agricoles"
       ]
     },
     {
-      "candidate": "nathalie-arthaud",
+      "candidate": "dominique-de-villepin",
       "theme": "economie",
       "questions": [
-        "economie-accords-libre-echange",
-        "economie-controle-rachats-etrangers",
-        "economie-prix-energie-reglementes"
+        "economie-accords-libre-echange"
       ]
     },
     {
-      "candidate": "nathalie-arthaud",
-      "theme": "education",
+      "candidate": "dominique-de-villepin",
+      "theme": "energie",
       "questions": [
-        "education-universite-sans-selection",
-        "education-salaires-enseignants-15-pourcent",
-        "education-groupes-de-niveau-college"
+        "energie-nouveaux-reacteurs-au-dela-epr2"
       ]
     },
     {
-      "candidate": "nathalie-arthaud",
+      "candidate": "dominique-de-villepin",
       "theme": "fiscalite",
       "questions": [
-        "fiscalite-reduire-droits-succession",
-        "fiscalite-impot-fortune-retabli",
-        "fiscalite-supprimer-impots-production"
+        "fiscalite-reduire-droits-succession"
       ]
     },
     {
-      "candidate": "nathalie-arthaud",
-      "theme": "justice",
-      "questions": [
-        "justice-arret-construction-prisons",
-        "justice-peines-minimales-recidive",
-        "justice-comparution-immediate-mineurs"
-      ]
-    },
-    {
-      "candidate": "nathalie-arthaud",
-      "theme": "immigration",
-      "questions": [
-        "immigration-titre-sejour-longue-duree",
-        "immigration-visas-professions-qualifiees-v2"
-      ]
-    },
-    {
-      "candidate": "nathalie-arthaud",
-      "theme": "societe",
-      "questions": [
-        "societe-signes-religieux-universite",
-        "societe-signes-religieux-competitions-sportives"
-      ]
-    },
-    {
-      "candidate": "nathalie-arthaud",
-      "theme": "defense",
-      "questions": [
-        "defense-renoncer-modernisation-dissuasion"
-      ]
-    },
-    {
-      "candidate": "nathalie-arthaud",
-      "theme": "environnement",
-      "questions": [
-        "environnement-calendrier-logements-mal-isoles"
-      ]
-    },
-    {
-      "candidate": "nathalie-arthaud",
+      "candidate": "dominique-de-villepin",
       "theme": "institutions",
       "questions": [
-        "institutions-autonomie-fiscale-collectivites"
+        "institutions-competences-retour-etat-v2"
       ]
     },
     {
-      "candidate": "nathalie-arthaud",
-      "theme": "numerique",
+      "candidate": "dominique-de-villepin",
+      "theme": "international",
       "questions": [
-        "numerique-taxe-plateformes"
+        "international-renegocier-traites-competences"
       ]
     },
     {
-      "candidate": "nathalie-arthaud",
-      "theme": "sante",
+      "candidate": "dominique-de-villepin",
+      "theme": "securite",
       "questions": [
-        "sante-production-publique-medicaments"
+        "securite-hausse-effectifs-police"
       ]
     },
     {
-      "candidate": "nathalie-arthaud",
+      "candidate": "dominique-de-villepin",
+      "theme": "societe",
+      "questions": [
+        "societe-interdire-voile-mineures-espace-public"
+      ]
+    },
+    {
+      "candidate": "dominique-de-villepin",
       "theme": "transport",
       "questions": [
         "transport-subventionner-fret-ferroviaire"
+      ]
+    },
+    {
+      "candidate": "dominique-de-villepin",
+      "theme": "travail",
+      "questions": [
+        "travail-retraite-au-dela-64-ans"
       ]
     },
     {
@@ -10691,74 +10604,17 @@
       ]
     },
     {
-      "candidate": "gabriel-attal",
-      "theme": "international",
+      "candidate": "nathalie-arthaud",
+      "theme": "education",
       "questions": [
-        "international-primaute-loi-nationale-v2",
-        "international-aide-developpement-0-7",
-        "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
-        "international-utiliser-avoirs-russes-geles",
-        "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite"
+        "education-salaires-enseignants-15-pourcent"
       ]
     },
     {
-      "candidate": "gabriel-attal",
-      "theme": "democratie",
-      "questions": [
-        "democratie-referendum-initiative-citoyenne",
-        "democratie-referendum-exceptionnel",
-        "democratie-champ-referendum-inchange",
-        "democratie-referendum-politique-immigration"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "economie",
-      "questions": [
-        "economie-accords-libre-echange",
-        "economie-prix-energie-reglementes",
-        "economie-nationaliser-arcelormittal",
-        "economie-privatiser-audiovisuel-public"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "institutions",
-      "questions": [
-        "institutions-proportionnelle-legislatives",
-        "institutions-competences-retour-etat-v2",
-        "institutions-supprimer-senat",
-        "institutions-autonomie-fiscale-collectivites"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "transport",
-      "questions": [
-        "transport-petites-lignes-maintenues",
-        "transport-autoroutes-concedees-v2",
-        "transport-subventionner-fret-ferroviaire",
-        "transport-concurrence-ferroviaire"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
+      "candidate": "nathalie-arthaud",
       "theme": "fiscalite",
       "questions": [
-        "fiscalite-impot-fortune-retabli",
-        "fiscalite-reduire-allegements-cotisations",
-        "fiscalite-taxe-benefices-exceptionnels"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "immigration",
-      "questions": [
-        "immigration-ame-soins-urgents",
-        "immigration-denoncer-accord-franco-algerien-1968",
-        "immigration-francais-prioritaires-logement-social"
+        "fiscalite-supprimer-impots-production"
       ]
     },
     {
@@ -10771,324 +10627,24 @@
     },
     {
       "candidate": "gabriel-attal",
-      "theme": "energie",
-      "questions": [
-        "energie-reduire-part-nucleaire",
-        "energie-supprimer-aides-solaire-eolien"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "environnement",
-      "questions": [
-        "environnement-assouplir-artificialisation",
-        "environnement-calendrier-logements-mal-isoles"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "societe",
-      "questions": [
-        "societe-interdire-voile-mineures-espace-public",
-        "societe-signes-religieux-competitions-sportives"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "defense",
-      "questions": [
-        "defense-renoncer-modernisation-dissuasion"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "education",
-      "questions": [
-        "education-salaires-enseignants-15-pourcent"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "justice",
-      "questions": [
-        "justice-majorite-penale-16-ans"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "numerique",
-      "questions": [
-        "numerique-donnees-sante-hebergeurs-europeens"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "sante",
-      "questions": [
-        "sante-centres-sante-publics"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "securite",
-      "questions": [
-        "securite-recepisse-controles-identite"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "travail",
-      "questions": [
-        "travail-smic-au-dela-inflation"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "economie",
-      "questions": [
-        "economie-participations-etat-industrie",
-        "economie-baisse-depense-publique",
-        "economie-alleger-regles-entreprises",
-        "economie-reduire-nombre-fonctionnaires",
-        "economie-supprimer-agences-etat",
-        "economie-nationaliser-arcelormittal",
-        "economie-privatiser-audiovisuel-public"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "immigration",
-      "questions": [
-        "immigration-supprimer-droit-du-sol",
-        "immigration-ame-soins-urgents",
-        "immigration-amende-sejour-irregulier",
-        "immigration-condamnes-perte-titre-sejour",
-        "immigration-prestations-duree-residence",
-        "immigration-denoncer-accord-franco-algerien-1968",
-        "immigration-francais-prioritaires-logement-social"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "justice",
-      "questions": [
-        "justice-arret-construction-prisons",
-        "justice-courtes-peines-alternatives",
-        "justice-peines-minimales-recidive",
-        "justice-supprimer-reductions-automatiques",
-        "justice-comparution-immediate-mineurs",
-        "justice-majorite-penale-16-ans",
-        "justice-sanction-financiere-parents"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "international",
-      "questions": [
-        "international-primaute-loi-nationale-v2",
-        "international-quitter-commandement-otan",
-        "international-utiliser-avoirs-russes-geles",
-        "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "fiscalite",
-      "questions": [
-        "fiscalite-baisse-prelevements-obligatoires",
-        "fiscalite-reduire-allegements-cotisations",
-        "fiscalite-baisse-impot-societes",
-        "fiscalite-supprimer-impots-production"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "education",
-      "questions": [
-        "education-universite-sans-selection",
-        "education-salaires-enseignants-15-pourcent",
-        "education-groupes-de-niveau-college"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "societe",
-      "questions": [
-        "societe-aide-active-a-mourir",
-        "societe-interdire-voile-mineures-espace-public",
-        "societe-signes-religieux-competitions-sportives"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "defense",
-      "questions": [
-        "defense-reduire-budget-armees",
-        "defense-renoncer-modernisation-dissuasion"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "democratie",
-      "questions": [
-        "democratie-champ-referendum-inchange",
-        "democratie-referendum-politique-immigration"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "energie",
-      "questions": [
-        "energie-nouveaux-reacteurs-au-dela-epr2",
-        "energie-petits-reacteurs-modulaires"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "environnement",
-      "questions": [
-        "environnement-supprimer-zfe",
-        "environnement-calendrier-logements-mal-isoles"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "institutions",
-      "questions": [
-        "institutions-competences-retour-etat-v2",
-        "institutions-supprimer-senat"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "numerique",
-      "questions": [
-        "numerique-assouplir-regles-ia",
-        "numerique-donnees-sante-hebergeurs-europeens"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "sante",
-      "questions": [
-        "sante-centres-sante-publics",
-        "sante-regulation-installation-medecins"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "transport",
-      "questions": [
-        "transport-autoroutes-concedees-v2",
-        "transport-concurrence-ferroviaire"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "travail",
-      "questions": [
-        "travail-retraite-capitalisation"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "economie",
-      "questions": [
-        "economie-baisse-depense-publique",
-        "economie-reduire-nombre-fonctionnaires",
-        "economie-supprimer-agences-etat",
-        "economie-nationaliser-arcelormittal",
-        "economie-privatiser-audiovisuel-public"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "international",
-      "questions": [
-        "international-aide-developpement-0-7",
-        "international-renegocier-traites-competences",
-        "international-utiliser-avoirs-russes-geles",
-        "international-reconnaissance-etat-palestine"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
       "theme": "fiscalite",
       "questions": [
         "fiscalite-impot-fortune-retabli",
-        "fiscalite-baisse-impot-societes"
+        "fiscalite-taxe-benefices-exceptionnels"
       ]
     },
     {
-      "candidate": "francois-asselineau",
+      "candidate": "gabriel-attal",
       "theme": "immigration",
       "questions": [
-        "immigration-regroupement-familial-ressources",
-        "immigration-prestations-duree-residence"
+        "immigration-ame-soins-urgents"
       ]
     },
     {
-      "candidate": "francois-asselineau",
-      "theme": "agriculture",
+      "candidate": "gabriel-attal",
+      "theme": "international",
       "questions": [
-        "agriculture-alleger-normes-agricoles"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "defense",
-      "questions": [
-        "defense-dissuasion-protection-europe-v2"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "education",
-      "questions": [
-        "education-postes-baisse-demographique"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "environnement",
-      "questions": [
-        "environnement-calendrier-logements-mal-isoles"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "institutions",
-      "questions": [
-        "institutions-autonomie-fiscale-collectivites"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "justice",
-      "questions": [
-        "justice-arret-construction-prisons"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "numerique",
-      "questions": [
-        "numerique-donnees-sante-hebergeurs-europeens"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "securite",
-      "questions": [
-        "securite-hausse-effectifs-police"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "societe",
-      "questions": [
-        "societe-aide-active-a-mourir"
+        "international-renegocier-traites-competences"
       ]
     },
     {
@@ -11136,12 +10692,54 @@
       ]
     },
     {
+      "candidate": "raphael-glucksmann",
+      "theme": "defense",
+      "questions": [
+        "defense-reduire-budget-armees"
+      ]
+    },
+    {
+      "candidate": "raphael-glucksmann",
+      "theme": "economie",
+      "questions": [
+        "economie-participations-etat-industrie"
+      ]
+    },
+    {
+      "candidate": "raphael-glucksmann",
+      "theme": "institutions",
+      "questions": [
+        "institutions-competences-retour-etat-v2"
+      ]
+    },
+    {
+      "candidate": "raphael-glucksmann",
+      "theme": "international",
+      "questions": [
+        "international-reconnaissance-etat-palestine"
+      ]
+    },
+    {
+      "candidate": "raphael-glucksmann",
+      "theme": "justice",
+      "questions": [
+        "justice-courtes-peines-alternatives"
+      ]
+    },
+    {
+      "candidate": "raphael-glucksmann",
+      "theme": "sante",
+      "questions": [
+        "sante-centres-sante-publics"
+      ]
+    },
+    {
       "candidate": "juan-branco",
       "theme": "economie",
       "questions": [
         "economie-reduire-nombre-fonctionnaires",
-        "economie-nationaliser-arcelormittal",
-        "economie-privatiser-audiovisuel-public"
+        "economie-privatiser-audiovisuel-public",
+        "economie-nationaliser-arcelormittal"
       ]
     },
     {
@@ -11222,8 +10820,8 @@
       "questions": [
         "economie-participations-etat-industrie",
         "economie-controle-rachats-etrangers",
-        "economie-nationaliser-arcelormittal",
-        "economie-privatiser-audiovisuel-public"
+        "economie-privatiser-audiovisuel-public",
+        "economie-nationaliser-arcelormittal"
       ]
     },
     {
@@ -11258,8 +10856,8 @@
       "candidate": "bruno-retailleau",
       "theme": "institutions",
       "questions": [
-        "institutions-supprimer-senat",
-        "institutions-autonomie-fiscale-collectivites"
+        "institutions-autonomie-fiscale-collectivites",
+        "institutions-supprimer-senat"
       ]
     },
     {
@@ -11389,8 +10987,8 @@
       "candidate": "david-lisnard",
       "theme": "economie",
       "questions": [
-        "economie-nationaliser-arcelormittal",
-        "economie-privatiser-audiovisuel-public"
+        "economie-privatiser-audiovisuel-public",
+        "economie-nationaliser-arcelormittal"
       ]
     },
     {
@@ -11467,8 +11065,8 @@
         "economie-controle-rachats-etrangers",
         "economie-alleger-regles-entreprises",
         "economie-supprimer-agences-etat",
-        "economie-nationaliser-arcelormittal",
-        "economie-privatiser-audiovisuel-public"
+        "economie-privatiser-audiovisuel-public",
+        "economie-nationaliser-arcelormittal"
       ]
     },
     {
@@ -11488,8 +11086,8 @@
       "questions": [
         "fiscalite-reduire-droits-succession",
         "fiscalite-baisse-prelevements-obligatoires",
-        "fiscalite-baisse-impot-societes",
-        "fiscalite-supprimer-impots-production"
+        "fiscalite-supprimer-impots-production",
+        "fiscalite-baisse-impot-societes"
       ]
     },
     {
@@ -11497,8 +11095,8 @@
       "theme": "institutions",
       "questions": [
         "institutions-competences-retour-etat-v2",
-        "institutions-supprimer-senat",
-        "institutions-autonomie-fiscale-collectivites"
+        "institutions-autonomie-fiscale-collectivites",
+        "institutions-supprimer-senat"
       ]
     },
     {
@@ -11522,8 +11120,8 @@
       "candidate": "fabien-roussel",
       "theme": "defense",
       "questions": [
-        "defense-armes-ukraine",
-        "defense-renoncer-modernisation-dissuasion"
+        "defense-renoncer-modernisation-dissuasion",
+        "defense-armes-ukraine"
       ]
     },
     {
@@ -11599,8 +11197,8 @@
       "candidate": "florian-philippot",
       "theme": "economie",
       "questions": [
-        "economie-nationaliser-arcelormittal",
-        "economie-privatiser-audiovisuel-public"
+        "economie-privatiser-audiovisuel-public",
+        "economie-nationaliser-arcelormittal"
       ]
     },
     {
@@ -11687,8 +11285,8 @@
       "theme": "economie",
       "questions": [
         "economie-reduire-nombre-fonctionnaires",
-        "economie-nationaliser-arcelormittal",
-        "economie-privatiser-audiovisuel-public"
+        "economie-privatiser-audiovisuel-public",
+        "economie-nationaliser-arcelormittal"
       ]
     },
     {
@@ -11705,8 +11303,8 @@
       "theme": "institutions",
       "questions": [
         "institutions-proportionnelle-legislatives",
-        "institutions-supprimer-senat",
-        "institutions-autonomie-fiscale-collectivites"
+        "institutions-autonomie-fiscale-collectivites",
+        "institutions-supprimer-senat"
       ]
     },
     {
@@ -11800,8 +11398,8 @@
       "candidate": "nicolas-dupont-aignan",
       "theme": "fiscalite",
       "questions": [
-        "fiscalite-baisse-prelevements-obligatoires",
         "fiscalite-impot-fortune-retabli",
+        "fiscalite-baisse-prelevements-obligatoires",
         "fiscalite-reduire-allegements-cotisations",
         "fiscalite-taxe-benefices-exceptionnels"
       ]
@@ -11821,8 +11419,8 @@
       "theme": "economie",
       "questions": [
         "economie-reduire-nombre-fonctionnaires",
-        "economie-nationaliser-arcelormittal",
-        "economie-privatiser-audiovisuel-public"
+        "economie-privatiser-audiovisuel-public",
+        "economie-nationaliser-arcelormittal"
       ]
     },
     {
@@ -11947,8 +11545,8 @@
       "theme": "economie",
       "questions": [
         "economie-reduire-nombre-fonctionnaires",
-        "economie-nationaliser-arcelormittal",
-        "economie-privatiser-audiovisuel-public"
+        "economie-privatiser-audiovisuel-public",
+        "economie-nationaliser-arcelormittal"
       ]
     },
     {
@@ -11956,8 +11554,8 @@
       "theme": "institutions",
       "questions": [
         "institutions-competences-retour-etat-v2",
-        "institutions-supprimer-senat",
-        "institutions-autonomie-fiscale-collectivites"
+        "institutions-autonomie-fiscale-collectivites",
+        "institutions-supprimer-senat"
       ]
     },
     {
@@ -11991,8 +11589,8 @@
       "candidate": "marine-le-pen",
       "theme": "agriculture",
       "questions": [
-        "agriculture-alleger-normes-agricoles",
-        "agriculture-pesticides-moitie-2030"
+        "agriculture-pesticides-moitie-2030",
+        "agriculture-alleger-normes-agricoles"
       ]
     },
     {
@@ -12067,8 +11665,8 @@
       "theme": "defense",
       "questions": [
         "defense-reduire-budget-armees",
-        "defense-armes-ukraine",
         "defense-renoncer-modernisation-dissuasion",
+        "defense-armes-ukraine",
         "defense-dissuasion-protection-europe-v2"
       ]
     },
@@ -12077,8 +11675,8 @@
       "theme": "economie",
       "questions": [
         "economie-alleger-regles-entreprises",
-        "economie-nationaliser-arcelormittal",
-        "economie-privatiser-audiovisuel-public"
+        "economie-privatiser-audiovisuel-public",
+        "economie-nationaliser-arcelormittal"
       ]
     },
     {
@@ -12156,11 +11754,11 @@
       "theme": "economie",
       "questions": [
         "economie-baisse-depense-publique",
-        "economie-alleger-regles-entreprises",
         "economie-reduire-nombre-fonctionnaires",
+        "economie-alleger-regles-entreprises",
         "economie-supprimer-agences-etat",
-        "economie-nationaliser-arcelormittal",
-        "economie-privatiser-audiovisuel-public"
+        "economie-privatiser-audiovisuel-public",
+        "economie-nationaliser-arcelormittal"
       ]
     },
     {

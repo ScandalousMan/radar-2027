@@ -1372,3 +1372,60 @@
   reviewer: adrien
   reviewedAt: 2026-12-06
   reviewedHash: sha256:fa21b3e291b5392b920412843b5b8212ce6b466edf64295d0cdc0367eff0daf7
+
+# Banque cœur 010, lot 2 (2026-12-06) : positions transcrites par l'agent depuis les preuves primaires
+# de data/recherche (journaux 2026-12-06-coeur-francois-asselineau-lot-2*).
+
+- question: economie-reduire-nombre-fonctionnaires
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - francois-asselineau-francois-asselineau-il-faut-donner-plus-de-moyens-aux-enseig
+  quote: "Je n'ai pas chiffré l'augmentation du nombre de postes d'enseignants. Ce qui est certain, c'est que je ne compte pas supprimer par ailleurs des postes de fonctionnaires."
+  quoteSource: francois-asselineau-francois-asselineau-il-faut-donner-plus-de-moyens-aux-enseig
+  justification: "EducPros (18 avril 2017) : François Asselineau ne compte pas « supprimer par ailleurs des postes de fonctionnaires » et prévoit d'augmenter les postes d'enseignants ; ancien"
+  old: true
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+  reviewer: adrien
+  reviewedAt: 2026-12-06
+  reviewedHash: sha256:5d8d9626d5ac8afe70b205415dceabfeef959eff02b6c89ebe6c21eae6eec702
+
+- question: education-postes-baisse-demographique
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - francois-asselineau-francois-asselineau-il-faut-donner-plus-de-moyens-aux-enseig
+  quote: "Au total, ces recettes d'environ 40 milliards d'euros permettront de financer l'augmentation du nombre de postes d'enseignants et de leurs salaires, la dotation aux universités et aux chercheurs, et la mise en place d'un programme de mobilité étudiante élargi, entre autres."
+  quoteSource: francois-asselineau-francois-asselineau-il-faut-donner-plus-de-moyens-aux-enseig
+  justification: "EducPros (18 avril 2017) : François Asselineau prévoit de financer l'« augmentation du nombre de postes d'enseignants » ; soutien plus large que le maintien des postes ; ancien"
+  old: true
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+  reviewer: adrien
+  reviewedAt: 2026-12-06
+  reviewedHash: sha256:6b51b13041fe12593ddd484088265442ebc581be8a537286f5b2e11e22f5d849
+
+- question: international-renegocier-traites-competences
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - francois-asselineau-lettre-ouverte-de-francois-asselineau-a-la-coordination-rura
+    - francois-asselineau-asselineau-sortir-de-l-ue-et-rester-en-bons-termes-avec-nos
+  quote: "non pas les sempiternelles promesses de \" changer l'Europe de l'intérieur \", mais clairement et sans aucune ambiguïté la sortie de la France de l'Union européenne et de l'euro, lors de la prochaine élection présidentielle de 2027."
+  quoteSource: francois-asselineau-lettre-ouverte-de-francois-asselineau-a-la-coordination-rura
+  justification: "UPR, lettre ouverte (5 janvier 2026) : François Asselineau rejette « changer l'Europe de l'intérieur » et propose la sortie de la France de l'UE et de l'euro, non la renégociation des traités."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+  reviewer: adrien
+  reviewedAt: 2026-12-06
+  reviewedHash: sha256:bf26c78630f017bfccf0454a1df7b072325e67eedb4424db49cd90a279a9a1e8

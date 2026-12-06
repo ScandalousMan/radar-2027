@@ -1,0 +1,810 @@
+# Journal de mission (spec 008, FR-029 ; campagne 010 banque cœur, lot 2, tâche T018).
+# Raphaël Glucksmann × 53 questions cœur ouvertes.
+id: 2026-12-06-coeur-raphael-glucksmann-lot-2
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Campagne 010 (banque cœur), lot 2, tâche T018 : mission PERSONALITY pour Raphaël Glucksmann (Place publique, député
+  européen), limitée aux 53 questions cœur encore ouvertes (économie, immigration, justice, international, fiscalité, éducation,
+  société, défense, démocratie, énergie, environnement, institutions, numérique, santé, transport, travail). Pour chaque
+  question : au moins une preuve POSITION qualifiée, personnelle, VERIFIED_QUOTE, ou une lacune avec question (NOT_FOUND
+  après recherche significative, NO_PERSONAL_POSITION). Ne pas relancer les requêtes des lots 5 à 7. Écritures : preuves/raphael-glucksmann.yaml,
+  journaux, sources via data:source fetch ; jamais personnalites.yaml, signalements.yaml, positions, questions.'
+startedAt: 2026-12-06
+completedAt: 2026-12-06
+state: completed
+scope:
+  personalities:
+  - raphael-glucksmann
+  themes:
+  - economie
+  - immigration
+  - justice
+  - international
+  - fiscalite
+  - education
+  - societe
+  - defense
+  - democratie
+  - energie
+  - environnement
+  - institutions
+  - numerique
+  - sante
+  - transport
+  - travail
+  questions:
+  - economie-participations-etat-industrie
+  - economie-baisse-depense-publique
+  - economie-alleger-regles-entreprises
+  - economie-reduire-nombre-fonctionnaires
+  - economie-supprimer-agences-etat
+  - economie-nationaliser-arcelormittal
+  - economie-privatiser-audiovisuel-public
+  - immigration-supprimer-droit-du-sol
+  - immigration-ame-soins-urgents
+  - immigration-amende-sejour-irregulier
+  - immigration-condamnes-perte-titre-sejour
+  - immigration-prestations-duree-residence
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - justice-arret-construction-prisons
+  - justice-courtes-peines-alternatives
+  - justice-peines-minimales-recidive
+  - justice-supprimer-reductions-automatiques
+  - justice-comparution-immediate-mineurs
+  - justice-majorite-penale-16-ans
+  - justice-sanction-financiere-parents
+  - international-primaute-loi-nationale-v2
+  - international-quitter-commandement-otan
+  - international-utiliser-avoirs-russes-geles
+  - international-reconnaissance-etat-palestine
+  - international-sortir-marche-europeen-electricite
+  - fiscalite-baisse-prelevements-obligatoires
+  - fiscalite-reduire-allegements-cotisations
+  - fiscalite-baisse-impot-societes
+  - fiscalite-supprimer-impots-production
+  - education-universite-sans-selection
+  - education-salaires-enseignants-15-pourcent
+  - education-groupes-de-niveau-college
+  - societe-aide-active-a-mourir
+  - societe-interdire-voile-mineures-espace-public
+  - societe-signes-religieux-competitions-sportives
+  - defense-reduire-budget-armees
+  - defense-renoncer-modernisation-dissuasion
+  - democratie-champ-referendum-inchange
+  - democratie-referendum-politique-immigration
+  - energie-nouveaux-reacteurs-au-dela-epr2
+  - energie-petits-reacteurs-modulaires
+  - environnement-supprimer-zfe
+  - environnement-calendrier-logements-mal-isoles
+  - institutions-competences-retour-etat-v2
+  - institutions-supprimer-senat
+  - numerique-assouplir-regles-ia
+  - numerique-donnees-sante-hebergeurs-europeens
+  - sante-centres-sante-publics
+  - sante-regulation-installation-medecins
+  - transport-autoroutes-concedees-v2
+  - transport-concurrence-ferroviaire
+  - travail-retraite-capitalisation
+queries:
+- at: 2026-12-06
+  query: 'lecture préalable : journaux des lots 5, 6 et 7 (requêtes, sources, lacunes), preuves/raphael-glucksmann.yaml
+    (7 preuves), positions/raphael-glucksmann.yaml (107 positions, aucune sur les 53 questions cœur du lot), énoncés exacts
+    des 53 questions, 21 sources du registre et leur texte en cache'
+  category: EXISTING_CORPUS
+  tool: read
+- at: 2026-12-06
+  query: 'recherche plein texte dans le cache des 21 sources du registre (Acte un de Place publique, programme européen
+    2024, lettre aux Français, LCP 2026, Public Sénat, livret des 100 jours, franceinfo 12 novembre, votes du Parlement
+    européen) : participations, dépense publique, fonctionnaires, agences, audiovisuel, droit du sol, AME, séjour irrégulier,
+    titre de séjour, 1968, logement social, prisons, peines, mineurs, primauté, OTAN, avoirs russes, Palestine, électricité,
+    prélèvements, IS, impôts de production, sélection, groupes de niveau, voile, sport, dissuasion, référendum, réacteurs,
+    ZFE, passoires, compétences, Sénat, IA, données de santé, centres de santé, installation, autoroutes, ferroviaire, capitalisation'
+  category: EXISTING_CORPUS
+  tool: python (grep)
+- at: 2026-12-06
+  query: 'https://www.wikiglucksmann.fr (programme-raphael-glucksmann-2027.pdf, 63 pages, « document non officiel » ; contenu.html,
+    223 fiches avec source) : lecture des fiches et recherche de tous les mots-clés des 53 questions, pour remonter aux
+    sources primaires (agrégateur : pistes seulement, jamais source)'
+  category: PARTY_SITE
+  tool: curl+python
+- at: 2026-12-06
+  query: https://glucks2027.fr (accueil du site de campagne)
+  category: CAMPAIGN_SITE
+  tool: curl
+- at: 2026-12-06
+  query: Glucksmann ArcelorMittal nationalisation Dunkerque position candidat
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann participations de l'État entreprises stratégiques industrie « prise de participation » OR « entrer au
+    capital »
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann baisse dépense publique PIB « dépenses publiques » déficit programme 2027 entretien
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann fonctionnaires « suppression de postes » OR « nombre de fonctionnaires » OR « baisse du nombre de fonctionnaires
+    »
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann privatisation audiovisuel public France Télévisions Radio France défendre
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann simplification administrative entreprises « simplifier » normes création d'entreprise PME 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann agences de l'État opérateurs supprimer OR fusionner « agences » bureaucratie réduire candidat
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann grand oral Medef août 2026 entreprises impôts de production charges simplification fonctionnaires (mode
+    étendu) ; lecture d'Entrevue et de Regards (débat du 27 août 2026)
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann « baisse des impôts de production » OR « impôt sur les sociétés » OR « cotisations patronales » OR «
+    allègements de charges » entreprises programme
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann droit du sol Mayotte nationalité « droit du sol » Place publique
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann « aide médicale d'État » AME supprimer OR réformer OR maintenir position candidat
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann « délit de séjour irrégulier » OR « amende » étrangers sans-papiers OQTF titre de séjour condamnés délinquants
+    étrangers expulsion
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann « préférence nationale » prestations sociales étrangers résidence cinq ans logement social Français
+    prioritaires
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann accord franco-algérien 1968 dénoncer Algérie visas
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann prisons « places de prison » construire OR moratoire OR surpopulation carcérale candidat 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann « peines planchers » OR « réductions de peine » OR « récidivistes » justice candidat présidentielle
+    2027
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann majorité pénale 16 ans mineurs délinquants justice des mineurs comparution immédiate
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann parents mineurs délinquants sanction financière allocations familiales responsabilité parentale
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann commandement intégré OTAN quitter OR rester France « commandement intégré »
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann reconnaissance de l'État de Palestine Macron septembre 2025 réaction « Glucksmann »
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann EPR2 nouveaux réacteurs nucléaires « Glucksmann » construire au-delà six EPR
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann « petits réacteurs modulaires » OR SMR OR « Nuward » OR « nouveaux EPR » nucléaire programme Jadot accord
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann ZFE zones à faibles émissions suppression position
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann interdiction de louer passoires thermiques DPE calendrier logements G propriétaires rénovation position
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann « groupes de niveau » collège choc des savoirs Attal Glucksmann position
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann Parcoursup « université » sélection « sans sélection » bachelier accès licence candidat
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann voile sport compétitions sportives « signes religieux » sportifs OR sportives interdiction fédérations
+    basket
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann référendum immigration OR « référendum » Constitution article 11 élargir champ du référendum candidat
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann Sénat « supprimer le Sénat » OR « réforme du Sénat » OR « abolir le Sénat » institutions Constitution
+    VIe République
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann données de santé Health Data Hub Microsoft hébergement souverain européen cloud santé
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann médecins « liberté d'installation » OR « régulation de l'installation » déserts médicaux conventionnement
+    sélectif
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann autoroutes concessions « autoroutes » nationaliser OR reprise OR péages Vinci candidat
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann SNCF ouverture à la concurrence trains voyageurs TER régions service public ferroviaire position
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Glucksmann retraites « capitalisation » OR « fonds de pension » OR « retraite par points » candidat primaire débat
+    BFMTV 4 octobre 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: 'https://legrandcontinent.eu/fr/2026/10/06/quelle-geopolitique-pour-la-primaire-socialiste/ (entretien écrit, neuf
+    questions aux candidats de la primaire socialiste) : lecture intégrale, isolement des 9 réponses de Raphaël Glucksmann
+    (Ukraine, Moyen-Orient, Chine, États-Unis, IA, construction européenne, Sud global, écologie, puissance) ; enregistrée
+    au registre'
+  category: FULL_INTERVIEWS
+  tool: pnpm data:source fetch
+- at: 2026-12-06
+  query: 'https://www.franceinfo.fr/…/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html
+    (journée « Nos services publics », 12 novembre 2026) ; https://www.franceinfo.fr/politique/l-abandon-de-l-ecole-publique-…_8227969.html
+    (« Les 4 Vérités », 8 octobre 2026) : lecture intégrale, enregistrées'
+  category: FULL_INTERVIEWS
+  tool: pnpm data:source fetch
+- at: 2026-12-06
+  query: 'https://www.ici.fr/…/montsurs/… et https://www.ici.fr/emissions/l-invite-ici-mayenne/… (Conseil des territoires,
+    26 novembre 2026) : lecture intégrale, enregistrées'
+  category: REGIONAL_MEDIA
+  tool: pnpm data:source fetch
+- at: 2026-12-06
+  query: 'https://fr.euronews.com/2026/11/26/presidentielle-de-2027-… ; https://www.publicsenat.fr/…/presidentielle-pas-candidat-pour-le-moment-…
+    (juin 2025) ; https://www.publicsenat.fr/…/europeennes-2024-raphael-glucksmann-prone-dans-son-programme-… (15 mai 2024)
+    ; https://www.publicsenat.fr/…/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-… (retraites, candidats) :
+    lecture intégrale, enregistrées'
+  category: NATIONAL_MEDIA
+  tool: pnpm data:source fetch
+- at: 2026-12-06
+  query: 'https://entrevue.fr/…/ce-que-revele-le-premier-grand-debat-economique-des-candidats-au-medef/ ; https://regards.fr/le-medef-voulait-parler-economie-ils-ont-parle-politique/
+    ; https://www.lecourrierdelatlas.com/?p=216524 (amende pour le voile, 7 septembre 2026) : lecture intégrale, enregistrées'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: pnpm data:source fetch
+- at: 2026-12-06
+  query: 'https://raphaelglucksmann.kessel.media/posts/…/leurope-seule-face-a-son-destin (février 2025) et …/defendre-leurope-la-france-et-notre-liberte
+    (mars 2025) : newsletters « Cap clair », lecture intégrale, enregistrées'
+  category: PERSONAL_SITE
+  tool: pnpm data:source fetch
+- at: 2026-12-06
+  query: 'https://place-publique.eu/posts/…/protegeons-le-service-public-de-l-information-… (13 mai 2026), …/monsieur-darmanin-nous-ne-laisserons-pas-passer-ce-texte
+    (avril 2026), …/10-ans-apres-le-brexit-… (23 juin 2026) : communiqués et tribune du site de Place publique, lecture
+    intégrale, enregistrés'
+  category: PARTY_SITE
+  tool: pnpm data:source fetch
+- at: 2026-12-06
+  query: 'https://librejournal.fr/article/glucksmann-se-devoile/ (28 mai 2026, compte rendu du livre « Nous avons encore
+    envie ») : lecture intégrale, enregistré'
+  category: NATIONAL_MEDIA
+  tool: pnpm data:source fetch
+- at: 2026-12-06
+  query: 'https://www.glucksmann2024.eu/europe_2030_discours_de_strasbourg_jeudi_25_avril (discours du 25 avril 2024) et
+    https://www.actuniort.fr/monde/16305 (31 mai 2026) : téléchargement impossible par pnpm data:source fetch (échec réseau
+    / redirection) ; non contourné'
+  category: SPEECHES_PRESS_CONFERENCES
+  tool: pnpm data:source fetch
+- at: 2026-12-06
+  query: 'https://institutmontaigne.org/expressions/paroles-de-candidats-glucksmann-… ; https://www.jean-jaures.org/?p=82608
+    : analyses du discours d''Aubervilliers et de la candidature, recherche des mots-clés (capitalisation, fonctionnaires,
+    Sénat, ferroviaire, autoroutes, sélection, nucléaire, dépense, OTAN, voile, référendum) : rien de pertinent'
+  category: ACADEMIC
+  tool: curl+python
+categoriesExplored:
+- EXISTING_CORPUS
+- PARTY_SITE
+- PERSONAL_SITE
+- CAMPAIGN_SITE
+- FULL_INTERVIEWS
+- NATIONAL_MEDIA
+- REGIONAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+- SPEECHES_PRESS_CONFERENCES
+- ACADEMIC
+categoriesNotExplored:
+- category: EUROPEAN_PARLIAMENT
+  reason: Votes nominatifs et amendements du Parlement européen non rouverts dans ce lot (portail de données ouvertes exploré
+    aux lots 5 à 7 pour l'IA) ; aucune des 53 questions n'a de vote européen évident hors numerique-assouplir-regles-ia
+    (vote final de l'AI Act déjà au registre).
+- category: ORIGINAL_VIDEOS
+  reason: 'Débats de la primaire (BFMTV 4 octobre, LCI 23 septembre, France Télévisions 1er octobre 2026), Grand Jury et
+    meetings : transcriptions automatiques seulement, jamais VERIFIED_QUOTE ; l''agent n''écoute pas l''audio.'
+- category: SOCIAL_MEDIA
+  reason: 'Messages X et Instagram (plan de sortie de crise du 22 octobre 2026) non ouverts : accès non garanti sans authentification,
+    copie hébergée par un agrégateur seulement.'
+- category: ASSEMBLEE_NATIONALE
+  reason: 'Il est député européen : aucune activité à l''Assemblée nationale ; les requêtes web n''ont fait remonter que
+    des documents sans lui.'
+exhaustive: false
+sourcesConsulted:
+- url: https://legrandcontinent.eu/fr/2026/10/06/quelle-geopolitique-pour-la-primaire-socialiste/
+  title: Quelle géopolitique pour la primaire socialiste ? (Le Grand Continent, 6 octobre 2026)
+  outcome: retained
+  source: raphael-glucksmann-quelle-geopolitique-pour-la-primaire-socialiste-le-grand-con
+- url: https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html
+  title: franceinfo, journée « Nos services publics », 12 novembre 2026
+  outcome: retained
+  source: raphael-glucksmann-presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-gran
+- url: https://www.franceinfo.fr/politique/l-abandon-de-l-ecole-publique-pour-la-france-c-est-l-abandon-de-soi-meme-affirme-raphael-glucksmann-cofondateur-de-place-publique-et-candidat-a-la-primaire-sociale-democrate_8227969.html
+  title: franceinfo / France 2, « Les 4 Vérités », 8 octobre 2026
+  outcome: retained
+  source: raphael-glucksmann-l-abandon-de-l-ecole-publique-pour-la-france-c-est-l-abandon
+- url: https://www.ici.fr/emissions/l-invite-ici-mayenne/presidentielle-2027-raphael-glucksmann-vient-annoncer-un-conseil-des-territoires-en-mayenne-7833840
+  title: ICI Mayenne, L'invité, 26 novembre 2026
+  outcome: retained
+  source: raphael-glucksmann-presidentielle-2027-raphael-glucksmann-vient-annoncer-un-con
+- url: https://www.ici.fr/pays-de-la-loire/mayenne-53/montsurs/dialoguer-defendre-la-ruralite-remonter-nos-doleances-a-montsurs-raphael-glucksmann-veut-seduire-les-elus-ruraux-7321226
+  title: ICI Mayenne, Montsûrs, 26 novembre 2026
+  outcome: retained
+  source: raphael-glucksmann-a-montsurs-raphael-glucksmann-veut-seduire-les-elus-ruraux-i
+- url: https://raphaelglucksmann.kessel.media/posts/pst_1f87f6fad32e4dd1af42939961e58704/leurope-seule-face-a-son-destin
+  title: Newsletter Cap clair, février 2025
+  outcome: retained
+  source: raphael-glucksmann-l-europe-seule-face-a-son-destin-newsletter-cap-clair-fevrie
+- url: https://raphaelglucksmann.kessel.media/posts/pst_be47d8a4ae504efbb6de3c62f6337008/defendre-leurope-la-france-et-notre-liberte
+  title: Newsletter Cap clair, mars 2025
+  outcome: retained
+  source: raphael-glucksmann-defendre-l-europe-la-france-et-notre-liberte-newsletter-cap
+- url: https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites
+  title: 'Public Sénat, retraites : ce que proposent les candidats'
+  outcome: retained
+  source: raphael-glucksmann-reculer-ou-avancer-l-age-legal-avec-ou-sans-capitalisation-c
+- url: https://entrevue.fr/presidentielle-2027/presidentielle-2027-ce-que-revele-le-premier-grand-debat-economique-des-candidats-au-medef/
+  title: Entrevue, débat des candidats au Medef, 27 août 2026
+  outcome: retained
+  source: raphael-glucksmann-presidentielle-2027-ce-que-revele-le-premier-grand-debat-eco
+- url: https://www.lecourrierdelatlas.com/?p=216524
+  title: Le Courrier de l'Atlas, amende pour le voile, 7 septembre 2026
+  outcome: retained
+  source: raphael-glucksmann-amende-pour-le-voile-une-mesure-du-rn-inconstitutionnelle-le
+- url: https://place-publique.eu/posts/2KsWceemkugv4JLPgrf69d/protegeons-le-service-public-de-l-information-contre-la-mainmise-de-l-extreme-droite-sur-les-medias
+  title: Place publique, audiovisuel public, 13 mai 2026
+  outcome: retained
+  source: raphael-glucksmann-protegeons-le-service-public-de-l-information-contre-la-main
+- url: https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf
+  title: Acte un de Place publique (PDF, source déjà au registre)
+  outcome: retained
+  source: raphael-glucksmann-place-publique-acte-1
+- url: https://assets.nationbuilder.com/reveillerleurope/pages/176/attachments/original/1717408561/Re%CC%81veiller_l'Europe_PROGRAMME.pdf
+  title: Réveiller l'Europe, programme 2024 (source déjà au registre)
+  outcome: retained
+  source: raphael-glucksmann-reveiller-l-europe-programme-de-la-liste-ps-place-publique-c
+- url: https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann
+  title: Public Sénat, fiscalité, école, immigration (source déjà au registre)
+  outcome: retained
+  source: raphael-glucksmann-fiscalite-ecole-immigration-ce-que-propose-raphael-glucksman
+- url: https://www.wikiglucksmann.fr/programme-raphael-glucksmann-2027.pdf
+  title: WikiGlucksmann, « Le programme de Raphaël Glucksmann pour 2027 » (PDF de 63 pages)
+  outcome: rejected
+  reason: 'Agrégateur « non officiel » (wiki indépendant) : piste seulement ; elle a désigné les sources primaires lues
+    (Grand Continent, franceinfo, ICI Mayenne, Public Sénat, newsletters). Les propos de vidéos de débats de la primaire
+    (BFMTV 4 octobre, LCI 23 septembre, France Télévisions 1er octobre 2026) et le plan du 22 octobre 2026 (copie hébergée
+    par le wiki) n''ont pas pu être retrouvés dans un texte primaire ou officiel : non utilisés.'
+- url: https://www.wikiglucksmann.fr/contenu.html
+  title: WikiGlucksmann, fiches de positions (223 fiches)
+  outcome: rejected
+  reason: 'Agrégateur : fiches de synthèse avec liens ; lues comme pistes uniquement (aucune citation reprise).'
+- url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique
+  title: 'Public Sénat, 200 milliards (source déjà au registre) : relu pour ZFE, Sénat, nucléaire'
+  outcome: rejected
+  reason: 'Mentionne que des parlementaires ont « revenu sur » les ZFE et le ZAN (propos du journaliste), sans position
+    personnelle sur la suppression des ZFE : non retenu.'
+- url: https://lcp.fr/actualites/presidentielle-2027-s-il-gagne-raphael-glucksmann-engagera-les-100-jours-de-la
+  title: 'LCP, 25 août 2026 (source déjà au registre) : « il estime qu''il faut développer de nouveaux EPR »'
+  outcome: rejected
+  reason: 'Paraphrase journalistique sans citation, désaccord avec Yannick Jadot non tranché : sert de contexte à energie-001
+    (AMBIGUOUS), pas de citation.'
+- url: https://www.glucksmann2024.eu/europe_2030_discours_de_strasbourg_jeudi_25_avril
+  title: Discours de Strasbourg, 25 avril 2024 (site de campagne européenne)
+  outcome: inaccessible
+  reason: 'pnpm data:source fetch : téléchargement impossible (redirection 301, échec) ; non contourné. Les avoirs russes
+    sont de toute façon documentés par le Grand Continent (2026).'
+- url: https://www.actuniort.fr/monde/16305
+  title: Actu Niort, « Le cri d'alarme de Raphaël Glucksmann pour l'école face aux réseaux sociaux » (31 mai 2026)
+  outcome: inaccessible
+  reason: 'pnpm data:source fetch : échec du téléchargement ; non contourné.'
+- url: https://place-publique.eu/posts/2zpI96NFuzg1Ru2fMf9lOq/monsieur-darmanin-nous-ne-laisserons-pas-passer-ce-texte
+  title: Place publique, tribune « Monsieur Darmanin, nous ne laisserons pas passer ce texte » (avril 2026)
+  outcome: rejected
+  reason: 'Tribune de Théa Fourdrinier (commission politique de Place publique) sur le projet de loi SURE (plaider-coupable
+    criminel) : ni propos de Raphaël Glucksmann, ni immigration (la fiche WikiGlucksmann la décrivait à tort comme un texte
+    sur l''immigration).'
+- url: https://regards.fr/le-medef-voulait-parler-economie-ils-ont-parle-politique/
+  title: Regards, débat du Medef (août 2026)
+  outcome: rejected
+  reason: 'Lu : pas de propos de Raphaël Glucksmann sur les impôts de production, les fonctionnaires ou la simplification.'
+- url: https://place-publique.eu/posts/3F8WlPG1A2q2mbyj8rGpKL/10-ans-apres-le-brexit-les-limites-du-repli-et-l-urgence-d-une-europe-politique
+  title: Place publique, 10 ans après le Brexit (23 juin 2026)
+  outcome: rejected
+  reason: 'Communiqué de parti sur l''Europe politique : rien sur la primauté du droit national ni sur les autres questions
+    du lot.'
+- url: https://librejournal.fr/article/glucksmann-se-devoile/
+  title: Libre Journal, 28 mai 2026
+  outcome: rejected
+  reason: 'Compte rendu du livre « Nous avons encore envie » (« diminuer les postes administratifs » dans l''éducation,
+    paraphrase ; immigration, retraites) : aucune citation ni position sur les questions du lot.'
+- url: https://fr.euronews.com/2026/11/26/presidentielle-de-2027-pour-glucksmann-le-choix-des-francais-determinera-le-destin-de-leur
+  title: Euronews, 26 novembre 2026
+  outcome: rejected
+  reason: 'Paraphrase (« propose notamment de saisir environ 210 milliards d''euros d''avoirs publics russes gelés ») :
+    sert de contexte à international-001 ; la citation vient du Grand Continent.'
+- url: https://institutmontaigne.org/expressions/paroles-de-candidats-glucksmann-celui-qui-avait-envie-detre-un-president-de-gauche-pro-europeen-mais
+  title: 'Institut Montaigne, « Paroles de candidats : Glucksmann »'
+  outcome: rejected
+  reason: 'Analyse lexicale du discours d''Aubervilliers : rien sur les questions du lot.'
+- url: https://www.jean-jaures.org/?p=82608
+  title: Fondation Jean-Jaurès, La candidature de Raphaël Glucksmann (note)
+  outcome: rejected
+  reason: 'Analyse doctrinale : aucune position sur les questions du lot.'
+evidenceAdded:
+- raphael-glucksmann-economie-001
+- raphael-glucksmann-economie-002
+- raphael-glucksmann-economie-003
+- raphael-glucksmann-economie-004
+- raphael-glucksmann-economie-005
+- raphael-glucksmann-international-001
+- raphael-glucksmann-international-002
+- raphael-glucksmann-international-003
+- raphael-glucksmann-international-004
+- raphael-glucksmann-international-005
+- raphael-glucksmann-defense-001
+- raphael-glucksmann-defense-002
+- raphael-glucksmann-education-001
+- raphael-glucksmann-education-002
+- raphael-glucksmann-sante-001
+- raphael-glucksmann-sante-002
+- raphael-glucksmann-institutions-001
+- raphael-glucksmann-justice-001
+- raphael-glucksmann-justice-002
+- raphael-glucksmann-energie-001
+- raphael-glucksmann-democratie-001
+- raphael-glucksmann-democratie-002
+- raphael-glucksmann-numerique-001
+- raphael-glucksmann-fiscalite-001
+- raphael-glucksmann-travail-001
+- raphael-glucksmann-societe-002
+verified:
+- Les 26 citations des preuves ajoutées ont été retrouvées mot pour mot dans le texte en cache de leur source (vérification
+  automatique par script puis relecture du contexte).
+- Le texte intégral de la réponse de Raphaël Glucksmann a été lu pour chaque question du Grand Continent utilisée (1, 4,
+  5, 6) et le contexte des articles franceinfo, ICI Mayenne, Public Sénat, Entrevue, Courrier de l'Atlas a été relu en entier.
+toVerify:
+- 'Propos de la primaire (BFMTV 4 octobre 2026 : « sans capitalisation » ; LCI 23 septembre : avoirs russes, Buy European
+  Act ; plan du 22 octobre 2026 : annulation des suppressions de postes d''enseignants, abrogation de Parcoursup) : à confirmer
+  dans une transcription officielle ou un texte primaire.'
+- 'Date publiée de la source « Reculer ou avancer l''âge légal… » : renseignée 2026-11 à l''enregistrement par approximation
+  ; l''article est antérieur au 11 octobre 2026 (primaire encore à venir) ; à corriger par l''orchestrateur (pas d''édition
+  manuelle du registre des sources).'
+- 'Dates de publication des newsletters (2025-02-19, 2025-03-31), de Libre Journal, des communiqués de Place publique (13
+  mai, 23 juin, avril 2026) et d''Entrevue : reprises de la piste WikiGlucksmann ou du contenu, non lues sur la page.'
+gaps:
+- kind: NO_PERSONAL_POSITION
+  personality: raphael-glucksmann
+  theme: international
+  question: international-quitter-commandement-otan
+  evidence:
+  - raphael-glucksmann-international-005
+  note: 'Seul propos AMBIGUOUS (newsletter de février 2025) : l''OTAN « morte politiquement », sans mention du commandement
+    intégré ni d''un retrait de la France ; le Grand Continent (octobre 2026) parle d''une Europe qui « choisit ses alliances
+    » sans évoquer ce point. Recherches : cache des sources, WikiGlucksmann (piste), requête sur le commandement intégré
+    (aucune mention de lui), lecture de la newsletter et du Grand Continent.'
+- kind: NO_PERSONAL_POSITION
+  personality: raphael-glucksmann
+  theme: energie
+  question: energie-nouveaux-reacteurs-au-dela-epr2
+  evidence:
+  - raphael-glucksmann-energie-001
+  note: 'Acte un : « la construction à temps de nouvelles unités » (ambigu : peut viser les six EPR2). LCP (25 août 2026)
+    : il « estime qu''il faut développer de nouveaux EPR », paraphrase sans citation, désaccord avec Yannick Jadot à trancher
+    ; le livret du 9 novembre 2026 ne reprend pas le point. Recherches : requête EPR2 (aucune réaction aux huit réacteurs
+    annoncés par le gouvernement), lecture du livret des 100 jours, du Grand Continent, d''Acte un.'
+- kind: NO_PERSONAL_POSITION
+  personality: raphael-glucksmann
+  theme: education
+  question: education-universite-sans-selection
+  evidence:
+  - raphael-glucksmann-education-002
+  note: 'Il veut supprimer Parcoursup pour le remplacer par un dispositif « beaucoup plus égalitaire et moins angoissant
+    » (franceinfo, 8 octobre et 12 novembre 2026) et « repenser en profondeur Parcoursup » (Acte un) ; il ne dit jamais
+    que tout bachelier doit entrer sans sélection. Recherches : requête Parcoursup/sans sélection, lecture du « 4 Vérités
+    », de franceinfo 12 novembre, d''Acte un.'
+- kind: NO_PERSONAL_POSITION
+  personality: raphael-glucksmann
+  theme: democratie
+  question: democratie-referendum-politique-immigration
+  evidence:
+  - raphael-glucksmann-democratie-001
+  note: 'Il propose une convention citoyenne sur l''immigration suivie d''un vote du Parlement (livre « Nous avons encore
+    envie », Public Sénat 24 août 2026), pas un référendum, et ne se prononce pas sur un référendum en la matière. Recherches
+    : requête référendum immigration/article 11, lecture de Public Sénat, LCP, Libre Journal.'
+- kind: NO_PERSONAL_POSITION
+  personality: raphael-glucksmann
+  theme: democratie
+  question: democratie-champ-referendum-inchange
+  evidence:
+  - raphael-glucksmann-democratie-002
+  note: 'Acte un : droit d''initiative citoyenne déclenchant des « référendums à l''échelle locale et nationale », sans
+    position sur le champ de l''article 11. Recherches : requête référendum/article 11, cache des sources.'
+- kind: NO_PERSONAL_POSITION
+  personality: raphael-glucksmann
+  theme: justice
+  question: justice-arret-construction-prisons
+  evidence:
+  - raphael-glucksmann-justice-002
+  note: 'Acte un : lutter contre la surpopulation carcérale « en adaptant les peines aux profils des détenus, en investissant
+    dans des prisons rénovées et dignes » : rien sur la construction de places nouvelles. Recherches : requête prisons/places
+    de prison/moratoire, cache des sources, WikiGlucksmann (piste : « Lutte contre la surpopulation carcérale et prisons
+    dignes », même texte).'
+- kind: NO_PERSONAL_POSITION
+  personality: raphael-glucksmann
+  theme: numerique
+  question: numerique-assouplir-regles-ia
+  evidence:
+  - raphael-glucksmann-numerique-001
+  note: 'Grand Continent (6 octobre 2026) : « Il n''y a pas à choisir entre innover et réguler » ; aucune position sur l''AI
+    Act ou sur son assouplissement (omnibus numérique cherché aux lots 5 et 6, rien). Recherches : Grand Continent intégral,
+    cache des sources, vote final de l''AI Act déjà au registre (securite-004).'
+- kind: NO_PERSONAL_POSITION
+  personality: raphael-glucksmann
+  theme: economie
+  question: economie-baisse-depense-publique
+  evidence:
+  - raphael-glucksmann-economie-003
+  note: 'Acte un : « Améliorer l''efficacité de la dépense publique partout », sans objectif de baisse en part du PIB ;
+    livret du 9 novembre 2026 : stabilisation de la dette en 2032 avec 200 milliards d''investissements publics. Recherches
+    : requête dépense publique/PIB, lecture du livret et d''Entrevue (débat Medef), cache des sources.'
+- kind: NO_PERSONAL_POSITION
+  personality: raphael-glucksmann
+  theme: economie
+  question: economie-reduire-nombre-fonctionnaires
+  evidence:
+  - raphael-glucksmann-economie-004
+  note: 'Acte un : revaloriser les rémunérations, aucun propos sur l''effectif global ; LCP/Libre Journal (paraphrases)
+    : plus de personnels devant les élèves, moins de postes administratifs dans l''éducation ; le plan d''octobre 2026 contre
+    les suppressions de postes d''enseignants n''est connu que par un agrégateur. Recherches : requête fonctionnaires, Medef
+    (Entrevue, Regards), cache des sources.'
+- kind: NO_PERSONAL_POSITION
+  personality: raphael-glucksmann
+  theme: sante
+  question: sante-regulation-installation-medecins
+  evidence:
+  - raphael-glucksmann-sante-002
+  note: 'Il constate 67 médecins pour 100 000 habitants en Mayenne contre 240 à Paris (« ce n''est pas normal », ICI Mayenne,
+    26 novembre 2026) mais ne propose aucun instrument ; Acte un : « Soutenir l''installation » (incitation). Recherches
+    : deux requêtes (liberté d''installation / régulation, lot 5 et ce lot), ICI Mayenne, Acte un.'
+- kind: NO_PERSONAL_POSITION
+  personality: raphael-glucksmann
+  theme: fiscalite
+  question: fiscalite-baisse-prelevements-obligatoires
+  evidence:
+  - raphael-glucksmann-fiscalite-001
+  note: 'Promesse de stabilité fiscale pour les entreprises (« On ne va pas créer un impôt par jour », Medef, 27 août 2026)
+    et baisse de la CSG sur les salaires financée par une taxation des grands héritages : transfert de charge, pas de baisse
+    du total. Recherches : Entrevue, Regards, Public Sénat, livret, cache des sources.'
+- kind: NO_PERSONAL_POSITION
+  personality: raphael-glucksmann
+  theme: travail
+  question: travail-retraite-capitalisation
+  evidence:
+  - raphael-glucksmann-travail-001
+  note: 'Il veut abroger la réforme de 2023 et fonder la réforme sur la pénibilité (Medef, août 2026) ; le comparatif de
+    Public Sénat attribue une part de capitalisation à d''autres candidats mais aucune position à lui ; un agrégateur lui
+    prête « sans capitalisation » (débat BFMTV du 4 octobre 2026) : non vérifié. Recherches : requête capitalisation/fonds
+    de pension, Public Sénat, Entrevue, cache des sources.'
+- kind: NO_PERSONAL_POSITION
+  personality: raphael-glucksmann
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  evidence:
+  - raphael-glucksmann-societe-002
+  note: 'Il juge l''amende du RN pour le voile dans l''espace public « la négation même de la laïcité » (Le Courrier de
+    l''Atlas, 7 septembre 2026) : mesure générale, pas une interdiction limitée aux mineures ; aucun propos sur les mineures.
+    Recherches : lot 6 (voile à l''université), Courrier de l''Atlas, cache des sources.'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: economie
+  question: economie-alleger-regles-entreprises
+  note: 'Aucun propos sur les règles de création et de gestion des entreprises. Seule mention : une « simplification administrative
+    » promise aux collectivités (ICI Mayenne, Montsûrs, 26 novembre 2026), hors entreprises. Recherches : requête simplification
+    administrative/entreprises, Medef (Entrevue, Regards), WikiGlucksmann (piste), cache des sources.'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: economie
+  question: economie-supprimer-agences-etat
+  note: 'Aucun propos sur la suppression d''agences ou d''opérateurs de l''État dans les sources lues (Acte un : suppression
+    de l''échelon zonal de la police nationale, sans lien). Recherches : requête agences de l''État, requête fonctionnaires,
+    cache des sources, WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: economie
+  question: economie-nationaliser-arcelormittal
+  note: 'Aucun propos sur ArcelorMittal ou la nationalisation de la sidérurgie (le livret du 9 novembre 2026 cite seulement
+    « la sidérurgie » parmi les secteurs d''une réindustrialisation écologique). Recherches : requête ArcelorMittal/Dunkerque,
+    requête participations de l''État, cache des sources, WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: immigration
+  question: immigration-supprimer-droit-du-sol
+  note: 'Aucun propos sur le droit du sol. Acte un : « Abroger la loi immigration de 2024 » (non utilisable : le texte promulgué
+    ne contient pas la réforme du droit du sol, censurée), « Mettre fin au système de la politique du chiffre sur les OQTF
+    ». Recherches : requête droit du sol, cache des sources, WikiGlucksmann (piste), Public Sénat (immigration).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: immigration
+  question: immigration-ame-soins-urgents
+  note: 'Aucun propos sur l''aide médicale d''État dans les sources lues ; requête dédiée sans mention de lui. Recherches
+    : requête AME, cache des sources, WikiGlucksmann (piste), Acte un (santé, immigration).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: immigration
+  question: immigration-amende-sejour-irregulier
+  note: 'Aucun propos sur une amende pour séjour irrégulier ; seule réaction connue : amende du RN pour le voile (hors sujet).
+    Recherches : requête délit de séjour irrégulier/amende, cache des sources, WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: immigration
+  question: immigration-condamnes-perte-titre-sejour
+  note: 'Aucun propos sur la perte du titre de séjour des étrangers condamnés ; Acte un parle d''« appliquer » les OQTF
+    délivrées et de généraliser la carte pluriannuelle, sans lien direct. Recherches : requête titre de séjour/OQTF/condamnés,
+    cache des sources, WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: immigration
+  question: immigration-prestations-duree-residence
+  note: 'Aucun propos sur un délai de résidence pour les prestations sociales ; la requête sur la « préférence nationale
+    » ne donne qu''un commentaire tiers (ÉlyséeScope) sur son rejet de la « priorité nationale », sans texte de lui. Recherches
+    : requête préférence nationale/prestations, cache des sources, WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: immigration
+  question: immigration-denoncer-accord-franco-algerien-1968
+  note: 'Aucun propos sur l''accord de 1968 ni sur l''Algérie comme sujet migratoire (la lettre aux Français évoque seulement
+    ses premières années aux côtés de journalistes menacés en Algérie). Recherches : requête accord 1968, cache des sources,
+    WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  note: 'Aucun propos sur la priorité d''attribution des logements sociaux (Acte un : objectifs de logements sociaux, sans
+    critère de nationalité). Recherches : requête préférence nationale/logement social, cache des sources, WikiGlucksmann
+    (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: justice
+  question: justice-peines-minimales-recidive
+  note: 'Aucun propos sur les peines minimales (Acte un : « aucun coup de menton ne suffira à arrêter le crime » ; réponses
+    fondées sur la proximité, les TIG et la prévention). Recherches : requête peines planchers/récidive, cache des sources,
+    WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: justice
+  question: justice-supprimer-reductions-automatiques
+  note: 'Aucun propos sur les réductions automatiques de peine. Recherches : requête réductions de peine, cache des sources,
+    WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: justice
+  question: justice-comparution-immediate-mineurs
+  note: 'Aucun propos sur la comparution immédiate des mineurs de plus de 16 ans. Recherches : requête mineurs/comparution
+    immédiate/majorité pénale, cache des sources, WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: justice
+  question: justice-majorite-penale-16-ans
+  note: 'Aucun propos sur la majorité pénale (Acte un : prévention de la délinquance des plus jeunes, sans seuil d''âge
+    pénal). Recherches : requête majorité pénale 16 ans, cache des sources, WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: justice
+  question: justice-sanction-financiere-parents
+  note: 'Aucun propos sur la sanction financière des parents de mineurs délinquants. Recherches : requête parents/mineurs
+    délinquants/allocations, cache des sources, WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: fiscalite
+  question: fiscalite-reduire-allegements-cotisations
+  note: 'Aucun propos sur les allègements de cotisations patronales ; il veut « financer la protection sociale autrement
+    que par les seules cotisations sur les salaires » (paraphrase de la piste WikiGlucksmann, livre non ouvert) et réduire
+    la CSG des salariés (Entrevue) : pas de lien direct. Recherches : requête cotisations patronales/allègements, Medef
+    (Entrevue, Regards), cache des sources.'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: fiscalite
+  question: fiscalite-baisse-impot-societes
+  note: 'Aucun propos sur le taux de l''impôt sur les sociétés ; seule promesse de stabilité fiscale (« On ne va pas créer
+    un impôt par jour », Medef). Recherches : requête impôt sur les sociétés, Medef (Entrevue, Regards), cache des sources.'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: fiscalite
+  question: fiscalite-supprimer-impots-production
+  note: 'Aucun propos sur les impôts de production (le débat du Medef du 27 août 2026 les attribue à Philippe et à Le Pen,
+    pas à lui). Recherches : requête impôts de production, Medef (Entrevue, Regards), cache des sources.'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: education
+  question: education-groupes-de-niveau-college
+  note: 'Aucun propos sur les groupes de niveau (Acte un : accompagnement personnalisé, classes coopératives, sans mention
+    de groupes). Recherches : requête groupes de niveau/choc des savoirs, 4 Vérités et franceinfo 12 novembre, cache des
+    sources.'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: societe
+  question: societe-signes-religieux-competitions-sportives
+  note: 'Aucun propos sur les signes religieux dans le sport (Acte un, chantier sport : inclusion et lutte contre les discriminations,
+    sans mention du voile). Recherches : requête voile/sport/compétitions, Courrier de l''Atlas, cache des sources, WikiGlucksmann
+    (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: energie
+  question: energie-petits-reacteurs-modulaires
+  note: 'Aucun propos sur les petits réacteurs modulaires. Recherches : requête SMR/Nuward/nouveaux EPR, livret des 100
+    jours, cache des sources, WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: environnement
+  question: environnement-supprimer-zfe
+  note: 'Aucun propos personnel sur la suppression des ZFE ; seule mention : Public Sénat (9 novembre 2026) écrit que des
+    parlementaires sont revenus sur les ZFE, sans position de lui. Recherches : requête ZFE, Public Sénat, cache des sources,
+    WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: environnement
+  question: environnement-calendrier-logements-mal-isoles
+  note: 'Acte un : « accélérer la rénovation des passoires thermiques en simplifiant et refondant les normes » (rénovation,
+    pas calendrier d''interdiction de location). Aucun propos sur le calendrier de la loi Climat et résilience. Recherches
+    : requête passoires thermiques/DPE/calendrier, cache des sources, WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: institutions
+  question: institutions-supprimer-senat
+  note: 'Aucun propos sur la suppression du Sénat ; il compte au contraire sur un vote de la « droite sénatoriale » pour
+    inscrire la République écologique dans la Constitution (Public Sénat, 9 novembre 2026). Recherches : requête Sénat,
+    Public Sénat, cache des sources, WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: numerique
+  question: numerique-donnees-sante-hebergeurs-europeens
+  note: 'Aucun propos sur l''hébergement des données de santé (le Grand Continent évoque un « socle souverain de calcul
+    et de cloud opéré en Europe » pour l''IA, sans données de santé ; « cloud souverain pour les administrations et les
+    données sensibles » est de Faure, pas de lui). Recherches : requête Health Data Hub/hébergement souverain, Grand Continent,
+    cache des sources.'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: transport
+  question: transport-autoroutes-concedees-v2
+  note: 'Aucun propos sur les concessions autoroutières (Acte un : « autoroutes ferroviaires », hors sujet). Recherches
+    : requête autoroutes/concessions, cache des sources, WikiGlucksmann (piste).'
+- kind: NOT_FOUND
+  personality: raphael-glucksmann
+  theme: transport
+  question: transport-concurrence-ferroviaire
+  note: 'Aucun propos sur l''ouverture à la concurrence du transport de voyageurs (Acte un : « Plan Rail national », sans
+    mention de la concurrence). Recherches : requête SNCF/concurrence/TER, cache des sources, WikiGlucksmann (piste).'

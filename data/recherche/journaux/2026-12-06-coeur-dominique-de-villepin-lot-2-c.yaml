@@ -1,0 +1,568 @@
+# Journal de mission (spec 008, FR-029 ; mission cœur de la spec 010, lot 2).
+# Dominique de Villepin, 25 questions cœur ouvertes (immigration, justice, securite) : preuves de position ou lacunes par question.
+id: 2026-12-06-coeur-dominique-de-villepin-lot-2-c
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission déléguée par l''orchestrateur (spec 010, banque cœur, lot 2, tâche T018), mode PERSONALITY limité à 25 questions cœur ouvertes de Dominique
+  de Villepin (immigration 14, justice 7, securite 4) : preuve POSITION qualifiée personnelle VERIFIED_QUOTE ou lacune avec question (NOT_FOUND ou NO_PERSONAL_POSITION)
+  pour chacune ; aucune écriture dans personnalites.yaml, signalements.yaml, positions, questions ni candidates.'
+startedAt: &id001 2026-12-06
+completedAt: *id001
+state: completed
+scope:
+  personalities:
+  - dominique-de-villepin
+  themes:
+  - immigration
+  - justice
+  - securite
+  questions:
+  - immigration-regularisation-metiers-tension
+  - immigration-regroupement-familial-ressources
+  - immigration-supprimer-droit-du-sol
+  - immigration-ame-soins-urgents
+  - immigration-amende-sejour-irregulier
+  - immigration-asile-examen-hors-europe-v2
+  - immigration-condamnes-perte-titre-sejour
+  - immigration-prestations-duree-residence
+  - immigration-titre-sejour-longue-duree
+  - immigration-visas-professions-qualifiees-v2
+  - immigration-voies-legales-travail-ue
+  - immigration-vote-local-etrangers-v2
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - justice-arret-construction-prisons
+  - justice-courtes-peines-alternatives
+  - justice-peines-minimales-recidive
+  - justice-supprimer-reductions-automatiques
+  - justice-comparution-immediate-mineurs
+  - justice-majorite-penale-16-ans
+  - justice-sanction-financiere-parents
+  - securite-reconnaissance-faciale-police
+  - securite-hausse-effectifs-police
+  - securite-pouvoirs-polices-municipales
+  - securite-recepisse-controles-identite
+queries:
+- at: *id001
+  query: 'Lecture du corpus : candidates.yaml, questions (immigration, justice, securite), registre de sources, preuves de dominique-de-villepin, journaux
+    2026-12-05-ajout, lot-2-a et lot-2-b'
+  category: EXISTING_CORPUS
+  tool: Bash/cat
+- at: *id001
+  query: 'Recherche de mots dans les 25 chapitres du programme (« immigr|asile|regroupement familial|droit du sol|aide médicale|titre de séjour|algérie|naturalis|régularis|étrangers|1968
+    ») : seul le chapitre 6 (section B, props 53-59) traite de l''immigration'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: Recherche de mots dans les 53 chroniques signées, le Grand Continent et l'audition AN (immigration, droit du sol, préférence nationale, Algérie,
+    OQTF, vote des étrangers, logement social)
+  category: PERSONAL_SITE
+  tool: Bash/python
+- at: *id001
+  query: 'Recherche de mots dans le programme et les chroniques (« prison|pénitentiaire|incarcér|récidiv|peine|mineur|délinquan|magistrat|parents ») : ch.
+    3 props 25-28, ch. 7 intro et props 66-73'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: Recherche de mots dans le programme et les chroniques (« police|gendarm|effectifs|polices municipales|reconnaissance faciale|vidéoprotection|contrôle
+    d'identité|récépissé|faciès »)
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: Lecture des réponses de Dominique de Villepin à l'audition AN du 2025-04-10 (immigration, Algérie, accords de 1968, OQTF)
+  category: ASSEMBLEE_NATIONALE
+  tool: Bash/python
+- at: *id001
+  query: '[immigration-denoncer-accord-franco-algerien-1968] Villepin accord franco-algérien 1968 dénoncer entretien'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: '[immigration-supprimer-droit-du-sol] "Villepin" "droit du sol" candidat présidentielle 2027 "Réussir à nouveau" immigration programme'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: '[immigration-regularisation-metiers-tension, immigration-ame-soins-urgents, immigration-titre-sejour-longue-duree] Villepin entretien intégral
+    immigration régularisation sans-papiers travail titre de séjour AME transcription'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: *id001
+  query: '[immigration-regularisation-metiers-tension] Dominique de Villepin droit du sol immigration régularisation AME entretien 2026 candidat'
+  category: PRESS_AGENCIES
+  tool: WebSearch
+- at: *id001
+  query: '[justice-majorite-penale-16-ans, justice-peines-minimales-recidive, securite-reconnaissance-faciale-police] Villepin majorité pénale mineurs prison
+    peines planchers reconnaissance faciale police 2026'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: '[justice-arret-construction-prisons, securite-hausse-effectifs-police, securite-pouvoirs-polices-municipales] Villepin programme sécurité justice
+    prisons police municipale 2027 proposition lafrancehumaniste'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: &id002 2026-12-06
+  query: '[immigration-regularisation-metiers-tension] Villepin régularisation travailleurs sans papiers métiers en tension'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-regularisation-metiers-tension] Villepin "régularisation" sans-papiers 2026 candidat présidentielle'
+  category: PRESS_AGENCIES
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-amende-sejour-irregulier] Villepin amende séjour irrégulier délit immigration clandestine'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-amende-sejour-irregulier] "Villepin" "séjour irrégulier" amende OR sanction entretien France Inter OR RTL OR BFMTV'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-condamnes-perte-titre-sejour] Villepin étrangers condamnés perte titre de séjour expulsion délinquants étrangers'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-condamnes-perte-titre-sejour] "Villepin" OQTF condamnés prison "titre de séjour" retrait programme 2027 Le Figaro OR JDD OR Le Point'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-prestations-duree-residence] Villepin prestations sociales étrangers durée de résidence cinq ans'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-prestations-duree-residence] "Villepin" étrangers prestations sociales préférence nationale allocations entretien 2026'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-titre-sejour-longue-duree] Villepin titre de séjour longue durée carte de résident étrangers en situation régulière'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-titre-sejour-longue-duree] "Villepin" immigration "titre de séjour" intégration langue travail programme candidat Ouest-France OR
+    Le Monde'
+  category: REGIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-visas-professions-qualifiees-v2] Villepin visas travail professions qualifiées immigration de travail'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-visas-professions-qualifiees-v2] "Villepin" visas "immigration choisie" OR "immigration de travail" 2026 candidat interview'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-voies-legales-travail-ue] Villepin Union européenne voies légales immigration travail pacte migration asile'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-voies-legales-travail-ue] "Villepin" Europe immigration légale quotas "voies légales" OR "migrations légales" tribune 2026'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-vote-local-etrangers-v2] Villepin droit de vote des étrangers élections locales'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-vote-local-etrangers-v2] Villepin vote des étrangers municipales 2026 OR 2025 entretien "droit de vote"'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: *id002
+  query: '[justice-peines-minimales-recidive] Villepin peines minimales récidivistes peines planchers 2026'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[justice-peines-minimales-recidive] "Villepin" récidivistes prison peines "récidive" justice programme sécurité 2026 interview'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: *id002
+  query: '[justice-supprimer-reductions-automatiques] Villepin réductions de peine automatiques supprimer exécution des peines entretien'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[justice-supprimer-reductions-automatiques] "Villepin" prison "remises de peine" OR "libération anticipée" OR "aménagement de peine" 2026'
+  category: PRESS_AGENCIES
+  tool: WebSearch
+- at: *id002
+  query: '[justice-comparution-immediate-mineurs] Villepin mineurs comparution immédiate justice des mineurs excuse de minorité'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[justice-comparution-immediate-mineurs] "Villepin" mineurs "majorité pénale" OR "comparution immédiate" OR "excuse de minorité" candidat 2027'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: *id002
+  query: '[justice-majorite-penale-16-ans] Villepin majorité pénale 16 ans abaisser'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[justice-majorite-penale-16-ans] "Villepin" mineurs "majorité pénale" OR "comparution immédiate" OR "excuse de minorité" candidat 2027'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: *id002
+  query: '[justice-sanction-financiere-parents] Villepin parents de mineurs délinquants sanction responsabilité des parents'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[justice-sanction-financiere-parents] "Villepin" délinquance des mineurs sanction parents "responsabilité" OR "primo-délinquants" 2026 sécurité
+    interview'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: *id002
+  query: '[securite-reconnaissance-faciale-police] Villepin reconnaissance faciale espace public police vidéosurveillance algorithmique'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[securite-reconnaissance-faciale-police] Villepin reconnaissance faciale libertés surveillance intelligence artificielle'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-regroupement-familial-ressources] "Villepin" "regroupement familial" conditions ressources 2025 OR 2026'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-regroupement-familial-ressources] Villepin immigration familiale regroupement familial durcir assouplir programme "Réussir à nouveau"
+    Livre blanc immigration'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-ame-soins-urgents] "Villepin" "aide médicale d''État" OR "AME" soins urgents'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-ame-soins-urgents] Villepin "AME" étrangers sans titre de séjour enregistrement biométrique proposition programme'
+  category: PRESS_AGENCIES
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-denoncer-accord-franco-algerien-1968] "Villepin" Algérie "accord de 1968" révision OR dénonciation Mediapart OR franceinfo transcription'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: *id002
+  query: '[immigration-denoncer-accord-franco-algerien-1968] "Villepin" Retailleau Algérie accord 1968 Sénat OR Assemblée résolution dénonciation réaction'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[justice-arret-construction-prisons] "Villepin" prisons "places de prison" construction surpopulation carcérale candidat'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id002
+  query: '[justice-arret-construction-prisons] Villepin programme justice prisons "centres d''accueil pénitentiaires" OR "semi-liberté" OR "incarcérations
+    courtes" 258 propositions'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: *id002
+  query: Relecture de la chronique « La France face au piège identitaire » (condamnés, titre de séjour, OQTF) et du programme ch. 7 props 66 et 72 (comparution
+    immédiate, structures éducatives fermées) au regard des questions justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans, immigration-condamnes-perte-titre-sejour
+  category: PERSONAL_SITE
+  tool: Bash/python
+categoriesExplored:
+- EXISTING_CORPUS
+- CAMPAIGN_SITE
+- PERSONAL_SITE
+- ASSEMBLEE_NATIONALE
+- NATIONAL_MEDIA
+- PRESS_AGENCIES
+- FULL_INTERVIEWS
+- SPECIALIZED_PUBLICATIONS
+categoriesNotExplored:
+- category: TV_RADIO_DEBATES
+  reason: audio et vidéo non écoutés par l'agent ; aucune transcription officielle d'entretien de campagne trouvée
+- category: ORIGINAL_VIDEOS
+  reason: enregistrements non visionnés
+- category: SOCIAL_MEDIA
+  reason: comptes sociaux non explorés
+- category: SENAT
+  reason: hors périmètre de ses mandats ; non consulté
+- category: HISTORICAL_ARCHIVES
+  reason: 'propos de 2002 à 2007 (ministre de l''Intérieur, Premier ministre) volontairement non exploités : GOVERNMENT_POSITION/HISTORICAL, non revendiqués
+    aujourd''hui'
+exhaustive: false
+sourcesConsulted:
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html
+  title: Réussir à nouveau, chapitre 6
+  outcome: retained
+  source: dominique-de-villepin-programme-ch06
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html
+  title: Réussir à nouveau, chapitre 3
+  outcome: retained
+  source: dominique-de-villepin-programme-ch03
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html
+  title: Réussir à nouveau, chapitre 7 (lu, aucune preuve de ce lot)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch07
+- url: https://lafrancehumaniste.fr/articles/chemin-gaulliste.html
+  title: Le chemin gaulliste (chronique)
+  outcome: retained
+  source: dominique-de-villepin-chronique-chemin-gaulliste
+- url: https://lafrancehumaniste.fr/articles/appel-paix-civile-sociale.html
+  title: Appel à la paix civile et sociale (chronique)
+  outcome: retained
+  source: dominique-de-villepin-chronique-appel-paix-civile-sociale
+- url: https://lafrancehumaniste.fr/articles/recoudre-la-france.html
+  title: 'Banlieues : Recoudre la France (chronique)'
+  outcome: retained
+  source: dominique-de-villepin-chronique-recoudre-la-france
+- url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_afetr/l17cion_afetr2425051_compte-rendu.pdf
+  title: Audition de Dominique de Villepin, commission des affaires étrangères (2025-04-10)
+  outcome: retained
+  source: dominique-de-villepin-an-audition-affaires-etrangeres
+- url: https://legrandcontinent.eu/fr/2025/04/07/doctrine-villepin-le-pouvoir-de-dire-non/
+  title: Le pouvoir de dire Non (Le Grand Continent)
+  outcome: retained
+  source: dominique-de-villepin-gc-pouvoir-de-dire-non
+- url: https://lafrancehumaniste.fr/articles/la-rupture-du-pacte-social.html
+  title: La rupture du pacte social (chronique, lue pour la préférence nationale)
+  outcome: retained
+  source: dominique-de-villepin-chronique-rupture-pacte-social
+- url: https://votons-2027.fr/candidats/villepin/programme/immigration
+  title: votons-2027.fr, page immigration du programme de Villepin
+  outcome: rejected
+  reason: 'agrégateur (aggregatorDomains) : piste seulement, non ouvert'
+- url: https://www.elyseescope.com/candidat/dominique-de-villepin/immigration
+  title: ÉlyséeScope, synthèse tierce de l'immigration chez Villepin
+  outcome: rejected
+  reason: synthèse tierce non primaire, ne cite pas de texte
+- url: https://www.europe1.fr/international/algerie-villepin-critique-la-surenchere-de-retailleau-et-lui-demande-de-laisser-place-aux-diplomates-241858
+  title: 'Europe 1, Algérie : Villepin critique la surenchère de Retailleau'
+  outcome: rejected
+  reason: 'repéré par la recherche web, non ouvert : propos non vérifiés dans une source primaire (piste)'
+- url: https://www.afrik.com/accord-franco-algerien-de-1968-villepin-recadre-retailleau-et-darmanin
+  title: 'Afrik.com, Accord franco-algérien de 1968 : Villepin recadre Retailleau et Darmanin'
+  outcome: rejected
+  reason: 'repéré par la recherche web, non ouvert : secondaire (piste)'
+- url: https://www.lagazettefrance.fr/article/immigration-villepin-denonce-le-naufrage-moral-et-politique-de-philippe
+  title: 'La Gazette France, Immigration : Villepin dénonce le naufrage moral et politique de Philippe (2026-11-05)'
+  outcome: rejected
+  reason: 'ouvert (WebFetch) : critique d''Édouard Philippe sur France 2, aucune position sur les questions du périmètre ; résumé d''outil, non utilisable
+    comme preuve'
+- url: https://www.europe1.fr/international/algerie-villepin-critique-la-surenchere-de-retailleau-et-lui-demande-de-laisser-place-aux-diplomates-241858
+  title: Europe 1 (accord de 1968, tentative d'ouverture)
+  outcome: inaccessible
+  reason: HTTP 403, non contourné
+- url: https://www.maire-info.com/%C3%89lections/dominique-de-villepin-rejette-l'idee-du-droit-de-vote-aux-immigres-aux-elections-municipales-article-6240
+  title: Maire info, Villepin rejette l'idée du droit de vote aux immigrés (2005-10-26)
+  outcome: rejected
+  reason: 'ouvert (WebFetch) : propos d''octobre 2005 comme Premier ministre (HISTORICAL), non revendiqués aujourd''hui, résumé d''outil non vérifiable
+    mot pour mot'
+evidenceAdded:
+- dominique-de-villepin-immigration-001
+- dominique-de-villepin-immigration-002
+- dominique-de-villepin-immigration-003
+- dominique-de-villepin-immigration-004
+- dominique-de-villepin-immigration-005
+- dominique-de-villepin-immigration-006
+- dominique-de-villepin-justice-001
+- dominique-de-villepin-justice-002
+- dominique-de-villepin-securite-001
+- dominique-de-villepin-securite-002
+- dominique-de-villepin-securite-003
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+- '11 citations retrouvées mot pour mot dans le texte en cache des sources enregistrées (apostrophes et guillemets normalisés par le cache) : 7 VERIFIED_QUOTE
+  qualifiées (QUALIFIED_*), 4 AMBIGUOUS ou NO_DIRECT_EVIDENCE.'
+- Marqueurs de pagination « - 35 - » et « - 36 - » encadrant le passage de l'audition AN sur l'Algérie (folio imprimé non vérifié).
+toVerify:
+- 'Chapitres 19, 21 et 23 du programme : seuls les textes d''introduction sont dans le cache ; aucun ne relève du périmètre de ce lot, mais le chapitre
+  23 (propositions 231 à 241) n''a pas été lu en entier.'
+- 'Entretiens radio et télévisés de campagne (France Inter, RTL, BFMTV, LCI) : non écoutés ; ils pourraient combler les 14 lacunes NOT_FOUND, notamment
+  droit du sol, majorité pénale, reconnaissance faciale.'
+- 'Propos de 2025 sur l''accord franco-algérien de 1968 (Mediapart, Europe 1, franceinfo) : articles non ouverts.'
+- 'Compléments du 2026-12-06 : 36 requêtes web supplémentaires sur les 18 lacunes, aucune preuve qualifiée nouvelle ; Europe 1 (HTTP 403) non lu ; l''entretien
+  Mediapart et celui de franceinfo (janvier 2025) sur l''accord de 1968 restent non lus.'
+contradictions: []
+gaps:
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: immigration
+  question: immigration-regularisation-metiers-tension
+  note: 'Recherches : programme (25 chapitres ; chapitres 19, 21 et 23 : seuls les textes d''introduction figurent dans le cache), 53 chroniques, Grand
+    Continent, audition AN, recherche de mots ciblée (régularis*, sans-papiers, métiers en tension, travailleurs sans titre), 2 requêtes web ciblées de
+    ce lot. Passages voisins sans lien direct : proposition 55 (enregistrement biométrique des étrangers sans titre, sans régularisation) ; chronique «
+    La bifurcation écologique » (bonus d''apprentissage pour les métiers en tension, sans rapport).  Ne vaut ni neutralité ni opposition. Recherche complémentaire
+    du 2026-12-06 : 2 requêtes web ciblées supplémentaires (voir queries, balise [immigration-regularisation-metiers-tension]) ; résultats limités au débat
+    général, à des textes de 2005-2007 ou à des synthèses tierces, aucune prise de position personnelle récente retrouvée.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: immigration
+  question: immigration-amende-sejour-irregulier
+  note: 'Recherches : programme (25 chapitres ; chapitres 19, 21 et 23 : seuls les textes d''introduction figurent dans le cache), 53 chroniques, Grand
+    Continent, audition AN, recherche de mots ciblée (amende, délit de séjour irrégulier, séjour irrégulier), 2 requêtes web ciblées de ce lot. Passages
+    voisins sans lien direct : propositions 53-55 (OQTF, CRA, enregistrement) ; aucune sanction pécuniaire du séjour irrégulier.  Ne vaut ni neutralité
+    ni opposition. Recherche complémentaire du 2026-12-06 : 2 requêtes web ciblées supplémentaires (voir queries, balise [immigration-amende-sejour-irregulier])
+    ; résultats limités au débat général, à des textes de 2005-2007 ou à des synthèses tierces, aucune prise de position personnelle récente retrouvée.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: immigration
+  question: immigration-condamnes-perte-titre-sejour
+  note: 'Recherches : programme (25 chapitres ; chapitres 19, 21 et 23 : seuls les textes d''introduction figurent dans le cache), 53 chroniques, Grand
+    Continent, audition AN, recherche de mots ciblée (condamnés, délinquants étrangers, perte du titre de séjour, expulsion), 2 requêtes web ciblées de
+    ce lot. Passages voisins sans lien direct : proposition 53 (priorité d''expulsion des personnes sous OQTF représentant un trouble à l''ordre public),
+    qui vise les OQTF et non la perte du titre après condamnation.  Ne vaut ni neutralité ni opposition. Recherche complémentaire du 2026-12-06 : 2 requêtes
+    web ciblées supplémentaires (voir queries, balise [immigration-condamnes-perte-titre-sejour]) ; résultats limités au débat général, à des textes de
+    2005-2007 ou à des synthèses tierces, aucune prise de position personnelle récente retrouvée.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: immigration
+  question: immigration-prestations-duree-residence
+  note: 'Recherches : programme (25 chapitres ; chapitres 19, 21 et 23 : seuls les textes d''introduction figurent dans le cache), 53 chroniques, Grand
+    Continent, audition AN, recherche de mots ciblée (prestations sociales, durée de résidence, cinq ans, carence), 2 requêtes web ciblées de ce lot. Passages
+    voisins sans lien direct : aucune restriction de prestations selon la nationalité ou la durée de séjour.  Ne vaut ni neutralité ni opposition. Recherche
+    complémentaire du 2026-12-06 : 2 requêtes web ciblées supplémentaires (voir queries, balise [immigration-prestations-duree-residence]) ; résultats limités
+    au débat général, à des textes de 2005-2007 ou à des synthèses tierces, aucune prise de position personnelle récente retrouvée.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: immigration
+  question: immigration-titre-sejour-longue-duree
+  note: 'Recherches : programme (25 chapitres ; chapitres 19, 21 et 23 : seuls les textes d''introduction figurent dans le cache), 53 chroniques, Grand
+    Continent, audition AN, recherche de mots ciblée (titre de séjour, carte de résident, longue durée), 2 requêtes web ciblées de ce lot. Passages voisins
+    sans lien direct : proposition 58 (secrétariat général à l''intégration et à l''accueil républicain, simplification administrative du séjour), sans
+    titre de longue durée.  Ne vaut ni neutralité ni opposition. Recherche complémentaire du 2026-12-06 : 2 requêtes web ciblées supplémentaires (voir queries,
+    balise [immigration-titre-sejour-longue-duree]) ; résultats limités au débat général, à des textes de 2005-2007 ou à des synthèses tierces, aucune prise
+    de position personnelle récente retrouvée.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: immigration
+  question: immigration-visas-professions-qualifiees-v2
+  note: 'Recherches : programme (25 chapitres ; chapitres 19, 21 et 23 : seuls les textes d''introduction figurent dans le cache), 53 chroniques, Grand
+    Continent, audition AN, recherche de mots ciblée (visa, talents, professions qualifiées, immigration de travail), 2 requêtes web ciblées de ce lot.
+    Passages voisins sans lien direct : proposition 56 (objectifs annuels par catégorie, dont le travail) ; proposition 53 (visas réciproques contre laissez-passer
+    consulaires, sens différent).  Ne vaut ni neutralité ni opposition. Recherche complémentaire du 2026-12-06 : 2 requêtes web ciblées supplémentaires
+    (voir queries, balise [immigration-visas-professions-qualifiees-v2]) ; résultats limités au débat général, à des textes de 2005-2007 ou à des synthèses
+    tierces, aucune prise de position personnelle récente retrouvée.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: immigration
+  question: immigration-voies-legales-travail-ue
+  note: 'Recherches : programme (25 chapitres ; chapitres 19, 21 et 23 : seuls les textes d''introduction figurent dans le cache), 53 chroniques, Grand
+    Continent, audition AN, recherche de mots ciblée (voies légales, immigration légale, migration de travail, Pacte européen), 2 requêtes web ciblées de
+    ce lot. Passages voisins sans lien direct : chronique « Le moment européen » (Pacte européen sur la migration et l''asile « une première étape », souveraineté
+    migratoire) ; Grand Continent (« construire un cadre européen crédible »).  Ne vaut ni neutralité ni opposition. Recherche complémentaire du 2026-12-06
+    : 2 requêtes web ciblées supplémentaires (voir queries, balise [immigration-voies-legales-travail-ue]) ; résultats limités au débat général, à des textes
+    de 2005-2007 ou à des synthèses tierces, aucune prise de position personnelle récente retrouvée.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: immigration
+  question: immigration-vote-local-etrangers-v2
+  note: 'Recherches : programme (25 chapitres ; chapitres 19, 21 et 23 : seuls les textes d''introduction figurent dans le cache), 53 chroniques, Grand
+    Continent, audition AN, recherche de mots ciblée (droit de vote des étrangers, élections locales, élections municipales), 2 requêtes web ciblées de
+    ce lot. Passages voisins sans lien direct : proposition 75 (droit de vote à 16 ans) et chronique « Prenons au sérieux ce que dit la jeunesse » (vote
+    à 16 ans), sans rapport avec les étrangers.  Ne vaut ni neutralité ni opposition. Recherche complémentaire du 2026-12-06 : 2 requêtes web ciblées supplémentaires
+    (voir queries, balise [immigration-vote-local-etrangers-v2]) ; résultats limités au débat général, à des textes de 2005-2007 ou à des synthèses tierces,
+    aucune prise de position personnelle récente retrouvée.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: justice
+  question: justice-peines-minimales-recidive
+  note: 'Recherches : programme (25 chapitres ; chapitres 19, 21 et 23 : seuls les textes d''introduction figurent dans le cache), 53 chroniques, Grand
+    Continent, audition AN, recherche de mots ciblée (peines planchers, peines minimales, récidive, récidivistes), 2 requêtes web ciblées de ce lot. Passages
+    voisins sans lien direct : ch. 7 intro (« peines plus claires et plus visibles », « peines de papier ») sans peine minimale.  Ne vaut ni neutralité
+    ni opposition. Recherche complémentaire du 2026-12-06 : 2 requêtes web ciblées supplémentaires (voir queries, balise [justice-peines-minimales-recidive])
+    ; résultats limités au débat général, à des textes de 2005-2007 ou à des synthèses tierces, aucune prise de position personnelle récente retrouvée.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: justice
+  question: justice-supprimer-reductions-automatiques
+  note: 'Recherches : programme (25 chapitres ; chapitres 19, 21 et 23 : seuls les textes d''introduction figurent dans le cache), 53 chroniques, Grand
+    Continent, audition AN, recherche de mots ciblée (réduction de peine, remise de peine, crédit de réduction, peine sans exécution), 2 requêtes web ciblées
+    de ce lot. Passages voisins sans lien direct : proposition 28 (« plus de peine sans exécution », exécution effective des peines, voir dominique-de-villepin-justice-001)
+    : exécution, sans mention des réductions de peine.  Ne vaut ni neutralité ni opposition. Recherche complémentaire du 2026-12-06 : 2 requêtes web ciblées
+    supplémentaires (voir queries, balise [justice-supprimer-reductions-automatiques]) ; résultats limités au débat général, à des textes de 2005-2007 ou
+    à des synthèses tierces, aucune prise de position personnelle récente retrouvée.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: justice
+  question: justice-comparution-immediate-mineurs
+  note: 'Recherches : programme (25 chapitres ; chapitres 19, 21 et 23 : seuls les textes d''introduction figurent dans le cache), 53 chroniques, Grand
+    Continent, audition AN, recherche de mots ciblée (comparution immédiate, mineurs, 16 ans, justice des mineurs), 2 requêtes web ciblées de ce lot. Passages
+    voisins sans lien direct : proposition 66 (audiences délocalisées de comparution immédiate pour le narcotrafic, sans mention des mineurs) ; proposition
+    72 (structures éducatives fermées pour primo-délinquants).  Ne vaut ni neutralité ni opposition. Recherche complémentaire du 2026-12-06 : 2 requêtes
+    web ciblées supplémentaires (voir queries, balise [justice-comparution-immediate-mineurs]) ; résultats limités au débat général, à des textes de 2005-2007
+    ou à des synthèses tierces, aucune prise de position personnelle récente retrouvée.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: justice
+  question: justice-majorite-penale-16-ans
+  note: 'Recherches : programme (25 chapitres ; chapitres 19, 21 et 23 : seuls les textes d''introduction figurent dans le cache), 53 chroniques, Grand
+    Continent, audition AN, recherche de mots ciblée (majorité pénale, 16 ans, responsabilité pénale des mineurs), 2 requêtes web ciblées de ce lot. Passages
+    voisins sans lien direct : propositions 72 (structures éducatives fermées) et 75 (vote à 16 ans, sans rapport) ; aucune position sur l''âge de la majorité
+    pénale.  Ne vaut ni neutralité ni opposition. Recherche complémentaire du 2026-12-06 : 2 requêtes web ciblées supplémentaires (voir queries, balise
+    [justice-majorite-penale-16-ans]) ; résultats limités au débat général, à des textes de 2005-2007 ou à des synthèses tierces, aucune prise de position
+    personnelle récente retrouvée.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: justice
+  question: justice-sanction-financiere-parents
+  note: 'Recherches : programme (25 chapitres ; chapitres 19, 21 et 23 : seuls les textes d''introduction figurent dans le cache), 53 chroniques, Grand
+    Continent, audition AN, recherche de mots ciblée (parents de mineurs délinquants, responsabilité des parents, sanction financière), 2 requêtes web ciblées
+    de ce lot. Passages voisins sans lien direct : aide à la parentalité (proposition 149), sans sanction.  Ne vaut ni neutralité ni opposition. Recherche
+    complémentaire du 2026-12-06 : 2 requêtes web ciblées supplémentaires (voir queries, balise [justice-sanction-financiere-parents]) ; résultats limités
+    au débat général, à des textes de 2005-2007 ou à des synthèses tierces, aucune prise de position personnelle récente retrouvée.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  note: 'Recherches : programme (25 chapitres ; chapitres 19, 21 et 23 : seuls les textes d''introduction figurent dans le cache), 53 chroniques, Grand
+    Continent, audition AN, recherche de mots ciblée (reconnaissance faciale, biométrie, vidéoprotection, surveillance), 2 requêtes web ciblées de ce lot.
+    Passages voisins sans lien direct : proposition 55 (enregistrement biométrique des étrangers sans titre, hors police en espace public).  Ne vaut ni
+    neutralité ni opposition. Recherche complémentaire du 2026-12-06 : 2 requêtes web ciblées supplémentaires (voir queries, balise [securite-reconnaissance-faciale-police])
+    ; résultats limités au débat général, à des textes de 2005-2007 ou à des synthèses tierces, aucune prise de position personnelle récente retrouvée.'
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: immigration
+  question: immigration-regroupement-familial-ressources
+  evidence:
+  - dominique-de-villepin-immigration-004
+  note: 'Seul propos NO_DIRECT_EVIDENCE : proposition 56 (programme, ch. 6) citant le regroupement familial comme catégorie d''objectifs annuels, sans conditions
+    de ressources (voir dominique-de-villepin-immigration-004). Recherches : programme, 53 chroniques, GC, audition AN, recherche de mots (regroupement
+    familial), 2 requêtes web ciblées. Ne vaut ni neutralité ni opposition. Recherche complémentaire du 2026-12-06 : 2 requêtes web ciblées supplémentaires
+    (voir queries, balise [immigration-regroupement-familial-ressources]) ; résultats limités au débat général, à des textes de 2005-2007 ou à des synthèses
+    tierces, aucune prise de position personnelle récente retrouvée.'
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: immigration
+  question: immigration-ame-soins-urgents
+  evidence:
+  - dominique-de-villepin-immigration-005
+  note: 'Seul propos NO_DIRECT_EVIDENCE : proposition 55 (programme, ch. 6) mentionnant l''AME comme donnée statistique pour l''enregistrement biométrique
+    des étrangers sans titre, sans position sur son périmètre (voir dominique-de-villepin-immigration-005). Recherches : programme, chroniques, GC, audition
+    AN, recherche de mots (aide médicale, AME), 2 requêtes web ciblées. Ne vaut ni neutralité ni opposition. Recherche complémentaire du 2026-12-06 : 2
+    requêtes web ciblées supplémentaires (voir queries, balise [immigration-ame-soins-urgents]) ; résultats limités au débat général, à des textes de 2005-2007
+    ou à des synthèses tierces, aucune prise de position personnelle récente retrouvée.'
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: immigration
+  question: immigration-denoncer-accord-franco-algerien-1968
+  evidence:
+  - dominique-de-villepin-immigration-006
+  note: 'Seul propos AMBIGUOUS : audition AN du 2025-04-10, « je soutiens pleinement la position de la France ; en revanche, je m''oppose fortement à tous
+    ceux qui voudraient instrumentaliser la position de la France » (voir dominique-de-villepin-immigration-006), sans position énoncée sur la dénonciation.
+    Recherches : audition AN, chroniques, programme (aucune occurrence de « 1968 » hors audition), 2 requêtes web ciblées dont une renvoie à des articles
+    secondaires non ouverts (voir REPORTED_UNVERIFIABLE). Ne vaut ni neutralité ni opposition. Recherche complémentaire du 2026-12-06 : 2 requêtes web ciblées
+    supplémentaires (voir queries, balise [immigration-denoncer-accord-franco-algerien-1968]) ; résultats limités au débat général, à des textes de 2005-2007
+    ou à des synthèses tierces, aucune prise de position personnelle récente retrouvée.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: dominique-de-villepin
+  theme: immigration
+  question: immigration-denoncer-accord-franco-algerien-1968
+  note: 'Des articles secondaires (Mediapart, Europe 1, franceinfo, TSA, Algérie360, Afrik.com) rapportent des propos de 2025 sur la dénonciation de l''accord
+    de 1968, présentés comme opposés à une dénonciation unilatérale et ouverts à une révision négociée avec l''Algérie. Aucun de ces textes n''a été ouvert
+    et aucun propos n''a été retrouvé dans une source primaire accessible : non vérifiable.'
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: justice
+  question: justice-arret-construction-prisons
+  evidence:
+  - dominique-de-villepin-justice-002
+  note: 'Seul propos AMBIGUOUS : proposition 28 (programme, ch. 3) prévoyant d''ouvrir des places en centres de semi-liberté et des centres d''accueil pénitentiaires,
+    sans dire si des places sont construites (voir dominique-de-villepin-justice-002). Recherches : programme, 53 chroniques, GC, audition AN, recherche
+    de mots (prison, pénitentiaire, carcéral, surpopulation, places de), 2 requêtes web ciblées. Ne vaut ni neutralité ni opposition. Recherche complémentaire
+    du 2026-12-06 : 2 requêtes web ciblées supplémentaires (voir queries, balise [justice-arret-construction-prisons]) ; résultats limités au débat général,
+    à des textes de 2005-2007 ou à des synthèses tierces, aucune prise de position personnelle récente retrouvée.'
+- kind: HISTORICAL_ONLY
+  personality: dominique-de-villepin
+  theme: immigration
+  question: immigration-vote-local-etrangers-v2
+  note: 'Propos d''octobre 2005 rapportés par Maire info (https://www.maire-info.com, article 6240, entretien au Parisien du 2005-10-26) : Villepin, Premier
+    ministre, rejette le droit de vote des immigrés aux municipales (« la nationalité qui donne le droit de s''exprimer »). Propos de Premier ministre (GOVERNMENT_POSITION/HISTORICAL),
+    secondaire, texte non vérifié, non revendiqué aujourd''hui : non retenu comme preuve. Ne vaut ni position actuelle ni neutralité.'
+signals: []
