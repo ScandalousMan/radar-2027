@@ -1559,3 +1559,205 @@
   journal: 2026-12-05-coeur-nathalie-arthaud-lot-1
   createdAt: 2026-12-05
   updatedAt: 2026-12-05
+- id: nathalie-arthaud-fiscalite-004
+  personality: nathalie-arthaud
+  kind: POSITION
+  theme: fiscalite
+  question: fiscalite-impot-fortune-retabli
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Cela concernerait 1800 personnes qui seraient taxées à 2 % et cela ne les rendrait pas moins riches, car leur fortune progresse de 8 % chaque année. Ce serait tout de même le minimum du minimum."
+  speaker: Nathalie Arthaud
+  context: "Éditorial du 15 septembre 2025 signé Nathalie Arthaud (« Faisons entendre notre colère, défendons nos intérêts de travailleurs »), paragraphe sur la taxation de 2 % du patrimoine proposée par l'économiste Gabriel Zucman (« Il s'agirait de taxer le patrimoine de ceux qui possèdent plus de 100 millions »), dénoncée par les chroniqueurs patronaux."
+  verificationNotes: "Texte brut du cache relu ; signature « Nathalie ARTHAUD » et date 15/09/2025 constatées dans le HTML. Le même éditorial fonde déjà la position relue fiscalite-impot-minimum-grandes-fortunes-v2 (+1) : la même phrase peut donc servir deux questions distinctes ; à arbitrer par un humain (voir journal, rubrique 13)."
+  source: nathalie-arthaud-editorial-2025-09-15
+  publisher: "Lutte ouvrière (éditorial signé)"
+  locator: { kind: passage, value: "troisième paragraphe avant la fin, de « Cela concernerait 1800 personnes… » à « le minimum du minimum »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: "automne 2025 (débat budgétaire, taxe Zucman)"
+  rationale:
+    interpretation: "Elle défend une taxation annuelle de 2 % du patrimoine (et non des seuls revenus) des 1 800 personnes possédant plus de 100 millions contre ses détracteurs, la jugeant « le minimum du minimum » mais aussi « dérisoire » au regard de la société. Instrument voisin, plus étroit que l'énoncé (impôt minimum à partir de 100 millions, et non rétablissement d'un impôt sur la fortune à large assiette), dont l'assiette « patrimoine » inclut les actifs financiers : QUALIFIED_SUPPORT. Valeur suggérée : +1. La preuve fiscalite-001 (suppression de l'ISF, AMBIGUOUS) reste valable et ne dit rien du rétablissement."
+    temporalRelevance: "Éditorial de septembre 2025, soit plus de douze mois ; non corroboré par un propos de 2026 sur le même sujet : DATED. Le journal du parti de novembre 2025 (n° 2988, non signé d'elle) juge la taxe Zucman sans effet réel (« illusion d'un peu plus de justice sociale ») mais n'en demande pas le rejet."
+  statedAt: { date: 2025-09-15, precision: day }
+  researchedAt: 2026-12-06
+  verifiedAt: 2026-12-06
+  journal: 2026-12-06-coeur-nathalie-arthaud-lot-2
+  createdAt: 2026-12-06
+  updatedAt: 2026-12-06
+- id: nathalie-arthaud-economie-006
+  personality: nathalie-arthaud
+  kind: POSITION
+  theme: economie
+  question: economie-accords-libre-echange
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Ils savent profiter des accords de libre-échange qui font crever bien des petits paysans ici et dans les pays pauvres."
+  speaker: Nathalie Arthaud
+  context: "Éditorial du 29 janvier 2024 signé Nathalie Arthaud (« Les agriculteurs défendent leurs intérêts, les travailleurs doivent en faire autant ! »), à propos des gros exploitants exportateurs lors de la mobilisation des agriculteurs de janvier 2024."
+  verificationNotes: "Texte brut du cache relu ; signature « Nathalie ARTHAUD » et date 29/01/2024 constatées dans le HTML. Éditorial du 18 novembre 2024 (source déjà au registre) lu en contrepoint : « Le Mercosur, agité comme un chiffon rouge… » (voir rationale)."
+  source: nathalie-arthaud-les-agriculteurs-defendent-leurs-interets-les-travailleurs-d
+  publisher: "Lutte ouvrière (éditorial signé)"
+  locator: { kind: passage, value: "troisième paragraphe, deuxième phrase" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: "mobilisation agricole de janvier 2024"
+  rationale:
+    interpretation: "Elle juge que les accords de libre-échange « font crever » des petits paysans (en France et dans les pays pauvres) et que les gros exportateurs savent en profiter : jugement négatif porté sur l'instrument lui-même, donc opposition à l'énoncé (« l'Union européenne doit conclure davantage d'accords de libre-échange »), mais avec réserves : elle n'appelle ni à rompre ni à refuser un accord précis, et l'éditorial du 18 novembre 2024 (Mercosur « agité comme un chiffon rouge » qui « cache l'essentiel : la domination des capitalistes les plus gros ») refuse de faire des accords la cause principale des difficultés. QUALIFIED_OPPOSITION. Valeur suggérée : −1. La preuve economie-003 (brochure 2026 contre le protectionnisme, NO_DIRECT_EVIDENCE) n'est pas contradictoire : elle rejette le protectionnisme sans se prononcer sur les accords."
+    temporalRelevance: "Éditorial de janvier 2024, plus de douze mois, non corroboré par un propos de 2026 sur les accords de libre-échange : DATED."
+  statedAt: { date: 2024-01-29, precision: day }
+  researchedAt: 2026-12-06
+  verifiedAt: 2026-12-06
+  journal: 2026-12-06-coeur-nathalie-arthaud-lot-2
+  createdAt: 2026-12-06
+  updatedAt: 2026-12-06
+- id: nathalie-arthaud-economie-007
+  personality: nathalie-arthaud
+  kind: POSITION
+  theme: economie
+  question: economie-prix-energie-reglementes
+  qualification: AMBIGUOUS
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "La seule solution est de prendre l'argent aux grands bénéficiaires du système. Les racketteurs ont pignon sur rue. Il faut que TotalEnergies, Shell et Cie rendent, d'une façon ou d'une autre, ce qu'ils nous ont volé."
+  speaker: Nathalie Arthaud
+  context: "Éditorial du 21 septembre 2026 signé Nathalie Arthaud (« Carburants, prix, budget : stop au racket ! »), après le paragraphe jugeant « en trompe-l'œil » la baisse des taxes sur les carburants proposée par plusieurs candidats."
+  verificationNotes: "Texte brut du cache relu ; signature « Nathalie ARTHAUD » constatée dans le texte de la page ; date 21/09/2026. L'éditorial parle des carburants, du fioul, du gaz et de l'électricité comme hausses de prix subies, et conclut sur des salaires, allocations et pensions rattrapant les prix."
+  source: nathalie-arthaud-editorial-2026-09-21
+  publisher: "Lutte ouvrière (éditorial signé)"
+  locator: { kind: passage, value: "avant-dernier paragraphe (« Exprimons notre colère sans attendre »), phrases 2 à 4" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: "rentrée 2026, hausse des carburants"
+  rationale:
+    interpretation: "Elle rejette la baisse des taxes (« solution en trompe-l'œil ») et désigne comme « seule solution » de prélever les grands groupes pétroliers ; elle ne propose ni n'écarte une réglementation étatique des prix de l'énergie pour les ménages (instrument de l'énoncé), et ne vise que les carburants, non le gaz ni l'électricité des ménages. L'absence de proposition de réglementation ne vaut pas opposition : AMBIGUOUS, aucune valeur suggérée."
+  statedAt: { date: 2026-09-21, precision: day }
+  researchedAt: 2026-12-06
+  verifiedAt: 2026-12-06
+  journal: 2026-12-06-coeur-nathalie-arthaud-lot-2
+  createdAt: 2026-12-06
+  updatedAt: 2026-12-06
+- id: nathalie-arthaud-agriculture-004
+  personality: nathalie-arthaud
+  kind: POSITION
+  theme: agriculture
+  question: agriculture-prix-plancher-agricoles
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "L'instauration de prix planchers annoncée au Salon de l'agriculture par Macron a été accueillie à juste titre avec beaucoup de scepticisme par les agriculteurs."
+  speaker: Lutte ouvrière
+  context: "Article « Agriculteurs : face aux industriels de l'agro-alimentaire » du journal Lutte ouvrière du 6 mars 2024 (auteur : Camille Paglieri), sur l'annonce de prix planchers par Emmanuel Macron au Salon de l'agriculture."
+  verificationNotes: "Texte brut du cache relu ; auteur Camille Paglieri et date 06/03/2024 constatés dans la page ; article non signé de Nathalie Arthaud."
+  source: nathalie-arthaud-agriculteurs-face-aux-industriels-de-l-agro-alimentaire-arti
+  publisher: "Lutte ouvrière (journal)"
+  locator: { kind: passage, value: "deuxième paragraphe, troisième phrase" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARTY_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: "annonce de mars 2024"
+  rationale:
+    interpretation: "Le journal du parti juge le projet de prix planchers annoncé par le gouvernement peu crédible (qui fixe, qui contrôle, qui paie ?), « surtout » destiné à faire croire à une préoccupation pour les revenus, et conclut qu'aucune loi ne protégera les éleveurs de Lactalis : scepticisme sur ce dispositif précis, sans refus de principe d'un prix garanti (le parti dit que les prix dépendent du rapport de force) : QUALIFIED_OPPOSITION. Valeur suggérée : −1 à titre de piste de parti seulement. Article signé d'un journaliste de LO, pas de Nathalie Arthaud ; l'éditorial signé d'elle (agriculture-001) reste AMBIGUOUS."
+    attribution: "Position collective du journal du parti ; non transposable à la personne sans propos personnel."
+  statedAt: { date: 2024-03-06, precision: day }
+  researchedAt: 2026-12-06
+  verifiedAt: 2026-12-06
+  journal: 2026-12-06-coeur-nathalie-arthaud-lot-2
+  createdAt: 2026-12-06
+  updatedAt: 2026-12-06
+- id: nathalie-arthaud-societe-003
+  personality: nathalie-arthaud
+  kind: POSITION
+  theme: societe
+  question: societe-signes-religieux-universite
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Cela ne vise évidemment pas les bonnes sœurs - catholiques et tout aussi voilées - qui accompagneraient une sortie scolaire organisée par l'une des nombreuses écoles privées catholiques, par ailleurs financées par l'État, ni celles qui voudraient suivre un cursus universitaire."
+  speaker: Lutte ouvrière
+  context: "Article « Retailleau : campagne raciste et islamophobe » du journal Lutte ouvrière du 8 janvier 2025 (auteur : Aline Retesse), sur la proposition du ministre de l'Intérieur d'interdire « le port du voile à l'université »."
+  verificationNotes: "Texte brut du cache relu (les tirets longs du texte d'origine sont des tirets simples dans le cache) ; auteur Aline Retesse constaté dans la page ; article non signé de Nathalie Arthaud."
+  source: nathalie-arthaud-retailleau-campagne-raciste-et-islamophobe-article-d-aline-r
+  publisher: "Lutte ouvrière (journal)"
+  locator: { kind: passage, value: "premier paragraphe, après la citation « le port du voile à l'université »" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARTY_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: "polémique de janvier 2025"
+  rationale:
+    interpretation: "Le journal du parti présente l'interdiction du voile à l'université proposée par Retailleau comme une mesure qui « ne cible que les personnes de religion musulmane » et relève d'une campagne raciste : opposition à cette proposition, sans que l'article ne dise ce que le parti pense du port de signes religieux par des étudiants adultes en soi : QUALIFIED_OPPOSITION. Valeur suggérée : −1 à titre de piste de parti seulement. Article signé d'une journaliste de LO, pas de Nathalie Arthaud. Voir aussi societe-004 (lettre personnelle de 2012, AMBIGUOUS)."
+    attribution: "Position collective du journal du parti ; non transposable à la personne sans propos personnel."
+  statedAt: { date: 2025-01-08, precision: day }
+  researchedAt: 2026-12-06
+  verifiedAt: 2026-12-06
+  journal: 2026-12-06-coeur-nathalie-arthaud-lot-2
+  createdAt: 2026-12-06
+  updatedAt: 2026-12-06
+- id: nathalie-arthaud-societe-004
+  personality: nathalie-arthaud
+  kind: POSITION
+  theme: societe
+  question: societe-signes-religieux-universite
+  qualification: AMBIGUOUS
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Celle-ci ne passe pas par l'autorisation de porter le voile dans des structures publiques, mais au contraire par l'autorisation de ne pas le porter, pour celles qui le souhaitent."
+  speaker: Nathalie Arthaud
+  context: "Lettre du 12 avril 2012, signée Nathalie ARTHAUD (candidate à la présidentielle), au Collectif Mamans Toutes Égales sur la loi de 2004 sur le voile à l'école et sur les mères voilées accompagnant les sorties scolaires ; copie du PDF hébergée par laicite.fr."
+  verificationNotes: "Texte brut du cache relu ; lettre datée « Pantin, le 12 avril 2012 » et signée. Source hébergée par un tiers (laicite.fr), copie non comparée à un original du parti."
+  source: nathalie-arthaud-reponse-de-nathalie-arthaud-sur-les-signes-religieux-questio
+  publisher: "Collectif Mamans Toutes Égales (copie hébergée par laicite.fr)"
+  locator: { kind: passage, value: "huitième phrase avant la fin du paragraphe sur le combat des femmes pour leur émancipation" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: "campagne présidentielle 2012"
+  rationale:
+    interpretation: "Elle approuve les effets de la loi de 2004 (élèves) et refuse que le voile soit autorisé aux mères accompagnatrices dans des structures publiques scolaires, le jugeant « un signe discriminatoire par son essence même » ; le propos vise les élèves du primaire et du secondaire et des adultes accompagnatrices, non des étudiants d'université (espace non couvert par la loi de 2004) : ne permet pas de conclure sur l'énoncé. AMBIGUOUS, aucune valeur suggérée."
+    temporalRelevance: "Lettre de 2012, avant plusieurs campagnes ; aucun propos récent personnel sur les étudiants : HISTORICAL."
+  statedAt: { date: 2012-04-12, precision: day }
+  researchedAt: 2026-12-06
+  verifiedAt: 2026-12-06
+  journal: 2026-12-06-coeur-nathalie-arthaud-lot-2
+  createdAt: 2026-12-06
+  updatedAt: 2026-12-06
+- id: nathalie-arthaud-fiscalite-005
+  personality: nathalie-arthaud
+  kind: POSITION
+  theme: fiscalite
+  question: fiscalite-supprimer-impots-production
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: UNVERIFIED_QUOTE
+  quote: "Le patronat prendra l'argent mais il fermera quand même les entreprises et continuera de délocaliser"
+  speaker: Nathalie Arthaud
+  context: "Compte rendu de Maire info du 24 mars 2022 de l'audition de Nathalie Arthaud devant Territoires unis (élus locaux) : elle dénonce la baisse des impôts de production « réclamée par le Medef depuis des lustres » et craint qu'ils soient « totalement supprimés » sous le chantage du Medef."
+  verificationNotes: "Citation retrouvée mot pour mot dans l'article (texte en cache) ; l'audition d'origine (même événement que le « grand oral » de Public Sénat du 15 mars 2022) n'a pas été écoutée : propos rapporté non authentifié. Date précise de l'audition non établie par la page (publication le 24 mars 2022)."
+  source: nathalie-arthaud-nathalie-arthaud-en-vous-otant-votre-pain-on-vous-prive-de-v
+  publisher: "Maire info (AMF)"
+  locator: { kind: passage, value: "paragraphe « Pas d'argent public pour les entreprises », troisième phrase" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: HISTORICAL
+  period: "campagne présidentielle 2022"
+  rationale:
+    interpretation: "Elle dénonce la baisse des impôts de production comme une exigence du Medef, redoute leur suppression totale et prédit que le patronat « prendra l'argent » sans renoncer aux fermetures : opposition à la suppression de ces impôts au motif de son absence d'effet sur l'emploi, sans préciser la place des collectivités dans la compensation : QUALIFIED_OPPOSITION. Valeur suggérée : −1 (propos rapporté, non vérifié à l'audio ; à confirmer). Corrobore dans le sens la brève de parti fiscalite-003 (CVAE 2023)."
+    attribution: "Propos de la candidate rapportés entre guillemets par Maire info (média des maires, présent à l'audition) ; enregistrement non écouté."
+  statedAt: { date: 2022-03, precision: month }
+  researchedAt: 2026-12-06
+  verifiedAt: 2026-12-06
+  journal: 2026-12-06-coeur-nathalie-arthaud-lot-2
+  createdAt: 2026-12-06
+  updatedAt: 2026-12-06

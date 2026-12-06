@@ -1,0 +1,497 @@
+# Journal de mission (spec 008, FR-029 ; mission cœur de la spec 010, lot 2, mission -d).
+# Dominique de Villepin, 25 questions cœur ouvertes (societe, education, environnement, agriculture, sante, transport) : preuves de position ou lacunes par question.
+id: 2026-12-06-coeur-dominique-de-villepin-lot-2-d
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission déléguée par l''orchestrateur (spec 010, banque cœur, lot 2, mission -d), mode PERSONALITY limité à 25 questions cœur ouvertes de Dominique
+  de Villepin (societe 5, education 4, environnement 4, agriculture 4, sante 4, transport 4) : preuve POSITION personnelle qualifiée (citation vérifiée
+  dans le texte en cache, valeur suggérée dans rationale.interpretation) ou lacune avec question (NOT_FOUND ou NO_PERSONAL_POSITION) pour chaque paire ;
+  aucune écriture dans personnalites.yaml, signalements.yaml, positions, questions ni candidates ; jamais pnpm data:extract.'
+startedAt: 2026-12-06
+completedAt: 2026-12-06
+state: completed
+scope:
+  personalities:
+  - dominique-de-villepin
+  themes:
+  - societe
+  - education
+  - environnement
+  - agriculture
+  - sante
+  - transport
+  questions:
+  - societe-aide-active-a-mourir
+  - societe-uniforme-ecole-publique
+  - societe-signes-religieux-universite
+  - societe-interdire-voile-mineures-espace-public
+  - societe-signes-religieux-competitions-sportives
+  - education-universite-sans-selection
+  - education-salaires-enseignants-15-pourcent
+  - education-postes-baisse-demographique
+  - education-groupes-de-niveau-college
+  - environnement-supprimer-zfe
+  - environnement-taxe-carbone-importations
+  - environnement-assouplir-artificialisation
+  - environnement-calendrier-logements-mal-isoles
+  - agriculture-alleger-normes-agricoles
+  - agriculture-pesticides-moitie-2030
+  - agriculture-prix-plancher-agricoles
+  - agriculture-retenues-eau-irrigation
+  - sante-centres-sante-publics
+  - sante-hausse-franchises-medicales
+  - sante-production-publique-medicaments
+  - sante-regulation-installation-medecins
+  - transport-petites-lignes-maintenues
+  - transport-autoroutes-concedees-v2
+  - transport-subventionner-fret-ferroviaire
+  - transport-concurrence-ferroviaire
+queries:
+- at: 2026-12-06
+  query: 'Lecture du corpus : candidates.yaml, questions (societe, education, environnement, agriculture, sante, transport), registre de sources, preuves
+    de dominique-de-villepin, journaux 2026-12-05-ajout, lot-2-a, -b, -c'
+  category: EXISTING_CORPUS
+  tool: Bash/cat
+- at: 2026-12-06
+  query: 'Texte intégral des chapitres 10, 13, 15, 20, 21, 22, 25 du programme « Réussir à nouveau » (cache) : lecture complète, puis recherche de mots
+    sur les 25 chapitres'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: 2026-12-06
+  query: Recherche de mots dans les 53+ chroniques signées et le Grand Continent (« uniforme », « voile », « signes religieux », « ZFE », « retenue », «
+    franchise », « médicament », « petites lignes », « autoroutes », « fret », « concurrence »)
+  category: PERSONAL_SITE
+  tool: Bash/python
+- at: 2026-12-06
+  query: 'Recherche de mots dans l''audition AN du 2025-04-10 (« voile », « laïcité », « fin de vie », « ferroviaire ») : voile cité seulement comme sujet
+    identitaire, sans position sur une interdiction'
+  category: ASSEMBLEE_NATIONALE
+  tool: Bash/python
+- at: 2026-12-06
+  query: '[societe-uniforme-ecole-publique] Villepin uniforme scolaire école publique'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[societe-uniforme-ecole-publique] "Villepin" "uniforme" école élèves candidat présidentielle 2027 programme laïcité tenue'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[societe-signes-religieux-universite] Villepin signes religieux université étudiants interdiction voile'
+  category: ASSEMBLEE_NATIONALE
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[societe-signes-religieux-universite] "Villepin" voile université étudiantes laïcité enseignement supérieur 2026 candidat'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[societe-signes-religieux-competitions-sportives] Villepin signes religieux sportifs compétitions voile sport interdiction'
+  category: SENAT
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[societe-signes-religieux-competitions-sportives] Dominique de Villepin sport laïcité licenciés fédérations voile tribune'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[societe-interdire-voile-mineures-espace-public] Villepin voile mineures espace public proposition de loi Sénat'
+  category: SENAT
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[societe-interdire-voile-mineures-espace-public] Dominique de Villepin candidat 2027 laïcité voile école entretien "Villepin" interdire'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[societe-interdire-voile-mineures-espace-public] Villepin LCI Le Pen voile espace public "paix sociale" "on exclut"'
+  category: PRESS_AGENCIES
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[societe-aide-active-a-mourir] Villepin aide active à mourir fin de vie loi euthanasie'
+  category: ASSEMBLEE_NATIONALE
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[societe-aide-active-a-mourir] Dominique de Villepin soins palliatifs "fin de vie" euthanasie position candidat'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[societe-aide-active-a-mourir] "Villepin" "aide à mourir" OR "fin de vie" 2026 interview radio télévision'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[education-universite-sans-selection] Dominique de Villepin Parcoursup sélection université bacheliers programme éducation'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[education-universite-sans-selection] "Villepin" "sélection" université bachelier "master" OR "licence" candidat 2027 enseignement supérieur proposition'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[education-groupes-de-niveau-college] Dominique de Villepin groupes de niveau collège choc des savoirs Attal'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[education-salaires-enseignants-15-pourcent, education-postes-baisse-demographique] "Villepin" école collège "niveau" élèves entretien 2026 "refonder
+    l''école" enseignants salaires 10 %'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[environnement-supprimer-zfe] Villepin ZFE zones à faibles émissions supprimer'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[environnement-supprimer-zfe] Dominique de Villepin entretien 2026 voiture ZFE écologie punitive automobilistes'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[environnement-supprimer-zfe] "Villepin" ZFE OR "zones à faibles émissions" OR "vignette Crit''Air" grandes villes'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[agriculture-retenues-eau-irrigation] Villepin retenues d''eau bassines irrigation agriculteurs'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[agriculture-retenues-eau-irrigation, agriculture-alleger-normes-agricoles] Dominique de Villepin agriculteurs eau stockage irrigation sécheresse
+    normes environnementales entretien'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[transport-concurrence-ferroviaire] Villepin concurrence ferroviaire SNCF ouverture à la concurrence TGV'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[transport-concurrence-ferroviaire] Dominique de Villepin SNCF privatisation concurrence rail entretien 2026 train'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[sante-centres-sante-publics, sante-regulation-installation-medecins] Villepin centres de santé publics médecins salariés déserts médicaux proposition'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[sante-centres-sante-publics] Dominique de Villepin santé programme 2027 hôpital médecins entretien candidat désert médical'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[sante-hausse-franchises-medicales] Villepin franchises médicales hausse reste à charge assurance maladie'
+  category: ASSEMBLEE_NATIONALE
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[sante-hausse-franchises-medicales] Dominique de Villepin "franchises" sécurité sociale budget santé entretien 2026'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[sante-production-publique-medicaments] Villepin production publique de médicaments pôle public pénurie médicaments souveraineté sanitaire'
+  category: SENAT
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[sante-production-publique-medicaments] Dominique de Villepin médicaments relocalisation industrie pharmaceutique Sanofi candidat 2027'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: '[societe-interdire-voile-mineures-espace-public] Ouverture de l''article TSA Algérie du 2026-09-20 (propos de Villepin sur LCI) et enregistrement
+    par pnpm data:source fetch'
+  category: PRESS_AGENCIES
+  tool: WebFetch + pnpm data:source fetch
+- at: 2026-12-06
+  query: '[societe-signes-religieux-competitions-sportives] Ouverture de l''article Sud Radio du 2026-12-03 (propositions sportives de Villepin) : aucune
+    mention de laïcité ni de signes religieux'
+  category: NATIONAL_MEDIA
+  tool: WebFetch
+categoriesExplored:
+- EXISTING_CORPUS
+- CAMPAIGN_SITE
+- PERSONAL_SITE
+- ASSEMBLEE_NATIONALE
+- SENAT
+- NATIONAL_MEDIA
+- PRESS_AGENCIES
+- FULL_INTERVIEWS
+- SPECIALIZED_PUBLICATIONS
+categoriesNotExplored:
+- category: TV_RADIO_DEBATES
+  reason: audio et vidéo non écoutés par l'agent ; aucune transcription officielle d'entretien de campagne trouvée
+- category: ORIGINAL_VIDEOS
+  reason: enregistrements non visionnés (notamment le passage LCI de septembre 2026)
+- category: SOCIAL_MEDIA
+  reason: comptes sociaux non explorés
+- category: HISTORICAL_ARCHIVES
+  reason: 'propos et actes de 2002 à 2007 (Premier ministre) volontairement non exploités : GOVERNMENT_POSITION/HISTORICAL, non revendiqués aujourd''hui
+    (notamment paquets ferroviaires européens appliqués sous son gouvernement)'
+exhaustive: false
+sourcesConsulted:
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html
+  title: Réussir à nouveau, chapitre 10 (prop. 90, MACF)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch10
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html
+  title: Réussir à nouveau, chapitre 13 (santé)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch13
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html
+  title: Réussir à nouveau, chapitre 15 (fin de vie)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch15
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html
+  title: Réussir à nouveau, chapitre 20 (école)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch20
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-21.html
+  title: Réussir à nouveau, chapitre 21 (enseignement supérieur)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch21
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html
+  title: Réussir à nouveau, chapitre 22 (écologie, agriculture)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch22
+- url: https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html
+  title: Refonder l'école pour refaire société (chronique, 2026-09-01)
+  outcome: retained
+  source: dominique-de-villepin-chronique-refonder-lecole-pour-refaire-societe
+- url: https://lafrancehumaniste.fr/articles/souverainete-agricole-et-alimentaire.html
+  title: Souveraineté agricole et alimentaire (chronique, 2026-02-26)
+  outcome: retained
+  source: dominique-de-villepin-chronique-souverainete-agricole
+- url: https://lafrancehumaniste.fr/articles/sur-la-loi-duplomb.html
+  title: Sur la loi Duplomb (chronique, 2025-07-20)
+  outcome: retained
+  source: dominique-de-villepin-chronique-sur-la-loi-duplomb
+- url: https://lafrancehumaniste.fr/articles/sante-et-environnement.html
+  title: Santé et environnement (chronique, 2025-08-27)
+  outcome: retained
+  source: dominique-de-villepin-chronique-sante-environnement
+- url: https://lafrancehumaniste.fr/articles/la-grande-adaptation-du-territoire.html
+  title: La grande adaptation du territoire (chronique, 2025-08-21)
+  outcome: retained
+  source: dominique-de-villepin-chronique-la-grande-adaptation-du-territoire
+- url: https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html
+  title: 'Big bang : la règle républicaine (chronique, 2026-08-28)'
+  outcome: retained
+  source: dominique-de-villepin-chronique-big-bang
+- url: https://lafrancehumaniste.fr/articles/la-bifurcation-ecologique.html
+  title: La bifurcation écologique (chronique, 2025-08-24)
+  outcome: retained
+  source: dominique-de-villepin-chronique-bifurcation-ecologique
+- url: https://www.tsa-algerie.com/interdiction-du-voile-apres-segolene-royal-dominique-de-villepin-prend-position/
+  title: 'TSA Algérie, Interdiction du voile : après Ségolène Royal, Dominique de Villepin prend position (2026-09-20)'
+  outcome: retained
+  source: dominique-de-villepin-interdiction-du-voile-apres-segolene-royal-dominique-de-vill
+- url: https://www.sudradio.fr/sud-radio/presidentielle-2027-dominique-de-villepin-un-candidat-qui-se-mouille-enfin-pour-le-sport
+  title: Sud Radio, Villepin, un candidat qui se mouille enfin pour le sport (2026-12-03)
+  outcome: rejected
+  reason: 'ouvert (WebFetch, résumé d''outil) : propositions sportives (états généraux du sport, Maisons des sports) sans aucune mention de laïcité, de
+    voile ou de signes religieux ; non utilisable comme preuve et sans lien avec l''énoncé'
+- url: https://votons-2027.fr/candidats/villepin/programme/sante
+  title: votons-2027.fr, santé et social (programme de Villepin)
+  outcome: rejected
+  reason: 'agrégateur (aggregatorDomains) ou synthèse tierce : piste seulement, non ouvert ; le programme primaire (chapitre 20) a été lu en entier'
+- url: https://votons-2027.fr/candidats/villepin/programme/education
+  title: votons-2027.fr, éducation (programme de Villepin)
+  outcome: rejected
+  reason: 'agrégateur (aggregatorDomains) ou synthèse tierce : piste seulement, non ouvert ; le programme primaire (chapitre 20) a été lu en entier'
+- url: https://www.elyseescope.com/candidat/dominique-de-villepin/education
+  title: ÉlyséeScope, synthèse tierce de l'éducation chez Villepin
+  outcome: rejected
+  reason: 'agrégateur (aggregatorDomains) ou synthèse tierce : piste seulement, non ouvert ; le programme primaire (chapitre 20) a été lu en entier'
+- url: https://www.lcp.fr/index%2Ephp/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de
+  title: LCP, que retenir des 258 propositions du programme de Villepin
+  outcome: rejected
+  reason: 'repéré par la recherche web, non ouvert : synthèse secondaire ; le programme primaire a été lu directement dans le cache'
+evidenceAdded:
+- dominique-de-villepin-societe-001
+- dominique-de-villepin-societe-002
+- dominique-de-villepin-education-001
+- dominique-de-villepin-education-002
+- dominique-de-villepin-education-003
+- dominique-de-villepin-education-004
+- dominique-de-villepin-environnement-001
+- dominique-de-villepin-environnement-002
+- dominique-de-villepin-environnement-003
+- dominique-de-villepin-agriculture-001
+- dominique-de-villepin-agriculture-002
+- dominique-de-villepin-agriculture-003
+- dominique-de-villepin-agriculture-004
+- dominique-de-villepin-agriculture-005
+- dominique-de-villepin-sante-001
+- dominique-de-villepin-sante-002
+- dominique-de-villepin-sante-003
+- dominique-de-villepin-sante-004
+- dominique-de-villepin-transport-001
+- dominique-de-villepin-transport-002
+- dominique-de-villepin-transport-003
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+- '21 citations retrouvées mot pour mot dans le texte en cache des sources enregistrées (20 VERIFIED_QUOTE, 1 UNVERIFIED_QUOTE : TSA Algérie) ; 12 qualifiées
+  (EXPLICIT_*, QUALIFIED_*, CONDITIONAL_POSITION), 9 AMBIGUOUS ou NO_DIRECT_EVIDENCE.'
+- Passages convergents du même auteur (non indépendants, formulation différente donc non retenus comme corroborations) consignés dans les verificationNotes
+  de education-002, environnement-001, environnement-002, agriculture-001, transport-002, transport-003.
+toVerify:
+- 'Propos de Villepin sur LCI (septembre 2026) sur l''interdiction du voile : enregistrement non écouté, transcription officielle non trouvée ; jour exact
+  de l''émission non connu (« samedi », probablement le 19 septembre).'
+- 'Entretiens radio et télévisés de campagne (France Inter, RTL, BFMTV, LCI) : non écoutés ; ils pourraient combler les lacunes NOT_FOUND (uniforme, signes
+  religieux, ZFE, concurrence ferroviaire, franchises).'
+- 'Chapitre 21 du programme : seul le texte d''introduction est dans le cache ; les éventuelles propositions numérotées sur l''enseignement supérieur n''ont
+  pas pu être lues.'
+- 'Texte de la loi Duplomb non relu (hors périmètre) : la qualification de agriculture-003 repose sur la chronique seule.'
+contradictions:
+- evidence:
+  - dominique-de-villepin-agriculture-003
+  - dominique-de-villepin-agriculture-004
+  note: 'Deux preuves de sens opposé sur agriculture-alleger-normes-agricoles : opposition à la loi Duplomb (pesticides, chronique du 2025-07-20) et allègement
+    du fardeau administratif (chronique du 2026-02-26). Portées différentes (normes environnementales sur les pesticides ; règlements et administration),
+    cohérentes avec une même ligne « objectifs fixés par la Nation, moins de règlements tatillons » : pas de contradiction irrésolue, deux preuves conservées,
+    arbitrage humain demandé.'
+gaps:
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: societe
+  question: societe-uniforme-ecole-publique
+  note: 'Recherches : programme (25 chapitres, dont les chapitres 10, 13, 15, 20, 21, 22 et 25 relus en entier ; chapitres 19, 21 et 23 : seuls les textes
+    d''introduction figurent dans le cache), 53+ chroniques signées, Grand Continent, audition AN du 2025-04-10, recherche de mots ciblée (« uniforme »,
+    « tenue », « uniforme scolaire »), aucune occurrence pertinente (« uniforme » : politiques uniformes « la clim partout », tarif douanier uniforme).
+    Chronique « Refonder l''école » : interdiction des téléphones portables (prop. 193), sans lien avec l''énoncé. 2 requêtes web ciblées de ce lot (voir
+    queries, balise [societe-uniforme-ecole-publique]) : résultats limités au débat général, à des textes parlementaires ou à des synthèses tierces, aucune
+    prise de position personnelle de Villepin retrouvée. Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: societe
+  question: societe-signes-religieux-universite
+  note: 'Recherches : programme (25 chapitres, dont les chapitres 10, 13, 15, 20, 21, 22 et 25 relus en entier ; chapitres 19, 21 et 23 : seuls les textes
+    d''introduction figurent dans le cache), 53+ chroniques signées, Grand Continent, audition AN du 2025-04-10, recherche de mots ciblée (« voile », «
+    signes religieux », « ostensible », « université », « laïcité »), propos généraux sur la laïcité (chroniques « Dieu, la République et nous » 2026-09-26
+    et « La France face au piège identitaire » 2025-11-16, critique des « surenchères de la police vestimentaire »), aucun propos sur l''université ni sur
+    les étudiants. 2 requêtes web ciblées de ce lot (voir queries, balise [societe-signes-religieux-universite]) : résultats limités au débat général, à
+    des textes parlementaires ou à des synthèses tierces, aucune prise de position personnelle de Villepin retrouvée. Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: societe
+  question: societe-signes-religieux-competitions-sportives
+  note: 'Recherches : programme (25 chapitres, dont les chapitres 10, 13, 15, 20, 21, 22 et 25 relus en entier ; chapitres 19, 21 et 23 : seuls les textes
+    d''introduction figurent dans le cache), 53+ chroniques signées, Grand Continent, audition AN du 2025-04-10, recherche de mots ciblée (« sportif »,
+    « compétition », « fédération », « voile », « signes religieux »), aucun propos sur les signes religieux dans le sport ; article Sud Radio du 2026-12-03
+    ouvert (propositions sportives de Villepin) sans mention de laïcité. 2 requêtes web ciblées de ce lot (voir queries, balise [societe-signes-religieux-competitions-sportives])
+    : résultats limités au débat général, à des textes parlementaires ou à des synthèses tierces, aucune prise de position personnelle de Villepin retrouvée.
+    Ne vaut ni neutralité ni opposition.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: dominique-de-villepin
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  note: Seule une citation rapportée par TSA Algérie (2026-09-20, propos tenus sur LCI) a été retrouvée ; elle vise l'interdiction du voile dans l'espace
+    public en général (projet de Marine Le Pen), non les mineures, et l'enregistrement LCI n'a pas été ouvert (non écouté, aucune transcription officielle
+    trouvée). Aucun propos sur la proposition de loi sénatoriale visant les mineures. Voir dominique-de-villepin-societe-002 (UNVERIFIED_QUOTE).
+  evidence:
+  - dominique-de-villepin-societe-002
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: societe
+  question: societe-aide-active-a-mourir
+  note: 'Recherches : programme (25 chapitres, dont les chapitres 10, 13, 15, 20, 21, 22 et 25 relus en entier ; chapitres 19, 21 et 23 : seuls les textes
+    d''introduction figurent dans le cache), 53+ chroniques signées, Grand Continent, audition AN du 2025-04-10, recherche de mots ciblée (« aide active
+    », « euthanasie », « suicide assisté », « aide à mourir », « fin de vie »), seule la prop. 152 (soins palliatifs) traite de la fin de vie, sans position
+    sur l''aide active à mourir. 2 requêtes web ciblées de ce lot (voir queries, balise [societe-aide-active-a-mourir]) : résultats limités au débat général,
+    à des textes parlementaires ou à des synthèses tierces, aucune prise de position personnelle de Villepin retrouvée. Ne vaut ni neutralité ni opposition.'
+  evidence:
+  - dominique-de-villepin-societe-001
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: education
+  question: education-universite-sans-selection
+  note: 'Le programme (chapitre 21) cite l''équilibre « sélection / acceptation universelle des bacheliers » parmi les questions à ouvrir sans prendre position
+    ; la chronique du 2026-09-01 critique Parcoursup comme « logique de marché fou » et propose de le recalibrer en aide à la décision (prop. 196). 2 requêtes
+    web ciblées de ce lot (voir queries, balise [education-universite-sans-selection]) : résultats limités au débat général, à des textes parlementaires
+    ou à des synthèses tierces, aucune prise de position personnelle de Villepin retrouvée. Ne vaut ni neutralité ni opposition.'
+  evidence:
+  - dominique-de-villepin-education-001
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: education
+  question: education-postes-baisse-demographique
+  note: La prop. 188 sanctuarise le budget de l'éducation en termes réels malgré la baisse démographique, sans position sur le nombre de postes d'enseignants.
+    Recherche de mots (postes, effectifs) dans le programme et les chroniques sans résultat. Voir dominique-de-villepin-education-003 (AMBIGUOUS).
+  evidence:
+  - dominique-de-villepin-education-003
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: environnement
+  question: environnement-supprimer-zfe
+  note: 'Recherches : programme (25 chapitres, dont les chapitres 10, 13, 15, 20, 21, 22 et 25 relus en entier ; chapitres 19, 21 et 23 : seuls les textes
+    d''introduction figurent dans le cache), 53+ chroniques signées, Grand Continent, audition AN du 2025-04-10, recherche de mots ciblée (« ZFE », « zones
+    à faibles émissions », « Crit''Air », « restriction de circulation », « écologie punitive »), seule occurrence voisine : « l''heure n''est pas à une
+    écologie punitive » (chronique « Canicule et nos villes », 2026-06-23), sans lien avec les ZFE ; dépendance automobile des zones rurales et périurbaines
+    (chronique du 2025-12-26), sans position sur les ZFE. 3 requêtes web ciblées de ce lot (voir queries, balise [environnement-supprimer-zfe]), aucune
+    prise de position de Villepin retrouvée ; suppression des ZFE censurée par le Conseil constitutionnel (contexte, hors périmètre). Ne vaut ni neutralité
+    ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: environnement
+  question: environnement-calendrier-logements-mal-isoles
+  note: Plan massif de rénovation thermique pour en finir avec les passoires (chronique du 2025-08-27) ; aucune position sur l'interdiction de louer ni
+    son calendrier. Recherche de mots (interdiction de louer, location, DPE, passoire) sans résultat sur le calendrier. Voir dominique-de-villepin-environnement-003
+    (AMBIGUOUS).
+  evidence:
+  - dominique-de-villepin-environnement-003
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: agriculture
+  question: agriculture-retenues-eau-irrigation
+  note: 'Recherches : programme (25 chapitres, dont les chapitres 10, 13, 15, 20, 21, 22 et 25 relus en entier ; chapitres 19, 21 et 23 : seuls les textes
+    d''introduction figurent dans le cache), 53+ chroniques signées, Grand Continent, audition AN du 2025-04-10, recherche de mots ciblée (« retenue »,
+    « bassine », « irrigation », « stockage de l''eau », « réserve d''eau »), seule la prop. 215 (partage des ressources en eau) est voisine, sans lien
+    direct. 2 requêtes web ciblées de ce lot (voir queries, balise [agriculture-retenues-eau-irrigation]) : résultats limités au débat général, à des textes
+    parlementaires ou à des synthèses tierces, aucune prise de position personnelle de Villepin retrouvée. Ne vaut ni neutralité ni opposition.'
+  evidence:
+  - dominique-de-villepin-agriculture-005
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: sante
+  question: sante-centres-sante-publics
+  note: 'Recherches : programme (25 chapitres, dont les chapitres 10, 13, 15, 20, 21, 22 et 25 relus en entier ; chapitres 19, 21 et 23 : seuls les textes
+    d''introduction figurent dans le cache), 53+ chroniques signées, Grand Continent, audition AN du 2025-04-10, recherche de mots ciblée (« centres de
+    santé », « médecins salariés », « maisons de santé »), la prop. 122 cite les maisons de santé pluriprofessionnelles, sans centres de santé publics ni
+    médecins salariés. 2 requêtes web ciblées de ce lot (balise [sante-centres-sante-publics]) : aucune prise de position de Villepin sur les centres de
+    santé publics ni les médecins salariés (seule la page agrégateur votons-2027.fr, rejetée, résume son programme santé) ; ne vaut ni neutralité ni opposition.
+    Voir dominique-de-villepin-sante-001 (NO_DIRECT_EVIDENCE).'
+  evidence:
+  - dominique-de-villepin-sante-001
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: sante
+  question: sante-hausse-franchises-medicales
+  note: 'Recherches : programme (25 chapitres, dont les chapitres 10, 13, 15, 20, 21, 22 et 25 relus en entier ; chapitres 19, 21 et 23 : seuls les textes
+    d''introduction figurent dans le cache), 53+ chroniques signées, Grand Continent, audition AN du 2025-04-10, recherche de mots ciblée (« franchise »,
+    « reste à charge », « bouclier sanitaire »), aucune mention des franchises médicales ; prop. 126 et chronique « Protection sociale » (2025-12-04) visent
+    le plafonnement du reste à charge selon le revenu. 2 requêtes web ciblées de ce lot (balise [sante-hausse-franchises-medicales]) : aucune prise de position
+    de Villepin sur les franchises. Ne vaut ni neutralité ni opposition. Voir dominique-de-villepin-sante-002 (NO_DIRECT_EVIDENCE).'
+  evidence:
+  - dominique-de-villepin-sante-002
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: sante
+  question: sante-production-publique-medicaments
+  note: 'Recherches : programme (25 chapitres, dont les chapitres 10, 13, 15, 20, 21, 22 et 25 relus en entier ; chapitres 19, 21 et 23 : seuls les textes
+    d''introduction figurent dans le cache), 53+ chroniques signées, Grand Continent, audition AN du 2025-04-10, recherche de mots ciblée (« médicaments
+    », « production publique », « pôle public », « souveraineté sanitaire »), stocks stratégiques et sécurisation des chaînes d''approvisionnement (chronique
+    du 2025-08-27), aucune production publique. 2 requêtes web ciblées de ce lot (balise [sante-production-publique-medicaments]) : aucune prise de position
+    de Villepin. Ne vaut ni neutralité ni opposition. Voir dominique-de-villepin-sante-003 (NO_DIRECT_EVIDENCE).'
+  evidence:
+  - dominique-de-villepin-sante-003
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: sante
+  question: sante-regulation-installation-medecins
+  note: La chronique du 2025-08-27 décrit la loi de régulation de l'installation des médecins et met en garde contre la bureaucratisation sans dire qu'il
+    l'approuve ni la rejette ; le programme n'a pas de proposition correspondante. Voir dominique-de-villepin-sante-004 (AMBIGUOUS).
+  evidence:
+  - dominique-de-villepin-sante-004
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: transport
+  question: transport-concurrence-ferroviaire
+  note: 'Recherches : programme (25 chapitres, dont les chapitres 10, 13, 15, 20, 21, 22 et 25 relus en entier ; chapitres 19, 21 et 23 : seuls les textes
+    d''introduction figurent dans le cache), 53+ chroniques signées, Grand Continent, audition AN du 2025-04-10, recherche de mots ciblée (« concurrence
+    », « ouverture à la concurrence », « SNCF », « opérateurs ferroviaires », « libéralisation »), chronique « La grande adaptation du territoire » (2025-08-21)
+    : « prix prohibitifs » du rail, priorité de l''État aux trains du quotidien, coordination pilotée par l''État, sans position sur l''ouverture à la concurrence
+    ; la recherche web signale seulement que son gouvernement (2005-2007) a appliqué les paquets ferroviaires européens (acte gouvernemental historique,
+    non revendiqué, écarté). 2 requêtes web ciblées de ce lot (voir queries, balise [transport-concurrence-ferroviaire]) : résultats limités au débat général,
+    à des textes parlementaires ou à des synthèses tierces, aucune prise de position personnelle de Villepin retrouvée. Ne vaut ni neutralité ni opposition.'
+signals: []
