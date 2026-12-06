@@ -1210,3 +1210,78 @@
   reviewer: adrien
   reviewedAt: 2026-11-29
   reviewedHash: sha256:9e044045890e8fa0943df4e2b305f4fe5130a1d7bb06a7a64c1b2c6625568a7a
+
+# Banque cœur 010, lot 2 (2026-12-06) : positions transcrites par l'agent depuis les preuves primaires
+# de data/recherche (journaux 2026-12-06-coeur-gabriel-attal-lot-2*).
+
+- question: defense-renoncer-modernisation-dissuasion
+  value: -1
+  evidence: programme
+  sources:
+    - gabriel-attal-programme-frontieres
+  quote: "Notre dissuasion nucléaire doit être un outil de puissance, à travers notamment la doctrine de dissuasion nucléaire avancée proposée par le président de la République."
+  quoteSource: gabriel-attal-programme-frontieres
+  justification: "attalpresident.fr (octobre 2026) : le programme de Gabriel Attal veut une dissuasion nucléaire « outil de puissance », avec la doctrine de dissuasion avancée proposée par le Président ; il ne renonce pas à la moderniser."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: democratie-referendum-exceptionnel
+  value: -1
+  evidence: programme
+  sources:
+    - gabriel-attal-attal-appelle-a-un-referendum-sur-l-interdiction-des-reseaux
+    - gabriel-attal-mesure-journee-referendaire-annuelle
+  quote: "Cela fait vingt et un ans que les Français n'ont pas été consultés directement. Pour tant de Français, dont je fais partie, c'est incompréhensible."
+  quoteSource: gabriel-attal-attal-appelle-a-un-referendum-sur-l-interdiction-des-reseaux
+  justification: "L'Info durable/AFP (2026) : Gabriel Attal regrette que les Français n'aient pas été consultés directement depuis 21 ans et réclame un référendum ; son programme prévoit une journée référendaire annuelle."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: energie-supprimer-aides-solaire-eolien
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-passe-d-armes-retailleau-attal-sur-les-energies-renouvelable
+  quote: "Et certains veulent stopper leur financement, voire les stopper tout court ? Ce contresens historique et scientifique est incompréhensible"
+  quoteSource: gabriel-attal-passe-d-armes-retailleau-attal-sur-les-energies-renouvelable
+  justification: "L'Info durable/AFP (2025) : Gabriel Attal juge « incompréhensible » de vouloir stopper le financement des énergies renouvelables, qu'il qualifie de « contresens historique et scientifique »."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: immigration-denoncer-accord-franco-algerien-1968
+  value: 2
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-fin-des-accords-franco-algeriens-de-1968-les-mesures-d-urgen
+  quote: "La première urgence, c'est d'avoir le courage de dénoncer l'accord franco-algérien de 1968"
+  quoteSource: gabriel-attal-fin-des-accords-franco-algeriens-de-1968-les-mesures-d-urgen
+  justification: "Le360 (10 janvier 2025) : Gabriel Attal déclare que « la première urgence, c'est d'avoir le courage de dénoncer l'accord franco-algérien de 1968 », ce qui correspond à l'énoncé."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
+
+- question: international-utiliser-avoirs-russes-geles
+  value: 2
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-amendement-n-5-le-grip-attal-anglade-a-la-proposition-de-res
+    - gabriel-attal-proposition-de-loi-n-1706-sanctions-internationales-avoirs-r
+  quote: "Exhorte l'Union européenne et ses États membres à procéder sans délai à la saisie des avoirs russes gelés et immobilisés, ainsi qu'à l'affectation intégrale des intérêts qu'ils génèrent, afin de financer le soutien militaire à l'Ukraine dans sa résistance"
+  quoteSource: gabriel-attal-amendement-n-5-le-grip-attal-anglade-a-la-proposition-de-res
+  justification: "Assemblée nationale (6 mars 2025) : Gabriel Attal cosigne l'amendement n° 5 exhortant l'UE à saisir les avoirs russes gelés pour financer le soutien militaire à l'Ukraine."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-06
