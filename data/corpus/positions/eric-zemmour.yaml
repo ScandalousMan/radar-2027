@@ -1992,3 +1992,134 @@
   reviewer: adrien
   reviewedAt: 2026-11-15
   reviewedHash: sha256:4586073cd9c18741f6b953755714006063dd3a3378d73f27b37b6c5991b3b786
+
+# Banque cœur 010, lot 3 (2026-12-07) : positions transcrites par l'agent depuis les preuves primaires
+# de data/recherche (journaux 2026-12-07-coeur-eric-zemmour-lot-3*).
+
+- question: democratie-referendum-politique-immigration
+  value: 2
+  evidence: livre_plateforme
+  sources:
+    - eric-zemmour-eric-zemmour-annonce-sa-candidature-a-la-presidentielle-la-g
+    - eric-zemmour-programme-2022-pdf
+  quote: "ce n'est pas à un juge de gouverner à la place du peuple"
+  quoteSource: eric-zemmour-eric-zemmour-annonce-sa-candidature-a-la-presidentielle-la-g
+  justification: "La Gazette France / AFP (11 nov. 2026) : Éric Zemmour promet un référendum sur « la politique migratoire globalement », car « ce n'est pas à un juge de gouverner à la place du peuple »."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-07
+
+- question: economie-privatiser-audiovisuel-public
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - eric-zemmour-programme-2022-pdf
+  quote: "Privatiser les chaînes généralistes et d'information du service public audiovisuel (France 2, France Inter et France Info TV)"
+  quoteSource: eric-zemmour-programme-2022-pdf
+  justification: "Programme présidentiel 2022 : Éric Zemmour propose de « privatiser les chaînes généralistes et d'information » (France 2, France Inter, France Info TV) et de recentrer le reste ; soutien partiel."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-07
+
+- question: economie-reduire-nombre-fonctionnaires
+  value: 2
+  evidence: declaration_vote
+  sources:
+    - eric-zemmour-presidentielle-2027-que-retenir-du-grand-oral-des-candidats
+  quote: "Il n'y a pas trop de médecins, il y a trop d'emplois publics"
+  quoteSource: eric-zemmour-presidentielle-2027-que-retenir-du-grand-oral-des-candidats
+  justification: "Public Sénat (12 nov. 2026) : Éric Zemmour fixe un objectif de 800 000 suppressions de postes en cinq ans (hors enseignants, policiers, militaires, soignants) : « il y a trop d'emplois publics »."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-07
+
+- question: fiscalite-taxe-benefices-exceptionnels
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - eric-zemmour-taxation-des-super-profits-de-totalenergies-eric-zemmour-den
+  quote: "La surtaxation éventuelle de Total ne mettrait pas un sou dans la poche des Français"
+  quoteSource: eric-zemmour-taxation-des-super-profits-de-totalenergies-eric-zemmour-den
+  justification: "Orange Actualités (3 mai 2026) : sur RTL, Éric Zemmour dénonce la taxation des super-profits de TotalEnergies comme un « raisonnement grotesque » relevant de « l'essence même du socialisme »."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-07
+
+- question: immigration-denoncer-accord-franco-algerien-1968
+  value: 2
+  evidence: livre_plateforme
+  sources:
+    - eric-zemmour-programme-2022-pdf
+  quote: "Dénoncer les accords bilatéraux facilitant l'immigration, en particulier l'accord franco-algérien de 1968, pour mettre un terme aux privilèges migratoires"
+  quoteSource: eric-zemmour-programme-2022-pdf
+  justification: "Programme présidentiel 2022 : Éric Zemmour propose de « dénoncer les accords bilatéraux facilitant l'immigration, en particulier l'accord franco-algérien de 1968 »."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-07
+
+- question: immigration-francais-prioritaires-logement-social
+  value: 2
+  evidence: livre_plateforme
+  sources:
+    - eric-zemmour-programme-2022-pdf
+    - eric-zemmour-nos-priorites-pour-les-francais-ericzemmour-fr-campagne-2027
+  quote: "Réserver aux Français, en priorité les plus modestes, l'attribution des logements sociaux"
+  quoteSource: eric-zemmour-programme-2022-pdf
+  justification: "Programme présidentiel 2022 : Éric Zemmour propose de « réserver aux Français, en priorité les plus modestes, l'attribution des logements sociaux » ; son site de campagne 2027 reprend cette préférence."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-07
+
+- question: societe-interdire-voile-mineures-espace-public
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - eric-zemmour-programme-2022-pdf
+  quote: "Interdire le port du voile islamique dans l'espace public, afin de faire respecter le principe de discrétion de la pratique religieuse"
+  quoteSource: eric-zemmour-programme-2022-pdf
+  justification: "Programme présidentiel 2022 : Éric Zemmour propose d'« interdire le port du voile islamique dans l'espace public » sans distinction d'âge ; mesure plus large que l'énoncé, qui vise les mineures."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-07
+
+- question: societe-signes-religieux-competitions-sportives
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - eric-zemmour-programme-2022-pdf
+  quote: "Interdire aux athlètes voilées de concourir en compétitions officielles"
+  quoteSource: eric-zemmour-programme-2022-pdf
+  justification: "Programme présidentiel 2022 : Éric Zemmour propose d'« interdire aux athlètes voilées de concourir en compétitions officielles » ; mesure limitée au voile, plus étroite que l'énoncé."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-07
+
+- question: travail-retraite-au-dela-64-ans
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - eric-zemmour-eric-zemmour-dans-la-france-en-face-cnews-europe-1-ce-qu-il
+  quote: "augmenter la durée de travail et donc le fait de partir plus tard à la retraite"
+  quoteSource: eric-zemmour-eric-zemmour-dans-la-france-en-face-cnews-europe-1-ce-qu-il
+  justification: "Europe 1 (19 mai 2026) : Éric Zemmour juge qu'il faut « augmenter la durée de travail et donc le fait de partir plus tard à la retraite » (44, 45, 46 ans de cotisation) ; soutien sans âge légal précisé."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-07

@@ -2,8 +2,8 @@
 
 100 questions cœur × 18 candidats déclarés = 1800 paires. Objectif : au moins 15 candidats renseignés par question.
 
-- Questions à l’objectif : **5** / 100 ; saturées sous l’objectif (le reste épuisé) : 4.
-- Paires : 965 renseignées, 0 en relecture, 483 épuisées, 352 ouvertes.
+- Questions à l’objectif : **5** / 100 ; saturées sous l’objectif (le reste épuisé) : 13.
+- Paires : 965 renseignées, 82 en relecture, 600 épuisées, 153 ouvertes.
 
 ## Distribution de la couverture
 
@@ -37,14 +37,14 @@
 | François Asselineau | 50 | 0 | 50 | 0 |
 | Raphaël Glucksmann | 51 | 0 | 43 | 6 |
 | Juan Branco | 56 | 0 | 29 | 15 |
-| Bruno Retailleau | 57 | 0 | 12 | 31 |
-| David Lisnard | 57 | 0 | 5 | 38 |
-| Fabien Roussel | 57 | 0 | 6 | 37 |
+| Bruno Retailleau | 57 | 8 | 29 | 6 |
+| David Lisnard | 57 | 12 | 24 | 7 |
+| Fabien Roussel | 57 | 12 | 23 | 8 |
 | Florian Philippot | 59 | 0 | 24 | 17 |
-| Éric Zemmour | 61 | 0 | 7 | 32 |
-| Nicolas Dupont-Aignan | 61 | 0 | 0 | 39 |
-| Marine Le Pen | 66 | 0 | 2 | 32 |
-| Jean-Luc Mélenchon | 69 | 0 | 0 | 31 |
+| Éric Zemmour | 61 | 9 | 25 | 5 |
+| Nicolas Dupont-Aignan | 61 | 14 | 21 | 4 |
+| Marine Le Pen | 66 | 20 | 12 | 2 |
+| Jean-Luc Mélenchon | 69 | 7 | 15 | 9 |
 | Marine Tondelier | 70 | 0 | 1 | 29 |
 
 ## Missions (candidats les moins couverts d’abord)
@@ -99,128 +99,56 @@
 48. **Juan Branco × Énergie** (1) : energie-accelerer-eolien-terrestre
 49. **Juan Branco × Institutions** (1) : institutions-autonomie-fiscale-collectivites
 50. **Juan Branco × Numérique** (1) : numerique-donnees-sante-hebergeurs-europeens
-51. **Bruno Retailleau × International** (6) : international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-utiliser-avoirs-russes-geles, international-reconnaissance-etat-palestine, international-sortir-marche-europeen-electricite
-52. **Bruno Retailleau × Économie** (4) : economie-participations-etat-industrie, economie-controle-rachats-etrangers, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
-53. **Bruno Retailleau × Immigration** (4) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-denoncer-accord-franco-algerien-1968, immigration-francais-prioritaires-logement-social
-54. **Bruno Retailleau × Transport** (4) : transport-petites-lignes-maintenues, transport-autoroutes-concedees-v2, transport-subventionner-fret-ferroviaire, transport-concurrence-ferroviaire
-55. **Bruno Retailleau × Fiscalité** (2) : fiscalite-impot-fortune-retabli, fiscalite-baisse-impot-societes
-56. **Bruno Retailleau × Institutions** (2) : institutions-autonomie-fiscale-collectivites, institutions-supprimer-senat
-57. **Bruno Retailleau × Société** (2) : societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-58. **Bruno Retailleau × Agriculture** (1) : agriculture-prix-plancher-agricoles
-59. **Bruno Retailleau × Démocratie** (1) : democratie-referendum-politique-immigration
-60. **Bruno Retailleau × Énergie** (1) : energie-petits-reacteurs-modulaires
-61. **Bruno Retailleau × Numérique** (1) : numerique-donnees-sante-hebergeurs-europeens
-62. **Bruno Retailleau × Santé** (1) : sante-centres-sante-publics
-63. **Bruno Retailleau × Sécurité** (1) : securite-recepisse-controles-identite
-64. **Bruno Retailleau × Travail** (1) : travail-smic-au-dela-inflation
-65. **David Lisnard × Immigration** (5) : immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-vote-local-etrangers-v2, immigration-denoncer-accord-franco-algerien-1968, immigration-francais-prioritaires-logement-social
-66. **David Lisnard × International** (5) : international-aide-developpement-0-7, international-quitter-commandement-otan, international-utiliser-avoirs-russes-geles, international-reconnaissance-etat-palestine, international-sortir-marche-europeen-electricite
-67. **David Lisnard × Transport** (4) : transport-petites-lignes-maintenues, transport-autoroutes-concedees-v2, transport-subventionner-fret-ferroviaire, transport-concurrence-ferroviaire
-68. **David Lisnard × Fiscalité** (3) : fiscalite-impot-fortune-retabli, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels
-69. **David Lisnard × Société** (3) : societe-uniforme-ecole-publique, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-70. **David Lisnard × Agriculture** (2) : agriculture-pesticides-moitie-2030, agriculture-prix-plancher-agricoles
-71. **David Lisnard × Défense** (2) : defense-reduire-budget-armees, defense-armes-ukraine
-72. **David Lisnard × Économie** (2) : economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
-73. **David Lisnard × Éducation** (2) : education-postes-baisse-demographique, education-groupes-de-niveau-college
-74. **David Lisnard × Environnement** (2) : environnement-taxe-carbone-importations, environnement-assouplir-artificialisation
-75. **David Lisnard × Sécurité** (2) : securite-reconnaissance-faciale-police, securite-recepisse-controles-identite
-76. **David Lisnard × Démocratie** (1) : democratie-referendum-politique-immigration
-77. **David Lisnard × Institutions** (1) : institutions-proportionnelle-legislatives
-78. **David Lisnard × Justice** (1) : justice-courtes-peines-alternatives
-79. **David Lisnard × Numérique** (1) : numerique-assouplir-regles-ia
-80. **David Lisnard × Santé** (1) : sante-centres-sante-publics
-81. **David Lisnard × Travail** (1) : travail-smic-au-dela-inflation
-82. **Fabien Roussel × Économie** (6) : economie-baisse-depense-publique, economie-controle-rachats-etrangers, economie-alleger-regles-entreprises, economie-supprimer-agences-etat, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
-83. **Fabien Roussel × Justice** (5) : justice-peines-minimales-recidive, justice-supprimer-reductions-automatiques, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans, justice-sanction-financiere-parents
-84. **Fabien Roussel × Fiscalité** (4) : fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-85. **Fabien Roussel × Institutions** (3) : institutions-competences-retour-etat-v2, institutions-autonomie-fiscale-collectivites, institutions-supprimer-senat
-86. **Fabien Roussel × International** (3) : international-utiliser-avoirs-russes-geles, international-reconnaissance-etat-palestine, international-sortir-marche-europeen-electricite
-87. **Fabien Roussel × Agriculture** (2) : agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation
-88. **Fabien Roussel × Défense** (2) : defense-renoncer-modernisation-dissuasion, defense-armes-ukraine
-89. **Fabien Roussel × Démocratie** (2) : democratie-champ-referendum-inchange, democratie-referendum-politique-immigration
-90. **Fabien Roussel × Environnement** (2) : environnement-taxe-carbone-importations, environnement-calendrier-logements-mal-isoles
-91. **Fabien Roussel × Immigration** (2) : immigration-denoncer-accord-franco-algerien-1968, immigration-francais-prioritaires-logement-social
-92. **Fabien Roussel × Société** (2) : societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-93. **Fabien Roussel × Éducation** (1) : education-groupes-de-niveau-college
-94. **Fabien Roussel × Énergie** (1) : energie-supprimer-aides-solaire-eolien
-95. **Fabien Roussel × Numérique** (1) : numerique-donnees-sante-hebergeurs-europeens
-96. **Fabien Roussel × Travail** (1) : travail-duree-travail-accord-entreprise
-97. **Florian Philippot × International** (3) : international-utiliser-avoirs-russes-geles, international-reconnaissance-etat-palestine, international-sortir-marche-europeen-electricite
-98. **Florian Philippot × Économie** (2) : economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
-99. **Florian Philippot × Environnement** (2) : environnement-supprimer-zfe, environnement-calendrier-logements-mal-isoles
-100. **Florian Philippot × Fiscalité** (2) : fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations
-101. **Florian Philippot × Immigration** (2) : immigration-denoncer-accord-franco-algerien-1968, immigration-francais-prioritaires-logement-social
-102. **Florian Philippot × Société** (2) : societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-103. **Florian Philippot × Démocratie** (1) : democratie-referendum-politique-immigration
-104. **Florian Philippot × Institutions** (1) : institutions-autonomie-fiscale-collectivites
-105. **Florian Philippot × Sécurité** (1) : securite-recepisse-controles-identite
-106. **Florian Philippot × Travail** (1) : travail-duree-travail-accord-entreprise
-107. **Éric Zemmour × Travail** (4) : travail-durcir-indemnisation-chomage, travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
-108. **Éric Zemmour × Démocratie** (3) : democratie-referendum-initiative-citoyenne, democratie-champ-referendum-inchange, democratie-referendum-politique-immigration
-109. **Éric Zemmour × Économie** (3) : economie-reduire-nombre-fonctionnaires, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
-110. **Éric Zemmour × Immigration** (3) : immigration-vote-local-etrangers-v2, immigration-denoncer-accord-franco-algerien-1968, immigration-francais-prioritaires-logement-social
-111. **Éric Zemmour × Institutions** (3) : institutions-proportionnelle-legislatives, institutions-autonomie-fiscale-collectivites, institutions-supprimer-senat
-112. **Éric Zemmour × International** (3) : international-utiliser-avoirs-russes-geles, international-reconnaissance-etat-palestine, international-sortir-marche-europeen-electricite
-113. **Éric Zemmour × Défense** (2) : defense-armes-ukraine, defense-dissuasion-protection-europe-v2
-114. **Éric Zemmour × Éducation** (2) : education-salaires-enseignants-15-pourcent, education-postes-baisse-demographique
-115. **Éric Zemmour × Société** (2) : societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-116. **Éric Zemmour × Transport** (2) : transport-autoroutes-concedees-v2, transport-concurrence-ferroviaire
-117. **Éric Zemmour × Agriculture** (1) : agriculture-prix-plancher-agricoles
-118. **Éric Zemmour × Environnement** (1) : environnement-assouplir-artificialisation
-119. **Éric Zemmour × Fiscalité** (1) : fiscalite-taxe-benefices-exceptionnels
-120. **Éric Zemmour × Santé** (1) : sante-regulation-installation-medecins
-121. **Éric Zemmour × Sécurité** (1) : securite-recepisse-controles-identite
-122. **Nicolas Dupont-Aignan × International** (5) : international-aide-developpement-0-7, international-renegocier-traites-competences, international-utiliser-avoirs-russes-geles, international-reconnaissance-etat-palestine, international-sortir-marche-europeen-electricite
-123. **Nicolas Dupont-Aignan × Fiscalité** (4) : fiscalite-impot-fortune-retabli, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels
-124. **Nicolas Dupont-Aignan × Immigration** (4) : immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-denoncer-accord-franco-algerien-1968, immigration-francais-prioritaires-logement-social
-125. **Nicolas Dupont-Aignan × Économie** (3) : economie-reduire-nombre-fonctionnaires, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
-126. **Nicolas Dupont-Aignan × Santé** (3) : sante-centres-sante-publics, sante-hausse-franchises-medicales, sante-regulation-installation-medecins
-127. **Nicolas Dupont-Aignan × Agriculture** (2) : agriculture-pesticides-moitie-2030, agriculture-retenues-eau-irrigation
-128. **Nicolas Dupont-Aignan × Éducation** (2) : education-universite-sans-selection, education-postes-baisse-demographique
-129. **Nicolas Dupont-Aignan × Justice** (2) : justice-supprimer-reductions-automatiques, justice-comparution-immediate-mineurs
-130. **Nicolas Dupont-Aignan × Numérique** (2) : numerique-assouplir-regles-ia, numerique-donnees-sante-hebergeurs-europeens
-131. **Nicolas Dupont-Aignan × Sécurité** (2) : securite-reconnaissance-faciale-police, securite-recepisse-controles-identite
-132. **Nicolas Dupont-Aignan × Société** (2) : societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-133. **Nicolas Dupont-Aignan × Travail** (2) : travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
-134. **Nicolas Dupont-Aignan × Défense** (1) : defense-dissuasion-protection-europe-v2
-135. **Nicolas Dupont-Aignan × Démocratie** (1) : democratie-referendum-politique-immigration
-136. **Nicolas Dupont-Aignan × Énergie** (1) : energie-nouveaux-reacteurs-au-dela-epr2
-137. **Nicolas Dupont-Aignan × Environnement** (1) : environnement-taxe-carbone-importations
-138. **Nicolas Dupont-Aignan × Institutions** (1) : institutions-proportionnelle-legislatives
-139. **Nicolas Dupont-Aignan × Transport** (1) : transport-subventionner-fret-ferroviaire
-140. **Marine Le Pen × Immigration** (4) : immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-francais-prioritaires-logement-social
-141. **Marine Le Pen × Économie** (3) : economie-reduire-nombre-fonctionnaires, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
-142. **Marine Le Pen × Institutions** (3) : institutions-competences-retour-etat-v2, institutions-autonomie-fiscale-collectivites, institutions-supprimer-senat
-143. **Marine Le Pen × International** (3) : international-utiliser-avoirs-russes-geles, international-reconnaissance-etat-palestine, international-sortir-marche-europeen-electricite
-144. **Marine Le Pen × Santé** (3) : sante-centres-sante-publics, sante-hausse-franchises-medicales, sante-regulation-installation-medecins
-145. **Marine Le Pen × Transport** (3) : transport-petites-lignes-maintenues, transport-subventionner-fret-ferroviaire, transport-concurrence-ferroviaire
-146. **Marine Le Pen × Agriculture** (2) : agriculture-pesticides-moitie-2030, agriculture-alleger-normes-agricoles
-147. **Marine Le Pen × Défense** (2) : defense-armes-ukraine, defense-dissuasion-protection-europe-v2
-148. **Marine Le Pen × Environnement** (2) : environnement-taxe-carbone-importations, environnement-assouplir-artificialisation
-149. **Marine Le Pen × Société** (2) : societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-150. **Marine Le Pen × Travail** (2) : travail-retraite-capitalisation, travail-smic-au-dela-inflation
-151. **Marine Le Pen × Démocratie** (1) : democratie-referendum-politique-immigration
-152. **Marine Le Pen × Numérique** (1) : numerique-assouplir-regles-ia
-153. **Marine Le Pen × Sécurité** (1) : securite-recepisse-controles-identite
-154. **Jean-Luc Mélenchon × Immigration** (8) : immigration-regroupement-familial-ressources, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-francais-prioritaires-logement-social
-155. **Jean-Luc Mélenchon × Défense** (4) : defense-reduire-budget-armees, defense-renoncer-modernisation-dissuasion, defense-armes-ukraine, defense-dissuasion-protection-europe-v2
-156. **Jean-Luc Mélenchon × Économie** (3) : economie-alleger-regles-entreprises, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
-157. **Jean-Luc Mélenchon × International** (3) : international-utiliser-avoirs-russes-geles, international-reconnaissance-etat-palestine, international-sortir-marche-europeen-electricite
-158. **Jean-Luc Mélenchon × Justice** (3) : justice-arret-construction-prisons, justice-peines-minimales-recidive, justice-sanction-financiere-parents
-159. **Jean-Luc Mélenchon × Société** (3) : societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-160. **Jean-Luc Mélenchon × Démocratie** (2) : democratie-champ-referendum-inchange, democratie-referendum-politique-immigration
-161. **Jean-Luc Mélenchon × Agriculture** (1) : agriculture-alleger-normes-agricoles
-162. **Jean-Luc Mélenchon × Énergie** (1) : energie-supprimer-aides-solaire-eolien
-163. **Jean-Luc Mélenchon × Fiscalité** (1) : fiscalite-baisse-impot-societes
-164. **Jean-Luc Mélenchon × Institutions** (1) : institutions-supprimer-senat
-165. **Jean-Luc Mélenchon × Sécurité** (1) : securite-pouvoirs-polices-municipales
-166. **Marine Tondelier × Économie** (6) : economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-alleger-regles-entreprises, economie-supprimer-agences-etat, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
-167. **Marine Tondelier × Immigration** (6) : immigration-amende-sejour-irregulier, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-visas-professions-qualifiees-v2, immigration-denoncer-accord-franco-algerien-1968, immigration-francais-prioritaires-logement-social
-168. **Marine Tondelier × International** (5) : international-primaute-loi-nationale-v2, international-quitter-commandement-otan, international-utiliser-avoirs-russes-geles, international-reconnaissance-etat-palestine, international-sortir-marche-europeen-electricite
-169. **Marine Tondelier × Justice** (4) : justice-courtes-peines-alternatives, justice-peines-minimales-recidive, justice-supprimer-reductions-automatiques, justice-sanction-financiere-parents
-170. **Marine Tondelier × Société** (3) : societe-uniforme-ecole-publique, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-171. **Marine Tondelier × Défense** (1) : defense-renoncer-modernisation-dissuasion
-172. **Marine Tondelier × Démocratie** (1) : democratie-referendum-politique-immigration
-173. **Marine Tondelier × Fiscalité** (1) : fiscalite-supprimer-impots-production
-174. **Marine Tondelier × Sécurité** (1) : securite-hausse-effectifs-police
-175. **Marine Tondelier × Transport** (1) : transport-subventionner-fret-ferroviaire
+51. **Bruno Retailleau × Économie** (2) : economie-participations-etat-industrie, economie-controle-rachats-etrangers
+52. **Bruno Retailleau × Agriculture** (1) : agriculture-prix-plancher-agricoles
+53. **Bruno Retailleau × International** (1) : international-reconnaissance-etat-palestine
+54. **Bruno Retailleau × Transport** (1) : transport-concurrence-ferroviaire
+55. **Bruno Retailleau × Travail** (1) : travail-smic-au-dela-inflation
+56. **David Lisnard × Agriculture** (1) : agriculture-pesticides-moitie-2030
+57. **David Lisnard × Défense** (1) : defense-armes-ukraine
+58. **David Lisnard × Économie** (1) : economie-privatiser-audiovisuel-public
+59. **David Lisnard × Immigration** (1) : immigration-visas-professions-qualifiees-v2
+60. **David Lisnard × Institutions** (1) : institutions-proportionnelle-legislatives
+61. **David Lisnard × International** (1) : international-quitter-commandement-otan
+62. **David Lisnard × Numérique** (1) : numerique-assouplir-regles-ia
+63. **Fabien Roussel × Défense** (2) : defense-renoncer-modernisation-dissuasion, defense-armes-ukraine
+64. **Fabien Roussel × Justice** (2) : justice-peines-minimales-recidive, justice-sanction-financiere-parents
+65. **Fabien Roussel × Agriculture** (1) : agriculture-retenues-eau-irrigation
+66. **Fabien Roussel × Environnement** (1) : environnement-calendrier-logements-mal-isoles
+67. **Fabien Roussel × Immigration** (1) : immigration-francais-prioritaires-logement-social
+68. **Fabien Roussel × Institutions** (1) : institutions-autonomie-fiscale-collectivites
+69. **Florian Philippot × International** (3) : international-utiliser-avoirs-russes-geles, international-reconnaissance-etat-palestine, international-sortir-marche-europeen-electricite
+70. **Florian Philippot × Économie** (2) : economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
+71. **Florian Philippot × Environnement** (2) : environnement-supprimer-zfe, environnement-calendrier-logements-mal-isoles
+72. **Florian Philippot × Fiscalité** (2) : fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations
+73. **Florian Philippot × Immigration** (2) : immigration-denoncer-accord-franco-algerien-1968, immigration-francais-prioritaires-logement-social
+74. **Florian Philippot × Société** (2) : societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
+75. **Florian Philippot × Démocratie** (1) : democratie-referendum-politique-immigration
+76. **Florian Philippot × Institutions** (1) : institutions-autonomie-fiscale-collectivites
+77. **Florian Philippot × Sécurité** (1) : securite-recepisse-controles-identite
+78. **Florian Philippot × Travail** (1) : travail-duree-travail-accord-entreprise
+79. **Éric Zemmour × Éducation** (2) : education-salaires-enseignants-15-pourcent, education-postes-baisse-demographique
+80. **Éric Zemmour × Démocratie** (1) : democratie-champ-referendum-inchange
+81. **Éric Zemmour × Santé** (1) : sante-regulation-installation-medecins
+82. **Éric Zemmour × Travail** (1) : travail-durcir-indemnisation-chomage
+83. **Nicolas Dupont-Aignan × Fiscalité** (2) : fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels
+84. **Nicolas Dupont-Aignan × Environnement** (1) : environnement-taxe-carbone-importations
+85. **Nicolas Dupont-Aignan × Transport** (1) : transport-subventionner-fret-ferroviaire
+86. **Marine Le Pen × Défense** (1) : defense-armes-ukraine
+87. **Marine Le Pen × Économie** (1) : economie-reduire-nombre-fonctionnaires
+88. **Jean-Luc Mélenchon × Immigration** (3) : immigration-regroupement-familial-ressources, immigration-asile-examen-hors-europe-v2, immigration-denoncer-accord-franco-algerien-1968
+89. **Jean-Luc Mélenchon × Société** (2) : societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
+90. **Jean-Luc Mélenchon × Défense** (1) : defense-renoncer-modernisation-dissuasion
+91. **Jean-Luc Mélenchon × Fiscalité** (1) : fiscalite-baisse-impot-societes
+92. **Jean-Luc Mélenchon × International** (1) : international-reconnaissance-etat-palestine
+93. **Jean-Luc Mélenchon × Sécurité** (1) : securite-pouvoirs-polices-municipales
+94. **Marine Tondelier × Économie** (6) : economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-alleger-regles-entreprises, economie-supprimer-agences-etat, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
+95. **Marine Tondelier × Immigration** (6) : immigration-amende-sejour-irregulier, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-visas-professions-qualifiees-v2, immigration-denoncer-accord-franco-algerien-1968, immigration-francais-prioritaires-logement-social
+96. **Marine Tondelier × International** (5) : international-primaute-loi-nationale-v2, international-quitter-commandement-otan, international-utiliser-avoirs-russes-geles, international-reconnaissance-etat-palestine, international-sortir-marche-europeen-electricite
+97. **Marine Tondelier × Justice** (4) : justice-courtes-peines-alternatives, justice-peines-minimales-recidive, justice-supprimer-reductions-automatiques, justice-sanction-financiere-parents
+98. **Marine Tondelier × Société** (3) : societe-uniforme-ecole-publique, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
+99. **Marine Tondelier × Défense** (1) : defense-renoncer-modernisation-dissuasion
+100. **Marine Tondelier × Démocratie** (1) : democratie-referendum-politique-immigration
+101. **Marine Tondelier × Fiscalité** (1) : fiscalite-supprimer-impots-production
+102. **Marine Tondelier × Sécurité** (1) : securite-hausse-effectifs-police
+103. **Marine Tondelier × Transport** (1) : transport-subventionner-fret-ferroviaire
