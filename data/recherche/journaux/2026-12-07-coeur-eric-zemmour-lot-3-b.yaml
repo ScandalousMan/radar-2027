@@ -1,0 +1,308 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis ; banque cœur 010, T018).
+# Éric Zemmour, lot 3-b de la banque cœur : 13 questions cœur ouvertes (immigration, éducation, société, transport, agriculture, environnement, santé, sécurité).
+id: 2026-12-07-coeur-eric-zemmour-lot-3-b
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, campagne lot 3 (tâche T018), personnalité eric-zemmour, thèmes immigration, education, societe, transport, agriculture, environnement, sante, securite (13 questions cœur ouvertes) : chercher une position personnelle qualifiée (propos, écrit signé, programme personnel de 2022 ou de 2027) ou documenter l''absence, dans les deux sens de polarité ; ne pas relancer les requêtes des journaux antérieurs ; aucune écriture dans positions/, questions/, candidates, personnalites.yaml ni signalements.yaml ; pas de commit. Le budget de recherches web de la session (200 appels) a été atteint en cours de mission ; les recherches ciblées consignées ci-dessous sont toutes celles qui ont pu être lancées.'
+startedAt: 2026-12-08
+completedAt: 2026-12-08
+state: completed
+scope:
+  personalities:
+  - eric-zemmour
+  themes:
+  - immigration
+  - education
+  - societe
+  - transport
+  - agriculture
+  - environnement
+  - sante
+  - securite
+  questions:
+  - immigration-vote-local-etrangers-v2
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - education-salaires-enseignants-15-pourcent
+  - education-postes-baisse-demographique
+  - societe-interdire-voile-mineures-espace-public
+  - societe-signes-religieux-competitions-sportives
+  - transport-autoroutes-concedees-v2
+  - transport-concurrence-ferroviaire
+  - agriculture-prix-plancher-agricoles
+  - environnement-assouplir-artificialisation
+  - sante-regulation-installation-medecins
+  - securite-recepisse-controles-identite
+queries:
+- at: 2026-12-08
+  query: 'lecture préalable : data/recherche/preuves/eric-zemmour.yaml (24 preuves), journaux 2026-11-22-amorcage-registre, 2026-11-28-campagne-eric-zemmour-lot-5, 2026-12-01-campagne-eric-zemmour-lot-7 et 2026-12-07-coeur-eric-zemmour-lot-3-a (requêtes, lacunes, sources), questions/{immigration,education,societe,transport,agriculture,environnement,sante,securite}.yaml (13 énoncés), sources/eric-zemmour.yaml (27 sources), data/relectures/2026-12-06-banque-coeur-lot-2.md'
+  category: EXISTING_CORPUS
+  tool: read
+- at: 2026-12-08
+  query: 'recherche plein texte (grep) dans les 27 textes en cache des sources de Zemmour : vote des étrangers, 1968, logement social, enseignants, voile, athlètes, autoroute, SNCF, prix plancher, artificialisation, récépissé, contrôles d''identité, médecins'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: 2026-12-08
+  query: Zemmour droit de vote des étrangers élections municipales "Zemmour" refuse vote étrangers
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour "droit de vote" étrangers "élections locales" OR "municipales" nationalité citoyenneté Reconquête "NON au vote des étrangers"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: 'https://www.goodreads.com/author_blog_posts/22813401-rt-by-zemmoureric-x1f534-un-d-put-de-macron-tente-de-modifier-la-c (flux Goodreads du compte @ZemmourEric : retweet d''un message de @Reconquete_off du 10 août 2022 contre le vote des étrangers ; lu, non enregistré)'
+  category: SOCIAL_MEDIA
+  tool: web_fetch
+- at: 2026-12-08
+  query: Zemmour "accord de 1968" Algérie dénoncer Reconquête proposition de loi dénonciation accord franco-algérien
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour Algérie accord 1968 "visas" "transferts d'argent" entretien 2025 OR 2026 Reconquête dénonciation accords Tebboune
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour logement social "priorité nationale" Français d'abord attribution HLM Reconquête 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour "préférence nationale" logement social "Zemmour" entretien étrangers HLM interdit
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: 'https://www.maire-info.com/imprimer2.php?param=26268 (30 mars 2022 : « réserver aux Français, en priorité les plus modestes, l''attribution des logements sociaux » ; reprise du programme 2022, non indépendante ; lu, non enregistré)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-08
+  query: Zemmour salaire enseignants augmentation "enseignants" revaloriser 2026 Reconquête professeurs salaires euros
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour grand oral service public éducation enseignants "suppressions de postes" sanctuariser enseignants salaires "grand oral" Zemmour école
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour postes d'enseignants baisse démographique fermetures de classes baisse du nombre d'élèves
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour interdire le voile aux mineures fillettes voile "mineures" proposition Reconquête
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: '"Zemmour" "voile" "espace public" "mineures" OR "petites filles" OR "fillettes" interdiction entretien'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: 'https://www.i24news.tv/fr/actu/france/artc-eric-zemmour-favorable-a-l-interdiction-de-la-kippa-dans-l-espace-public (page non exploitable : seul le nom du site est rendu ; non lue)'
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: 2026-12-08
+  query: Zemmour athlètes voilées interdire compétitions sportives hijab sport signes religieux sportifs
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour voile sport "athlètes" JO 2024 Paris interdire hijab compétitions "Zemmour" réaction
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour autoroutes concessions nationaliser autoroutes sociétés d'autoroutes Vinci péages Reconquête
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour "autoroutes" "rachat" OR "concessions autoroutières" OR "péages" gratuité autoroutes entretien Zemmour dit
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour 2027 transports train routes autoroutes péages candidat programme "Zemmour" mobilité ferroviaire propositions
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour SNCF ouverture à la concurrence TER trains privatisation rail Reconquête
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour 2022 programme transports "SNCF" ou "ferroviaire" "petites lignes" "Zemmour" propose train réseau ferré
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: 'https://www.banquedesterritoires.fr/sites/default/files/2022-03/Integrales_reponses_questionnaire_TDIE_2022.pdf (réponses des candidats de 2022 au questionnaire TDIE sur les transports ; lu en texte : sept candidats, Zemmour absent ; non enregistré) ; https://www.fnaut.fr/uploads/2022/03/Propositions-mobilités-présidentielles-2022-vfinale.pdf (page « non trouvée », inaccessible)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: curl
+- at: 2026-12-08
+  query: Zemmour agriculteurs prix minimum garanti "prix planchers" OR "prix plancher" OR "prix rémunérateurs" Egalim
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour agriculture 2027 revenu agriculteurs grande distribution centrales d'achat prix Reconquête propositions agriculteurs salon
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: 'https://www.reussir.fr/election-presidentielle-2022-le-programme-agricole-deric-zemmour (18 février 2022 : fin du regroupement de la grande distribution, pas de prix plancher ; lu, non enregistré)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-08
+  query: Zemmour artificialisation des sols "zéro artificialisation nette" ZAN supprimer Reconquête maires
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour "construire" "artificialisation" OR "ZAN" OR "bétonner" "Zemmour" maires permis de construire logement foncier loi Climat et résilience
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour récépissé contrôle d'identité police contrôles au faciès "récépissé" Zemmour
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour police "contrôles d'identité" garde-frontières "contrôles" bavures caméras-piétons récépissé Reconquête programme sécurité 2027
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Zemmour déserts médicaux 2026 médecins zones surdotées installation régulation "Zemmour" candidat santé propositions
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: 'https://www.ericzemmour.fr/priorites (relecture en direct de la page de campagne 2027 : « Agir contre les déserts médicaux pour faciliter l''accès aux soins… », aucune mesure sur l''installation des médecins ; logement social réservé aux Français ; aucune mention de voile, enseignants, contrôles d''identité, agriculture, autoroutes, SNCF, artificialisation)'
+  category: CAMPAIGN_SITE
+  tool: web_fetch
+categoriesExplored:
+- EXISTING_CORPUS
+- NATIONAL_MEDIA
+- ASSEMBLEE_NATIONALE
+- SPECIALIZED_PUBLICATIONS
+- CAMPAIGN_SITE
+- SOCIAL_MEDIA
+categoriesNotExplored:
+- category: TV_RADIO_DEBATES
+  reason: Enregistrements (TF1 du 10 novembre 2026, La France en face, grand oral franceinfo, Objectif Élysée 2027) non écoutés ; aucune transcription non automatique disponible.
+- category: FULL_INTERVIEWS
+  reason: Entretiens intégraux non dépouillés (transcriptions automatiques seulement, jamais VERIFIED_QUOTE) ; le direct Europe 1 est bloqué par Cloudflare, non contourné.
+- category: SENAT
+  reason: 'Aucune requête dédiée : Zemmour n''est pas parlementaire ; aucun texte du Sénat ne lui est attribuable.'
+- category: SOCIAL_MEDIA
+  reason: Comptes de Zemmour inaccessibles sans authentification (non contournée) ; seul un miroir Goodreads a été lu pour le vote des étrangers.
+exhaustive: false
+sourcesConsulted:
+- url: https://xn--ambitionsant2022-mqb.fhf.fr/medias/ez-programme-2022-final6-compressed-623218e2a2ef4036050815.pdf
+  title: Programme 2022 « Pour que la France reste la France » (déjà au registre)
+  outcome: retained
+  source: eric-zemmour-programme-2022-pdf
+- url: https://www.ericzemmour.fr/priorites#depenser-moins
+  title: Nos priorités pour les Français, site de campagne 2027 (déjà au registre)
+  outcome: retained
+  source: eric-zemmour-nos-priorites-pour-les-francais-ericzemmour-fr-campagne-2027
+- url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
+  title: Public Sénat, grand oral sur les services publics du 12 novembre 2026 (déjà au registre)
+  outcome: retained
+  source: eric-zemmour-presidentielle-2027-que-retenir-du-grand-oral-des-candidats
+- url: https://www.elyseescope.com/le-radar/eric-zemmour-priorite-nationale-logement
+  title: ÉlyséeScope 2027 (agrégateur)
+  outcome: rejected
+  reason: Agrégateur, piste seulement ; contenu vague, aucune source primaire.
+- url: https://votons-2027.fr/candidats/zemmour/programme/securite
+  title: votons-2027.fr, programme sécurité de Zemmour (agrégateur)
+  outcome: rejected
+  reason: Agrégateur, piste seulement ; rien sur les contrôles d'identité.
+- url: https://www.goodreads.com/author_blog_posts/22813401-rt-by-zemmoureric-x1f534-un-d-put-de-macron-tente-de-modifier-la-c?tab=book
+  title: 'Flux Goodreads du compte @ZemmourEric : retweet du 10 août 2022 contre le vote des étrangers'
+  outcome: rejected
+  reason: Retweet d'un message du compte du parti (position de parti, non propos personnel) ; miroir non enregistré.
+- url: https://www.maire-info.com/imprimer2.php?param=26268
+  title: Maire-info, « Éric Zemmour veut rationaliser le processus de décentralisation » (30 mars 2022)
+  outcome: rejected
+  reason: Lu ; reprend le programme 2022 déjà au registre (non indépendant) et ne traite ni des sols ni de l'artificialisation ; non enregistré.
+- url: https://www.reussir.fr/election-presidentielle-2022-le-programme-agricole-deric-zemmour
+  title: Réussir, le programme agricole d'Éric Zemmour (18 février 2022)
+  outcome: rejected
+  reason: Lu ; aucune mention de prix plancher (fin du regroupement de la grande distribution) ; couvert par le programme 2022 déjà au registre ; non enregistré.
+- url: https://www.i24news.tv/fr/actu/france/artc-eric-zemmour-favorable-a-l-interdiction-de-la-kippa-dans-l-espace-public
+  title: i24NEWS, Zemmour favorable à l'interdiction de la kippa dans l'espace public
+  outcome: inaccessible
+  reason: Page non exploitable (texte de l'article non rendu) ; non lue ; date inconnue.
+- url: https://www.europe1.fr/node/870054
+  title: Europe 1 (résultat de recherche sans titre exploitable)
+  outcome: inaccessible
+  reason: Non ouvert (résultat de recherche seulement ; Cloudflare sur le domaine lors des missions précédentes).
+- url: https://www.fnaut.fr/uploads/2022/03/Propositions-mobilités-présidentielles-2022-vfinale.pdf
+  title: FNAUT, propositions mobilités présidentielle 2022
+  outcome: inaccessible
+  reason: Page « non trouvée » (aucun PDF servi) ; réponse de Zemmour non consultable.
+- url: https://www.banquedesterritoires.fr/sites/default/files/2022-03/Integrales_reponses_questionnaire_TDIE_2022.pdf
+  title: TDIE, réponses des candidats de 2022 aux questions sur les transports
+  outcome: rejected
+  reason: 'Lu : sept candidats répondants, Zemmour absent ; aucune preuve.'
+evidenceAdded:
+- eric-zemmour-immigration-001
+- eric-zemmour-immigration-002
+- eric-zemmour-immigration-003
+- eric-zemmour-education-001
+- eric-zemmour-education-002
+- eric-zemmour-education-003
+- eric-zemmour-societe-001
+- eric-zemmour-societe-002
+- eric-zemmour-transport-001
+- eric-zemmour-agriculture-001
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: eric-zemmour-sante-001
+  note: 'La question sante-regulation-installation-medecins est déjà documentée par eric-zemmour-sante-001 (EXPLICIT_OPPOSITION, Le Quotidien du médecin, 2022). Aucune nouvelle preuve ajoutée : la page de campagne 2027 dit seulement « Agir contre les déserts médicaux pour faciliter l''accès aux soins » sans mesure sur l''installation, et la recherche web n''a rien remonté de 2026 sur la régulation de l''installation.'
+- evidence: eric-zemmour-economie-001
+  note: Le passage du grand oral du 12 novembre 2026 (800 000 suppressions de postes, enseignants sanctuarisés) sert déjà aux preuves economie-001 et securite-003 ; il est repris dans education-003 pour une autre question, comme paraphrase du journaliste, sans nouvelle citation.
+- evidence: eric-zemmour-democratie-001
+  note: 'Les recherches sur le vote des étrangers n''ont pas ajouté de source : le seul élément trouvé est un retweet du parti, non enregistré.'
+verified:
+- eric-zemmour-immigration-001
+- eric-zemmour-immigration-002
+- eric-zemmour-immigration-003
+- eric-zemmour-education-001
+- eric-zemmour-education-002
+- eric-zemmour-education-003
+- eric-zemmour-societe-001
+- eric-zemmour-societe-002
+- eric-zemmour-transport-001
+- eric-zemmour-agriculture-001
+toVerify:
+- eric-zemmour-education-003
+- eric-zemmour-immigration-001
+- eric-zemmour-immigration-003
+- eric-zemmour-societe-001
+contradictions: []
+gaps:
+- kind: NO_PERSONAL_POSITION
+  personality: eric-zemmour
+  theme: immigration
+  question: immigration-vote-local-etrangers-v2
+  note: 'Requêtes : « Zemmour droit de vote des étrangers élections municipales "Zemmour" refuse vote étrangers » ; « Zemmour "droit de vote" étrangers "élections locales" OR "municipales" nationalité citoyenneté Reconquête "NON au vote des étrangers" ». Aucun propos, programme ou vote de Zemmour sur le droit de vote des étrangers non européens aux élections locales : le programme 2022, la page priorités 2027 et les 27 textes en cache ne contiennent ni « droit de vote » ni « vote des étrangers ». Seule trace : un flux Goodreads reproduisant un retweet (« RT by @ZemmourEric », 10 août 2022) d''un message de @Reconquete_off qui appelle à signer une pétition contre une proposition constitutionnelle d''un député de la majorité (« Un député de Macron tente de modifier la Constitution française pour accorder le droit de vote aux étrangers »). C''est une position de parti relayée, non un propos personnel ; miroir de réseau social non enregistré. Sarah Knafo (autre personne) a critiqué en 2026 une proposition de loi constitutionnelle de la gauche, selon The European Conservative (non ouvert). Aucune position personnelle établie, dans aucun sens.'
+- kind: NO_PERSONAL_POSITION
+  personality: eric-zemmour
+  theme: transport
+  question: transport-concurrence-ferroviaire
+  evidence:
+  - eric-zemmour-transport-001
+  note: 'Requêtes : « Zemmour SNCF ouverture à la concurrence TER trains privatisation rail Reconquête » ; « Zemmour 2022 programme transports "SNCF" ou "ferroviaire" "petites lignes" "Zemmour" propose train réseau ferré ». Seule preuve : eric-zemmour-transport-001 (NO_DIRECT_EVIDENCE, programme 2022) : « Refaire des lignes de trains " de proximité " la priorité budgétaire de la SNCF… », qui porte sur les priorités budgétaires de la SNCF et non sur l''ouverture à la concurrence. Les résultats web ne remontent que des rapports du Sénat, de l''Autorité de régulation des transports et des questions parlementaires, sans Zemmour. Le questionnaire TDIE de 2022 sur les transports ne contient pas de réponse de Zemmour ; la page FNAUT du questionnaire 2022 est introuvable. Le programme européen 2024 de Reconquête (parti) ne traite que du fret ferroviaire.'
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: transport
+  question: transport-autoroutes-concedees-v2
+  note: 'Requêtes : « Zemmour autoroutes concessions nationaliser autoroutes sociétés d''autoroutes Vinci péages Reconquête » ; « Zemmour "autoroutes" "rachat" OR "concessions autoroutières" OR "péages" gratuité autoroutes entretien Zemmour dit » ; « Zemmour 2027 transports train routes autoroutes péages candidat programme "Zemmour" mobilité ferroviaire propositions ». Aucun propos, programme ou vote de Zemmour sur les concessions d''autoroutes, les péages ou une renationalisation : les résultats ne remontent que des propositions de loi, des rapports parlementaires et des déclarations de Montebourg ; un panorama automobile 2027 ne liste de lui que la baisse de la taxe sur les carburants (non lu en texte). Relecture plein texte des 27 sources en cache (programme 2022, priorités 2027, programme européen 2024) : aucune occurrence d''« autoroute » ; le questionnaire TDIE 2022 ne contient pas de réponse de Zemmour. Les mesures de 2022 sur les automobilistes (permis à points, carburant, vitesse) ne portent pas sur les concessions.'
+- kind: NO_PERSONAL_POSITION
+  personality: eric-zemmour
+  theme: agriculture
+  question: agriculture-prix-plancher-agricoles
+  evidence:
+  - eric-zemmour-agriculture-001
+  note: 'Requêtes : « Zemmour agriculteurs prix minimum garanti "prix planchers" OR "prix plancher" OR "prix rémunérateurs" Egalim » ; « Zemmour agriculture 2027 revenu agriculteurs grande distribution centrales d''achat prix Reconquête propositions agriculteurs salon ». Seule preuve : eric-zemmour-agriculture-001 (NO_DIRECT_EVIDENCE, programme 2022) : « Faire en sorte que la grande distribution ne puisse plus imposer ses prix aux producteurs en mettant fin aux regroupements de plusieurs enseignes au sein de centrales d''achat communes » : même objectif (mieux rémunérer) mais autre instrument. Réussir (18 février 2022, lu non enregistré) rapporte la même mesure et ne mentionne aucun prix plancher ; les autres résultats (2022 et février 2025 : droits de douane américains) ne contiennent pas non plus de prix plancher. Aucune occurrence de « prix plancher », « prix minimum » ni « prix garanti » dans les 27 textes en cache.'
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: environnement
+  question: environnement-assouplir-artificialisation
+  note: 'Requêtes : « Zemmour artificialisation des sols "zéro artificialisation nette" ZAN supprimer Reconquête maires » ; « Zemmour "construire" "artificialisation" OR "ZAN" OR "bétonner" "Zemmour" maires permis de construire logement foncier loi Climat et résilience ». Aucun propos, programme ou vote de Zemmour sur le zéro artificialisation nette ou les objectifs de réduction de l''artificialisation : les résultats ne remontent que des propositions de loi, amendements et rapports de parlementaires d''autres groupes. Le seul article qui le concerne (Maire-info, 30 mars 2022, lu non enregistré) traite de décentralisation, de logement social et de droits de mutation, sans sols ni artificialisation. Relecture plein texte des 27 sources en cache : aucune occurrence d''« artificialis » ni de « constructib ». Le programme 2022 propose de raccourcir les délais de recours en urbanisme pour construire, ce qui n''est pas une position sur les objectifs d''artificialisation.'
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: securite
+  question: securite-recepisse-controles-identite
+  note: 'Requêtes : « Zemmour récépissé contrôle d''identité police contrôles au faciès "récépissé" Zemmour » ; « Zemmour police "contrôles d''identité" garde-frontières "contrôles" bavures caméras-piétons récépissé Reconquête programme sécurité 2027 ». Aucun propos, programme ou vote de Zemmour sur un récépissé de contrôle d''identité ou sur les contrôles d''identité : les résultats ne remontent que des questions parlementaires de 2012 à 2015, le rapport de la Cour des comptes de 2023 et des pages d''agrégateurs (ÉlyséeScope, votons-2027.fr : pistes seulement, génériques, non retenues). Relecture plein texte des 27 sources en cache : aucune occurrence de « récépissé », de « faciès » ni de « contrôles d''identité ».'
+signals: []

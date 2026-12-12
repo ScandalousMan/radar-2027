@@ -1,0 +1,486 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis ; banque cœur 010, T018).
+# Éric Zemmour, lot 3-a de la banque cœur : 19 questions cœur ouvertes (travail, démocratie, économie, institutions, international, défense, fiscalité).
+id: 2026-12-07-coeur-eric-zemmour-lot-3-a
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, campagne lot 3 (tâche T018), personnalité eric-zemmour, thèmes travail, democratie, economie, institutions, international, defense, fiscalite (19 questions cœur ouvertes) : chercher une position personnelle qualifiée (propos, écrit signé, programme personnel de 2022 ou de 2027) ou documenter l''absence, dans les deux sens de polarité ; ne pas relancer les requêtes des journaux 2026-11-22, 2026-11-28 et 2026-12-01 ; aucune écriture dans positions/, questions/, candidates, personnalites.yaml ni signalements.yaml ; pas de commit.'
+startedAt: 2026-12-07
+completedAt: 2026-12-07
+state: completed
+scope:
+  personalities:
+  - eric-zemmour
+  themes:
+  - travail
+  - democratie
+  - economie
+  - institutions
+  - international
+  - defense
+  - fiscalite
+  questions:
+  - travail-durcir-indemnisation-chomage
+  - travail-retraite-au-dela-64-ans
+  - travail-smic-au-dela-inflation
+  - travail-duree-travail-accord-entreprise
+  - democratie-referendum-initiative-citoyenne
+  - democratie-champ-referendum-inchange
+  - democratie-referendum-politique-immigration
+  - economie-reduire-nombre-fonctionnaires
+  - economie-privatiser-audiovisuel-public
+  - economie-nationaliser-arcelormittal
+  - institutions-proportionnelle-legislatives
+  - institutions-autonomie-fiscale-collectivites
+  - institutions-supprimer-senat
+  - international-utiliser-avoirs-russes-geles
+  - international-reconnaissance-etat-palestine
+  - international-sortir-marche-europeen-electricite
+  - defense-armes-ukraine
+  - defense-dissuasion-protection-europe-v2
+  - fiscalite-taxe-benefices-exceptionnels
+queries:
+- at: 2026-12-07
+  query: 'lecture préalable : data/recherche/preuves/eric-zemmour.yaml (7 preuves), journaux 2026-11-22-amorcage-registre, 2026-11-28-campagne-eric-zemmour-lot-5 et 2026-12-01-campagne-eric-zemmour-lot-7 (requêtes, lacunes, sources), questions/{travail,democratie,economie,institutions,international,defense,fiscalite}.yaml (19 énoncés), sources/eric-zemmour.yaml (23 sources), data/relectures/2026-12-06-banque-coeur-lot-2.md'
+  category: EXISTING_CORPUS
+  tool: read
+- at: 2026-12-07
+  query: 'recherche plein texte (grep) dans les 23 textes en cache des sources de Zemmour : chômage, retraite, SMIC, 35 heures, durée du travail, référendum, fonctionnaires, audiovisuel, Arcelor, proportionnelle, collectivités, Sénat, avoirs, Palestine, électricité, Ukraine, dissuasion, superprofits'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: 2026-12-07
+  query: Zemmour assurance chômage durcir dégressivité allocations chômage réforme proposition Reconquête
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour "Objectif Élysée 2027" Europe 1 CNews 26 novembre "douze mois" indemnisation chômage 30 milliards
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: 'https://www.economiematin.fr/?p=244723 (article du 26 novembre 2026 : plafonnement de l''indemnisation à douze mois ; enregistré via data:source fetch) ; https://www.europe1.fr/node/936434 (bloqué par Cloudflare, non contourné)'
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: 2026-12-07
+  query: Zemmour retraites 2026 "âge de départ" 67 ans OR 65 ans OR "durée de cotisation" capitalisation Reconquête
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour "Objectif Élysée" retraite âge "44, 45" OR "durée de cotisation" OR "partir plus tard" novembre 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: 'https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751 et https://lcp.fr/index.php/actualites/presidentielle-2027-qui-propose-quoi-sur-les-retraites-437864 (comparatifs LCP de septembre 2026 : aucun passage sur Zemmour)'
+  category: PRESS_AGENCIES
+  tool: web_fetch
+- at: 2026-12-07
+  query: Zemmour SMIC augmenter "net" salaire minimum inflation proposition
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour SMIC Reconquête 2026 salaires suppression CSG "10 %" revenus actifs programme smic
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour 35 heures durée légale du travail négociation entreprise "35 heures"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour "35 heures" OR "durée du travail" "travailler plus" Reconquête 2026 programme heures supplémentaires temps de travail
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour référendum d'initiative citoyenne RIC "référendum d'initiative citoyenne" Reconquête pétition signatures
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour "RIC" gilets jaunes Figaro "authentique suffrage universel" référendum d'initiative citoyenne 2018 chronique
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: https://www.publicsenat.fr/actualites/politique/presidentielle-ric-rip-50-nuances-de-referendums-dans-les-programmes-des-candidats (15 février 2022 ; enregistré via data:source fetch)
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: 2026-12-07
+  query: Zemmour référendum immigration 2027 programme "référendum" Reconquête candidat entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour référendum "gouvernement des juges" "Constitution" référendum immigration changer la Constitution article 11 OR 89 "Zemmour" 2026 TF1
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: https://www.lagazettefrance.fr/article/eric-zemmour-annonce-sa-candidature-a-la-presidentielle (dépêche AFP du 11 novembre 2026 ; enregistrée) ; https://www.i24news.tv/fr/actu/france/artc-eric-zemmour-officialise-sa-candidature-a-l-election-presidentielle-2027 (corroboration lue, non enregistrée)
+  category: PRESS_AGENCIES
+  tool: web_fetch
+- at: 2026-12-07
+  query: Zemmour référendum "tous les domaines" OR "article 11" élargir le champ du référendum Constitution immigration peuple juges
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour 800 000 suppressions de postes fonction publique grand oral franceinfo "trop d'emplois publics"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour fonctionnaires supprimer postes intelligence artificielle remplacer fonction publique 800 000 emplois publics
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour privatiser audiovisuel public France Télévisions Radio France 2026 candidat
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour audiovisuel public privatisation programme 2027 Reconquête "France Inter" OR "France 2" privatiser redevance suppression Zemmour candidat 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour ArcelorMittal nationalisation sidérurgie acier Dunkerque Fos
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour ArcelorMittal OR "Arcelor" Reconquête nationalisation "sidérurgie" "Zemmour" Florange acier industrie "nationaliser"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour "scrutin proportionnel" OR "proportionnelle" législatives Assemblée nationale réforme "Zemmour" mode de scrutin
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour "proportionnelle" Reconquête "dose de proportionnelle" OR "proportionnelle intégrale" Assemblée "Zemmour" élire députés
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour proportionnelle université d'été Orange septembre 2024 Reconquête rebondir "proportionnelle" Knafo "un sujet qui nous tient à cœur"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour supprimer le Sénat OR "réforme du Sénat" OR proportionnelle législatives Zemmour institutions
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour "le Sénat" supprimer OR abolir OR "chambre haute" Zemmour sénateurs institutions Ve République réforme
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour Sénat Reconquête sénateurs "supprimer le Sénat" OR "fusionner" Assemblée Sénat Zemmour réforme constitutionnelle présidentielle 2027 institutions programme
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour collectivités locales dotations impôts locaux "autonomie fiscale" OR "fiscalité locale" communes départements régions Reconquête
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour communes maires "dotation" impôts locaux taxe foncière taxe d'habitation collectivités "Zemmour" 2026 association des maires propositions Reconquête
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: 'https://www.maire-info.com/election-presidentielle/eric-zemmour-veut-rationaliser-le-processus-de-decentralisation-art26-26268 (30 mars 2022 : décentralisation, crédits aux collectivités, contractualisation ; lu, non enregistré)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-07
+  query: Zemmour avoirs russes gelés Euroclear saisir financer Ukraine
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour avoirs gelés russes "avoirs russes" OR "actifs russes" Zemmour Reconquête Sarah Knafo Parlement européen vote prêt réparations Ukraine
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour reconnaissance de l'État palestinien Macron ONU septembre 2025 réaction
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour "Palestine" OR "État palestinien" Reconquête reconnaissance Hamas Macron "Zemmour"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: '"Zemmour" reconnaissance Palestine "cadeau au Hamas" Macron septembre 2025 Reconquête communiqué'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: 'https://www.i24news.tv/fr/tags/reconquete (page d''index de tags citée par la recherche : aucun texte exploitable)'
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: 2026-12-07
+  query: Zemmour "marché européen de l'électricité" sortir EDF ARENH prix électricité Reconquête 2027
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour électricité "marché européen" "sortir" OR "quitter" "Zemmour" prix de l'électricité EDF nucléaire "Reconquête" interview 2026 factures
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour livrer des armes à l'Ukraine Zelensky aide militaire France
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour "armes" Ukraine "cessez-le-feu" OR "négociation" Poutine Reconquête candidat 2026 entretien guerre en Ukraine position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour Russie Poutine sanctions Ukraine 2026 "Zemmour" guerre Ukraine position Reconquête aide militaire "Zemmour"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: 'https://hungarianconservative.com/?p=44068 (entretien du 11 mars 2025 en anglais : cessez-le-feu avec perte de territoires, pas de soldats européens, aucun propos sur les livraisons d''armes ; traduction, non retenue)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-07
+  query: Zemmour dissuasion nucléaire européenne parapluie nucléaire Allemagne Macron "dissuasion"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour dissuasion nucléaire "dissuasion avancée" Macron Île Longue réaction Reconquête "souveraineté" nucléaire partage Europe
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: relecture du programme européen 2024 de Reconquête et de la présentation du programme Défense 2022 (dissuasion, nucléaire, partage, armée européenne)
+  category: PARTY_SITE
+  tool: read
+- at: 2026-12-07
+  query: Zemmour superprofits taxe "bénéfices exceptionnels" OR "superprofits" TotalEnergies entreprises Zemmour contre
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Zemmour grotesque taxation super-profits TotalEnergies RTL Reconquête
+  category: PRESS_AGENCIES
+  tool: web_search
+- at: 2026-12-07
+  query: 'Taxation des super-profits de TotalEnergies: Eric Zemmour dénonce une mesure "grotesque" RTL'
+  category: PRESS_AGENCIES
+  tool: web_search
+- at: 2026-12-07
+  query: https://actu.orange.fr/politique/taxation-des-super-profits-de-totalenergies-eric-zemmour-denonce-une-mesure-grotesque-magic-CNT000002p0FpM.html (3 mai 2026 ; enregistré via data:source fetch) ; https://info.fr/totalenergies-superprofits-le-pen-bardella-divergence-rn/ (agrégateur de faits sourcés, piste seulement)
+  category: PRESS_AGENCIES
+  tool: web_fetch
+- at: 2026-12-07
+  query: Zemmour fonctionnaires supprimer postes intelligence artificielle remplacer fonction publique 800 000 emplois publics (relecture du cache Public Sénat du 12 novembre 2026 et de l'analyse Institut Montaigne du 13 septembre 2026)
+  category: EXISTING_CORPUS
+  tool: read
+categoriesExplored:
+- EXISTING_CORPUS
+- NATIONAL_MEDIA
+- PRESS_AGENCIES
+- SPECIALIZED_PUBLICATIONS
+- PARTY_SITE
+categoriesNotExplored:
+- category: SOCIAL_MEDIA
+  reason: Aucun accès aux réseaux sociaux de Zemmour (authentification, non contournée).
+- category: TV_RADIO_DEBATES
+  reason: Enregistrements (TF1 du 10 novembre 2026, RTL du 3 mai 2026, La France en face, Objectif Élysée 2027) non écoutés ; pas de transcription officielle récupérable.
+- category: FULL_INTERVIEWS
+  reason: Pas d'entretien intégral transcrit officiellement ; Europe 1 bloque la récupération automatique.
+- category: ASSEMBLEE_NATIONALE
+  reason: 'Zemmour n''a aucun mandat parlementaire : ni vote, ni amendement, ni proposition de loi à relever.'
+- category: EUROPEAN_PARLIAMENT
+  reason: Les votes de Sarah Knafo (Reconquête) sont ceux d'une autre personne ; non utilisés comme position de Zemmour.
+exhaustive: false
+sourcesConsulted:
+- url: https://www.europe1.fr/politique/en-direct-immigration-pouvoir-dachat-narcotrafic-ce-quil-faut-retenir-de-linterview-deric-zemmour-dans-la-france-en-face-936419
+  title: Europe 1, direct « La France en face » du 19 mai 2026 (déjà au registre)
+  outcome: retained
+  source: eric-zemmour-eric-zemmour-dans-la-france-en-face-cnews-europe-1-ce-qu-il
+- url: https://xn--ambitionsant2022-mqb.fhf.fr/medias/ez-programme-2022-final6-compressed-623218e2a2ef4036050815.pdf
+  title: Programme 2022 « Pour que la France reste la France » (déjà au registre)
+  outcome: retained
+  source: eric-zemmour-programme-2022-pdf
+- url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics
+  title: Public Sénat, grand oral sur les services publics du 12 novembre 2026 (déjà au registre)
+  outcome: retained
+  source: eric-zemmour-presidentielle-2027-que-retenir-du-grand-oral-des-candidats
+- url: https://www.institutmontaigne.org/expressions/paroles-de-candidats-zemmour-le-pourfendeur-de-la-modernite-qui-parlait-dia
+  title: Institut Montaigne, analyse du discours de Port-Marly du 13 septembre 2026 (déjà au registre, corroboration)
+  outcome: retained
+  source: eric-zemmour-discours-port-marly-2026
+- url: https://ojim.fr/wp-content/uploads/2024/06/Programme-Reconque%CC%82te-Europe%CC%81ennes-2024.pdf
+  title: Programme de Reconquête aux européennes 2024 (déjà au registre ; parti)
+  outcome: retained
+  source: eric-zemmour-notre-projet-pour-l-europe-des-nations-et-de-la-civilisation
+- url: https://www.ericzemmour.fr/priorites#depenser-moins
+  title: Nos priorités pour les Français, site de campagne 2027 (déjà au registre)
+  outcome: retained
+  source: eric-zemmour-nos-priorites-pour-les-francais-ericzemmour-fr-campagne-2027
+- url: https://web.archive.org/web/20220526163618/https://www.ericzemmour.fr/presentation-du-programme-defense
+  title: Présentation du programme Défense 2022 (déjà au registre)
+  outcome: retained
+  source: eric-zemmour-discours-programme-defense-2022
+- url: https://www.lagazettefrance.fr/article/eric-zemmour-annonce-sa-candidature-a-la-presidentielle
+  title: La Gazette France / AFP, 11 novembre 2026 (nouvelle source)
+  outcome: retained
+  source: eric-zemmour-eric-zemmour-annonce-sa-candidature-a-la-presidentielle-la-g
+- url: https://actu.orange.fr/politique/taxation-des-super-profits-de-totalenergies-eric-zemmour-denonce-une-mesure-grotesque-magic-CNT000002p0FpM.html
+  title: Orange Actualités, Zemmour sur RTL le 3 mai 2026 (nouvelle source)
+  outcome: retained
+  source: eric-zemmour-taxation-des-super-profits-de-totalenergies-eric-zemmour-den
+- url: https://www.economiematin.fr/?p=244723
+  title: Economie Matin, assurance chômage, 26 novembre 2026 (nouvelle source)
+  outcome: retained
+  source: eric-zemmour-assurance-chomage-eric-zemmour-veut-exclure-les-ruptures-con
+- url: https://www.publicsenat.fr/actualites/politique/presidentielle-ric-rip-50-nuances-de-referendums-dans-les-programmes-des-candidats
+  title: Public Sénat, RIC et RIP dans les programmes, 15 février 2022 (nouvelle source)
+  outcome: retained
+  source: eric-zemmour-presidentielle-ric-rip-50-nuances-de-referendums-dans-les-pr
+- url: https://www.i24news.tv/fr/actu/france/artc-eric-zemmour-officialise-sa-candidature-a-l-election-presidentielle-2027
+  title: i24NEWS, candidature du 10 novembre 2026 (corroboration lue du référendum sur l'immigration, agence non identifiée, non enregistrée)
+  outcome: rejected
+  reason: Redondant avec la dépêche AFP déjà enregistrée ; non enregistré pour éviter une source inutilisée.
+- url: https://www.elyseescope.com/questions/gabriel-attal-eric-zemmour
+  title: ÉlyséeScope (agrégateur), pages Zemmour (retraite 62 ans, fonctionnaires, 35 heures, fiscalité)
+  outcome: rejected
+  reason: 'Agrégateur : piste seulement, contredit les sources primaires sur la retraite (62 ans).'
+- url: https://votons-2027.fr/candidats/zemmour/programme/climat
+  title: votons-2027.fr (agrégateur), programme Zemmour, électricité
+  outcome: rejected
+  reason: Agrégateur ; le texte est celui du programme européen 2024 de Reconquête déjà au registre.
+- url: https://info.fr/totalenergies-superprofits-le-pen-bardella-divergence-rn/
+  title: info.fr, superprofits TotalEnergies
+  outcome: rejected
+  reason: Compilation automatique de faits sourcés ; piste seulement, l'article d'Orange (AFP) a été retenu.
+- url: https://www.europe1.fr/node/936434
+  title: Europe 1 (interview La France en face / Objectif Élysée 2027)
+  outcome: inaccessible
+  reason: Protection Cloudflare (403), non contournée ; le texte du direct est déjà au registre.
+- url: https://hungarianconservative.com/?p=44068
+  title: Hungarian Conservative, entretien de Zemmour du 11 mars 2025 (en anglais)
+  outcome: rejected
+  reason: Traduction anglaise d'un entretien ; aucun propos sur les livraisons d'armes ni la dissuasion ; non enregistré.
+- url: https://www.maire-info.com/election-presidentielle/eric-zemmour-veut-rationaliser-le-processus-de-decentralisation-art26-26268
+  title: Maire-info, décentralisation selon Zemmour, 30 mars 2022
+  outcome: rejected
+  reason: Résume le programme 2022 déjà en cache ; non enregistré.
+- url: https://www.i24news.tv/fr/tags/reconquete
+  title: i24NEWS, index des tags Reconquête
+  outcome: rejected
+  reason: Page d'index sans texte exploitable ; la formule « cadeau au Hamas » n'a pas été retrouvée à la source.
+evidenceAdded:
+- eric-zemmour-travail-001
+- eric-zemmour-travail-002
+- eric-zemmour-travail-003
+- eric-zemmour-travail-004
+- eric-zemmour-travail-005
+- eric-zemmour-democratie-001
+- eric-zemmour-democratie-002
+- eric-zemmour-democratie-003
+- eric-zemmour-democratie-004
+- eric-zemmour-economie-001
+- eric-zemmour-economie-002
+- eric-zemmour-fiscalite-001
+- eric-zemmour-institutions-001
+- eric-zemmour-international-001
+- eric-zemmour-international-002
+- eric-zemmour-defense-001
+- eric-zemmour-defense-002
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: eric-zemmour-securite-003
+  note: 'Le passage du grand oral du 12 novembre 2026 (800 000 suppressions de postes) est déjà utilisé comme NO_DIRECT_EVIDENCE sur les effectifs de police ; la phrase « Il n''y a pas trop de médecins, il y a trop d''emplois publics » sert ici une autre question (economie-reduire-nombre-fonctionnaires) : preuve distincte, non un doublon.'
+- evidence: eric-zemmour-securite-004
+  note: Le programme 2022 (PDF FHF) est déjà au registre ; aucune nouvelle source ajoutée, nouvelles preuves sur d'autres passages.
+verified:
+- eric-zemmour-travail-001
+- eric-zemmour-travail-002
+- eric-zemmour-travail-003
+- eric-zemmour-travail-004
+- eric-zemmour-travail-005
+- eric-zemmour-democratie-001
+- eric-zemmour-democratie-002
+- eric-zemmour-democratie-003
+- eric-zemmour-democratie-004
+- eric-zemmour-economie-001
+- eric-zemmour-economie-002
+- eric-zemmour-fiscalite-001
+- eric-zemmour-institutions-001
+- eric-zemmour-international-001
+- eric-zemmour-international-002
+- eric-zemmour-defense-001
+- eric-zemmour-defense-002
+toVerify:
+- eric-zemmour-travail-003
+- eric-zemmour-travail-001
+- eric-zemmour-democratie-001
+- eric-zemmour-economie-001
+- eric-zemmour-fiscalite-001
+contradictions: []
+gaps:
+- kind: REPORTED_UNVERIFIABLE
+  personality: eric-zemmour
+  theme: travail
+  question: travail-durcir-indemnisation-chomage
+  evidence:
+  - eric-zemmour-travail-003
+  note: 'Requêtes : « Zemmour assurance chômage durcir dégressivité allocations chômage réforme proposition Reconquête » ; « Zemmour "Objectif Élysée 2027" Europe 1 CNews 26 novembre "douze mois" indemnisation chômage 30 milliards ». Seule preuve : eric-zemmour-travail-003 (PARAPHRASE, EXPLICIT_SUPPORT, Economie Matin, 26 novembre 2026) : Zemmour proposerait douze mois d''indemnisation (contre dix-huit), allocation dégressive 75 % puis 50 %, trois mois travaillés pour un mois indemnisé et exclusion des ruptures conventionnelles. Aucune phrase du candidat n''est citée ; la page d''Europe 1 est bloquée par Cloudflare (non contournée) et aucune transcription n''a été trouvée. Le programme 2022 et la page priorités 2027 ne contiennent aucune mesure sur l''assurance chômage des Français (seulement l''expulsion des étrangers au chômage, autre sujet). Le sens est net mais la citation reste à vérifier à l''écoute.'
+- kind: NO_PERSONAL_POSITION
+  personality: eric-zemmour
+  theme: travail
+  question: travail-smic-au-dela-inflation
+  evidence:
+  - eric-zemmour-travail-004
+  note: 'Requêtes : « Zemmour SMIC augmenter "net" salaire minimum inflation proposition » ; « Zemmour SMIC Reconquête 2026 salaires suppression CSG "10 %" revenus actifs programme smic ». Seule preuve : eric-zemmour-travail-004 (NO_DIRECT_EVIDENCE, page priorités 2027) : « 10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG ». Le programme 2022 baissait la CSG « du SMIC à 2 000 euros ». Dans les deux cas la hausse du net passe par la CSG, sans revalorisation du SMIC brut ni mention de l''inflation. Les résultats web (Europe 1 2022, La Finance pour tous) décrivent la même logique mais ne citent aucune phrase sur le SMIC. Aucune position sur le SMIC lui-même.'
+- kind: NO_PERSONAL_POSITION
+  personality: eric-zemmour
+  theme: travail
+  question: travail-duree-travail-accord-entreprise
+  evidence:
+  - eric-zemmour-travail-005
+  note: 'Requêtes : « Zemmour 35 heures durée légale du travail négociation entreprise "35 heures" » ; « Zemmour "35 heures" OR "durée du travail" "travailler plus" Reconquête 2026 programme heures supplémentaires temps de travail ». Seule preuve : eric-zemmour-travail-005 (NO_DIRECT_EVIDENCE, 19 mai 2026) : « il faut globalement travailler plus », sans mention des 35 heures, de la durée légale ni de la négociation d''entreprise. La relecture plein texte des 23 sources en cache ne contient ni « 35 heures » ni « durée légale ». Une page de synthèse tierce (ÉlyséeScope, agrégateur, non retenue) affirme une durée supérieure à 35 heures en 2022 sans source primaire. Le programme 2022 prévoit l''exonération des heures supplémentaires, ce qui n''est pas la durée légale.'
+- kind: NO_PERSONAL_POSITION
+  personality: eric-zemmour
+  theme: democratie
+  question: democratie-referendum-initiative-citoyenne
+  evidence:
+  - eric-zemmour-democratie-004
+  note: 'Requêtes : « Zemmour référendum d''initiative citoyenne RIC "référendum d''initiative citoyenne" Reconquête pétition signatures » ; « Zemmour "RIC" gilets jaunes Figaro "authentique suffrage universel" référendum d''initiative citoyenne 2018 chronique ». Seule preuve : eric-zemmour-democratie-004 (AMBIGUOUS, HISTORICAL, septembre 2021) : « Il faut envisager des référendums d''initiative citoyenne… mais je continue de préférer que ce soit le Président qui ose en proposer aux Français » ; en décembre 2018 il écrivait au Figaro que le RIC « serait le seul moyen de rétablir un authentique suffrage universel » (rapporté par Public Sénat, original non retrouvé) ; le programme 2022 ne retient pas le RIC. Aucun propos récent ni sur une pétition d''un nombre fixé d''électeurs. Une pétition de Reconquête pour un référendum sur l''immigration (The European Conservative, non ouvert) relève du parti.'
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: economie
+  question: economie-nationaliser-arcelormittal
+  note: 'Requêtes : « Zemmour ArcelorMittal nationalisation sidérurgie acier Dunkerque Fos » ; « Zemmour ArcelorMittal OR "Arcelor" Reconquête nationalisation "sidérurgie" "Zemmour" Florange acier industrie "nationaliser" ». Aucun propos, programme ni vote attribuable à Zemmour sur ArcelorMittal ou la nationalisation de la sidérurgie : les résultats ne remontent que des propositions de loi de gauche, des questions parlementaires et des déclarations de Montebourg. Relecture plein texte des 23 sources en cache (programme 2022, priorités 2027, Acteurs Publics) : aucune occurrence d''Arcelor ni de nationalisation d''entreprise. Le programme 2022 dit vouloir « réindustrialiser » sans cibler l''acier ; ce n''est pas une position sur l''énoncé.'
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: institutions
+  question: institutions-proportionnelle-legislatives
+  note: 'Requêtes : « Zemmour "scrutin proportionnel" OR "proportionnelle" législatives Assemblée nationale réforme "Zemmour" mode de scrutin » ; « Zemmour "proportionnelle" Reconquête "dose de proportionnelle" OR "proportionnelle intégrale" Assemblée "Zemmour" élire députés » ; « Zemmour proportionnelle université d''été Orange septembre 2024 Reconquête rebondir "proportionnelle" Knafo "un sujet qui nous tient à cœur" ». Aucun propos de Zemmour sur le scrutin législatif : seul un compte rendu d''Europe 1 sur l''université d''été de Reconquête (Orange) indiquerait que le parti espère rebondir grâce à la proportionnelle et cite Sarah Knafo (position de parti ou d''une autre personne, article non ouvert car bloqué, année incertaine entre 2024 et 2025). Relecture du discours de l''université d''été 2024 en cache : aucune occurrence de « proportionnelle ». Le programme 2022 ne prévoit pas de changement du mode de scrutin.'
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: institutions
+  question: institutions-supprimer-senat
+  note: 'Requêtes : « Zemmour "le Sénat" supprimer OR abolir OR "chambre haute" Zemmour sénateurs institutions Ve République réforme » ; « Zemmour Sénat Reconquête sénateurs "supprimer le Sénat" OR "fusionner" Assemblée Sénat Zemmour réforme constitutionnelle présidentielle 2027 institutions programme » ; « Zemmour supprimer le Sénat OR "réforme du Sénat" OR proportionnelle législatives Zemmour institutions ». Aucun propos, programme ni amendement de Zemmour sur la suppression ou la fusion du Sénat : les résultats concernent le Conseil constitutionnel (« putsch judiciaire »), le référendum et les réformes de Macron. Le programme 2022 prévoit seulement de rendre aux maires le droit d''exercer un mandat parlementaire et de renforcer le rôle du Parlement ; il ne mentionne pas le Sénat. Zemmour n''a aucun mandat parlementaire (pas de vote ni d''amendement).'
+- kind: NO_PERSONAL_POSITION
+  personality: eric-zemmour
+  theme: institutions
+  question: institutions-autonomie-fiscale-collectivites
+  evidence:
+  - eric-zemmour-institutions-001
+  note: 'Requêtes : « Zemmour collectivités locales dotations impôts locaux "autonomie fiscale" OR "fiscalité locale" communes départements régions Reconquête » ; « Zemmour communes maires "dotation" impôts locaux taxe foncière taxe d''habitation collectivités "Zemmour" 2026 association des maires propositions Reconquête ». Seule preuve : eric-zemmour-institutions-001 (NO_DIRECT_EVIDENCE, programme 2022) : réduction des crédits budgétaires aux collectivités, rationalisation de la décentralisation (conseiller territorial, compétences rendues aux communes), contractualisation des dépenses (Maire-info, 30 mars 2022, lu non enregistré) et baisse des impôts de production. Aucune phrase sur l''autonomie fiscale, le pouvoir de taux ou les ressources propres. Aucune prise de position 2026 trouvée (ÉlyséeScope, agrégateur : programme fiscal 2027 non finalisé).'
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: international
+  question: international-utiliser-avoirs-russes-geles
+  note: 'Requêtes : « Zemmour avoirs russes gelés Euroclear saisir financer Ukraine » ; « Zemmour avoirs gelés russes "avoirs russes" OR "actifs russes" Zemmour Reconquête Sarah Knafo Parlement européen vote prêt réparations Ukraine ». Aucun propos de Zemmour ni de Reconquête sur les avoirs russes gelés ou le prêt de réparation : les résultats ne remontent que le contexte européen (Euroclear, Belgique, Commission) et aucun vote ni communiqué attribuable. Les votes éventuels de Sarah Knafo au Parlement européen ne sont pas ceux de Zemmour (non utilisés). Le programme 2022 ne mentionne que le gel des avoirs des dirigeants de pays refusant les OQTF, autre sujet.'
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: international
+  question: international-reconnaissance-etat-palestine
+  note: 'Requêtes : « Zemmour reconnaissance de l''État palestinien Macron ONU septembre 2025 réaction » ; « Zemmour "Palestine" OR "État palestinien" Reconquête reconnaissance Hamas Macron "Zemmour" » ; « "Zemmour" reconnaissance Palestine "cadeau au Hamas" Macron septembre 2025 Reconquête communiqué ». Aucune déclaration de Zemmour sur la reconnaissance du 22 septembre 2025 retrouvée à la source : une page d''index d''i24NEWS (tags) attribuerait à Reconquête, avec Sarah Knafo et Zemmour, la formule « cadeau au Hamas » ; la page ouverte ne contient aucun texte exploitable, l''article d''origine n''est pas identifié et il s''agit d''un communiqué de parti. Les autres résultats (TSA Algérie, Mediaterranee, Europe 1 bloqué) portent sur d''autres épisodes (2021, octobre 2023). Aucune citation vérifiable ni position personnelle datée.'
+- kind: NO_PERSONAL_POSITION
+  personality: eric-zemmour
+  theme: international
+  question: international-sortir-marche-europeen-electricite
+  evidence:
+  - eric-zemmour-international-001
+  - eric-zemmour-international-002
+  note: 'Requêtes : « Zemmour "marché européen de l''électricité" sortir EDF ARENH prix électricité Reconquête 2027 » ; « Zemmour électricité "marché européen" "sortir" OR "quitter" "Zemmour" prix de l''électricité EDF nucléaire "Reconquête" interview 2026 factures ». Preuves : eric-zemmour-international-001 (programme européen 2024 de Reconquête, PARTY_POSITION, QUALIFIED_SUPPORT) : « supprimant les règles de concurrence du marché européen de l''électricité qui obligent notamment EDF à vendre un quart de sa production », document de parti non signé de Zemmour ; eric-zemmour-international-002 (programme 2022, NO_DIRECT_EVIDENCE) : remplacer l''ARENH par un tarif régulé. Aucun propos personnel récent sur la sortie du marché ; la page de l''agrégateur votons-2027 reprend le programme de parti (piste, non retenue).'
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: defense
+  question: defense-armes-ukraine
+  note: 'Requêtes : « Zemmour livrer des armes à l''Ukraine Zelensky aide militaire France » ; « Zemmour "armes" Ukraine "cessez-le-feu" OR "négociation" Poutine Reconquête candidat 2026 entretien guerre en Ukraine position » ; « Zemmour Russie Poutine sanctions Ukraine 2026 "Zemmour" guerre Ukraine position Reconquête aide militaire "Zemmour" ». Aucun propos de Zemmour sur la livraison d''armes françaises à l''Ukraine : le programme 2022 (« Agir pour rétablir la paix en Ukraine ») ne dit rien des livraisons ; l''entretien du 11 mars 2025 (Hungarian Conservative, en anglais, traduction) défend un cessez-le-feu avec perte de territoires ukrainiens et exclut des soldats européens, sans parler d''armes ; une déclaration d''un vice-président de Reconquête sur le sommet de Versailles est une position de parti. Les résultats 2026 portent sur Marine Le Pen. Aucune citation vérifiable.'
+- kind: NO_PERSONAL_POSITION
+  personality: eric-zemmour
+  theme: defense
+  question: defense-dissuasion-protection-europe-v2
+  evidence:
+  - eric-zemmour-defense-001
+  - eric-zemmour-defense-002
+  note: 'Requêtes : « Zemmour dissuasion nucléaire européenne parapluie nucléaire Allemagne Macron "dissuasion" » ; « Zemmour dissuasion nucléaire "dissuasion avancée" Macron Île Longue réaction Reconquête "souveraineté" nucléaire partage Europe » ; « relecture du programme européen 2024 de Reconquête et de la présentation du programme Défense 2022 (dissuasion, nucléaire, partage, armée européenne) ». Preuves : eric-zemmour-defense-001 (programme européen 2024, PARTY_POSITION, QUALIFIED_OPPOSITION) : « Refuser […] tout partage de la dissuasion nucléaire française […] souhaités par Emmanuel Macron » ; eric-zemmour-defense-002 (présentation du programme Défense 2022, NO_DIRECT_EVIDENCE) : la dissuasion « protège notre territoire, notre population, nos intérêts vitaux ». Aucune réaction personnelle de Zemmour au discours de l''Île Longue (2 mars 2026, « dissuasion avancée ») retrouvée ; l''entretien de mars 2025 dit seulement que la France est une puissance nucléaire.'
+signals: []
