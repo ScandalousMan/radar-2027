@@ -3,22 +3,22 @@
   "target": 15,
   "size": 100,
   "atTarget": 7,
-  "saturated": 20,
+  "saturated": 37,
   "distribution": {
-    "3": 2,
-    "4": 2,
+    "4": 1,
     "5": 2,
     "6": 2,
-    "7": 5,
-    "8": 15,
-    "9": 9,
-    "10": 10,
-    "11": 16,
-    "12": 10,
-    "13": 8,
-    "14": 12,
+    "7": 4,
+    "8": 17,
+    "9": 10,
+    "10": 7,
+    "11": 18,
+    "12": 12,
+    "13": 7,
+    "14": 13,
     "15": 5,
-    "16": 2
+    "16": 1,
+    "17": 1
   },
   "candidates": [
     {
@@ -29,25 +29,25 @@
       "open": 7
     },
     {
-      "id": "dominique-de-villepin",
-      "known": 38,
-      "review": 0,
-      "exhausted": 51,
-      "open": 11
-    },
-    {
-      "id": "anasse-kazib",
-      "known": 39,
-      "review": 0,
-      "exhausted": 50,
-      "open": 11
-    },
-    {
       "id": "nathalie-arthaud",
       "known": 40,
       "review": 0,
       "exhausted": 58,
       "open": 2
+    },
+    {
+      "id": "anasse-kazib",
+      "known": 41,
+      "review": 0,
+      "exhausted": 57,
+      "open": 2
+    },
+    {
+      "id": "dominique-de-villepin",
+      "known": 41,
+      "review": 0,
+      "exhausted": 51,
+      "open": 8
     },
     {
       "id": "gabriel-attal",
@@ -79,17 +79,10 @@
     },
     {
       "id": "juan-branco",
-      "known": 56,
+      "known": 58,
       "review": 0,
-      "exhausted": 29,
-      "open": 15
-    },
-    {
-      "id": "florian-philippot",
-      "known": 59,
-      "review": 0,
-      "exhausted": 24,
-      "open": 17
+      "exhausted": 37,
+      "open": 5
     },
     {
       "id": "bruno-retailleau",
@@ -97,6 +90,13 @@
       "review": 0,
       "exhausted": 29,
       "open": 6
+    },
+    {
+      "id": "florian-philippot",
+      "known": 65,
+      "review": 0,
+      "exhausted": 34,
+      "open": 1
     },
     {
       "id": "david-lisnard",
@@ -120,13 +120,6 @@
       "open": 5
     },
     {
-      "id": "marine-tondelier",
-      "known": 70,
-      "review": 0,
-      "exhausted": 1,
-      "open": 29
-    },
-    {
       "id": "nicolas-dupont-aignan",
       "known": 75,
       "review": 0,
@@ -139,6 +132,13 @@
       "review": 0,
       "exhausted": 15,
       "open": 9
+    },
+    {
+      "id": "marine-tondelier",
+      "known": 83,
+      "review": 0,
+      "exhausted": 11,
+      "open": 6
     },
     {
       "id": "marine-le-pen",
@@ -168,10 +168,10 @@
     {
       "id": "agriculture-prix-plancher-agricoles",
       "theme": "agriculture",
-      "coverage": 10,
+      "coverage": 11,
       "review": 0,
       "exhausted": 6,
-      "open": 2
+      "open": 1
     },
     {
       "id": "agriculture-retenues-eau-irrigation",
@@ -210,8 +210,8 @@
       "theme": "defense",
       "coverage": 12,
       "review": 0,
-      "exhausted": 2,
-      "open": 4
+      "exhausted": 3,
+      "open": 3
     },
     {
       "id": "democratie-champ-referendum-inchange",
@@ -240,10 +240,10 @@
     {
       "id": "democratie-referendum-politique-immigration",
       "theme": "democratie",
-      "coverage": 6,
+      "coverage": 8,
       "review": 0,
-      "exhausted": 9,
-      "open": 3
+      "exhausted": 10,
+      "open": 0
     },
     {
       "id": "economie-accords-libre-echange",
@@ -258,16 +258,16 @@
       "theme": "economie",
       "coverage": 11,
       "review": 0,
-      "exhausted": 6,
-      "open": 1
+      "exhausted": 7,
+      "open": 0
     },
     {
       "id": "economie-baisse-depense-publique",
       "theme": "economie",
       "coverage": 14,
       "review": 0,
-      "exhausted": 3,
-      "open": 1
+      "exhausted": 4,
+      "open": 0
     },
     {
       "id": "economie-controle-rachats-etrangers",
@@ -280,10 +280,10 @@
     {
       "id": "economie-nationaliser-arcelormittal",
       "theme": "economie",
-      "coverage": 4,
+      "coverage": 6,
       "review": 0,
-      "exhausted": 11,
-      "open": 3
+      "exhausted": 12,
+      "open": 0
     },
     {
       "id": "economie-participations-etat-industrie",
@@ -296,10 +296,10 @@
     {
       "id": "economie-privatiser-audiovisuel-public",
       "theme": "economie",
-      "coverage": 7,
+      "coverage": 8,
       "review": 0,
-      "exhausted": 7,
-      "open": 4
+      "exhausted": 8,
+      "open": 2
     },
     {
       "id": "economie-prix-energie-reglementes",
@@ -312,18 +312,18 @@
     {
       "id": "economie-reduire-nombre-fonctionnaires",
       "theme": "economie",
-      "coverage": 13,
+      "coverage": 14,
       "review": 0,
       "exhausted": 2,
-      "open": 3
+      "open": 2
     },
     {
       "id": "economie-supprimer-agences-etat",
       "theme": "economie",
-      "coverage": 10,
+      "coverage": 11,
       "review": 0,
       "exhausted": 7,
-      "open": 1
+      "open": 0
     },
     {
       "id": "education-groupes-de-niveau-college",
@@ -378,8 +378,8 @@
       "theme": "energie",
       "coverage": 11,
       "review": 0,
-      "exhausted": 6,
-      "open": 1
+      "exhausted": 7,
+      "open": 0
     },
     {
       "id": "energie-reduire-part-nucleaire",
@@ -416,10 +416,10 @@
     {
       "id": "environnement-supprimer-zfe",
       "theme": "environnement",
-      "coverage": 11,
+      "coverage": 12,
       "review": 0,
       "exhausted": 6,
-      "open": 1
+      "open": 0
     },
     {
       "id": "environnement-taxe-carbone-importations",
@@ -442,8 +442,8 @@
       "theme": "fiscalite",
       "coverage": 13,
       "review": 0,
-      "exhausted": 4,
-      "open": 1
+      "exhausted": 5,
+      "open": 0
     },
     {
       "id": "fiscalite-impot-fortune-retabli",
@@ -458,8 +458,8 @@
       "theme": "fiscalite",
       "coverage": 13,
       "review": 0,
-      "exhausted": 3,
-      "open": 2
+      "exhausted": 4,
+      "open": 1
     },
     {
       "id": "fiscalite-reduire-droits-succession",
@@ -474,8 +474,8 @@
       "theme": "fiscalite",
       "coverage": 11,
       "review": 0,
-      "exhausted": 5,
-      "open": 2
+      "exhausted": 6,
+      "open": 1
     },
     {
       "id": "fiscalite-taxe-benefices-exceptionnels",
@@ -496,10 +496,10 @@
     {
       "id": "immigration-amende-sejour-irregulier",
       "theme": "immigration",
-      "coverage": 10,
+      "coverage": 11,
       "review": 0,
       "exhausted": 7,
-      "open": 1
+      "open": 0
     },
     {
       "id": "immigration-asile-examen-hors-europe-v2",
@@ -514,24 +514,24 @@
       "theme": "immigration",
       "coverage": 9,
       "review": 0,
-      "exhausted": 8,
-      "open": 1
+      "exhausted": 9,
+      "open": 0
     },
     {
       "id": "immigration-denoncer-accord-franco-algerien-1968",
       "theme": "immigration",
-      "coverage": 7,
+      "coverage": 8,
       "review": 0,
-      "exhausted": 7,
-      "open": 4
+      "exhausted": 9,
+      "open": 1
     },
     {
       "id": "immigration-francais-prioritaires-logement-social",
       "theme": "immigration",
       "coverage": 5,
       "review": 0,
-      "exhausted": 9,
-      "open": 4
+      "exhausted": 11,
+      "open": 2
     },
     {
       "id": "immigration-prestations-duree-residence",
@@ -578,8 +578,8 @@
       "theme": "immigration",
       "coverage": 10,
       "review": 0,
-      "exhausted": 6,
-      "open": 2
+      "exhausted": 7,
+      "open": 1
     },
     {
       "id": "immigration-voies-legales-travail-ue",
@@ -602,8 +602,8 @@
       "theme": "institutions",
       "coverage": 8,
       "review": 0,
-      "exhausted": 7,
-      "open": 3
+      "exhausted": 9,
+      "open": 1
     },
     {
       "id": "institutions-competences-retour-etat-v2",
@@ -634,16 +634,16 @@
       "theme": "international",
       "coverage": 11,
       "review": 0,
-      "exhausted": 6,
-      "open": 1
+      "exhausted": 7,
+      "open": 0
     },
     {
       "id": "international-primaute-loi-nationale-v2",
       "theme": "international",
       "coverage": 11,
       "review": 0,
-      "exhausted": 5,
-      "open": 2
+      "exhausted": 6,
+      "open": 1
     },
     {
       "id": "international-quitter-commandement-otan",
@@ -656,34 +656,34 @@
     {
       "id": "international-reconnaissance-etat-palestine",
       "theme": "international",
-      "coverage": 4,
+      "coverage": 5,
       "review": 0,
-      "exhausted": 7,
-      "open": 7
+      "exhausted": 8,
+      "open": 5
     },
     {
       "id": "international-renegocier-traites-competences",
       "theme": "international",
-      "coverage": 11,
+      "coverage": 12,
       "review": 0,
       "exhausted": 4,
-      "open": 3
+      "open": 2
     },
     {
       "id": "international-sortir-marche-europeen-electricite",
       "theme": "international",
-      "coverage": 7,
+      "coverage": 9,
       "review": 0,
-      "exhausted": 7,
-      "open": 4
+      "exhausted": 8,
+      "open": 1
     },
     {
       "id": "international-utiliser-avoirs-russes-geles",
       "theme": "international",
-      "coverage": 3,
+      "coverage": 4,
       "review": 0,
-      "exhausted": 11,
-      "open": 4
+      "exhausted": 12,
+      "open": 2
     },
     {
       "id": "justice-arret-construction-prisons",
@@ -698,16 +698,16 @@
       "theme": "justice",
       "coverage": 9,
       "review": 0,
-      "exhausted": 8,
-      "open": 1
+      "exhausted": 9,
+      "open": 0
     },
     {
       "id": "justice-courtes-peines-alternatives",
       "theme": "justice",
       "coverage": 12,
       "review": 0,
-      "exhausted": 3,
-      "open": 3
+      "exhausted": 5,
+      "open": 1
     },
     {
       "id": "justice-majorite-penale-16-ans",
@@ -722,24 +722,24 @@
       "theme": "justice",
       "coverage": 10,
       "review": 0,
-      "exhausted": 6,
-      "open": 2
+      "exhausted": 7,
+      "open": 1
     },
     {
       "id": "justice-sanction-financiere-parents",
       "theme": "justice",
-      "coverage": 8,
+      "coverage": 9,
       "review": 0,
-      "exhausted": 7,
-      "open": 3
+      "exhausted": 8,
+      "open": 1
     },
     {
       "id": "justice-supprimer-reductions-automatiques",
       "theme": "justice",
       "coverage": 12,
       "review": 0,
-      "exhausted": 5,
-      "open": 1
+      "exhausted": 6,
+      "open": 0
     },
     {
       "id": "numerique-assouplir-regles-ia",
@@ -752,10 +752,10 @@
     {
       "id": "numerique-donnees-sante-hebergeurs-europeens",
       "theme": "numerique",
-      "coverage": 6,
+      "coverage": 7,
       "review": 0,
       "exhausted": 11,
-      "open": 1
+      "open": 0
     },
     {
       "id": "numerique-logiciels-libres-administration",
@@ -810,8 +810,8 @@
       "theme": "securite",
       "coverage": 7,
       "review": 0,
-      "exhausted": 8,
-      "open": 3
+      "exhausted": 9,
+      "open": 2
     },
     {
       "id": "securite-pouvoirs-polices-municipales",
@@ -826,8 +826,8 @@
       "theme": "securite",
       "coverage": 7,
       "review": 0,
-      "exhausted": 10,
-      "open": 1
+      "exhausted": 11,
+      "open": 0
     },
     {
       "id": "securite-reconnaissance-faciale-police",
@@ -848,18 +848,18 @@
     {
       "id": "societe-interdire-voile-mineures-espace-public",
       "theme": "societe",
-      "coverage": 3,
+      "coverage": 6,
       "review": 0,
-      "exhausted": 10,
-      "open": 5
+      "exhausted": 11,
+      "open": 1
     },
     {
       "id": "societe-signes-religieux-competitions-sportives",
       "theme": "societe",
-      "coverage": 5,
+      "coverage": 7,
       "review": 0,
-      "exhausted": 8,
-      "open": 5
+      "exhausted": 10,
+      "open": 1
     },
     {
       "id": "societe-signes-religieux-universite",
@@ -872,10 +872,10 @@
     {
       "id": "societe-uniforme-ecole-publique",
       "theme": "societe",
-      "coverage": 10,
+      "coverage": 11,
       "review": 0,
       "exhausted": 7,
-      "open": 1
+      "open": 0
     },
     {
       "id": "transport-autoroutes-concedees-v2",
@@ -904,10 +904,10 @@
     {
       "id": "transport-subventionner-fret-ferroviaire",
       "theme": "transport",
-      "coverage": 9,
+      "coverage": 10,
       "review": 0,
       "exhausted": 6,
-      "open": 3
+      "open": 2
     },
     {
       "id": "travail-durcir-indemnisation-chomage",
@@ -922,16 +922,16 @@
       "theme": "travail",
       "coverage": 11,
       "review": 0,
-      "exhausted": 6,
-      "open": 1
+      "exhausted": 7,
+      "open": 0
     },
     {
       "id": "travail-retraite-au-dela-64-ans",
       "theme": "travail",
-      "coverage": 16,
+      "coverage": 17,
       "review": 0,
       "exhausted": 1,
-      "open": 1
+      "open": 0
     },
     {
       "id": "travail-retraite-capitalisation",
@@ -1165,7 +1165,7 @@
     {
       "question": "agriculture-prix-plancher-agricoles",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "agriculture-prix-plancher-agricoles",
@@ -1614,7 +1614,8 @@
     {
       "question": "defense-renoncer-modernisation-dissuasion",
       "candidate": "anasse-kazib",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-anasse-kazib-lot-4"
     },
     {
       "question": "defense-renoncer-modernisation-dissuasion",
@@ -2034,7 +2035,7 @@
     {
       "question": "democratie-referendum-politique-immigration",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "democratie-referendum-politique-immigration",
@@ -2056,7 +2057,8 @@
     {
       "question": "democratie-referendum-politique-immigration",
       "candidate": "juan-branco",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-juan-branco-lot-4"
     },
     {
       "question": "democratie-referendum-politique-immigration",
@@ -2066,7 +2068,7 @@
     {
       "question": "democratie-referendum-politique-immigration",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "democratie-referendum-politique-immigration",
@@ -2255,7 +2257,8 @@
     {
       "question": "economie-alleger-regles-entreprises",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-marine-tondelier-lot-4-a"
     },
     {
       "question": "economie-alleger-regles-entreprises",
@@ -2349,7 +2352,8 @@
     {
       "question": "economie-baisse-depense-publique",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-marine-tondelier-lot-4-a"
     },
     {
       "question": "economie-baisse-depense-publique",
@@ -2511,7 +2515,7 @@
     {
       "question": "economie-nationaliser-arcelormittal",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-nationaliser-arcelormittal",
@@ -2533,7 +2537,8 @@
     {
       "question": "economie-nationaliser-arcelormittal",
       "candidate": "juan-branco",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-juan-branco-lot-4"
     },
     {
       "question": "economie-nationaliser-arcelormittal",
@@ -2544,7 +2549,7 @@
     {
       "question": "economie-nationaliser-arcelormittal",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-nationaliser-arcelormittal",
@@ -2701,7 +2706,8 @@
     {
       "question": "economie-privatiser-audiovisuel-public",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-florian-philippot-lot-4"
     },
     {
       "question": "economie-privatiser-audiovisuel-public",
@@ -2733,7 +2739,7 @@
     {
       "question": "economie-privatiser-audiovisuel-public",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-privatiser-audiovisuel-public",
@@ -2919,7 +2925,7 @@
     {
       "question": "economie-reduire-nombre-fonctionnaires",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-reduire-nombre-fonctionnaires",
@@ -3016,7 +3022,7 @@
     {
       "question": "economie-supprimer-agences-etat",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-supprimer-agences-etat",
@@ -3605,7 +3611,8 @@
     {
       "question": "energie-petits-reacteurs-modulaires",
       "candidate": "anasse-kazib",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-anasse-kazib-lot-4"
     },
     {
       "question": "energie-petits-reacteurs-modulaires",
@@ -4127,7 +4134,7 @@
     {
       "question": "environnement-supprimer-zfe",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "environnement-supprimer-zfe",
@@ -4415,7 +4422,8 @@
     {
       "question": "fiscalite-baisse-prelevements-obligatoires",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-florian-philippot-lot-4"
     },
     {
       "question": "fiscalite-baisse-prelevements-obligatoires",
@@ -4599,7 +4607,8 @@
     {
       "question": "fiscalite-reduire-allegements-cotisations",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-florian-philippot-lot-4"
     },
     {
       "question": "fiscalite-reduire-allegements-cotisations",
@@ -4819,7 +4828,8 @@
     {
       "question": "fiscalite-supprimer-impots-production",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-marine-tondelier-lot-4-a"
     },
     {
       "question": "fiscalite-supprimer-impots-production",
@@ -5105,7 +5115,7 @@
     {
       "question": "immigration-amende-sejour-irregulier",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "immigration-amende-sejour-irregulier",
@@ -5299,7 +5309,8 @@
     {
       "question": "immigration-condamnes-perte-titre-sejour",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-marine-tondelier-lot-4-b"
     },
     {
       "question": "immigration-condamnes-perte-titre-sejour",
@@ -5365,7 +5376,8 @@
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-florian-philippot-lot-4"
     },
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
@@ -5386,7 +5398,8 @@
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
       "candidate": "juan-branco",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-juan-branco-lot-4"
     },
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
@@ -5396,7 +5409,7 @@
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
@@ -5462,7 +5475,8 @@
     {
       "question": "immigration-francais-prioritaires-logement-social",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-florian-philippot-lot-4"
     },
     {
       "question": "immigration-francais-prioritaires-logement-social",
@@ -5485,7 +5499,8 @@
     {
       "question": "immigration-francais-prioritaires-logement-social",
       "candidate": "juan-branco",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-juan-branco-lot-4"
     },
     {
       "question": "immigration-francais-prioritaires-logement-social",
@@ -6067,7 +6082,8 @@
     {
       "question": "immigration-visas-professions-qualifiees-v2",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-marine-tondelier-lot-4-b"
     },
     {
       "question": "immigration-visas-professions-qualifiees-v2",
@@ -6332,7 +6348,8 @@
     {
       "question": "institutions-autonomie-fiscale-collectivites",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-florian-philippot-lot-4"
     },
     {
       "question": "institutions-autonomie-fiscale-collectivites",
@@ -6354,7 +6371,8 @@
     {
       "question": "institutions-autonomie-fiscale-collectivites",
       "candidate": "juan-branco",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-juan-branco-lot-4"
     },
     {
       "question": "institutions-autonomie-fiscale-collectivites",
@@ -6673,7 +6691,8 @@
     {
       "question": "international-aide-developpement-0-7",
       "candidate": "anasse-kazib",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-anasse-kazib-lot-4"
     },
     {
       "question": "international-aide-developpement-0-7",
@@ -6769,7 +6788,8 @@
     {
       "question": "international-primaute-loi-nationale-v2",
       "candidate": "anasse-kazib",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-anasse-kazib-lot-4"
     },
     {
       "question": "international-primaute-loi-nationale-v2",
@@ -7004,7 +7024,8 @@
     {
       "question": "international-reconnaissance-etat-palestine",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-florian-philippot-lot-4"
     },
     {
       "question": "international-reconnaissance-etat-palestine",
@@ -7036,7 +7057,7 @@
     {
       "question": "international-reconnaissance-etat-palestine",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "international-reconnaissance-etat-palestine",
@@ -7058,7 +7079,7 @@
     {
       "question": "international-renegocier-traites-competences",
       "candidate": "anasse-kazib",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "international-renegocier-traites-competences",
@@ -7196,7 +7217,7 @@
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "international-sortir-marche-europeen-electricite",
@@ -7218,7 +7239,7 @@
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "juan-branco",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "international-sortir-marche-europeen-electricite",
@@ -7228,7 +7249,8 @@
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-marine-tondelier-lot-4-a"
     },
     {
       "question": "international-sortir-marche-europeen-electricite",
@@ -7295,7 +7317,7 @@
     {
       "question": "international-utiliser-avoirs-russes-geles",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "international-utiliser-avoirs-russes-geles",
@@ -7317,7 +7339,8 @@
     {
       "question": "international-utiliser-avoirs-russes-geles",
       "candidate": "juan-branco",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-juan-branco-lot-4"
     },
     {
       "question": "international-utiliser-avoirs-russes-geles",
@@ -7447,7 +7470,8 @@
     {
       "question": "justice-comparution-immediate-mineurs",
       "candidate": "anasse-kazib",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-anasse-kazib-lot-4"
     },
     {
       "question": "justice-comparution-immediate-mineurs",
@@ -7545,7 +7569,8 @@
     {
       "question": "justice-courtes-peines-alternatives",
       "candidate": "anasse-kazib",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-anasse-kazib-lot-4"
     },
     {
       "question": "justice-courtes-peines-alternatives",
@@ -7617,7 +7642,8 @@
     {
       "question": "justice-courtes-peines-alternatives",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-marine-tondelier-lot-4-b"
     },
     {
       "question": "justice-courtes-peines-alternatives",
@@ -7812,7 +7838,8 @@
     {
       "question": "justice-peines-minimales-recidive",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-marine-tondelier-lot-4-b"
     },
     {
       "question": "justice-peines-minimales-recidive",
@@ -7834,7 +7861,8 @@
     {
       "question": "justice-sanction-financiere-parents",
       "candidate": "anasse-kazib",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-anasse-kazib-lot-4"
     },
     {
       "question": "justice-sanction-financiere-parents",
@@ -7909,7 +7937,7 @@
     {
       "question": "justice-sanction-financiere-parents",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "justice-sanction-financiere-parents",
@@ -8004,7 +8032,8 @@
     {
       "question": "justice-supprimer-reductions-automatiques",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-marine-tondelier-lot-4-b"
     },
     {
       "question": "justice-supprimer-reductions-automatiques",
@@ -8193,7 +8222,7 @@
     {
       "question": "numerique-donnees-sante-hebergeurs-europeens",
       "candidate": "juan-branco",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "numerique-donnees-sante-hebergeurs-europeens",
@@ -8893,7 +8922,8 @@
     {
       "question": "securite-hausse-effectifs-police",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-marine-tondelier-lot-4-b"
     },
     {
       "question": "securite-hausse-effectifs-police",
@@ -9058,7 +9088,8 @@
     {
       "question": "securite-recepisse-controles-identite",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-florian-philippot-lot-4"
     },
     {
       "question": "securite-recepisse-controles-identite",
@@ -9331,7 +9362,7 @@
     {
       "question": "societe-interdire-voile-mineures-espace-public",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "societe-interdire-voile-mineures-espace-public",
@@ -9353,7 +9384,7 @@
     {
       "question": "societe-interdire-voile-mineures-espace-public",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "societe-interdire-voile-mineures-espace-public",
@@ -9375,7 +9406,8 @@
     {
       "question": "societe-interdire-voile-mineures-espace-public",
       "candidate": "juan-branco",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-juan-branco-lot-4"
     },
     {
       "question": "societe-interdire-voile-mineures-espace-public",
@@ -9386,7 +9418,7 @@
     {
       "question": "societe-interdire-voile-mineures-espace-public",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "societe-interdire-voile-mineures-espace-public",
@@ -9408,7 +9440,7 @@
     {
       "question": "societe-signes-religieux-competitions-sportives",
       "candidate": "anasse-kazib",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "societe-signes-religieux-competitions-sportives",
@@ -9452,7 +9484,8 @@
     {
       "question": "societe-signes-religieux-competitions-sportives",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-florian-philippot-lot-4"
     },
     {
       "question": "societe-signes-religieux-competitions-sportives",
@@ -9474,7 +9507,8 @@
     {
       "question": "societe-signes-religieux-competitions-sportives",
       "candidate": "juan-branco",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-juan-branco-lot-4"
     },
     {
       "question": "societe-signes-religieux-competitions-sportives",
@@ -9484,7 +9518,7 @@
     {
       "question": "societe-signes-religieux-competitions-sportives",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "societe-signes-religieux-competitions-sportives",
@@ -9682,7 +9716,7 @@
     {
       "question": "societe-uniforme-ecole-publique",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "societe-uniforme-ecole-publique",
@@ -10066,7 +10100,7 @@
     {
       "question": "transport-subventionner-fret-ferroviaire",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "transport-subventionner-fret-ferroviaire",
@@ -10222,7 +10256,8 @@
     {
       "question": "travail-duree-travail-accord-entreprise",
       "candidate": "florian-philippot",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-12-coeur-florian-philippot-lot-4"
     },
     {
       "question": "travail-duree-travail-accord-entreprise",
@@ -10295,7 +10330,7 @@
     {
       "question": "travail-retraite-au-dela-64-ans",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "travail-retraite-au-dela-64-ans",
@@ -10603,11 +10638,38 @@
       ]
     },
     {
+      "candidate": "nathalie-arthaud",
+      "theme": "education",
+      "questions": [
+        "education-salaires-enseignants-15-pourcent"
+      ]
+    },
+    {
+      "candidate": "nathalie-arthaud",
+      "theme": "fiscalite",
+      "questions": [
+        "fiscalite-supprimer-impots-production"
+      ]
+    },
+    {
+      "candidate": "anasse-kazib",
+      "theme": "international",
+      "questions": [
+        "international-quitter-commandement-otan"
+      ]
+    },
+    {
+      "candidate": "anasse-kazib",
+      "theme": "securite",
+      "questions": [
+        "securite-pouvoirs-polices-municipales"
+      ]
+    },
+    {
       "candidate": "dominique-de-villepin",
       "theme": "agriculture",
       "questions": [
-        "agriculture-alleger-normes-agricoles",
-        "agriculture-prix-plancher-agricoles"
+        "agriculture-alleger-normes-agricoles"
       ]
     },
     {
@@ -10654,84 +10716,9 @@
     },
     {
       "candidate": "dominique-de-villepin",
-      "theme": "societe",
-      "questions": [
-        "societe-interdire-voile-mineures-espace-public"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
       "theme": "transport",
       "questions": [
         "transport-subventionner-fret-ferroviaire"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "travail",
-      "questions": [
-        "travail-retraite-au-dela-64-ans"
-      ]
-    },
-    {
-      "candidate": "anasse-kazib",
-      "theme": "international",
-      "questions": [
-        "international-aide-developpement-0-7",
-        "international-primaute-loi-nationale-v2",
-        "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan"
-      ]
-    },
-    {
-      "candidate": "anasse-kazib",
-      "theme": "justice",
-      "questions": [
-        "justice-courtes-peines-alternatives",
-        "justice-comparution-immediate-mineurs",
-        "justice-sanction-financiere-parents"
-      ]
-    },
-    {
-      "candidate": "anasse-kazib",
-      "theme": "defense",
-      "questions": [
-        "defense-renoncer-modernisation-dissuasion"
-      ]
-    },
-    {
-      "candidate": "anasse-kazib",
-      "theme": "energie",
-      "questions": [
-        "energie-petits-reacteurs-modulaires"
-      ]
-    },
-    {
-      "candidate": "anasse-kazib",
-      "theme": "securite",
-      "questions": [
-        "securite-pouvoirs-polices-municipales"
-      ]
-    },
-    {
-      "candidate": "anasse-kazib",
-      "theme": "societe",
-      "questions": [
-        "societe-signes-religieux-competitions-sportives"
-      ]
-    },
-    {
-      "candidate": "nathalie-arthaud",
-      "theme": "education",
-      "questions": [
-        "education-salaires-enseignants-15-pourcent"
-      ]
-    },
-    {
-      "candidate": "nathalie-arthaud",
-      "theme": "fiscalite",
-      "questions": [
-        "fiscalite-supprimer-impots-production"
       ]
     },
     {
@@ -10855,40 +10842,7 @@
       "theme": "economie",
       "questions": [
         "economie-reduire-nombre-fonctionnaires",
-        "economie-privatiser-audiovisuel-public",
-        "economie-nationaliser-arcelormittal"
-      ]
-    },
-    {
-      "candidate": "juan-branco",
-      "theme": "international",
-      "questions": [
-        "international-sortir-marche-europeen-electricite",
-        "international-reconnaissance-etat-palestine",
-        "international-utiliser-avoirs-russes-geles"
-      ]
-    },
-    {
-      "candidate": "juan-branco",
-      "theme": "immigration",
-      "questions": [
-        "immigration-denoncer-accord-franco-algerien-1968",
-        "immigration-francais-prioritaires-logement-social"
-      ]
-    },
-    {
-      "candidate": "juan-branco",
-      "theme": "societe",
-      "questions": [
-        "societe-signes-religieux-competitions-sportives",
-        "societe-interdire-voile-mineures-espace-public"
-      ]
-    },
-    {
-      "candidate": "juan-branco",
-      "theme": "democratie",
-      "questions": [
-        "democratie-referendum-politique-immigration"
+        "economie-privatiser-audiovisuel-public"
       ]
     },
     {
@@ -10907,93 +10861,9 @@
     },
     {
       "candidate": "juan-branco",
-      "theme": "institutions",
-      "questions": [
-        "institutions-autonomie-fiscale-collectivites"
-      ]
-    },
-    {
-      "candidate": "juan-branco",
-      "theme": "numerique",
-      "questions": [
-        "numerique-donnees-sante-hebergeurs-europeens"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
       "theme": "international",
       "questions": [
-        "international-sortir-marche-europeen-electricite",
-        "international-reconnaissance-etat-palestine",
-        "international-utiliser-avoirs-russes-geles"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "economie",
-      "questions": [
-        "economie-privatiser-audiovisuel-public",
-        "economie-nationaliser-arcelormittal"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "environnement",
-      "questions": [
-        "environnement-supprimer-zfe",
-        "environnement-calendrier-logements-mal-isoles"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "fiscalite",
-      "questions": [
-        "fiscalite-baisse-prelevements-obligatoires",
-        "fiscalite-reduire-allegements-cotisations"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "immigration",
-      "questions": [
-        "immigration-denoncer-accord-franco-algerien-1968",
-        "immigration-francais-prioritaires-logement-social"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "societe",
-      "questions": [
-        "societe-signes-religieux-competitions-sportives",
-        "societe-interdire-voile-mineures-espace-public"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "democratie",
-      "questions": [
-        "democratie-referendum-politique-immigration"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "institutions",
-      "questions": [
-        "institutions-autonomie-fiscale-collectivites"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "securite",
-      "questions": [
-        "securite-recepisse-controles-identite"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "travail",
-      "questions": [
-        "travail-duree-travail-accord-entreprise"
+        "international-reconnaissance-etat-palestine"
       ]
     },
     {
@@ -11030,6 +10900,13 @@
       "theme": "travail",
       "questions": [
         "travail-smic-au-dela-inflation"
+      ]
+    },
+    {
+      "candidate": "florian-philippot",
+      "theme": "environnement",
+      "questions": [
+        "environnement-calendrier-logements-mal-isoles"
       ]
     },
     {
@@ -11155,95 +11032,6 @@
       ]
     },
     {
-      "candidate": "marine-tondelier",
-      "theme": "economie",
-      "questions": [
-        "economie-baisse-depense-publique",
-        "economie-reduire-nombre-fonctionnaires",
-        "economie-alleger-regles-entreprises",
-        "economie-supprimer-agences-etat",
-        "economie-privatiser-audiovisuel-public",
-        "economie-nationaliser-arcelormittal"
-      ]
-    },
-    {
-      "candidate": "marine-tondelier",
-      "theme": "immigration",
-      "questions": [
-        "immigration-amende-sejour-irregulier",
-        "immigration-visas-professions-qualifiees-v2",
-        "immigration-condamnes-perte-titre-sejour",
-        "immigration-prestations-duree-residence",
-        "immigration-denoncer-accord-franco-algerien-1968",
-        "immigration-francais-prioritaires-logement-social"
-      ]
-    },
-    {
-      "candidate": "marine-tondelier",
-      "theme": "international",
-      "questions": [
-        "international-primaute-loi-nationale-v2",
-        "international-quitter-commandement-otan",
-        "international-sortir-marche-europeen-electricite",
-        "international-reconnaissance-etat-palestine",
-        "international-utiliser-avoirs-russes-geles"
-      ]
-    },
-    {
-      "candidate": "marine-tondelier",
-      "theme": "justice",
-      "questions": [
-        "justice-courtes-peines-alternatives",
-        "justice-supprimer-reductions-automatiques",
-        "justice-peines-minimales-recidive",
-        "justice-sanction-financiere-parents"
-      ]
-    },
-    {
-      "candidate": "marine-tondelier",
-      "theme": "societe",
-      "questions": [
-        "societe-uniforme-ecole-publique",
-        "societe-signes-religieux-competitions-sportives",
-        "societe-interdire-voile-mineures-espace-public"
-      ]
-    },
-    {
-      "candidate": "marine-tondelier",
-      "theme": "defense",
-      "questions": [
-        "defense-renoncer-modernisation-dissuasion"
-      ]
-    },
-    {
-      "candidate": "marine-tondelier",
-      "theme": "democratie",
-      "questions": [
-        "democratie-referendum-politique-immigration"
-      ]
-    },
-    {
-      "candidate": "marine-tondelier",
-      "theme": "fiscalite",
-      "questions": [
-        "fiscalite-supprimer-impots-production"
-      ]
-    },
-    {
-      "candidate": "marine-tondelier",
-      "theme": "securite",
-      "questions": [
-        "securite-hausse-effectifs-police"
-      ]
-    },
-    {
-      "candidate": "marine-tondelier",
-      "theme": "transport",
-      "questions": [
-        "transport-subventionner-fret-ferroviaire"
-      ]
-    },
-    {
       "candidate": "nicolas-dupont-aignan",
       "theme": "fiscalite",
       "questions": [
@@ -11308,6 +11096,30 @@
       "theme": "securite",
       "questions": [
         "securite-pouvoirs-polices-municipales"
+      ]
+    },
+    {
+      "candidate": "marine-tondelier",
+      "theme": "international",
+      "questions": [
+        "international-primaute-loi-nationale-v2",
+        "international-quitter-commandement-otan",
+        "international-utiliser-avoirs-russes-geles"
+      ]
+    },
+    {
+      "candidate": "marine-tondelier",
+      "theme": "immigration",
+      "questions": [
+        "immigration-prestations-duree-residence",
+        "immigration-francais-prioritaires-logement-social"
+      ]
+    },
+    {
+      "candidate": "marine-tondelier",
+      "theme": "defense",
+      "questions": [
+        "defense-renoncer-modernisation-dissuasion"
       ]
     },
     {

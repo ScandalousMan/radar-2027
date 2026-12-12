@@ -649,3 +649,58 @@
   reviewer: adrien
   reviewedAt: 2026-12-06
   reviewedHash: sha256:d572a55639f121ee004e9cf0fddf280fde79198a970c630fc843adf5b47fd6a0
+
+# Banque cœur 010, lot 4 (2026-12-12) : positions transcrites par l'agent depuis les preuves primaires
+# de data/recherche (journaux 2026-12-12-coeur-dominique-de-villepin-lot-4*).
+
+- question: agriculture-prix-plancher-agricoles
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - dominique-de-villepin-chronique-bifurcation-ecologique
+  quote: "Deux conditions sont nécessaires : des contrats pluriannuels avec volumes garantis et prix planchers pour sécuriser producteurs et transformateurs"
+  quoteSource: dominique-de-villepin-chronique-bifurcation-ecologique
+  justification: "Chronique signée, La France humaniste (24 août 2025) : pour des filières locales avec la grande distribution, il veut des contrats pluriannuels avec volumes garantis et prix planchers. Soutien plus étroit que l'énoncé."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-12
+  reviewer: adrien
+  reviewedAt: 2026-12-12
+  reviewedHash: sha256:7f77ebbf9fe485d502f1e3c200c92f6f77fb78933fb91456793c4c3fdd5991b8
+
+- question: societe-interdire-voile-mineures-espace-public
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - dominique-de-villepin-je-ne-suis-pas-couturier-dominique-de-villepin-trouve-normal
+  quote: "Nous rentrons dans la sphère privée, et dans le champ de la laïcité. S’il y a des pressions pour forcer quelqu’un à porter un voile, la loi de 1905 est là pour protéger"
+  quoteSource: dominique-de-villepin-je-ne-suis-pas-couturier-dominique-de-villepin-trouve-normal
+  justification: "BFMTV (mai 2025, rapporté par le JDD) : interrogé sur le voile des fillettes, il invoque la sphère privée et la laïcité, la loi de 1905 protégeant en cas de pression. Il ne soutient donc pas d'interdiction générale."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-12
+  reviewer: adrien
+  reviewedAt: 2026-12-12
+  reviewedHash: sha256:4f7f6ff7f0c331fe4dbfd72a1fc1f32ec3cbbd88819c2b72789e4a0c09346703
+
+- question: travail-retraite-au-dela-64-ans
+  value: -2
+  evidence: livre_plateforme
+  sources:
+    - dominique-de-villepin-chronique-rupture-pacte-social
+    - dominique-de-villepin-sortir-du-traumatisme-du-64-ans-la-vision-de-villepin-pour-l
+  quote: "la réforme des retraites, imposée sans dialogue, a repoussé l'âge légal sans tenir compte de la pénibilité ni des parcours de vie discontinus"
+  quoteSource: dominique-de-villepin-chronique-rupture-pacte-social
+  justification: "La France humaniste (2 décembre 2025) : il critique le report de l'âge légal, sans égard pour la pénibilité ; en juin 2025 sur France Inter, il se disait pour l'abrogation des 64 ans. Il rejette donc d'aller au-delà."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-12
+  reviewer: adrien
+  reviewedAt: 2026-12-12
+  reviewedHash: sha256:d6c67e37434cccfc8063d1474096c43a164518fdf583900614dce507430b48f8

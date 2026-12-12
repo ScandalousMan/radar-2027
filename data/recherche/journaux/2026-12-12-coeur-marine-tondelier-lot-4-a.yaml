@@ -1,0 +1,409 @@
+# Journal de mission (spec 008 ; spec 009 §13 bis ; banque cœur 010, T018). Marine Tondelier, lot 4-a.
+id: 2026-12-12-coeur-marine-tondelier-lot-4-a
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, lot 4 (T018), Marine Tondelier partie A : position
+  personnelle qualifiée ou absence documentée sur 14 paires cœur ouvertes (international, défense, démocratie,
+  économie, fiscalité) ; deux sens de polarité ; ne pas rejouer les requêtes des journaux du 22 et 29
+  novembre et du 1er décembre ; aucune écriture dans positions/, questions/, candidates.yaml, personnalites.yaml
+  ni signalements.yaml ; pas de commit.'
+startedAt: 2026-12-12
+completedAt: 2026-12-12
+state: completed
+scope:
+  personalities:
+  - marine-tondelier
+  themes:
+  - international
+  - defense
+  - democratie
+  - economie
+  - fiscalite
+  questions:
+  - international-primaute-loi-nationale-v2
+  - international-quitter-commandement-otan
+  - international-sortir-marche-europeen-electricite
+  - international-reconnaissance-etat-palestine
+  - international-utiliser-avoirs-russes-geles
+  - defense-renoncer-modernisation-dissuasion
+  - democratie-referendum-politique-immigration
+  - economie-baisse-depense-publique
+  - economie-reduire-nombre-fonctionnaires
+  - economie-alleger-regles-entreprises
+  - economie-supprimer-agences-etat
+  - economie-privatiser-audiovisuel-public
+  - economie-nationaliser-arcelormittal
+  - fiscalite-supprimer-impots-production
+queries:
+- at: 2026-12-12
+  query: 'lecture préalable : mission, data/reports/banque-coeur.md, preuves/marine-tondelier.yaml, sources
+    et positions de Marine Tondelier, journaux 2026-11-22 (comparaison), lot 6 et lot 7, énoncés des 14
+    questions, rapports de relecture de la banque cœur'
+  category: EXISTING_CORPUS
+  tool: read
+- at: 2026-12-12
+  query: 'recherche dans le cache des sources déjà au registre (programme des Écologistes, carnet international,
+    livrets, discours, dossier de presse) : primauté, traités européens, désobéi, OTAN, marché de l''électricité,
+    Palestine, avoirs, dissuasion, référendum, CVAE, impôts de production, audiovisuel public, simplifi,
+    agences de l''État, nationalis, dépense publique, fonctionnaires'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: 2026-12-12
+  query: 'https://marinetondelier.fr/ : carnets-de-doctrine, livrets-thematiques, journal-de-campagne,
+    dossiers-actu, manifeste, blog, accueil (liste des publications et liens)'
+  category: CAMPAIGN_SITE
+  tool: curl
+- at: 2026-12-12
+  query: flux RSS du blog et du journal de campagne (marinetondelier.fr, miroir pourlecologie.fr), recherche
+    par mots-clés des 14 sujets dans les billets
+  category: CAMPAIGN_SITE
+  tool: curl
+- at: 2026-12-12
+  query: 'https://www.pourlecologie.fr/ : manifeste, le-programme (contrôle anti-robot, non contourné),
+    557-mesures et programme (404)'
+  category: CAMPAIGN_SITE
+  tool: curl
+- at: 2026-12-12
+  query: https://legrandcontinent.eu/fr/2026/11/09/tondelier-europe-quil-nous-faut/ (texte intégral signé)
+  category: FULL_INTERVIEWS
+  tool: curl
+- at: 2026-12-12
+  query: 'API publique Bluesky, compte marinetondelier.fr : 3 818 publications et réponses (2023-10-18
+    au 2026-12-11) ; motifs : OTAN, commandement, dissuasion, désarm, avoirs russes, oligarques, marché
+    de l''électricité, référendum, Palestin, ArcelorMittal, nationalis, privatis, audiovisuel, fonctionnaire,
+    agences, ADEME, dépense publique, dette, impôts de production, CVAE, simplifi, entreprises, droit
+    européen, désobéi'
+  category: SOCIAL_MEDIA
+  tool: data
+- at: 2026-12-12
+  query: 'API publique Bluesky getPostThread : fils autour des publications retenues (Union européenne,
+    Mercosur, OTAN, dissuasion, Palestine, référendum, ArcelorMittal, audiovisuel, fonctionnaires, agences)'
+  category: SOCIAL_MEDIA
+  tool: data
+- at: 2026-12-12
+  query: https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf
+    (protocole LFI–Écologistes, lu en texte brut)
+  category: PARTY_SITE
+  tool: curl
+- at: 2026-12-12
+  query: Marine Tondelier avoirs russes gelés Ukraine utiliser saisir Banque centrale entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier "marché européen de l'électricité" sortir prix factures écologistes candidate
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier "dissuasion nucléaire" modernisation entretien défense candidate 2027
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier "impôts de production" entreprises CVAE position écologiste
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier dépense publique PIB réduire déficit "dépense publique" budget 2027 interview
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier simplification entreprises règles TPE PME "paperasse" création d'entreprise
+    propositions
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier agences de l'État supprimer opérateurs ADEME OFB "agences" Bayrou Lecornu "comités
+    Théodule" réaction
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier désobéissance européenne traités primauté droit de l'Union accord LFI Écologistes
+    décembre 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Écologistes vote militants accord de coalition Mélenchon Tondelier retrait candidature résultat
+    décembre 2026
+  category: PRESS_AGENCIES
+  tool: web_search
+- at: 2026-12-12
+  query: '"Tondelier" franceinfo OR "France Inter" 2026 "avoirs russes" "Tondelier" Ukraine "saisir les
+    avoirs"'
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier réaction reconnaissance de l'État de Palestine septembre 2025 communiqué Les
+    Écologistes secrétaire nationale
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier conseil régional Hauts-de-France intervention ArcelorMittal Dunkerque nationalisation
+    2026 entretien
+  category: REGIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier nationalisation temporaire ArcelorMittal loi niche LFI novembre 2025 Tondelier
+    favorable
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier "électricité" "sortir du marché" OR "tarif réglementé" écologistes entretien
+    2026 énergie prix bloqué
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier entretien BFMTV OR RTL 2026 dissuasion nucléaire française Europe parapluie
+    nucléaire Macron Île Longue réaction Tondelier
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier patrons Medef entretien 2026 "charges" entreprises règles candidate écologiste
+    audition CPME impôts
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier publicsenat OR franceinfo 2026 réduire la dépense publique "Tondelier" matinale
+    dette "on ne réduira pas"
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier grand oral franceinfo services publics novembre 2026 fonctionnaires postes recruter
+    Tondelier "nombre de fonctionnaires"
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier référendum immigration 2026 candidats présidentielle "référendum" Philippe Retailleau
+    Tondelier "contre"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier 2025 "avoirs russes" résolution Assemblée "patriotes de pacotille" Tondelier
+    confisquer utiliser argent russe Ukraine
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier supprimer impôts taxes entreprises "CVAE" OR "impôts de production" candidate
+    écologiste audition Medef juillet 2026 entreprises
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Tondelier interview 2026 "entreprises" "simplification" "normes" réaction loi simplification
+    vie économique écologistes Tondelier
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: 'articles ouverts à partir des liens du compte Bluesky et des recherches : Public Sénat (défense
+    2025-03-14 ; plan de sortie de crise ; dette 2024-06-20), La Tribune Dimanche (entretien ; tribune
+    sur les cafés), Le Dauphiné libéré, franceinfo (grand oral), Reporterre, newsletter Kessel, LCP, globalgreen.news,
+    Time France, Le Monde'
+  category: NATIONAL_MEDIA
+  tool: curl
+categoriesExplored:
+- ASSEMBLEE_NATIONALE
+- CAMPAIGN_SITE
+- EXISTING_CORPUS
+- FULL_INTERVIEWS
+- NATIONAL_MEDIA
+- PARTY_SITE
+- PRESS_AGENCIES
+- REGIONAL_MEDIA
+- SOCIAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+- TV_RADIO_DEBATES
+categoriesNotExplored:
+- category: ORIGINAL_VIDEOS
+  reason: Aucune vidéo ni émission écoutée ; aucune transcription non automatique trouvée.
+- category: SENAT
+  reason: 'Marine Tondelier n''est ni députée ni sénatrice : aucune activité parlementaire propre à relever.'
+- category: EUROPEAN_PARLIAMENT
+  reason: Aucun mandat européen.
+- category: PARLIAMENTARY_ARCHIVES
+  reason: Délibérations du conseil régional des Hauts-de-France et du conseil municipal d'Hénin-Beaumont
+    non dépouillées.
+- category: HISTORICAL_ARCHIVES
+  reason: Antériorité à octobre 2023 non explorée.
+exhaustive: false
+sourcesConsulted:
+- url: https://legrandcontinent.eu/fr/2026/11/09/tondelier-europe-quil-nous-faut/
+  title: Marine Tondelier, « L'Europe qu'il nous faut » (Le Grand Continent)
+  outcome: retained
+  source: marine-tondelier-grand-continent-europe-2026-11
+- url: https://bsky.app/profile/marinetondelier.fr/post/3m7xjlwexo22h
+  title: 'Publication de Marine Tondelier sur Bluesky : désobéissance au traité Mercosur'
+  outcome: retained
+  source: marine-tondelier-bsky-3m7xjlwexo22h
+- url: https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf
+  title: Projet de protocole d'accord entre La France insoumise et Les Écologistes (PDF)
+  outcome: retained
+  source: marine-tondelier-protocole-lfi-2026-11
+- url: https://bsky.app/profile/marinetondelier.fr/post/3n3pchmjpik2t
+  title: 'Publication de Marine Tondelier sur Bluesky : OTAN'
+  outcome: retained
+  source: marine-tondelier-bsky-3n3pchmjpik2t
+- url: https://bsky.app/profile/marinetondelier.fr/post/3lzemvcfqh227
+  title: 'Publication de Marine Tondelier sur Bluesky : reconnaissance de la Palestine'
+  outcome: retained
+  source: marine-tondelier-bsky-3lzemvcfqh227
+- url: https://www.publicsenat.fr/actualites/politique/augmentation-du-budget-de-la-defense-quand-on-a-des-defis-pareils-cest-la-solidarite-nationale-qui-doit-jouer-affirme-marine-tondelier
+  title: 'Augmentation du budget de la défense : entretien de Marine Tondelier (Public Sénat)'
+  outcome: retained
+  source: marine-tondelier-publicsenat-defense-2025-03
+- url: https://marinetondelier.fr/s/CARNET-DE-DOCTRINE-INTERNATIONAL.pdf
+  title: 'Carnet de doctrine international : face aux impérialismes, l''Europe comme puissance écologique
+    (campagne de Marine Tondelier, PDF)'
+  outcome: retained
+  source: marine-tondelier-carnet-international-2026
+- url: https://bsky.app/profile/marinetondelier.fr/post/3lsgai2gpj22g
+  title: 'Publication de Marine Tondelier sur Bluesky : dissuasion et désarmement'
+  outcome: retained
+  source: marine-tondelier-bsky-3lsgai2gpj22g
+- url: https://bsky.app/profile/marinetondelier.fr/post/3lp3hhazer22l
+  title: 'Publication de Marine Tondelier sur Bluesky : référendum sur l''immigration'
+  outcome: retained
+  source: marine-tondelier-bsky-3lp3hhazer22l
+- url: https://bsky.app/profile/marinetondelier.fr/post/3my6e5epfy22y
+  title: 'Publication de Marine Tondelier sur Bluesky : nombre de fonctionnaires'
+  outcome: retained
+  source: marine-tondelier-bsky-3my6e5epfy22y
+- url: https://bsky.app/profile/marinetondelier.fr/post/3lgxtprfx7s2q
+  title: 'Publication de Marine Tondelier sur Bluesky : défense de l''ADEME, de l''OFB et de l''Agence
+    bio'
+  outcome: retained
+  source: marine-tondelier-bsky-3lgxtprfx7s2q
+- url: https://marinetondelier.fr/blog/cannes-bollore-canal-saada-tribune
+  title: 'Retour de Cannes : Vincent Bolloré veut réduire au silence le cinéma français (blog de Marine
+    Tondelier)'
+  outcome: retained
+  source: marine-tondelier-blog-cannes-2026-05
+- url: https://bsky.app/profile/marinetondelier.fr/post/3lnt53uqtwk2m
+  title: 'Publication de Marine Tondelier sur Bluesky : renationalisation d''ArcelorMittal'
+  outcome: retained
+  source: marine-tondelier-bsky-3lnt53uqtwk2m
+- url: https://web.archive.org/web/20260825202751if_/https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf
+  title: 'Pour une prospérité écologique : le nouveau programme des Écologistes (Les Écologistes, PDF,
+    copie Wayback Machine)'
+  outcome: retained
+  source: marine-tondelier-programme-ecologistes-2026
+- url: https://bsky.app/profile/marinetondelier.fr/post/3n3klxg34o22b
+  title: 'Publication de Marine Tondelier sur Bluesky : accord de coalition avec La France insoumise'
+  outcome: retained
+  source: marine-tondelier-bsky-3n3klxg34o22b
+- url: https://www.pourlecologie.fr/le-programme
+  title: Le programme (557 mesures)
+  outcome: inaccessible
+  reason: contrôle anti-robot (« Just a moment… »), non contourné
+- url: https://lesecologistes.fr/share/page/6ImK65GKUnvibm33WGkjkj/projet
+  title: Projet des Écologistes
+  outcome: inaccessible
+  reason: 403 (redirection depuis pourlecologie.fr/manifeste ou le-programme), non contourné
+- url: https://www.timefrance.fr/politique/marine-tondelier-ce-dont-nous-manquons-ce-ne-sont-pas-des-idees-mais-dune-methode-de-departage/
+  title: Entretien Time France
+  outcome: inaccessible
+  reason: 403, non contourné
+- url: https://www.lemonde.fr/idees/article/2026/01/15/marine-tondelier-si-l-europe-ne-se-dote-pas-de-leviers-de-puissance-elle-ne-sera-pas-respectee_6662261_3232.html
+  title: Tribune au Monde
+  outcome: inaccessible
+  reason: contenu non servi (réservé aux abonnés), non contourné
+- url: https://www.publicsenat.fr/actualites/politique/les-ecologistes-presentent-leur-plan-de-sortie-de-crise-et-preparent-la-cohabitation
+  title: Plan de sortie de crise des Écologistes
+  outcome: rejected
+  reason: position de parti (hausses et baisses de dépenses), aucun propos personnel sur le niveau de
+    la dépense publique
+- url: https://www.publicsenat.fr/actualites/politique/credibilite-economique-de-la-gauche-il-y-a-de-la-bonne-et-de-la-mauvaise-dette-defend-marine-tondelier
+  title: Dette, juin 2024
+  outcome: rejected
+  reason: propos sur la dette et le programme collectif du NFP, pas sur la dépense publique en proportion
+    du PIB
+- url: https://www.latribune.fr/article/la-tribune-dimanche/opinions/60724406276333/opinion-la-disparition-de-nos-cafes-un-risque-existentiel-pour-nos-societes-mais-pas-une-fatalite-par-marine-tondelier-et-anne-souyris
+  title: Tribune sur les cafés
+  outcome: rejected
+  reason: cosignée, propose une taxe et des prêts, aucun allègement de règles
+- url: https://reporterre.net/Marine-Tondelier-Le-PS-et-LFI-sont-irreconciliables-parce-qu-ils-ont-decide-de-l-etre
+  title: Entretien Reporterre
+  outcome: rejected
+  reason: aucun des 14 sujets en dehors de la reconnaissance de la Palestine déjà documentée par ses publications
+evidenceAdded:
+- marine-tondelier-international-001
+- marine-tondelier-international-002
+- marine-tondelier-international-003
+- marine-tondelier-international-004
+- marine-tondelier-international-005
+- marine-tondelier-international-006
+- marine-tondelier-international-007
+- marine-tondelier-international-008
+- marine-tondelier-international-009
+- marine-tondelier-defense-001
+- marine-tondelier-democratie-001
+- marine-tondelier-economie-001
+- marine-tondelier-economie-002
+- marine-tondelier-economie-003
+- marine-tondelier-economie-004
+- marine-tondelier-fiscalite-001
+- marine-tondelier-candidature-002
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+- Toutes les citations retrouvées dans le texte en cache des sources (pnpm data:validate).
+- 'Publications Bluesky : texte copié de l''API publique, identifiant vérifié par nom de domaine, sans
+  connexion.'
+toVerify:
+- Résultat du vote des Écologistes (10–13 décembre 2026) sur l'accord avec LFI et statut de candidature.
+- 'Public Sénat, 14 mars 2025 : vérifier à l''écoute la phrase « il ne faut pas geler les avoirs russes
+  » et le soutien à leur mobilisation.'
+- 'Programme « 557 mesures » de la campagne (page derrière un contrôle anti-robot) : à consulter par un
+  humain.'
+- 'Carnet de doctrine international : position de parti ou document de campagne personnel (arbitrage).'
+contradictions:
+- evidence:
+  - marine-tondelier-international-001
+  - marine-tondelier-international-002
+  - marine-tondelier-international-003
+  note: 'Primauté : saut fédéral défendu en novembre 2026 (contre), mais annonce de désobéir au traité
+    Mercosur (décembre 2025) et dérogations temporaires aux règles européennes dans le protocole qu''elle
+    soutient (pour). Aucune explication personnelle directe ; paire laissée ouverte.'
+- evidence:
+  - marine-tondelier-international-005
+  - marine-tondelier-international-004
+  - marine-tondelier-international-006
+  note: 'OTAN : développer le pilier européen de l''OTAN (9 novembre) puis sortie graduelle une fois la
+    défense européenne opérationnelle (2 décembre), après l''accord avec LFI : évolution datée et expliquée
+    par l''accord ; position conditionnelle, paire laissée ouverte.'
+gaps:
+- kind: NO_PERSONAL_POSITION
+  personality: marine-tondelier
+  theme: economie
+  question: economie-baisse-depense-publique
+  note: 'Requêtes : « Marine Tondelier dépense publique PIB réduire déficit "dépense publique" budget
+    2027 interview » ; « Marine Tondelier publicsenat OR franceinfo 2026 réduire la dépense publique "Tondelier"
+    matinale dette "on ne réduira pas" ». Aucun propos personnel sur la dépense publique en proportion
+    du PIB (Bluesky, blog, Grand Continent compris) ; seuls des propos sur la dette et un plan de parti
+    (2025) combinant hausses et économies.'
+- kind: NO_PERSONAL_POSITION
+  personality: marine-tondelier
+  theme: international
+  question: international-sortir-marche-europeen-electricite
+  note: 'Requêtes : « Marine Tondelier "marché européen de l''électricité" sortir prix factures écologistes
+    candidate » ; « Marine Tondelier "électricité" "sortir du marché" OR "tarif réglementé" écologistes
+    entretien 2026 énergie prix bloqué ». Aucune position personnelle. Côté parti, le programme propose
+    de « Découpler le prix de l’électricité du prix des énergies fossiles » et le protocole LFI de bloquer
+    les prix de l''énergie ; aucun ne parle de sortir du marché européen.'
+- kind: NO_PERSONAL_POSITION
+  personality: marine-tondelier
+  theme: economie
+  question: economie-alleger-regles-entreprises
+  note: 'Requêtes : « Marine Tondelier simplification entreprises règles TPE PME "paperasse" création
+    d''entreprise propositions » ; « Marine Tondelier interview 2026 "entreprises" "simplification" "normes"
+    réaction loi simplification vie économique écologistes Tondelier ». Aucune position personnelle sur
+    les règles de création et de gestion des entreprises : ses critiques de la « simplification » (publications
+    de 2025, Grand Continent) visent des reculs environnementaux ; le programme du parti propose quelques
+    simplifications pour les créateurs.'
+- kind: NO_PERSONAL_POSITION
+  personality: marine-tondelier
+  theme: fiscalite
+  question: fiscalite-supprimer-impots-production
+  note: 'Requêtes : « Marine Tondelier "impôts de production" entreprises CVAE position écologiste » ;
+    « Marine Tondelier supprimer impôts taxes entreprises "CVAE" OR "impôts de production" candidate écologiste
+    audition Medef juillet 2026 entreprises ». Aucune position personnelle ; seule la position du parti
+    (« Rétablir la CVAE », preuve marine-tondelier-fiscalite-001).'
+signals: []

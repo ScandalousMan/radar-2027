@@ -1,0 +1,360 @@
+# Journal de mission (spec 008, FR-029 ; banque cœur 010, T018). Juan Branco, lot 4.
+id: 2026-12-12-coeur-juan-branco-lot-4
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, lot 4 (tâche T018), personnalité juan-branco : chercher une position personnelle qualifiée ou documenter l''absence sur 15 questions cœur ouvertes (économie, international, immigration, société, démocratie, éducation, énergie, institutions, numérique) ; preuves nouvelles et plus directes, deux sens de polarité ; ne pas rejouer les requêtes des journaux antérieurs ; aucune écriture dans positions/, questions/, candidates.yaml, personnalites.yaml ni signalements.yaml ; pas de commit.'
+startedAt: '2026-12-12'
+completedAt: '2026-12-12'
+state: completed
+scope:
+  personalities:
+  - juan-branco
+  themes:
+  - economie
+  - international
+  - immigration
+  - societe
+  - democratie
+  - education
+  - energie
+  - institutions
+  - numerique
+  questions:
+  - economie-reduire-nombre-fonctionnaires
+  - economie-privatiser-audiovisuel-public
+  - economie-nationaliser-arcelormittal
+  - international-sortir-marche-europeen-electricite
+  - international-reconnaissance-etat-palestine
+  - international-utiliser-avoirs-russes-geles
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - societe-signes-religieux-competitions-sportives
+  - societe-interdire-voile-mineures-espace-public
+  - democratie-referendum-politique-immigration
+  - education-postes-baisse-demographique
+  - energie-accelerer-eolien-terrestre
+  - institutions-autonomie-fiscale-collectivites
+  - numerique-donnees-sante-hebergeurs-europeens
+queries:
+- at: '2026-12-12'
+  query: 'lecture préalable : data/reports/banque-coeur.md, preuves, sources et positions de juan-branco, énoncés des 15 questions, journaux 2026-11-22 (amorçage et immigration), 2026-11-27, 2026-11-28 lots 4 et 5, relectures de couverture'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-12'
+  query: 'recherche plein texte dans les textes en cache des sources Branco : fonctionnaires, audiovisuel, Arcelor, marché de l''électricité, Palestine, avoirs, Algérie, 1968, logement social, signes religieux, voile, référendum, immigration, éolien, collectivités, données de santé, héberg'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: '2026-12-12'
+  query: 'juan-branco.fr, interface publique wp-json : 176 billets et pages téléchargés et fouillés (Palestine, Gaza, avoirs, Arcelor, Algérie, 1968, voile, laïcité, logement social, éolien, enseignants, fonctionnaires, données de santé, audiovisuel public)'
+  category: PERSONAL_SITE
+  tool: curl
+- at: '2026-12-12'
+  query: 'ruches.org : plan du site, 53 pages hors bibliothèque et jeux, guide PDF, fouillés sur les mêmes mots-clés'
+  category: CAMPAIGN_SITE
+  tool: curl
+- at: '2026-12-12'
+  query: https://t.me/s/JuanBranco (aperçu public du canal Telegram)
+  category: SOCIAL_MEDIA
+  tool: curl
+- at: '2026-12-12'
+  query: '"Juan Branco" Palestine reconnaissance État palestinien septembre 2025 Macron'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" avoirs russes gelés Ukraine Euroclear'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" ArcelorMittal nationalisation'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" Algérie accord de 1968 algériens visas'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" voile islamique interdiction abaya laïcité avocat avis'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" France Télévisions privatisation service public audiovisuel redevance'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" Health Data Hub Microsoft données de santé hébergement'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" éoliennes paysages éolien terrestre opposition'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Branco candidat 2027 entretien Gaza "reconnaissance" Palestine "Juan Branco" déclare
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" Algérie interview 2025 OR 2026 immigration algériens "Juan Branco" Algérie presse algérienne TSA'
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" "logement social" Français étrangers priorité candidat entretien'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" référendum immigration candidat 2027 proposition consulter les Français'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" hijab sport compétitions laïcité prise de position'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" communes autonomie fiscale impôts locaux décentralisation candidat'
+  category: REGIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" fonctionnaires réduire nombre administration bureaucratie candidat 2027 interview'
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" Russie Ukraine guerre financement Ukraine arrêter aide 2026 entretien avoirs'
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-12'
+  query: 'pages de comparateurs ouvertes comme pistes seulement : presi2027.fr/candidat/branco, quizz-du-berger.com/candidat/juan-branco, lurne.fr/candidats/juan-branco, votons-2027.fr/candidats/branco/programme, kohenavocats.com (avoirs russes)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: curl
+- at: '2026-12-12'
+  query: x.com/anatolium Juan Branco "État de Palestine" septembre 2025 reconnaissance ONU tweet
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: anatolium Juan Branco voile filles mineures interdiction tweet
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: anatolium Juan Branco Algérie accord 1968 immigration tweet
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: anatolium Juan Branco avoirs russes Ukraine financement tweet 2025
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: anatolium Juan Branco ArcelorMittal OR éoliennes OR fonctionnaires OR audiovisuel public tweet
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Juan Branco @anatolium Palestine reconnaissance Macron ONU mascarade septembre 2025 génocide
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: anatolium Juan Branco hijab sportives compétitions laïcité interdiction Jeux olympiques tweet
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: anatolium Juan Branco référendum immigration frontières Français consultés tweet 2025 2026
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: anatolium Juan Branco Health Data Hub Microsoft données de santé des Français tweet
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: anatolium Juan Branco logement HLM étrangers Français d'abord préférence nationale tweet
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: anatolium Juan Branco ArcelorMittal nationaliser acier Dunkerque
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: anatolium Juan Branco éoliennes terrestres implantation communes référendum local tweet
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: anatolium Juan Branco communes maires impôts locaux autonomie financière des collectivités tweet
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: intégration officielle publique publish.x.com/oembed pour les publications @anatolium repérées (2025-07-24, 2025-08-30, 2024-12-10, 2025-05-13, 2024-10-25, 2025-04-06, 2025-09-25)
+  category: SOCIAL_MEDIA
+  tool: curl
+- at: '2026-12-12'
+  query: 'aurores.org : sitemap (279 publications) téléchargé ; publications signées ou titrées Branco fouillées sur les mêmes mots-clés'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: curl
+- at: '2026-12-12'
+  query: telquel.ma, entretien avec Juan Branco du 2023-11-09 (Gaza)
+  category: NATIONAL_MEDIA
+  tool: curl
+- at: '2026-12-12'
+  query: Juan Branco burkini voile école tribune 2019 OR 2023 laïcité "Branco" liberté religieuse
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" sidérurgie réindustrialisation nationalisation acier entretien programme Les Ruches 2026'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Juan Branco" enseignants postes suppression baisse démographique élèves classes candidat'
+  category: NATIONAL_MEDIA
+  tool: web_search
+categoriesExplored:
+- CAMPAIGN_SITE
+- EXISTING_CORPUS
+- FULL_INTERVIEWS
+- NATIONAL_MEDIA
+- PERSONAL_SITE
+- REGIONAL_MEDIA
+- SOCIAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+categoriesNotExplored:
+- category: ORIGINAL_VIDEOS
+  reason: Vidéos YouTube et directs sans transcription officielle ; aucune lecture audio.
+- category: TV_RADIO_DEBATES
+  reason: Aucune transcription non automatique d'émission retrouvée ; pas de requête nouvelle dédiée.
+- category: ASSEMBLEE_NATIONALE
+  reason: 'Juan Branco n''a jamais été député : aucun acte parlementaire.'
+- category: SENAT
+  reason: Aucun mandat sénatorial.
+- category: EUROPEAN_PARLIAMENT
+  reason: Aucun mandat européen.
+- category: ACADEMIC
+  reason: Travaux universitaires (droit international) sans rapport avec les 15 mesures, non consultés.
+exhaustive: false
+sourcesConsulted:
+- url: https://media.ruches.org/projet-1784217879253.pdf
+  title: La Voie (Le Projet v9)
+  outcome: retained
+  source: juan-branco-la-voie-programme-2027
+- url: https://juan-branco.fr/wp-content/uploads/2022/01/ABATTRE_LENNEMI.pdf
+  title: Abattre l'ennemi
+  outcome: retained
+  source: juan-branco-abattre-l-ennemi-juan-branco-texte-integral-en-acces-libre-s
+- url: https://aurores.org/la-france-et-lorient-par-juan-branco/
+  title: La France et l'Orient - par Juan Branco
+  outcome: retained
+  source: juan-branco-la-france-et-l-orient-par-juan-branco-tribune-aurores
+- url: https://x.com/anatolium/status/1948479899859112181
+  title: Publication du 2025-07-24 sur la reconnaissance de la Palestine
+  outcome: retained
+  source: juan-branco-juan-branco-anatolium-sur-x-24-juillet-2025-annonce-de-recon
+- url: https://x.com/anatolium/status/1961805385544704050
+  title: Publication du 2025-08-30 (Netanyahou, « reconnaissance »)
+  outcome: rejected
+  reason: 'Texte tronqué par l''intégration officielle : le passage sur la « reconnaissance » (mises en scène diplomatiques) n''est pas lisible dans le texte relevé ; il n''a été vu qu''en extrait de moteur de recherche.'
+- url: https://x.com/anatolium/status/1866579584977658119
+  title: Publication du 2024-12-10 (priorités, réduction de la bureaucratie)
+  outcome: rejected
+  reason: Vise la bureaucratie, sans nombre de fonctionnaires ni aucune des 15 mesures ; texte tronqué.
+- url: https://t.me/s/JuanBranco
+  title: Aperçu public du canal Telegram
+  outcome: inaccessible
+  reason: 'Redirection vers la page d''accueil du canal : aucun aperçu public des messages ; non contourné.'
+- url: https://telquel.ma/2023/11/09/juan-branco-avocat-aucun-expert-en-droit-penal-ne-peut-nier-quisrael-est-en-train-de-commettre-des-crimes-contre-lhumanite_1840228
+  title: Entretien TelQuel, novembre 2023
+  outcome: inaccessible
+  reason: HTTP 403 ; non contourné.
+- url: https://presi2027.fr/candidat/branco
+  title: Prési2027
+  outcome: rejected
+  reason: Agrégateur, piste seulement (a mené à la publication X du 2025-07-24) ; la plupart de ses positions sont des déductions.
+- url: https://www.quizz-du-berger.com/candidat/juan-branco
+  title: Le Quizz du Berger
+  outcome: rejected
+  reason: Agrégateur, piste seulement ; positions Palestine et laïcité sans citation de Branco.
+- url: https://lurne.fr/candidats/juan-branco
+  title: L'Urne
+  outcome: rejected
+  reason: Agrégateur, piste seulement ; reprend le programme.
+- url: https://votons-2027.fr/candidats/branco/programme
+  title: Votons 2027
+  outcome: rejected
+  reason: Agrégateur, piste seulement ; reprend le programme.
+- url: https://kohenavocats.com/aide-ukraine-sanctions-russie-avoirs-russes-presidentielle-2027-candidats-constitution-traites/
+  title: 'Kohen Avocats : avoirs russes et candidats'
+  outcome: rejected
+  reason: Contextualisation par un tiers ; aucune citation de Branco sur les avoirs.
+- url: https://ruches.org/faq
+  title: FAQ Les Ruches
+  outcome: rejected
+  reason: Parcours personnel ; aucune des 15 mesures.
+- url: https://x.com/anatolium/status/1971236507995320555
+  title: Publication du 2025-09-25 depuis Moscou
+  outcome: rejected
+  reason: Rien de lisible sur les avoirs russes dans le texte tronqué.
+evidenceAdded:
+- juan-branco-international-003
+- juan-branco-economie-003
+- juan-branco-numerique-001
+- juan-branco-numerique-002
+- juan-branco-international-004
+- juan-branco-international-005
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: juan-branco-economie-001
+  note: 'Fonctionnaires : la « fusion de plus de 100 organismes administratifs et 500 opérateurs d''État » (programme) et la réduction du personnel administratif hospitalier ne font que redire la preuve existante ; non réenregistrées.'
+- evidence: juan-branco-education-002
+  note: 'Éducation : « Revalorisation salariale des enseignants et baisse du nombre d''élèves » est déjà une preuve et ne dit rien du nombre de postes ; non réenregistrée.'
+- evidence: juan-branco-energie-002
+  note: 'Éolien : la critique des énergies intermittentes du programme ne nomme pas l''éolien et ne dépasse pas la preuve existante ; non enregistrée.'
+verified:
+- juan-branco-international-003
+- juan-branco-economie-003
+- juan-branco-numerique-001
+- juan-branco-numerique-002
+- juan-branco-international-004
+- juan-branco-international-005
+toVerify:
+- 'Publications X tronquées par l''intégration officielle (2025-07-24, 2025-08-30) : lire la suite pour la reconnaissance de la Palestine.'
+- 'Lien entre le Health Data Hub et les données de santé (juan-branco-numerique-001) : fait externe au passage cité.'
+contradictions:
+- evidence:
+  - juan-branco-international-004
+  - juan-branco-international-005
+  note: 'Pas de contradiction : les deux textes de juillet 2025 jugent la solution à deux États caduque ou illusoire sans se prononcer nettement sur la reconnaissance ; un agrégateur lit au contraire un soutien à la reconnaissance, sans citation.'
+gaps:
+- kind: NOT_FOUND
+  personality: juan-branco
+  theme: economie
+  question: economie-nationaliser-arcelormittal
+  note: 'Requêtes : « "Juan Branco" ArcelorMittal nationalisation » ; « anatolium Juan Branco ArcelorMittal nationaliser acier Dunkerque » ; « "Juan Branco" sidérurgie réindustrialisation nationalisation acier entretien programme Les Ruches 2026 ». Aucun propos sur la nationalisation des activités françaises d''ArcelorMittal. Élément voisin non retenu : le programme prévoit des « enquêtes et de poursuites concernant la spoliation de biens nationaux (ALCATEL, Arcelor, Alstom…) » (page 12) et des renationalisations qui ne citent pas la sidérurgie.'
+- kind: NOT_FOUND
+  personality: juan-branco
+  theme: international
+  question: international-utiliser-avoirs-russes-geles
+  note: 'Requêtes : « "Juan Branco" avoirs russes gelés Ukraine Euroclear » ; « "Juan Branco" Russie Ukraine guerre financement Ukraine arrêter aide 2026 entretien avoirs » ; « anatolium Juan Branco avoirs russes Ukraine financement tweet 2025 ». Aucun propos sur les avoirs russes gelés. Élément voisin non retenu (mesure différente, non déduite) : « Arrêt des livraisons d''armes à l''Ukraine » au programme.'
+- kind: NOT_FOUND
+  personality: juan-branco
+  theme: immigration
+  question: immigration-denoncer-accord-franco-algerien-1968
+  note: 'Requêtes : « "Juan Branco" Algérie accord de 1968 algériens visas » ; « "Juan Branco" Algérie interview 2025 OR 2026 immigration algériens "Juan Branco" Algérie presse algérienne TSA » ; « anatolium Juan Branco Algérie accord 1968 immigration tweet ». Aucun propos sur l''accord de 1968.'
+- kind: NOT_FOUND
+  personality: juan-branco
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  note: 'Requêtes : « "Juan Branco" "logement social" Français étrangers priorité candidat entretien » ; « anatolium Juan Branco logement HLM étrangers Français d''abord préférence nationale tweet ». Aucun propos sur un critère de nationalité. Élément voisin non retenu : le programme restreint l''attribution « au profit des classes les plus défavorisées » (page 53), critère social et non de nationalité.'
+- kind: NOT_FOUND
+  personality: juan-branco
+  theme: societe
+  question: societe-signes-religieux-competitions-sportives
+  note: 'Requêtes : « "Juan Branco" hijab sport compétitions laïcité prise de position » ; « anatolium Juan Branco hijab sportives compétitions laïcité interdiction Jeux olympiques tweet ». Aucun propos sur les signes religieux en compétition. Le programme ne propose qu''un référendum « Confirmation de la loi sur la laïcité ou établissement d''un régime concordataire ».'
+- kind: NOT_FOUND
+  personality: juan-branco
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  note: 'Requêtes : « "Juan Branco" voile islamique interdiction abaya laïcité avocat avis » ; « anatolium Juan Branco voile filles mineures interdiction tweet » ; « Juan Branco burkini voile école tribune 2019 OR 2023 laïcité "Branco" liberté religieuse ». Aucun propos sur le voile des mineures dans l''espace public.'
+- kind: NOT_FOUND
+  personality: juan-branco
+  theme: democratie
+  question: democratie-referendum-politique-immigration
+  note: 'Requêtes : « "Juan Branco" référendum immigration candidat 2027 proposition consulter les Français » ; « anatolium Juan Branco référendum immigration frontières Français consultés tweet 2025 2026 ». Aucune proposition de référendum sur la politique d''immigration. Éléments voisins non retenus : RIC en toutes matières et référendum incluant la sortie de l''espace Schengen (objets différents).'
+- kind: NOT_FOUND
+  personality: juan-branco
+  theme: institutions
+  question: institutions-autonomie-fiscale-collectivites
+  note: 'Requêtes : « "Juan Branco" communes autonomie fiscale impôts locaux décentralisation candidat » ; « anatolium Juan Branco communes maires impôts locaux autonomie financière des collectivités tweet ». Aucun propos sur l''autonomie fiscale. Élément voisin non retenu : le programme veut « reconcentrer » des politiques déléguées aux collectivités et supprimer les régions (compétences, pas fiscalité locale).'
+signals: []

@@ -1,0 +1,377 @@
+# Journal de mission (spec 008 ; spec 009 §13 bis ; banque cœur 010, T018). Marine Tondelier, lot 4-b.
+id: 2026-12-12-coeur-marine-tondelier-lot-4-b
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, lot 4 (T018), Marine Tondelier partie B : position
+  personnelle qualifiée ou absence documentée sur 15 paires cœur ouvertes (immigration, justice, société,
+  sécurité, transport) ; deux sens de polarité ; ne pas rejouer les requêtes des journaux antérieurs ;
+  aucune écriture dans positions/, questions/, candidates.yaml, personnalites.yaml ni signalements.yaml
+  ; pas de commit.'
+startedAt: 2026-12-12
+completedAt: 2026-12-12
+state: completed
+scope:
+  personalities:
+  - marine-tondelier
+  themes:
+  - immigration
+  - justice
+  - societe
+  - securite
+  - transport
+  questions:
+  - immigration-amende-sejour-irregulier
+  - immigration-visas-professions-qualifiees-v2
+  - immigration-condamnes-perte-titre-sejour
+  - immigration-prestations-duree-residence
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - justice-courtes-peines-alternatives
+  - justice-supprimer-reductions-automatiques
+  - justice-peines-minimales-recidive
+  - justice-sanction-financiere-parents
+  - societe-uniforme-ecole-publique
+  - societe-signes-religieux-competitions-sportives
+  - societe-interdire-voile-mineures-espace-public
+  - securite-hausse-effectifs-police
+  - transport-subventionner-fret-ferroviaire
+queries:
+- at: 2026-12-12
+  query: 'lecture préalable : mission, banque-coeur.md, preuves, sources et positions de Marine Tondelier,
+    journaux 2026-11-22 (comparaison), lot 6, lot 7 et lot 4-a, énoncés des 15 questions'
+  category: EXISTING_CORPUS
+  tool: read
+- at: 2026-12-12
+  query: 'recherche dans le cache des sources déjà au registre (livrets, discours, dossier de presse,
+    carnets, protocole, programme) : courtes peines, peines planchers, récidive, réductions de peine,
+    amende, titre de séjour, accord franco-algérien, logement social, prestations, parents, uniforme,
+    signes religieux, fret, effectifs, visas'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: 2026-12-12
+  query: 'API publique Bluesky (getAuthorFeed, compte marinetondelier.fr, 3 818 publications et réponses
+    jusqu’au 2026-12-11), motifs nouveaux : sans-papiers, OQTF, titre de séjour, amende, visa, algéri,
+    1968, logement social, HLM, préférence nationale, prison, peine, récidive, parents, uniforme, voile,
+    signes religieux, fret, camions, police, résolution, immigration'
+  category: SOCIAL_MEDIA
+  tool: data
+- at: 2026-12-12
+  query: 'API publique Bluesky getPostThread et getPosts : fils et liens des publications sur la loi immigration
+    (2023), le vote de 2025 sur l’Algérie, le séjour irrégulier, le voile, le sport, l’uniforme, le fret,
+    les allocations familiales et le budget 2027'
+  category: SOCIAL_MEDIA
+  tool: curl
+- at: 2026-12-12
+  query: Tondelier Attal interdiction du voile moins de 15 ans espace public réaction Tondelier mineures
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-12
+  query: Marine Tondelier entretien justice récidive "peines planchers" OR "courtes peines" prison 2026
+    écologiste candidate surpopulation carcérale
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: 2026-12-12
+  query: Marine Tondelier accord franco-algérien de 1968 dénoncer entretien Retailleau écologistes
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-12
+  query: Marine Tondelier couvre-feu parents amende responsabilité parentale émeutes octobre 2026 entretien
+    délinquance des mineurs
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-12
+  query: Marine Tondelier uniforme à l'école "uniforme" écologistes réaction 2024 2025 Tondelier interview
+    tenue unique
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-12
+  query: '"Tondelier" mai 2025 voile mineures Attal interview "moins de 15 ans" écologistes "laïcité"
+    BFMTV OR franceinfo'
+  category: TV_RADIO_DEBATES
+  tool: WebSearch
+- at: 2026-12-12
+  query: '"Contre la liquidation de Fret SNCF" appel moratoire Tondelier Roussel Ruffin texte pétition
+    fret ferroviaire subventions'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: 2026-12-12
+  query: Marine Tondelier fret ferroviaire subvention camions écotaxe programme présidentielle 2027 transport
+    de marchandises rail
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-12
+  query: Tondelier "peines planchers" Attal Retailleau écologistes réaction 2025 2026 Tondelier justice
+    mineurs "peines" interview
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-12
+  query: Marine Tondelier prison surpopulation "décarcéralisation" OR "peines alternatives" candidate
+    présidentielle 2027 justice propositions
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: 2026-12-12
+  query: Marine Tondelier préférence nationale logement social prestations sociales étrangers budget 2027
+    déclaration décembre 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-12
+  query: budget 2027 préférence nationale Lecornu RN accord aides sociales étrangers durée de résidence
+    APL censure décembre 2026
+  category: PRESS_AGENCIES
+  tool: WebSearch
+- at: 2026-12-12
+  query: Marine Tondelier immigration de travail visas qualifiés talents étrangers médecins étrangers
+    hôpital entretien 2026
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: 2026-12-12
+  query: Marine Tondelier OQTF étrangers condamnés prison expulsion titre de séjour interview 2026 écologiste
+    "double peine"
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: 2026-12-12
+  query: Marine Tondelier narcotrafic police judiciaire effectifs recruter enquêteurs proposition sécurité
+    novembre 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-12
+  query: '"Monsieur le Président, ne promulguez pas la loi immigration" tribune L''Humanité Tondelier
+    préférence nationale prestations logement'
+  category: HISTORICAL_ARCHIVES
+  tool: WebSearch
+- at: 2026-12-12
+  query: Assemblée nationale 30 octobre 2025 résolution RN dénoncer accord franco-algérien de 1968 adoptée
+    une voix lcp écologistes
+  category: ASSEMBLEE_NATIONALE
+  tool: WebSearch
+- at: 2026-12-12
+  query: LCP rétablir délit de séjour irrégulier proposition RN rejetée octobre 2025 amende 3 750 euros
+    Balage
+  category: ASSEMBLEE_NATIONALE
+  tool: WebSearch
+- at: 2026-12-12
+  query: Marine Tondelier "réductions de peine" automatiques suppression écologistes candidate réaction
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-12
+  query: Tondelier matinale radio 2026 "aménagement de peine" OR "exécution des peines" OR "prison ferme"
+    Tondelier justice laxisme réponse
+  category: TV_RADIO_DEBATES
+  tool: WebSearch
+- at: 2026-12-12
+  query: Marine Tondelier étrangers délinquants retrait du titre de séjour prison ferme réaction Darmanin
+    Nuñez 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-12
+  query: Tondelier Ruffin immigration de travail avril 2026 "Tondelier" colère "travailleurs étrangers"
+    médecins visas déclaration
+  category: TV_RADIO_DEBATES
+  tool: WebSearch
+- at: 2026-12-12
+  query: Tondelier sécurité "plus de policiers" OR "plus de gendarmes" interview 2026 candidate écologiste
+    quotidien régional
+  category: REGIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-12
+  query: 'https://marinetondelier.fr/ : liste des carnets de doctrine et livrets thématiques ; lecture
+    de Carnet-de-doctrine-Etat-de-droit.pdf (justice, peines, prison, effectifs)'
+  category: CAMPAIGN_SITE
+  tool: curl
+- at: 2026-12-12
+  query: 'pages ouvertes en texte brut : Public Sénat (responsabilité des parents 2023 ; proposition Renaissance
+    sur le voile 2025 ; immigration à gauche 2026), LCP (voile des mineures ; délai de carence du PLFSS
+    2027 ; logement HLM), L’Humanité (appel), Change.org (pétition Fret SNCF), Politis'
+  category: NATIONAL_MEDIA
+  tool: curl
+categoriesExplored:
+- ASSEMBLEE_NATIONALE
+- CAMPAIGN_SITE
+- EXISTING_CORPUS
+- FULL_INTERVIEWS
+- HISTORICAL_ARCHIVES
+- NATIONAL_MEDIA
+- PRESS_AGENCIES
+- REGIONAL_MEDIA
+- SOCIAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+- TV_RADIO_DEBATES
+categoriesNotExplored:
+- category: PERSONAL_SITE
+  reason: page « le-programme » derrière un contrôle anti-robot, non contourné (lot 4-a) ; non retentée
+- category: ORIGINAL_VIDEOS
+  reason: aucune vidéo pertinente identifiée ; aucune écoute
+- category: PARLIAMENTARY_ARCHIVES
+  reason: Marine Tondelier n’est pas parlementaire ; votes municipaux et régionaux non recherchés dans
+    les registres de délibérations
+exhaustive: false
+sourcesConsulted:
+- url: https://bsky.app/profile/marinetondelier.fr/post/3m4fzwddsjc2w
+  title: 'Publication de Marine Tondelier sur Bluesky : vote de la résolution du RN sur l''accord de 1968
+    avec l''Algérie'
+  outcome: retained
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-vote-de-la-resol
+- url: https://bsky.app/profile/marinetondelier.fr/post/3m4idmbtixc2t
+  title: 'Publication de Marine Tondelier sur Bluesky : échec du rétablissement du délit de séjour irrégulier'
+  outcome: retained
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-echec-du-retabli
+- url: https://bsky.app/profile/marinetondelier.fr/post/3n4bdqn36qc2n
+  title: 'Publication de Marine Tondelier sur Bluesky : préférence nationale dans le budget'
+  outcome: retained
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-preference-natio
+- url: https://www.humanite.fr/politique/loi-immigration-darmanin/appel-monsieur-le-president-ne-promulguez-pas-la-loi-immigration
+  title: Appel « Monsieur le Président, ne promulguez pas la loi immigration ! » (L'Humanité), signé par
+    Marine Tondelier
+  outcome: retained
+  source: marine-tondelier-appel-monsieur-le-president-ne-promulguez-pas-la-loi-immigra
+- url: https://bsky.app/profile/marinetondelier.fr/post/3mxufjaml5225
+  title: 'Publication de Marine Tondelier sur Bluesky : allocations familiales et parents'
+  outcome: retained
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-allocations-fami
+- url: https://www.publicsenat.fr/actualites/societe/responsabilite-des-parents-marine-tondelier-eelv-se-dit-inquiete-de-la-rethorique-du-gouvernement
+  title: 'Responsabilité des parents : Marine Tondelier (EELV) se dit « inquiète » de la rhétorique du
+    gouvernement (Public Sénat)'
+  outcome: retained
+  source: marine-tondelier-responsabilite-des-parents-marine-tondelier-eelv-se-dit-inqu
+- url: https://bsky.app/profile/marinetondelier.fr/post/3lnskuaf5cc2w
+  title: 'Publication de Marine Tondelier sur Bluesky : interdiction des femmes voilées en compétition'
+  outcome: retained
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-interdiction-des
+- url: https://bsky.app/profile/marinetondelier.fr/post/3lkppiuco6c2w
+  title: 'Publication de Marine Tondelier sur Bluesky : voile dans le sport'
+  outcome: retained
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-voile-dans-le-sp
+- url: https://bsky.app/profile/marinetondelier.fr/post/3lnf7mtskec27
+  title: 'Publication de Marine Tondelier sur Bluesky : droit de vote à 16 ans, uniforme à l''école'
+  outcome: retained
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-droit-de-vote-a
+- url: https://bsky.app/profile/marinetondelier.fr/post/3ltjk6qcp4k26
+  title: 'Publication de Marine Tondelier sur Bluesky : voile dans l''espace public, réponse à Gabriel
+    Attal'
+  outcome: retained
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-voile-dans-l-esp
+- url: https://bsky.app/profile/marinetondelier.fr/post/3lclafmvhok2j
+  title: 'Publication de Marine Tondelier sur Bluesky : développement du fret ferroviaire'
+  outcome: retained
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-developpement-du
+- url: https://www.publicsenat.fr/actualites/politique/gabriel-attal-propose-dinterdire-le-voile-pour-les-moins-de-15-ans-et-souhaite-une-nouvelle-loi-separatisme
+  title: Attal propose d’interdire le voile aux moins de 15 ans (Public Sénat)
+  outcome: rejected
+  reason: contexte seulement, aucun propos de Marine Tondelier
+- url: https://lcp.fr/actualites/budget-2027-le-gouvernement-prevoit-d-instaurer-un-delai-avant-l-acces-aux-prestations
+  title: 'Budget 2027 : délai avant l’accès aux prestations (LCP)'
+  outcome: rejected
+  reason: contexte seulement, aucun propos de Marine Tondelier
+- url: https://lcp.fr/actualites/voile-des-mineures-le-texte-de-laurent-wauquiez-qui-veut-l-interdire-dans-l-espace
+  title: 'Voile des mineures : texte Wauquiez rejeté en commission (LCP)'
+  outcome: rejected
+  reason: aucun propos de Marine Tondelier
+- url: https://www.publicsenat.fr/actualites/politique/presidentielle-limmigration-nouveau-clivage-a-gauche
+  title: 'Présidentielle : l’immigration, nouveau clivage à gauche (Public Sénat)'
+  outcome: rejected
+  reason: réaction rapportée à Ruffin sur l’immigration de travail, sans lien direct avec les visas qualifiés
+- url: https://marinetondelier.fr/s/Carnet-de-doctrine-Etat-de-droit.pdf
+  title: Carnet de doctrine État de droit (novembre 2026)
+  outcome: rejected
+  reason: 'doctrine des Écologistes, non signée : position de parti (« La prison doit rester l’exception,
+    pas devenir la règle »), non transcriptible'
+- url: https://www.change.org/p/refusons-la-liquidation-de-fret-sncf-exigeons-enfin-un-changement-de-politique-du-fret-ferroviaire
+  title: Pétition contre la liquidation de Fret SNCF (2023)
+  outcome: rejected
+  reason: appel collectif signé pour EELV, sans demande de subvention ; mentionné en contexte
+- url: https://www.politis.fr/articles/2023/12/pour-un-moratoire-sur-le-processus-de-demantelement-de-fret-sncf
+  title: Tribune pour un moratoire sur Fret SNCF (Politis)
+  outcome: rejected
+  reason: signée par des députés LFI, pas par Marine Tondelier
+- url: https://www.marianne.net/agora/tribunes-libres/contre-la-liquidation-de-fret-sncf-l-appel-de-roussel-ruffin-tondelier-et-de-600-personnalites-pour-un-moratoire
+  title: Appel Fret SNCF des 600 personnalités (Marianne)
+  outcome: inaccessible
+  reason: 'HTTP 403, abonnement : non contourné, non lu'
+- url: https://backup.solidaires.org/documents/5247/Complet_tribune.pdf
+  title: Texte complet de la tribune Fret SNCF (Solidaires)
+  outcome: inaccessible
+  reason: 'HTTP 401 : non contourné'
+evidenceAdded:
+- marine-tondelier-immigration-003
+- marine-tondelier-immigration-004
+- marine-tondelier-immigration-005
+- marine-tondelier-immigration-006
+- marine-tondelier-justice-001
+- marine-tondelier-justice-002
+- marine-tondelier-societe-001
+- marine-tondelier-societe-002
+- marine-tondelier-societe-003
+- marine-tondelier-societe-004
+- marine-tondelier-transport-001
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+- marine-tondelier-immigration-003
+- marine-tondelier-immigration-004
+- marine-tondelier-immigration-005
+- marine-tondelier-immigration-006
+- marine-tondelier-justice-001
+- marine-tondelier-justice-002
+- marine-tondelier-societe-001
+- marine-tondelier-societe-002
+- marine-tondelier-societe-003
+- marine-tondelier-societe-004
+- marine-tondelier-transport-001
+toVerify:
+- marine-tondelier-immigration-005
+- marine-tondelier-immigration-006
+- marine-tondelier-societe-004
+contradictions: []
+gaps:
+- kind: NO_PERSONAL_POSITION
+  personality: marine-tondelier
+  theme: immigration
+  question: immigration-visas-professions-qualifiees-v2
+  note: 'Requêtes : « Marine Tondelier immigration de travail visas qualifiés talents étrangers médecins
+    étrangers hôpital entretien 2026 » ; « Tondelier Ruffin immigration de travail avril 2026 "Tondelier"
+    colère "travailleurs étrangers" médecins visas déclaration ». Aucun propos sur les conditions de délivrance
+    des visas de travail qualifiés ; seule une réaction rapportée à Ruffin sur l’immigration de travail
+    en général.'
+- kind: NO_PERSONAL_POSITION
+  personality: marine-tondelier
+  theme: immigration
+  question: immigration-condamnes-perte-titre-sejour
+  note: 'Requêtes : « Marine Tondelier OQTF étrangers condamnés prison expulsion titre de séjour interview
+    2026 écologiste "double peine" » ; « Marine Tondelier étrangers délinquants retrait du titre de séjour
+    prison ferme réaction Darmanin Nuñez 2026 ». Aucun propos personnel sur le retrait du titre de séjour
+    des étrangers condamnés à une peine ferme.'
+- kind: NO_PERSONAL_POSITION
+  personality: marine-tondelier
+  theme: justice
+  question: justice-courtes-peines-alternatives
+  note: 'Requêtes : « Marine Tondelier prison surpopulation "décarcéralisation" OR "peines alternatives"
+    candidate présidentielle 2027 justice propositions » ; « Marine Tondelier entretien justice récidive
+    "peines planchers" OR "courtes peines" prison 2026 écologiste candidate surpopulation carcérale ».
+    Seul le carnet de doctrine des Écologistes dit que la prison doit rester l’exception (position de
+    parti).'
+- kind: NO_PERSONAL_POSITION
+  personality: marine-tondelier
+  theme: justice
+  question: justice-supprimer-reductions-automatiques
+  note: 'Requêtes : « Marine Tondelier "réductions de peine" automatiques suppression écologistes candidate
+    réaction » ; « Tondelier matinale radio 2026 "aménagement de peine" OR "exécution des peines" OR "prison
+    ferme" Tondelier justice laxisme réponse ». Aucun propos personnel sur les réductions de peine.'
+- kind: NO_PERSONAL_POSITION
+  personality: marine-tondelier
+  theme: justice
+  question: justice-peines-minimales-recidive
+  note: 'Requêtes : « Tondelier "peines planchers" Attal Retailleau écologistes réaction 2025 2026 Tondelier
+    justice mineurs "peines" interview » ; « Marine Tondelier entretien justice récidive "peines planchers"
+    OR "courtes peines" prison 2026 écologiste candidate surpopulation carcérale ». Aucun propos personnel
+    sur les peines minimales des récidivistes.'
+- kind: NO_PERSONAL_POSITION
+  personality: marine-tondelier
+  theme: securite
+  question: securite-hausse-effectifs-police
+  note: 'Requêtes : « Marine Tondelier narcotrafic police judiciaire effectifs recruter enquêteurs proposition
+    sécurité novembre 2026 » ; « Tondelier sécurité "plus de policiers" OR "plus de gendarmes" interview
+    2026 candidate écologiste quotidien régional ». Aucun chiffre ni engagement personnel sur les effectifs
+    ; seul le programme des Écologistes évoque les effectifs de terrain (preuve securite-001).'
+signals: []
