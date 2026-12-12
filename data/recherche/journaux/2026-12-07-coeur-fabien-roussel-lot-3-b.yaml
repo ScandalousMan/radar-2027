@@ -1,0 +1,350 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis ; banque cœur 010, T018).
+# Fabien Roussel, lot 3-b de la banque cœur : 14 questions cœur ouvertes (justice, agriculture, environnement, immigration, societe, education).
+id: 2026-12-07-coeur-fabien-roussel-lot-3-b
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, campagne lot 3 (tâche T018), personnalité fabien-roussel, seconde moitié des thèmes (justice, agriculture, environnement, immigration, societe, education) : chercher une position personnelle qualifiée (propos, écrit signé, programme, vote nominatif, amendement ou proposition de loi cosignés) ou documenter l''absence sur 14 questions cœur ouvertes ; deux sens de polarité ; ne pas relancer les requêtes des journaux 2026-11-22-amorcage-registre, 2026-11-22-campagne-roussel-immigration, 2026-11-28-campagne-fabien-roussel-lot-5, 2026-11-29-campagne-fabien-roussel-lot-6 et 2026-12-07-coeur-fabien-roussel-lot-3-a ; aucune écriture dans positions/, questions/, candidates.yaml, personnalites.yaml ni signalements.yaml ; pas de commit.'
+startedAt: 2026-12-08
+completedAt: 2026-12-12
+state: completed
+scope:
+  personalities:
+  - fabien-roussel
+  themes:
+  - justice
+  - agriculture
+  - environnement
+  - immigration
+  - societe
+  - education
+  questions:
+  - justice-peines-minimales-recidive
+  - justice-supprimer-reductions-automatiques
+  - justice-comparution-immediate-mineurs
+  - justice-majorite-penale-16-ans
+  - justice-sanction-financiere-parents
+  - agriculture-alleger-normes-agricoles
+  - agriculture-retenues-eau-irrigation
+  - environnement-taxe-carbone-importations
+  - environnement-calendrier-logements-mal-isoles
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - societe-interdire-voile-mineures-espace-public
+  - societe-signes-religieux-competitions-sportives
+  - education-groupes-de-niveau-college
+queries:
+- at: 2026-12-08
+  query: 'lecture préalable : mission, journaux 2026-12-07-coeur-fabien-roussel-lot-3-a (requêtes, preuves, sources), preuves/fabien-roussel.yaml (42 preuves), sources/fabien-roussel.yaml (46 sources), questions/justice, agriculture, environnement, immigration, societe, education (énoncés des 14 questions), data/reports/banque-coeur.md'
+  category: EXISTING_CORPUS
+  tool: read
+- at: 2026-12-08
+  query: 'recherche par mots-clés dans les textes en cache des 46 sources Roussel : récidiv, peines plancher, réductions de peine, majorité pénale, mineurs délinquants, comparution immédiate, retenues d''eau, bassines, irrigation, normes, ajustement carbone, taxe carbone, passoires, DPE, 1968, algérien, priorité nationale, préférence nationale, logements sociaux, voile, signes religieux, groupes de niveau, choc des savoirs, sportif'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: 2026-12-08
+  query: Fabien Roussel "peines planchers" récidivistes
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-08
+  query: Fabien Roussel "majorité pénale" 16 ans mineurs justice des mineurs
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-08
+  query: Fabien Roussel "réductions de peine" automatiques supprimer
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-08
+  query: Fabien Roussel parents de mineurs délinquants sanction amende responsabilité parentale
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-08
+  query: Fabien Roussel comparution immédiate mineurs 16 ans loi Attal juger plus vite
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Fabien Roussel "groupes de niveau" collège "choc des savoirs" abroger
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Fabien Roussel voile mineures interdiction espace public loi laïcité
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-08
+  query: Fabien Roussel signes religieux sportifs hijab compétitions interdiction fédérations sport laïcité
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-08
+  query: Fabien Roussel accord franco-algérien 1968 dénoncer Algérie
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Fabien Roussel "logement social" "priorité nationale" OR "préférence nationale" Français attribution HLM étrangers
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: 'téléchargement hors dépôt de Scrutins.json.zip des 15e et 16e législatures (data.assemblee-nationale.fr) et relevé des 888 votes nominatifs de Fabien Roussel (PA720692) : titres filtrés sur récidiv, peine, mineur, justice, institution judiciaire, principes de la République, climat et résilience, logement, agricole, orientation, immigration, école, éducation, laïcité, voile, sport ; aucun vote de Roussel sur les 14 énoncés (votes d''ensemble de lois larges sans lecture possible de la position sur un point précis, non retenus)'
+  category: ASSEMBLEE_NATIONALE
+  tool: data
+- at: 2026-12-08
+  query: 'https://www.elyseescope.com/candidat/fabien-roussel/justice-q04- (piste d''un agrégateur citée par la recherche : BFM Politique, 8 juin 2025, automaticité des peines)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://www.assemblee-nationale.fr/dyn/15/amendements/4146/AN/70.pdf (amendement n° 70 de M. Peu et autres, dont M. Fabien Roussel, article 9 du projet de loi pour la confiance dans l'institution judiciaire n° 4146 ; comparé aux amendements 39, 190, 237 et CL51 de l'opposition de droite sur le même article)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+- at: 2026-12-08
+  query: 'https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2020-2021/deuxieme-seance-du-jeudi-10-decembre-2020-annexe.pdf (projet de loi ratifiant l''ordonnance n° 2019-950 portant code de la justice pénale des mineurs : amendements cosignés par M. Fabien Roussel ; recherche de comparution immédiate, procédure applicable aux mineurs de plus de seize ans)'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+- at: 2026-12-08
+  query: 'https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2020-2021/deuxieme-seance-du-jeudi-10-decembre-2020-annexe.pdf (même annexe relue : amendements cosignés par M. Fabien Roussel sur les seuils d''âge et la majorité pénale à seize ans)'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+- at: 2026-12-08
+  query: 'https://edito.seloger.com/actualites/france/presidentielle-2027-propositions-de-fabien-roussel-logement-article-23785.html (propositions logement de Fabien Roussel : priorité nationale dans les HLM, passoires thermiques, interdiction de location)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-12
+  query: Roussel PCF peines planchers récidive rétablir OR "automaticité des peines" BFM Politique juin 2025 Roussel justice
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Roussel responsabilité parentale parents mineurs délinquants allocations familiales sanction PCF Roussel émeutes 2023 parents
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Roussel PCF méga-bassines retenues d'eau irrigation agriculteurs stockage eau Roussel position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Roussel PCF taxe carbone aux frontières mécanisme d'ajustement carbone aux frontières importations Roussel
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Fabien Roussel France 2 "ajouter de la misère à la misère" parents émeutes allocations
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Roussel "accord de 1968" Algérie communistes résolution RN dénonciation vote PCF réaction Roussel octobre 2025
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Roussel "voile" mineures OR "jeunes filles" interdire espace public laïcité communiste candidat 2027 Roussel voile
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Roussel suppression allocations familiales parents émeutiers "misère" juillet 2023 Roussel sanctionner familles Macron réponse
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Roussel signes religieux sportifs voile football hijab fédération Roussel PCF laïcité sport "Roussel"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Roussel PCF "choc des savoirs" OR "groupes de niveau" Attal collège Roussel "niveau" élèves classes hétérogènes
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Roussel candidat 2027 PCF protectionnisme écologique taxer importations émissions CO2 "taxe" produits importés pollueurs Roussel entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Roussel agriculteurs "normes" surtransposition simplification loi Duplomb Roussel PCF normes françaises allègement agriculture
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Roussel passoires thermiques interdiction de louer DPE calendrier report logements F G communistes propriétaires "Roussel" loi Climat et résilience
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: 'https://telquel.ma/instant-t/2023/07/04/emeutes-en-france-macron-et-son-gouvernement-veulent-sanctionner-les-familles_1819519/ (propos de Roussel sur France 2 rapportés par Telquel : parents et allocations)'
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: 2026-12-12
+  query: 'https://www.elyseescope.com/le-radar/fabien-roussel-allocations-familiales (piste d''un agrégateur : allocations familiales)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-12
+  query: https://www.publicsenat.fr/actualites/politique/fabien-roussel-contre-la-gauche-des-allocs-cette-logique-a-toujours-ete-celle-de (allocations, sanctions des parents)
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: 2026-12-12
+  query: https://www.assemblee-nationale.fr/dyn/16/amendements/1766/AN/26.pdf (amendement n° 26 à la proposition de loi n° 1766 instaurant un moratoire sur le déploiement des méga-bassines, signé notamment de M. Roussel)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+- at: 2026-12-12
+  query: 'https://www.i4ce.org/wp-content/uploads/Reponse-F.Roussel-1.pdf (réponse de l''équipe de Fabien Roussel au questionnaire I4CE, mars 2022 : recherche de taxation carbone des importations)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-12
+  query: 'https://www.oxfamfrance.org/app/uploads/2022/03/Fiche-Fabien-Roussel-PCF.pdf (fiche Oxfam sur le programme de Roussel : recherche de taxe carbone aux frontières)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-12
+  query: 'https://www.assemblee-nationale.fr/dyn/17/textes/l17b2311_proposition-loi.pdf (et l17b2505 : propositions de loi agricoles dont les signataires incluent un « Roussel »)'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+categoriesExplored:
+- ASSEMBLEE_NATIONALE
+- EXISTING_CORPUS
+- NATIONAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+categoriesNotExplored:
+- category: FULL_INTERVIEWS
+  reason: Les entretiens audio ou vidéo (BFMTV de septembre 2026, BFM Politique du 8 juin 2025, franceinfo du 12 novembre 2026) n'ont pas pu être écoutés ni retrouvés en transcription non automatique.
+- category: ORIGINAL_VIDEOS
+  reason: Aucune vidéo originale visionnée (l'agent n'écoute pas l'audio).
+- category: SOCIAL_MEDIA
+  reason: Les réseaux sociaux n'ont pas été explorés.
+- category: SENAT
+  reason: Roussel est député (2017-2024), non sénateur.
+- category: EUROPEAN_PARLIAMENT
+  reason: Aucun mandat européen.
+- category: PARTY_SITE
+  reason: Pas de requête nouvelle sur le site du PCF ; seuls les textes du PCF déjà en cache (programme 2022, cahiers thématiques, lettre sur la loi Duplomb, plan Jeunesse) ont été relus.
+- category: HISTORICAL_ARCHIVES
+  reason: Aucune archive historique consultée en dehors du programme 2022 et des amendements de 2020-2021.
+exhaustive: false
+sourcesConsulted:
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/4146/AN/70.pdf
+  title: Amendement n° 70 au projet de loi pour la confiance dans l'institution judiciaire n° 4146, article 9, réductions de peine (Assemblée nationale, PDF)
+  outcome: retained
+  source: fabien-roussel-amendement-n-70-au-projet-de-loi-pour-la-confiance-dans-l-in
+- url: https://edito.seloger.com/actualites/france/presidentielle-2027-propositions-de-fabien-roussel-logement-article-23785.html
+  title: 'Logement : ce que Fabien Roussel veut changer en 2027 (SeLoger)'
+  outcome: retained
+  source: fabien-roussel-logement-ce-que-fabien-roussel-veut-changer-en-2027-seloger
+- url: https://assets.nationbuilder.com/pcf/pages/36197/attachments/original/1766073372/document_-_cahier_logement_ppp.pdf?1766073372=
+  title: 'Cahiers thématiques des Jours heureux : Logement (PCF, PDF)'
+  outcome: retained
+  source: fabien-roussel-cahiers-thematiques-des-jours-heureux-logement-pcf-pdf
+- url: https://assets.nationbuilder.com/pcf/pages/32366/attachments/original/1756132836/FR_PM_FB_Loi_Duplomb_22082025.pdf
+  title: Lettre de Fabien Roussel au Premier ministre sur la loi Duplomb (22 août 2025)
+  outcome: retained
+  source: fabien-roussel-lettre-de-fabien-roussel-au-premier-ministre-sur-la-loi-dupl
+- url: https://www.elyseescope.com/candidat/fabien-roussel/justice-q04-
+  title: ÉlyséeScope, fiche Fabien Roussel, justice (agrégateur)
+  outcome: rejected
+  reason: 'Agrégateur : piste seulement ; la page lue ne contient aucun propos ni source sur les peines automatiques.'
+- url: https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2020-2021/deuxieme-seance-du-jeudi-10-decembre-2020-annexe.pdf
+  title: Assemblée nationale, 2e séance du 10 décembre 2020, annexe (amendements au projet de loi ratifiant l'ordonnance du 11 septembre 2019 portant code de la justice pénale des mineurs)
+  outcome: rejected
+  reason: Lue en texte brut ; amendements cosignés par Roussel sur la justice des mineurs, sans lien direct avec la comparution immédiate ni l'âge de la majorité pénale ; non retenue comme preuve (non enregistrée au registre).
+- url: https://xn--ambitionsant2022-mqb.fhf.fr/medias/exe-la-france-des-jours-heureux-livre-stc-compressed-6232177c5af32228446743.pdf
+  title: Programme présidentielle 2022 « La France des Jours heureux »
+  outcome: retained
+  source: fabien-roussel-programme-presidentielle-2022-la-france-des-jours-heureux-fa
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/1766/AN/26.pdf
+  title: Amendement n° 26 à la proposition de loi instaurant un moratoire sur le déploiement des méga-bassines n° 1766, article unique (Assemblée nationale, PDF)
+  outcome: retained
+  source: fabien-roussel-amendement-n-26-a-la-proposition-de-loi-instaurant-un-morato
+- url: https://telquel.ma/instant-t/2023/07/04/emeutes-en-france-macron-et-son-gouvernement-veulent-sanctionner-les-familles_1819519/
+  title: 'Emeutes en France : Macron et son gouvernement veulent sanctionner les familles (Telquel)'
+  outcome: inaccessible
+  reason: Réponse HTTP 403, accès non contourné ; le propos de Roussel n'est connu que par un résumé de moteur de recherche.
+- url: https://www.elyseescope.com/le-radar/fabien-roussel-allocations-familiales
+  title: ÉlyséeScope, Fabien Roussel et les allocations familiales (agrégateur)
+  outcome: rejected
+  reason: 'Agrégateur : piste seulement ; la page lue traite de l''allocation de rentrée scolaire et ne contient aucune citation.'
+- url: https://www.publicsenat.fr/actualites/politique/fabien-roussel-contre-la-gauche-des-allocs-cette-logique-a-toujours-ete-celle-de
+  title: Fabien Roussel contre « la gauche des allocs » (Public Sénat, septembre 2022)
+  outcome: rejected
+  reason: 'Lue : propos sur la garantie d''emploi de Mélenchon, sans lien avec les sanctions financières des parents.'
+- url: https://www.i4ce.org/wp-content/uploads/Reponse-F.Roussel-1.pdf
+  title: Questionnaire I4CE aux candidats à la présidentielle 2022, réponse de l'équipe de Fabien Roussel (mars 2022)
+  outcome: rejected
+  reason: Lu en texte brut ; taxe sur les importations agricoles non conformes aux normes, pas de taxe carbone des importations ; non enregistré au registre.
+- url: https://www.oxfamfrance.org/app/uploads/2022/03/Fiche-Fabien-Roussel-PCF.pdf
+  title: Fiche Oxfam sur le programme de Fabien Roussel (mars 2022)
+  outcome: rejected
+  reason: Lue en texte brut ; aucune mention d'une taxe carbone aux frontières ; non enregistrée.
+- url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b2311_proposition-loi.pdf
+  title: Proposition de loi n° 2311 (et n° 2505) visant à produire autrement… (groupe Socialistes, 17e législature)
+  outcome: rejected
+  reason: 'Les signataires « Roussel » sont Fabrice Roussel (groupe Socialistes), homonyme : aucun lien avec Fabien Roussel ; non retenue.'
+evidenceAdded:
+- fabien-roussel-justice-001
+- fabien-roussel-agriculture-001
+- fabien-roussel-environnement-001
+- fabien-roussel-immigration-013
+- fabien-roussel-immigration-014
+- fabien-roussel-agriculture-002
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+- 'justice-001 : citation retrouvée mot pour mot dans le PDF officiel de l''amendement n° 70 (cache du registre) ; cosignature de M. Fabien Roussel lue dans l''en-tête.'
+- 'agriculture-001, environnement-001, immigration-013 : citations retrouvées mot pour mot dans le texte en cache des sources déjà au registre.'
+- 'immigration-014 : chapô et résumé retrouvés dans le cache ; phrase du corps de l''article lue sur la page complète téléchargée hors dépôt.'
+- 'agriculture-002 : citation retrouvée mot pour mot dans le PDF officiel de l''amendement n° 26 (cache du registre) ; « M. Roussel » figure dans la liste des signataires du groupe GDR (attribution à Fabien Roussel à confirmer, voir toVerify).'
+toVerify:
+- 'Entretien BFMTV de septembre 2026 (priorité nationale dans les HLM) : à retrouver à l''original, date exacte inconnue.'
+- 'Interview BFM Politique du 8 juin 2025 (« non favorable à une automaticité des peines ») : piste d''un agrégateur, non remontée à une source primaire ; pourrait compléter justice-001 ou documenter justice-peines-minimales-recidive.'
+- 'Cahier « Logement » du PCF : à confirmer si Roussel l''a personnellement signé ou présenté (sinon position de parti seule).'
+- 'Registre : la source SeLoger est enregistrée avec un texte partiel (chapô et résumé, 2 238 caractères) ; la re-génération avec --from-file est refusée par l''outil (source déjà enregistrée).'
+- 'Propos de Roussel sur France 2 (juillet 2023, « ajouter de la misère à la misère ») : seulement rapporté par Telquel (403), non retrouvé à l''original.'
+- 'Amendement n° 26 : signature « M. Roussel » sans prénom dans le PDF ; attribution à Fabien Roussel reposant sur l''appartenance au groupe GDR (la liste ne comprend aucun autre député de ce nom en 2023 selon la mission lot 3-a, à reconfirmer).'
+contradictions: []
+gaps:
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: justice
+  question: justice-comparution-immediate-mineurs
+  note: 'Requêtes : « Fabien Roussel comparution immédiate mineurs 16 ans loi Attal juger plus vite » ; « https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2020-2021/deuxieme-seance-du-jeudi-10-decembre-2020-annexe.pdf (projet de loi ratifiant l''ordonnance n° 2019-950 portant code de la justice pénale des mineurs : amendements cosignés par M. Fabien Roussel ; recherche de comparution immédiate, procédure applicable aux mineurs de plus de seize ans) ». La recherche ne renvoie aucune déclaration de Roussel sur la comparution immédiate des mineurs (le sénateur communiste Fabien Gay, homonyme de prénom, est le seul élu communiste cité). L''annexe du 10 décembre 2020 montre ses cosignatures de groupe (GDR, premier signataire M. Peu) d''amendements sur la ratification du code de la justice pénale des mineurs (n° 67, 75, 76, 83, 84, 85, 86 : principes de 1945, présomption de discernement, avocat, convocation devant la PJJ) mais aucun sur la comparution immédiate ; Roussel a voté contre la ratification du code (scrutin 3422, 16 février 2021), vote d''ensemble sans lien démontré avec la comparution immédiate. Les recherches sur la loi du 23 juin 2025 ne le citent pas (il n''est plus député depuis juin 2024). Aucune position personnelle retrouvée.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: justice
+  question: justice-majorite-penale-16-ans
+  note: 'Requêtes : « Fabien Roussel "majorité pénale" 16 ans mineurs justice des mineurs » ; « https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2020-2021/deuxieme-seance-du-jeudi-10-decembre-2020-annexe.pdf (même annexe relue : amendements cosignés par M. Fabien Roussel sur les seuils d''âge et la majorité pénale à seize ans) ». La recherche ne renvoie aucune déclaration de Roussel sur l''âge de la majorité pénale ; les propositions à 16 ans viennent de la droite et du RN (amendements Ménard n° 138 et Ciotti n° 109 de décembre 2020, auxquels Roussel n''est pas associé). Les amendements GDR cosignés par Roussel (n° 83, 84, 85) rappellent la fidélité aux principes de 1945 et à la Convention internationale des droits de l''enfant et portent sur la présomption de discernement à 13 ou 14 ans : politique voisine, non retenue comme preuve (FR-026). Le programme 2022 (« L''enfermement des jeunes de 13 à 16 ans sera supprimé et celui des 16 à 18 ans sera limité ») ne traite pas de l''âge de la majorité pénale. Aucune position personnelle directe retrouvée.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: fabien-roussel
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  evidence:
+  - fabien-roussel-immigration-014
+  note: 'Requêtes : « Fabien Roussel "logement social" "priorité nationale" OR "préférence nationale" Français attribution HLM étrangers » ; « https://edito.seloger.com/actualites/france/presidentielle-2027-propositions-de-fabien-roussel-logement-article-23785.html (propositions logement de Fabien Roussel : priorité nationale dans les HLM, passoires thermiques, interdiction de location) ». Le propos de Roussel (refus de la « priorité nationale » dans les HLM, BFMTV, septembre 2026) n''est connu que par un résumé de SeLoger (immigration-014, PARAPHRASE) ; l''entretien BFMTV n''a pas été retrouvé à l''original et la formule exacte n''est pas disponible. Le cahier « Logement » du PCF (immigration-013, PARTY_POSITION) qualifie la préférence nationale de « discrimination institutionnalisée ». La paire reste ouverte tant qu''une citation de Roussel n''est pas retrouvée à l''original.'
+- kind: PARTY_POSITION_ONLY
+  personality: fabien-roussel
+  theme: environnement
+  question: environnement-calendrier-logements-mal-isoles
+  evidence:
+  - fabien-roussel-environnement-001
+  note: 'Requêtes : « https://edito.seloger.com/actualites/france/presidentielle-2027-propositions-de-fabien-roussel-logement-article-23785.html (propositions logement de Fabien Roussel : priorité nationale dans les HLM, passoires thermiques, interdiction de location) » ; « Roussel passoires thermiques interdiction de louer DPE calendrier report logements F G communistes propriétaires "Roussel" loi Climat et résilience ». Seule une position de parti est retrouvée (cahier « Logement » du PCF, décembre 2025, environnement-001, qui approuve l''objectif de la loi Climat et résilience). L''article SeLoger ne parle ni de DPE ni d''interdiction de louer ; la seconde recherche (débat sur le report du calendrier d''interdiction, amendement RN du 16 septembre) ne mentionne ni Roussel ni le PCF ; le programme 2022 promet « la rénovation globale des passoires thermiques d''ici à 2030 » sans traiter du calendrier d''interdiction de location. La paire reste ouverte (position de parti seule).'
+- kind: REPORTED_UNVERIFIABLE
+  personality: fabien-roussel
+  theme: justice
+  question: justice-peines-minimales-recidive
+  note: 'Requêtes : « Fabien Roussel "peines planchers" récidivistes » ; « Roussel PCF peines planchers récidive rétablir OR "automaticité des peines" BFM Politique juin 2025 Roussel justice ». Les résultats (propositions de loi et rapports de l''Assemblée sur les peines planchers, loi de 2007 puis loi du 15 août 2014 qui les a supprimées) ne citent pas Roussel. Seule piste : un agrégateur (ÉlyséeScope, rejeté) attribue à Roussel, sur BFM Politique le 8 juin 2025, un propos « non favorable à une automaticité des peines » ; ni la formule exacte ni le replay n''ont été retrouvés à l''original (page de l''agrégateur lue : aucune citation ni source). Propos rapporté non vérifiable, d''ailleurs ambigu (automaticité des peines et peines minimales ne se recoupent que partiellement) : la paire reste ouverte.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: fabien-roussel
+  theme: justice
+  question: justice-sanction-financiere-parents
+  note: 'Requêtes : « Fabien Roussel parents de mineurs délinquants sanction amende responsabilité parentale » ; « Roussel responsabilité parentale parents mineurs délinquants allocations familiales sanction PCF Roussel émeutes 2023 parents » ; « Fabien Roussel France 2 "ajouter de la misère à la misère" parents émeutes allocations » ; « Roussel suppression allocations familiales parents émeutiers "misère" juillet 2023 Roussel sanctionner familles Macron réponse ». Selon Telquel (4 juillet 2023), Roussel aurait déclaré sur France 2, après les émeutes et la proposition de Macron de sanctionner financièrement les familles : « Si vous supprimez les allocations et les aides sociales, vous allez ajouter de la misère à la misère » ; la page de Telquel a répondu 403 (accès non contourné) et le propos n''a été vu que dans le résumé d''un moteur de recherche, sans retrouver l''émission ni sa transcription. Propos rapporté non vérifiable, visant la suppression des allocations plus que toute sanction financière (amende, stage) ; aucun propos écrit, amendement ou vote de Roussel sur la responsabilité financière des parents trouvé. La paire reste ouverte.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: environnement
+  question: environnement-taxe-carbone-importations
+  note: 'Requêtes : « Roussel PCF taxe carbone aux frontières mécanisme d''ajustement carbone aux frontières importations Roussel » ; « Roussel candidat 2027 PCF protectionnisme écologique taxer importations émissions CO2 "taxe" produits importés pollueurs Roussel entretien ». La recherche sur le mécanisme d''ajustement carbone ne renvoie aucun propos de Roussel ni du PCF (le MACF européen et son extension à 180 produits sont décrits, sans lui). La réponse de son équipe au questionnaire I4CE (mars 2022) prévoit seulement une « taxe sur les importations de produits agricoles et alimentaires provenant de pays qui ne respectent pas les mêmes normes sanitaires et environnementales » et la fiche Oxfam note qu''il ne souhaite pas ajouter de composante carbone à la fiscalité : ni l''une ni l''autre ne vise les émissions de gaz à effet de serre des importations (politique voisine non retenue). Le cahier « Paix et défense nationale » du PCF évoque des « taxations, lorsque les règles ne sont pas respectées » sans dire carbone ni importations. Aucun propos ni vote retrouvé.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: immigration
+  question: immigration-denoncer-accord-franco-algerien-1968
+  note: 'Requêtes : « Fabien Roussel accord franco-algérien 1968 dénoncer Algérie » ; « Roussel "accord de 1968" Algérie communistes résolution RN dénonciation vote PCF réaction Roussel octobre 2025 ». Les résultats décrivent la résolution du RN adoptée le 30 octobre 2025 (185 voix contre 184) et l''avis du Premier ministre ; ils indiquent que le compte du PCF a refusé le texte sur X, sans citation de Roussel ni intervention de sa part (il n''est plus député). Aucun propos, écrit ou vote de Roussel sur la dénonciation de l''accord de 1968 retrouvé ; la position du parti (refus de la résolution) n''a pas été lue à l''original.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  note: 'Requêtes : « Fabien Roussel voile mineures interdiction espace public loi laïcité » ; « Roussel "voile" mineures OR "jeunes filles" interdire espace public laïcité communiste candidat 2027 Roussel voile ». Les résultats portent sur la proposition de loi n° 2167 (Wauquiez, novembre 2025 ; article unique supprimé en commission en janvier 2026) et sur la position du ministre de l''Intérieur ; Roussel n''y apparaît pas (un amendement « M. Roussel » du groupe Socialistes est celui d''un homonyme). Aucun propos, écrit ou vote de Roussel sur le voile des mineures ; le programme 2022 évoque la laïcité sans traiter du voile.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: societe
+  question: societe-signes-religieux-competitions-sportives
+  note: 'Requêtes : « Fabien Roussel signes religieux sportifs hijab compétitions interdiction fédérations sport laïcité » ; « Roussel signes religieux sportifs voile football hijab fédération Roussel PCF laïcité sport "Roussel" ». Les résultats portent sur les propositions de loi du Sénat (février 2025) et de l''Assemblée, la règle de la FFF validée par le Conseil d''État le 29 juin 2023 et les critiques d''Amnesty et de la LDH ; ni Roussel ni le PCF n''y apparaissent. Aucun propos, écrit ou vote de Roussel sur les signes religieux dans les compétitions sportives retrouvé.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: education
+  question: education-groupes-de-niveau-college
+  note: 'Requêtes : « Fabien Roussel "groupes de niveau" collège "choc des savoirs" abroger » ; « Roussel PCF "choc des savoirs" OR "groupes de niveau" Attal collège Roussel "niveau" élèves classes hétérogènes ». Les résultats portent sur la réforme Attal (groupes de niveau en 6e et 5e puis 4e et 3e, rapport d''inspection de mai 2025, critiques des syndicats et de députés insoumis) ; Roussel n''y apparaît pas. Les textes en cache (plan Jeunesse 2027-2032, lettre aux personnels de l''école du 28 août 2026, transcription franceinfo du 12 novembre 2026) parlent de postes, de taille des classes et de bâti, sans traiter des groupes de niveau ; le pacte pour l''école vise « un nombre limité d''élèves par classes selon les niveaux » (niveaux scolaires, pas groupes de niveau). Aucun propos, écrit ou vote retrouvé.'
+signals: []

@@ -1,0 +1,472 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis ; banque cœur 010, T018).
+# Jean-Luc Mélenchon, lot 3-b de la banque cœur : 16 questions cœur ouvertes (immigration, justice, societe, agriculture, securite).
+id: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, campagne lot 3 (tâche T018), personnalité jean-luc-melenchon, moitié « b » des thèmes (immigration, justice, societe, agriculture, securite) : chercher une position personnelle qualifiée ou documenter l''absence sur 16 questions cœur ouvertes ; deux sens de polarité ; au moins deux requêtes ciblées nouvelles par question ; aucune écriture dans positions/, questions/, candidates, personnalites.yaml ni signalements.yaml ; pas de commit. Identifiant de journal conservé pour la cohérence du lot ; mission menée le 2026-12-12.'
+startedAt: 2026-12-12
+completedAt: 2026-12-12
+state: completed
+scope:
+  personalities:
+  - jean-luc-melenchon
+  themes:
+  - immigration
+  - justice
+  - societe
+  - agriculture
+  - securite
+  questions:
+  - immigration-regroupement-familial-ressources
+  - immigration-amende-sejour-irregulier
+  - immigration-asile-examen-hors-europe-v2
+  - immigration-condamnes-perte-titre-sejour
+  - immigration-prestations-duree-residence
+  - immigration-voies-legales-travail-ue
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - justice-arret-construction-prisons
+  - justice-peines-minimales-recidive
+  - justice-sanction-financiere-parents
+  - societe-signes-religieux-universite
+  - societe-interdire-voile-mineures-espace-public
+  - societe-signes-religieux-competitions-sportives
+  - agriculture-alleger-normes-agricoles
+  - securite-pouvoirs-polices-municipales
+queries:
+- at: 2026-12-12
+  query: 'lecture préalable : questions/{immigration,justice,societe,agriculture,securite}.yaml (énoncés des 16 questions), positions/jean-luc-melenchon.yaml (aucune position sur ces questions), sources/jean-luc-melenchon.yaml (57 sources), preuves/jean-luc-melenchon.yaml (17 preuves), journaux 2026-11-22-amorcage-registre et 2026-12-07-coeur-jean-luc-melenchon-lot-3-a, data/relectures/2026-12-06-banque-coeur-lot-2.md'
+  category: EXISTING_CORPUS
+  tool: read
+- at: 2026-12-12
+  query: 'recherche plein texte dans les textes en cache des sources de Jean-Luc Mélenchon (programme L''Avenir en commun 2027 : 28 chapitres et plans ; livrets 2022 Migration, Justice, Sécurité, Agriculture, Laïcité ; comptes publics) : regroupement familial, séjour irrégulier, asile, titre de séjour, prestations, logement social, Algérie, visas, prisons, peines planchers, parents, voile, signes religieux, université, sport, normes agricoles, polices municipales'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: 2026-12-12
+  query: Mélenchon regroupement familial conditions de ressources durcir position insoumis
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "regroupement familial" "droit" entretien OR blog OR Assemblée loi immigration 2023
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "délit de séjour irrégulier" amende dépénaliser insoumis
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon amende forfaitaire séjour irrégulier loi Darmanin Retailleau "séjour irrégulier" Mélenchon réaction
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon centres d'asile hors Europe Albanie Rwanda externaliser demandes d'asile "Mélenchon"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "hubs de retour" OR "centres de retour" OR "plateformes de retour" pays tiers demandeurs d'asile UE insoumis
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "condamnés" perdre titre de séjour expulsion étrangers délinquants "double peine" insoumis
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon expulser étrangers condamnés "prison ferme" retrait titre de séjour Mélenchon dit
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "étrangers" "délinquants" OR "criminels" expulsés OQTF peine purgée Mélenchon "titre de séjour" retiré insoumis position 2026 entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon prestations sociales étrangers "cinq ans" résidence préférence nationale allocations Mélenchon
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "aide médicale d'État" OR "allocations" OR "RSA" étrangers durée de résidence "loi immigration" Mélenchon "préférence nationale" 2023 tribune OR blog
+  category: PERSONAL_SITE
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "préférence nationale" logement social allocations familiales étrangers insoumis amendement RSA conditions
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon HLM "priorité nationale" Le Pen logement social réponse Mélenchon "logement social" étrangers Français prioritaires
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "ghettos de riches" Le Pen logement social SRU "priorité" Français HLM tweet date
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "accord de 1968" Algérie dénoncer accords franco-algériens Mélenchon
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon Algérie accord 1968 Retailleau Ciotti dénonciation "Mélenchon" Sansal relations France Algérie 2025
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "accords de 1968" OR "accord de 1968" OR "accord franco-algérien" blog OR tweet OR entretien insoumis résolution RN octobre 2025 position
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: '"Mélenchon" "Assez de haine" RN résolution accords 1968 Algérie "guerres du passé" publication X 30 octobre 2025'
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "immigration de travail" OR "voies légales" OR "visas de travail" Union européenne ouvrir migration légale travailleurs étrangers insoumis programme
+  category: CAMPAIGN_SITE
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "liberté d'installation" OR "libre circulation" OR "frontières ouvertes" migrants travail Europe quotas immigration choisie Mélenchon 2026 entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon juin 2026 régularisation "pays tiers" Union européenne renvoyer directement "carte de séjour de dix ans" "tous les travailleurs"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon peines planchers récidive "peines minimales" supprimer insoumis amendement Mélenchon
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "peines planchers" "récidivistes" entretien "Mélenchon" Sarkozy abrogation 2012 programme justice
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon prisons "moratoire" construction places de prison 15000 places Darmanin "Mélenchon" surpopulation carcérale
+  category: GOVERNMENT
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon insoumis "programme immobilier pénitentiaire" OR "construire des prisons" OR "nouvelles prisons" "Avenir en commun" 2027 justice prison
+  category: CAMPAIGN_SITE
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon parents mineurs délinquants sanction financière responsabilité parentale suppression allocations familiales émeutes 2023 Mélenchon
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "parents" "amende" mineurs délinquants loi Attal 2025 responsabilité parentale "Mélenchon" OR LFI proposition
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon émeutes juillet 2023 parents mineurs "responsabilité des parents" sanctionner familles Mélenchon réponse Macron punir parents
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon voile interdiction mineures espace public proposition de loi LR 2025 "Mélenchon" réaction "voile"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon voile "moins de 18 ans" OR "filles mineures" OR "petites filles" interdire voile Mélenchon "liberté de conscience"
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: audition Jean-Luc Mélenchon commission d'enquête Wauquiez islamisme compte rendu voile enfants "voile" "enfants" Mélenchon audition
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "interdire le voile aux filles de moins de 15 ans" "une violence" "une insulte" "un mépris"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon Attal voile moins de 15 ans interdiction Mélenchon répond "voile" mineures LFI Attal proposition 2025
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon signes religieux université étudiantes voilées interdire "université" laïcité Mélenchon "étudiants" Retailleau 2025
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon voile à l'université interdiction Villetaneuse étudiantes "Mélenchon" laïcité université réponse Retailleau "loi de 2004"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon voile sport compétitions interdiction fédérations sportives hijab "Mélenchon" basket football Sénat loi 2023
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon "surenchère raciste" voile sport Barsacq Bayrou laïcité "n'est pas en cause"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon sport voile fédérations "Mélenchon" X "voile" sportives interdit 2026 proposition RN sportives hijab Mélenchon réagit
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon normes environnementales agriculteurs alléger "normes" agriculture "Mélenchon" colère agriculteurs 2024 simplification
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon agriculteurs "normes" "surtranspositions" OR "paperasse" OR "contraintes" agriculture programme 2027 insoumis pesticides interdits protectionnisme paysans
+  category: CAMPAIGN_SITE
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon blog agriculteurs colère "normes" "libre-échange" "Mercosur" janvier 2024 "Mélenchon" paysans surtranspositions allègement
+  category: PERSONAL_SITE
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon polices municipales pouvoirs enquête police judiciaire proposition de loi "polices municipales" Retailleau Nuñez insoumis position Mélenchon
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Mélenchon polices municipales "police de proximité" intégrer police nationale 2027 programme "polices municipales" armes pouvoirs judiciaires insoumis
+  category: CAMPAIGN_SITE
+  tool: web_search
+- at: 2026-12-12
+  query: 'lecture intégrale du compte rendu n° 31 de l''audition de Jean-Luc Mélenchon (6 décembre 2025) par la commission d''enquête sur les liens entre mouvements politiques et réseaux islamistes, PDF de l''Assemblée nationale converti en texte (voile, enfants, universités, laïcité, accord de 1968 : recherche des mots-clés)'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+- at: 2026-12-12
+  query: lecture des PDF d'amendements de l'Assemblée nationale (XVe législature) n° 967, CL620, CL22, CL31, 163 (séjour irrégulier), CL144, 266, 764 (récidive), 529 (parents), 649 et 373 (titre de séjour, prestations) et de l'amendement n° 22 du 20 juin 2025 (peines planchers)
+  category: PARLIAMENTARY_ARCHIVES
+  tool: web_fetch
+- at: 2026-12-12
+  query: lecture de l'article d'Algerie360 du 30 octobre 2025 (message de @JLMelenchon intégré) et des articles de Business News et Maghreb Émergent sur le vote de la résolution du RN contre l'accord de 1968
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: 2026-12-12
+  query: 'lecture des articles de LCP (14 septembre 2026, voile et HLM ; septembre 2026, « J''ai changé d''avis » sur le voile), de Politis (septembre 2026), d''Hespress (19 mars 2025) ; tentatives d''ouverture de Europe 1 (node/668697) et d''inkl.com : erreur HTTP 403'
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: 2026-12-12
+  query: lecture des articles d'Observalgérie (29 novembre 2026) et de Brussels Signal (juin 2026, en anglais) sur la régularisation et la politique de retour de l'UE
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+categoriesExplored:
+- EXISTING_CORPUS
+- NATIONAL_MEDIA
+- ASSEMBLEE_NATIONALE
+- PARLIAMENTARY_ARCHIVES
+- CAMPAIGN_SITE
+- SPECIALIZED_PUBLICATIONS
+- SOCIAL_MEDIA
+- PERSONAL_SITE
+- GOVERNMENT
+categoriesNotExplored:
+- category: SENAT
+  reason: 'Mélenchon n''est plus parlementaire depuis 2022 : pas de vote ni d''amendement récent à chercher au Sénat'
+- category: FULL_INTERVIEWS
+  reason: 'entretiens intégraux (radio, télévision) non écoutés : transcriptions automatiques exclues de VERIFIED_QUOTE ; seul le compte rendu officiel écrit de l''audition du 6 décembre 2025 a pu être lu'
+- category: EUROPEAN_PARLIAMENT
+  reason: Mélenchon n'est plus député européen depuis 2017 ; les positions sur les voies légales et les centres hors UE sont cherchées dans les programmes
+exhaustive: false
+sourcesConsulted:
+- url: https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3
+  title: 'L''Avenir en commun 2027 : Chapitre 3 : Les nouvelles coopérations de la diplomatie altermondialiste (melenchon2027.fr)'
+  outcome: retained
+  source: jean-luc-melenchon-aec-un-monde-ordonne-ch3
+- url: https://melenchon2027.fr/wp-content/uploads/2024/02/Livret_UP_06_MIGRATION_web-1-ok.pdf
+  title: 'Livret de l''Union populaire 2022 : Migration (melenchon2027.fr, PDF)'
+  outcome: retained
+  source: jean-luc-melenchon-livret-de-l-union-populaire-2022-migration-melenchon2027-fr
+- url: https://melenchon2027.fr/wp-content/uploads/2024/02/Livret_UP_25_JUSTICE_web-1-ok.pdf
+  title: 'Livret de l''Union populaire 2022 : Justice (melenchon2027.fr, PDF)'
+  outcome: retained
+  source: jean-luc-melenchon-livret-de-l-union-populaire-2022-justice-melenchon2027-fr-pd
+- url: https://melenchon2027.fr/wp-content/uploads/2024/02/Livret_UP_28_SECURITE_web-ok.pdf
+  title: 'Livret de l''Union populaire 2022 : Sécurité (melenchon2027.fr, PDF)'
+  outcome: retained
+  source: jean-luc-melenchon-livret-de-l-union-populaire-2022-securite-melenchon2027-fr-p
+- url: https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cepolisl/l17cepolisl2526031_compte-rendu.pdf
+  title: 'Commission d''enquête sur les liens entre mouvements politiques et réseaux soutenant l''action terroriste ou propageant l''idéologie islamiste, compte rendu n° 31 : audition de M. Jean-Luc Mélenchon (Assemblée nationale, 6 décembre 2025)'
+  outcome: retained
+  source: jean-luc-melenchon-commission-d-enquete-sur-les-liens-entre-mouvements-politiqu
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/0857/AN/967.pdf
+  title: Amendement n° 967 au projet de loi Immigration et droit d'asile (n° 857), Assemblée nationale, 12 avril 2018
+  outcome: retained
+  source: jean-luc-melenchon-amendement-n-967-au-projet-de-loi-immigration-et-droit-d-asi
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/1349/CION_LOIS/CL144.pdf
+  title: Amendement n° CL144 au projet de loi de programmation 2018-2022 et de réforme pour la justice (n° 1349), Assemblée nationale, 30 octobre 2018
+  outcome: retained
+  source: jean-luc-melenchon-amendement-n-cl144-au-projet-de-loi-de-programmation-2018-20
+- url: https://www.assemblee-nationale.fr/dyn/17/amendements/1586/AN/22.pdf
+  title: Amendement n° 22 à la proposition de loi instaurant des peines planchers pour les crimes et délits commis contre les membres de la force publique et les pompiers (n° 1586), Assemblée nationale, 20 juin 2025
+  outcome: retained
+  source: jean-luc-melenchon-amendement-n-22-a-la-proposition-de-loi-instaurant-des-peine
+- url: https://www.algerie360.com/france-algerie-le-rn-sen-prend-a-laccord-de-1968-lassemblee-vote-a-une-voix-pres/
+  title: 'France - Algérie : le RN s''en prend à l''accord de 1968, l''Assemblée vote à une voix près (Algerie360)'
+  outcome: retained
+  source: jean-luc-melenchon-france-algerie-le-rn-s-en-prend-a-l-accord-de-1968-l-assembl
+- url: https://fr.hespress.com/416209-france-le-port-du-voile-dans-le-sport-divise-la-scene-politique.html
+  title: 'France: Le port du voile dans le sport divise la scène politique (Hespress)'
+  outcome: retained
+  source: jean-luc-melenchon-france-le-port-du-voile-dans-le-sport-divise-la-scene-politi
+- url: https://lcp.fr/actualites/reserver-les-logements-hlm-aux-francais-la-proposition-de-marine-le-pen-provoque-une
+  title: 'Réserver les logements HLM aux Français : la proposition de Marine Le Pen provoque une levée de boucliers (LCP)'
+  outcome: retained
+  source: marine-le-pen-henin-beaumont-2026
+- url: https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2
+  title: 'L''Avenir en commun 2027 : Chapitre 2 : Libertés publiques et sûreté (melenchon2027.fr)'
+  outcome: retained
+  source: jean-luc-melenchon-aec-6e-republique-ch2
+- url: https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1
+  title: 'L''Avenir en commun 2027 : Chapitre 1 : Les nouveaux droits de l’espèce : protéger les biens communs (melenchon2027.fr)'
+  outcome: retained
+  source: jean-luc-melenchon-aec-gout-du-futur-ch1
+- url: https://www.elyseescope.com/questions/jean-luc-melenchon-priorite-nationale-logement
+  title: Jean-Luc Mélenchon critique la priorité nationale pour le logement du RN (ÉlyséeScope)
+  outcome: rejected
+  reason: 'agrégateur : piste seulement ; la critique de la « priorité nationale » qu''il lui prête n''est pas retrouvée dans une source primaire'
+- url: https://votons-2027.fr/candidats/melenchon/programme/immigration
+  title: Immigration · présidentielle 2027 (votons-2027.fr)
+  outcome: rejected
+  reason: 'agrégateur : non ouvert, piste seulement'
+- url: https://brusselssignal.eu/2026/06/melenchon-backs-regularisation-migrant-scheme-and-criticises-eu-return-policy/
+  title: Melenchon backs regularisation migrant scheme and criticises EU return policy (Brussels Signal)
+  outcome: rejected
+  reason: 'lu : compte rendu en anglais (juin 2026) de déclarations de Mélenchon sur la régularisation et le renvoi vers des pays tiers ; propos en traduction anglaise, déclaration d''origine non retrouvée : non citée (FR-020)'
+- url: https://observalgerie.com/2026/11/29/immigration/etrangers-en-france-melenchon-veut-regulariser-les-travailleurs-sans-papiers-et-generaliser-les-titres-de-sejour-de-10-ans/
+  title: 'Étrangers en France : Mélenchon veut régulariser les travailleurs sans papiers et généraliser les titres de séjour de 10 ans (Observalgérie)'
+  outcome: rejected
+  reason: 'lu : résume le programme (régularisation, titre de dix ans, visas) et des propos de Manuel Bompard ; ne traite ni du regroupement familial, ni de l''accord de 1968, ni des prestations ; le programme lui-même est en cache'
+- url: https://businessnews.com.tn/2025/10/30/coup-de-tonnerre-a-paris-le-rn-fait-voter-la-fin-de-laccord-franco-algerien-de-1968/1370529/
+  title: 'Coup de tonnerre à Paris : le RN fait voter la fin de l''accord franco-algérien de 1968 (Business News)'
+  outcome: rejected
+  reason: 'lu : reproduit le même message de Mélenchon que Algerie360 ; non indépendant, non ajouté en corroboration'
+- url: https://maghrebemergent.news/fr/assemblee-adopte-resolution-rn-accord-1968/
+  title: À une voix près, le RN fait adopter sa résolution contre l'accord franco-algérien de 1968 (Maghreb Émergent)
+  outcome: rejected
+  reason: 'lu : reformule le message (« la honte du Rassemblement national », « Nos peuples sont unis par de nombreuses familles et un amour commun ») : variante non retenue, non indépendante'
+- url: https://lcp.fr/index.php/actualites/j-ai-change-d-avis-jean-luc-melenchon-regrette-aujourd-hui-ses-anciennes-positions-sur
+  title: '« J''ai changé d''avis » : Jean-Luc Mélenchon regrette aujourd''hui ses anciennes positions sur le port du voile (LCP)'
+  outcome: rejected
+  reason: 'lu : septembre 2026, réaction à la proposition du RN de pénaliser le voile dans l''espace public (adultes) ; ne traite ni des mineures, ni de l''université, ni du sport ; non enregistré'
+- url: https://www.politis.fr/articles/2026/09/sur-le-gril-le-rn-veut-interdire-le-voile-oui-mais-melenchon-a-change-davis-sur-le-sujet/
+  title: Le RN veut interdire le voile… oui, mais Mélenchon a « changé » d'avis sur le sujet (Politis)
+  outcome: rejected
+  reason: 'lu : chronique médias sur l''évolution de ses propos sur le voile, ne traite pas des mineures, de l''université ni du sport'
+- url: https://www.europe1.fr/node/668697
+  title: Europe 1 (voile dans le sport, réaction de Mélenchon, titre non lisible)
+  outcome: inaccessible
+  reason: erreur HTTP 403 à l'ouverture directe ; non contournée
+- url: https://www.inkl.com/news/french-parliament-approves-far-right-motion-opposing-1968-franco-algerian-accord
+  title: French parliament approves far-right motion opposing 1968 Franco-Algerian accord (inkl)
+  outcome: inaccessible
+  reason: erreur HTTP 403 à l'ouverture directe ; non contournée
+evidenceAdded:
+- jean-luc-melenchon-immigration-001
+- jean-luc-melenchon-immigration-002
+- jean-luc-melenchon-immigration-003
+- jean-luc-melenchon-immigration-004
+- jean-luc-melenchon-immigration-005
+- jean-luc-melenchon-immigration-006
+- jean-luc-melenchon-immigration-007
+- jean-luc-melenchon-justice-001
+- jean-luc-melenchon-justice-002
+- jean-luc-melenchon-justice-003
+- jean-luc-melenchon-justice-004
+- jean-luc-melenchon-societe-001
+- jean-luc-melenchon-societe-002
+- jean-luc-melenchon-societe-003
+- jean-luc-melenchon-societe-004
+- jean-luc-melenchon-agriculture-001
+- jean-luc-melenchon-securite-001
+- jean-luc-melenchon-securite-002
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+- 'Toutes les citations VERIFIED_QUOTE retrouvées mot pour mot dans les textes en cache (contrôle automatisé de la sous-chaîne après la normalisation du registre) : immigration-001 à -005 ; justice-001 à -004 ; societe-001 et -003 ; agriculture-001 ; securite-001 et -002. Les passages de societe-001, -002 et -003 ont aussi été relus dans le PDF officiel de l''audition (compte rendu n° 31, pages 13, 14, 15, 21-22).'
+- Mélenchon figure parmi les signataires des amendements n° 967 (immigration-002) et CL144 (justice-003) (listes de signataires lues dans les PDF) ; il ne figure pas parmi les signataires de l'amendement n° 22 du 20 juin 2025 (justice-004), ni de l'amendement n° 15 du 19 janvier 2026 sur le voile des mineures (qui cite son audition).
+toVerify:
+- 'jean-luc-melenchon-immigration-006 : message d''origine sur X du 30 octobre 2025 à ouvrir ; chercher une déclaration de fond sur l''accord de 1968 (blog, entretien) ; le texte du message ne parle pas de l''accord'
+- 'jean-luc-melenchon-immigration-007 : message d''origine sur X (14 septembre 2026) à ouvrir ; chercher une prise de position sur la « priorité nationale » dans l''attribution des HLM'
+- 'jean-luc-melenchon-societe-002 : propos de 2025 (« vouloir interdire le voile aux filles de moins de 15 ans est une violence, une insulte, un mépris ») à retrouver à l''origine (support et date)'
+- 'jean-luc-melenchon-societe-004 : point de presse du 19 mars 2025 (voile dans le sport) à retrouver ; Europe 1 en erreur 403'
+- 'jean-luc-melenchon-immigration-001 : le programme 2027 ne dit rien du regroupement familial ; chercher une position de 2026 (HISTORICAL_ONLY)'
+- 'jean-luc-melenchon-immigration-004 : un compte rendu anglais (Brussels Signal, juin 2026) prête à Mélenchon la critique d''un renvoi direct vers des pays tiers : retrouver la déclaration d''origine en français'
+- 'jean-luc-melenchon-justice-004, immigration-002 et justice-003 : position de groupe ou actes de la XVe législature, à arbitrer par un humain avant toute transcription en position'
+contradictions: []
+gaps:
+- kind: HISTORICAL_ONLY
+  personality: jean-luc-melenchon
+  theme: immigration
+  question: immigration-regroupement-familial-ressources
+  evidence:
+  - jean-luc-melenchon-immigration-001
+  note: 'Requêtes : « Mélenchon regroupement familial conditions de ressources durcir position insoumis » ; « Mélenchon "regroupement familial" "droit" entretien OR blog OR Assemblée loi immigration 2023 ». Preuve jean-luc-melenchon-immigration-001 (livret « Migration » 2022, QUALIFIED_OPPOSITION, HISTORICAL) : carte de séjour de dix ans « respectant le droit au regroupement familial » et « droit fondamental à une vie de famille », sans mention de conditions de ressources. Le programme 2027 en cache ne mentionne pas le regroupement familial. Les résultats des deux requêtes sont des amendements et comptes rendus de l''Assemblée nationale (loi immigration de 2023, texte de 2026), dont les amendements LFI sont des positions de groupe et non de Mélenchon, qui n''est pas député. Aucune déclaration personnelle récente trouvée.'
+- kind: NO_PERSONAL_POSITION
+  personality: jean-luc-melenchon
+  theme: immigration
+  question: immigration-amende-sejour-irregulier
+  evidence:
+  - jean-luc-melenchon-immigration-002
+  - jean-luc-melenchon-immigration-003
+  note: 'Requêtes : « Mélenchon "délit de séjour irrégulier" amende dépénaliser insoumis » ; « Mélenchon amende forfaitaire séjour irrégulier loi Darmanin Retailleau "séjour irrégulier" Mélenchon réaction ». Preuves jean-luc-melenchon-immigration-002 (amendement n° 967 du 12 avril 2018 cosigné : contraventionnalisation du maintien irrégulier après mesure d''éloignement, AMBIGUOUS) et immigration-003 (livret 2022 : « Dépénaliser le séjour irrégulier », AMBIGUOUS). Les amendements cosignés appellent « dépénalisation » le passage à une amende de 5e classe, ce qui empêche de lire le livret comme un refus de toute sanction. Les résultats montrent aussi un sous-amendement LFI de 2025 (proposition de loi n° 1839 rétablissant le délit, position de groupe) ; aucun propos personnel de Mélenchon sur la proposition d''une amende pour séjour irrégulier trouvé.'
+- kind: NOT_FOUND
+  personality: jean-luc-melenchon
+  theme: immigration
+  question: immigration-condamnes-perte-titre-sejour
+  note: 'Requêtes : « Mélenchon "condamnés" perdre titre de séjour expulsion étrangers délinquants "double peine" insoumis » ; « Mélenchon expulser étrangers condamnés "prison ferme" retrait titre de séjour Mélenchon dit » ; « Mélenchon "étrangers" "délinquants" OR "criminels" expulsés OQTF peine purgée Mélenchon "titre de séjour" retiré insoumis position 2026 entretien ». Résultats : amendements et rapports de l''Assemblée nationale (loi immigration de 2018 et de 2023, propositions de loi sur l''expulsion d''étrangers condamnés) et articles sur la régularisation et le titre de dix ans ; aucun propos, programme ni vote de Mélenchon sur le retrait du titre de séjour des condamnés à de la prison ferme. Un amendement de 2018 qu''il a cosigné s''oppose à un non-renouvellement du titre pour « rejet des principes de la République » (hors énoncé, non enregistré). Programme 2027 et livret 2022 en cache : aucune disposition sur la double peine.'
+- kind: NOT_FOUND
+  personality: jean-luc-melenchon
+  theme: immigration
+  question: immigration-prestations-duree-residence
+  note: 'Requêtes : « Mélenchon prestations sociales étrangers "cinq ans" résidence préférence nationale allocations Mélenchon » ; « Mélenchon "aide médicale d''État" OR "allocations" OR "RSA" étrangers durée de résidence "loi immigration" Mélenchon "préférence nationale" 2023 tribune OR blog » ; « Mélenchon "préférence nationale" logement social allocations familiales étrangers insoumis amendement RSA conditions ». Résultats : amendements du Sénat et de l''Assemblée (loi immigration de 2023, proposition de loi de 2024-2025 sur la durée de résidence) et articles sur la loi immigration de 2023 ; aucun propos, programme ni vote de Mélenchon sur une condition de résidence de cinq ans pour les prestations non contributives. Le programme 2027 garantit l''accès à l''aide médicale d''État (hors énoncé) ; le livret 2022 ne traite pas des prestations.'
+- kind: NO_PERSONAL_POSITION
+  personality: jean-luc-melenchon
+  theme: immigration
+  question: immigration-voies-legales-travail-ue
+  evidence:
+  - jean-luc-melenchon-immigration-005
+  note: 'Requêtes : « Mélenchon "immigration de travail" OR "voies légales" OR "visas de travail" Union européenne ouvrir migration légale travailleurs étrangers insoumis programme » ; « Mélenchon "liberté d''installation" OR "libre circulation" OR "frontières ouvertes" migrants travail Europe quotas immigration choisie Mélenchon 2026 entretien ». Preuve jean-luc-melenchon-immigration-005 (programme 2027, AMBIGUOUS) : « Faciliter l''accès aux visas et instituer la carte de séjour de dix ans comme titre de séjour de référence », mesure nationale non propre au travail. Le livret 2022 critique « l''immigration choisie » du pacte européen. Les résultats des deux requêtes portent sur le programme du Nouveau Front populaire (position collective) et des déclarations anciennes sur la directive sur les travailleurs détachés ; aucun propos personnel demandant à l''Union d''ouvrir des voies légales pour le travail.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: jean-luc-melenchon
+  theme: immigration
+  question: immigration-denoncer-accord-franco-algerien-1968
+  evidence:
+  - jean-luc-melenchon-immigration-006
+  note: 'Requêtes : « Mélenchon "accord de 1968" Algérie dénoncer accords franco-algériens Mélenchon » ; « Mélenchon Algérie accord 1968 Retailleau Ciotti dénonciation "Mélenchon" Sansal relations France Algérie 2025 » ; « Mélenchon "accords de 1968" OR "accord de 1968" OR "accord franco-algérien" blog OR tweet OR entretien insoumis résolution RN octobre 2025 position » ; « "Mélenchon" "Assez de haine" RN résolution accords 1968 Algérie "guerres du passé" publication X 30 octobre 2025 ». Preuve jean-luc-melenchon-immigration-006 (UNVERIFIED_QUOTE, QUALIFIED_OPPOSITION) : message de Mélenchon sur X du 30 octobre 2025 (« Honte au RN. L''Algérie, le Maroc, la Tunisie sont des nations soeurs de la France [...] Il continue sans fin les guerres du passé. Assez ! Assez de haine ! ») après le vote de la résolution du RN, reproduit dans l''article d''Algerie360 ; message d''origine sur X non ouvert, et le texte ne mentionne pas l''accord de 1968. Aucune déclaration sur le fond de l''accord (maintien, renégociation, dénonciation) trouvée. Paire laissée ouverte.'
+- kind: NO_PERSONAL_POSITION
+  personality: jean-luc-melenchon
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  evidence:
+  - jean-luc-melenchon-immigration-007
+  note: 'Requêtes : « Mélenchon HLM "priorité nationale" Le Pen logement social réponse Mélenchon "logement social" étrangers Français prioritaires » ; « Mélenchon "ghettos de riches" Le Pen logement social SRU "priorité" Français HLM tweet date ». Preuve jean-luc-melenchon-immigration-007 (LCP du 14 septembre 2026, NO_DIRECT_EVIDENCE, UNVERIFIED_QUOTE) : « Madame Le Pen a pour politique du logement le projet de faire des ghettos de riches », réaction à l''abrogation de la loi SRU proposée par Marine Le Pen avec la priorité d''accès des Français aux HLM ; le message ne vise pas la priorité nationale. Un site agrégateur (ÉlyséeScope) lui prête un rejet de la « priorité nationale » dans le logement : rejeté, non retrouvé en source primaire. Le livret 2022 « Migration » et le programme 2027 en cache ne traitent pas de l''attribution des logements sociaux selon la nationalité.'
+- kind: NO_PERSONAL_POSITION
+  personality: jean-luc-melenchon
+  theme: justice
+  question: justice-peines-minimales-recidive
+  evidence:
+  - jean-luc-melenchon-justice-003
+  - jean-luc-melenchon-justice-004
+  note: 'Requêtes : « Mélenchon peines planchers récidive "peines minimales" supprimer insoumis amendement Mélenchon » ; « Mélenchon "peines planchers" "récidivistes" entretien "Mélenchon" Sarkozy abrogation 2012 programme justice ». Preuves jean-luc-melenchon-justice-003 (amendement CL144 du 30 octobre 2018 cosigné, sur l''accès des récidivistes aux aménagements de peine, NO_DIRECT_EVIDENCE) et justice-004 (amendement n° 22 du 20 juin 2025 : « La France insoumise est fermement opposée au principe des peines planchers », PARLIAMENTARY_GROUP_POSITION). Seule une position de groupe explicite existe ; Mélenchon n''est pas député depuis 2022. Ni le programme 2027 ni le livret 2022 en cache ne traitent de peines minimales.'
+- kind: NO_PERSONAL_POSITION
+  personality: jean-luc-melenchon
+  theme: justice
+  question: justice-arret-construction-prisons
+  evidence:
+  - jean-luc-melenchon-justice-001
+  - jean-luc-melenchon-justice-002
+  note: 'Requêtes : « Mélenchon prisons "moratoire" construction places de prison 15000 places Darmanin "Mélenchon" surpopulation carcérale » ; « Mélenchon insoumis "programme immobilier pénitentiaire" OR "construire des prisons" OR "nouvelles prisons" "Avenir en commun" 2027 justice prison ». Preuves jean-luc-melenchon-justice-001 (programme 2027, AMBIGUOUS : régulation carcérale contraignante pour en finir avec la surpopulation) et justice-002 (livret 2022, AMBIGUOUS : créer plus de centres pénitentiaires ouverts, déflation pénale et carcérale). Aucun propos demandant ou refusant l''arrêt de la construction de places ; les résultats des deux requêtes sont des amendements LFI sur la régulation carcérale et des documents du gouvernement sur le plan de 15 000 places.'
+- kind: NOT_FOUND
+  personality: jean-luc-melenchon
+  theme: justice
+  question: justice-sanction-financiere-parents
+  note: 'Requêtes : « Mélenchon parents mineurs délinquants sanction financière responsabilité parentale suppression allocations familiales émeutes 2023 Mélenchon » ; « Mélenchon "parents" "amende" mineurs délinquants loi Attal 2025 responsabilité parentale "Mélenchon" OR LFI proposition » ; « Mélenchon émeutes juillet 2023 parents mineurs "responsabilité des parents" sanctionner familles Mélenchon réponse Macron punir parents ». Résultats : rapports et propositions de loi de l''Assemblée nationale, articles sur la réflexion de Macron de juillet 2023 et sur la loi du 23 juin 2025 sur la justice des mineurs ; aucun propos, programme ni vote de Mélenchon sur une sanction financière des parents de mineurs délinquants (seule une réaction de Manuel Bompard, « réponse contre-productive », rapportée par une source secondaire, position non personnelle). Un amendement de 2018 sur la responsabilité des parents (n° 529) n''est pas signé de Mélenchon. Le livret Justice 2022 et le programme 2027 en cache ne traitent pas de la question.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: jean-luc-melenchon
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  evidence:
+  - jean-luc-melenchon-societe-002
+  note: 'Requêtes : « Mélenchon voile interdiction mineures espace public proposition de loi LR 2025 "Mélenchon" réaction "voile" » ; « Mélenchon voile "moins de 18 ans" OR "filles mineures" OR "petites filles" interdire voile Mélenchon "liberté de conscience" » ; « audition Jean-Luc Mélenchon commission d''enquête Wauquiez islamisme compte rendu voile enfants "voile" "enfants" Mélenchon audition » ; « Mélenchon "interdire le voile aux filles de moins de 15 ans" "une violence" "une insulte" "un mépris" » ; « Mélenchon Attal voile moins de 15 ans interdiction Mélenchon répond "voile" mineures LFI Attal proposition 2025 ». Preuve jean-luc-melenchon-societe-001 (audition du 6 décembre 2025, p. 15, VERIFIED_QUOTE, AMBIGUOUS : « Venons-en aux enfants – problème compliqué [...] C''est inextricable, monsieur le rapporteur », « Je ne sais pas vous répondre ») et societe-002 (le rapporteur lui attribue la phrase « vouloir interdire le voile aux filles de moins de 15 ans est une violence, une insulte, un mépris », propos de 2025 non retrouvé : UNVERIFIED_QUOTE, THIRD_PARTY_ATTRIBUTION). Septembre 2026 : Mélenchon dit avoir changé d''avis et qualifie d''« ignoble » la proposition du RN de pénaliser le voile dans l''espace public (adultes, LCP, source non enregistrée). Paire laissée ouverte.'
+- kind: NO_PERSONAL_POSITION
+  personality: jean-luc-melenchon
+  theme: societe
+  question: societe-signes-religieux-universite
+  evidence:
+  - jean-luc-melenchon-societe-003
+  note: 'Requêtes : « Mélenchon signes religieux université étudiantes voilées interdire "université" laïcité Mélenchon "étudiants" Retailleau 2025 » ; « Mélenchon voile à l''université interdiction Villetaneuse étudiantes "Mélenchon" laïcité université réponse Retailleau "loi de 2004" ». Preuve jean-luc-melenchon-societe-003 (audition du 6 décembre 2025, p. 14, NO_DIRECT_EVIDENCE) : « Les adultes s''habillent comme ils l''entendent sauf si leur tenue venait à choquer par la nudité, ce qui n''est pas le cas du voile », à propos de la rue et du service de l''État, sans parler des étudiants. Il défend à l''audition la liberté universitaire d''un enseignant (p. 21-22). Les résultats des requêtes portent sur la proposition de loi de Retailleau et sur son évolution sur le voile ; aucune déclaration sur l''interdiction des signes religieux aux étudiants.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: jean-luc-melenchon
+  theme: societe
+  question: societe-signes-religieux-competitions-sportives
+  evidence:
+  - jean-luc-melenchon-societe-004
+  note: 'Requêtes : « Mélenchon voile sport compétitions interdiction fédérations sportives hijab "Mélenchon" basket football Sénat loi 2023 » ; « Mélenchon "surenchère raciste" voile sport Barsacq Bayrou laïcité "n''est pas en cause" » ; « Mélenchon sport voile fédérations "Mélenchon" X "voile" sportives interdit 2026 proposition RN sportives hijab Mélenchon réagit ». Preuve jean-luc-melenchon-societe-004 (Hespress, 19 mars 2025, PARAPHRASE, QUALIFIED_OPPOSITION) : il qualifie de « surenchère raciste » le débat des ministres et estime que la décision revient aux fédérations sportives ; point de presse d''origine non retrouvé, Europe 1 renvoie une erreur HTTP 403. Aucune réaction à une proposition postérieure à mars 2025 trouvée. Paire laissée ouverte.'
+signals: []

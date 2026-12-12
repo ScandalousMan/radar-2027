@@ -25,3 +25,1032 @@
   verifiedAt: 2026-11-22
   createdAt: 2026-11-22
   updatedAt: 2026-11-22
+- id: jean-luc-melenchon-defense-001
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: defense
+  question: defense-reduire-budget-armees
+  qualification: AMBIGUOUS
+  quoteStatus: VERIFIED_QUOTE
+  quote: Rejeter le tribut, exigé par les États-Unis, de 5 % du PIB consacré aux dépenses de défense
+  context: 'Programme « L''Avenir en commun 2027 », chapitre « Une France indépendante au service de la paix », section « Assumer l''indépendance de la France dans le monde » : liste de mesures clés après la sortie du commandement intégré de l''OTAN. La section suivante (« Construire une défense souveraine au service de la paix ») fait de l''investissement dans les « encapacitants » stratégiques une priorité et crée un pôle public de l''armement.'
+  verificationNotes: Phrase retrouvée mot pour mot dans le texte en cache de la page. Aucun chiffre de budget cible, aucune baisse des crédits ni aucun pourcentage du PIB proposé ailleurs dans le chapitre ni dans les documents budgétaires en cache (« Comment nous allons remettre de l'ordre dans les comptes publics »).
+  source: jean-luc-melenchon-aec-un-monde-ordonne-ch2
+  publisher: melenchon2027.fr (programme L'Avenir en commun 2027)
+  locator: {kind: passage, value: 'chapitre « Assumer l''indépendance de la France dans le monde », première liste « Mesure clé » (4e puce)'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale: {sourceQuality: 'Programme officiel publié sur le site de la candidature, lu dans le texte en cache.', interpretation: 'Le programme rejette l''objectif américain de 5 % du PIB (refus d''une hausse imposée), ce qui n''est pas demander que le budget des armées soit réduit en proportion du PIB ; il fixe par ailleurs des priorités d''investissement (renseignement, spatial, cyber) sans trajectoire de réduction. Refus d''une hausse ≠ baisse : propos qui ne permet pas de conclure sur l''énoncé. Pas de valeur suggérée. Programme présenté par l''intéressé : l''introduction (source jean-luc-melenchon-aec-introduction) se termine par « Je me présente devant elle avec ce programme, et une équipe prête à l''appliquer » ; rédaction à la première personne du pluriel, attribution retenue avec confiance HIGH pour un document de campagne officiellement publié sur le site de sa candidature.'}
+  statedAt: {date: 2026-11-06, precision: day}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-defense-002
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: defense
+  question: defense-renoncer-modernisation-dissuasion
+  qualification: CONDITIONAL_POSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: En l'absence d'un processus multilatéral crédible de désarmement complet, nous ne souhaitons pas y renoncer.
+  context: Livret thématique « Défense » de L'Avenir en commun, édition 2022 (programme de Jean-Luc Mélenchon pour la présidentielle de 2022, republié sur melenchon2027.fr). « Y » renvoie à l'arsenal atomique évoqué à la phrase précédente (« disposer d'un arsenal atomique représente une garantie pour la sécurité des Français·es »). Le même passage doute de la crédibilité à 20 ou 30 ans de la dissuasion et du programme de SNLE de 3e génération (« 37 milliards d'euros pour la seule période 2019-2025 »), propose des recherches sur une « dissuasion spatiale » et la participation de la France comme observateur au TIAN.
+  verificationNotes: 'Passage relu dans le texte en cache du PDF (extraction automatique du PDF : coupures de mots signalées par des traits d''union dans d''autres passages, aucune dans la phrase citée). Le texte est celui du livret de 2022 ; la mise en ligne sur melenchon2027.fr (téléversement de février 2024) ne change pas sa date de rédaction.'
+  source: jean-luc-melenchon-livret-de-l-union-populaire-2022-defense-melenchon2027-fr-pd
+  publisher: melenchon2027.fr (livret L'Avenir en commun 2022, Défense)
+  locator: {kind: passage, value: 'section « Nos propositions : se donner les moyens de l''indépendance », sous-titre « Vers une dissuasion spatiale ? » (milieu du livret)'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale: {sourceQuality: 'Programme officiel de 2022 publié par l''intéressé, relu dans le texte en cache ; document d''une élection passée.', interpretation: 'Conservation de l''arsenal subordonnée à l''absence d''un processus multilatéral crédible de désarmement : position conditionnelle, pas un refus net de renoncer à la modernisation (le livret questionne le programme SNLE 3G et propose une dissuasion spatiale à terme). Programme 2022, rien de comparable trouvé dans le programme 2027 (qui propose seulement de relancer le désarmement et de participer comme observateur au TIAN). Pas de valeur suggérée : paire laissée ouverte.'}
+  statedAt: {date: 2022, precision: year}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-defense-003
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: defense
+  question: defense-dissuasion-protection-europe-v2
+  qualification: EXPLICIT_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Prétendre la mettre au service des Européens, comme le dit Emmanuel Macron, ou pire des membres de l'Otan, est une erreur.
+  context: Livret thématique « Défense » de L'Avenir en commun, édition 2022. « La mettre » renvoie à la dissuasion nucléaire (« La dissuasion nucléaire ne peut pas se partager. Elle est une capacité strictement souveraine [...] Elle vise à protéger les intérêts vitaux de la nation et non à servir de parapluie à quelque ami que ce soit »). Le texte écarte aussi l'escalade nucléaire comme suite logique d'une agression subie par un pays ami.
+  verificationNotes: 'Phrase retrouvée mot pour mot dans le texte en cache du PDF. Programme de 2022 : la position est corroborée en juillet 2026 par la réaction sur X au renforcement de la coopération franco-allemande en matière de dissuasion (preuve jean-luc-melenchon-defense-004, citation seulement rapportée, non vérifiée à la source).'
+  source: jean-luc-melenchon-livret-de-l-union-populaire-2022-defense-melenchon2027-fr-pd
+  publisher: melenchon2027.fr (livret L'Avenir en commun 2022, Défense)
+  locator: {kind: passage, value: 'section « Nos propositions : se donner les moyens de l''indépendance », sous-titre « Vers une dissuasion spatiale ? », 2e paragraphe'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale: {sourceQuality: 'Programme officiel de 2022 publié par l''intéressé, relu dans le texte en cache ; document d''une élection passée.', interpretation: 'Opposition explicite à l''extension de la dissuasion à la protection des partenaires européens (formulation explicite visant les Européens et les membres de l''Otan, qualifiée d''« erreur » ; la dissuasion « ne peut pas se partager »). Propos de campagne 2022 mais position doctrinale constante rapportée en 2026 (defense-004). Valeur suggérée : −2.'}
+  statedAt: {date: 2022, precision: year}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-defense-004
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: defense
+  question: defense-dissuasion-protection-europe-v2
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: UNVERIFIED_QUOTE
+  quote: absolument inacceptable
+  context: 'Article de La Nouvelle Tribune (18 juillet 2026) rapportant un message de Jean-Luc Mélenchon publié le samedi 18 juillet 2026 sur X, après le Conseil des ministres franco-allemand des 17-18 juillet 2026 : il juge « absolument inacceptable » une évolution qui conduirait à un commandement partagé de la force de dissuasion et dit que « tout sera revu de A à Z » si son camp gagne en 2027.'
+  verificationNotes: 'Le message d''origine sur X n''a pas été retrouvé (l''article ne donne pas d''adresse) ; l''expression figure entre guillemets dans le texte en cache de l''article mais seulement rapportée par un média secondaire : UNVERIFIED_QUOTE. Les autorités françaises précisent dans le même article que la coopération n''instaure pas de commandement partagé.'
+  source: jean-luc-melenchon-france-allemagne-melenchon-s-oppose-a-un-commandement-partag
+  publisher: La Nouvelle Tribune
+  locator: {kind: paragraph, value: 1er et 2e paragraphes de l'article (propos du 18 juillet 2026 rapportés)}
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale: {sourceQuality: Article d'un média secondaire peu établi rapportant une publication sur X ; original non ouvert., interpretation: 'Opposition rapportée à un commandement partagé de la dissuasion : plus étroit que l''énoncé (extension explicite de la doctrine à la protection des partenaires européens) mais cohérent avec defense-003. Valeur suggérée : −1 (citation seulement rapportée ; la valeur retenable repose sur defense-003).'}
+  statedAt: {date: 2026-07-18, precision: day}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-defense-005
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: defense
+  question: defense-armes-ukraine
+  qualification: NO_DIRECT_EVIDENCE
+  quoteStatus: VERIFIED_QUOTE
+  quote: En Ukraine, agir pour créer un cadre diplomatique permettant d'obtenir un cessez-le-feu, le retrait des troupes russes et l'ouverture de négociations pour une paix durable reposant notamment sur des garanties de sécurité collective, entre belligérants et avec le reste de l'Europe
+  context: 'Programme « L''Avenir en commun 2027 », chapitre « Une France indépendante au service de la paix » : la seule mesure du chapitre sur l''Ukraine est diplomatique (cessez-le-feu, retrait des troupes russes, négociations, garanties de sécurité collective, OSCE).'
+  verificationNotes: Phrase retrouvée mot pour mot dans le texte en cache. Le mot « armes » n'apparaît à propos de l'Ukraine dans aucun des 46 textes en cache de la personnalité ; aucune mesure de livraison ni de cessation de livraisons.
+  source: jean-luc-melenchon-aec-un-monde-ordonne-ch2
+  publisher: melenchon2027.fr (programme L'Avenir en commun 2027)
+  locator: {kind: passage, value: 'chapitre « Assumer l''indépendance de la France dans le monde », rubrique « Renforcer l''ONU pour faire vivre un monde ordonné » / mesures sur l''Ukraine (liste des mesures géopolitiques)'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale: {sourceQuality: 'Programme officiel publié sur le site de la candidature, lu dans le texte en cache.', interpretation: 'La mesure porte sur un cadre diplomatique, sans lien direct avec la livraison d''armes supplémentaires : NO_DIRECT_EVIDENCE. Pas de valeur suggérée. Programme présenté par l''intéressé : l''introduction (source jean-luc-melenchon-aec-introduction) se termine par « Je me présente devant elle avec ce programme, et une équipe prête à l''appliquer » ; rédaction à la première personne du pluriel, attribution retenue avec confiance HIGH pour un document de campagne officiellement publié sur le site de sa candidature.'}
+  statedAt: {date: 2026-11-06, precision: day}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-economie-001
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: economie
+  question: economie-alleger-regles-entreprises
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Accorder aux comités d'entreprise un droit de veto suspensif sur les plans de licenciements, les projets de cession, y compris de holdings, et de nouveaux droits de contrôle sur les finances de leur entreprise
+  context: Programme « L'Avenir en commun 2027 », chapitre « L'ère d'un nouveau collectivisme ». La rubrique ajoute notamment un droit de préemption des salariés, des droits de vote de défiance à l'égard des dirigeants, une représentation d'au moins un tiers des salariés dans les instances des grandes entreprises. Aucune mesure d'allègement des règles de création ou de gestion des entreprises n'a été trouvée dans les chapitres économiques en cache.
+  verificationNotes: 'Phrase retrouvée mot pour mot dans le texte en cache. Lecture des chapitres économie 1 à 3 et du chapitre « Produire nous-mêmes pour répondre aux besoins » à la recherche de « simplification », « allègement », « formalités » : aucune occurrence.'
+  source: jean-luc-melenchon-aec-economie-ch1
+  publisher: melenchon2027.fr (programme L'Avenir en commun 2027)
+  locator: {kind: passage, value: 'rubrique « Reconnaître la citoyenneté dans l''entreprise et des droits nouveaux pour les salariés », 2e puce « Mesure clé »'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale: {sourceQuality: 'Programme officiel publié sur le site de la candidature, lu dans le texte en cache.', interpretation: 'Le programme renforce les règles de gestion (droits des salariés, veto suspensif, contrôle des finances) au lieu de les alléger : opposition déduite d''engagements contraires, partielle (ne vise pas les règles de création d''entreprise). Valeur suggérée : −1. Programme présenté par l''intéressé : l''introduction (source jean-luc-melenchon-aec-introduction) se termine par « Je me présente devant elle avec ce programme, et une équipe prête à l''appliquer » ; rédaction à la première personne du pluriel, attribution retenue avec confiance HIGH pour un document de campagne officiellement publié sur le site de sa candidature.'}
+  statedAt: {date: 2026-11-06, precision: day}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-economie-002
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: economie
+  question: economie-privatiser-audiovisuel-public
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Garantir l'indépendance, le pluralisme et le financement de l'audiovisuel public en instaurant une contribution audiovisuelle dédiée, universelle et progressive
+  context: Programme « L'Avenir en commun 2027 », chapitre « Le pouvoir au peuple ». Le même chapitre propose d'élire au Parlement les présidents de France Télévisions et de Radio France et de donner aux usagers des droits sur la gouvernance de l'audiovisuel public ; le chapitre « Humaniser par la culture et le sport » veut faire de l'audiovisuel public le premier financeur du cinéma français.
+  verificationNotes: Phrase retrouvée mot pour mot dans le texte en cache. Le mot « privatis- » n'apparaît à propos de l'audiovisuel dans aucun texte en cache ; l'opposition est donc seulement déduite.
+  source: jean-luc-melenchon-aec-6e-republique-ch1
+  publisher: melenchon2027.fr (programme L'Avenir en commun 2027)
+  locator: {kind: passage, value: 'rubrique médias de la section « Le pouvoir au peuple », mesures clés sur le pluralisme des médias (1re mesure sur l''audiovisuel public)'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale: {sourceQuality: 'Programme officiel publié sur le site de la candidature, lu dans le texte en cache.', interpretation: 'Garantie du financement et de la gouvernance publique de l''audiovisuel public, soit un engagement contraire à sa privatisation, sans déclaration explicite contre elle : opposition déduite d''un engagement contraire. Valeur suggérée : −1. Programme présenté par l''intéressé : l''introduction (source jean-luc-melenchon-aec-introduction) se termine par « Je me présente devant elle avec ce programme, et une équipe prête à l''appliquer » ; rédaction à la première personne du pluriel, attribution retenue avec confiance HIGH pour un document de campagne officiellement publié sur le site de sa candidature.'}
+  statedAt: {date: 2026-11-06, precision: day}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-economie-003
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: economie
+  question: economie-nationaliser-arcelormittal
+  qualification: EXPLICIT_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: Produire en France l'acier décarboné dont nous avons besoin pour la bifurcation écologique, notamment en nationalisant ArcelorMittal France
+  context: Programme « L'Avenir en commun 2027 », chapitre « Produire nous-mêmes pour répondre aux besoins », mesures de relocalisation et de protection des industries stratégiques. La mesure suivante crée une réserve stratégique nationale d'acier et de minerai.
+  verificationNotes: Phrase retrouvée mot pour mot dans le texte en cache ; seule occurrence d'ArcelorMittal dans les 46 textes en cache de la personnalité.
+  source: jean-luc-melenchon-aec-bifurcation-ch2
+  publisher: melenchon2027.fr (programme L'Avenir en commun 2027)
+  locator: {kind: passage, value: 'chapitre « Produire nous-mêmes pour répondre aux besoins », liste « Mesure clé » (mesure sur l''acier, après la relocalisation des secteurs stratégiques)'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale: {sourceQuality: 'Programme officiel publié sur le site de la candidature, lu dans le texte en cache.', interpretation: 'Soutien explicite, sous forme de mesure clé du programme, à la nationalisation d''ArcelorMittal France, ce qui couvre l''énoncé (activités françaises d''ArcelorMittal). Valeur suggérée : +2. Programme présenté par l''intéressé : l''introduction (source jean-luc-melenchon-aec-introduction) se termine par « Je me présente devant elle avec ce programme, et une équipe prête à l''appliquer » ; rédaction à la première personne du pluriel, attribution retenue avec confiance HIGH pour un document de campagne officiellement publié sur le site de sa candidature.'}
+  statedAt: {date: 2026-11-06, precision: day}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-international-001
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: international
+  question: international-reconnaissance-etat-palestine
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: UNVERIFIED_QUOTE
+  quote: La victoire morale est là mais on connaît la technique des annonces différées de Macron
+  context: 'Article de LCP du 25 juillet 2025, lendemain de l''annonce par Emmanuel Macron (24 juillet 2025) de la reconnaissance de l''État de Palestine en septembre 2025 : Mélenchon commente sur X, puis demande « Pourquoi en septembre et pas maintenant ? Et l''embargo sur les armes ? ». Réaction à l''annonce, non à la reconnaissance effective du 22 septembre 2025 ; aucune réaction personnelle de Mélenchon à la reconnaissance effective n''a été retrouvée.'
+  verificationNotes: 'Propos de Jean-Luc Mélenchon sur X rapportés entre guillemets par LCP ; message d''origine non ouvert : UNVERIFIED_QUOTE. Phrase retrouvée mot pour mot dans le texte en cache de l''article LCP.'
+  source: jean-luc-melenchon-etat-de-palestine-les-principales-reactions-a-l-annonce-de-m
+  publisher: LCP
+  locator: {kind: paragraph, value: 'rubrique « La gauche appelle à mettre fin au génocide en cours », paragraphe cité de Jean-Luc Mélenchon'}
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: DATED
+  period: annonce de la reconnaissance (juillet 2025)
+  rationale: {sourceQuality: Article de LCP rapportant un message publié sur X ; original non ouvert., interpretation: 'Jugement positif (« victoire morale ») sur la décision annoncée, assorti de réserves sur le calendrier différé et sur l''embargo sur les armes : soutien avec réserves à la décision, exprimé à l''annonce et non après l''acte. Valeur suggérée : +1 après vérification du message d''origine.'}
+  statedAt: {date: 2025-07-25, precision: day}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-international-002
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: international
+  question: international-sortir-marche-europeen-electricite
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: La sortie coordonnée du marché européen de l'énergie
+  context: 'Programme « L''Avenir en commun 2027 », chapitre « Se libérer du libéralisme en Europe » : liste des changements que la France cherchera à obtenir avec d''autres États (fin du resserrement monétaire de la BCE, suspension des règles des 3 %, sortie coordonnée du marché européen de l''énergie, harmonisation par le haut). La section précédente prévoit d''appliquer immédiatement le programme au niveau national et la désobéissance aux règles bloquantes. Le chapitre « Planification écologique » du même programme prévoit d''« annuler la libéralisation du marché de l''électricité et du gaz » (jean-luc-melenchon-aec-bifurcation-ch3).'
+  verificationNotes: Phrase retrouvée mot pour mot dans le texte en cache. Le plan Europe 2022 (jean-luc-melenchon-plan-europe-de-l-avenir-en-commun-2022-melenchon2027-fr-pdf, cas pratique n° 1) propose déjà de renationaliser l'énergie et de désobéir au droit européen de la concurrence.
+  source: jean-luc-melenchon-aec-europe
+  publisher: melenchon2027.fr (programme L'Avenir en commun 2027)
+  locator: {kind: passage, value: 'section « La construction d''un bloc de bifurcation en Europe », 3e puce de la liste des changements à obtenir en coalition'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale: {sourceQuality: 'Programme officiel publié sur le site de la candidature, lu dans le texte en cache.', interpretation: 'Soutien à une sortie du marché européen de l''énergie, qui inclut l''électricité, mais présentée comme coordonnée avec d''autres États et plus large que l''énoncé (énergie, non électricité seule) : soutien qualifié. Valeur suggérée : +1. Programme présenté par l''intéressé : l''introduction (source jean-luc-melenchon-aec-introduction) se termine par « Je me présente devant elle avec ce programme, et une équipe prête à l''appliquer » ; rédaction à la première personne du pluriel, attribution retenue avec confiance HIGH pour un document de campagne officiellement publié sur le site de sa candidature.'}
+  statedAt: {date: 2026-11-06, precision: day}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-democratie-001
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: democratie
+  question: democratie-champ-referendum-inchange
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Instaurer le référendum d'initiative citoyenne (RIC), par lequel les citoyens qui réunissent suffisamment de signatures peuvent révoquer des élus, proposer ou abroger une loi et modifier la Constitution
+  context: Programme « L'Avenir en commun 2027 », chapitre « Le pouvoir au peuple ». Le même chapitre rend le référendum obligatoire pour toute modification de la Constitution ou nouveau traité européen et convoque la Constituante par référendum (article 11).
+  verificationNotes: Phrase retrouvée mot pour mot dans le texte en cache.
+  source: jean-luc-melenchon-aec-6e-republique-ch1
+  publisher: melenchon2027.fr (programme L'Avenir en commun 2027)
+  locator: {kind: passage, value: 'section « Le pouvoir au peuple », première liste « Mesure clé » (1re mesure, instauration du RIC)'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale: {sourceQuality: 'Programme officiel publié sur le site de la candidature, lu dans le texte en cache.', interpretation: 'Le RIC proposé permet de proposer ou d''abroger une loi sans limite thématique annoncée : élargissement du champ du référendum législatif, par un instrument différent (initiative citoyenne) de l''article 11 visé par l''énoncé, donc opposition partielle à l''énoncé (champ limité aux sujets actuels). Valeur suggérée : −1. Programme présenté par l''intéressé : l''introduction (source jean-luc-melenchon-aec-introduction) se termine par « Je me présente devant elle avec ce programme, et une équipe prête à l''appliquer » ; rédaction à la première personne du pluriel, attribution retenue avec confiance HIGH pour un document de campagne officiellement publié sur le site de sa candidature.'}
+  statedAt: {date: 2026-11-06, precision: day}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-energie-001
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: energie
+  question: energie-supprimer-aides-solaire-eolien
+  qualification: NO_DIRECT_EVIDENCE
+  quoteStatus: VERIFIED_QUOTE
+  quote: 'Planifier le passage à 100 % d''énergies renouvelables avec un double mot d''ordre : sobriété et efficacité énergétiques'
+  context: 'Programme « L''Avenir en commun 2027 », chapitre « Les grands chantiers de la bifurcation écologique » : objectif de 100 % d''énergies renouvelables en 2060, sortie des fossiles avant 2050, fermeture programmée des centrales nucléaires, tarifs réglementés de l''énergie.'
+  verificationNotes: Phrase retrouvée mot pour mot dans le texte en cache. Aucune mesure sur les aides à la production d'électricité solaire et éolienne (ni maintien ni suppression) dans les 46 textes en cache.
+  source: jean-luc-melenchon-aec-bifurcation-ch3
+  publisher: melenchon2027.fr (programme L'Avenir en commun 2027)
+  locator: {kind: passage, value: 'rubrique « Organiser le 100 % d''énergies renouvelables », 1re mesure clé'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale: {sourceQuality: 'Programme officiel publié sur le site de la candidature, lu dans le texte en cache.', interpretation: 'Engagement en faveur des énergies renouvelables, sans propos sur le régime d''aides à la production : on n''en déduit aucune position sur l''énoncé (NO_DIRECT_EVIDENCE). Pas de valeur suggérée. Programme présenté par l''intéressé : l''introduction (source jean-luc-melenchon-aec-introduction) se termine par « Je me présente devant elle avec ce programme, et une équipe prête à l''appliquer » ; rédaction à la première personne du pluriel, attribution retenue avec confiance HIGH pour un document de campagne officiellement publié sur le site de sa candidature.'}
+  statedAt: {date: 2026-11-06, precision: day}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-fiscalite-001
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: fiscalite
+  question: fiscalite-baisse-impot-societes
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Refonder l'impôt sur les sociétés pour établir l'égalité devant l'impôt entre petites et moyennes entreprises (PME) et grands groupes ; instaurer un barème progressif et moduler l'impôt selon l'usage des bénéfices afin d'encourager leur réinvestissement plutôt que la distribution de dividendes
+  context: Programme « L'Avenir en commun 2027 », chapitre « Partager les richesses ». Le document de chiffrage « Comment nous allons remettre de l'ordre dans les comptes publics » (jean-luc-melenchon-comptes-publics-2027) compte « une réforme de l'impôt sur les sociétés (3 milliards) » parmi les recettes nouvelles et le rétablissement de la CVAE sur les grandes entreprises ; il relève un taux implicite de près de 24 % pour les PME contre 14,7 % pour les grandes entreprises.
+  verificationNotes: Phrase retrouvée mot pour mot dans le texte en cache. Les 3 milliards d'euros de la réforme de l'IS sont comptés en recettes dans le document de chiffrage (autre source du registre, non reprise comme corroboration car autre citation).
+  source: jean-luc-melenchon-aec-economie-ch2
+  publisher: melenchon2027.fr (programme L'Avenir en commun 2027)
+  locator: {kind: passage, value: 'rubrique « Faire la révolution fiscale », 2e puce « Mesure clé »'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale: {sourceQuality: 'Programme officiel publié sur le site de la candidature, lu dans le texte en cache.', interpretation: 'Réforme visant une progressivité et une hausse de recettes sur les grands groupes, sans baisse générale du taux ; un taux plus favorable aux PME n''est pas exclu par le texte : opposition à l''énoncé avec réserve. Valeur suggérée : −1. Programme présenté par l''intéressé : l''introduction (source jean-luc-melenchon-aec-introduction) se termine par « Je me présente devant elle avec ce programme, et une équipe prête à l''appliquer » ; rédaction à la première personne du pluriel, attribution retenue avec confiance HIGH pour un document de campagne officiellement publié sur le site de sa candidature.'}
+  statedAt: {date: 2026-11-06, precision: day}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-institutions-001
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Public Sénat
+  theme: institutions
+  question: institutions-supprimer-senat
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: 'Les pistes pour une VIe République: régime parlementaire, référendum d''initiative citoyenne, droit de révoquer des élus, suppression du Sénat'
+  context: 'Synthèse du programme de la présidentielle 2017 publiée par Public Sénat le 13 avril 2017 : texte du journaliste, non de Mélenchon. Le programme 2027 (chapitre « Le pouvoir au peuple ») et le livret « 6e République » de 2022 ne contiennent aucune mention de la suppression du Sénat.'
+  verificationNotes: Phrase retrouvée mot pour mot dans le texte en cache de l'article (texte de la rédaction, sans citation de l'intéressé).
+  source: jean-luc-melenchon-l-essentiel-du-programme-de-jean-luc-melenchon-public-senat
+  publisher: Public Sénat
+  locator: {kind: passage, value: rubrique « VIe République » de la synthèse du programme}
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: THIRD_PARTY_ATTRIBUTION
+  attributionConfidence: LOW
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2017
+  rationale: {sourceQuality: 'Synthèse journalistique d''un programme, texte de la rédaction ; secondaire.', interpretation: 'Piste de suppression du Sénat attribuée par un média au programme de 2017, sans citation de l''intéressé ni reprise trouvée dans les programmes de 2022 et 2027 : preuve de contexte historique, non retenable. Pas de valeur suggérée.'}
+  statedAt: {date: 2017-04-13, precision: day}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-defense-006
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: defense
+  question: defense-armes-ukraine
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: UNVERIFIED_QUOTE
+  quote: Ce soutien se matérialisera par une aide financière, et la livraison des armes et du matériel civil nécessaires à sa défense, sans que cela ne remette en cause la capacité d'action de nos armées
+  context: Article de LCP présentant le document de 13 pages de l'accord entre La France insoumise et Les Écologistes pour soutenir la candidature de Jean-Luc Mélenchon (annoncé le lundi 1er décembre 2026, à valider par les adhérents écologistes à la mi-décembre). Les deux partenaires promettent de « continuer de soutenir l'Ukraine » tant que « cette guerre d'agression ne s'arrêtera pas ».
+  verificationNotes: 'Citation de l''accord rapportée par LCP (le texte intégral de l''accord n''a pas été ouvert) : UNVERIFIED_QUOTE ; phrase retrouvée mot pour mot dans le texte en cache de l''article. L''article ne cite aucun propos personnel de Mélenchon sur les livraisons d''armes ; ses messages sur l''Ukraine lus par ailleurs (LCP du 10 novembre 2026, La Gazette du 18 novembre 2026) portent sur la cobelligérance et les référendums dans le Donbass.'
+  source: jean-luc-melenchon-presidentielle-legislatives-ukraine-6e-republique-ce-que-con
+  publisher: LCP
+  locator: {kind: paragraph, value: 'rubrique « Un soutien à l''Ukraine », paragraphe sur la nature du soutien'}
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: COALITION_POSITION
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale: {sourceQuality: Article de presse présentant un accord de coalition non encore validé ; texte de l'accord non ouvert., interpretation: 'Position d''une coalition (accord LFI-Écologistes), non d''une personne : continuation de la livraison d''armes tant que la guerre dure, avec la réserve de ne pas affecter la capacité d''action des armées ; ne dit pas « davantage ». Non retenable comme position personnelle ; l''adhésion de Mélenchon à ce texte est à arbitrer par un humain. Pas de valeur suggérée.'}
+  statedAt: {date: 2026-12-01, precision: day}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-institutions-002
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Paul Vannier
+  theme: institutions
+  question: institutions-supprimer-senat
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: On veut supprimer le Sénat, oui. On défend un projet de VIe République, via l'élection d'une constituante
+  context: 'Article de Public Sénat du 27 mars 2026 : propos de Paul Vannier, député LFI responsable des élections du mouvement. Le journaliste écrit que « conformément au programme de Jean-Luc Mélenchon, LFI a toujours pour objectif, si elle arrive au pouvoir… de supprimer la Haute assemblée » ; Vannier ajoute que, dans leur conception, la chambre serait « débarrassée du Sénat dans sa forme actuelle ». Un article de Public Sénat du 1er octobre 2026 écrit aussi que le programme présidentiel de Mélenchon « prévoit la suppression du Sénat » (lu par résumé de page, non enregistré) sans citer l''intéressé.'
+  verificationNotes: 'Phrase retrouvée mot pour mot dans le texte en cache. Le programme 2027 en cache (chapitres « Le pouvoir au peuple », « Libertés publiques et sûreté ») ne mentionne pas le Sénat : la mesure attribuée au programme par le journaliste n''a pas été retrouvée dans le texte officiel.'
+  source: jean-luc-melenchon-senatoriales-apres-sa-percee-aux-municipales-lfi-espere-fair
+  publisher: Public Sénat
+  locator: {kind: passage, value: 'rubrique « On veut supprimer le Sénat », propos de Paul Vannier'}
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PARTY_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale: {sourceQuality: Article de presse rapportant un entretien avec un responsable du mouvement., interpretation: 'Position du mouvement LFI (propos de son responsable des élections), pas de Mélenchon : soutien à une suppression du Sénat « dans sa forme actuelle ». Non retenable comme position personnelle. Pas de valeur suggérée.'}
+  statedAt: {date: 2026-03-27, precision: day}
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: jean-luc-melenchon-immigration-001
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: immigration
+  question: immigration-regroupement-familial-ressources
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Rétablir la carte de séjour de dix ans comme titre de séjour de référence pour les étranger·es, respectant le droit au regroupement familial
+  context: 'Livret thématique « Migration » de L''Avenir en commun, édition 2022 (programme de Jean-Luc Mélenchon pour la présidentielle de 2022, republié sur melenchon2027.fr), section « 2. Assurer notre devoir d''humanité », liste de mesures. La même section pose « leur droit fondamental à une vie de famille » : « Notre mission collective est de respecter la dignité humaine des migrant·es et leur droit fondamental à une vie de famille ». Aucune mention de conditions de ressources.'
+  verificationNotes: 'Phrase retrouvée mot pour mot dans le texte en cache du PDF (extraction automatique : la puce voisine contient une coupure de mot « au- tomatique », non citée). Les chapitres du programme 2027 en cache (chapitre « Les nouvelles coopérations de la diplomatie altermondialiste », section migratoire) ne mentionnent pas le regroupement familial. Des amendements du groupe LFI de 2026 sur le regroupement familial figurent dans les résultats de recherche (documents de l''Assemblée nationale) mais Mélenchon n''est pas député et n''en est pas signataire : non retenus.'
+  source: jean-luc-melenchon-livret-de-l-union-populaire-2022-migration-melenchon2027-fr
+  publisher: melenchon2027.fr (livret L'Avenir en commun 2022, Migration)
+  locator:
+    kind: passage
+    value: section « 2. Assurer notre devoir d'humanité », liste de mesures (3e puce)
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel de 2022 publié par l'intéressé (livret de l'Union populaire), relu dans le texte en cache ; document d'une élection passée.
+    interpretation: 'Le livret promet une carte de dix ans « respectant le droit au regroupement familial » et rappelle un « droit fondamental à une vie de famille » : engagement contraire à un durcissement du regroupement familial, mais qui ne traite pas expressément des conditions de ressources. Programme de 2022 seulement, aucun propos de 2027 trouvé (paire à arbitrer : HISTORICAL_ONLY) ; opposition déduite d''un engagement contraire. Valeur suggérée : −1'
+  statedAt:
+    date: 2022
+    precision: year
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-immigration-002
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: immigration
+  question: immigration-amende-sejour-irregulier
+  qualification: AMBIGUOUS
+  quoteStatus: VERIFIED_QUOTE
+  quote: Cet amendement vise à dépénaliser le séjour irrégulier et donc à le faire rentrer dans le champ de l'article 131-13 du code pénal (champ contraventionnel).
+  context: 'Exposé sommaire de l''amendement n° 967 (Assemblée nationale, 12 avril 2018, séance publique, texte « IMMIGRATION ET DROIT D''ASILE - (N° 857) », après l''article 19 bis), présenté par Mme Ressiguier et 16 autres députés du groupe La France insoumise dont M. Mélenchon. Le dispositif réécrit l''article L. 624-1 du code de l''entrée et du séjour des étrangers et du droit d''asile : seul le maintien après un arrêté d''expulsion ou une interdiction judiciaire du territoire reste puni de prison ; l''étranger maintenu irrégulièrement après une reconduite à la frontière, une obligation de quitter le territoire ou une interdiction administrative du territoire « sera puni des peines d''amende prévues pour les contraventions de la cinquième classe ». Amendement rejeté.'
+  verificationNotes: 'Texte de l''amendement lu dans le PDF en cache ; des amendements au texte identique ont été cosignés le 24 novembre 2017 (n° CL31, texte n° 331), le 30 mars 2018 (n° CL620, texte n° 714), le 5 juillet 2018 (n° CL22, texte n° 1106) et le 20 juillet 2018 (n° 163, texte n° 1173) : lus dans les PDF de l''Assemblée, non enregistrés au registre (même position, même groupe, même objet).'
+  source: jean-luc-melenchon-amendement-n-967-au-projet-de-loi-immigration-et-droit-d-asi
+  publisher: Assemblée nationale (amendement)
+  locator:
+    kind: amendment
+    value: n° 967 (après l'article 19 bis), exposé sommaire
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: 'Cosignature, avec seize autres députés du groupe La France insoumise, de l''amendement n° 967 (12 avril 2018, XVe législature, séance publique, texte n° 857 « Immigration et droit d''asile », après l''article 19 bis) : réécriture de l''article L. 624-1 du CESEDA pour contraventionnaliser (amende de 5e classe) le maintien irrégulier après reconduite, OQTF ou interdiction administrative du territoire et ne garder la peine de prison que pour le maintien après expulsion ou interdiction judiciaire. Amendement rejeté ; il ne porte pas sur le séjour irrégulier en général. Cosignature de groupe : position personnelle de valeur pleine (décision du propriétaire).'
+  temporalRelevance: HISTORICAL
+  period: XVe législature (2017-2022)
+  rationale:
+    sourceQuality: Document de l'Assemblée nationale (amendement cosigné) relu dans le texte en cache ; acte d'une autre fonction (député) et d'une autre législature.
+    interpretation: 'Les cosignataires disent vouloir « dépénaliser » le séjour irrégulier, mais le dispositif maintient une amende de contravention de 5e classe pour l''étranger maintenu après mesure d''éloignement et ne vise que ce cas : l''amendement ne permet pas de conclure sur l''énoncé général (« le séjour irrégulier doit être sanctionné par une amende »), ni dans un sens ni dans l''autre. Acte de 2018. Pas de valeur suggérée.'
+  statedAt:
+    date: 2018-04-12
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-immigration-003
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: immigration
+  question: immigration-amende-sejour-irregulier
+  qualification: AMBIGUOUS
+  quoteStatus: VERIFIED_QUOTE
+  quote: Dépénaliser le séjour irrégulier
+  context: 'Livret « Migration » de L''Avenir en commun, édition 2022, section « 2. Assurer notre devoir d''humanité », liste de mesures : la puce complète est « Dépénaliser le séjour irrégulier et et abolir le placement en centres de rétention administrative des enfants et de leurs parents » (le « et » est doublé dans le PDF).'
+  verificationNotes: 'Fragment retrouvé mot pour mot dans le texte en cache du PDF. Le programme 2027 en cache ne reprend pas cette formule : il veut « Abroger les dernières lois sur l''asile et l''immigration, la circulaire dite « Retailleau » et l''ensemble des textes qui criminalisent les personnes étrangères et les personnes aidantes » (chapitre « Les nouvelles coopérations de la diplomatie altermondialiste »), sans parler d''amende. Les amendements cosignés en 2018 (jean-luc-melenchon-immigration-002) qualifient de « dépénalisation » le passage à une amende contraventionnelle.'
+  source: jean-luc-melenchon-livret-de-l-union-populaire-2022-migration-melenchon2027-fr
+  publisher: melenchon2027.fr (livret L'Avenir en commun 2022, Migration)
+  locator:
+    kind: passage
+    value: section « 2. Assurer notre devoir d'humanité », liste de mesures (6e puce)
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel de 2022 publié par l'intéressé (livret de l'Union populaire), relu dans le texte en cache ; document d'une élection passée.
+    interpretation: '« Dépénaliser » ne dit pas si une sanction administrative ou contraventionnelle (amende) demeure : les amendements de 2018 appellent « dépénalisation » le passage à une amende de 5e classe. Le livret ne dit ni qu''aucune sanction ne doit exister ni qu''une amende est acceptable. Programme de 2022. Pas de valeur suggérée.'
+  statedAt:
+    date: 2022
+    precision: year
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-immigration-004
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: immigration
+  question: immigration-asile-examen-hors-europe-v2
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Assumer notre devoir d'humanité envers les réfugiés en garantissant sans concession le droit d'asile
+  context: 'Programme « L''Avenir en commun 2027 », chapitre « Les nouvelles coopérations de la diplomatie altermondialiste », section « Pour une politique migratoire humaniste et réaliste », liste « Mesure clé ». La même liste prévoit : « Refuser l''application du pacte européen sur la migration et l''asile », « Garantir l''indépendance administrative de l''Office français de protection des réfugiés et apatrides (Ofpra) » et « Fermer les centres de rétention administrative (CRA) ».'
+  verificationNotes: 'Phrase retrouvée mot pour mot dans le texte en cache de la page. Aucune mention d''un examen des demandes d''asile hors de l''Union européenne, de centres ou de hubs hors UE dans les chapitres du programme en cache. Un compte rendu en anglais (Brussels Signal, juin 2026, non enregistré) prête à Mélenchon la critique d''un renvoi « directement vers des pays tiers » : traduction anglaise d''une déclaration non retrouvée, non reprise comme citation (FR-020).'
+  source: jean-luc-melenchon-aec-un-monde-ordonne-ch3
+  publisher: melenchon2027.fr (programme L'Avenir en commun 2027)
+  locator:
+    kind: passage
+    value: section « Pour une politique migratoire humaniste et réaliste », liste « Mesure clé » (7e puce)
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: Programme officiel « LAvenir en commun 2027 » publié sur le site de la candidature, lu dans le texte en cache.
+    interpretation: 'Le programme garantit « sans concession » le droit d''asile (examen par la France des demandes) et refuse le pacte européen, mais ne vise pas nommément l''examen des demandes dans des centres hors de l''Union : opposition déduite d''un engagement contraire, plus étroite que l''énoncé. Programme présenté par l''intéressé : l''introduction (source jean-luc-melenchon-aec-introduction) se termine par « Je me présente devant elle avec ce programme, et une équipe prête à l''appliquer » ; attribution retenue avec confiance HIGH pour un document de campagne officiellement publié sur le site de sa candidature (rédaction à la première personne du pluriel). Valeur suggérée : −1'
+  statedAt:
+    date: 2026-11-06
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-immigration-005
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: immigration
+  question: immigration-voies-legales-travail-ue
+  qualification: AMBIGUOUS
+  quoteStatus: VERIFIED_QUOTE
+  quote: Faciliter l'accès aux visas et instituer la carte de séjour de dix ans comme titre de séjour de référence
+  context: Programme « L'Avenir en commun 2027 », chapitre « Les nouvelles coopérations de la diplomatie altermondialiste », section « Pour une politique migratoire humaniste et réaliste », liste « Mesure clé » (1re puce). La même liste prévoit de « Régulariser les travailleurs, étudiants, parents d'enfants scolarisés sans papiers ».
+  verificationNotes: 'Phrase retrouvée mot pour mot dans le texte en cache. Le livret « Migration » de 2022 (en cache) critique le pacte européen qui « accrédite la politique d'' « immigration choisie », qui est absurde » et « réduit les migrant·es au statut de main-d''œuvre sous-payée » et propose d''« Assouplir les politiques de visas « au titre de l''asile » » : aucune demande d''ouverture de voies légales pour le travail au niveau de l''Union dans les textes lus. Un compte rendu en anglais (Brussels Signal, juin 2026) lui prête « We support granting legal status to all workers » : traduction anglaise, non reprise.'
+  source: jean-luc-melenchon-aec-un-monde-ordonne-ch3
+  publisher: melenchon2027.fr (programme L'Avenir en commun 2027)
+  locator:
+    kind: passage
+    value: section « Pour une politique migratoire humaniste et réaliste », liste « Mesure clé » (1re puce)
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: Programme officiel « LAvenir en commun 2027 » publié sur le site de la candidature, lu dans le texte en cache.
+    interpretation: 'Mesure nationale de facilitation des visas et de titre de dix ans : ni propre au travail, ni portée au niveau de l''Union européenne ; le programme et le livret de 2022 critiquent par ailleurs « l''immigration choisie ». Ne permet pas de conclure sur l''énoncé (ouverture par l''UE de voies d''immigration légale pour le travail). Programme présenté par l''intéressé : l''introduction (source jean-luc-melenchon-aec-introduction) se termine par « Je me présente devant elle avec ce programme, et une équipe prête à l''appliquer » ; attribution retenue avec confiance HIGH pour un document de campagne officiellement publié sur le site de sa candidature (rédaction à la première personne du pluriel). Pas de valeur suggérée.'
+  statedAt:
+    date: 2026-11-06
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-immigration-006
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: immigration
+  question: immigration-denoncer-accord-franco-algerien-1968
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: UNVERIFIED_QUOTE
+  quote: Le RN est l'ennemi personnel de millions de compatriotes. Il continue sans fin les guerres du passé.
+  context: Message publié par Jean-Luc Mélenchon sur X (@JLMelenchon) le 30 octobre 2025, après l'adoption à l'Assemblée nationale, par 185 voix contre 184, d'une proposition de résolution du Rassemblement national visant à dénoncer les accords franco-algériens de 1968. Le message complet, intégré dans l'article d'Algerie360, commence par « Honte au RN. » et continue par « L'Algérie, le Maroc, la Tunisie sont des nations soeurs de la France. Nos peuples ont tant de familles et d'amour en commun ! » avant la phrase citée et « Assez ! Assez de haine ! ».
+  verificationNotes: 'Tweet intégré (embed) dans l''article d''Algerie360, texte du message présent dans le cache mais coupé par un encart de newsletter après « Honte au RN. » et sans espace entre certaines phrases : seules les phrases contiguës sont citées. Message d''origine sur X non ouvert (authentification) : UNVERIFIED_QUOTE. Business News (Tunisie) reproduit le même texte ; Maghreb Émergent le reformule (« la honte du Rassemblement national », « Nos peuples sont unis par de nombreuses familles et un amour commun ») : variante non retenue, médias non indépendants du message. Le message ne mentionne ni l''accord de 1968 ni sa renégociation.'
+  source: jean-luc-melenchon-france-algerie-le-rn-s-en-prend-a-l-accord-de-1968-l-assembl
+  publisher: Algerie360 (message de @JLMelenchon intégré)
+  locator:
+    kind: paragraph
+    value: message intégré de @JLMelenchon (30 octobre 2025), après le paragraphe sur le contenu de l'accord de 1968
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: DATED
+  period: octobre 2025 (vote de la résolution du RN)
+  rationale:
+    sourceQuality: Article d'un média secondaire reproduisant un message publié sur X ; message d'origine non ouvert.
+    interpretation: 'Réaction au vote de la résolution du RN : « Honte au RN », rejet de la « haine » et des « guerres du passé » ; Mélenchon ne se prononce pas sur le contenu de l''accord de 1968 ni sur sa dénonciation ou renégociation. Opposition à la démarche du RN déduite de la réaction, plus étroite que l''énoncé ; message de plus de douze mois, non corroboré par un propos récent. Valeur suggérée : −1 (après vérification du message d''origine).'
+  statedAt:
+    date: 2025-10-30
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-immigration-007
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  qualification: NO_DIRECT_EVIDENCE
+  quoteStatus: UNVERIFIED_QUOTE
+  quote: Madame Le Pen a pour politique du logement le projet de faire des ghettos de riches
+  context: 'Article de LCP du 14 septembre 2026 sur les réactions aux propositions de Marine Le Pen en matière de logement (discours d''Hénin-Beaumont du 13 septembre 2026 : « priorité d''accès au logement social aux Français », abrogation de la loi SRU). L''article rapporte que Mélenchon a « fustigé » sur X le projet : « Madame Le Pen a pour politique du logement le projet de faire des ghettos de riches ». Le paragraphe qui le cite vise l''abrogation de la loi SRU ; la « priorité nationale » dans les HLM est traitée dans le paragraphe précédent par d''autres personnalités.'
+  verificationNotes: 'Message sur X non ouvert (authentification) : propos rapporté entre guillemets par LCP, phrase retrouvée mot pour mot dans le texte en cache : UNVERIFIED_QUOTE. Source enregistrée sous l''identifiant marine-le-pen-henin-beaumont-2026 (registre du candidat marine-le-pen, même URL) : le registre refuse de la dupliquer. Un site agrégateur (ÉlyséeScope) prête à Mélenchon une critique de la « priorité nationale » dans le logement : piste rejetée, non retrouvée dans une source primaire.'
+  source: marine-le-pen-henin-beaumont-2026
+  publisher: LCP
+  locator:
+    kind: paragraph
+    value: paragraphe sur la proposition d'abroger la loi SRU (réactions de responsables politiques)
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: Article de LCP rapportant un message publié sur X ; message d'origine non ouvert.
+    interpretation: 'La critique porte sur le projet de logement de Le Pen (en particulier l''abrogation de la loi SRU), non sur la priorité accordée aux Français pour l''attribution des logements sociaux : aucun lien direct avec l''énoncé. Pas de valeur suggérée.'
+  statedAt:
+    date: 2026-09-14
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-justice-001
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: justice
+  question: justice-arret-construction-prisons
+  qualification: AMBIGUOUS
+  quoteStatus: VERIFIED_QUOTE
+  quote: 'Sortir de la logique du tout carcéral, respecter la dignité et les droits des personnes privées de liberté : en finir avec la surpopulation carcérale par la mise en place d''un mécanisme contraignant de régulation carcérale'
+  context: Programme « L'Avenir en commun 2027 », chapitre « Libertés publiques et sûreté », section « Une politique de justice efficace », liste « Mesure clé ». La même phrase se poursuit par « et assurer aux personnes détenues les moyens de se réinsérer dans notre société ».
+  verificationNotes: Phrase retrouvée mot pour mot dans le texte en cache. Aucun chiffre de places de prison ni aucune mention d'un moratoire sur la construction ou d'un programme immobilier pénitentiaire dans les chapitres du programme en cache.
+  source: jean-luc-melenchon-aec-6e-republique-ch2
+  publisher: melenchon2027.fr (programme L'Avenir en commun 2027)
+  locator:
+    kind: passage
+    value: section « Une politique de justice efficace », liste « Mesure clé » (4e puce)
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: Programme officiel « LAvenir en commun 2027 » publié sur le site de la candidature, lu dans le texte en cache.
+    interpretation: 'Le programme traite la surpopulation par une régulation carcérale contraignante et la réinsertion, sans demander ni l''arrêt ni la poursuite de la construction de places : propos qui ne permet pas de conclure sur l''énoncé. Programme présenté par l''intéressé : l''introduction (source jean-luc-melenchon-aec-introduction) se termine par « Je me présente devant elle avec ce programme, et une équipe prête à l''appliquer » ; attribution retenue avec confiance HIGH pour un document de campagne officiellement publié sur le site de sa candidature (rédaction à la première personne du pluriel). Pas de valeur suggérée.'
+  statedAt:
+    date: 2026-11-06
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-justice-002
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: justice
+  question: justice-arret-construction-prisons
+  qualification: AMBIGUOUS
+  quoteStatus: VERIFIED_QUOTE
+  quote: la France doit rattraper son retard dans la création de centres pénitentiaires ouverts ; ceux-ci deviendront la norme
+  context: 'Livret « Justice » de L''Avenir en commun, édition 2022, rubrique « Dépasser l''horizon carcéral, promouvoir la réparation et la réinsertion » : « Nous conduirons par conséquent une politique de déflation pénale, et donc carcérale [...]. Enfin, parce qu''il faut également repenser la modalité même du dispositif carcéral, la France doit rattraper son retard dans la création de centres pénitentiaires ouverts ; ceux-ci deviendront la norme. »'
+  verificationNotes: Phrase retrouvée mot pour mot dans le texte en cache du PDF (la citation « déflation pénale, et donc carcérale » comporte une coupure de mot « car- cérale » dans le cache, d'où sa mise hors citation). Le livret demande aussi de « Rénover l'ensemble des structures pénitentiaires » et d'« Appliquer enfin le principe de l'encellulement individuel ».
+  source: jean-luc-melenchon-livret-de-l-union-populaire-2022-justice-melenchon2027-fr-pd
+  publisher: melenchon2027.fr (livret L'Avenir en commun 2022, Justice)
+  locator:
+    kind: passage
+    value: rubrique « Dépasser l'horizon carcéral, promouvoir la réparation et la réinsertion », dernière phrase du premier bloc de texte
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel de 2022 publié par l'intéressé (livret de l'Union populaire), relu dans le texte en cache ; document d'une élection passée.
+    interpretation: 'Le livret de 2022 prévoit de créer davantage de centres pénitentiaires ouverts tout en visant une déflation pénale et carcérale : il ne demande pas expressément d''arrêter la construction de nouvelles places, mais ne dit pas si ces centres s''ajoutent aux places existantes. Programme de 2022. Pas de conclusion sur l''énoncé ; pas de valeur suggérée.'
+  statedAt:
+    date: 2022
+    precision: year
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-justice-003
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: justice
+  question: justice-peines-minimales-recidive
+  qualification: NO_DIRECT_EVIDENCE
+  quoteStatus: VERIFIED_QUOTE
+  quote: il faut supprimer la limitation pour les récidivistes de l'accès aux aménagements de peine afin d'ainsi mieux assurer leur réinsertion
+  context: 'Exposé sommaire de l''amendement n° CL144 (Assemblée nationale, commission des lois, 30 octobre 2018, projet de loi de programmation 2018-2022 et de réforme pour la justice, texte n° 1349, article 45), présenté par M. Bernalicis et seize autres députés du groupe La France insoumise dont M. Mélenchon : « Pour le groupe de la France insoumise, il faut renforcer la possibilité pour le magistrat d''apprécier l''effet sur la peine de la circonstance aggravante de récidive dans le cadre d''un aménagement de peine ». Amendement « tombé ».'
+  verificationNotes: 'Texte lu dans le PDF en cache. Le même texte a été déposé en séance (n° 266 au texte n° 1396 le 14 novembre 2018 ; n° 764 au texte n° 1548 le 11 janvier 2019), sans cosignature nominative de Mélenchon dans l''extrait lu : non enregistrés.'
+  source: jean-luc-melenchon-amendement-n-cl144-au-projet-de-loi-de-programmation-2018-20
+  publisher: Assemblée nationale (amendement)
+  locator:
+    kind: amendment
+    value: n° CL144 (article 45), exposé sommaire
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: 'Cosignature, avec seize autres députés du groupe La France insoumise, de l''amendement n° CL144 (30 octobre 2018, XVe législature, commission des lois, texte n° 1349, article 45 du projet de loi de programmation 2018-2022 et de réforme pour la justice) : suppression de la limite d''accès des personnes en état de récidive légale aux aménagements de peine (art. 132-25 et 132-26 du code pénal). Amendement tombé ; il ne porte pas sur des peines minimales. Cosignature de groupe : position personnelle de valeur pleine (décision du propriétaire).'
+  temporalRelevance: HISTORICAL
+  period: XVe législature (2017-2022)
+  rationale:
+    sourceQuality: Document de l'Assemblée nationale (amendement cosigné) relu dans le texte en cache ; acte d'une autre fonction (député) et d'une autre législature.
+    interpretation: 'L''amendement défend l''individualisation de la peine des récidivistes (accès aux aménagements de peine), ce qui n''est pas se prononcer sur le rétablissement de peines minimales : propos sur le sujet des récidivistes mais sans lien direct avec l''énoncé. Pas de valeur suggérée.'
+  statedAt:
+    date: 2018-10-30
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-justice-004
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Groupe La France insoumise - Nouveau Front populaire (amendement présenté par M. Coulomme et d'autres députés du groupe)
+  theme: justice
+  question: justice-peines-minimales-recidive
+  qualification: EXPLICIT_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: La France insoumise est fermement opposée au principe des peines planchers, qui n'a pas de sens pour empêcher les comportements délictueux et la récidive.
+  context: Exposé sommaire de l'amendement n° 22 (Assemblée nationale, 20 juin 2025, proposition de loi n° 1586 « Instaurer des peines planchers pour les crimes et délits commis contre les membres de la force publique et les pompiers »), amendement de repli présenté par M. Coulomme et les autres députés du groupe LFI-NFP, au nom du groupe. Mélenchon n'est pas député depuis 2022 et ne figure pas parmi les signataires.
+  verificationNotes: Texte lu dans le PDF en cache. Position de groupe, de portée générale (« au principe des peines planchers ») bien que l'amendement porte sur un texte limité aux atteintes aux forces de l'ordre et aux pompiers.
+  source: jean-luc-melenchon-amendement-n-22-a-la-proposition-de-loi-instaurant-des-peine
+  publisher: Assemblée nationale (amendement)
+  locator:
+    kind: amendment
+    value: n° 22, exposé sommaire
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARLIAMENTARY_GROUP_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: XVIIe législature (2024-)
+  rationale:
+    sourceQuality: Document de l'Assemblée nationale relu dans le texte en cache ; position de groupe, non personnelle.
+    interpretation: 'Position d''opposition de principe aux peines planchers exprimée au nom du groupe parlementaire LFI-NFP : explicite sur l''énoncé, mais ce n''est pas un propos de Jean-Luc Mélenchon, qui n''est pas signataire ; ne vaut pas position personnelle (à arbitrer par un humain). Pas de valeur suggérée comme position personnelle.'
+  statedAt:
+    date: 2025-06-20
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-societe-001
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  qualification: AMBIGUOUS
+  quoteStatus: VERIFIED_QUOTE
+  quote: Venons-en aux enfants – problème compliqué, car la loi reconnaît à chaque parent le droit de transmettre ses valeurs à ses enfants, avec les pratiques qui les accompagnent.
+  transcript: official
+  context: 'Audition publique de Jean-Luc Mélenchon le 6 décembre 2025 par la commission d''enquête de l''Assemblée nationale sur les liens entre mouvements politiques et réseaux islamistes, en réponse au rapporteur Matthieu Bloch qui demandait s''il faisait une distinction selon que le voile est porté par une adulte, une adolescente ou une fillette. Il poursuit : « Je me suis posé la question à propos du voile. Est-il une obligation dans l''islam ? Non. », puis « C''est inextricable, monsieur le rapporteur », compare à la circoncision de jeunes enfants et conclut : « Je ne sais pas vous répondre, mais si vous avez des lumières, n''hésitez pas à nous les donner. »'
+  verificationNotes: Passages retrouvés mot pour mot dans le texte en cache du compte rendu officiel (PDF de l'Assemblée nationale, compte rendu n° 31, p. 15).
+  source: jean-luc-melenchon-commission-d-enquete-sur-les-liens-entre-mouvements-politiqu
+  publisher: Assemblée nationale (compte rendu officiel)
+  locator:
+    kind: page
+    value: 15 (folio imprimé « — 15 — »)
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: décembre 2025 (audition parlementaire)
+  rationale:
+    sourceQuality: Compte rendu officiel de l'Assemblée nationale d'une audition publique, relu dans le texte en cache.
+    interpretation: 'Mélenchon ne dit ni qu''il faut ni qu''il ne faut pas interdire le voile aux mineures : il constate un « problème compliqué », rappelle le droit des parents de transmettre leurs convictions, juge la question « inextricable » et dit ne pas savoir répondre. Propos qui ne permet pas de conclure sur l''énoncé. Pas de valeur suggérée.'
+  statedAt:
+    date: 2025-12-06
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-societe-002
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Matthieu Bloch (rapporteur, citant Jean-Luc Mélenchon)
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: UNVERIFIED_QUOTE
+  quote: vouloir interdire le voile aux filles de moins de 15 ans est une violence, une insulte, un mépris
+  transcript: official
+  context: 'Dans l''audition du 6 décembre 2025, le rapporteur Matthieu Bloch interroge Mélenchon sur l''évolution de sa position sur le voile : « Mais en 2025, dix ans plus tard, vous déclariez avoir changé de regard et estimiez que « vouloir interdire le voile aux filles de moins de 15 ans est une violence, une insulte, un mépris » ». Mélenchon ne conteste pas cette attribution dans sa réponse (voir jean-luc-melenchon-societe-001) mais ne la reprend pas non plus.'
+  verificationNotes: 'Propos attribué à Mélenchon par le rapporteur (phrase retrouvée mot pour mot dans le compte rendu en cache) ; le propos d''origine de 2025 (publication ou entretien, date et support non indiqués) n''a pas été retrouvé malgré cinq requêtes : UNVERIFIED_QUOTE, attribution par un tiers.'
+  source: jean-luc-melenchon-commission-d-enquete-sur-les-liens-entre-mouvements-politiqu
+  publisher: Assemblée nationale (compte rendu officiel)
+  locator:
+    kind: page
+    value: 13 (folio imprimé « — 13 », intervention du rapporteur)
+  sourceQuality: C_CONTEXTUAL_ONLY
+  attribution: THIRD_PARTY_ATTRIBUTION
+  attributionConfidence: MEDIUM
+  temporalRelevance: UNDETERMINED
+  period: 2025 (propos attribué)
+  rationale:
+    sourceQuality: Compte rendu officiel d'une audition ; le propos est cité par un tiers sans date ni support.
+    interpretation: 'Si le propos est exact, il s''oppose à l''interdiction du voile aux filles de moins de 15 ans, soit à une interdiction plus étroite que celle de l''énoncé (toutes les mineures) : opposition a fortiori, déduite et non vérifiée. Valeur suggérée : −1 (après avoir retrouvé le propos d''origine).'
+  statedAt: unknown
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-societe-003
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: societe
+  question: societe-signes-religieux-universite
+  qualification: NO_DIRECT_EVIDENCE
+  quoteStatus: VERIFIED_QUOTE
+  quote: Les adultes s'habillent comme ils l'entendent sauf si leur tenue venait à choquer par la nudité, ce qui n'est pas le cas du voile.
+  transcript: official
+  context: 'Audition publique du 6 décembre 2025 devant la commission d''enquête de l''Assemblée nationale, en réponse au rapporteur : il dit d''abord « C''est l''État qui est laïque en France, ce n''est pas la rue », puis, après la phrase citée, « La rue n''est pas laïque. En revanche, pour accomplir le service de l''État, ce n''est plus pareil : l''État est laïque ; dans ce cadre, personne ne met ni voile ni de chapeau quel qu''il soit. » Il évoque l''université plus loin pour défendre la liberté universitaire d''un enseignant poursuivi (« Il y a une liberté universitaire depuis Robert de Sorbon »), sans parler de signes religieux portés par des étudiants.'
+  verificationNotes: Passages retrouvés mot pour mot dans le texte en cache du compte rendu officiel (p. 14 pour la phrase citée ; p. 21 et 22 pour les propos sur l'université).
+  source: jean-luc-melenchon-commission-d-enquete-sur-les-liens-entre-mouvements-politiqu
+  publisher: Assemblée nationale (compte rendu officiel)
+  locator:
+    kind: page
+    value: 14 (folio imprimé « — 14 »)
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: décembre 2025 (audition parlementaire)
+  rationale:
+    sourceQuality: Compte rendu officiel de l'Assemblée nationale d'une audition publique, relu dans le texte en cache.
+    interpretation: 'Propos sur les adultes dans la rue et sur les agents du service de l''État, pas sur les étudiants à l''université : le principe énoncé (« les adultes s''habillent comme ils l''entendent ») n''est pas appliqué par lui aux étudiants ; aucune déclaration retrouvée sur l''interdiction des signes religieux à l''université. Aucun lien direct avec l''énoncé. Pas de valeur suggérée.'
+  statedAt:
+    date: 2025-12-06
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-societe-004
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: societe
+  question: societe-signes-religieux-competitions-sportives
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: PARAPHRASE
+  paraphrase: Selon Hespress, réagissant mercredi à la polémique sur le voile dans le sport (loi sur la démocratisation du sport, ministres du gouvernement Bayrou), Mélenchon juge le débat « misérable » et « lamentable », dénonce une « surenchère raciste » des ministres anti-voile et estime que la décision revient aux fédérations sportives (« ça dérange ou ça dérange pas »).
+  context: 'Article d''Hespress du 19 mars 2025 sur le voile dans le sport : après le vote par le Sénat d''une interdiction des signes religieux ostensibles dans les compétitions organisées par les fédérations, la ministre des Sports Marie Barsacq avait jugé l''interdiction « pas une priorité » et le Premier ministre avait recadré ses ministres ; l''article rapporte la réaction de Mélenchon lors d''un point de presse.'
+  verificationNotes: 'Reformulation d''un média marocain : seuls des fragments sont entre guillemets (« misérable », « lamentable », « surenchère raciste », « ça dérange ou ça dérange pas ») ; le point de presse d''origine n''a pas été retrouvé. Europe 1 rapporte le même propos mais renvoie une erreur HTTP 403 : page non consultable, non contournée.'
+  source: jean-luc-melenchon-france-le-port-du-voile-dans-le-sport-divise-la-scene-politi
+  publisher: Hespress
+  locator:
+    kind: paragraph
+    value: paragraphe « Réagissant à cette polémique, le leader de La France insoumise, Jean-Luc Mélenchon, réagi mercredi… »
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: DATED
+  period: mars 2025 (polémique sur le voile dans le sport)
+  rationale:
+    sourceQuality: Article d'un média secondaire étranger rapportant un point de presse ; propos d'origine non retrouvé.
+    interpretation: 'Opposition à une interdiction décidée par l''État (il renvoie la décision aux fédérations, qui pourraient donc encore interdire) : plus étroit que l''énoncé et rapporté sans citation complète ; propos de plus de douze mois. Valeur suggérée : −1 (après vérification de la déclaration d''origine).'
+  statedAt:
+    date: 2025-03-19
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-agriculture-001
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: agriculture
+  question: agriculture-alleger-normes-agricoles
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Planifier la réduction progressive des doses d'engrais et de pesticides, interdire immédiatement les plus dangereux (glyphosate, néonicotinoïdes) et l'importation de productions qui en contiennent
+  context: 'Programme « L''Avenir en commun 2027 », chapitre « Les nouveaux droits de l''espèce : protéger les biens communs », section « Pollutions : désempoisonner le monde », liste « Mesure clé ». La puce précédente demande de « Revenir sur l''affaiblissement des normes environnementales et des mécanismes de participation publique décidés lors du précédent quinquennat (décrets permettant aux préfets de déroger aux normes environnementales, par exemple) ».'
+  verificationNotes: 'Phrases retrouvées mot pour mot dans le texte en cache. Le programme propose aussi des « contrats de transition agroécologique sur plusieurs années aux agriculteurs, ouvrant droit à un accompagnement public » (chapitre « Les grands chantiers de la bifurcation », source jean-luc-melenchon-aec-bifurcation-ch2). Un article de Terre-net (non enregistré) rapporte un billet de blog de Mélenchon sur la colère agricole qui met en cause le libre-échange plutôt que les normes : texte du billet non retrouvé.'
+  source: jean-luc-melenchon-aec-gout-du-futur-ch1
+  publisher: melenchon2027.fr (programme L'Avenir en commun 2027)
+  locator:
+    kind: passage
+    value: 'section « Pollutions : désempoisonner le monde », liste « Mesure clé » (4e puce)'
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: Programme officiel « LAvenir en commun 2027 » publié sur le site de la candidature, lu dans le texte en cache.
+    interpretation: 'Le programme durcit les normes applicables aux intrants agricoles (réduction des doses, interdiction immédiate du glyphosate et des néonicotinoïdes et des importations qui en contiennent) et veut revenir sur l''affaiblissement des normes environnementales : engagement contraire à un allègement des normes environnementales imposées aux agriculteurs, sans viser nommément l''énoncé (opposition déduite). Programme présenté par l''intéressé : l''introduction (source jean-luc-melenchon-aec-introduction) se termine par « Je me présente devant elle avec ce programme, et une équipe prête à l''appliquer » ; attribution retenue avec confiance HIGH pour un document de campagne officiellement publié sur le site de sa candidature (rédaction à la première personne du pluriel). Valeur suggérée : −1'
+  statedAt:
+    date: 2026-11-06
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-securite-001
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: securite
+  question: securite-pouvoirs-polices-municipales
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Intégrer progressivement les polices municipales dans une police de proximité républicaine, formée aux exigences du service public, sous l'autorité fonctionnelle des maires et l'autorité hiérarchique de l'État, sans armes létales
+  context: Programme « L'Avenir en commun 2027 », chapitre « Libertés publiques et sûreté », section « Une police de proximité au service de la sûreté des citoyens », liste « Mesure clé ». La même liste prévoit de « recréer un corps spécifique de police judiciaire, indépendant et placé sous l'autorité des magistrats enquêteurs ».
+  verificationNotes: Phrase retrouvée mot pour mot dans le texte en cache. Aucune disposition sur des pouvoirs d'enquête judiciaire des polices municipales dans le programme ; des amendements LFI de 2026 sur le projet de loi sur les polices municipales (documents de l'Assemblée, non enregistrés) sont des positions du groupe et non de Mélenchon (non député).
+  source: jean-luc-melenchon-aec-6e-republique-ch2
+  publisher: melenchon2027.fr (programme L'Avenir en commun 2027)
+  locator:
+    kind: passage
+    value: section « Une police de proximité au service de la sûreté des citoyens », liste « Mesure clé » (2e puce)
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: Programme officiel « LAvenir en commun 2027 » publié sur le site de la candidature, lu dans le texte en cache.
+    interpretation: 'Le programme intègre les polices municipales dans une police de proximité nationale « sans armes létales » et place l''investigation judiciaire dans un corps spécifique de police judiciaire : voie contraire à l''alignement de leurs pouvoirs d''enquête sur ceux de la police nationale, sans viser nommément l''énoncé (opposition déduite d''un engagement contraire). Programme présenté par l''intéressé : l''introduction (source jean-luc-melenchon-aec-introduction) se termine par « Je me présente devant elle avec ce programme, et une équipe prête à l''appliquer » ; attribution retenue avec confiance HIGH pour un document de campagne officiellement publié sur le site de sa candidature (rédaction à la première personne du pluriel). Valeur suggérée : −1'
+  statedAt:
+    date: 2026-11-06
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: jean-luc-melenchon-securite-002
+  personality: jean-luc-melenchon
+  kind: POSITION
+  candidacyStatus: DECLARED
+  speaker: Jean-Luc Mélenchon
+  theme: securite
+  question: securite-pouvoirs-polices-municipales
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: La police de proximité n'aura pas vocation à faire des enquêtes judiciaires, sauf pour les gardes champêtres
+  context: 'Livret « Sécurité » de L''Avenir en commun, édition 2022, section « 1. Une police nationale de proximité au service de la population » : la liste « Pour ce faire nous allons » prévoit d''« Intégrer les polices municipales à la police nationale : environ 24 000 policières et policiers municipaux » et la phrase citée se poursuit par « qui deviendront des gardes environnementaux ».'
+  verificationNotes: 'Phrase retrouvée mot pour mot dans le texte en cache du PDF (extraction automatique : l''item précédent est suivi de « ww » dans le cache). Même ligne que le programme 2027 (jean-luc-melenchon-securite-001) : corroboration non indépendante (même auteur) ; enregistrée comme preuve distincte parce que la citation est différente.'
+  source: jean-luc-melenchon-livret-de-l-union-populaire-2022-securite-melenchon2027-fr-p
+  publisher: melenchon2027.fr (livret L'Avenir en commun 2022, Sécurité)
+  locator:
+    kind: passage
+    value: section « 1. Une police nationale de proximité au service de la population », liste « Pour ce faire nous allons », item suivant l'intégration des polices municipales
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel de 2022 publié par l'intéressé (livret de l'Union populaire), relu dans le texte en cache ; document d'une élection passée.
+    interpretation: 'Le livret de 2022 intègre les polices municipales à la police nationale de proximité, qui n''aura pas vocation à faire des enquêtes judiciaires : les policiers municipaux ainsi intégrés ne recevraient donc pas les pouvoirs d''enquête de la police judiciaire (opposition déduite d''un engagement contraire à l''énoncé). Programme de 2022 ; confirme la ligne du programme 2027. Valeur suggérée : −1'
+  statedAt:
+    date: 2022
+    precision: year
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-07-coeur-jean-luc-melenchon-lot-3-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12

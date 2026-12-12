@@ -1,0 +1,488 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis ; banque cœur 010, T018).
+# Bruno Retailleau, lot 3-a de la banque cœur : 18 questions cœur ouvertes (international, économie, fiscalité, institutions, démocratie, énergie, numérique, travail).
+id: 2026-12-07-coeur-bruno-retailleau-lot-3-a
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, campagne lot 3 (tâche T018), personnalité bruno-retailleau, thèmes international, economie, fiscalite, institutions, democratie, energie, numerique, travail (18 questions cœur ouvertes) : chercher une position personnelle qualifiée (propos, écrit signé, programme personnel de 2027, vote nominatif, amendement ou proposition de loi cosignés) ou documenter l''absence, dans les deux sens de polarité ; ne pas relancer les requêtes des 11 journaux antérieurs ; réutiliser si exploitables les deux sources du Projet Retailleau 2027 (mesures 08.09 et 01.04) enregistrées le 2026-12-07 par une tentative interrompue ; aucune écriture dans positions/, questions/, candidates, personnalites.yaml ni signalements.yaml ; pas de commit. Identifiant de journal conservé pour la cohérence du lot ; début effectif de la mission le 2026-12-08.'
+startedAt: '2026-12-08'
+completedAt: '2026-12-08'
+state: completed
+scope:
+  personalities:
+  - bruno-retailleau
+  themes:
+  - international
+  - economie
+  - fiscalite
+  - institutions
+  - democratie
+  - energie
+  - numerique
+  - travail
+  questions:
+  - international-aide-developpement-0-7
+  - international-renegocier-traites-competences
+  - international-quitter-commandement-otan
+  - international-utiliser-avoirs-russes-geles
+  - international-reconnaissance-etat-palestine
+  - international-sortir-marche-europeen-electricite
+  - economie-participations-etat-industrie
+  - economie-controle-rachats-etrangers
+  - economie-privatiser-audiovisuel-public
+  - economie-nationaliser-arcelormittal
+  - fiscalite-impot-fortune-retabli
+  - fiscalite-baisse-impot-societes
+  - institutions-autonomie-fiscale-collectivites
+  - institutions-supprimer-senat
+  - democratie-referendum-politique-immigration
+  - energie-petits-reacteurs-modulaires
+  - numerique-donnees-sante-hebergeurs-europeens
+  - travail-smic-au-dela-inflation
+queries:
+- at: '2026-12-08'
+  query: 'lecture préalable : data/recherche/preuves/bruno-retailleau.yaml (58 preuves), 11 journaux antérieurs de Retailleau (requêtes, lacunes, sources), questions/{international,economie,fiscalite,institutions,democratie,energie,numerique,travail}.yaml (18 énoncés), sources/bruno-retailleau.yaml, data/reports/banque-coeur.md, journaux du lot 3 (Zemmour, Lisnard) comme modèles'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-08'
+  query: 'vérification du cache des deux sources enregistrées le 2026-12-07 par la tentative interrompue (mesure 08.09 et mesure 01.04 du Projet Retailleau 2027) : textes partiels (953 et 1 506 caractères) mais authentiques, réutilisés sans ré-enregistrement'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-08'
+  query: 'recherche plein texte dans les caches de la FAQ du projet (4 418 caractères) et des sources Retailleau déjà enregistrées : petits réacteurs modulaires, référendum immigration, traités, impôt sur les sociétés, électricité'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: '2026-12-08'
+  query: 'https://www.avecretailleau.fr/sitemap.xml puis lecture en ligne des 144 pages de mesures du Projet Retailleau 2027 (thèmes institutions, travail, industrie-entreprises, électricité, IA, immigration, comptes publics, retraites…) et recherche plein texte : OTAN, Palestine, avoirs, fortune, Sénat, impôt sur les sociétés, autonomie fiscale, petits réacteurs modulaires, audiovisuel, ArcelorMittal, participation, rachat, Smic, aide au développement, référendum'
+  category: CAMPAIGN_SITE
+  tool: web_fetch
+- at: '2026-12-08'
+  query: https://www.avecretailleau.fr/projet/faq (lecture en ligne de la FAQ)
+  category: CAMPAIGN_SITE
+  tool: web_fetch
+- at: '2026-12-08'
+  query: Retailleau OTAN commandement intégré France quitter réintégration 2009 position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: '"Retailleau" OTAN "commandement intégré" OR "Alliance atlantique" candidat 2027 défense Europe entretien'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau avoirs russes gelés Euroclear financer Ukraine prêt de réparations
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau "avoirs russes" OR "actifs russes" Ukraine saisir confisquer Retailleau LR
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau reconnaissance État de Palestine Macron septembre 2025 "Retailleau"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau Palestine "reconnaissance" "Hamas" Macron "erreur" OR "faute" OR "cadeau" Retailleau déclaration
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: 'https://www.publicsenat.fr/actualites/international/reconnaissance-de-letat-de-palestine-par-macron-la-droite-fustige-la-duplicite-du-president-la-gauche-salue-une-decision-moralement-necessaire (25 juillet 2025 ; enregistré via data:source fetch) ; https://www.europe1.fr/international/reconnaissance-dun-etat-palestinien-comment-se-justifie-emmanuel-macron-les-reactions-politiques-en-france-765515 (page quasi vide, non exploitable) ; https://lcp.fr/index%2ephp/actualites/etat-de-palestine-les-principales-reactions-a-l-annonce-de-macron-391199 (lue : aucun propos de Retailleau)'
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-08'
+  query: https://www.senat.fr/scrutin-public/scr2021.html puis https://www.senat.fr/scrutin-public/2021/scr2021-59.html (scrutin n° 59 du 9 décembre 2021, proposition de résolution sur la solution à deux États et la reconnaissance d'un État palestinien ; enregistré via data:source fetch)
+  category: SENAT
+  tool: web_fetch
+- at: '2026-12-08'
+  query: Retailleau marché européen de l'électricité sortir "European Grid Package" nucléaire Bruxelles
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau Bardella sortie du marché européen de l'électricité "fausse piste" Retailleau X réponse
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: https://www.publicsenat.fr/actualites/politique/marche-europeen-de-lelectricite-sortie-ou-reforme-les-paradoxes-de-la-normalisation-du-rn (23 avril 2026 ; enregistré via data:source fetch)
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-08'
+  query: Retailleau "aide publique au développement" OR "0,7 %" budget Quai d'Orsay coupes APD Sénat Retailleau vote
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau programme "aide au développement" supprimer OR conditionner OR réduire "aide publique au développement" Afrique Retailleau 2027 projet
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau privatisation France Télévisions Radio France audiovisuel public privatiser fusion holding "Retailleau" 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau "audiovisuel public" "holding" OR "privatiser" OR "privatisation" France Télévisions Retailleau interview chaînes publiques redevance
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau ArcelorMittal nationalisation sidérurgie Dunkerque État "Retailleau" acier 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau sidérurgie acier ArcelorMittal Sénat nationalisation proposition de loi LR vote contre "nationaliser" Retailleau fév 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: https://www.senat.fr/scrutin-public/scr2025.html (liste des scrutins publics de la session 2025-2026) puis https://www.senat.fr/scrutin-public/2025/scr2025-202.html (scrutin n° 202 du 25 février 2026, nationalisation d'ArcelorMittal France ; enregistré via data:source fetch)
+  category: SENAT
+  tool: web_fetch
+- at: '2026-12-08'
+  query: 'balayage des intitulés des scrutins publics du Sénat (https://www.senat.fr/scrutin-public/scr2019.html à scr2026.html) : fortune, sociétés, collectivités, autonomie, audiovisuel, développement, Palestine, Ukraine, avoirs, OTAN, traités, électricité, nucléaire, santé, hébergeur, référendum, Sénat, participation, investissement, Smic, ArcelorMittal, nationalisation'
+  category: SENAT
+  tool: web_fetch
+- at: '2026-12-08'
+  query: Retailleau taxe Zucman impôt plancher milliardaires "Retailleau" rétablir ISF "fortune" refus
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau "ISF" OR "impôt sur la fortune" rétablir "actifs financiers" OR "IFI" Retailleau candidat 2027 fiscalité patrimoine
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: '"Retailleau" "taxe Zucman" contre "inconstitutionnelle" OR "illusion" OR "pas de nouvel impôt" ministre de l''Intérieur LR président déclaration'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: 'https://www.publicsenat.fr/actualites/politique/retailleau-juge-que-macron-sait-que-ses-declarations-sur-l-isf-sont-des-balivernes (17 octobre 2017 : réaction à une phrase de Macron sur l''ISF, aucune position sur un rétablissement) ; https://www.publicsenat.fr/actualites/economie/taxation-des-plus-riches-le-gouvernement-etudie-la-piste-dun-nouvel-impot-sur-le-patrimoine (lu : Retailleau « contre la taxe Zucman », sans citation)'
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-08'
+  query: Retailleau "impôt sur les sociétés" baisser le taux IS entreprises 2027 programme "Retailleau" fiscalité de production CVAE
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau "impôt sur les sociétés" "IS" baisse taux Les Républicains livret compétitivité 2026 "baisser l'impôt sur les sociétés"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: 'https://www.elyseescope.com/le-radar/bruno-retailleau-fiscalite-et-entreprises (agrégateur, 10 octobre 2026 : lu comme piste seulement) ; https://www.avecretailleau.fr/projet/mesure/reduire-de-60-le-handicap-fiscal-de-nos-entreprises-par (mesure 34, texte propre enregistré avec --from-file)'
+  category: CAMPAIGN_SITE
+  tool: web_fetch
+- at: '2026-12-08'
+  query: Retailleau "autonomie fiscale" OR "autonomie financière" collectivités territoriales décentralisation "Retailleau" maires impôts locaux Sénat
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau "ressources propres" OR "impôts locaux" OR "taxe d'habitation" collectivités "pouvoir de taux" OR "autonomie" Sénat président LR décentralisation Retailleau 2026 maires
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau "supprimer le Sénat" OR "suppression du Sénat" OR "bicamérisme" Sénat utile réforme Retailleau président LR Sénat "chambre haute"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau "réduire le nombre de parlementaires" OR "moins de parlementaires" OR "Sénat" réforme institutions Constitution programme 2027 "Retailleau" 49.3 septennat proportionnelle
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: 'https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle (3 septembre 2026, entretien au Figaro : référendum élargi à tout le domaine de la loi, RIP à 2,5 millions, « censurer la censure », bouclier constitutionnel ; aucun propos sur le Sénat ; lu, non enregistré)'
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-08'
+  query: Retailleau "renégocier" OR "renégociation" traités européens "Retailleau" "compétences" rendre aux États Europe projet 2027 subsidiarité
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau "traités européens" révision "Retailleau" candidat Europe "sommet" OR "Conseil européen" "traité" modifier compétences Commission "Retailleau" 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: 'https://www.touteleurope.eu/?p=329199 (« L''Europe des États de Bruno Retailleau », 4 décembre 2026 : lu, secondaire, non enregistré)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: '2026-12-08'
+  query: Retailleau vidéo candidature 12 février 2026 "référendum" immigration "grands textes de loi" TF1 20h "redonner la parole au peuple" transcription
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: https://www.publicsenat.fr/actualites/politique/referendum-sur-limmigration-primaute-du-droit-national-le-projet-de-bruno-retailleau-est-il-faisable (13 février 2026 ; enregistré via data:source fetch)
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-08'
+  query: https://www.publicsenat.fr/actualites/politique/immigration-cest-parce-que-cette-question-est-sensible-quil-faut-faire-un-referendum-demande-bruno-retailleau (24 mai 2023 ; enregistré via data:source fetch) ; https://www.avecretailleau.fr/projet/mesure/elargir-le-referendum-a-toute-la-matiere-legislative-et (mesure 01.01 ; enregistrée, cache partiel)
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-08'
+  query: Retailleau "petits réacteurs modulaires" OR SMR OR "Nuward" nucléaire financement État Retailleau 2026 candidat énergie
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau nucléaire "quatrième génération" OR "EPR2" OR "SMR" programme candidat Retailleau "réacteurs" annonce projet électricité 80 ans
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau "Health Data Hub" OR "données de santé" hébergement Microsoft souveraineté européen cloud souverain Retailleau
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau "souveraineté" santé données "cloud" "SecNumCloud" hôpitaux données patients hébergement européen projet Retailleau IA mesure
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau Smic revalorisation 1er janvier 2027 "Smic" candidat LR salaire minimum coup de pouce déclaration
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau Smic "Smic" "faillite" entreprises Lecornu coup de pouce AFP novembre 2026 Retailleau avertit
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: 'https://www.publicsenat.fr/actualites/politique/il-y-a-une-smicardisation-de-la-societe-francaise-alerte-bruno-retailleau (20 juin 2024 : propos sur la « smicardisation », aucun avis sur une hausse du Smic ; lu, non retenu)'
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-08'
+  query: Retailleau "nationalisation" OR "participation de l'État" OR "actionnaire" industrie stratégique Retailleau Vencorex OR Arcelor OR "Fincantieri" 2025 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau "État actionnaire" OR "golden share" OR "action spécifique" OR "participation de l'État" entreprises stratégiques Retailleau candidat 2027 industrie "Fonds France Production"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau "investissements étrangers" OR "rachat" entreprises stratégiques "contrôle des investissements" décret protéger Retailleau candidat 2026 souveraineté
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Retailleau Opella Sanofi OR "Doliprane" OR "Atos" OR "Stellantis" rachat étranger "Retailleau" protéger entreprises françaises ministre déclaration
+  category: NATIONAL_MEDIA
+  tool: web_search
+categoriesExplored:
+- EXISTING_CORPUS
+- NATIONAL_MEDIA
+- CAMPAIGN_SITE
+- SENAT
+- SPECIALIZED_PUBLICATIONS
+categoriesNotExplored:
+- category: SOCIAL_MEDIA
+  reason: 'Aucun accès au compte X de Retailleau (authentification, non contournée) : le message sur le marché de l''électricité n''est connu que par Public Sénat.'
+- category: TV_RADIO_DEBATES
+  reason: Enregistrements (20h de TF1 du 12 février 2026, franceinfo du 5 novembre 2026, vidéo de candidature) non écoutés ; aucune transcription officielle récupérable.
+- category: FULL_INTERVIEWS
+  reason: Entretien du Figaro du 3 septembre 2026 derrière paywall, non contourné ; connu par Public Sénat seulement.
+- category: PARLIAMENTARY_ARCHIVES
+  reason: 'Comptes rendus intégraux de séance du Sénat non dépouillés question par question : seuls les intitulés des scrutins publics (2019-2026) ont été balayés ; une intervention en séance sur ces questions n''est donc pas exclue.'
+- category: ASSEMBLEE_NATIONALE
+  reason: 'Retailleau est sénateur depuis 2004 (député en 1993-1997) : travaux de l''Assemblée hors du périmètre utile.'
+- category: EUROPEAN_PARLIAMENT
+  reason: Aucun mandat européen.
+exhaustive: false
+sourcesConsulted:
+- url: https://www.publicsenat.fr/actualites/politique/marche-europeen-de-lelectricite-sortie-ou-reforme-les-paradoxes-de-la-normalisation-du-rn
+  title: 'Marché européen de l’électricité : sortie ou réforme ? Les paradoxes de la normalisation du RN (Public Sénat, 23 avril 2026)'
+  outcome: retained
+  source: bruno-retailleau-marche-europeen-de-l-electricite-sortie-ou-reforme-les-parad
+- url: https://www.avecretailleau.fr/projet/mesure/decider-en-france-de-notre-production-d-electricite
+  title: Projet Retailleau 2027 — mesure 08.09 (enregistrée le 2026-12-07 par la tentative interrompue ; cache partiel de 953 caractères, réutilisée)
+  outcome: retained
+  source: bruno-retailleau-projet-retailleau-2027-mesure-08-09-decider-en-france-de-not
+- url: https://www.avecretailleau.fr/projet/mesure/investir-toutes-les-autorites-publiques-francaises-du
+  title: Projet Retailleau 2027 — mesure 01.04 (enregistrée le 2026-12-07 par la tentative interrompue ; cache partiel de 1 506 caractères, réutilisée)
+  outcome: retained
+  source: bruno-retailleau-projet-retailleau-2027-mesure-01-04-ecarter-le-droit-europee
+- url: https://www.avecretailleau.fr/projet/mesure/elargir-le-referendum-a-toute-la-matiere-legislative-et
+  title: 'Projet Retailleau 2027 — mesure 01.01 (nouvelle source ; cache partiel de 635 caractères, non utilisé comme citation : le passage sur l''immigration est absent du cache, voir bruno-retailleau-democratie-005)'
+  outcome: retained
+  source: bruno-retailleau-projet-retailleau-2027-mesure-01-01-ouvrir-le-referendum-a-t
+- url: https://www.avecretailleau.fr/projet/mesure/reduire-de-60-le-handicap-fiscal-de-nos-entreprises-par
+  title: Projet Retailleau 2027 — mesure 34 (nouvelle source, texte propre enregistré avec --from-file)
+  outcome: retained
+  source: bruno-retailleau-projet-retailleau-2027-mesure-34-reduire-de-60-le-handicap-f
+- url: https://www.avecretailleau.fr/projet/mesure/conditionner-visas-aides-et-accords-aux-reconduites
+  title: Projet Retailleau 2027 — mesure 130 (nouvelle source, texte propre enregistré avec --from-file)
+  outcome: retained
+  source: bruno-retailleau-projet-retailleau-2027-mesure-130-engager-un-rapport-de-forc
+- url: https://www.avecretailleau.fr/projet/faq#q9
+  title: 'Projet Retailleau 2027 — FAQ (déjà au registre, relue : Q4, Q6, Q8, Q10)'
+  outcome: retained
+  source: bruno-retailleau-faq-projet-retailleau-2027-reponses
+- url: https://www.dhnet.be/dernieres-depeches/2026/11/09/sans-latitude-lecornu-tente-de-repondre-a-la-colere-sociale-KWCY3XBQXBFR3JX7E55UFVXLVQ/
+  title: Dépêche AFP du 9 novembre 2026 sur le coup de pouce au Smic (déjà au registre, relue)
+  outcome: retained
+  source: bruno-retailleau-lecornu-donne-un-coup-de-pouce-au-smic-les-syndicats-entre-c
+- url: https://www.senat.fr/scrutin-public/2025/scr2025-202.html
+  title: Scrutin public n° 202 du 25 février 2026 au Sénat, nationalisation d'ArcelorMittal France (nouvelle source ; titre abrégé)
+  outcome: retained
+  source: bruno-retailleau-scrutin-public-n-202-du-25-fevrier-2026-au-senat-article-1er
+- url: https://www.senat.fr/scrutin-public/2021/scr2021-59.html
+  title: Scrutin public n° 59 du 9 décembre 2021 au Sénat, résolution sur la solution à deux États (nouvelle source ; titre abrégé)
+  outcome: retained
+  source: bruno-retailleau-scrutin-public-n-59-du-9-decembre-2021-au-senat-ensemble-de
+- url: https://www.publicsenat.fr/actualites/politique/referendum-sur-limmigration-primaute-du-droit-national-le-projet-de-bruno-retailleau-est-il-faisable
+  title: 'Référendum sur l’immigration, primauté du droit national : le projet de Bruno Retailleau est-il faisable ? (Public Sénat, 13 février 2026)'
+  outcome: retained
+  source: bruno-retailleau-referendum-sur-l-immigration-primaute-du-droit-national-le-p
+- url: https://www.publicsenat.fr/actualites/politique/immigration-cest-parce-que-cette-question-est-sensible-quil-faut-faire-un-referendum-demande-bruno-retailleau
+  title: 'Immigration : « C’est parce que cette question est sensible qu’il faut faire un référendum », demande Bruno Retailleau (Public Sénat, 24 mai 2023)'
+  outcome: retained
+  source: bruno-retailleau-immigration-c-est-parce-que-cette-question-est-sensible-qu-i
+- url: https://www.publicsenat.fr/actualites/international/reconnaissance-de-letat-de-palestine-par-macron-la-droite-fustige-la-duplicite-du-president-la-gauche-salue-une-decision-moralement-necessaire
+  title: 'Reconnaissance de l’Etat de Palestine par Macron : la droite fustige « la duplicité du président »… (Public Sénat, 25 juillet 2025)'
+  outcome: retained
+  source: bruno-retailleau-reconnaissance-de-l-etat-de-palestine-par-macron-la-droite-f
+- url: https://www.elyseescope.com/le-radar/bruno-retailleau-fiscalite-et-entreprises
+  title: 'ÉlyséeScope (agrégateur), « Bruno Retailleau : Fiscalité et Soutien aux Entreprises », 10 octobre 2026'
+  outcome: rejected
+  reason: 'Agrégateur : texte automatique sans citation ni source primaire ; piste seulement (lead de bruno-retailleau-fiscalite-002).'
+- url: https://votons-2027.fr/candidats/retailleau/programme/europe
+  title: votons-2027.fr (agrégateur), programme Retailleau, Europe
+  outcome: rejected
+  reason: Agrégateur apparu dans les résultats de recherche, non ouvert ; le texte primaire (mesures 01.04 et 08.09) est au registre.
+- url: https://www.touteleurope.eu/?p=329199
+  title: 'Toute l''Europe, « Programmes de la présidentielle 2027 : l''Europe des États de Bruno Retailleau », 4 décembre 2026'
+  outcome: rejected
+  reason: Source secondaire de contextualisation lue en entier ; elle cite le texte de la mesure 01.04 déjà au registre ; non enregistrée pour éviter une source inutilisée.
+- url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle
+  title: Public Sénat, 3 septembre 2026, réforme constitutionnelle (entretien au Figaro)
+  outcome: rejected
+  reason: Lu ; redondant avec l'article du 13 février 2026 et la FAQ pour le référendum sur l'immigration ; aucun propos sur le Sénat ; non enregistré.
+- url: https://www.publicsenat.fr/actualites/politique/retailleau-juge-que-macron-sait-que-ses-declarations-sur-l-isf-sont-des-balivernes
+  title: Public Sénat, 17 octobre 2017, « Retailleau juge que Macron « sait » que ses déclarations sur l'ISF sont des « balivernes » »
+  outcome: rejected
+  reason: Lu ; aucune position sur un rétablissement de l'ISF (réaction à une phrase sur les contreparties à la réforme de 2017) ; propos de 2017 hors sujet.
+- url: https://www.publicsenat.fr/actualites/economie/taxation-des-plus-riches-le-gouvernement-etudie-la-piste-dun-nouvel-impot-sur-le-patrimoine
+  title: Public Sénat, taxation des plus riches (2025)
+  outcome: rejected
+  reason: Lu ; mentionne l'opposition de Larcher et Retailleau à la taxe Zucman sans citation ; impôt voisin mais distinct de l'énoncé, non utilisé.
+- url: https://www.publicsenat.fr/actualites/politique/il-y-a-une-smicardisation-de-la-societe-francaise-alerte-bruno-retailleau
+  title: Public Sénat, 20 juin 2024, « Il y a une smicardisation de la société française »
+  outcome: rejected
+  reason: Lu ; constat sur les salaires rattrapés par le Smic, aucune position sur une hausse du Smic.
+- url: https://www.europe1.fr/international/reconnaissance-dun-etat-palestinien-comment-se-justifie-emmanuel-macron-les-reactions-politiques-en-france-765515
+  title: 'Europe 1, reconnaissance d''un État palestinien : les réactions politiques'
+  outcome: inaccessible
+  reason: La page n'a renvoyé aucun texte exploitable (protection anti-robot probable) ; non contournée.
+- url: https://lcp.fr/index%2ephp/actualites/etat-de-palestine-les-principales-reactions-a-l-annonce-de-macron-391199
+  title: LCP, réactions à l'annonce de la reconnaissance de la Palestine
+  outcome: rejected
+  reason: Lu ; aucun propos de Retailleau.
+evidenceAdded:
+- bruno-retailleau-international-001
+- bruno-retailleau-international-002
+- bruno-retailleau-international-003
+- bruno-retailleau-international-004
+- bruno-retailleau-international-005
+- bruno-retailleau-international-006
+- bruno-retailleau-democratie-004
+- bruno-retailleau-democratie-005
+- bruno-retailleau-democratie-006
+- bruno-retailleau-energie-003
+- bruno-retailleau-economie-005
+- bruno-retailleau-fiscalite-002
+- bruno-retailleau-travail-002
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: bruno-retailleau-economie-003
+  note: 'Aucune nouvelle preuve sur le contrôle des rachats étrangers : la seule preuve existante (STX France, 2017) reste la seule ; lacune HISTORICAL_ONLY.'
+- evidence: bruno-retailleau-economie-004
+  note: 'Idem pour les participations de l''État : preuve de 2017 conservée, aucune nouvelle source.'
+- evidence: bruno-retailleau-numerique-002
+  note: La mesure 10.01 (hébergement SecNumCloud des usages sensibles) est déjà utilisée pour la question des logiciels libres ; elle ne mentionne pas les données de santé et n'a pas été ré-enregistrée comme preuve pour numerique-donnees-sante-hebergeurs-europeens.
+- evidence: bruno-retailleau-travail-001
+  note: La dépêche AFP du 9 novembre 2026 y était citée en note sans être une preuve ; elle fait l'objet de bruno-retailleau-travail-002 (paraphrase, preuve distincte et plus récente), sans doublon de citation.
+verified:
+- bruno-retailleau-international-001
+- bruno-retailleau-international-002
+- bruno-retailleau-international-003
+- bruno-retailleau-international-004
+- bruno-retailleau-international-005
+- bruno-retailleau-international-006
+- bruno-retailleau-democratie-004
+- bruno-retailleau-democratie-005
+- bruno-retailleau-democratie-006
+- bruno-retailleau-energie-003
+- bruno-retailleau-economie-005
+- bruno-retailleau-fiscalite-002
+toVerify:
+- bruno-retailleau-international-001
+- bruno-retailleau-international-002
+- bruno-retailleau-international-003
+- bruno-retailleau-democratie-004
+- bruno-retailleau-travail-002
+contradictions: []
+gaps:
+- kind: NO_PERSONAL_POSITION
+  personality: bruno-retailleau
+  theme: international
+  question: international-aide-developpement-0-7
+  evidence:
+  - bruno-retailleau-international-004
+  note: 'Requêtes : « Retailleau "aide publique au développement" OR "0,7 %" budget Quai d''Orsay coupes APD Sénat Retailleau vote » ; « Retailleau programme "aide au développement" supprimer OR conditionner OR réduire "aide publique au développement" Afrique Retailleau 2027 projet ». Seule preuve : bruno-retailleau-international-004 (NO_DIRECT_EVIDENCE, mesure 130 du projet) : le candidat prévoit de « suspendre l''aide publique au développement et les avantages douaniers aux États défaillants » en matière de réadmissions, sans fixer de niveau global d''APD ni se référer à l''objectif de 0,7 %. Les résultats web (rapports du Sénat sur le PLF 2027, questions parlementaires, AFD) décrivent la baisse de la mission APD mais ne contiennent aucun propos de Retailleau ; les scrutins du Sénat sur la mission APD (PLF 2026 n° 110, 113 ; PLF 2027 n° 218) portent sur des amendements de crédits et n''ont pas été ouverts : ils ne portent pas sur l''objectif de 0,7 %. Aucune position supposée.'
+- kind: NO_PERSONAL_POSITION
+  personality: bruno-retailleau
+  theme: international
+  question: international-renegocier-traites-competences
+  evidence:
+  - bruno-retailleau-international-003
+  note: 'Requêtes : « Retailleau "renégocier" OR "renégociation" traités européens "Retailleau" "compétences" rendre aux États Europe projet 2027 subsidiarité » ; « Retailleau "traités européens" révision "Retailleau" candidat Europe "sommet" OR "Conseil européen" "traité" modifier compétences Commission "Retailleau" 2026 ». Seule preuve : bruno-retailleau-international-003 (NO_DIRECT_EVIDENCE, mesure 01.04 du projet) : le candidat veut interdire l''application du droit de l''Union hors compétences ou contraire à la Constitution, tout en maintenant que « le droit de l''Union restera au-dessus de nos lois » ; ni renégociation ni révision des traités n''y est demandée. La FAQ (Q4) classe la « révision constitutionnelle sur les sujets régaliens » parmi ce qui « se décide souverainement ». L''article de Toute l''Europe du 4 décembre 2026 (secondaire) indique que certaines propositions demanderaient l''accord des partenaires, voire une révision des traités, sans citer de propos du candidat sur ce point. En 2023, il proposait de déroger à la primauté du droit européen par une loi organique (Public Sénat, 24 mai 2023), là encore sans renégociation. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: bruno-retailleau
+  theme: international
+  question: international-quitter-commandement-otan
+  note: 'Requêtes : « Retailleau OTAN commandement intégré France quitter réintégration 2009 position » ; « "Retailleau" OTAN "commandement intégré" OR "Alliance atlantique" candidat 2027 défense Europe entretien ». Les résultats web (rapports et questions de l''Assemblée et du Sénat, diplomatie.gouv.fr, articles sur Le Pen et Mélenchon) ne contiennent aucun propos de Retailleau sur le commandement intégré de l''OTAN ; les 144 pages de mesures du projet (lues en ligne) et la FAQ ne mentionnent ni l''OTAN ni le commandement intégré ; aucun scrutin public du Sénat des sessions 2019 à 2026 n''a un intitulé relatif à l''OTAN. Aucune position supposée (ni neutralité ni opposition).'
+- kind: NOT_FOUND
+  personality: bruno-retailleau
+  theme: international
+  question: international-utiliser-avoirs-russes-geles
+  note: 'Requêtes : « Retailleau avoirs russes gelés Euroclear financer Ukraine prêt de réparations » ; « Retailleau "avoirs russes" OR "actifs russes" Ukraine saisir confisquer Retailleau LR ». Les résultats web (Euroclear, Belgique, Commission, lcp.fr, propositions de loi de députés dont celle de M. Mazaury, questions au gouvernement) ne mentionnent pas Retailleau ; les pages du projet et la FAQ ne contiennent pas « avoirs russes » dans un sens relatif à l''Ukraine (le mot « avoirs » n''apparaît que dans des mesures sans rapport : fraude, passeurs, recherche, éducation, IA) ; aucun scrutin du Sénat des sessions 2019 à 2026 n''a un intitulé sur les avoirs russes (n° 145 de la session 2025-2026 concerne l''agence de gestion des avoirs saisis et confisqués). Aucune position supposée.'
+- kind: HISTORICAL_ONLY
+  personality: bruno-retailleau
+  theme: international
+  question: international-reconnaissance-etat-palestine
+  evidence:
+  - bruno-retailleau-international-005
+  - bruno-retailleau-international-006
+  note: 'Requêtes : « Retailleau reconnaissance État de Palestine Macron septembre 2025 "Retailleau" » ; « Retailleau Palestine "reconnaissance" "Hamas" Macron "erreur" OR "faute" OR "cadeau" Retailleau déclaration ». Preuves : bruno-retailleau-international-005 (PERSONAL_ACTION, QUALIFIED_OPPOSITION, HISTORICAL) : vote « contre » de Retailleau, le 9 décembre 2021 au Sénat, à une proposition de résolution invitant à relancer une initiative internationale pour la solution à deux États et la reconnaissance d''un État palestinien (texte rejeté, groupe LR unanime) ; bruno-retailleau-international-006 (PARTY_POSITION, QUALIFIED_OPPOSITION, DATED) : réaction de LR du 25 juillet 2025 (« la reconnaissance de l''Etat palestinien en peut se faire à n''importe quel prix », écrit « le parti de Bruno Retailleau »). Aucun propos personnel de Retailleau sur la reconnaissance de septembre 2025 n''a été retrouvé (Public Sénat, Europe 1, LCP lus ; les résultats évoquent un refus de commenter en juillet 2025, non vérifié à la source). La paire reste ouverte : preuve personnelle ancienne et indirecte, preuve collective antérieure à la reconnaissance.'
+- kind: HISTORICAL_ONLY
+  personality: bruno-retailleau
+  theme: economie
+  question: economie-participations-etat-industrie
+  evidence:
+  - bruno-retailleau-economie-004
+  note: 'Requêtes : « Retailleau "nationalisation" OR "participation de l''État" OR "actionnaire" industrie stratégique Retailleau Vencorex OR Arcelor OR "Fincantieri" 2025 2026 » ; « Retailleau "État actionnaire" OR "golden share" OR "action spécifique" OR "participation de l''État" entreprises stratégiques Retailleau candidat 2027 industrie "Fonds France Production" ». Seule preuve : bruno-retailleau-economie-004 (QUALIFIED_SUPPORT, HISTORICAL, 29 mai 2017, STX France, préemption envisagée par l''État). Aucune déclaration de 2025-2026 sur les participations de l''État dans l''industrie : les résultats web portent sur l''APE, la golden share et le débat ArcelorMittal sans citer Retailleau ; le projet 2027 (mesure 44 « Fonds France Production » : subventions cofinancées par l''État, les régions et l''Union, sans prise de participation) ne traite pas de participations de l''État. Le vote de février 2026 sur la nationalisation d''ArcelorMittal (bruno-retailleau-economie-005) est rattaché à l''autre question. Aucune position supposée.'
+- kind: HISTORICAL_ONLY
+  personality: bruno-retailleau
+  theme: economie
+  question: economie-controle-rachats-etrangers
+  evidence:
+  - bruno-retailleau-economie-003
+  note: 'Requêtes : « Retailleau "investissements étrangers" OR "rachat" entreprises stratégiques "contrôle des investissements" décret protéger Retailleau candidat 2026 souveraineté » ; « Retailleau Opella Sanofi OR "Doliprane" OR "Atos" OR "Stellantis" rachat étranger "Retailleau" protéger entreprises françaises ministre déclaration ». Seule preuve : bruno-retailleau-economie-003 (QUALIFIED_SUPPORT, HISTORICAL, 29 mai 2017, STX France / Fincantieri, déclaration à l''AFP). Aucun propos récent : les résultats web décrivent le décret du 30 juillet 2026 sur le contrôle des investissements étrangers et le règlement européen de juin 2026 sans citer Retailleau ; aucune mesure du projet 2027 (144 pages lues) ne traite du contrôle des rachats par des investisseurs étrangers. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: bruno-retailleau
+  theme: economie
+  question: economie-privatiser-audiovisuel-public
+  note: 'Requêtes : « Retailleau privatisation France Télévisions Radio France audiovisuel public privatiser fusion holding "Retailleau" 2026 » ; « Retailleau "audiovisuel public" "holding" OR "privatiser" OR "privatisation" France Télévisions Retailleau interview chaînes publiques redevance ». Les résultats web (holding France Médias, rapport Alloncle, amendements RN et UDR, LCP, Politis) ne contiennent aucun propos de Retailleau sur la privatisation de l''audiovisuel public ; aucune mesure du projet ni de la FAQ ne mentionne l''audiovisuel public. Les scrutins publics du Sénat de 2024 sur la proposition de loi de réforme de l''audiovisuel public (holding, deuxième lecture n° 354 à 367) portent sur une fusion des sociétés publiques, non sur une privatisation, et n''ont pas été retenus. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: bruno-retailleau
+  theme: fiscalite
+  question: fiscalite-impot-fortune-retabli
+  note: 'Requêtes : « Retailleau taxe Zucman impôt plancher milliardaires "Retailleau" rétablir ISF "fortune" refus » ; « Retailleau "ISF" OR "impôt sur la fortune" rétablir "actifs financiers" OR "IFI" Retailleau candidat 2027 fiscalité patrimoine » ; « "Retailleau" "taxe Zucman" contre "inconstitutionnelle" OR "illusion" OR "pas de nouvel impôt" ministre de l''Intérieur LR président déclaration ». Les résultats web ne contiennent aucune déclaration de Retailleau sur un rétablissement de l''ISF ou d''un impôt sur la fortune incluant les actifs financiers. Lu : Public Sénat, 17 octobre 2017 (il juge « balivernes » une phrase de Macron sur les contreparties à la réforme ISF-IFI, sans position sur un rétablissement) ; Public Sénat, 2025 (« Gérard Larcher et Bruno Retailleau se sont tous les deux prononcés contre la taxe Zucman », sans citation de lui : impôt voisin mais distinct, non utilisé, FR-026). Aucune mesure du projet 2027 (144 pages lues) ne vise l''impôt sur la fortune ; aucun scrutin du Sénat de 2019 à 2026 n''a pour intitulé le rétablissement de l''ISF. Aucune position supposée.'
+- kind: NO_PERSONAL_POSITION
+  personality: bruno-retailleau
+  theme: fiscalite
+  question: fiscalite-baisse-impot-societes
+  evidence:
+  - bruno-retailleau-fiscalite-002
+  note: 'Requêtes : « Retailleau "impôt sur les sociétés" baisser le taux IS entreprises 2027 programme "Retailleau" fiscalité de production CVAE » ; « Retailleau "impôt sur les sociétés" "IS" baisse taux Les Républicains livret compétitivité 2026 "baisser l''impôt sur les sociétés" ». Seule preuve : bruno-retailleau-fiscalite-002 (NO_DIRECT_EVIDENCE, mesure 34 du projet) : allègement de plus de 25 milliards de cotisations patronales et près de 15 milliards d''impôts de production (C3S, CVAE, forfait social, CFE industrielle), sans mention du taux de l''IS ; une autre mesure inscrit une « hausse mécanique des recettes d''impôt sur les sociétés » en financement. Un agrégateur (ÉlyséeScope, 10 octobre 2026) prête au candidat une « réduction significative de l''impôt sur les sociétés » (taux cible de 20 % selon un résumé de recherche), sans citation ni source : piste rejetée. Les résultats web (rapports du Sénat, PLF 2026, surtaxe d''IS) ne contiennent aucun propos de Retailleau. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: bruno-retailleau
+  theme: institutions
+  question: institutions-autonomie-fiscale-collectivites
+  note: 'Requêtes : « Retailleau "autonomie fiscale" OR "autonomie financière" collectivités territoriales décentralisation "Retailleau" maires impôts locaux Sénat » ; « Retailleau "ressources propres" OR "impôts locaux" OR "taxe d''habitation" collectivités "pouvoir de taux" OR "autonomie" Sénat président LR décentralisation Retailleau 2026 maires ». Les résultats web (Maire-info, rapports du Sénat et de l''Assemblée, collectivites-locales.gouv.fr) traitent du débat sur l''autonomie fiscale et financière sans citer Retailleau ; aucune mesure du projet 2027 (144 pages lues : « Construire plus vite avec les maires », « Verser 9 000 euros aux communes par logement neuf », « Confier la voie professionnelle aux régions »…) ne porte sur le pouvoir de taux ou les ressources fiscales propres des collectivités ; les scrutins du Sénat de 2026 sur la simplification des normes des collectivités (n° 318 à 320) ne portent pas sur la fiscalité. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: bruno-retailleau
+  theme: institutions
+  question: institutions-supprimer-senat
+  note: 'Requêtes : « Retailleau "supprimer le Sénat" OR "suppression du Sénat" OR "bicamérisme" Sénat utile réforme Retailleau président LR Sénat "chambre haute" » ; « Retailleau "réduire le nombre de parlementaires" OR "moins de parlementaires" OR "Sénat" réforme institutions Constitution programme 2027 "Retailleau" 49.3 septennat proportionnelle ». Les résultats web (Public Sénat 2018-2026) ne contiennent aucun propos de Retailleau en faveur ou contre la suppression du Sénat ; lus : Public Sénat du 3 septembre 2026 (programme de réforme constitutionnelle : référendum, RIP, bouclier constitutionnel, sans propos sur le Sénat) et les pages de mesures du thème institutions (01.01 à 01.12). Les résultats évoquent, pour le quinquennat Macron, une défense du Sénat et de la réduction mesurée du nombre de parlementaires, non lue à la source ; ils ne portent pas sur une suppression. Aucune position supposée (ni neutralité ni opposition).'
+- kind: NOT_FOUND
+  personality: bruno-retailleau
+  theme: numerique
+  question: numerique-donnees-sante-hebergeurs-europeens
+  note: 'Requêtes : « Retailleau "Health Data Hub" OR "données de santé" hébergement Microsoft souveraineté européen cloud souverain Retailleau » ; « Retailleau "souveraineté" santé données "cloud" "SecNumCloud" hôpitaux données patients hébergement européen projet Retailleau IA mesure ». Les résultats web (Health Data Hub, SecNumCloud, questions parlementaires, Conseil d''État) ne contiennent aucun propos de Retailleau sur l''hébergement des données de santé. La mesure 10.01 du projet (déjà enregistrée, utilisée pour une autre question dans bruno-retailleau-numerique-002) impose un hébergement SecNumCloud sous juridiction européenne pour les seules applications d''IA régaliennes, des opérateurs d''importance vitale et des infrastructures critiques ; elle ne mentionne pas les données de santé (lecture en ligne de la page complète et recherche plein texte des 144 mesures : « santé » n''apparaît que dans des mesures sur les étudiants étrangers, le chômage, les démarches et les normes). Aucune position supposée.'
+signals: []

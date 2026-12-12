@@ -1,0 +1,400 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis ; banque cœur 010, T018).
+# Bruno Retailleau, lot 3-b de la banque cœur : 13 questions cœur ouvertes (immigration, transport, société, agriculture, santé, sécurité).
+id: 2026-12-07-coeur-bruno-retailleau-lot-3-b
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, campagne lot 3 (tâche T018), personnalité bruno-retailleau, thèmes immigration, transport, societe, agriculture, sante, securite (13 questions
+  cœur ouvertes) : chercher une position personnelle qualifiée (propos, écrit signé, programme personnel de 2027, vote nominatif, amendement ou proposition de loi cosignés) ou documenter l''absence,
+  dans les deux sens de polarité ; ne pas relancer les requêtes des journaux antérieurs ; aucune écriture dans positions/, questions/, candidates, personnalites.yaml ni signalements.yaml ; pas
+  de commit. Identifiant de journal conservé pour la cohérence du lot ; début effectif de la mission le 2026-12-12.'
+startedAt: '2026-12-12'
+completedAt: '2026-12-12'
+state: completed
+scope:
+  personalities:
+  - bruno-retailleau
+  themes:
+  - immigration
+  - transport
+  - societe
+  - agriculture
+  - sante
+  - securite
+  questions:
+  - immigration-regroupement-familial-ressources
+  - immigration-ame-soins-urgents
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - transport-petites-lignes-maintenues
+  - transport-autoroutes-concedees-v2
+  - transport-subventionner-fret-ferroviaire
+  - transport-concurrence-ferroviaire
+  - societe-interdire-voile-mineures-espace-public
+  - societe-signes-religieux-competitions-sportives
+  - agriculture-prix-plancher-agricoles
+  - sante-centres-sante-publics
+  - securite-recepisse-controles-identite
+queries:
+- at: '2026-12-12'
+  query: 'lecture préalable : data/recherche/preuves/bruno-retailleau.yaml (71 preuves), 12 journaux antérieurs de Retailleau (requêtes, lacunes, sources), questions/{immigration,transport,societe,agriculture,sante,securite}.yaml
+    (13 énoncés), sources/bruno-retailleau.yaml, journal -a du lot 3'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-12'
+  query: 'https://www.avecretailleau.fr/sitemap.xml puis lecture des 144 pages de mesures du Projet Retailleau 2027 et recherche plein texte : ferroviaire, SNCF, autoroute, fret, voile, signes
+    religieux, sportif, centres de santé, récépissé, contrôles d''identité, prix plancher, préférence nationale, AME, regroupement familial, 1968'
+  category: CAMPAIGN_SITE
+  tool: web_fetch
+- at: '2026-12-12'
+  query: 'pages du projet : mesure 11.10 « Rendre l''immigration familiale exceptionnelle », mesure 11.02 « Réduire les aides sociales accessibles aux étrangers », mesure 130 « Engager un rapport
+    de force avec les pays d''émigration », mesures 72 et 77 (logement social), mesure 06 (laïcité), mesure 58 (négociations commerciales agricoles) ; enregistrement des quatre pages utiles via
+    data:source fetch'
+  category: CAMPAIGN_SITE
+  tool: web_fetch
+- at: '2026-12-12'
+  query: Retailleau logement social priorité nationale Français attribution HLM étrangers
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau interdire le voile aux mineures espace public proposition de loi
+  category: SENAT
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau signes religieux sportifs compétitions interdire voile sport proposition de loi Sénat
+  category: SENAT
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau dénoncer accord franco-algérien 1968 déclaration
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau ouverture à la concurrence trains TER régions SNCF Sénat vote explication position sénateur
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau récépissé contrôles d'identité refus policiers discrimination ministre Intérieur
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau voile des mineures interdiction "Retailleau" Wauquiez Attal moins de 15 ans voile
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau centres de santé déserts médicaux médecins salariés département maisons de santé Retailleau propose
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Bruno Retailleau "voile" petites filles interdiction mineures entretien "je suis favorable" OR "il faut interdire" candidat LR 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau prix planchers agriculteurs Egalim loi Duplomb prix minimum garanti agriculteurs 2026 Retailleau programme agricole
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau fret ferroviaire OR "petites lignes" OR autoroutes concessions privatisées position Retailleau sénateur ministre
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau autoroutes concessions "rente" OR "nationaliser" OR "renationaliser" OR "sociétés d'autoroutes" taxe Sénat Retailleau
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau "petites lignes" train fermeture lignes ferroviaires Vendée La Roche-sur-Yon Retailleau défend
+  category: REGIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau SNCF "fret" aide État report modal camions Retailleau présidentielle transports ferroviaire programme
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau contrôle d'identité "récépissé" OR "traçabilité des contrôles" amendement Sénat vote LR contre récépissé
+  category: SENAT
+  tool: web_search
+- at: '2026-12-12'
+  query: proposition de loi Retailleau concessions autoroutières "durée endogène" Sénat texte déposé tarifs péages partage des bénéfices
+  category: SENAT
+  tool: web_search
+- at: '2026-12-12'
+  query: Les Républicains livret transports 2026 ferroviaire "petites lignes" "fret" concurrence SNCF propositions LR Retailleau
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau "ouvrir à la concurrence" OR "ouverture à la concurrence" SNCF TGV TER Pays de la Loire région Retailleau 2019 appel d'offres
+  category: REGIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau candidat 2027 propositions santé "déserts médicaux" "centres de santé" OR "médecins salariés" OR "maisons de santé" entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau "aide médicale d'État" supprimer 2026 "aide médicale d'urgence" candidat entretien AME suppression promesse
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Région Pays de la Loire communiqué décembre 2016 Bruno Retailleau expérimentation ouverture à la concurrence TER "Retailleau" "concurrence" déclaration président de Région
+  category: REGIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau "préférence nationale" logement social OR HLM OR "priorité aux Français" Retailleau refuse OR favorable 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Retailleau agriculteurs "prix" rémunération "garantir" OR "plancher" OR "coûts de production" Egalim programme présidentielle 2027 agriculture annonce
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: https://www.senat.fr/leg/ppl23-376.html et https://www.senat.fr/leg/ppl21-273.html (propositions de loi sur la laïcité dans le sport, 2024 et 2021 ; enregistrées via data:source fetch)
+  category: SENAT
+  tool: web_fetch
+- at: '2026-12-12'
+  query: https://www.publicsenat.fr/actualites/international/immigration-le-ministre-de-linterieur-bruno-retailleau-favorable-a-la-denonciation-de-laccord-franco-algerien-de-1968 (28 novembre
+    2024 ; enregistré via data:source fetch) ; https://www.vie-publique.fr/discours/296450-bruno-retailleau-27112024-politique-de-limmigration (JavaScript exigé, texte non obtenu)
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-12'
+  query: 'https://www.senat.fr/leg/ppl24-701.html (PPL Boyer sur les signes religieux des mineurs, 2025 : Retailleau non signataire) ; https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b2338_rapport-fond.pdf
+    (rapport sur la PPL n° 2167 : aucune mention de Retailleau) ; https://www.senat.fr/scrutin-public/scr2020.html, scr2020-98 et scr2020-99, amendements n° 150 et n° 290 au projet de loi sur
+    le respect des principes de la République (31 mars 2021 : ne portent pas sur le voile des mineures)'
+  category: SENAT
+  tool: web_fetch
+- at: '2026-12-12'
+  query: 'https://www.publicsenat.fr/article/parlementaire/l-interdiction-du-port-du-voile-par-les-mineures-dans-l-espace-public-votee (31 mars 2021 ; enregistré via data:source fetch) ; articles
+    de Public Sénat sur le voile (« double langage » du gouvernement, 2020 ; « Frères musulmans : quand le Sénat votait… », 2025)'
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-12'
+  query: https://www.senat.fr/leg/ppl20-376.html et https://www.senat.fr/leg/exposes-des-motifs/ppl20-376-expose.html (proposition de loi n° 376 (2020-2021) sur les concessions autoroutières ;
+    enregistrées via data:source fetch)
+  category: SENAT
+  tool: web_fetch
+- at: '2026-12-12'
+  query: 'https://www.lejournaldesentreprises.com/article/les-lignes-ter-ouvertes-la-concurrence-des-2019-96446 (8 décembre 2016 ; enregistré via data:source fetch) ; https://www.deplacementspros.com/Les-Pays-de-Loire-veulent-ouvrir-les-rails-a-la-concurrence-greve-des-TER-chaque-semaine_a40931.html
+    (protection anti-robot, non contournée) ; https://france3-regions.franceinfo.fr/pays-de-la-loire/pays-loire-ter-region-se-prepare-ouverture-concurrence-1757287.html (2 décembre 2019, lu :
+    aucun propos de Retailleau)'
+  category: REGIONAL_MEDIA
+  tool: web_fetch
+categoriesExplored:
+- EXISTING_CORPUS
+- CAMPAIGN_SITE
+- NATIONAL_MEDIA
+- REGIONAL_MEDIA
+- SENAT
+- ASSEMBLEE_NATIONALE
+- PARTY_SITE
+categoriesNotExplored:
+- category: TV_RADIO_DEBATES
+  reason: Aucune transcription officielle d'émission récupérable ; enregistrements non écoutés (la mission n'écoute pas l'audio).
+- category: FULL_INTERVIEWS
+  reason: Entretiens de presse (Figaro, JDD) derrière paywall ou sans transcription accessible ; non contournés.
+- category: SOCIAL_MEDIA
+  reason: Comptes sous authentification, non consultés.
+- category: PARLIAMENTARY_ARCHIVES
+  reason: Comptes rendus intégraux de séance du Sénat non dépouillés question par question ; seuls les scrutins publics de la session 2020-2021 (liste, n° 98 et 99) ont été ouverts.
+- category: EUROPEAN_PARLIAMENT
+  reason: Aucun mandat européen.
+exhaustive: false
+sourcesConsulted:
+- url: https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle
+  title: Projet Retailleau 2027 — mesure 11.10 Rendre l'immigration familiale exceptionnelle
+  outcome: retained
+  source: bruno-retailleau-projet-retailleau-2027-mesure-11-10-rendre-l-immigration-fam
+- url: https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers
+  title: Projet Retailleau 2027 — mesure 11.02 Réduire les aides sociales accessibles aux étrangers
+  outcome: retained
+  source: bruno-retailleau-projet-retailleau-2027-mesure-11-02-reduire-les-aides-social
+- url: https://www.avecretailleau.fr/projet/mesure/conditionner-visas-aides-et-accords-aux-reconduites
+  title: Projet Retailleau 2027 — mesure 130 Engager un rapport de force avec les pays d'émigration (déjà au registre)
+  outcome: retained
+  source: bruno-retailleau-projet-retailleau-2027-mesure-130-engager-un-rapport-de-forc
+- url: https://www.avecretailleau.fr/projet/mesure/logement-social-priorite-aux-actifs-et-aux-familles
+  title: Projet Retailleau 2027 — mesure n° 72 Donner la priorité du logement social aux familles
+  outcome: retained
+  source: bruno-retailleau-projet-retailleau-2027-mesure-n-72-donner-la-priorite-du-log
+- url: https://www.avecretailleau.fr/projet/mesure/logement-social-priorite-aux-actifs-et-a-leurs-familles
+  title: 'Projet Retailleau 2027 — mesure n° 77 Logement social : priorité aux actifs et à leurs familles'
+  outcome: rejected
+  reason: 'Enregistrée mais texte en cache partiel (812 caractères, introduction seulement) : non utilisée ; le contenu de la page a été lu en ligne et reprend la mesure 72.'
+- url: https://www.senat.fr/leg/ppl23-376.html
+  title: Proposition de loi n° 376 (2023-2024) visant à assurer le respect du principe de laïcité dans le sport
+  outcome: retained
+  source: bruno-retailleau-proposition-de-loi-n-376-2023-2024-visant-a-assurer-le-respe
+- url: https://www.senat.fr/leg/ppl21-273.html
+  title: Proposition de loi n° 273 (2021-2022) visant à assurer le respect du principe de laïcité dans le sport
+  outcome: retained
+  source: bruno-retailleau-proposition-de-loi-n-273-2021-2022-visant-a-assurer-le-respe
+- url: https://www.publicsenat.fr/actualites/international/immigration-le-ministre-de-linterieur-bruno-retailleau-favorable-a-la-denonciation-de-laccord-franco-algerien-de-1968
+  title: 'Immigration : le ministre de l''Intérieur Bruno Retailleau favorable à la dénonciation de l''accord franco-algérien de 1968'
+  outcome: retained
+  source: bruno-retailleau-immigration-le-ministre-de-l-interieur-bruno-retailleau-favo
+- url: https://www.senat.fr/leg/ppl20-376.html
+  title: Proposition de loi n° 376 (2020-2021) tendant à assurer un partage équilibré des bénéfices imprévus générés par les concessions d'autoroutes
+  outcome: retained
+  source: bruno-retailleau-proposition-de-loi-n-376-2020-2021-tendant-a-assurer-un-part
+- url: https://www.senat.fr/leg/exposes-des-motifs/ppl20-376-expose.html
+  title: Proposition de loi n° 376 (2020-2021) relative aux bénéfices des concessions autoroutières — exposé des motifs
+  outcome: rejected
+  reason: 'Enregistré (titre approximatif) mais inutilisé : le texte complet de la PPL, qui porte les signataires et les articles, a été retenu à sa place.'
+- url: https://www.publicsenat.fr/article/parlementaire/l-interdiction-du-port-du-voile-par-les-mineures-dans-l-espace-public-votee
+  title: L'interdiction du port du voile par les mineures dans l'espace public votée par le Sénat
+  outcome: retained
+  source: bruno-retailleau-l-interdiction-du-port-du-voile-par-les-mineures-dans-l-espa
+- url: https://www.lejournaldesentreprises.com/article/les-lignes-ter-ouvertes-la-concurrence-des-2019-96446
+  title: Les lignes TER ouvertes à la concurrence dès 2019 ?
+  outcome: retained
+  source: bruno-retailleau-les-lignes-ter-ouvertes-a-la-concurrence-des-2019
+- url: https://www.senat.fr/leg/ppl24-701.html
+  title: Port de signes religieux par les mineurs (PPL n° 701, 2024-2025, Valérie Boyer)
+  outcome: rejected
+  reason: 'Lu : texte de Mme Boyer, Retailleau non signataire.'
+- url: https://www.assemblee-nationale.fr/dyn/17/rapports/cion_lois/l17b2338_rapport-fond.pdf
+  title: Rapport de la commission des lois sur la PPL n° 2167 (voile des mineures)
+  outcome: rejected
+  reason: 'Lu : aucune mention de Retailleau.'
+- url: https://www.deplacementspros.com/Les-Pays-de-Loire-veulent-ouvrir-les-rails-a-la-concurrence-greve-des-TER-chaque-semaine_a40931.html
+  title: Les Pays de Loire veulent ouvrir les rails à la concurrence, grève des TER chaque semaine
+  outcome: inaccessible
+  reason: Page protégée par un contrôle anti-robot (Cloudflare), non contourné.
+- url: https://www.vie-publique.fr/discours/296450-bruno-retailleau-27112024-politique-de-limmigration
+  title: Bruno Retailleau, 27 novembre 2024, politique de l'immigration
+  outcome: inaccessible
+  reason: 'La page exige JavaScript et cookies : texte non obtenu ; l''audition est connue par Public Sénat.'
+- url: https://www.elyseescope.com/questions/bruno-retailleau-priorite-nationale-logement
+  title: 'Bruno Retailleau et la priorité nationale pour le logement : une perspective critique'
+  outcome: rejected
+  reason: 'Agrégateur (piste seulement) : prête au candidat une priorité aux Français sans citer de propos ; non ouvert, non utilisé.'
+- url: https://votons-2027.fr/candidats/retailleau/programme/sante
+  title: Santé & social · présidentielle 2027 (votons-2027.fr)
+  outcome: rejected
+  reason: 'Agrégateur (piste seulement) : mesures sans rapport avec les centres de santé ; non utilisé.'
+- url: https://www.algerie360.com/bruno-retailleau-le-voile-est-un-drapeau-de-lislam-radical/
+  title: 'Bruno Retailleau : « le voile est un drapeau de l''islam radical »'
+  outcome: rejected
+  reason: Piste secondaire sur le voile en général (non spécifique aux mineures) ; non ouverte.
+evidenceAdded:
+- bruno-retailleau-immigration-013
+- bruno-retailleau-immigration-014
+- bruno-retailleau-immigration-015
+- bruno-retailleau-immigration-016
+- bruno-retailleau-immigration-017
+- bruno-retailleau-immigration-018
+- bruno-retailleau-societe-002
+- bruno-retailleau-societe-003
+- bruno-retailleau-transport-001
+- bruno-retailleau-transport-002
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: bruno-retailleau-agriculture-001
+  note: 'Position déjà enregistrée sur les prix planchers (EXPLICIT_OPPOSITION, Public Sénat, février 2024) : aucune nouvelle preuve ajoutée ; les deux nouvelles requêtes et les 144 mesures du
+    projet (la mesure 58 « Rééquilibrer les négociations commerciales » ne parle pas de prix plancher) n''ont rien apporté de plus récent.'
+- evidence: bruno-retailleau-immigration-005
+  note: 'Cosignature de la PPL n° 677 (2023) déjà enregistrée sur le regroupement familial : conservée telle quelle ; la mesure 11.10 du projet 2027 est ajoutée comme preuve distincte (immigration-013)
+    car il s''agit d''une autre source et d''un autre propos.'
+verified:
+- bruno-retailleau-immigration-013
+- bruno-retailleau-immigration-014
+- bruno-retailleau-immigration-015
+- bruno-retailleau-immigration-016
+- bruno-retailleau-immigration-017
+- bruno-retailleau-immigration-018
+- bruno-retailleau-societe-002
+- bruno-retailleau-societe-003
+- bruno-retailleau-transport-001
+toVerify:
+- bruno-retailleau-transport-002
+- 'Compte rendu intégral du Sénat du 30-31 mars 2021 (vote de l''amendement Delattre sur le voile des mineures) : mode de scrutin et vote de Retailleau, que Public Sénat dit positif en 2025 sans
+  référence.'
+- Compte rendu officiel de l'audition du ministre de l'Intérieur du 27 novembre 2024 (mission d'information du Sénat) pour confirmer la citation sur l'accord de 1968.
+- Sort des PPL n° 273 (2021-2022) et n° 376 (2023-2024) sur la laïcité dans le sport (votes du Sénat, dont celui de février 2025 évoqué dans la presse) et vote nominatif éventuel de Retailleau.
+- 'Texte en cache partiel des mesures 72 et 77 du projet : à ré-enregistrer avec le texte intégral (--from-file) si la banque en a besoin.'
+contradictions: []
+gaps:
+- kind: NO_PERSONAL_POSITION
+  personality: bruno-retailleau
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  evidence:
+  - bruno-retailleau-immigration-018
+  note: 'Requêtes : « Retailleau logement social priorité nationale Français attribution HLM étrangers » ; « Retailleau "préférence nationale" logement social OR HLM OR "priorité aux Français"
+    Retailleau refuse OR favorable 2026 ». Seule preuve : bruno-retailleau-immigration-018 (NO_DIRECT_EVIDENCE) : la mesure 72 du Projet Retailleau 2027 (relue en ligne, texte en cache partiel)
+    destine le logement social « à ceux qui travaillent » avec priorité renforcée aux familles, sans critère de nationalité ; la mesure 77 (thème Famille) est identique. Les résultats web portent
+    sur la priorité nationale défendue par le RN (LCP, SeLoger, amendements parlementaires) et sur un article d''ÉlyséeScope (agrégateur, piste seulement, non retenu) qui prête au candidat une
+    priorité aux Français sans citer de propos ; aucun propos ni acte de Retailleau sur une priorité de nationalité. Aucune position supposée.'
+- kind: NO_PERSONAL_POSITION
+  personality: bruno-retailleau
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  evidence:
+  - bruno-retailleau-societe-003
+  note: 'Requêtes : « Retailleau interdire le voile aux mineures espace public proposition de loi » ; « Retailleau voile des mineures interdiction "Retailleau" Wauquiez Attal moins de 15 ans voile
+    » ; « Bruno Retailleau "voile" petites filles interdiction mineures entretien "je suis favorable" OR "il faut interdire" candidat LR 2026 ». Seule preuve : bruno-retailleau-societe-003 (AMBIGUOUS,
+    2021) : intervention sur la recevabilité de l''amendement Delattre qui n''énonce pas de position sur l''interdiction. Les PPL de Valérie Boyer (Sénat n° 701, 2025) et de Laurent Wauquiez (Assemblée
+    n° 2167) ne sont pas signées par Retailleau ; aucun scrutin public nominatif sur l''amendement de 2021 trouvé (scrutins n° 98 et 99 du 30-31 mars 2021 sans rapport) ; un article de Public
+    Sénat de 2025 affirme qu''il avait voté l''amendement, sans référence vérifiable ; des propos sur le voile en général (« drapeau de l''islam radical », BFMTV, via algerie360.com, non ouvert)
+    ne visent pas les mineures. Aucune position supposée.'
+- kind: NO_PERSONAL_POSITION
+  personality: bruno-retailleau
+  theme: transport
+  question: transport-autoroutes-concedees-v2
+  evidence:
+  - bruno-retailleau-transport-001
+  note: 'Requêtes : « Retailleau autoroutes concessions "rente" OR "nationaliser" OR "renationaliser" OR "sociétés d''autoroutes" taxe Sénat Retailleau » ; « proposition de loi Retailleau concessions
+    autoroutières "durée endogène" Sénat texte déposé tarifs péages partage des bénéfices ». Seule preuve : bruno-retailleau-transport-001 (AMBIGUOUS, février 2021) : première signature de la
+    PPL n° 376 encadrant la rentabilité des concessions et permettant la résiliation sans indemnité ; le texte ne se prononce pas sur l''exploitant après la concession. Le Projet Retailleau 2027
+    (144 mesures lues) ne traite pas des autoroutes ; aucun propos de renationalisation ou de maintien trouvé. Aucune position supposée.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: bruno-retailleau
+  theme: transport
+  question: transport-concurrence-ferroviaire
+  evidence:
+  - bruno-retailleau-transport-002
+  note: 'Requêtes : « Retailleau ouverture à la concurrence trains TER régions SNCF Sénat vote explication position sénateur » ; « Retailleau "ouvrir à la concurrence" OR "ouverture à la concurrence"
+    SNCF TGV TER Pays de la Loire région Retailleau 2019 appel d''offres » ; « Région Pays de la Loire communiqué décembre 2016 Bruno Retailleau expérimentation ouverture à la concurrence TER
+    "Retailleau" "concurrence" déclaration président de Région ». Seule trace : intention rapportée sans citation par Le Journal des Entreprises (8 décembre 2016) d''expérimenter l''ouverture
+    à la concurrence de TER dès 2019 ; l''article de Déplacements Pros est derrière une protection anti-robot (non contournée) et le communiqué de la Région de 2016 n''a pas été retrouvé. Aucune
+    citation directe ni propos de candidat trouvé.'
+- kind: HISTORICAL_ONLY
+  personality: bruno-retailleau
+  theme: transport
+  question: transport-concurrence-ferroviaire
+  evidence:
+  - bruno-retailleau-transport-002
+  note: 'Requêtes : « Retailleau ouverture à la concurrence trains TER régions SNCF Sénat vote explication position sénateur » ; « Retailleau "ouvrir à la concurrence" OR "ouverture à la concurrence"
+    SNCF TGV TER Pays de la Loire région Retailleau 2019 appel d''offres ». La seule trace date de décembre 2016, comme président de la Région Pays de la Loire ; le rapport de la commission des
+    finances du Sénat de mai 2026 sur la concurrence ferroviaire et les communiqués de la Région de 2019 à 2022 ne contiennent aucun propos de Retailleau. Le Projet Retailleau 2027 ne traite pas
+    du rail (144 mesures lues).'
+- kind: NOT_FOUND
+  personality: bruno-retailleau
+  theme: transport
+  question: transport-petites-lignes-maintenues
+  note: 'Requêtes : « Retailleau "petites lignes" train fermeture lignes ferroviaires Vendée La Roche-sur-Yon Retailleau défend » ; « Les Républicains livret transports 2026 ferroviaire "petites
+    lignes" "fret" concurrence SNCF propositions LR Retailleau » ; « Retailleau fret ferroviaire OR "petites lignes" OR autoroutes concessions privatisées position Retailleau sénateur ministre
+    ». Lecture des 144 mesures du Projet Retailleau 2027 (aucune ne traite du ferroviaire) ; les résultats web sont des documents régionaux et parlementaires sans propos de Retailleau ; le livret
+    transports de LR n''a pas été retrouvé. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: bruno-retailleau
+  theme: transport
+  question: transport-subventionner-fret-ferroviaire
+  note: 'Requêtes : « Retailleau SNCF "fret" aide État report modal camions Retailleau présidentielle transports ferroviaire programme » ; « Retailleau fret ferroviaire OR "petites lignes" OR
+    autoroutes concessions privatisées position Retailleau sénateur ministre » ; « Les Républicains livret transports 2026 ferroviaire "petites lignes" "fret" concurrence SNCF propositions LR
+    Retailleau ». Lecture des 144 mesures du Projet Retailleau 2027 (la mesure sur les importations ne mentionne le fret qu''au sens du fret express) ; les résultats web sont des comptes rendus
+    de la commission d''enquête de l''Assemblée sur le fret ferroviaire et des questions écrites, sans propos de Retailleau. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: bruno-retailleau
+  theme: sante
+  question: sante-centres-sante-publics
+  note: 'Requêtes : « Retailleau centres de santé déserts médicaux médecins salariés département maisons de santé Retailleau propose » ; « Retailleau candidat 2027 propositions santé "déserts
+    médicaux" "centres de santé" OR "médecins salariés" OR "maisons de santé" entretien ». Lecture des 144 mesures du Projet Retailleau 2027 (aucune mention de centres de santé ni de médecins
+    salariés) ; les résultats web ne contiennent aucun propos de Retailleau sur ces centres (ÉlyséeScope et votons-2027.fr, agrégateurs, ne sont que des pistes sur d''autres mesures, non retenus)
+    ; la preuve bruno-retailleau-sante-005 (maisons de santé, régulation de l''installation) vise une autre question. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: bruno-retailleau
+  theme: securite
+  question: securite-recepisse-controles-identite
+  note: 'Requêtes : « Retailleau récépissé contrôles d''identité refus policiers discrimination ministre Intérieur » ; « Retailleau contrôle d''identité "récépissé" OR "traçabilité des contrôles"
+    amendement Sénat vote LR contre récépissé ». Résultats web : questions écrites de députés sur le récépissé, rapport de la commission des lois du Sénat de 2025 sur la PPL socialiste (rejetée
+    le 15 mai 2025, alors que Retailleau était ministre) et amendement n° 147 sans lien (lu : il porte sur l''information du maire) ; la réponse du ministère de l''Intérieur à la question n° 10613
+    ne mentionne pas le récépissé ; aucun propos ni acte personnel de Retailleau trouvé ; le Projet Retailleau 2027 (144 mesures lues) ne traite pas du récépissé. Aucune position supposée.'
+signals: []
