@@ -2,23 +2,23 @@
   "declared": 18,
   "target": 15,
   "size": 100,
-  "atTarget": 5,
-  "saturated": 13,
+  "atTarget": 7,
+  "saturated": 20,
   "distribution": {
-    "0": 1,
-    "1": 4,
-    "2": 2,
-    "3": 3,
-    "6": 1,
-    "7": 4,
-    "8": 17,
+    "3": 2,
+    "4": 2,
+    "5": 2,
+    "6": 2,
+    "7": 5,
+    "8": 15,
     "9": 9,
-    "10": 19,
-    "11": 12,
-    "12": 7,
+    "10": 10,
+    "11": 16,
+    "12": 10,
     "13": 8,
-    "14": 8,
-    "15": 5
+    "14": 12,
+    "15": 5,
+    "16": 2
   },
   "candidates": [
     {
@@ -85,27 +85,6 @@
       "open": 15
     },
     {
-      "id": "bruno-retailleau",
-      "known": 57,
-      "review": 8,
-      "exhausted": 29,
-      "open": 6
-    },
-    {
-      "id": "david-lisnard",
-      "known": 57,
-      "review": 12,
-      "exhausted": 24,
-      "open": 7
-    },
-    {
-      "id": "fabien-roussel",
-      "known": 57,
-      "review": 12,
-      "exhausted": 23,
-      "open": 8
-    },
-    {
       "id": "florian-philippot",
       "known": 59,
       "review": 0,
@@ -113,32 +92,32 @@
       "open": 17
     },
     {
+      "id": "bruno-retailleau",
+      "known": 65,
+      "review": 0,
+      "exhausted": 29,
+      "open": 6
+    },
+    {
+      "id": "david-lisnard",
+      "known": 69,
+      "review": 0,
+      "exhausted": 24,
+      "open": 7
+    },
+    {
+      "id": "fabien-roussel",
+      "known": 69,
+      "review": 0,
+      "exhausted": 23,
+      "open": 8
+    },
+    {
       "id": "eric-zemmour",
-      "known": 61,
-      "review": 9,
+      "known": 70,
+      "review": 0,
       "exhausted": 25,
       "open": 5
-    },
-    {
-      "id": "nicolas-dupont-aignan",
-      "known": 61,
-      "review": 14,
-      "exhausted": 21,
-      "open": 4
-    },
-    {
-      "id": "marine-le-pen",
-      "known": 66,
-      "review": 20,
-      "exhausted": 12,
-      "open": 2
-    },
-    {
-      "id": "jean-luc-melenchon",
-      "known": 69,
-      "review": 7,
-      "exhausted": 15,
-      "open": 9
     },
     {
       "id": "marine-tondelier",
@@ -146,22 +125,43 @@
       "review": 0,
       "exhausted": 1,
       "open": 29
+    },
+    {
+      "id": "nicolas-dupont-aignan",
+      "known": 75,
+      "review": 0,
+      "exhausted": 21,
+      "open": 4
+    },
+    {
+      "id": "jean-luc-melenchon",
+      "known": 76,
+      "review": 0,
+      "exhausted": 15,
+      "open": 9
+    },
+    {
+      "id": "marine-le-pen",
+      "known": 86,
+      "review": 0,
+      "exhausted": 12,
+      "open": 2
     }
   ],
   "questions": [
     {
       "id": "agriculture-alleger-normes-agricoles",
       "theme": "agriculture",
-      "coverage": 10,
-      "review": 3,
+      "coverage": 13,
+      "review": 0,
       "exhausted": 3,
       "open": 2
     },
     {
       "id": "agriculture-pesticides-moitie-2030",
       "theme": "agriculture",
-      "coverage": 11,
-      "review": 1,
+      "coverage": 12,
+      "review": 0,
       "exhausted": 5,
       "open": 1
     },
@@ -192,16 +192,16 @@
     {
       "id": "defense-dissuasion-protection-europe-v2",
       "theme": "defense",
-      "coverage": 8,
-      "review": 3,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 7,
       "open": 0
     },
     {
       "id": "defense-reduire-budget-armees",
       "theme": "defense",
-      "coverage": 15,
-      "review": 1,
+      "coverage": 16,
+      "review": 0,
       "exhausted": 1,
       "open": 1
     },
@@ -216,8 +216,8 @@
     {
       "id": "democratie-champ-referendum-inchange",
       "theme": "democratie",
-      "coverage": 9,
-      "review": 2,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 6,
       "open": 1
     },
@@ -240,8 +240,8 @@
     {
       "id": "democratie-referendum-politique-immigration",
       "theme": "democratie",
-      "coverage": 1,
-      "review": 5,
+      "coverage": 6,
+      "review": 0,
       "exhausted": 9,
       "open": 3
     },
@@ -256,16 +256,16 @@
     {
       "id": "economie-alleger-regles-entreprises",
       "theme": "economie",
-      "coverage": 10,
-      "review": 1,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 6,
       "open": 1
     },
     {
       "id": "economie-baisse-depense-publique",
       "theme": "economie",
-      "coverage": 13,
-      "review": 1,
+      "coverage": 14,
+      "review": 0,
       "exhausted": 3,
       "open": 1
     },
@@ -280,8 +280,8 @@
     {
       "id": "economie-nationaliser-arcelormittal",
       "theme": "economie",
-      "coverage": 1,
-      "review": 3,
+      "coverage": 4,
+      "review": 0,
       "exhausted": 11,
       "open": 3
     },
@@ -296,8 +296,8 @@
     {
       "id": "economie-privatiser-audiovisuel-public",
       "theme": "economie",
-      "coverage": 2,
-      "review": 5,
+      "coverage": 7,
+      "review": 0,
       "exhausted": 7,
       "open": 4
     },
@@ -312,8 +312,8 @@
     {
       "id": "economie-reduire-nombre-fonctionnaires",
       "theme": "economie",
-      "coverage": 12,
-      "review": 1,
+      "coverage": 13,
+      "review": 0,
       "exhausted": 2,
       "open": 3
     },
@@ -352,8 +352,8 @@
     {
       "id": "education-universite-sans-selection",
       "theme": "education",
-      "coverage": 13,
-      "review": 1,
+      "coverage": 14,
+      "review": 0,
       "exhausted": 4,
       "open": 0
     },
@@ -368,16 +368,16 @@
     {
       "id": "energie-nouveaux-reacteurs-au-dela-epr2",
       "theme": "energie",
-      "coverage": 14,
-      "review": 1,
+      "coverage": 15,
+      "review": 0,
       "exhausted": 2,
       "open": 1
     },
     {
       "id": "energie-petits-reacteurs-modulaires",
       "theme": "energie",
-      "coverage": 10,
-      "review": 1,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 6,
       "open": 1
     },
@@ -400,8 +400,8 @@
     {
       "id": "environnement-assouplir-artificialisation",
       "theme": "environnement",
-      "coverage": 10,
-      "review": 2,
+      "coverage": 12,
+      "review": 0,
       "exhausted": 6,
       "open": 0
     },
@@ -424,40 +424,40 @@
     {
       "id": "environnement-taxe-carbone-importations",
       "theme": "environnement",
-      "coverage": 11,
-      "review": 1,
+      "coverage": 12,
+      "review": 0,
       "exhausted": 5,
       "open": 1
     },
     {
       "id": "fiscalite-baisse-impot-societes",
       "theme": "fiscalite",
-      "coverage": 9,
-      "review": 1,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 7,
       "open": 1
     },
     {
       "id": "fiscalite-baisse-prelevements-obligatoires",
       "theme": "fiscalite",
-      "coverage": 12,
-      "review": 1,
+      "coverage": 13,
+      "review": 0,
       "exhausted": 4,
       "open": 1
     },
     {
       "id": "fiscalite-impot-fortune-retabli",
       "theme": "fiscalite",
-      "coverage": 13,
-      "review": 2,
+      "coverage": 15,
+      "review": 0,
       "exhausted": 2,
       "open": 1
     },
     {
       "id": "fiscalite-reduire-allegements-cotisations",
       "theme": "fiscalite",
-      "coverage": 12,
-      "review": 1,
+      "coverage": 13,
+      "review": 0,
       "exhausted": 3,
       "open": 2
     },
@@ -472,24 +472,24 @@
     {
       "id": "fiscalite-supprimer-impots-production",
       "theme": "fiscalite",
-      "coverage": 10,
-      "review": 1,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 5,
       "open": 2
     },
     {
       "id": "fiscalite-taxe-benefices-exceptionnels",
       "theme": "fiscalite",
-      "coverage": 11,
-      "review": 2,
+      "coverage": 13,
+      "review": 0,
       "exhausted": 3,
       "open": 2
     },
     {
       "id": "immigration-ame-soins-urgents",
       "theme": "immigration",
-      "coverage": 10,
-      "review": 1,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 6,
       "open": 1
     },
@@ -520,16 +520,16 @@
     {
       "id": "immigration-denoncer-accord-franco-algerien-1968",
       "theme": "immigration",
-      "coverage": 3,
-      "review": 4,
+      "coverage": 7,
+      "review": 0,
       "exhausted": 7,
       "open": 4
     },
     {
       "id": "immigration-francais-prioritaires-logement-social",
       "theme": "immigration",
-      "coverage": 3,
-      "review": 2,
+      "coverage": 5,
+      "review": 0,
       "exhausted": 9,
       "open": 4
     },
@@ -544,8 +544,8 @@
     {
       "id": "immigration-regroupement-familial-ressources",
       "theme": "immigration",
-      "coverage": 13,
-      "review": 1,
+      "coverage": 14,
+      "review": 0,
       "exhausted": 3,
       "open": 1
     },
@@ -576,8 +576,8 @@
     {
       "id": "immigration-visas-professions-qualifiees-v2",
       "theme": "immigration",
-      "coverage": 8,
-      "review": 2,
+      "coverage": 10,
+      "review": 0,
       "exhausted": 6,
       "open": 2
     },
@@ -600,40 +600,40 @@
     {
       "id": "institutions-autonomie-fiscale-collectivites",
       "theme": "institutions",
-      "coverage": 7,
-      "review": 1,
+      "coverage": 8,
+      "review": 0,
       "exhausted": 7,
       "open": 3
     },
     {
       "id": "institutions-competences-retour-etat-v2",
       "theme": "institutions",
-      "coverage": 10,
-      "review": 2,
+      "coverage": 12,
+      "review": 0,
       "exhausted": 3,
       "open": 3
     },
     {
       "id": "institutions-proportionnelle-legislatives",
       "theme": "institutions",
-      "coverage": 11,
-      "review": 1,
+      "coverage": 12,
+      "review": 0,
       "exhausted": 5,
       "open": 1
     },
     {
       "id": "institutions-supprimer-senat",
       "theme": "institutions",
-      "coverage": 7,
-      "review": 1,
+      "coverage": 8,
+      "review": 0,
       "exhausted": 10,
       "open": 0
     },
     {
       "id": "international-aide-developpement-0-7",
       "theme": "international",
-      "coverage": 10,
-      "review": 1,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 6,
       "open": 1
     },
@@ -656,24 +656,24 @@
     {
       "id": "international-reconnaissance-etat-palestine",
       "theme": "international",
-      "coverage": 1,
-      "review": 3,
+      "coverage": 4,
+      "review": 0,
       "exhausted": 7,
       "open": 7
     },
     {
       "id": "international-renegocier-traites-competences",
       "theme": "international",
-      "coverage": 10,
-      "review": 1,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 4,
       "open": 3
     },
     {
       "id": "international-sortir-marche-europeen-electricite",
       "theme": "international",
-      "coverage": 1,
-      "review": 6,
+      "coverage": 7,
+      "review": 0,
       "exhausted": 7,
       "open": 4
     },
@@ -704,8 +704,8 @@
     {
       "id": "justice-courtes-peines-alternatives",
       "theme": "justice",
-      "coverage": 11,
-      "review": 1,
+      "coverage": 12,
+      "review": 0,
       "exhausted": 3,
       "open": 3
     },
@@ -736,8 +736,8 @@
     {
       "id": "justice-supprimer-reductions-automatiques",
       "theme": "justice",
-      "coverage": 10,
-      "review": 2,
+      "coverage": 12,
+      "review": 0,
       "exhausted": 5,
       "open": 1
     },
@@ -832,8 +832,8 @@
     {
       "id": "securite-reconnaissance-faciale-police",
       "theme": "securite",
-      "coverage": 8,
-      "review": 1,
+      "coverage": 9,
+      "review": 0,
       "exhausted": 9,
       "open": 0
     },
@@ -848,16 +848,16 @@
     {
       "id": "societe-interdire-voile-mineures-espace-public",
       "theme": "societe",
-      "coverage": 2,
-      "review": 1,
+      "coverage": 3,
+      "review": 0,
       "exhausted": 10,
       "open": 5
     },
     {
       "id": "societe-signes-religieux-competitions-sportives",
       "theme": "societe",
-      "coverage": 0,
-      "review": 5,
+      "coverage": 5,
+      "review": 0,
       "exhausted": 8,
       "open": 5
     },
@@ -888,16 +888,16 @@
     {
       "id": "transport-concurrence-ferroviaire",
       "theme": "transport",
-      "coverage": 8,
-      "review": 1,
+      "coverage": 9,
+      "review": 0,
       "exhausted": 8,
       "open": 1
     },
     {
       "id": "transport-petites-lignes-maintenues",
       "theme": "transport",
-      "coverage": 13,
-      "review": 1,
+      "coverage": 14,
+      "review": 0,
       "exhausted": 4,
       "open": 0
     },
@@ -920,32 +920,32 @@
     {
       "id": "travail-duree-travail-accord-entreprise",
       "theme": "travail",
-      "coverage": 10,
-      "review": 1,
+      "coverage": 11,
+      "review": 0,
       "exhausted": 6,
       "open": 1
     },
     {
       "id": "travail-retraite-au-dela-64-ans",
       "theme": "travail",
-      "coverage": 15,
-      "review": 1,
+      "coverage": 16,
+      "review": 0,
       "exhausted": 1,
       "open": 1
     },
     {
       "id": "travail-retraite-capitalisation",
       "theme": "travail",
-      "coverage": 13,
-      "review": 1,
+      "coverage": 14,
+      "review": 0,
       "exhausted": 4,
       "open": 0
     },
     {
       "id": "travail-smic-au-dela-inflation",
       "theme": "travail",
-      "coverage": 12,
-      "review": 1,
+      "coverage": 13,
+      "review": 0,
       "exhausted": 4,
       "open": 1
     }
@@ -990,7 +990,7 @@
     {
       "question": "agriculture-alleger-normes-agricoles",
       "candidate": "fabien-roussel",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "agriculture-alleger-normes-agricoles",
@@ -1011,7 +1011,7 @@
     {
       "question": "agriculture-alleger-normes-agricoles",
       "candidate": "jean-luc-melenchon",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "agriculture-alleger-normes-agricoles",
@@ -1021,7 +1021,7 @@
     {
       "question": "agriculture-alleger-normes-agricoles",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "agriculture-alleger-normes-agricoles",
@@ -1115,7 +1115,7 @@
     {
       "question": "agriculture-pesticides-moitie-2030",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "agriculture-pesticides-moitie-2030",
@@ -1486,7 +1486,7 @@
     {
       "question": "defense-dissuasion-protection-europe-v2",
       "candidate": "jean-luc-melenchon",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "defense-dissuasion-protection-europe-v2",
@@ -1497,7 +1497,7 @@
     {
       "question": "defense-dissuasion-protection-europe-v2",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "defense-dissuasion-protection-europe-v2",
@@ -1513,7 +1513,7 @@
     {
       "question": "defense-dissuasion-protection-europe-v2",
       "candidate": "nicolas-dupont-aignan",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "defense-dissuasion-protection-europe-v2",
@@ -1533,7 +1533,7 @@
     {
       "question": "defense-reduire-budget-armees",
       "candidate": "david-lisnard",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "defense-reduire-budget-armees",
@@ -1744,7 +1744,7 @@
     {
       "question": "democratie-champ-referendum-inchange",
       "candidate": "fabien-roussel",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "democratie-champ-referendum-inchange",
@@ -1765,7 +1765,7 @@
     {
       "question": "democratie-champ-referendum-inchange",
       "candidate": "jean-luc-melenchon",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "democratie-champ-referendum-inchange",
@@ -1995,12 +1995,12 @@
     {
       "question": "democratie-referendum-politique-immigration",
       "candidate": "bruno-retailleau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "democratie-referendum-politique-immigration",
       "candidate": "david-lisnard",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "democratie-referendum-politique-immigration",
@@ -2023,7 +2023,7 @@
     {
       "question": "democratie-referendum-politique-immigration",
       "candidate": "eric-zemmour",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "democratie-referendum-politique-immigration",
@@ -2061,7 +2061,7 @@
     {
       "question": "democratie-referendum-politique-immigration",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "democratie-referendum-politique-immigration",
@@ -2077,7 +2077,7 @@
     {
       "question": "democratie-referendum-politique-immigration",
       "candidate": "nicolas-dupont-aignan",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "democratie-referendum-politique-immigration",
@@ -2240,7 +2240,7 @@
     {
       "question": "economie-alleger-regles-entreprises",
       "candidate": "jean-luc-melenchon",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-alleger-regles-entreprises",
@@ -2313,7 +2313,7 @@
     {
       "question": "economie-baisse-depense-publique",
       "candidate": "fabien-roussel",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-baisse-depense-publique",
@@ -2471,7 +2471,7 @@
     {
       "question": "economie-nationaliser-arcelormittal",
       "candidate": "bruno-retailleau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-nationaliser-arcelormittal",
@@ -2506,7 +2506,7 @@
     {
       "question": "economie-nationaliser-arcelormittal",
       "candidate": "fabien-roussel",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-nationaliser-arcelormittal",
@@ -2528,7 +2528,7 @@
     {
       "question": "economie-nationaliser-arcelormittal",
       "candidate": "jean-luc-melenchon",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-nationaliser-arcelormittal",
@@ -2691,12 +2691,12 @@
     {
       "question": "economie-privatiser-audiovisuel-public",
       "candidate": "eric-zemmour",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-privatiser-audiovisuel-public",
       "candidate": "fabien-roussel",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-privatiser-audiovisuel-public",
@@ -2718,7 +2718,7 @@
     {
       "question": "economie-privatiser-audiovisuel-public",
       "candidate": "jean-luc-melenchon",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-privatiser-audiovisuel-public",
@@ -2728,7 +2728,7 @@
     {
       "question": "economie-privatiser-audiovisuel-public",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-privatiser-audiovisuel-public",
@@ -2744,7 +2744,7 @@
     {
       "question": "economie-privatiser-audiovisuel-public",
       "candidate": "nicolas-dupont-aignan",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-privatiser-audiovisuel-public",
@@ -2879,7 +2879,7 @@
     {
       "question": "economie-reduire-nombre-fonctionnaires",
       "candidate": "eric-zemmour",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "economie-reduire-nombre-fonctionnaires",
@@ -3409,7 +3409,7 @@
     {
       "question": "education-universite-sans-selection",
       "candidate": "nicolas-dupont-aignan",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "education-universite-sans-selection",
@@ -3594,7 +3594,7 @@
     {
       "question": "energie-nouveaux-reacteurs-au-dela-epr2",
       "candidate": "nicolas-dupont-aignan",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "energie-nouveaux-reacteurs-au-dela-epr2",
@@ -3610,7 +3610,7 @@
     {
       "question": "energie-petits-reacteurs-modulaires",
       "candidate": "bruno-retailleau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "energie-petits-reacteurs-modulaires",
@@ -3902,7 +3902,7 @@
     {
       "question": "environnement-assouplir-artificialisation",
       "candidate": "david-lisnard",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "environnement-assouplir-artificialisation",
@@ -3961,7 +3961,7 @@
     {
       "question": "environnement-assouplir-artificialisation",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "environnement-assouplir-artificialisation",
@@ -4249,7 +4249,7 @@
     {
       "question": "environnement-taxe-carbone-importations",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "environnement-taxe-carbone-importations",
@@ -4314,7 +4314,7 @@
     {
       "question": "fiscalite-baisse-impot-societes",
       "candidate": "fabien-roussel",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-baisse-impot-societes",
@@ -4455,7 +4455,7 @@
     {
       "question": "fiscalite-baisse-prelevements-obligatoires",
       "candidate": "nicolas-dupont-aignan",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-baisse-prelevements-obligatoires",
@@ -4477,7 +4477,7 @@
     {
       "question": "fiscalite-impot-fortune-retabli",
       "candidate": "david-lisnard",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-impot-fortune-retabli",
@@ -4548,7 +4548,7 @@
     {
       "question": "fiscalite-impot-fortune-retabli",
       "candidate": "nicolas-dupont-aignan",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-impot-fortune-retabli",
@@ -4568,7 +4568,7 @@
     {
       "question": "fiscalite-reduire-allegements-cotisations",
       "candidate": "david-lisnard",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-reduire-allegements-cotisations",
@@ -4781,7 +4781,7 @@
     {
       "question": "fiscalite-supprimer-impots-production",
       "candidate": "fabien-roussel",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-supprimer-impots-production",
@@ -4850,7 +4850,7 @@
     {
       "question": "fiscalite-taxe-benefices-exceptionnels",
       "candidate": "david-lisnard",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-taxe-benefices-exceptionnels",
@@ -4871,7 +4871,7 @@
     {
       "question": "fiscalite-taxe-benefices-exceptionnels",
       "candidate": "eric-zemmour",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "fiscalite-taxe-benefices-exceptionnels",
@@ -4938,7 +4938,7 @@
     {
       "question": "immigration-ame-soins-urgents",
       "candidate": "bruno-retailleau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-ame-soins-urgents",
@@ -5327,12 +5327,12 @@
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
       "candidate": "bruno-retailleau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
       "candidate": "david-lisnard",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
@@ -5354,7 +5354,7 @@
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
       "candidate": "eric-zemmour",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
@@ -5391,7 +5391,7 @@
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
@@ -5452,7 +5452,7 @@
     {
       "question": "immigration-francais-prioritaires-logement-social",
       "candidate": "eric-zemmour",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-francais-prioritaires-logement-social",
@@ -5490,7 +5490,7 @@
     {
       "question": "immigration-francais-prioritaires-logement-social",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-francais-prioritaires-logement-social",
@@ -5620,7 +5620,7 @@
     {
       "question": "immigration-regroupement-familial-ressources",
       "candidate": "bruno-retailleau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-regroupement-familial-ressources",
@@ -6062,7 +6062,7 @@
     {
       "question": "immigration-visas-professions-qualifiees-v2",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-visas-professions-qualifiees-v2",
@@ -6078,7 +6078,7 @@
     {
       "question": "immigration-visas-professions-qualifiees-v2",
       "candidate": "nicolas-dupont-aignan",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "immigration-visas-professions-qualifiees-v2",
@@ -6359,7 +6359,7 @@
     {
       "question": "institutions-autonomie-fiscale-collectivites",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "institutions-autonomie-fiscale-collectivites",
@@ -6421,7 +6421,7 @@
     {
       "question": "institutions-competences-retour-etat-v2",
       "candidate": "fabien-roussel",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "institutions-competences-retour-etat-v2",
@@ -6452,7 +6452,7 @@
     {
       "question": "institutions-competences-retour-etat-v2",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "institutions-competences-retour-etat-v2",
@@ -6563,7 +6563,7 @@
     {
       "question": "institutions-proportionnelle-legislatives",
       "candidate": "nicolas-dupont-aignan",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "institutions-proportionnelle-legislatives",
@@ -6646,7 +6646,7 @@
     {
       "question": "institutions-supprimer-senat",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "institutions-supprimer-senat",
@@ -6684,7 +6684,7 @@
     {
       "question": "international-aide-developpement-0-7",
       "candidate": "david-lisnard",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "international-aide-developpement-0-7",
@@ -6972,7 +6972,7 @@
     {
       "question": "international-reconnaissance-etat-palestine",
       "candidate": "david-lisnard",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "international-reconnaissance-etat-palestine",
@@ -6999,7 +6999,7 @@
     {
       "question": "international-reconnaissance-etat-palestine",
       "candidate": "fabien-roussel",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "international-reconnaissance-etat-palestine",
@@ -7031,7 +7031,7 @@
     {
       "question": "international-reconnaissance-etat-palestine",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "international-reconnaissance-etat-palestine",
@@ -7142,7 +7142,7 @@
     {
       "question": "international-renegocier-traites-competences",
       "candidate": "nicolas-dupont-aignan",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "international-renegocier-traites-competences",
@@ -7158,12 +7158,12 @@
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "bruno-retailleau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "david-lisnard",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "international-sortir-marche-europeen-electricite",
@@ -7191,7 +7191,7 @@
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "fabien-roussel",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "international-sortir-marche-europeen-electricite",
@@ -7213,7 +7213,7 @@
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "jean-luc-melenchon",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "international-sortir-marche-europeen-electricite",
@@ -7223,7 +7223,7 @@
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "international-sortir-marche-europeen-electricite",
@@ -7239,7 +7239,7 @@
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "nicolas-dupont-aignan",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "international-sortir-marche-europeen-electricite",
@@ -7555,7 +7555,7 @@
     {
       "question": "justice-courtes-peines-alternatives",
       "candidate": "david-lisnard",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "justice-courtes-peines-alternatives",
@@ -7969,7 +7969,7 @@
     {
       "question": "justice-supprimer-reductions-automatiques",
       "candidate": "fabien-roussel",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "justice-supprimer-reductions-automatiques",
@@ -8015,7 +8015,7 @@
     {
       "question": "justice-supprimer-reductions-automatiques",
       "candidate": "nicolas-dupont-aignan",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "justice-supprimer-reductions-automatiques",
@@ -9202,7 +9202,7 @@
     {
       "question": "securite-reconnaissance-faciale-police",
       "candidate": "nicolas-dupont-aignan",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "securite-reconnaissance-faciale-police",
@@ -9342,7 +9342,7 @@
     {
       "question": "societe-interdire-voile-mineures-espace-public",
       "candidate": "eric-zemmour",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "societe-interdire-voile-mineures-espace-public",
@@ -9413,12 +9413,12 @@
     {
       "question": "societe-signes-religieux-competitions-sportives",
       "candidate": "bruno-retailleau",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "societe-signes-religieux-competitions-sportives",
       "candidate": "david-lisnard",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "societe-signes-religieux-competitions-sportives",
@@ -9441,7 +9441,7 @@
     {
       "question": "societe-signes-religieux-competitions-sportives",
       "candidate": "eric-zemmour",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "societe-signes-religieux-competitions-sportives",
@@ -9479,7 +9479,7 @@
     {
       "question": "societe-signes-religieux-competitions-sportives",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "societe-signes-religieux-competitions-sportives",
@@ -9495,7 +9495,7 @@
     {
       "question": "societe-signes-religieux-competitions-sportives",
       "candidate": "nicolas-dupont-aignan",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "societe-signes-religieux-competitions-sportives",
@@ -9871,7 +9871,7 @@
     {
       "question": "transport-concurrence-ferroviaire",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "transport-concurrence-ferroviaire",
@@ -9966,7 +9966,7 @@
     {
       "question": "transport-petites-lignes-maintenues",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "transport-petites-lignes-maintenues",
@@ -10217,7 +10217,7 @@
     {
       "question": "travail-duree-travail-accord-entreprise",
       "candidate": "fabien-roussel",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "travail-duree-travail-accord-entreprise",
@@ -10305,7 +10305,7 @@
     {
       "question": "travail-retraite-au-dela-64-ans",
       "candidate": "eric-zemmour",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "travail-retraite-au-dela-64-ans",
@@ -10434,7 +10434,7 @@
     {
       "question": "travail-retraite-capitalisation",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "travail-retraite-capitalisation",
@@ -10529,7 +10529,7 @@
     {
       "question": "travail-smic-au-dela-inflation",
       "candidate": "marine-le-pen",
-      "state": "review"
+      "state": "known"
     },
     {
       "question": "travail-smic-au-dela-inflation",
@@ -10677,8 +10677,8 @@
       "candidate": "anasse-kazib",
       "theme": "international",
       "questions": [
-        "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
+        "international-primaute-loi-nationale-v2",
         "international-renegocier-traites-competences",
         "international-quitter-commandement-otan"
       ]
@@ -10776,8 +10776,8 @@
       "candidate": "edouard-philippe",
       "theme": "international",
       "questions": [
-        "international-utiliser-avoirs-russes-geles",
-        "international-reconnaissance-etat-palestine"
+        "international-reconnaissance-etat-palestine",
+        "international-utiliser-avoirs-russes-geles"
       ]
     },
     {
@@ -10863,9 +10863,9 @@
       "candidate": "juan-branco",
       "theme": "international",
       "questions": [
-        "international-utiliser-avoirs-russes-geles",
+        "international-sortir-marche-europeen-electricite",
         "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite"
+        "international-utiliser-avoirs-russes-geles"
       ]
     },
     {
@@ -10880,8 +10880,8 @@
       "candidate": "juan-branco",
       "theme": "societe",
       "questions": [
-        "societe-interdire-voile-mineures-espace-public",
-        "societe-signes-religieux-competitions-sportives"
+        "societe-signes-religieux-competitions-sportives",
+        "societe-interdire-voile-mineures-espace-public"
       ]
     },
     {
@@ -10917,6 +10917,83 @@
       "theme": "numerique",
       "questions": [
         "numerique-donnees-sante-hebergeurs-europeens"
+      ]
+    },
+    {
+      "candidate": "florian-philippot",
+      "theme": "international",
+      "questions": [
+        "international-sortir-marche-europeen-electricite",
+        "international-reconnaissance-etat-palestine",
+        "international-utiliser-avoirs-russes-geles"
+      ]
+    },
+    {
+      "candidate": "florian-philippot",
+      "theme": "economie",
+      "questions": [
+        "economie-privatiser-audiovisuel-public",
+        "economie-nationaliser-arcelormittal"
+      ]
+    },
+    {
+      "candidate": "florian-philippot",
+      "theme": "environnement",
+      "questions": [
+        "environnement-supprimer-zfe",
+        "environnement-calendrier-logements-mal-isoles"
+      ]
+    },
+    {
+      "candidate": "florian-philippot",
+      "theme": "fiscalite",
+      "questions": [
+        "fiscalite-baisse-prelevements-obligatoires",
+        "fiscalite-reduire-allegements-cotisations"
+      ]
+    },
+    {
+      "candidate": "florian-philippot",
+      "theme": "immigration",
+      "questions": [
+        "immigration-denoncer-accord-franco-algerien-1968",
+        "immigration-francais-prioritaires-logement-social"
+      ]
+    },
+    {
+      "candidate": "florian-philippot",
+      "theme": "societe",
+      "questions": [
+        "societe-signes-religieux-competitions-sportives",
+        "societe-interdire-voile-mineures-espace-public"
+      ]
+    },
+    {
+      "candidate": "florian-philippot",
+      "theme": "democratie",
+      "questions": [
+        "democratie-referendum-politique-immigration"
+      ]
+    },
+    {
+      "candidate": "florian-philippot",
+      "theme": "institutions",
+      "questions": [
+        "institutions-autonomie-fiscale-collectivites"
+      ]
+    },
+    {
+      "candidate": "florian-philippot",
+      "theme": "securite",
+      "questions": [
+        "securite-recepisse-controles-identite"
+      ]
+    },
+    {
+      "candidate": "florian-philippot",
+      "theme": "travail",
+      "questions": [
+        "travail-duree-travail-accord-entreprise"
       ]
     },
     {
@@ -11049,83 +11126,6 @@
       ]
     },
     {
-      "candidate": "florian-philippot",
-      "theme": "international",
-      "questions": [
-        "international-utiliser-avoirs-russes-geles",
-        "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "economie",
-      "questions": [
-        "economie-privatiser-audiovisuel-public",
-        "economie-nationaliser-arcelormittal"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "environnement",
-      "questions": [
-        "environnement-supprimer-zfe",
-        "environnement-calendrier-logements-mal-isoles"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "fiscalite",
-      "questions": [
-        "fiscalite-baisse-prelevements-obligatoires",
-        "fiscalite-reduire-allegements-cotisations"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "immigration",
-      "questions": [
-        "immigration-denoncer-accord-franco-algerien-1968",
-        "immigration-francais-prioritaires-logement-social"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "societe",
-      "questions": [
-        "societe-interdire-voile-mineures-espace-public",
-        "societe-signes-religieux-competitions-sportives"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "democratie",
-      "questions": [
-        "democratie-referendum-politique-immigration"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "institutions",
-      "questions": [
-        "institutions-autonomie-fiscale-collectivites"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "securite",
-      "questions": [
-        "securite-recepisse-controles-identite"
-      ]
-    },
-    {
-      "candidate": "florian-philippot",
-      "theme": "travail",
-      "questions": [
-        "travail-duree-travail-accord-entreprise"
-      ]
-    },
-    {
       "candidate": "eric-zemmour",
       "theme": "education",
       "questions": [
@@ -11155,87 +11155,6 @@
       ]
     },
     {
-      "candidate": "nicolas-dupont-aignan",
-      "theme": "fiscalite",
-      "questions": [
-        "fiscalite-reduire-allegements-cotisations",
-        "fiscalite-taxe-benefices-exceptionnels"
-      ]
-    },
-    {
-      "candidate": "nicolas-dupont-aignan",
-      "theme": "environnement",
-      "questions": [
-        "environnement-taxe-carbone-importations"
-      ]
-    },
-    {
-      "candidate": "nicolas-dupont-aignan",
-      "theme": "transport",
-      "questions": [
-        "transport-subventionner-fret-ferroviaire"
-      ]
-    },
-    {
-      "candidate": "marine-le-pen",
-      "theme": "defense",
-      "questions": [
-        "defense-armes-ukraine"
-      ]
-    },
-    {
-      "candidate": "marine-le-pen",
-      "theme": "economie",
-      "questions": [
-        "economie-reduire-nombre-fonctionnaires"
-      ]
-    },
-    {
-      "candidate": "jean-luc-melenchon",
-      "theme": "immigration",
-      "questions": [
-        "immigration-regroupement-familial-ressources",
-        "immigration-asile-examen-hors-europe-v2",
-        "immigration-denoncer-accord-franco-algerien-1968"
-      ]
-    },
-    {
-      "candidate": "jean-luc-melenchon",
-      "theme": "societe",
-      "questions": [
-        "societe-interdire-voile-mineures-espace-public",
-        "societe-signes-religieux-competitions-sportives"
-      ]
-    },
-    {
-      "candidate": "jean-luc-melenchon",
-      "theme": "defense",
-      "questions": [
-        "defense-renoncer-modernisation-dissuasion"
-      ]
-    },
-    {
-      "candidate": "jean-luc-melenchon",
-      "theme": "fiscalite",
-      "questions": [
-        "fiscalite-baisse-impot-societes"
-      ]
-    },
-    {
-      "candidate": "jean-luc-melenchon",
-      "theme": "international",
-      "questions": [
-        "international-reconnaissance-etat-palestine"
-      ]
-    },
-    {
-      "candidate": "jean-luc-melenchon",
-      "theme": "securite",
-      "questions": [
-        "securite-pouvoirs-polices-municipales"
-      ]
-    },
-    {
       "candidate": "marine-tondelier",
       "theme": "economie",
       "questions": [
@@ -11252,9 +11171,9 @@
       "theme": "immigration",
       "questions": [
         "immigration-amende-sejour-irregulier",
+        "immigration-visas-professions-qualifiees-v2",
         "immigration-condamnes-perte-titre-sejour",
         "immigration-prestations-duree-residence",
-        "immigration-visas-professions-qualifiees-v2",
         "immigration-denoncer-accord-franco-algerien-1968",
         "immigration-francais-prioritaires-logement-social"
       ]
@@ -11265,9 +11184,9 @@
       "questions": [
         "international-primaute-loi-nationale-v2",
         "international-quitter-commandement-otan",
-        "international-utiliser-avoirs-russes-geles",
+        "international-sortir-marche-europeen-electricite",
         "international-reconnaissance-etat-palestine",
-        "international-sortir-marche-europeen-electricite"
+        "international-utiliser-avoirs-russes-geles"
       ]
     },
     {
@@ -11275,8 +11194,8 @@
       "theme": "justice",
       "questions": [
         "justice-courtes-peines-alternatives",
-        "justice-peines-minimales-recidive",
         "justice-supprimer-reductions-automatiques",
+        "justice-peines-minimales-recidive",
         "justice-sanction-financiere-parents"
       ]
     },
@@ -11285,8 +11204,8 @@
       "theme": "societe",
       "questions": [
         "societe-uniforme-ecole-publique",
-        "societe-interdire-voile-mineures-espace-public",
-        "societe-signes-religieux-competitions-sportives"
+        "societe-signes-religieux-competitions-sportives",
+        "societe-interdire-voile-mineures-espace-public"
       ]
     },
     {
@@ -11322,6 +11241,87 @@
       "theme": "transport",
       "questions": [
         "transport-subventionner-fret-ferroviaire"
+      ]
+    },
+    {
+      "candidate": "nicolas-dupont-aignan",
+      "theme": "fiscalite",
+      "questions": [
+        "fiscalite-reduire-allegements-cotisations",
+        "fiscalite-taxe-benefices-exceptionnels"
+      ]
+    },
+    {
+      "candidate": "nicolas-dupont-aignan",
+      "theme": "environnement",
+      "questions": [
+        "environnement-taxe-carbone-importations"
+      ]
+    },
+    {
+      "candidate": "nicolas-dupont-aignan",
+      "theme": "transport",
+      "questions": [
+        "transport-subventionner-fret-ferroviaire"
+      ]
+    },
+    {
+      "candidate": "jean-luc-melenchon",
+      "theme": "immigration",
+      "questions": [
+        "immigration-regroupement-familial-ressources",
+        "immigration-asile-examen-hors-europe-v2",
+        "immigration-denoncer-accord-franco-algerien-1968"
+      ]
+    },
+    {
+      "candidate": "jean-luc-melenchon",
+      "theme": "societe",
+      "questions": [
+        "societe-signes-religieux-competitions-sportives",
+        "societe-interdire-voile-mineures-espace-public"
+      ]
+    },
+    {
+      "candidate": "jean-luc-melenchon",
+      "theme": "defense",
+      "questions": [
+        "defense-renoncer-modernisation-dissuasion"
+      ]
+    },
+    {
+      "candidate": "jean-luc-melenchon",
+      "theme": "fiscalite",
+      "questions": [
+        "fiscalite-baisse-impot-societes"
+      ]
+    },
+    {
+      "candidate": "jean-luc-melenchon",
+      "theme": "international",
+      "questions": [
+        "international-reconnaissance-etat-palestine"
+      ]
+    },
+    {
+      "candidate": "jean-luc-melenchon",
+      "theme": "securite",
+      "questions": [
+        "securite-pouvoirs-polices-municipales"
+      ]
+    },
+    {
+      "candidate": "marine-le-pen",
+      "theme": "defense",
+      "questions": [
+        "defense-armes-ukraine"
+      ]
+    },
+    {
+      "candidate": "marine-le-pen",
+      "theme": "economie",
+      "questions": [
+        "economie-reduire-nombre-fonctionnaires"
       ]
     }
   ]
