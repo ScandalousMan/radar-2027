@@ -1,0 +1,463 @@
+# Journal de mission (spec 008, FR-029 ; banque cœur spec 010, lot 4).
+id: 2026-12-12-coeur-anasse-kazib-lot-4
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Banque cœur (spec 010), lot 4 (T018), mode PERSONALITY : pour Anasse Kazib, 11 paires cœur encore ouvertes (déjà cherchées au lot 1) ; preuves personnelles
+  nouvelles et plus directes dans les deux sens, ou absence documentée.'
+startedAt: '2026-12-12'
+completedAt: '2026-12-12'
+state: completed
+scope:
+  personalities:
+  - anasse-kazib
+  themes:
+  - international
+  - justice
+  - defense
+  - energie
+  - securite
+  - societe
+  questions:
+  - international-aide-developpement-0-7
+  - international-primaute-loi-nationale-v2
+  - defense-renoncer-modernisation-dissuasion
+  - justice-courtes-peines-alternatives
+  - justice-comparution-immediate-mineurs
+  - justice-sanction-financiere-parents
+  - energie-petits-reacteurs-modulaires
+  - international-quitter-commandement-otan
+  - international-renegocier-traites-competences
+  - securite-pouvoirs-polices-municipales
+  - societe-signes-religieux-competitions-sportives
+queries:
+- at: '2026-12-12'
+  query: 'lecture préalable : rapport banque cœur, questions, positions, sources, preuves, journaux 2026-11-22 et 2026-12-05, relecture du lot 1 ; recherche plein
+    texte des sources en cache sur les 11 paires'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-12'
+  query: Anasse Kazib dissuasion nucléaire arme atomique démantèlement entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib "sortir de l'OTAN" 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Kazib hijab sport interdiction proposition de loi Sénat 2025 Révolution permanente
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib loi Attal mineurs comparution immédiate parents tribune
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib allocations familiales parents émeutes Nahel sanction 2023
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib nucléaire réacteurs EPR SMR énergie entretien candidat
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib traités européens sortie de l'Union européenne "Frexit" réponse entretien
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib polices municipales armement pouvoirs loi 2025 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: https://monvote2027.fr/candidat/kazib (piste), https://votons-2027.fr/candidats/kazib/programme/europe (piste)
+  category: NATIONAL_MEDIA
+  tool: curl
+- at: '2026-12-12'
+  query: https://anasse2027.fr/ , /programme, /actualites, /meeting
+  category: CAMPAIGN_SITE
+  tool: curl
+- at: '2026-12-12'
+  query: 'Loi Attal sur la justice des mineurs : une offensive autoritaire et répressive contre les jeunes et leurs parents (titre exact)'
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Anasse Kazib" OTAN "nous sommes pour" sortie alliance atlantique discours campagne 2022 entretien candidat défense'
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib "signé" foulard islamique compétitions sportives basket footballeuses hijabeuses
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: publish.twitter.com/oembed et pages publiques x.com/AnasseKazib/status/{1903453827367408125, 1696433861012361718, 1896883128649629774}
+  category: SOCIAL_MEDIA
+  tool: curl
+- at: '2026-12-12'
+  query: 'pages revolutionpermanente.fr : Loi Attal justice des mineurs ; AME et allocations familiales ; Sénat voile dans le sport ; Dissuasion nucléaire et OTAN
+    (vérification des signatures)'
+  category: PARTY_SITE
+  tool: curl
+- at: '2026-12-12'
+  query: '"Billet d''Anasse Kazib" 2026 mineurs OR justice OR répression OR prison Révolution Permanente'
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Billet d''Anasse Kazib" guerre OTAN nucléaire réarmement 2026'
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib voile sport JO 2024 Sounkamba Sylla hijab dénonce interdiction athlètes
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib entretien intégral 2026 présidentielle "Union européenne" "aide au développement" Afrique internationalisme Le Média OR QG OR Blast
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib interview novembre 2026 sécurité police municipale armée nucléaire questions candidat
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-12'
+  query: pages revolutionpermanente.fr des billets signés (17 octobre, budget 2027, Paul-Éluard, lycéens, Parcoursup, crise politique, Bouteldja, accord LFI-EELV)
+  category: PARTY_SITE
+  tool: curl
+- at: '2026-12-12'
+  query: '"Anasse Kazib" "OTAN" 2026 billet OR tribune "LFI" programme "sortie de l''OTAN" recul Mélenchon répond'
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib 2022 interview OTAN nucléaire armée "je suis pour" sortie candidat Public Sénat OR franceinfo OR RT OR LCI
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-12'
+  query: Kazib mouvement lycéen 2026 gouvernement amende parents mineurs interpellés couvre-feu "Anasse Kazib" dénonce sanctions familles
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: 'entretiens : positions-revue.fr, tetu.com (2022), regards.fr (deux articles), radioparleur.net (2022), Le Média (2026), billet RP budget des armées'
+  category: FULL_INTERVIEWS
+  tool: curl
+- at: '2026-12-12'
+  query: AnasseKazib voile dans le sport Retailleau femmes voilées compétitions tweet 2025 Kazib hijab basket
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib tweet OTAN "sortir de l'OTAN" OR "quitter l'OTAN" cheminot
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib comparution immédiate mineurs allocations familiales parents "justice des mineurs" tweet
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: AnasseKazib dissuasion nucléaire bombe atomique Macron réaction tweet mars 2026
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib on X nucléaire "démanteler" bombe atomique dissuasion OTAN
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib on X nucléaire EPR centrales EDF "sous contrôle des travailleurs" réacteurs
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib tweet prison "peines" mineurs "la prison ne" incarcération des jeunes allocations parents délinquants
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Anasse Kazib on X" allocations familiales parents émeutes "allocations" Darmanin Dupond-Moretti 2023'
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Anasse Kazib on X" police municipale armement pouvoirs "police municipale" maire'
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Anasse Kazib on X" OTAN "quitter" OR "dissoudre" impérialisme français alliance militaire 2022'
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Anasse Kazib on X" "Union européenne" traités "Europe des travailleurs" OR Maastricht OR Bruxelles'
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Saint-Denis municipales 2026 Révolution Permanente "police municipale" désarmement dissolution Anasse Kazib Elsa Marcel programme liste
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Anasse Kazib on X" "police municipale" désarmer dissoudre "pouvoirs" policiers municipaux loi 2026'
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Anasse Kazib on X" nucléaire "arme nucléaire" OR "bombe nucléaire" impérialisme français désarmement'
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Anasse Kazib on X" aide au développement Afrique "AFD" OR "aide publique" impérialisme dette'
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Anasse Kazib on X" "comparution immédiate" lycéens mineurs Nunez Darmanin 2026'
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Anasse Kazib" parents amende lycéens 2026 "les parents" gouvernement menace allocations jeunes interpellés billet'
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib 2022 candidat sortie OTAN entretien Le Média OR Regards OR Basta défense nucléaire militaire vidéo transcription
+  category: HISTORICAL_ARCHIVES
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Anasse Kazib on X" Attal mineurs "sursaut d''autorité" OR internat OR "comparution immédiate" avril 2024 jeunesse quartiers'
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Anasse Kazib on X" "les parents" émeutes juin 2023 Nahel sanctions familles condamnés lourdes peines jeunes'
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Anasse Kazib on X" OTAN "guerre" "sortie de l''OTAN" Mélenchon non-alignement 2026'
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib centrales nucléaires EDF cheminot énergie "nucléaire" entretien écologie 2022 "sortir du nucléaire" Kazib dit
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-12'
+  query: Anasse Kazib meeting discours voile sport interdiction "compétition" 2025 2026 hijabeuses soutien
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-12'
+  query: '"Anasse Kazib" "l''OTAN" discours 1er mai 2025 2026 "sortie" OR "dissolution" impérialisme Révolution Permanente candidat affirme "il faut sortir"'
+  category: ORIGINAL_VIDEOS
+  tool: web_search
+- at: '2026-12-12'
+  query: Kazib réaction discours Île Longue dissuasion avancée "Anasse Kazib" têtes nucléaires mars 2026
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-12'
+  query: 'pages RP : accord LFI-Écologistes, abaya, 1er mai ; lecture du programme 2022 en cache (section « Ni Frexit ni Europe du Capital »)'
+  category: PARTY_SITE
+  tool: curl
+categoriesExplored:
+- CAMPAIGN_SITE
+- EXISTING_CORPUS
+- FULL_INTERVIEWS
+- HISTORICAL_ARCHIVES
+- NATIONAL_MEDIA
+- ORIGINAL_VIDEOS
+- PARTY_SITE
+- SOCIAL_MEDIA
+categoriesNotExplored:
+- category: ASSEMBLEE_NATIONALE
+  reason: 'Aucun mandat parlementaire : ni vote ni amendement personnel attendu.'
+- category: SENAT
+  reason: Aucun mandat parlementaire.
+- category: TV_RADIO_DEBATES
+  reason: Débats audiovisuels sans transcription publiée non exploités (aucune écoute) ; plafond de recherches web de la session atteint en fin de mission.
+exhaustive: false
+sourcesConsulted:
+- url: https://x.com/AnasseKazib/status/1903453827367408125
+  title: Message X du 22 mars 2025 (voile dans le sport)
+  outcome: retained
+  source: anasse-kazib-message-d-anasse-kazib-sur-x-du-22-mars-2025-voile-dans-le-s
+- url: https://x.com/AnasseKazib/status/2031756664794165734
+  title: Message X du 11 mars 2026 (police municipale)
+  outcome: retained
+  source: anasse-kazib-message-d-anasse-kazib-sur-x-du-11-mars-2026-campagne-munici
+- url: https://www.revolutionpermanente.fr/Billet-d-Anasse-Kazib-Ce-que-l-accord-avec-EELV-revele-des-limites-de-LFI
+  title: Billet sur l'accord LFI-EELV
+  outcome: retained
+  source: anasse-kazib-billet-d-anasse-kazib-ce-que-l-accord-avec-eelv-revele-des-l
+- url: https://anasse2027.fr/programme/programme-2022.pdf
+  title: Programme 2022
+  outcome: retained
+  source: anasse-kazib-programme-2022-d-anasse-kazib-et-revolution-permanente-anass
+- url: https://monvote2027.fr/candidat/kazib
+  title: MonVote2027
+  outcome: rejected
+  reason: 'Agrégateur : piste seulement.'
+- url: https://votons-2027.fr/candidats/kazib/programme/europe
+  title: Votons 2027
+  outcome: rejected
+  reason: 'Comparateur agrégé : piste seulement, aucun texte sur les paires.'
+- url: https://anasse2027.fr/programme
+  title: Programme 2027 (page web)
+  outcome: rejected
+  reason: Mêmes axes que la version déjà au registre ; rien sur les paires au-delà de la source existante.
+- url: https://anasse2027.fr/meeting
+  title: Page du meeting du 21 novembre 2026
+  outcome: rejected
+  reason: Aucun passage sur les paires.
+- url: https://www.revolutionpermanente.fr/Loi-Attal-sur-la-justice-des-mineurs-une-offensive-autoritaire-et-repressive-contre-les-jeunes-et
+  title: 'Loi Attal : une offensive autoritaire'
+  outcome: rejected
+  reason: Position collective (signé Marine Rammard).
+- url: https://www.revolutionpermanente.fr/Suppression-de-l-AME-allocations-familiales-Darmanin-accepte-les-propositions-ultra-xenophobes-de
+  title: AME, allocations familiales
+  outcome: rejected
+  reason: Signé Gabriel Ichen ; vise les étrangers, pas les parents de mineurs délinquants.
+- url: https://www.revolutionpermanente.fr/Dissuasion-nucleaire-l-Europe-doute-de-l-OTAN-une-opportunite-pour-Macron-et-l-imperialisme
+  title: Dissuasion nucléaire et OTAN
+  outcome: rejected
+  reason: 'Signé Enzo Tresso : position du média.'
+- url: https://www.revolutionpermanente.fr/Budget-de-l-armee-2027-LFI-surencherit-dans-le-militarisme-au-nom-de-l-autonomie-de-la-France
+  title: Budget de l'armée 2027
+  outcome: rejected
+  reason: 'Signé Enzo Tresso : position du média.'
+- url: https://www.revolutionpermanente.fr/LFI-Ecologistes-Melenchon-scelle-une-nouvelle-alliance-avec-la-gauche-bourgeoise
+  title: LFI-Écologistes
+  outcome: rejected
+  reason: 'Signé Gregorio Oneto : contexte seulement.'
+- url: https://www.revolutionpermanente.fr/La-casse-la-greve-generale-et-les-defis-strategiques-apres-le-17-octobre-billet-d-Anasse-Kazib
+  title: Billet du 2026-10-20
+  outcome: rejected
+  reason: Mentionne les comparutions immédiates sans position sur la mesure.
+- url: https://www.revolutionpermanente.fr/Un-budget-2027-contre-les-retraites-la-Secu-et-les-services-publics-billet-d-Anasse-Kazib
+  title: Billet budget 2027
+  outcome: rejected
+  reason: Aucun passage sur les paires.
+- url: https://www.revolutionpermanente.fr/Paul-Eluard-doit-etre-une-digue-face-a-la-repression-pour-tout-le-mouvement-billet-d-Anasse-Kazib
+  title: Billet Paul-Éluard
+  outcome: rejected
+  reason: Aucun passage sur les paires.
+- url: https://www.revolutionpermanente.fr/Anasse-Kazib-Il-faut-soutenir-les-lyceens-avec-force
+  title: Billet lycéens
+  outcome: rejected
+  reason: Aucun passage sur les paires.
+- url: https://www.revolutionpermanente.fr/Les-annonces-du-gouvernement-sur-Parcoursup-montrent-sa-fragilite-billet-d-Anasse-Kazib
+  title: Billet Parcoursup
+  outcome: rejected
+  reason: Aucun passage sur les paires.
+- url: https://www.revolutionpermanente.fr/Crise-politique-et-si-le-mouvement-ouvrier-entrait-dans-la-bataille-Billet-d-Anasse-Kazib
+  title: Billet crise politique
+  outcome: rejected
+  reason: Aucun passage sur les paires.
+- url: https://www.revolutionpermanente.fr/Billet-Anasse-Kazib-repond-a-Houria-Bouteldja-faut-il-se-ranger-derriere-Melenchon-en-2027
+  title: Billet réponse à Bouteldja
+  outcome: rejected
+  reason: Aucun passage sur les paires.
+- url: https://www.revolutionpermanente.fr/Anasse-Kazib-sur-l-interdiction-de-l-abaya-Il-faut-l-abroger-ainsi-que-toutes-les-lois-islamophobes
+  title: Abaya
+  outcome: rejected
+  reason: Aucun passage sur les paires.
+- url: https://www.revolutionpermanente.fr/Guerre-extreme-droite-dissolutions-il-faut-S-ORGANISER-ANASSE-KAZIB-le-1er-MAI
+  title: Vidéo du 1er mai
+  outcome: rejected
+  reason: Aucun passage sur les paires.
+- url: https://x.com/AnasseKazib/status/1896883128649629774
+  title: Message X sur les exclusions de collégiens
+  outcome: rejected
+  reason: Exclusions scolaires, aucune paire.
+- url: https://x.com/AnasseKazib/status/2033345400036376774
+  title: Message X sur des policiers municipaux
+  outcome: rejected
+  reason: Moquerie sans position.
+- url: https://x.com/AnasseKazib/status/1696433861012361718
+  title: Message X sur l'abaya (2023)
+  outcome: rejected
+  reason: École, pas le sport.
+- url: https://x.com/AnasseKazib
+  title: Profil X (messages récents)
+  outcome: rejected
+  reason: Messages sur la répression lycéenne, aucune paire.
+- url: https://x.com/AnasseKazib/status/2099544665338843471
+  title: Message X (réponse à Bouteldja)
+  outcome: rejected
+  reason: Aucune paire.
+- url: https://tetu.com/2022/02/17/election-presidentielle-2022-interview-anasse-kazib-candidat-revolution-permanente-programme-lgbt/
+  title: Entretien Têtu 2022
+  outcome: rejected
+  reason: Aucun passage sur les paires.
+- url: https://regards.fr/article-anasse-kazib/
+  title: Entretien Regards 2022
+  outcome: rejected
+  reason: Aucun passage sur les paires.
+- url: https://regards.fr/article-anasse-kazib-un-ouvrier-a-l-elysee/
+  title: Regards, présentation
+  outcome: rejected
+  reason: Aucun passage sur les paires.
+- url: https://radioparleur.net/2022/02/17/anasse-kazib-face-aux-indes/
+  title: Radio Parleur, Face aux indés
+  outcome: rejected
+  reason: Aucun passage écrit sur les paires (audio non écouté).
+- url: https://www.lemediatv.fr/emissions/2026/gaza-proces-presidentielle-anasse-kazib-un-cheminot-a-lelysee-HyIpAqPPSLKhlIGOGGfncA
+  title: Le Média, Le Fauteuil (2026-06-23)
+  outcome: rejected
+  reason: Vidéo sans transcription publiée.
+- url: https://positions-revue.fr/la-seule-reponse-est-lurgence-revolutionnaire/
+  title: Entretien, revue Positions
+  outcome: inaccessible
+  reason: Réponse 404 au téléchargement, non contournée.
+evidenceAdded:
+- anasse-kazib-societe-003
+- anasse-kazib-securite-002
+- anasse-kazib-international-005
+- anasse-kazib-international-006
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+- anasse-kazib-societe-003
+- anasse-kazib-securite-002
+- anasse-kazib-international-005
+- anasse-kazib-international-006
+toVerify: []
+contradictions: []
+gaps:
+- kind: NOT_FOUND
+  personality: anasse-kazib
+  theme: international
+  question: international-aide-developpement-0-7
+  note: 'Requêtes : « Anasse Kazib entretien intégral 2026 présidentielle "Union européenne" "aide au développement" Afrique internationalisme Le Média OR QG OR Blast
+    » ; « "Anasse Kazib on X" aide au développement Afrique "AFD" OR "aide publique" impérialisme dette ». Aucun propos sur l''aide publique au développement ni sur
+    un montant. Seul élément antérieur : redéploiement du budget militaire vers la coopération (programme 2022, preuve international-004, AMBIGUOUS).'
+- kind: NOT_FOUND
+  personality: anasse-kazib
+  theme: international
+  question: international-primaute-loi-nationale-v2
+  note: 'Requêtes : « Anasse Kazib traités européens sortie de l''Union européenne "Frexit" réponse entretien » ; « "Anasse Kazib on X" "Union européenne" traités
+    "Europe des travailleurs" OR Maastricht OR Bruxelles ». Aucun propos sur la primauté du droit ou un conflit entre loi nationale et règle de l''Union. La preuve
+    international-001 (écartée au lot 1) reste la plus proche.'
+- kind: NOT_FOUND
+  personality: anasse-kazib
+  theme: defense
+  question: defense-renoncer-modernisation-dissuasion
+  note: 'Requêtes : « Anasse Kazib dissuasion nucléaire arme atomique démantèlement entretien » ; « AnasseKazib dissuasion nucléaire bombe atomique Macron réaction
+    tweet mars 2026 » ; « "Anasse Kazib on X" nucléaire "arme nucléaire" OR "bombe nucléaire" impérialisme français désarmement » ; « Kazib réaction discours Île
+    Longue dissuasion avancée "Anasse Kazib" têtes nucléaires mars 2026 ». Aucun propos personnel nommant l''arme nucléaire ou la dissuasion. L''article de Révolution
+    Permanente sur la dissuasion (signé Enzo Tresso) n''est pas de lui ; le « désarmement nucléaire » prêté par un agrégateur n''a pas été retrouvé.'
+- kind: NOT_FOUND
+  personality: anasse-kazib
+  theme: justice
+  question: justice-courtes-peines-alternatives
+  note: 'Requêtes : « "Billet d''Anasse Kazib" 2026 mineurs OR justice OR répression OR prison Révolution Permanente » ; « Anasse Kazib tweet prison "peines" mineurs
+    "la prison ne" incarcération des jeunes allocations parents délinquants ». Aucun propos sur les peines de moins d''un an ou les peines alternatives. La preuve
+    justice-001 (écartée au lot 1) reste la plus proche.'
+- kind: NO_PERSONAL_POSITION
+  personality: anasse-kazib
+  theme: justice
+  question: justice-comparution-immediate-mineurs
+  note: 'Requêtes : « Anasse Kazib loi Attal mineurs comparution immédiate parents tribune » ; « "Anasse Kazib on X" "comparution immédiate" lycéens mineurs Nunez
+    Darmanin 2026 » ; « "Anasse Kazib on X" Attal mineurs "sursaut d''autorité" OR internat OR "comparution immédiate" avril 2024 jeunesse quartiers ». Seule trouvée
+    : la position collective de Révolution Permanente contre la comparution immédiate des mineurs (article signé Marine Rammard sur la loi Attal). Le billet de Kazib
+    du 2026-10-20 mentionne les comparutions immédiates après le 17 octobre sans se prononcer sur la mesure.'
+- kind: NO_PERSONAL_POSITION
+  personality: anasse-kazib
+  theme: justice
+  question: justice-sanction-financiere-parents
+  note: 'Requêtes : « Anasse Kazib allocations familiales parents émeutes Nahel sanction 2023 » ; « "Anasse Kazib on X" allocations familiales parents émeutes "allocations"
+    Darmanin Dupond-Moretti 2023 » ; « "Anasse Kazib on X" "les parents" émeutes juin 2023 Nahel sanctions familles condamnés lourdes peines jeunes » ; « "Anasse
+    Kazib" parents amende lycéens 2026 "les parents" gouvernement menace allocations jeunes interpellés billet ». Seule trouvée : la position collective de Révolution
+    Permanente contre la sanction financière des parents (article signé Marine Rammard sur la loi Attal). Aucun propos personnel.'
+- kind: NOT_FOUND
+  personality: anasse-kazib
+  theme: energie
+  question: energie-petits-reacteurs-modulaires
+  note: 'Requêtes : « Anasse Kazib nucléaire réacteurs EPR SMR énergie entretien candidat » ; « Anasse Kazib on X nucléaire EPR centrales EDF "sous contrôle des travailleurs"
+    réacteurs » ; « Anasse Kazib centrales nucléaires EDF cheminot énergie "nucléaire" entretien écologie 2022 "sortir du nucléaire" Kazib dit ». Aucun propos sur
+    les petits réacteurs modulaires ni sur le financement public de nouveaux réacteurs ; seul élément : « sortir du nucléaire » (programme 2022, preuve energie-001,
+    autre question).'
+signals: []
