@@ -2075,3 +2075,23 @@
   reviewer: adrien
   reviewedAt: 2026-12-12
   reviewedHash: sha256:5cfd77aedd0bd7eb505a82ee292a9ec831bc4eb6a3d743043e6bae9785560644
+
+# Banque cœur 010, mini-lot 5 (2026-12-13) : positions transcrites par l'agent depuis les preuves primaires
+# de data/recherche (journaux 2026-12-13-coeur-lot-5-*).
+
+- question: fiscalite-taxe-benefices-exceptionnels
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - nicolas-dupont-aignan-motion-de-censure-projet-de-discours-de-nicolas-dupont-aigna
+  quote: "Rien pour taxer les superprofits des fournisseurs d'électricité estimés par la Cour des comptes à près de 30 milliards d'euros en 2022."
+  quoteSource: nicolas-dupont-aignan-motion-de-censure-projet-de-discours-de-nicolas-dupont-aigna
+  justification: "Debout la France (3 juin 2024) : dans son projet de discours de censure, il reproche l'absence de taxe sur les superprofits des fournisseurs d'électricité ; soutien limité à ce secteur."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-13
+  reviewer: adrien
+  reviewedAt: 2026-12-13
+  reviewedHash: sha256:a41820007c5cdc4f756300ec90bcaf17a9612a0ec730dce0e8170850c32c57db

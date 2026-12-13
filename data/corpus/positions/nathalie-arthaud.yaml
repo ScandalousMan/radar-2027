@@ -955,3 +955,24 @@
   reviewer: adrien
   reviewedAt: 2026-12-06
   reviewedHash: sha256:ea1e8a8a25caa6845b8d07296946ae0e7da80ada5a8070bf296ede6cef6bc1b2
+
+# Banque cœur 010, mini-lot 5 (2026-12-13) : positions transcrites par l'agent depuis les preuves primaires
+# de data/recherche (journaux 2026-12-13-coeur-lot-5-*).
+
+- question: education-salaires-enseignants-15-pourcent
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - nathalie-arthaud-presidentielle-2022-les-reponses-de-nathalie-arthaud-aux-100
+    - nathalie-arthaud-presidentielle-les-reponses-de-nathalie-arthaud-aux-question
+  quote: "Oui, absolument. De 300, 400, 500 euros. Et les revaloriser en fonction de la hausse des prix."
+  quoteSource: nathalie-arthaud-presidentielle-2022-les-reponses-de-nathalie-arthaud-aux-100
+  justification: "France Inter (6 avril 2022) : elle veut revaloriser les professeurs de 300 à 500 euros et indexer sur les prix, soit une hausse massive de l'ordre visé par l'énoncé."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-13
+  reviewer: adrien
+  reviewedAt: 2026-12-13
+  reviewedHash: sha256:146b2a8ab175dd1f371973d02d5c6efddc96566207fe5f7c1253c2e8a6f3d2cd

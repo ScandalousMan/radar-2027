@@ -1832,3 +1832,118 @@
   journal: 2026-12-07-coeur-fabien-roussel-lot-3-b
   createdAt: 2026-12-12
   updatedAt: 2026-12-12
+
+- id: fabien-roussel-defense-004
+  personality: fabien-roussel
+  kind: POSITION
+  theme: defense
+  question: defense-armes-ukraine
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: oui, il faut donner à l’Ukraine les moyens de se défendre, comme nous l’avons fait jusqu’à maintenant.
+  speaker: Fabien Roussel
+  context: 'Discours de Fabien Roussel, orateur du groupe GDR, au débat sur l''accord de sécurité franco-ukrainien.
+    Il poursuit : ce soutien doit rester dans le cadre et les lignes rouges définis deux ans plus tôt
+    ; plus loin : « Oui, la France doit encore aider l’Ukraine, mais pas seulement en lui donnant des
+    armes. » Il annonce le vote contre l''accord, qu''il juge porteur d''escalade.'
+  verificationNotes: Passage lu dans le texte extrait du PDF officiel (2e séance du 12 mars 2024, pages
+    1847-1849).
+  source: fabien-roussel-compte-rendu-de-la-deuxieme-seance-du-12-mars-2024-debat-sur
+  publisher: Assemblée nationale (compte rendu intégral)
+  locator:
+    kind: page
+    value: 1847 (folio du compte rendu)
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: 16e législature, mars 2024
+  rationale:
+    interpretation: 'Il veut maintenir les livraisons défensives au niveau existant (« comme jusqu''à
+      maintenant »), refuse l''escalade et demande que l''aide ne se réduise pas aux armes : opposition
+      à un surcroît de livraisons, déduite et non formulée. Intervention au nom de son groupe, tenue en
+      son nom propre. Valeur suggérée : -1.'
+  statedAt:
+    date: 2024-03-12
+    precision: day
+  researchedAt: 2026-12-13
+  verifiedAt: 2026-12-13
+  journal: 2026-12-13-coeur-lot-5-c
+  createdAt: 2026-12-13
+  updatedAt: 2026-12-13
+- id: fabien-roussel-defense-005
+  personality: fabien-roussel
+  kind: POSITION
+  theme: defense
+  question: defense-renoncer-modernisation-dissuasion
+  qualification: CONDITIONAL_POSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Il conservera une force de dissuasion nationale, jusqu’à l’engagement d’un processus de désarmement
+    nucléaire multilatéral et contrôlé.
+  speaker: Fabien Roussel
+  context: 'Programme présidentiel 2022 « La France des Jours heureux », proposition 177 (outil militaire
+    « moderne et cohérent » reconfiguré grâce aux économies). La proposition 166 du même programme annonce
+    que le Traité d''interdiction des armes nucléaires (TIAN) « sera signé » : tension interne au document.'
+  verificationNotes: Passage retrouvé dans le texte en cache de la source déjà enregistrée. La proposition
+    177 ne parle pas de modernisation de la dissuasion ; « moderne » y qualifie l'outil militaire dans
+    son ensemble.
+  source: fabien-roussel-programme-presidentielle-2022-la-france-des-jours-heureux-fa
+  publisher: PCF (programme de Fabien Roussel)
+  locator:
+    kind: paragraph
+    value: proposition 177
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: 'Conservation de la force de dissuasion sous condition (tant qu''il n''y a pas de
+      désarmement multilatéral) : pas de renoncement unilatéral ; la promesse de signer le TIAN (proposition
+      166) va en sens contraire. Valeur suggérée : -1.'
+  statedAt:
+    date: 2022-01
+    precision: month
+  researchedAt: 2026-12-13
+  verifiedAt: 2026-12-13
+  journal: 2026-12-13-coeur-lot-5-c
+  createdAt: 2026-12-13
+  updatedAt: 2026-12-13
+- id: fabien-roussel-defense-006
+  personality: fabien-roussel
+  kind: POSITION
+  theme: defense
+  question: defense-renoncer-modernisation-dissuasion
+  qualification: EXPLICIT_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: d'entretenir l'outil, uniquement pour maintenir son objectif de dissuasion, et par conséquent,
+    d'investir.
+  speaker: Fabien Roussel
+  context: Cahier thématique du PCF « Paix & défense nationale » (mai 2026), partie III « La question
+    de la dissuasion nucléaire ». La phrase précédente refuse un désarmement unilatéral de la France ;
+    le cahier demande par ailleurs la signature du TIAN, d'abord comme observateur, et une réflexion sur
+    le vecteur à conserver.
+  verificationNotes: Fragment retrouvé mot pour mot dans le texte en cache ; le début de la phrase («
+    Cela implique ») est coupé par une césure du PDF. Cahier non signé par Fabien Roussel.
+  source: fabien-roussel-cahiers-thematiques-des-jours-heureux-paix-et-defense-nation
+  publisher: PCF
+  locator:
+    kind: page
+    value: 59 (folio du cahier)
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARTY_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: congrès du PCF et campagne 2027
+  rationale:
+    interpretation: 'Couvre directement l''énoncé (entretenir l''outil et investir), mais c''est le texte
+      du parti, non signé de Roussel : ne vaut pas position personnelle. Valeur suggérée : aucune (parti)
+      ; -1 si le relecteur tenait le cahier pour son programme.'
+  statedAt:
+    date: 2026-05
+    precision: month
+  researchedAt: 2026-12-13
+  verifiedAt: 2026-12-13
+  journal: 2026-12-13-coeur-lot-5-c
+  createdAt: 2026-12-13
+  updatedAt: 2026-12-13

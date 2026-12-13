@@ -1638,3 +1638,111 @@
   journal: 2026-12-06-coeur-gabriel-attal-lot-2
   createdAt: 2026-12-06
   updatedAt: 2026-12-06
+
+- id: gabriel-attal-agriculture-003
+  personality: gabriel-attal
+  kind: POSITION
+  theme: agriculture
+  question: agriculture-alleger-normes-agricoles
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: 'La méthode tient en deux règles : pas d''interdiction sans solution, pas de surtransposition des normes
+    européennes.'
+  speaker: Gabriel Attal
+  context: Page de mesure « prix planchers indexés sur les coûts de production » du site de campagne, qui réclame
+    aussi des clauses miroir et refuse le traité Mercosur.
+  verificationNotes: Phrase retrouvée mot pour mot dans le texte en cache.
+  source: gabriel-attal-mesure-prix-planchers-agricoles
+  publisher: attalpresident.fr (site de campagne)
+  locator:
+    kind: passage
+    value: dernier paragraphe avant « Grâce à cette mesure »
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: 'Refus de normes françaises plus strictes que le droit européen et d''interdictions sans solution
+      : allègement limité à la surtransposition, sans baisse annoncée des normes existantes. Valeur suggérée : +1.'
+  statedAt:
+    date: 2026-06-04
+    precision: day
+  researchedAt: 2026-12-13
+  verifiedAt: 2026-12-13
+  journal: 2026-12-13-coeur-lot-5-b
+  createdAt: 2026-12-13
+  updatedAt: 2026-12-13
+
+- id: gabriel-attal-agriculture-004
+  personality: gabriel-attal
+  kind: POSITION
+  theme: agriculture
+  question: agriculture-alleger-normes-agricoles
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: Vendredi dernier, j'ai annoncé la suppression de dix premières normes nationales pour nos agriculteurs
+    -⁠ beaucoup d'autres normes suivront.
+  speaker: Gabriel Attal
+  context: Déclaration de politique générale du Premier ministre, 30 janvier 2024, pendant la crise agricole. Dans
+    la réplique de la même séance, il indique aussi avoir demandé aux préfets de mettre en pause le travail sur
+    les tourbières et zones humides et promet d'éviter toute surtransposition (passages non fusionnés avec la citation).
+  verificationNotes: Phrase retrouvée mot pour mot dans le compte rendu officiel en cache.
+  source: gabriel-attal-an-dpg-2024-01-30
+  publisher: Assemblée nationale
+  locator:
+    kind: passage
+    value: déclaration du Premier ministre, partie « débureaucratiser »
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: Premier ministre, janvier 2024
+  rationale:
+    interpretation: 'Suppression revendiquée de normes nationales pour les agriculteurs et annonce d''autres ; les
+      normes supprimées ne sont pas toutes environnementales d''après ce passage. Propos tenu comme chef du Gouvernement.
+      Valeur suggérée : +1.'
+  statedAt:
+    date: 2024-01-30
+    precision: day
+  researchedAt: 2026-12-13
+  verifiedAt: 2026-12-13
+  journal: 2026-12-13-coeur-lot-5-b
+  createdAt: 2026-12-13
+  updatedAt: 2026-12-13
+
+- id: gabriel-attal-fiscalite-003
+  personality: gabriel-attal
+  kind: POSITION
+  theme: fiscalite
+  question: fiscalite-taxe-benefices-exceptionnels
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Gabriel Attal s'engage à n'augmenter aucun impôt pendant le quinquennat, alors qu'il propose 150 milliards
+    d'euros d'économies.
+  speaker: Gabriel Attal
+  context: Page de mesure « aucune hausse d'impôts pendant 5 ans » du site de campagne ; la phrase suivante annonce
+    vouloir revenir sur plusieurs taxes décidées depuis la dissolution.
+  verificationNotes: Phrase retrouvée mot pour mot dans le texte en cache ; page rédigée à la troisième personne.
+  source: gabriel-attal-mesure-aucune-hausse-impots
+  publisher: attalpresident.fr (site de campagne)
+  locator:
+    kind: passage
+    value: premier paragraphe
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: 'Engagement général de n''augmenter aucun impôt, qui exclut une taxe supplémentaire sur les
+      bénéfices des grandes entreprises pendant le quinquennat, sans nommer les bénéfices exceptionnels ni la surtaxe
+      d''IS : opposition par la portée générale. Valeur suggérée : -1.'
+  statedAt:
+    date: 2026-07-03
+    precision: day
+  researchedAt: 2026-12-13
+  verifiedAt: 2026-12-13
+  journal: 2026-12-13-coeur-lot-5-b
+  createdAt: 2026-12-13
+  updatedAt: 2026-12-13

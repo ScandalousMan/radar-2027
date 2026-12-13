@@ -1300,3 +1300,24 @@
   reviewer: adrien
   reviewedAt: 2026-12-06
   reviewedHash: sha256:387d8c945cb942073ba1c37e2755d20b4ee879657c6a8eac9f654c33ab9fce4e
+
+# Banque cœur 010, mini-lot 5 (2026-12-13) : positions transcrites par l'agent depuis les preuves primaires
+# de data/recherche (journaux 2026-12-13-coeur-lot-5-*).
+
+- question: agriculture-alleger-normes-agricoles
+  value: 1
+  evidence: programme
+  sources:
+    - gabriel-attal-mesure-prix-planchers-agricoles
+    - gabriel-attal-an-dpg-2024-01-30
+  quote: "La méthode tient en deux règles : pas d'interdiction sans solution, pas de surtransposition des normes européennes."
+  quoteSource: gabriel-attal-mesure-prix-planchers-agricoles
+  justification: "Programme (4 juin 2026) : Gabriel Attal exclut toute surtransposition des normes européennes et toute interdiction sans solution ; un allègement encadré, plus étroit que l'énoncé."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-13
+  reviewer: adrien
+  reviewedAt: 2026-12-13
+  reviewedHash: sha256:97b42628c23df99428cb1957e762cb2e8f3d3119b3ea8e95a550a288bc8edd68

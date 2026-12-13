@@ -1,0 +1,384 @@
+# Journal de mission, mini-lot 5 de la banque cœur (spec 010).
+
+id: 2026-12-13-coeur-lot-5-c
+mode: COMPARISON
+author: claude
+model: sonnet
+request: 'Spec 010, banque cœur, mini-lot 5 (T018) : chercher une position personnelle ou documenter la
+  lacune sur neuf paires (Roussel, Le Pen, Mélenchon, Branco, Tondelier), preuves nouvelles, deux sens
+  de polarité ; enregistrer le résultat du vote des Écologistes s''il est publié.'
+startedAt: &id001 2026-12-13
+completedAt: *id001
+state: completed
+scope:
+  personalities:
+  - fabien-roussel
+  - marine-le-pen
+  - jean-luc-melenchon
+  - juan-branco
+  - marine-tondelier
+  themes:
+  - defense
+  - economie
+  - immigration
+  - energie
+  questions:
+  - defense-armes-ukraine
+  - defense-renoncer-modernisation-dissuasion
+  - economie-reduire-nombre-fonctionnaires
+  - immigration-regroupement-familial-ressources
+  - energie-accelerer-eolien-terrestre
+queries:
+- at: *id001
+  query: 'lecture du corpus : questions, preuves, journaux *coeur*/lots 4 à 7, relectures banque-coeur,
+    positions, textes en cache des sources des cinq personnalités'
+  category: EXISTING_CORPUS
+  tool: Bash
+- at: *id001
+  query: Fabien Roussel dissuasion nucléaire Île Longue mars 2026 réaction discours Macron Roussel communistes
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Fabien Roussel 2026 candidat présidentielle Ukraine "livrer des armes" OR "envoyer des armes"
+    entretien défense
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Roussel "porte-avions" nucléaire OR "SNLE" 2025 2026 entretien défense réarmement dissuasion
+    française
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: '"Roussel" PCF 2026 entretien Ukraine réarmement armes Kiev conférence de paix novembre 2026'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Fabien Roussel programme présidentiel 2022 "dissuasion" "La France des jours heureux" désarmement
+    moderniser
+  category: CAMPAIGN_SITE
+  tool: WebSearch
+- at: *id001
+  query: '"La France des jours heureux" programme Roussel 2022 PDF "dissuasion nucléaire" désarmement
+    pcf.fr'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: *id001
+  query: Roussel 2022 entretien "dissuasion nucléaire" candidat communiste conserver la dissuasion questions
+    aux candidats
+  category: HISTORICAL_ARCHIVES
+  tool: WebSearch
+- at: *id001
+  query: Roussel Sud Radio OR RTL OR franceinfo 2025 Ukraine "plus d'armes" économie de guerre livraisons
+  category: TV_RADIO_DEBATES
+  tool: WebSearch
+- at: *id001
+  query: Fabien Roussel vœux 2026 doublement budget des armées dissuasion Ukraine armes
+  category: SPEECHES_PRESS_CONFERENCES
+  tool: WebSearch
+- at: *id001
+  query: amendements 160, 165, 166, 187, 1445, 153 au projet de loi n° 1234 (PDF, assemblee-nationale.fr)
+  category: ASSEMBLEE_NATIONALE
+  tool: Bash (curl, pdftotext)
+- at: *id001
+  query: Marine Le Pen séance Assemblée 12 mars 2024 accord de sécurité Ukraine livraisons d'armes
+  category: ASSEMBLEE_NATIONALE
+  tool: WebSearch
+- at: *id001
+  query: 'compte rendu PDF de la 2e séance du 12 mars 2024 : interventions de Fabien Roussel et de Marine
+    Le Pen'
+  category: ASSEMBLEE_NATIONALE
+  tool: Bash (curl, pdftotext)
+- at: *id001
+  query: Marine Le Pen 2022 entretien France Inter Ukraine "livraisons d'armes" cobelligérance armes défensives
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: *id001
+  query: Le Pen "arrêter" livraisons canons Caesar Ukraine Europe 1 2022
+  category: TV_RADIO_DEBATES
+  tool: WebSearch
+- at: *id001
+  query: Le Pen Laurence Ferrari Punchline "Caesar" Ukraine arrêter d'envoyer
+  category: TV_RADIO_DEBATES
+  tool: WebSearch
+- at: *id001
+  query: 13 avril 2022 Marine Le Pen conférence de presse "livraison d'armes" Ukraine cobelligérants
+  category: PRESS_AGENCIES
+  tool: WebSearch
+- at: *id001
+  query: Marine Le Pen décembre 2026 entretien effectifs fonction publique fonctionnaires suppression
+    de postes contre-budget
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: '"223 000" fonctionnaires Marine Le Pen non-remplacement candidate 2027'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Marine Le Pen 2026 "moins de fonctionnaires" OR "non-remplacement" interview TF1 OR BFMTV OR
+    France Inter novembre 2026
+  category: TV_RADIO_DEBATES
+  tool: WebSearch
+- at: *id001
+  query: melenchon.fr blog 2026 dissuasion nucléaire Mélenchon "notre dissuasion" sous-marins modernisation
+  category: PERSONAL_SITE
+  tool: WebSearch
+- at: *id001
+  query: Mélenchon "Île Longue" mars 2026 dissuasion déclaration franceinfo modernisation têtes nucléaires
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: franceinfo 2 mars 2026 dissuasion réactions Mélenchon "reste seule maître" Retailleau
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: melenchon.fr mars 2026 Île Longue Mélenchon blog dissuasion
+  category: PERSONAL_SITE
+  tool: WebSearch
+- at: *id001
+  query: 'melenchon.fr interface publique wp-json : recherches dissuasion, sous-marin, nucléaire militaire,
+    désarmement, regroupement familial, conditions de ressources, réunification familiale'
+  category: PERSONAL_SITE
+  tool: Bash (curl, pdftotext)
+- at: *id001
+  query: Mélenchon Zemmour débat 2021 "regroupement familial" droit de vivre en famille
+  category: TV_RADIO_DEBATES
+  tool: WebSearch
+- at: *id001
+  query: Mélenchon 2017 "regroupement familial" conditions de ressources loi immigration 2023 tweet
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Marine Tondelier ICAN appel élus traité interdiction armes nucléaires SNLE budget arsenal
+  category: ACADEMIC
+  tool: WebSearch
+- at: *id001
+  query: Tondelier "armes nucléaires" désarmement TIAN entretien 2024 OR 2023 bombe arsenal
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: *id001
+  query: Tondelier porte-avions nucléaire OR "Île Longue" Écologistes réaction 2026 défense parapluie
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Juan Branco 2026 "énergies renouvelables" OR "moratoire" éoliennes nucléaire entretien vidéo
+    décembre 2026
+  category: ORIGINAL_VIDEOS
+  tool: WebSearch
+- at: *id001
+  query: Juan Branco vidéo 2026 éoliennes Ruches programme paysages éolien terrestre énergie intermittente
+  category: ORIGINAL_VIDEOS
+  tool: WebSearch
+- at: *id001
+  query: '"Branco" candidat 2027 éoliennes riverains meeting tournée énergie propos 2026'
+  category: REGIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Juan Branco 2026 "fonction publique" postes supprimer haute administration agences entretien
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Juan Branco entretien 2026 bureaucratie administration agences préfets fonctionnaires presse
+    régionale
+  category: REGIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: 'texte en cache du programme « La Voie » : effectifs, postes, suppression, recrutement, fonction
+    publique, éolien, intermittentes'
+  category: CAMPAIGN_SITE
+  tool: Bash
+- at: *id001
+  query: Marine Tondelier résultat vote militants Écologistes accord LFI Mélenchon 13 décembre 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+categoriesExplored:
+- ACADEMIC
+- ASSEMBLEE_NATIONALE
+- CAMPAIGN_SITE
+- EXISTING_CORPUS
+- FULL_INTERVIEWS
+- HISTORICAL_ARCHIVES
+- NATIONAL_MEDIA
+- ORIGINAL_VIDEOS
+- PARTY_SITE
+- PERSONAL_SITE
+- PRESS_AGENCIES
+- REGIONAL_MEDIA
+- SPEECHES_PRESS_CONFERENCES
+- TV_RADIO_DEBATES
+categoriesNotExplored:
+- category: SOCIAL_MEDIA
+  reason: X sous authentification ; Bluesky de Tondelier déjà dépouillé au lot 4.
+- category: EUROPEAN_PARLIAMENT
+  reason: Aucun des cinq n'y siège sur la période utile ; votes européens antérieurs non recherchés.
+- category: SENAT
+  reason: Aucun mandat sénatorial.
+exhaustive: false
+sourcesConsulted:
+- url: https://xn--ambitionsant2022-mqb.fhf.fr/medias/exe-la-france-des-jours-heureux-livre-stc-compressed-6232177c5af32228446743.pdf
+  title: Programme présidentielle 2022 « La France des Jours heureux » (Fabien Roussel, livre, PDF)
+  outcome: retained
+  source: fabien-roussel-programme-presidentielle-2022-la-france-des-jours-heureux-fa
+- url: https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf
+  title: 'Cahiers thématiques des Jours heureux : Paix et défense nationale (PCF, PDF)'
+  outcome: retained
+  source: fabien-roussel-cahiers-thematiques-des-jours-heureux-paix-et-defense-nation
+- url: https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-12-mars-2024.pdf
+  title: Compte rendu de la deuxième séance du 12 mars 2024 (débat sur l'accord de sécurité franco-ukrainien)
+  outcome: retained
+  source: fabien-roussel-compte-rendu-de-la-deuxieme-seance-du-12-mars-2024-debat-sur
+- url: https://acteurspublics.fr/articles/rediff-marine-le-pen-je-propose-que-letat-reprenne-certaines-competences
+  title: '[Rediff] Marine Le Pen : « Je propose que l''État reprenne certaines compétences » (Acteurs
+    Publics)'
+  outcome: retained
+  source: marine-le-pen-rediff-marine-le-pen-je-propose-que-l-etat-reprenne-certaine
+- url: https://questions.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-12-mars-2024.pdf
+  title: Compte rendu de la deuxième séance du 12 mars 2024 (intervention de Marine Le Pen sur l'accord
+    avec l'Ukraine)
+  outcome: retained
+  source: marine-le-pen-compte-rendu-de-la-deuxieme-seance-du-12-mars-2024-intervent
+- url: https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG504
+  title: Question au Gouvernement n° 504, Situation en Ukraine
+  outcome: retained
+  source: marine-le-pen-question-au-gouvernement-n-504-situation-en-ukraine
+- url: https://melenchon.fr/2020/12/01/la-france-doit-etre-independante-interview-dans-lopinion/
+  title: « La France doit être indépendante » — interview dans L'Opinion
+  outcome: retained
+  source: jean-luc-melenchon-la-france-doit-etre-independante-interview-dans-l-opinion
+- url: https://melenchon.fr/2022/09/21/le-temps-est-venu-pour-le-desarmement-nucleaire/
+  title: Le temps est venu pour le désarmement nucléaire (texte publié dans L'Humanité)
+  outcome: retained
+  source: jean-luc-melenchon-le-temps-est-venu-pour-le-desarmement-nucleaire-texte-publie
+- url: https://melenchon.fr/2026/05/11/jean-luc-melenchon-la-grande-explication-sur-sa-candidature/
+  title: 'Jean-Luc Mélenchon : la grande explication sur sa candidature (entretien, La Tribune Dimanche)'
+  outcome: retained
+  source: jean-luc-melenchon-jean-luc-melenchon-la-grande-explication-sur-sa-candidature
+- url: https://melenchon.fr/2023/12/19/elus-du-peuple-refusez-de-defigurer-la-france/
+  title: 'Élus du peuple : refusez de défigurer la France (loi immigration)'
+  outcome: retained
+  source: jean-luc-melenchon-elus-du-peuple-refusez-de-defigurer-la-france-loi-immigratio
+- url: https://media.ruches.org/projet-1784217879253.pdf
+  title: 'La Voie : pour sauver le peuple français (« Le Projet » version 9, Les Ruches, PDF)'
+  outcome: retained
+  source: juan-branco-la-voie-programme-2027
+- url: https://web.archive.org/web/20260825202751if_/https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf
+  title: 'Pour une prospérité écologique : le nouveau programme des Écologistes (Les Écologistes, PDF,
+    copie Wayback Machine)'
+  outcome: retained
+  source: marine-tondelier-programme-ecologistes-2026
+- url: https://www.europe1.fr/node/75197
+  title: 'Europe 1 : Marine Le Pen et les canons Caesar (entretien 2022)'
+  outcome: inaccessible
+  reason: Réponse 403 au téléchargement ; aucune autre tentative, extrait de moteur non utilisé.
+- url: https://www.europe1.fr/node/85490
+  title: 'Europe 1 : Le Pen et les livraisons d''armes (avril 2022)'
+  outcome: inaccessible
+  reason: Réponse 403 ; aucune autre tentative.
+- url: https://theatrum-belli.com/presidentielle-2022-programme-defense-des-candidats/?pdf=334869
+  title: 'Theatrum Belli : programmes défense 2022'
+  outcome: inaccessible
+  reason: Réponse 403 ; aucune autre tentative.
+- url: https://melenchon.fr/2026/03/02/pour-etre-craint-il-faut-etre-compris/
+  title: Pour être craint, il faut être compris
+  outcome: rejected
+  reason: Salue le maintien de la décision nucléaire à la seule France ; ne dit rien de la modernisation.
+- url: https://melenchon.fr/2016/11/02/montebourg-hamon-faire-regroupement-familial-augmentation-de-salaire/
+  title: Billet de 2016 sur le regroupement familial
+  outcome: rejected
+  reason: 'Défend le droit au regroupement familial sans parler de ressources : n''ajoute rien à jean-luc-melenchon-immigration-001.'
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/1234/AN/187.pdf
+  title: Amendement n° 187 (LPM), signé Roussel
+  outcome: rejected
+  reason: 'Inscrit 55 milliards pour la modernisation de la dissuasion afin d''en débattre (transparence)
+    : ne vaut ni soutien ni refus.'
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/1234/AN/160.pdf
+  title: Amendement n° 160 (LPM), signé Roussel, retiré
+  outcome: rejected
+  reason: Demande de questionner la pertinence de la dissuasion, amendement retiré ; moins net que les
+    preuves 001 et 002.
+- url: https://fr.euronews.com/2026/11/16/marine-le-pen-la-france-continuerait-a-soutenir-lukraine-mais-pas-financierement
+  title: 'Euronews : Le Pen et l''aide à l''Ukraine'
+  outcome: rejected
+  reason: Maintien des dons de matériel rapporté en paraphrase ; rien sur un surcroît de livraisons.
+- url: https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f
+  title: 'Public Sénat : contre-budget du RN'
+  outcome: rejected
+  reason: Effectifs des collectivités évoqués par le document du parti et une porte-parole.
+- url: https://www.elyseescope.com/le-radar/marine-le-pen-fonction-publique
+  title: 'ÉlyséeScope : 223 000 fonctionnaires'
+  outcome: rejected
+  reason: Agrégateur sans source ; chiffre non retrouvé ailleurs.
+- url: https://ruches.org/faq
+  title: FAQ Ruches
+  outcome: rejected
+  reason: Aucun passage sur les effectifs ou l'éolien terrestre.
+evidenceAdded:
+- fabien-roussel-defense-004
+- fabien-roussel-defense-005
+- fabien-roussel-defense-006
+- marine-le-pen-defense-004
+- marine-le-pen-defense-005
+- marine-le-pen-economie-006
+- jean-luc-melenchon-defense-007
+- jean-luc-melenchon-defense-008
+- jean-luc-melenchon-defense-009
+- jean-luc-melenchon-immigration-008
+- juan-branco-economie-004
+- juan-branco-economie-005
+- juan-branco-energie-003
+- marine-tondelier-defense-002
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: fabien-roussel-defense-002
+  note: Amendement n° 517 non réenregistré ; 518 et 169 déjà vus au lot 3.
+- evidence: marine-le-pen-economie-002
+  note: Débat BFMTV du 4 décembre 2026 (LCP) relu, déjà enregistré.
+verified:
+- Chaque citation VERIFIED_QUOTE retrouvée dans le texte en cache de sa source avant écriture (apostrophes
+  et espaces normalisés).
+toVerify:
+- 'marine-tondelier : résultat du vote non publié à 09:03, à reprendre.'
+- 'jean-luc-melenchon-defense-008 : signataires du texte dans L''Humanité.'
+- 'jean-luc-melenchon-immigration-008 : vidéo du 19 décembre 2023.'
+contradictions:
+- evidence:
+  - fabien-roussel-defense-005
+  - fabien-roussel-defense-006
+  note: '2022 : dissuasion conservée jusqu''au désarmement multilatéral mais TIAN à signer ; 2026 (parti)
+    : investir pour entretenir l''outil.'
+- evidence:
+  - marine-le-pen-economie-001
+  - marine-le-pen-economie-006
+  note: '2017 : pas de suppressions et recrutements ; 2026 : diminution du nombre d''agents par non-remplacement.
+    Évolution dans le temps.'
+gaps:
+- kind: NO_PERSONAL_POSITION
+  personality: marine-tondelier
+  question: defense-renoncer-modernisation-dissuasion
+  theme: defense
+  evidence:
+  - marine-tondelier-defense-001
+  - marine-tondelier-defense-002
+  note: 'Aucune position personnelle sur la modernisation de la dissuasion : seuls un refus du désarmement
+    unilatéral (2025) et le programme du parti, muet sur la modernisation. Trois requêtes (ICAN, TIAN
+    et arsenal, porte-avions et Île Longue) sans propos nouveau.'
+- kind: CONTRADICTORY_SOURCES
+  personality: marine-le-pen
+  question: economie-reduire-nombre-fonctionnaires
+  theme: economie
+  evidence:
+  - marine-le-pen-economie-001
+  - marine-le-pen-economie-002
+  - marine-le-pen-economie-003
+  - marine-le-pen-economie-006
+  note: Aucune déclaration postérieure au 4 décembre 2026 trouvée ; la tension entre contre-budget et
+    débat télévisé demeure.
+- kind: HISTORICAL_ONLY
+  personality: jean-luc-melenchon
+  question: immigration-regroupement-familial-ressources
+  theme: immigration
+  evidence:
+  - jean-luc-melenchon-immigration-001
+  - jean-luc-melenchon-immigration-008
+  note: Rien de postérieur à décembre 2023 ; aucune mention expresse des conditions de ressources.
+signals: []
