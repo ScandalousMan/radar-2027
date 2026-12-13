@@ -46,13 +46,15 @@ test.describe('prêt au lancement', { tag: '@parcours' }, () => {
     await expect(main.getByRole('link', { name: CONTACT })).toHaveAttribute('href', `mailto:${CONTACT}`);
   });
 
-  // En attente du lot A2 : image et métadonnées Open Graph (T016, T017) ; retirer `fixme` en T018.
-  test.fixme('aperçu de partage sur l’accueil et les résultats', async ({ page, request }) => {
+  test('aperçu de partage sur l’accueil et les résultats', async ({ page, request }) => {
     for (const path of ['/', '/resultats']) {
       await page.goto(path);
       await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', /\S/);
       await expect(page.locator('meta[property="og:description"]')).toHaveAttribute('content', /\S/);
+      await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute('content', 'summary_large_image');
+      await expect(page.locator('meta[name="twitter:image"]')).toHaveAttribute('content', /^https:\/\/radar-2027-six\.vercel\.app\//);
       const image = await page.locator('meta[property="og:image"]').getAttribute('content');
+      expect(image).toMatch(/^https:\/\/radar-2027-six\.vercel\.app\//);
       const response = await request.get(new URL(image!).pathname);
       expect(response.status()).toBe(200);
       expect(response.headers()['content-type']).toBe('image/png');

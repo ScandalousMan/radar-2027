@@ -30,3 +30,10 @@ describe('site', () => {
     expect(configured.measure.websiteId).toBe('id-de-test');
   });
 });
+
+it('la CSP autorise la connexion à la seule origine de collecte (012, R8)', async () => {
+  const { readFileSync } = await import('node:fs');
+  const vercel = JSON.parse(readFileSync('vercel.json', 'utf8')) as { headers: Array<{ headers: Array<{ key: string; value: string }> }> };
+  const csp = vercel.headers.flatMap((h) => h.headers).find((h) => h.key === 'Content-Security-Policy')!.value;
+  expect(csp).toContain(`connect-src 'self' ${new URL(site.measure.endpoint).origin};`);
+});

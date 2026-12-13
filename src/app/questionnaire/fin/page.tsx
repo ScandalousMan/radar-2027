@@ -2,14 +2,17 @@
 // Étape « fin » (FR-027 à FR-030, R9, R10) : réponses par sujet clé, avertissement de fiabilité
 // sans blocage, lien vers les résultats portant l'état complet dans le fragment. Le brouillon
 // reste sur l'appareil (FR-026).
+import Link from 'next/link';
 import { useFormatter, useTranslations } from 'next-intl';
 import { useRouter } from 'next/navigation';
+import { useEffect } from 'react';
 import { MIN_THEME_QUESTIONS } from '@/core';
+import { setOwnCompletion, trackOncePerEntry } from '@/lib/measure';
 import { ROUTES } from '@/lib/questionnaire/guards';
 import { useQuestionnaire } from '@/lib/questionnaire/store';
 import { summarize } from '@/lib/questionnaire/summary';
 import { AnswerSummary } from '@/ui/AnswerSummary';
-import { Button } from '@/ui/Button';
+import { Button, buttonClassName } from '@/ui/Button';
 import { Notice } from '@/ui/Notice';
 import { useStepGuard } from '../use-guard';
 
@@ -19,6 +22,12 @@ export default function EndStep() {
   const router = useRouter();
   const { load, draft, selection, dispatch, resultHref } = useQuestionnaire();
   const allowed = useStepGuard('end');
+  const finished = load.status === 'ready' && allowed && draft !== null && selection !== null;
+  const mode = draft?.mode;
+  const version = draft?.bankVersion;
+  useEffect(() => {
+    if (finished && mode && version) trackOncePerEntry('questionnaire-termine', { mode, version });
+  }, [finished, mode, version]);
   if (load.status !== 'ready' || !allowed || !draft || !selection) return null;
 
   // Recalculé à chaque rendu : revenir sur cet écran après une correction donne un résumé à jour.
@@ -51,7 +60,19 @@ export default function EndStep() {
         >
           {t('back')}
         </Button>
-        {resultHref ? <Button href={resultHref}>{t('results')}</Button> : null}
+        {resultHref ? (
+          // Navigation côté client : le relais de fin de parcours y survit (012, R6).
+          <Link
+            href={resultHref}
+            className={buttonClassName({})}
+            onClick={(event) => {
+              // Ouverture dans un autre onglet : le relais resterait dans celui-ci.
+              if (!event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) setOwnCompletion();
+            }}
+          >
+            {t('results')}
+          </Link>
+        ) : null}
       </div>
     </div>
   );

@@ -4,6 +4,7 @@ import { expect, test, type Page } from '@playwright/test';
 import { decodeFragment } from '../src/core/codec/decode';
 import type { Answer, Mode } from '../src/core/types';
 import { expectNoHorizontalScroll } from './fixtures/layout';
+import { isCleanMeasureRequest, MEASURE_ENDPOINT } from './fixtures/measure';
 import { bankOf, expectedSelection, msg, servePublished } from './fixtures/published';
 
 const KEY = 'radar-questionnaire';
@@ -140,9 +141,16 @@ test.describe('US1 — répondre de bout en bout', () => {
     await expect(page.getByRole('main').getByRole('alert')).toHaveCount(0);
   });
 
-  test('trafic : seules des requêtes locales, sans donnée du répondant (SC-008)', async ({ page }) => {
+  test('trafic : requêtes locales et mesure bornée, sans donnée du répondant (SC-008)', async ({ page }) => {
     const requests: { url: URL; method: string; body: string | null }[] = [];
-    page.on('request', (request) => requests.push({ url: new URL(request.url()), method: request.method(), body: request.postData() }));
+    page.on('request', (request) => {
+      // La mesure est contrôlée à part ; tout le reste doit rester local et sans corps.
+      if (isCleanMeasureRequest(request)) {
+        for (const id of FOUR) expect(request.postData(), MEASURE_ENDPOINT).not.toContain(id);
+        return;
+      }
+      requests.push({ url: new URL(request.url()), method: request.method(), body: request.postData() });
+    });
     await startQuestionnaire(page, 'short', FOUR);
     await answerAll(page, 25, cycle);
     expect(requests.length).toBeGreaterThan(0);
