@@ -1,28 +1,27 @@
 # Banque cœur — avancement
 
-100 questions cœur × 18 candidats déclarés = 1800 paires. Objectif : au moins 15 candidats renseignés par question.
+100 questions cœur × 17 candidats déclarés = 1700 paires. Objectif : au moins 14 candidats renseignés par question.
 
-- Questions à l’objectif : **10** / 100 ; saturées sous l’objectif (le reste épuisé) : 37.
-- Paires : 1081 renseignées, 0 en relecture, 639 épuisées, 80 ouvertes.
+- Questions à l’objectif : **11** / 100 ; saturées sous l’objectif (le reste épuisé) : 38.
+- Paires : 998 renseignées, 0 en relecture, 627 épuisées, 75 ouvertes.
 
 ## Distribution de la couverture
 
 | Candidats renseignés | Questions |
 |---|---|
-| 17 | 1 |
 | 16 | 1 |
-| 15 | 8 |
-| 14 | 13 |
-| 13 | 5 |
-| 12 | 12 |
-| 11 | 17 |
-| 10 | 7 |
-| 9 | 10 |
-| 8 | 17 |
-| 7 | 4 |
-| 6 | 2 |
-| 5 | 2 |
-| 4 | 1 |
+| 15 | 1 |
+| 14 | 9 |
+| 13 | 12 |
+| 12 | 8 |
+| 11 | 12 |
+| 10 | 16 |
+| 9 | 8 |
+| 8 | 9 |
+| 7 | 16 |
+| 6 | 3 |
+| 5 | 3 |
+| 4 | 2 |
 
 ## Candidats
 
@@ -44,7 +43,6 @@
 | Éric Zemmour | 70 | 0 | 26 | 4 |
 | Jean-Luc Mélenchon | 76 | 0 | 15 | 9 |
 | Nicolas Dupont-Aignan | 76 | 0 | 21 | 3 |
-| Marine Tondelier | 83 | 0 | 12 | 5 |
 | Marine Le Pen | 87 | 0 | 12 | 1 |
 
 ## Missions (candidats les moins couverts d’abord)
@@ -113,6 +111,4 @@
 62. **Nicolas Dupont-Aignan × Environnement** (1) : environnement-taxe-carbone-importations
 63. **Nicolas Dupont-Aignan × Fiscalité** (1) : fiscalite-reduire-allegements-cotisations
 64. **Nicolas Dupont-Aignan × Transport** (1) : transport-subventionner-fret-ferroviaire
-65. **Marine Tondelier × International** (3) : international-primaute-loi-nationale-v2, international-quitter-commandement-otan, international-utiliser-avoirs-russes-geles
-66. **Marine Tondelier × Immigration** (2) : immigration-prestations-duree-residence, immigration-francais-prioritaires-logement-social
-67. **Marine Le Pen × Économie** (1) : economie-reduire-nombre-fonctionnaires
+65. **Marine Le Pen × Économie** (1) : economie-reduire-nombre-fonctionnaires

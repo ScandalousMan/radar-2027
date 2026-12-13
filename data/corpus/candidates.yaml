@@ -20,15 +20,19 @@
 - id: marine-tondelier
   name: Marine Tondelier
   party: Les Écologistes
-  status: declared
-  statusChangedAt: 2025-10-22
-  statusSource: marine-tondelier-declaration-candidature
-  statusCriterion: declaration-publique-personnelle
+  status: withdrawn
+  statusChangedAt: 2026-12-13
+  statusSource: marine-tondelier-renoncement-candidature
+  statusCriterion: renoncement-public
   history:
     - status: declared
       at: 2025-10-22
       source: marine-tondelier-declaration-candidature
       criterion: declaration-publique-personnelle
+    - status: withdrawn
+      at: 2026-12-13
+      source: marine-tondelier-renoncement-candidature
+      criterion: renoncement-public
 - id: delphine-batho
   name: Delphine Batho
   party: Génération Écologie
