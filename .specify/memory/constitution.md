@@ -1,15 +1,23 @@
 <!--
 Sync Impact Report
-- Version change: 1.0.0 → 1.0.1 (2026-11-06)
-- Modified principles: aucun ; correctif de libellé dans « Contraintes techniques » :
-  « Storybook 9 » → « Storybook (version stable courante, 10 au 2026-11-06) », la 9 n'étant plus
-  la version stable (constat du plan de la fonctionnalité 001)
-- Added sections: aucune (1.0.0 : Principes I à VII, Contraintes techniques et d'hébergement,
-  Flux de travail et portes de qualité, Gouvernance)
+- Version change: 1.0.1 → 1.1.0 (2026-12-13), amendement MINEUR approuvé par le propriétaire
+  (spec 012-lancement-feedback, FR-007, FR-008, FR-011)
+- Modified principles :
+  - II. Vie privée par construction : « Aucun traceur tiers » devient une interdiction assortie
+    d'une seule exception bornée (mesure d'audience Umami Cloud, région UE, sans cookie), avec
+    la liste fermée des champs autorisés et l'obligation de fonctionnement identique si la
+    mesure est bloquée ou refusée
+  - VII. Simplicité, statique et sobriété : ce seul service hébergé tiers est autorisé (script et
+    collecte chez le service) ; toujours aucune fonction serveur ni stockage chez l'hébergeur
+    du site ; le texte libre de feedback part par e-mail pré-rempli, jamais par le site
+- Added sections: aucune
 - Removed sections: aucune
 - Templates reviewed: plan-template.md ✅ (Constitution Check lit ce fichier à l'exécution),
   spec-template.md ✅, tasks-template.md ✅ — aucune modification requise
-- Follow-up TODOs: aucun
+- Follow-up TODOs: aucun ; tout élargissement (autre service, autre champ) exige un nouvel
+  amendement
+- Historique : 1.0.0 → 1.0.1 (2026-11-06), correctif « Storybook 9 » → « Storybook (version
+  stable courante) »
 -->
 
 # Constitution de radar-2027
@@ -49,8 +57,18 @@ inventée ou orientée discrédite l'ensemble.
   jamais dans la query string, afin de ne jamais apparaître dans les journaux d'un hébergeur.
 - L'encodage URL ↔ état DOIT être une bijection : deux états distincts produisent deux URL
   distinctes et toute URL valide se décode en exactement un état.
-- Aucun traceur tiers, aucun cookie non strictement nécessaire. Toute mesure d'audience
-  éventuelle DOIT être sans cookie, agrégée, et ne jamais recevoir le fragment d'URL.
+- Aucun traceur tiers, aucun cookie non strictement nécessaire, avec une seule exception : un
+  service de mesure d'audience unique, Umami Cloud hébergé dans l'Union européenne, sans
+  cookie, sans stockage local ni identifiant persistant à des fins de mesure, et exempté de
+  consentement au sens des lignes directrices de la CNIL.
+- Un événement de mesure NE DOIT contenir que : le nom de l'étape du parcours, le mode (court
+  ou complet), le chemin de la page sans fragment ni query string, la version du jeu de
+  données, et ce que le service déduit lui-même sans le stocker (pays, type d'appareil). Il NE
+  DOIT jamais contenir de réponse, de sujet, de score, de rang ni le fragment d'URL. Un test
+  automatisé bloquant en CI vérifie ces champs sur les requêtes sortantes.
+- Si la mesure est bloquée, indisponible ou refusée (« ne pas suivre »), le site DOIT
+  fonctionner à l'identique. Tout élargissement (autre service, autre champ) exige un nouvel
+  amendement de la présente constitution.
 - La reprise d'un questionnaire en cours peut utiliser le stockage local du navigateur, qui
   reste sur l'appareil de l'utilisateur.
 
@@ -103,6 +121,10 @@ inventée ou orientée discrédite l'ensemble.
 - L'application est exportée en site statique ; aucun backend, aucune fonction serveur, aucun
   cron ni stockage hébergé ne DOIT être introduit sans une exigence explicite inscrite dans une
   spécification approuvée.
+- Seul service hébergé tiers autorisé : le service de mesure d'audience du Principe II (script
+  et collecte chez ce service). Il n'ajoute aucune fonction serveur ni aucun stockage chez
+  l'hébergeur du site, et ne stocke aucun contenu saisi par l'utilisateur. Un texte libre de
+  retour part par e-mail pré-rempli (`mailto:`), jamais par le site.
 - Un seul projet d'application (pas d'espace de travail multi-paquets) tant qu'il n'existe pas
   de second consommateur du cœur métier ; toute complexité ajoutée DOIT être justifiée dans le
   plan de la fonctionnalité qui l'introduit.
@@ -157,4 +179,4 @@ inventée ou orientée discrédite l'ensemble.
   explicite par rapport aux principes ; `/speckit-analyze` est exécuté avant toute
   implémentation pour détecter les contradictions.
 
-**Version**: 1.0.1 | **Ratified**: 2026-11-06 | **Last Amended**: 2026-11-06
+**Version**: 1.1.0 | **Ratified**: 2026-11-06 | **Last Amended**: 2026-12-13
