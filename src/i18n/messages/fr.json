@@ -8,8 +8,11 @@
       "dark": "Apparence sombre"
     },
     "footer": {
+      "label": "Liens du site",
       "methodology": "Méthodologie",
-      "about": "À propos"
+      "legal": "Mentions légales",
+      "privacy": "Confidentialité",
+      "contact": "Contact"
     }
   },
   "home": {
@@ -136,6 +139,7 @@
     },
     "insufficientList": {
       "status": "données insuffisantes",
+      "coverage": "Couverture : {percent} % des questions",
       "unknown": "{unknown, plural, one {# position inconnue} other {# positions inconnues}} sur {answered, plural, one {# question répondue} other {# questions répondues}}"
     },
     "themeScoreList": {
@@ -354,7 +358,8 @@
     },
     "insufficient": {
       "title": "Données insuffisantes",
-      "intro": "Ces candidats n’ont pas assez de positions connues sur vos réponses pour recevoir un rang ni un score global."
+      "intro": "Ces candidats n’ont pas assez de positions publiques sourcées sur les questions auxquelles vous avez répondu pour recevoir un rang ni un score global. Ce n’est pas un jugement : la même règle s’applique à tous.",
+      "methodology": "Voir la règle dans la méthodologie"
     },
     "compare": {
       "title": "Comparaison",
@@ -441,5 +446,84 @@
       "updatedAt": "Mis à jour le {date}"
     },
     "methodologyLink": "Consulter le glossaire des termes techniques"
+  },
+  "legal": {
+    "title": "Mentions légales",
+    "description": "Éditeur, hébergeur et contact de radar-2027.",
+    "publisher": {
+      "title": "Éditeur",
+      "body": "radar-2027 est édité par Adrien Guémy, particulier, sans activité commerciale. Le site est gratuit et sans publicité."
+    },
+    "director": {
+      "title": "Directeur de la publication",
+      "body": "Adrien Guémy."
+    },
+    "host": {
+      "title": "Hébergeur",
+      "body": "Le site est hébergé par :",
+      "name": "Vercel Inc.",
+      "street": "440 N Barranca Avenue #4133",
+      "city": "Covina, CA 91723",
+      "country": "États-Unis"
+    },
+    "contact": {
+      "title": "Contact",
+      "body": "Pour toute question ou demande, écrivez à :"
+    }
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "description": "Ce que radar-2027 mesure, ce qu’il ne mesure jamais et vos droits.",
+    "intro": "Vos réponses restent dans votre navigateur. Le site mesure seulement, de façon agrégée, combien de visites franchissent chaque étape.",
+    "measured": {
+      "title": "Ce qui est mesuré",
+      "intro": "Un message est envoyé quand l’une de ces étapes est franchie :",
+      "steps": {
+        "home": "l’accueil est affiché ;",
+        "themes": "les sujets sont validés ;",
+        "start": "le questionnaire est commencé, puis terminé ;",
+        "results": "les résultats sont affichés, qu’ils viennent de votre parcours ou d’un lien partagé ;",
+        "share": "le partage est déclenché ;",
+        "verdict": "vous répondez « Oui », « En partie » ou « Non » à la question sur la justesse du classement."
+      },
+      "fieldsIntro": "Chaque message contient uniquement :",
+      "fields": {
+        "step": "le nom de l’étape ;",
+        "mode": "le mode, court ou complet ;",
+        "path": "le chemin de la page, sans ce qui suit « ? » ou « # » ;",
+        "version": "la version du jeu de données ;",
+        "screen": "une classe d’écran parmi trois (petit, moyen, grand), jamais la taille réelle ;",
+        "technical": "l’identifiant public du site et son nom de domaine."
+      }
+    },
+    "never": {
+      "title": "Ce qui n’est jamais envoyé",
+      "body": "Ni vos réponses, ni vos sujets, ni vos scores ou rangs, ni le lien de vos résultats, ni le titre de la page, ni la langue, ni la page d’où vous venez. Le calcul se fait entièrement dans votre navigateur."
+    },
+    "service": {
+      "title": "Service de mesure",
+      "body": "La mesure est confiée à Umami Cloud, avec un stockage des statistiques dans l’Union européenne. Certains traitements techniques du service (réseau de diffusion, sécurité, assistance) peuvent avoir lieu hors de l’Union européenne.",
+      "ip": "Comme pour toute requête, le service reçoit votre adresse IP et l’identification de votre navigateur. Il s’en sert pour déduire une localisation approximative (pays, région, ville) et pour calculer un identifiant anonyme dont la clé change chaque mois. L’adresse IP n’est pas enregistrée dans les statistiques ; elle peut figurer dans les journaux techniques et de sécurité du service.",
+      "retention": "Les statistiques sont conservées 6 mois.",
+      "cookies": "Aucun cookie n’est déposé et rien n’est enregistré sur votre appareil à des fins de mesure. Cette mesure d’audience est exemptée de consentement : aucun bandeau n’est affiché."
+    },
+    "optout": {
+      "title": "Vous opposer",
+      "body": "Activez « Ne pas me suivre » ou le signal « Global Privacy Control » dans votre navigateur, ou utilisez un bloqueur : aucun message n’est alors envoyé et le site fonctionne à l’identique."
+    },
+    "local": {
+      "title": "Ce qui reste sur votre appareil",
+      "body": "Pour reprendre un questionnaire interrompu et retenir l’apparence choisie, le site utilise le stockage local de votre navigateur. Vous pouvez effacer un questionnaire en cours depuis l’accueil.",
+      "host": "Pour afficher les pages, l’hébergeur Vercel traite des journaux techniques qui comprennent l’adresse IP."
+    },
+    "reports": {
+      "title": "Signalements et e-mails",
+      "github": "Un signalement déposé sur GitHub est public : n’y mettez aucune donnée personnelle. Les données personnelles repérées sont masquées.",
+      "email": "Un e-mail envoyé à l’adresse de contact sert uniquement à traiter votre demande. Il n’est pas publié."
+    },
+    "rights": {
+      "title": "Vos droits et contact",
+      "body": "Vous pouvez demander l’accès, la rectification ou l’effacement des données qui vous concernent, ou vous opposer à leur traitement. Vous pouvez aussi saisir la CNIL (cnil.fr). Contact :"
+    }
   }
 }

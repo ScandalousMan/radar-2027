@@ -14,13 +14,14 @@ export function readyFrom(
   bank: BankVersion,
   selection: Selection,
   state: ResultState,
-  options: { prior?: ReadyData['prior']; versionCount?: number; board?: Scoreboard } = {},
+  options: { prior?: ReadyData['prior']; versionCount?: number; board?: Scoreboard; coverage?: ReadyData['coverage'] } = {},
 ): ReadyData {
   return {
     state,
     board: options.board ?? scoreCandidates({ bank, selection, state, versionCount: options.versionCount ?? bank.version }),
     bank,
     themes: bank.themes,
+    coverage: options.coverage ?? {},
     prior: options.prior ?? null,
     currentBank: questionnaireBankOf(bank),
     shareUrl: 'https://exemple.test/resultats#1.x',

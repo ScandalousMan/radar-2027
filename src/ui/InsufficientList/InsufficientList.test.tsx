@@ -5,8 +5,8 @@ import { fr, renderWithIntl } from '@/lib/test-utils';
 import { InsufficientList } from './InsufficientList';
 
 const rows = [
-  { id: 'a', name: 'Jeanne Dupont', unknown: 1, answered: 3, withdrawn: false },
-  { id: 'b', name: 'Paul Martin', unknown: 9, answered: 21, withdrawn: true },
+  { id: 'a', name: 'Jeanne Dupont', unknown: 1, answered: 3, coverage: 0.379, withdrawn: false },
+  { id: 'b', name: 'Paul Martin', unknown: 9, answered: 21, coverage: 0.5, withdrawn: true },
 ];
 
 describe('InsufficientList', () => {
@@ -18,7 +18,10 @@ describe('InsufficientList', () => {
     expect(items[1]).toHaveTextContent('9 positions inconnues sur 21 questions répondues');
     expect(items[0]).toHaveTextContent(fr.ui.insufficientList.status);
     expect(items[1]).toHaveTextContent(fr.results.withdrawn);
-    expect(items[0]).not.toHaveTextContent(/Rang|%/);
+    expect(items[0]).toHaveTextContent(/Couverture\s:\s38\s% des questions/);
+    expect(items[1]).toHaveTextContent(/Couverture\s:\s50\s% des questions/);
+    expect(items[0]).not.toHaveTextContent(/Rang/);
+    expect(within(section).getByRole('link', { name: fr.results.insufficient.methodology })).toHaveAttribute('href', '/methodologie#calcul');
   });
 
   it('ouvrir et comparer', async () => {

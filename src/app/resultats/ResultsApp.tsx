@@ -544,7 +544,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
         )}
       </section>
       <InsufficientList
-        rows={results.insufficient.map((r) => ({ id: r.candidateId, name: r.name, unknown: r.unknown, answered: r.answered, withdrawn: r.withdrawn }))}
+        rows={results.insufficient.map((r) => ({ id: r.candidateId, name: r.name, unknown: r.unknown, answered: r.answered, coverage: r.coverage, withdrawn: r.withdrawn }))}
         selected={selected}
         maxSelected={MAX_COMPARED}
         onOpen={(id) => openView({ view: 'candidate', candidateId: id })}

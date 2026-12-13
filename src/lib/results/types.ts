@@ -19,6 +19,8 @@ export type ReadyData = {
   /** Version du lien (jamais la courante, sauf si c'est la même). */
   readonly bank: BankVersion;
   readonly themes: readonly ResultTheme[];
+  /** Couverture publiée de chaque candidat de la version du lien (012, FR-004). */
+  readonly coverage: Readonly<Record<string, number>>;
   /** Lien d'une version antérieure : date de sa version et candidats absents de la courante. */
   readonly prior: null | { readonly publishedAt: string; readonly withdrawnIds: readonly string[] };
   /** Projection de la version courante : « Modifier mes réponses » et « Refaire » (R7). */
@@ -52,6 +54,8 @@ export type InsufficientRow = {
   /** Positions inconnues parmi les questions répondues. */
   readonly unknown: number;
   readonly answered: number;
+  /** Part (0 à 1) des questions de la version du lien où la position du candidat est connue. */
+  readonly coverage: number;
   readonly withdrawn: boolean;
 };
 
