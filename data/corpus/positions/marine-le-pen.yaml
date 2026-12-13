@@ -2201,3 +2201,24 @@
   reviewer: adrien
   reviewedAt: 2026-12-12
   reviewedHash: sha256:2ea994528ec9cd0712210d71003a306b1d715ad84c0fd2d10922dc6cd58831c8
+
+# Banque cœur 010, mini-lot 5 (2026-12-13) : positions transcrites par l'agent depuis les preuves primaires
+# de data/recherche (journaux 2026-12-13-coeur-lot-5-*).
+
+- question: defense-armes-ukraine
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - marine-le-pen-compte-rendu-de-la-deuxieme-seance-du-12-mars-2024-intervent
+    - marine-le-pen-question-au-gouvernement-n-504-situation-en-ukraine
+  quote: "les mesures de soutien à l’Ukraine, lorsqu’elles passent par des cessions de matériel militaire, se font inévitablement au détriment du potentiel de nos propres forces armées."
+  quoteSource: marine-le-pen-compte-rendu-de-la-deuxieme-seance-du-12-mars-2024-intervent
+  justification: "Assemblée nationale (12 mars 2024) : elle juge que céder du matériel à l'Ukraine affaiblit les armées françaises, sans remettre en cause le soutien apporté ; réserve sur de nouvelles livraisons."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-13
+  reviewer: adrien
+  reviewedAt: 2026-12-13
+  reviewedHash: sha256:964b38d4c1687877f3f4b910cdf4836513a1c27e29ec674e306a89cb4aaa27df

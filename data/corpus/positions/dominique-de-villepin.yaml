@@ -704,3 +704,24 @@
   reviewer: adrien
   reviewedAt: 2026-12-12
   reviewedHash: sha256:d6c67e37434cccfc8063d1474096c43a164518fdf583900614dce507430b48f8
+
+# Banque cœur 010, mini-lot 5 (2026-12-13) : positions transcrites par l'agent depuis les preuves primaires
+# de data/recherche (journaux 2026-12-13-coeur-lot-5-*).
+
+- question: economie-accords-libre-echange
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - dominique-de-villepin-accords-ceta-et-mercosur-entretien-de-dominique-de-villepin
+  quote: "Il faut dans ce domaine aller beaucoup plus loin, on ne peut pas se satisfaire de bonnes paroles et faire comme avant"
+  quoteSource: dominique-de-villepin-accords-ceta-et-mercosur-entretien-de-dominique-de-villepin
+  justification: "France Inter (4 juillet 2019) : Dominique de Villepin juge le Ceta et l'accord avec le Mercosur inacceptables en l'état ; réserve conditionnelle, pas un refus de principe ; ancien."
+  old: true
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-13
+  reviewer: adrien
+  reviewedAt: 2026-12-13
+  reviewedHash: sha256:9efbf6135bebd95d7bedc2bfda9a5cb358038f56b9b1e4811b69f9ab0e834b55

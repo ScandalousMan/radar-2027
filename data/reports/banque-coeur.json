@@ -2,7 +2,7 @@
   "declared": 18,
   "target": 15,
   "size": 100,
-  "atTarget": 7,
+  "atTarget": 10,
   "saturated": 37,
   "distribution": {
     "4": 1,
@@ -12,28 +12,21 @@
     "8": 17,
     "9": 10,
     "10": 7,
-    "11": 18,
+    "11": 17,
     "12": 12,
-    "13": 7,
+    "13": 5,
     "14": 13,
-    "15": 5,
+    "15": 8,
     "16": 1,
     "17": 1
   },
   "candidates": [
     {
       "id": "delphine-batho",
-      "known": 35,
+      "known": 36,
       "review": 0,
-      "exhausted": 58,
-      "open": 7
-    },
-    {
-      "id": "nathalie-arthaud",
-      "known": 40,
-      "review": 0,
-      "exhausted": 58,
-      "open": 2
+      "exhausted": 59,
+      "open": 5
     },
     {
       "id": "anasse-kazib",
@@ -43,25 +36,18 @@
       "open": 2
     },
     {
-      "id": "dominique-de-villepin",
+      "id": "nathalie-arthaud",
       "known": 41,
       "review": 0,
-      "exhausted": 51,
-      "open": 8
+      "exhausted": 58,
+      "open": 1
     },
     {
-      "id": "gabriel-attal",
-      "known": 49,
+      "id": "dominique-de-villepin",
+      "known": 42,
       "review": 0,
-      "exhausted": 45,
+      "exhausted": 52,
       "open": 6
-    },
-    {
-      "id": "edouard-philippe",
-      "known": 50,
-      "review": 0,
-      "exhausted": 42,
-      "open": 8
     },
     {
       "id": "francois-asselineau",
@@ -71,10 +57,24 @@
       "open": 0
     },
     {
+      "id": "gabriel-attal",
+      "known": 50,
+      "review": 0,
+      "exhausted": 45,
+      "open": 5
+    },
+    {
       "id": "raphael-glucksmann",
       "known": 51,
       "review": 0,
       "exhausted": 43,
+      "open": 6
+    },
+    {
+      "id": "edouard-philippe",
+      "known": 52,
+      "review": 0,
+      "exhausted": 42,
       "open": 6
     },
     {
@@ -116,14 +116,7 @@
       "id": "eric-zemmour",
       "known": 70,
       "review": 0,
-      "exhausted": 25,
-      "open": 5
-    },
-    {
-      "id": "nicolas-dupont-aignan",
-      "known": 75,
-      "review": 0,
-      "exhausted": 21,
+      "exhausted": 26,
       "open": 4
     },
     {
@@ -134,28 +127,35 @@
       "open": 9
     },
     {
+      "id": "nicolas-dupont-aignan",
+      "known": 76,
+      "review": 0,
+      "exhausted": 21,
+      "open": 3
+    },
+    {
       "id": "marine-tondelier",
       "known": 83,
       "review": 0,
-      "exhausted": 11,
-      "open": 6
+      "exhausted": 12,
+      "open": 5
     },
     {
       "id": "marine-le-pen",
-      "known": 86,
+      "known": 87,
       "review": 0,
       "exhausted": 12,
-      "open": 2
+      "open": 1
     }
   ],
   "questions": [
     {
       "id": "agriculture-alleger-normes-agricoles",
       "theme": "agriculture",
-      "coverage": 13,
+      "coverage": 14,
       "review": 0,
       "exhausted": 3,
-      "open": 2
+      "open": 1
     },
     {
       "id": "agriculture-pesticides-moitie-2030",
@@ -184,10 +184,10 @@
     {
       "id": "defense-armes-ukraine",
       "theme": "defense",
-      "coverage": 11,
+      "coverage": 14,
       "review": 0,
       "exhausted": 2,
-      "open": 5
+      "open": 2
     },
     {
       "id": "defense-dissuasion-protection-europe-v2",
@@ -210,8 +210,8 @@
       "theme": "defense",
       "coverage": 12,
       "review": 0,
-      "exhausted": 3,
-      "open": 3
+      "exhausted": 4,
+      "open": 2
     },
     {
       "id": "democratie-champ-referendum-inchange",
@@ -224,10 +224,10 @@
     {
       "id": "democratie-referendum-exceptionnel",
       "theme": "democratie",
-      "coverage": 14,
+      "coverage": 15,
       "review": 0,
       "exhausted": 3,
-      "open": 1
+      "open": 0
     },
     {
       "id": "democratie-referendum-initiative-citoyenne",
@@ -248,10 +248,10 @@
     {
       "id": "economie-accords-libre-echange",
       "theme": "economie",
-      "coverage": 14,
+      "coverage": 15,
       "review": 0,
       "exhausted": 3,
-      "open": 1
+      "open": 0
     },
     {
       "id": "economie-alleger-regles-entreprises",
@@ -344,10 +344,10 @@
     {
       "id": "education-salaires-enseignants-15-pourcent",
       "theme": "education",
-      "coverage": 14,
+      "coverage": 15,
       "review": 0,
-      "exhausted": 2,
-      "open": 2
+      "exhausted": 3,
+      "open": 0
     },
     {
       "id": "education-universite-sans-selection",
@@ -480,10 +480,10 @@
     {
       "id": "fiscalite-taxe-benefices-exceptionnels",
       "theme": "fiscalite",
-      "coverage": 13,
+      "coverage": 14,
       "review": 0,
       "exhausted": 3,
-      "open": 2
+      "open": 1
     },
     {
       "id": "immigration-ame-soins-urgents",
@@ -554,8 +554,8 @@
       "theme": "immigration",
       "coverage": 14,
       "review": 0,
-      "exhausted": 2,
-      "open": 2
+      "exhausted": 3,
+      "open": 1
     },
     {
       "id": "immigration-supprimer-droit-du-sol",
@@ -610,8 +610,8 @@
       "theme": "institutions",
       "coverage": 12,
       "review": 0,
-      "exhausted": 3,
-      "open": 3
+      "exhausted": 4,
+      "open": 2
     },
     {
       "id": "institutions-proportionnelle-legislatives",
@@ -1006,7 +1006,7 @@
     {
       "question": "agriculture-alleger-normes-agricoles",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "agriculture-alleger-normes-agricoles",
@@ -1349,7 +1349,7 @@
     {
       "question": "defense-armes-ukraine",
       "candidate": "delphine-batho",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "defense-armes-ukraine",
@@ -1359,7 +1359,7 @@
     {
       "question": "defense-armes-ukraine",
       "candidate": "edouard-philippe",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "defense-armes-ukraine",
@@ -1401,7 +1401,7 @@
     {
       "question": "defense-armes-ukraine",
       "candidate": "marine-le-pen",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "defense-armes-ukraine",
@@ -1686,7 +1686,8 @@
     {
       "question": "defense-renoncer-modernisation-dissuasion",
       "candidate": "marine-tondelier",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-13-coeur-lot-5-c"
     },
     {
       "question": "defense-renoncer-modernisation-dissuasion",
@@ -1830,7 +1831,7 @@
     {
       "question": "democratie-referendum-exceptionnel",
       "candidate": "edouard-philippe",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "democratie-referendum-exceptionnel",
@@ -2111,7 +2112,7 @@
     {
       "question": "economie-accords-libre-echange",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-accords-libre-echange",
@@ -3271,7 +3272,8 @@
     {
       "question": "education-salaires-enseignants-15-pourcent",
       "candidate": "eric-zemmour",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-13-coeur-lot-5-b"
     },
     {
       "question": "education-salaires-enseignants-15-pourcent",
@@ -3317,7 +3319,7 @@
     {
       "question": "education-salaires-enseignants-15-pourcent",
       "candidate": "nathalie-arthaud",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "education-salaires-enseignants-15-pourcent",
@@ -4933,7 +4935,7 @@
     {
       "question": "fiscalite-taxe-benefices-exceptionnels",
       "candidate": "nicolas-dupont-aignan",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "fiscalite-taxe-benefices-exceptionnels",
@@ -5738,7 +5740,8 @@
     {
       "question": "immigration-regularisation-metiers-tension",
       "candidate": "delphine-batho",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-13-coeur-lot-5-a"
     },
     {
       "question": "immigration-regularisation-metiers-tension",
@@ -6424,7 +6427,8 @@
     {
       "question": "institutions-competences-retour-etat-v2",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "exhausted",
+      "journal": "2026-12-13-coeur-lot-5-b"
     },
     {
       "question": "institutions-competences-retour-etat-v2",
@@ -10590,13 +10594,6 @@
   "missions": [
     {
       "candidate": "delphine-batho",
-      "theme": "defense",
-      "questions": [
-        "defense-armes-ukraine"
-      ]
-    },
-    {
-      "candidate": "delphine-batho",
       "theme": "economie",
       "questions": [
         "economie-prix-energie-reglementes"
@@ -10607,13 +10604,6 @@
       "theme": "energie",
       "questions": [
         "energie-accelerer-eolien-terrestre"
-      ]
-    },
-    {
-      "candidate": "delphine-batho",
-      "theme": "immigration",
-      "questions": [
-        "immigration-regularisation-metiers-tension"
       ]
     },
     {
@@ -10638,20 +10628,6 @@
       ]
     },
     {
-      "candidate": "nathalie-arthaud",
-      "theme": "education",
-      "questions": [
-        "education-salaires-enseignants-15-pourcent"
-      ]
-    },
-    {
-      "candidate": "nathalie-arthaud",
-      "theme": "fiscalite",
-      "questions": [
-        "fiscalite-supprimer-impots-production"
-      ]
-    },
-    {
       "candidate": "anasse-kazib",
       "theme": "international",
       "questions": [
@@ -10666,17 +10642,17 @@
       ]
     },
     {
-      "candidate": "dominique-de-villepin",
-      "theme": "agriculture",
+      "candidate": "nathalie-arthaud",
+      "theme": "fiscalite",
       "questions": [
-        "agriculture-alleger-normes-agricoles"
+        "fiscalite-supprimer-impots-production"
       ]
     },
     {
       "candidate": "dominique-de-villepin",
-      "theme": "economie",
+      "theme": "agriculture",
       "questions": [
-        "economie-accords-libre-echange"
+        "agriculture-alleger-normes-agricoles"
       ]
     },
     {
@@ -10691,13 +10667,6 @@
       "theme": "fiscalite",
       "questions": [
         "fiscalite-reduire-droits-succession"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "institutions",
-      "questions": [
-        "institutions-competences-retour-etat-v2"
       ]
     },
     {
@@ -10723,18 +10692,17 @@
     },
     {
       "candidate": "gabriel-attal",
-      "theme": "agriculture",
-      "questions": [
-        "agriculture-alleger-normes-agricoles",
-        "agriculture-retenues-eau-irrigation"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
       "theme": "fiscalite",
       "questions": [
         "fiscalite-impot-fortune-retabli",
         "fiscalite-taxe-benefices-exceptionnels"
+      ]
+    },
+    {
+      "candidate": "gabriel-attal",
+      "theme": "agriculture",
+      "questions": [
+        "agriculture-retenues-eau-irrigation"
       ]
     },
     {
@@ -10749,50 +10717,6 @@
       "theme": "international",
       "questions": [
         "international-renegocier-traites-competences"
-      ]
-    },
-    {
-      "candidate": "edouard-philippe",
-      "theme": "immigration",
-      "questions": [
-        "immigration-regularisation-metiers-tension",
-        "immigration-titre-sejour-longue-duree"
-      ]
-    },
-    {
-      "candidate": "edouard-philippe",
-      "theme": "international",
-      "questions": [
-        "international-reconnaissance-etat-palestine",
-        "international-utiliser-avoirs-russes-geles"
-      ]
-    },
-    {
-      "candidate": "edouard-philippe",
-      "theme": "defense",
-      "questions": [
-        "defense-armes-ukraine"
-      ]
-    },
-    {
-      "candidate": "edouard-philippe",
-      "theme": "democratie",
-      "questions": [
-        "democratie-referendum-exceptionnel"
-      ]
-    },
-    {
-      "candidate": "edouard-philippe",
-      "theme": "institutions",
-      "questions": [
-        "institutions-competences-retour-etat-v2"
-      ]
-    },
-    {
-      "candidate": "edouard-philippe",
-      "theme": "societe",
-      "questions": [
-        "societe-aide-active-a-mourir"
       ]
     },
     {
@@ -10835,6 +10759,36 @@
       "theme": "sante",
       "questions": [
         "sante-centres-sante-publics"
+      ]
+    },
+    {
+      "candidate": "edouard-philippe",
+      "theme": "immigration",
+      "questions": [
+        "immigration-regularisation-metiers-tension",
+        "immigration-titre-sejour-longue-duree"
+      ]
+    },
+    {
+      "candidate": "edouard-philippe",
+      "theme": "international",
+      "questions": [
+        "international-reconnaissance-etat-palestine",
+        "international-utiliser-avoirs-russes-geles"
+      ]
+    },
+    {
+      "candidate": "edouard-philippe",
+      "theme": "institutions",
+      "questions": [
+        "institutions-competences-retour-etat-v2"
+      ]
+    },
+    {
+      "candidate": "edouard-philippe",
+      "theme": "societe",
+      "questions": [
+        "societe-aide-active-a-mourir"
       ]
     },
     {
@@ -10962,8 +10916,8 @@
       "candidate": "fabien-roussel",
       "theme": "defense",
       "questions": [
-        "defense-renoncer-modernisation-dissuasion",
-        "defense-armes-ukraine"
+        "defense-armes-ukraine",
+        "defense-renoncer-modernisation-dissuasion"
       ]
     },
     {
@@ -11004,17 +10958,16 @@
     },
     {
       "candidate": "eric-zemmour",
-      "theme": "education",
+      "theme": "democratie",
       "questions": [
-        "education-salaires-enseignants-15-pourcent",
-        "education-postes-baisse-demographique"
+        "democratie-champ-referendum-inchange"
       ]
     },
     {
       "candidate": "eric-zemmour",
-      "theme": "democratie",
+      "theme": "education",
       "questions": [
-        "democratie-champ-referendum-inchange"
+        "education-postes-baisse-demographique"
       ]
     },
     {
@@ -11029,28 +10982,6 @@
       "theme": "travail",
       "questions": [
         "travail-durcir-indemnisation-chomage"
-      ]
-    },
-    {
-      "candidate": "nicolas-dupont-aignan",
-      "theme": "fiscalite",
-      "questions": [
-        "fiscalite-reduire-allegements-cotisations",
-        "fiscalite-taxe-benefices-exceptionnels"
-      ]
-    },
-    {
-      "candidate": "nicolas-dupont-aignan",
-      "theme": "environnement",
-      "questions": [
-        "environnement-taxe-carbone-importations"
-      ]
-    },
-    {
-      "candidate": "nicolas-dupont-aignan",
-      "theme": "transport",
-      "questions": [
-        "transport-subventionner-fret-ferroviaire"
       ]
     },
     {
@@ -11099,6 +11030,27 @@
       ]
     },
     {
+      "candidate": "nicolas-dupont-aignan",
+      "theme": "environnement",
+      "questions": [
+        "environnement-taxe-carbone-importations"
+      ]
+    },
+    {
+      "candidate": "nicolas-dupont-aignan",
+      "theme": "fiscalite",
+      "questions": [
+        "fiscalite-reduire-allegements-cotisations"
+      ]
+    },
+    {
+      "candidate": "nicolas-dupont-aignan",
+      "theme": "transport",
+      "questions": [
+        "transport-subventionner-fret-ferroviaire"
+      ]
+    },
+    {
       "candidate": "marine-tondelier",
       "theme": "international",
       "questions": [
@@ -11113,20 +11065,6 @@
       "questions": [
         "immigration-prestations-duree-residence",
         "immigration-francais-prioritaires-logement-social"
-      ]
-    },
-    {
-      "candidate": "marine-tondelier",
-      "theme": "defense",
-      "questions": [
-        "defense-renoncer-modernisation-dissuasion"
-      ]
-    },
-    {
-      "candidate": "marine-le-pen",
-      "theme": "defense",
-      "questions": [
-        "defense-armes-ukraine"
       ]
     },
     {

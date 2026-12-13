@@ -1276,3 +1276,41 @@
   reviewer: adrien
   reviewedAt: 2026-12-06
   reviewedHash: sha256:f19e915ab3c952151e8278986b5594143a05dc5f59f3b9c415b07fca84ca3674
+
+# Banque cœur 010, mini-lot 5 (2026-12-13) : positions transcrites par l'agent depuis les preuves primaires
+# de data/recherche (journaux 2026-12-13-coeur-lot-5-*).
+
+- question: defense-armes-ukraine
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - edouard-philippe-aide-a-l-ukraine-passe-d-armes-entre-le-pen-et-philippe-afp
+    - edouard-philippe-le-havre-edouard-philippe-en-visite-en-ukraine-sans-zelensky
+  quote: "Vous vous êtes opposée aux armes pour l'Ukraine et aux sanctions contre Moscou"
+  quoteSource: edouard-philippe-aide-a-l-ukraine-passe-d-armes-entre-le-pen-et-philippe-afp
+  justification: "AFP (4 septembre 2026) : Édouard Philippe reproche à Marine Le Pen son opposition aux armes pour l'Ukraine et refuse de couper l'aide à Kiev ; un soutien aux livraisons, sans chiffrer de hausse."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-13
+  reviewer: adrien
+  reviewedAt: 2026-12-13
+  reviewedHash: sha256:59421cb8e2f3d5ad28a1f8f94eb207ece3408363f8986e69de1a6a217925126d
+
+- question: democratie-referendum-exceptionnel
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - edouard-philippe-comment-edouard-philippe-veut-presider-la-france-entretien-e
+  quote: "Je serais même assez favorable à une forme de récurrence de ces votations, avec chaque année une journée de la démocratie."
+  quoteSource: edouard-philippe-comment-edouard-philippe-veut-presider-la-france-entretien-e
+  justification: "Le Grand Continent (11 décembre 2026) : Édouard Philippe se dit « assez favorable » à des votations revenant chaque année, ce qui va plutôt contre un recours exceptionnel au référendum."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-13
+  reviewer: adrien
+  reviewedAt: 2026-12-13
+  reviewedHash: sha256:cfdec9ade1be4fadc2354778befa55c40162125b8f33c57bcaa3bca65c9b5f3f
