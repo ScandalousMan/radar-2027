@@ -20,16 +20,16 @@ dans `src/core` ; aucun script tiers ; aucun champ de mesure hors contrat
 
 ## Phase 1 : Setup
 
-- [ ] T001 Ajouter `@axe-core/playwright` en dépendance de développement (`pnpm add -D`), vérifier `pnpm-lock.yaml` et la configuration pnpm de `pnpm-workspace.yaml`
-- [ ] T002 [P] Créer `src/lib/site.ts` (`url`, `repoUrl`, `contactEmail`, `measure { websiteId, endpoint, hosts }`, lecture de `NEXT_PUBLIC_MEASURE_HOSTS` et `NEXT_PUBLIC_MEASURE_WEBSITE_ID`, défauts de data-model.md § 2) et son test `src/lib/site.test.ts`
-- [ ] T003 [P] Documenter `NEXT_PUBLIC_MEASURE_HOSTS` et `NEXT_PUBLIC_MEASURE_WEBSITE_ID` (facultatives, jamais requises) dans `.env.example`
+- [x] T001 Ajouter `@axe-core/playwright` en dépendance de développement (`pnpm add -D`), vérifier `pnpm-lock.yaml` et la configuration pnpm de `pnpm-workspace.yaml`
+- [x] T002 [P] Créer `src/lib/site.ts` (`url`, `repoUrl`, `contactEmail`, `measure { websiteId, endpoint, hosts }`, lecture de `NEXT_PUBLIC_MEASURE_HOSTS` et `NEXT_PUBLIC_MEASURE_WEBSITE_ID`, défauts de data-model.md § 2) et son test `src/lib/site.test.ts`
+- [x] T003 [P] Documenter `NEXT_PUBLIC_MEASURE_HOSTS` et `NEXT_PUBLIC_MEASURE_WEBSITE_ID` (facultatives, jamais requises) dans `.env.example`
 - [ ] T004 Action du propriétaire, à demander à adrien : créer le compte Umami Cloud **région UE** (offre Hobby), ajouter le site `radar-2027-six.vercel.app`, communiquer l'identifiant de site et l'adresse de collecte affichée ; reporter l'identifiant dans `src/lib/site.ts` et consigner région, limites et adresse dans research.md § R1
 
 ## Phase 2 : Foundational (bloquant pour US1 à US3)
 
-- [ ] T005 Ajouter le projet Playwright `mobile` (Chromium, 375 × 812, `isMobile`, `hasTouch`, `grep: /@parcours/`) dans `playwright.config.ts`
-- [ ] T006 Étiqueter `@parcours` les cinq parcours du Principe V dans `e2e/home.spec.ts`, `e2e/questionnaire.spec.ts`, `e2e/results.spec.ts` (sujets, court, complet, résultats, lien partagé) et extraire l'assertion « aucun défilement horizontal » dans `e2e/fixtures/` pour la réutiliser à chaque étape ; retirer le commentaire SC-006 obsolète de `e2e/questionnaire.spec.ts`
-- [ ] T007 Ajouter au build de test de `.github/workflows/ci.yml` `NEXT_PUBLIC_MEASURE_HOSTS=localhost` et un identifiant de site factice ; exécuter les projets `chromium` et `mobile` à l'étape e2e
+- [x] T005 Ajouter le projet Playwright `mobile` (Chromium, 375 × 812, `isMobile`, `hasTouch`, `grep: /@parcours/`) dans `playwright.config.ts`
+- [x] T006 Étiqueter `@parcours` les cinq parcours du Principe V dans `e2e/home.spec.ts`, `e2e/questionnaire.spec.ts`, `e2e/results.spec.ts` (sujets, court, complet, résultats, lien partagé) et extraire l'assertion « aucun défilement horizontal » dans `e2e/fixtures/` pour la réutiliser à chaque étape ; retirer le commentaire SC-006 obsolète de `e2e/questionnaire.spec.ts`
+- [x] T007 Ajouter au build de test de `.github/workflows/ci.yml` `NEXT_PUBLIC_MEASURE_HOSTS=localhost` et un identifiant de site factice ; exécuter les projets `chromium` et `mobile` à l'étape e2e
 
 **Checkpoint** : `pnpm e2e` passe sur `chromium` et `mobile` avant toute nouvelle fonction ; les défauts mobiles trouvés sont corrigés en T013.
 
@@ -39,14 +39,14 @@ dans `src/core` ; aucun script tiers ; aucun champ de mesure hors contrat
 
 **Independent Test**: navigateur non connecté, 375 px, adresse publique : accueil → sujets → court → résultats → partage, puis mentions légales et contact (spec US1).
 
-- [ ] T008 [P] [US1] Créer `e2e/a11y.spec.ts` (`@parcours`) : axe (`@axe-core/playwright`) sur accueil, sujets, mode, questionnaire, fin, résultats, méthodologie, mentions légales, confidentialité, journal, thèmes clair et sombre ; échec sur `serious` ou `critical` (contracts/pages-and-metadata.md § 6)
-- [ ] T009 [P] [US1] Créer `e2e/launch.spec.ts` (`@parcours`) : liens du pied de page sur chaque page, contenu minimal des mentions (éditeur, hébergeur, contact), `mailto:` du contact, métadonnées `og:title`/`og:description`/`og:image` sur `/` et `/resultats`, image servie en `image/png` (pages-and-metadata.md § 2–3)
-- [ ] T010 [P] [US1] `InsufficientList` : champ `coverage` par ligne, « Couverture : NN % des questions », introduction révisée (cause : positions publiques sourcées, règle identique pour tous, lien méthodologie) dans `src/ui/InsufficientList/InsufficientList.tsx`, stories et test ; clés `results.insufficient.*` et `ui.insufficientList.*` de `src/i18n/messages/fr.json`
-- [ ] T011 [US1] Passer `candidates[].coverage` du jeu publié aux lignes « Données insuffisantes » dans `src/lib/results/view-model.ts` (+ test) et `src/app/resultats/ResultsApp.tsx`
-- [ ] T012 [US1] Pied de page de `src/ui/PageShell/PageShell.tsx` : Méthodologie · Journal des changements · Mentions légales · Confidentialité · Contact (`mailto:` de `site.contactEmail`), retrait du lien mort `/a-propos`, cibles `min-h-touch`, retour à la ligne mobile ; stories et `PageShell.test.tsx` mis à jour ; clés `common.footer.*`
-- [ ] T013 [US1] Corriger les débordements et cibles trop petites révélés par le projet `mobile` et par axe (T005, T008) dans les composants `src/ui/*` concernés, avec stories à 375 px
-- [ ] T014 [P] [US1] Page `src/app/mentions-legales/page.tsx` : éditeur (Adrien Guémy, particulier, sans activité commerciale), directeur de la publication, hébergeur Vercel Inc. (adresse recopiée de la page légale de Vercel), contact ; métadonnées ; clés `legal.*`
-- [ ] T015 [P] [US1] Page `src/app/confidentialite/page.tsx` : ce qui est mesuré (catalogue et champs du contrat), ce qui ne l'est jamais, Umami Cloud UE, 6 mois, sans cookie, opposition (DNT, GPC, bloqueur), signalements publics sur GitHub, e-mails (traitement, masquage, non-publication), droits et contact ; clés `privacy.*` ; vérifier au préalable dans la documentation Umami la non-conservation des IP (research R9)
+- [x] T008 [P] [US1] Créer `e2e/a11y.spec.ts` (`@parcours`) : axe (`@axe-core/playwright`) sur accueil, sujets, mode, questionnaire, fin, résultats, méthodologie, mentions légales, confidentialité, journal, thèmes clair et sombre ; échec sur `serious` ou `critical` (contracts/pages-and-metadata.md § 6)
+- [x] T009 [P] [US1] Créer `e2e/launch.spec.ts` (`@parcours`) : liens du pied de page sur chaque page, contenu minimal des mentions (éditeur, hébergeur, contact), `mailto:` du contact, métadonnées `og:title`/`og:description`/`og:image` sur `/` et `/resultats`, image servie en `image/png` (pages-and-metadata.md § 2–3)
+- [x] T010 [P] [US1] `InsufficientList` : champ `coverage` par ligne, « Couverture : NN % des questions », introduction révisée (cause : positions publiques sourcées, règle identique pour tous, lien méthodologie) dans `src/ui/InsufficientList/InsufficientList.tsx`, stories et test ; clés `results.insufficient.*` et `ui.insufficientList.*` de `src/i18n/messages/fr.json`
+- [x] T011 [US1] Passer `candidates[].coverage` du jeu publié aux lignes « Données insuffisantes » dans `src/lib/results/view-model.ts` (+ test) et `src/app/resultats/ResultsApp.tsx`
+- [x] T012 [US1] Pied de page de `src/ui/PageShell/PageShell.tsx` : Méthodologie · Journal des changements · Mentions légales · Confidentialité · Contact (`mailto:` de `site.contactEmail`), retrait du lien mort `/a-propos`, cibles `min-h-touch`, retour à la ligne mobile ; stories et `PageShell.test.tsx` mis à jour ; clés `common.footer.*`
+- [x] T013 [US1] Corriger les débordements et cibles trop petites révélés par le projet `mobile` et par axe (T005, T008) dans les composants `src/ui/*` concernés, avec stories à 375 px
+- [x] T014 [P] [US1] Page `src/app/mentions-legales/page.tsx` : éditeur (Adrien Guémy, particulier, sans activité commerciale), directeur de la publication, hébergeur Vercel Inc. (adresse recopiée de la page légale de Vercel), contact ; métadonnées ; clés `legal.*`
+- [x] T015 [P] [US1] Page `src/app/confidentialite/page.tsx` : ce qui est mesuré (catalogue et champs du contrat), ce qui ne l'est jamais, Umami Cloud UE, 6 mois, sans cookie, opposition (DNT, GPC, bloqueur), signalements publics sur GitHub, e-mails (traitement, masquage, non-publication), droits et contact ; clés `privacy.*` ; vérifier au préalable dans la documentation Umami la non-conservation des IP (research R9)
 - [ ] T016 [P] [US1] Script `scripts/og/render.ts` (Playwright capture un gabarit HTML aux tokens, 1200 × 630, < 150 Ko) ; produire et commiter `src/app/opengraph-image.png` et `src/app/twitter-image.png` avec leurs fichiers `.alt.txt` génériques
 - [ ] T017 [US1] Métadonnées : `metadataBase` (`site.url`), `openGraph` et `twitter: summary_large_image` dans `src/app/layout.tsx` et `src/app/page.tsx` ; image reprise sur `src/app/resultats/page.tsx` sans aucune donnée de parcours
 - [ ] T018 [US1] Faire passer T008 et T009 sur `chromium` et `mobile` ; `pnpm verify` vert
@@ -108,7 +108,7 @@ Lot C1 : T039–T041.
 - [ ] T042 [P] [US4] Schéma zod `JournalEntry` dans `scripts/data/lib/schema/journal.ts` et chargement facultatif dans `scripts/data/lib/corpus.ts` ; tests de schéma
 - [ ] T043 [US4] Règle de validation « une entrée de journal par version publiée, date = `publishedAt` » dans `scripts/data/lib/rules/` (inscrite dans `rules/index.ts`) ; test avec fixtures (entrée manquante, date fausse, version en double)
 - [ ] T044 [US4] Rédiger `data/corpus/journal.yaml` pour v1 à v6 depuis l'historique git et les PR de publication (#19, #23, #24, #28, #41, #50) ; `pnpm data:validate` vert (PR de données distincte si la constitution l'exige)
-- [ ] T045 [US4] Lecture serveur `src/lib/journal/load.server.ts` (+ test) et page `src/app/journal/page.tsx` (version décroissante, date, résumé, changements, liens `#n` vers les tickets) ; clés `journal.*`
+- [ ] T045 [US4] Lecture serveur `src/lib/journal/load.server.ts` (+ test) et page `src/app/journal/page.tsx` (version décroissante, date, résumé, changements, liens `#n` vers les tickets) ; clés `journal.*` ; ajouter le lien « Journal des changements » au pied de page (reporté de T012), `/journal` à `e2e/a11y.spec.ts` et `e2e/launch.spec.ts`
 - [ ] T046 [US4] `docs/rituel-hebdomadaire.md` : 30 minutes chronométrées, relevé des indicateurs, tri par étiquettes, décisions, renvoi vers la recherche 008 et la relecture, publication, entrée de journal, masquage des données personnelles, campagne orientée (le volume n'est pas une preuve), propos injurieux
 - [ ] T047 [US4] Lier `data:publish` au journal : message d'aide de `scripts/data/publish.ts` rappelant d'ajouter l'entrée (la règle T043 bloque sinon) ; mention dans `data/README.md`
 - [ ] T048 [US4] Répétition de la procédure avec deux signalements fictifs (tickets étiquetés puis fermés), consigner la durée et les écarts à la fin de ce fichier
@@ -151,4 +151,17 @@ Lot C1 : T039 et T042 en parallèle ; T046 à tout moment.
 
 ## Écarts et constats d'implémentation
 
-(à remplir pendant `/speckit-implement`)
+### Lot A1 (2026-12-13)
+
+- **T004 non faite** (action d'adrien) : `site.measure.websiteId` est vide, la mesure reste inactive.
+- **T009** : le test d'aperçu de partage est marqué `fixme` jusqu'à T016–T017 ; à réactiver en T018.
+- **T012** : pas de lien « Journal des changements » tant que `/journal` n'existe pas (un lien mort
+  remplacerait l'autre) ; reporté dans T045. De même `/journal` n'est pas encore analysé par axe.
+- **T013** : aucun débordement ni violation axe `serious`/`critical` sur les données de test, aucun
+  débordement ni bouton sous 44 px à 375 px sur les données réelles : pas de correctif de composant ;
+  stories 375 px ajoutées à `PageShell` et `InsufficientList`.
+- **T015** : la documentation Umami indique une localisation déduite jusqu'à la ville (FR-007 et la
+  constitution ne parlent que du pays), une région UE qui ne couvre que le stockage des statistiques,
+  et des adresses IP possibles dans les journaux techniques : la politique le dit (research R9).
+  La politique décrit la mesure (A2) et le verdict (C1) avant leur mise en ligne.
+  Textes des mentions et de la confidentialité à valider par adrien.

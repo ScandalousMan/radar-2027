@@ -25,6 +25,11 @@ export const ApparenceSombre: Story = {
   globals: { theme: 'sombre' },
 };
 
+export const Largeur375: Story = {
+  name: 'Largeur 375 px',
+  globals: { viewport: { value: 'mobile375', isRotated: false } },
+};
+
 export const Largeur320: Story = {
   name: 'Largeur 320 px',
   globals: { viewport: { value: 'mobile320', isRotated: false } },

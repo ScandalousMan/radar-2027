@@ -65,6 +65,7 @@ export function resultsView(data: ReadyData): ResultsView {
     name: s.candidate.name,
     unknown: board.answeredCount - (s.coverage?.known ?? 0),
     answered: board.answeredCount,
+    coverage: data.coverage[s.candidate.id] ?? 0,
     withdrawn: isWithdrawn(data, s.candidate.id),
   }));
   return {

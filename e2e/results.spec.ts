@@ -7,6 +7,7 @@ import { decodeBase64Url, encodeBase64Url } from '../src/core/codec/base64url';
 import { answerToCode } from '../src/core/codec/bits';
 import { buildPayload } from '../src/core/codec/payload';
 import type { Answer, Mode, ResultState } from '../src/core/types';
+import { expectNoHorizontalScroll } from './fixtures/layout';
 import { ADDED_IN_V2, bankOf, expectedBoard, linkFor, msg, servePublished, stateFor, WITHDRAWN_IN_V2 } from './fixtures/published';
 
 const KEY = 'radar-questionnaire';
@@ -44,6 +45,7 @@ async function resultsShown(page: Page) {
 async function openResults(page: Page, state: ResultState) {
   await page.goto(linkFor(state));
   await resultsShown(page);
+  await expectNoHorizontalScroll(page);
 }
 
 /** Classement affiché : identifiant, rang, ex æquo, pourcentage, bande, mention de retrait. */
@@ -83,17 +85,12 @@ async function expectBoard(page: Page, state: ResultState, current = state.bankV
   return board;
 }
 
-async function noHorizontalScroll(page: Page) {
-  const { scroll, width } = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, width: window.innerWidth }));
-  expect(scroll).toBeLessThanOrEqual(width);
-}
-
 test.beforeEach(async ({ page }) => {
   await servePublished(page);
 });
 
 test.describe('US1 — consulter mon classement', () => {
-  test('4 sujets, mode court : sujets rappelés, ordre, pourcentages, bandes et ex æquo du cœur', async ({ page }) => {
+  test('4 sujets, mode court : sujets rappelés, ordre, pourcentages, bandes et ex æquo du cœur', { tag: '@parcours' }, async ({ page }) => {
     const state = stateFor('short', FOUR, cycle);
     await openResults(page, state);
     await expect(page.getByRole('list', { name: msg('ui.resultsHeader.priorities') }).getByRole('listitem')).toHaveText(FOUR);
@@ -111,7 +108,7 @@ test.describe('US1 — consulter mon classement', () => {
     await expect(rankingList(page).getByText(msg('ui.rankingList.tied')).first()).toBeVisible();
   });
 
-  test('données insuffisantes : section distincte, mention « N positions inconnues sur M »', async ({ page }) => {
+  test('données insuffisantes : section distincte, mention « N positions inconnues sur M »', { tag: '@parcours' }, async ({ page }) => {
     await page.unrouteAll();
     await servePublished(page, { current: 2 });
     const state = stateFor('short', FOUR, cycle, 2);
@@ -123,7 +120,7 @@ test.describe('US1 — consulter mon classement', () => {
     const item = insufficientSection(page).locator(`li[data-candidate="${ADDED_IN_V2}"]`);
     await expect(item).toContainText(msg('ui.insufficientList.status'));
     await expect(item).toContainText(`${unknown} positions inconnues sur ${board.answeredCount} questions répondues`);
-    await expect(item).not.toContainText('%');
+    await expect(item).toContainText(msg('ui.insufficientList.coverage', { percent: 0 }));
   });
 
   test('aucun classable : message explicite et « Répondre à davantage de questions »', async ({ page }) => {
@@ -156,12 +153,12 @@ test.describe('US1 — consulter mon classement', () => {
   test('320 px : aucun défilement horizontal', async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 720 });
     await openResults(page, stateFor('short', FIVE, withSkips));
-    await noHorizontalScroll(page);
+    await expectNoHorizontalScroll(page);
   });
 });
 
 test.describe('US2 — partager et rouvrir', () => {
-  test('copie : lien exact dans le presse-papiers, sans query string, annonce « Lien copié »', async ({ page, context, baseURL }) => {
+  test('copie : lien exact dans le presse-papiers, sans query string, annonce « Lien copié »', { tag: '@parcours' }, async ({ page, context, baseURL }) => {
     await context.grantPermissions(['clipboard-read', 'clipboard-write']);
     const state = stateFor('full', FOUR, withSkips);
     await page.goto(`${linkFor(state).replace('#', '?x=1#')}`);
@@ -183,7 +180,7 @@ test.describe('US2 — partager et rouvrir', () => {
 
   for (const mode of ['short', 'full'] as Mode[]) {
     for (const priorities of [THREE, FOUR, FIVE]) {
-      test(`réouverture dans un navigateur vierge : ${mode}, ${priorities.length} sujets (SC-002)`, async ({ page, browser }) => {
+      test(`réouverture dans un navigateur vierge : ${mode}, ${priorities.length} sujets (SC-002)`, { tag: '@parcours' }, async ({ page, browser }) => {
         const state = stateFor(mode, priorities, withSkips);
         await openResults(page, state);
         const first = { ranking: await displayedRanking(page), insufficient: await displayedInsufficient(page), header: await page.locator('header').first().innerText() };
@@ -350,10 +347,10 @@ test.describe('US3 — liens invalides, anciens ou absents', () => {
     await page.unrouteAll();
     await servePublished(page, { current: 2 });
     await openResults(page, stateFor('short', FOUR, cycle, 1));
-    await noHorizontalScroll(page);
+    await expectNoHorizontalScroll(page);
     await page.goto(linkFor(stateFor('short', FOUR, (i) => (i < 3 ? 1 : 'unanswered'), 2)));
     await expect(main(page).getByText(msg('results.ranking.noneTitle'))).toBeVisible();
-    await noHorizontalScroll(page);
+    await expectNoHorizontalScroll(page);
   });
 
   test('« Refaire avec les données actuelles » : questionnaire v2, réponses reportées par identifiant', async ({ page }) => {
@@ -390,7 +387,7 @@ test.describe('US3 — liens invalides, anciens ou absents', () => {
   });
 });
 
-test.describe('US4 — fiche d’un candidat', () => {
+test.describe('US4 — fiche d’un candidat', { tag: '@parcours' }, () => {
   test('fiche classée : thèmes, détail par question, sources, passées, non répondues ; détail chargé à l’ouverture', async ({ page }) => {
     const detailRequests: string[] = [];
     page.on('request', (r) => {
@@ -520,7 +517,7 @@ test.describe('US5 — comparer deux ou trois candidats', () => {
     await page.getByRole('button', { name: msg('results.compare.action', { count: 3 }) }).click();
     await expect(page.locator('[data-layout="blocks"]')).toBeVisible();
     await expect(page.getByRole('table')).toBeHidden();
-    await noHorizontalScroll(page);
+    await expectNoHorizontalScroll(page);
   });
 });
 
@@ -554,7 +551,7 @@ test.describe('Transversal', () => {
       expect([...url.searchParams.keys()].filter((k) => k !== '_rsc'), raw).toEqual([]);
       if (url.pathname.startsWith('/data/')) expect(url.search, raw).toBe('');
       expect(raw.includes(payload.slice(0, 12)), raw).toBe(false);
-      expect(/^\/(_next\/|__next\.|data\/versions\.json$|data\/glossary\.json$|data\/versions\/\d+\/main\.json$|data\/versions\/\d+\/candidates\/[a-z0-9-]+\.json$|resultats(\/|\.|$)|methodologie|questionnaire|a-propos|favicon|$)/.test(url.pathname), url.pathname).toBe(true);
+      expect(/^\/(_next\/|__next\.|data\/versions\.json$|data\/glossary\.json$|data\/versions\/\d+\/main\.json$|data\/versions\/\d+\/candidates\/[a-z0-9-]+\.json$|resultats(\/|\.|$)|methodologie|questionnaire|mentions-legales|confidentialite|favicon|$)/.test(url.pathname), url.pathname).toBe(true);
     }
   });
 

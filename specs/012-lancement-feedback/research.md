@@ -141,6 +141,11 @@ Sources : [FAQ Umami Cloud](https://docs.umami.is/docs/cloud/faq),
   adresses IP non conservées par Umami (empreinte de session salée côté service, point à
   confirmer dans la documentation Umami avant rédaction de la politique) ; conservation 6 mois (sous le plafond de 13 mois de la CNIL) ; possibilité
   de s'opposer (« ne pas suivre », GPC, bloqueur).
+- **Vérifié le 2026-12-13** (docs.umami.is : metric-definitions, cloud/faq ; umami.is/privacy) :
+  l'IP n'est pas un champ des enregistrements d'audience, mais peut figurer dans les journaux
+  techniques et de sécurité ; identifiant = hachage (site, IP, User-Agent, sel renouvelé chaque
+  mois) ; localisation déduite de l'IP (pays, région, ville) ; la région UE porte sur le stockage
+  des statistiques, pas sur tous les traitements.
 - **Rationale**: lignes directrices de la CNIL sur les traceurs, mesure d'audience exemptée.
 - **Alternatives considered**: bannière de consentement (inutile, dégrade le tunnel mesuré).
 

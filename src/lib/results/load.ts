@@ -53,6 +53,7 @@ export async function loadResults(hash: string, origin: string, fetcher?: Fetche
         board,
         bank,
         themes: bank.themes,
+        coverage: Object.fromEntries(linkMain.candidates.map((c) => [c.id, c.coverage])),
         prior: currentMain ? { publishedAt: linkMain.publishedAt, withdrawnIds: withdrawnIds(linkMain, currentMain) } : null,
         currentBank,
         shareUrl: `${origin}/resultats${encodeFragment(state, bank)}`,
