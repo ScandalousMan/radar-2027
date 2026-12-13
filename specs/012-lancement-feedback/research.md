@@ -27,6 +27,11 @@ Sources : [FAQ Umami Cloud](https://docs.umami.is/docs/cloud/faq),
 [Sending stats](https://docs.umami.is/docs/api/sending-stats),
 [Tracker configuration](https://docs.umami.is/docs/tracker-configuration).
 
+- **Relevé le 2026-12-13 (T004)** : compte gratuit dédié créé par le propriétaire ; identifiant de
+  site dans `src/lib/site.ts` ; adresse de collecte `https://gateway.umami.is/api/send`, lue dans
+  `cloud.umami.is/script.js` (script non chargé par le site, R2). Région UE : **à confirmer** par
+  le propriétaire.
+
 ## R2 — Pas de script tiers : envoi direct à l'API de collecte
 
 - **Decision**: le site **ne charge pas** le script `script.js` d'Umami. Un petit module maison

@@ -153,7 +153,8 @@ Lot C1 : T039 et T042 en parallèle ; T046 à tout moment.
 
 ### Lot A1 (2026-12-13)
 
-- **T004 non faite** (action d'adrien) : `site.measure.websiteId` est vide, la mesure reste inactive.
+- **T004** : identifiant de site reçu et enregistré, adresse de collecte vérifiée ; reste à cocher
+  après confirmation de la région UE par adrien.
 - **T009** : le test d'aperçu de partage est marqué `fixme` jusqu'à T016–T017 ; à réactiver en T018.
 - **T012** : pas de lien « Journal des changements » tant que `/journal` n'existe pas (un lien mort
   remplacerait l'autre) ; reporté dans T045. De même `/journal` n'est pas encore analysé par axe.

@@ -12,6 +12,7 @@ describe('site', () => {
     expect(site.repoUrl).toBe('https://github.com/ScandalousMan/radar-2027');
     expect(site.contactEmail).toBe('radar.presidentielle.2027@gmail.com');
     expect(site.measure.endpoint).toBe('https://gateway.umami.is/api/send');
+    expect(site.measure.websiteId).toBe('45f16f96-a064-4830-b25e-03b5f1e51b4d');
   });
 
   it('hôtes de mesure : défaut sur l’hôte public, sinon liste séparée par des virgules', () => {

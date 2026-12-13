@@ -4,8 +4,8 @@
 
 const URL_PUBLIQUE = 'https://radar-2027-six.vercel.app';
 
-/** Identifiant de site Umami (T004). Vide tant que le compte n'existe pas : mesure inactive. */
-const UMAMI_WEBSITE_ID = '';
+/** Identifiant public du site dans Umami Cloud (T004) : ce n'est pas un secret. */
+const UMAMI_WEBSITE_ID = '45f16f96-a064-4830-b25e-03b5f1e51b4d';
 
 export type SiteConfig = {
   readonly url: string;
