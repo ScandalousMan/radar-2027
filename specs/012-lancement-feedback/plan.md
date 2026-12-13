@@ -15,7 +15,7 @@ brancher une boucle de feedback. Quatre blocs :
    confidentialité, contact `mailto:`, pied de page refait (le lien `/a-propos` actuel est mort).
 2. **Mesure anonyme (US2, P1)** : module `src/lib/measure` qui envoie **lui-même** à l'API de
    collecte d'Umami Cloud UE un catalogue fermé de 10 événements, avec la liste de champs du
-   Principe II 1.1.0 ; aucun script tiers ; dédoublonnage par `history.state` ; inactif hors de
+   Principe II 1.1.1 ; aucun script tiers ; dédoublonnage par `history.state` ; inactif hors de
    l'hôte de production, avec DNT ou GPC, ou sans identifiant de site.
 3. **Retours qualitatifs (US3, P2)** : formulaire de ticket GitHub prérempli (dépôt public) et
    lien e-mail de secours depuis chaque position affichée ; micro-feedback « Le classement vous
@@ -47,7 +47,7 @@ schéma du journal), Storybook a11y (`FairnessPrompt`, `InsufficientList`, `Page
 **Performance Goals**: aucun ralentissement perceptible : envoi différé, non attendu ; module
 de mesure < 2 Ko compressés ; image OG < 150 Ko
 
-**Constraints**: Principes II et VII 1.1.0 (liste fermée de champs, un seul service tiers,
+**Constraints**: Principes II et VII 1.1.1 (liste fermée de champs, un seul service tiers,
 `connect-src` seul) ; aucune variable d'environnement requise pour construire ; calendrier :
 P1 en production le 17/12, signalement le 21/12, ouverture le 22/12
 
@@ -59,12 +59,13 @@ Hobby 100 000 événements par mois (R1) ; 3 nouvelles pages, 1 nouveau composan
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-Constitution **1.1.0** (amendement MINEUR du 2026-12-13, exigé par FR-011, approuvé par adrien).
+Constitution **1.1.1** (amendement MINEUR 1.1.0 du 2026-12-13, exigé par FR-011, puis correctif
+1.1.1 du même jour nommant les champs techniques de routage et la classe d'écran, constat D1).
 
 | Principe | Vérification | Statut |
 |---|---|---|
 | I. Neutralité et traçabilité | Aucun signalement ni verdict ne modifie une donnée (FR-015) ; correction par 008 + relecture + PR de données ; journal relu par PR ; taux de couverture affiché pour tous selon la même règle | ✅ |
-| II. Vie privée | Rien du parcours ne part : catalogue fermé, champs `website, hostname, url (chemin), screen (classe), name, data{mode, version}` ; pas de fragment, pas de query, pas de cookie ni stockage (dédoublonnage par `history.state`, propre à l'onglet) ; liens de signalement construits uniquement depuis des données publiées ; DNT/GPC respectés ; test e2e bloquant SC-003 | ✅ (1.1.0) |
+| II. Vie privée | Rien du parcours ne part : catalogue fermé, champs `website, hostname, url (chemin), screen (classe), name, data{mode, version}` ; pas de fragment, pas de query, pas de cookie ni stockage (dédoublonnage par `history.state`, propre à l'onglet) ; liens de signalement construits uniquement depuis des données publiées ; DNT/GPC respectés ; test e2e bloquant SC-003 | ✅ (1.1.1) |
 | III. Cœur pur | Rien dans `src/core` ; `buildPayload`, `shouldSend`, `buildReportUrl` sont des fonctions pures de `src/lib` testées par propriétés | ✅ |
 | IV. Design system | `FairnessPrompt` nouveau composant `src/ui` avec stories et a11y ; `InsufficientList`, `PageShell`, `QuestionDetail` étendus avec stories ; tokens seulement ; image OG produite depuis les tokens ; vérification 375 px | ✅ |
 | V. Tests et CI | Parcours e2e étendus au profil mobile ; axe sur les pages ; e2e mesure, aperçu, nouvelles pages ; schéma du journal dans `data:validate` | ✅ |

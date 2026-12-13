@@ -1,8 +1,15 @@
 <!--
 Sync Impact Report
-- Version change: 1.0.1 → 1.1.0 (2026-12-13), amendement MINEUR approuvé par le propriétaire
+- Version change: 1.1.0 → 1.1.1 (2026-12-13), CORRECTIF approuvé par le propriétaire
+  (constat D1 de /speckit-analyze sur 012-lancement-feedback)
+- Modified principles (1.1.1) :
+  - II. Vie privée par construction : la liste fermée des champs de mesure nomme les champs
+    techniques exigés par le service (identifiant public du site, nom d'hôte) et la classe
+    d'écran grossière (trois valeurs) ; exclut explicitement titre, langue et référent ;
+    précise que le dédoublonnage peut marquer `history.state` mais jamais un stockage
+- Historique 1.0.1 → 1.1.0 (2026-12-13), amendement MINEUR approuvé par le propriétaire
   (spec 012-lancement-feedback, FR-007, FR-008, FR-011)
-- Modified principles :
+- Modified principles (1.1.0) :
   - II. Vie privée par construction : « Aucun traceur tiers » devient une interdiction assortie
     d'une seule exception bornée (mesure d'audience Umami Cloud, région UE, sans cookie), avec
     la liste fermée des champs autorisés et l'obligation de fonctionnement identique si la
@@ -63,9 +70,15 @@ inventée ou orientée discrédite l'ensemble.
   consentement au sens des lignes directrices de la CNIL.
 - Un événement de mesure NE DOIT contenir que : le nom de l'étape du parcours, le mode (court
   ou complet), le chemin de la page sans fragment ni query string, la version du jeu de
-  données, et ce que le service déduit lui-même sans le stocker (pays, type d'appareil). Il NE
-  DOIT jamais contenir de réponse, de sujet, de score, de rang ni le fragment d'URL. Un test
-  automatisé bloquant en CI vérifie ces champs sur les requêtes sortantes.
+  données, une classe d'écran grossière (trois valeurs fixes, jamais la taille réelle) dont le
+  service déduit le type d'appareil, et deux champs techniques de routage exigés par le
+  service : l'identifiant public du site et le nom d'hôte du site. Le pays est déduit par le
+  service sans être envoyé. Il NE DOIT jamais contenir de réponse, de sujet, de score, de rang
+  ni le fragment d'URL, ni titre de page, langue ou référent. Un test automatisé bloquant en CI
+  vérifie ces champs sur les requêtes sortantes.
+- Le dédoublonnage des événements peut marquer l'entrée d'historique de l'onglet
+  (`history.state`), propre à l'onglet et sans identifiant ; il NE DOIT utiliser ni cookie, ni
+  `localStorage`, ni `sessionStorage`, ni IndexedDB.
 - Si la mesure est bloquée, indisponible ou refusée (« ne pas suivre »), le site DOIT
   fonctionner à l'identique. Tout élargissement (autre service, autre champ) exige un nouvel
   amendement de la présente constitution.
@@ -179,4 +192,4 @@ inventée ou orientée discrédite l'ensemble.
   explicite par rapport aux principes ; `/speckit-analyze` est exécuté avant toute
   implémentation pour détecter les contradictions.
 
-**Version**: 1.1.0 | **Ratified**: 2026-11-06 | **Last Amended**: 2026-12-13
+**Version**: 1.1.1 | **Ratified**: 2026-11-06 | **Last Amended**: 2026-12-13

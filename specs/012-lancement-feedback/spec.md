@@ -101,7 +101,8 @@ d'identifiant.
    terminé.
 3. **Given** n'importe quel événement envoyé, **When** on inspecte son contenu, **Then** il
    contient seulement le nom de l'étape, le mode, la page sans fragment ni query string, la
-   version du jeu de données et des métadonnées grossières (type d'écran, pays). Il ne contient
+   version du jeu de données, une classe d'écran grossière, l'identifiant public du site et son
+   nom d'hôte ; le pays est déduit par le service. Il ne contient
    ni cookie, ni identifiant persistant, ni réponse, ni sujet choisi, ni score, ni rang.
 4. **Given** un navigateur qui bloque la mesure ou signale « ne pas suivre », **When** le
    visiteur utilise le site, **Then** tout fonctionne à l'identique.
@@ -202,7 +203,7 @@ entrée de journal visible sur le site.
   sourcées. Aucune donnée ni règle de classement n'est modifiée.
 - **FR-005**: Le site DOIT publier des mentions légales (éditeur, hébergeur), une politique de
   confidentialité qui décrit exactement ce qui est mesuré et ce qui ne l'est pas, et un moyen de
-  contacter le propriétaire, accessibles depuis le pied de page de chaque page Éditeur nommé : Adrien Guémy, particulier, sans activité
+  contacter le propriétaire, accessibles depuis le pied de page de chaque page. Éditeur nommé : Adrien Guémy, particulier, sans activité
   commerciale ; hébergeur : Vercel ; contact : radar.presidentielle.2027@gmail.com (adresse
   aussi utilisée pour le micro-feedback, FR-014).
 
@@ -213,9 +214,13 @@ entrée de journal visible sur le site.
   déclenché, résultats ouverts depuis un partage. Chaque événement porte le mode dès qu'il est
   connu.
 - **FR-007**: Un événement NE DOIT contenir que : nom de l'étape, mode, chemin de page sans
-  fragment ni query string, version du jeu de données, et ce que le service de mesure déduit
-  lui-même sans le stocker (pays, type d'appareil). Il NE DOIT contenir ni cookie, ni stockage
-  local à des fins de mesure, ni identifiant persistant, ni réponse, ni sujet, ni score, ni rang.
+  fragment ni query string, version du jeu de données, classe d'écran grossière (trois valeurs
+  fixes, dont le service déduit le type d'appareil) et les deux champs techniques de routage
+  exigés par le service (identifiant public du site, nom d'hôte). Le pays est déduit par le
+  service sans être envoyé. Il NE DOIT contenir ni cookie, ni stockage local ou de session à des
+  fins de mesure (le dédoublonnage peut marquer `history.state` de l'onglet), ni identifiant
+  persistant, ni réponse, ni sujet, ni score, ni rang, ni titre, langue ou référent
+  (constitution 1.1.1, Principe II).
 - **FR-008**: Le service de mesure (Umami Cloud, région UE, offre gratuite) DOIT être hébergé dans l'Union européenne, sans cookie, et
   exempté de consentement au sens des lignes directrices de la CNIL. Aucun bandeau de
   consentement n'est donc requis.

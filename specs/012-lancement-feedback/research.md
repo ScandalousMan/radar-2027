@@ -1,6 +1,6 @@
 # Research: Lancement public et boucle de feedback
 
-**Feature**: `012-lancement-feedback` | **Date**: 2026-12-13 | **Constitution**: 1.1.0
+**Feature**: `012-lancement-feedback` | **Date**: 2026-12-13 | **Constitution**: 1.1.1
 
 Chaque entrée suit le format Decision / Rationale / Alternatives considered. Les numéros R1 à
 R14 sont cités par le plan, les contrats et les tâches.

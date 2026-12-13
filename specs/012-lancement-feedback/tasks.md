@@ -119,7 +119,7 @@ Lot C1 : T039–T041.
 - [ ] T050 [P] Vérifier la taille : module de mesure < 2 Ko compressés, image OG < 150 Ko ; consigner
 - [ ] T051 Relire `fr.json` : aucune chaîne en dur ajoutée, test `src/i18n/messages.test.ts` vert
 - [ ] T052 Exécuter `quickstart.md` § 1 à 5 en entier ; `pnpm verify` vert
-- [ ] T053 Mettre la ligne « Mesure d'usage » et les lignes NO-GO de l'étape 0 de `spec.md` à leur état réel (GO/NO-GO) avec date
+- [ ] T053 Mettre les lignes NO-GO de l'étape 0 de `spec.md` à leur état réel (GO/NO-GO) avec date
 - [ ] T054 Préparer le message aux 10 testeurs (canal direct, 4 sensibilités au moins, SC-002) dans `docs/soft-launch.md`, à envoyer par adrien
 - [ ] T055 PR(s) par lot avec cases de conformité I à VII ; rebase sur `main` avant push
 

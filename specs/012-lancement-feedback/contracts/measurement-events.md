@@ -1,6 +1,6 @@
 # Contract: événements de mesure d'usage
 
-**Feature**: `012-lancement-feedback` | Principe II (1.1.0), FR-006 à FR-010, SC-003, R1 à R8.
+**Feature**: `012-lancement-feedback` | Principe II (1.1.1), FR-006 à FR-010, SC-003, R1 à R8.
 
 ## 1. Catalogue fermé des noms
 
