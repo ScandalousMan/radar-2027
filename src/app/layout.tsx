@@ -3,6 +3,7 @@ import { NextIntlClientProvider } from 'next-intl';
 import { getLocale, getTranslations } from 'next-intl/server';
 import type { ReactNode } from 'react';
 import { appearanceInitScript } from '@/lib/appearance';
+import { site } from '@/lib/site';
 import { PageShell } from '@/ui/PageShell';
 import './globals.css';
 
@@ -10,6 +11,10 @@ export async function generateMetadata(): Promise<Metadata> {
   const common = await getTranslations('common');
   const home = await getTranslations('home');
   return {
+    // Adresse publique : les images d'aperçu (fichiers `opengraph-image`, `twitter-image`) y sont résolues.
+    metadataBase: new URL(site.url),
+    openGraph: { title: home('title'), description: home('description'), type: 'website', siteName: common('siteName') },
+    twitter: { card: 'summary_large_image' },
     title: { default: common('siteName'), template: `%s · ${common('siteName')}` },
     description: home('description'),
     icons: { icon: '/favicon.svg' },

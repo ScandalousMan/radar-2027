@@ -9,6 +9,8 @@ import { defineConfig, devices } from '@playwright/test';
  */
 const previewUrl = process.env.PREVIEW_URL;
 const isCi = Boolean(process.env.CI);
+// 012 : aucun test n'atteint Umami, même sans interception `page.route` (contrat pages § 6).
+const launchOptions = { args: ['--host-resolver-rules=MAP gateway.umami.is 127.0.0.1:9'] };
 
 export default defineConfig({
   testDir: 'e2e',
@@ -23,13 +25,13 @@ export default defineConfig({
     {
       name: 'chromium',
       testIgnore: /headers\.spec\.ts$/,
-      use: { ...devices['Desktop Chrome'], baseURL: 'http://localhost:3000' },
+      use: { ...devices['Desktop Chrome'], baseURL: 'http://localhost:3000', launchOptions },
     },
     {
       name: 'mobile',
       testIgnore: /headers\.spec\.ts$/,
       grep: /@parcours/,
-      use: { ...devices['Desktop Chrome'], viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true, baseURL: 'http://localhost:3000' },
+      use: { ...devices['Desktop Chrome'], viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true, baseURL: 'http://localhost:3000', launchOptions },
     },
     ...(previewUrl
       ? [

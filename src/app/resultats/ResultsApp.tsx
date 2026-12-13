@@ -8,6 +8,7 @@ import { useRouter } from 'next/navigation';
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from 'react';
 import type { CandidateDetail } from '@/core';
 import { loadDetail } from '@/lib/dataset-client';
+import { track, trackResults } from '@/lib/measure';
 import { formatPublishedAt, parseDay, type DateParts } from '@/lib/published-date';
 import { carryOver, draftFromResultState, needsConfirmation, type CarryResult } from '@/lib/questionnaire/from-result';
 import { ROUTES } from '@/lib/questionnaire/guards';
@@ -107,6 +108,11 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   }, []);
 
   const data = page.status === 'ready' ? page.data : null;
+
+  // Mesure (012, R6, R7) : une fois par entrée d'historique, version du lien.
+  useEffect(() => {
+    if (data) trackResults({ mode: data.state.mode, version: data.bank.version });
+  }, [data]);
 
   useEffect(() => {
     if (!data) return;
@@ -220,10 +226,21 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   const share = useMemo(() => {
     if (!data) return null;
     const url = data.shareUrl;
+    const shared = () => track('partage', { mode: data.state.mode, version: data.bank.version });
     return {
       url,
-      onCopy: () => copyLink(url),
-      nativeShare: canShareNatively() ? () => shareNatively({ title: preview.title, text: preview.description, url }) : undefined,
+      onCopy: async () => {
+        const outcome = await copyLink(url);
+        if (outcome === 'copied') shared();
+        return outcome;
+      },
+      nativeShare: canShareNatively()
+        ? async () => {
+            const outcome = await shareNatively({ title: preview.title, text: preview.description, url });
+            if (outcome === 'shared') shared();
+            return outcome;
+          }
+        : undefined,
     };
   }, [data, preview]);
 

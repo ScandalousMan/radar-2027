@@ -8,6 +8,7 @@ import { answerToCode } from '../src/core/codec/bits';
 import { buildPayload } from '../src/core/codec/payload';
 import type { Answer, Mode, ResultState } from '../src/core/types';
 import { expectNoHorizontalScroll } from './fixtures/layout';
+import { isCleanMeasureRequest } from './fixtures/measure';
 import { ADDED_IN_V2, bankOf, expectedBoard, linkFor, msg, servePublished, stateFor, WITHDRAWN_IN_V2 } from './fixtures/published';
 
 const KEY = 'radar-questionnaire';
@@ -525,7 +526,12 @@ test.describe('Transversal', () => {
   test('trafic : liste blanche d’URL, aucune ne porte la charge du fragment (SC-003)', async ({ page, context }) => {
     await context.grantPermissions(['clipboard-read', 'clipboard-write']);
     const urls: string[] = [];
+    const measures: string[] = [];
     page.on('request', (r) => {
+      if (isCleanMeasureRequest(r)) {
+        measures.push(r.postData()!);
+        return;
+      }
       urls.push(r.url());
       expect(['GET', 'HEAD'], r.url()).toContain(r.method());
       expect(r.postData(), r.url()).toBeNull();
@@ -544,6 +550,7 @@ test.describe('Transversal', () => {
     await page.getByRole('button', { name: msg('results.compare.action', { count: 2 }) }).click();
     await expect(page.getByRole('heading', { level: 1, name: msg('results.compare.title') })).toBeVisible();
     expect(urls.length).toBeGreaterThan(0);
+    for (const body of measures) expect(body.includes(payload.slice(0, 12)), body).toBe(false);
     for (const raw of urls) {
       const url = new URL(raw);
       expect(url.origin, raw).toBe(new URL(page.url()).origin);

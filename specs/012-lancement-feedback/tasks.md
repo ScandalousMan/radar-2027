@@ -47,9 +47,9 @@ dans `src/core` ; aucun script tiers ; aucun champ de mesure hors contrat
 - [x] T013 [US1] Corriger les débordements et cibles trop petites révélés par le projet `mobile` et par axe (T005, T008) dans les composants `src/ui/*` concernés, avec stories à 375 px
 - [x] T014 [P] [US1] Page `src/app/mentions-legales/page.tsx` : éditeur (Adrien Guémy, particulier, sans activité commerciale), directeur de la publication, hébergeur Vercel Inc. (adresse recopiée de la page légale de Vercel), contact ; métadonnées ; clés `legal.*`
 - [x] T015 [P] [US1] Page `src/app/confidentialite/page.tsx` : ce qui est mesuré (catalogue et champs du contrat), ce qui ne l'est jamais, Umami Cloud UE, 6 mois, sans cookie, opposition (DNT, GPC, bloqueur), signalements publics sur GitHub, e-mails (traitement, masquage, non-publication), droits et contact ; clés `privacy.*` ; vérifier au préalable dans la documentation Umami la non-conservation des IP (research R9)
-- [ ] T016 [P] [US1] Script `scripts/og/render.ts` (Playwright capture un gabarit HTML aux tokens, 1200 × 630, < 150 Ko) ; produire et commiter `src/app/opengraph-image.png` et `src/app/twitter-image.png` avec leurs fichiers `.alt.txt` génériques
-- [ ] T017 [US1] Métadonnées : `metadataBase` (`site.url`), `openGraph` et `twitter: summary_large_image` dans `src/app/layout.tsx` et `src/app/page.tsx` ; image reprise sur `src/app/resultats/page.tsx` sans aucune donnée de parcours
-- [ ] T018 [US1] Faire passer T008 et T009 sur `chromium` et `mobile` ; `pnpm verify` vert
+- [X] T016 [P] [US1] Script `scripts/og/render.ts` (Playwright capture un gabarit HTML aux tokens, 1200 × 630, < 150 Ko) ; produire et commiter `src/app/opengraph-image.png` et `src/app/twitter-image.png` avec leurs fichiers `.alt.txt` génériques
+- [X] T017 [US1] Métadonnées : `metadataBase` (`site.url`), `openGraph` et `twitter: summary_large_image` dans `src/app/layout.tsx` et `src/app/page.tsx` ; image reprise sur `src/app/resultats/page.tsx` sans aucune donnée de parcours
+- [X] T018 [US1] Faire passer T008 et T009 sur `chromium` et `mobile` ; `pnpm verify` vert
 
 **Checkpoint** : US1 testable seule ; NO-GO de l'étape 0 levés sauf vérification sur l'adresse publique (T030).
 
@@ -59,17 +59,17 @@ dans `src/core` ; aucun script tiers ; aucun champ de mesure hors contrat
 
 **Independent Test**: trois parcours (abandon, court jusqu'au partage, complet jusqu'aux résultats), lecture du tableau agrégé, aucune requête sortante interdite (spec US2).
 
-- [ ] T019 [P] [US2] `src/lib/measure/events.ts` : type `MeasureStep` (10 noms du contrat § 1), traduction `short`/`full` → `court`/`complet`, classe d'écran (R3), `buildPayload` ; `events.test.ts` avec fast-check : clés ⊆ liste fermée, `url` sans `?` ni `#`, `data` ⊆ `{mode, version}`
-- [ ] T020 [P] [US2] `src/lib/measure/send.ts` : `shouldSend` pur (identifiant vide, hôte hors liste, DNT, GPC) et transport `fetch` (POST JSON, `keepalive`, `credentials: 'omit'`, `referrerPolicy: 'no-referrer'`, différé, erreurs avalées, aucun essai ni console) ; `send.test.ts` avec espions : aucune écriture de cookie ni de stockage, aucune exception propagée
-- [ ] T021 [US2] `src/lib/measure/once.ts` et `index.ts` : `track`, `trackOncePerEntry` par `history.state.radarMeasured` (R7) ; tests (même entrée non recomptée, autre entrée recomptée)
-- [ ] T022 [US2] Relais de fin de parcours (R6) : `setOwnCompletion`/`takeOwnCompletion` dans `src/lib/measure/` (module, consommé une fois, sans stockage) ; posé au clic « Voir mes résultats » de `src/app/questionnaire/fin/page.tsx` ; tests
-- [ ] T023 [US2] Émettre `accueil-vu` dans `src/app/page.tsx` (composant client minimal) et `sujets-valides` à la validation des sujets dans `src/app/questionnaire/page.tsx`
-- [ ] T024 [US2] Émettre `questionnaire-commence` au `start` réussi de `src/app/questionnaire/mode/page.tsx` et `questionnaire-termine` (une fois par entrée) dans `src/app/questionnaire/fin/page.tsx`, avec mode et version
-- [ ] T025 [US2] Dans `src/app/resultats/ResultsApp.tsx` : `resultats-affiches` ou `resultats-partages-ouverts` (une fois par entrée) au rendu du classement selon le relais, version du lien décodé ; `partage` sur copie `copied` ou partage natif `shared`
-- [ ] T026 [US2] CSP : `connect-src 'self' <adresse de collecte confirmée en T004>` dans `vercel.json` et valeur attendue dans `e2e/headers.spec.ts`
-- [ ] T027 [US2] `e2e/measure.spec.ts` (SC-003, bloquant) : interception de l'adresse de collecte, séquences des 3 parcours d'US2, invariants § 2 du contrat comparés aux valeurs du parcours (fragment, réponses, sujets, identifiants, scores, rangs), aucun `Cookie`, aucune requête vers un autre hôte tiers
-- [ ] T028 [US2] Compléter `e2e/measure.spec.ts` : rechargement des résultats non recompté (repli de R7 si le routeur perd `history.state`, à consigner dans research.md), lien partagé compté à part, DNT sans requête, requête avortée sans erreur console ni changement de rendu
-- [ ] T029 [US2] `docs/indicateurs.md` : lecture du tunnel dans Umami (rapport Funnel, filtre `mode`, rapport Events), définitions et cibles des 3 indicateurs (data-model § 6), tableau hebdomadaire vide, seuil d'alerte de quota à 80 %
+- [X] T019 [P] [US2] `src/lib/measure/events.ts` : type `MeasureStep` (10 noms du contrat § 1), traduction `short`/`full` → `court`/`complet`, classe d'écran (R3), `buildPayload` ; `events.test.ts` avec fast-check : clés ⊆ liste fermée, `url` sans `?` ni `#`, `data` ⊆ `{mode, version}`
+- [X] T020 [P] [US2] `src/lib/measure/send.ts` : `shouldSend` pur (identifiant vide, hôte hors liste, DNT, GPC) et transport `fetch` (POST JSON, `keepalive`, `credentials: 'omit'`, `referrerPolicy: 'no-referrer'`, différé, erreurs avalées, aucun essai ni console) ; `send.test.ts` avec espions : aucune écriture de cookie ni de stockage, aucune exception propagée
+- [X] T021 [US2] `src/lib/measure/once.ts` et `index.ts` : `track`, `trackOncePerEntry` par `history.state.radarMeasured` (R7) ; tests (même entrée non recomptée, autre entrée recomptée)
+- [X] T022 [US2] Relais de fin de parcours (R6) : `setOwnCompletion`/`takeOwnCompletion` dans `src/lib/measure/` (module, consommé une fois, sans stockage) ; posé au clic « Voir mes résultats » de `src/app/questionnaire/fin/page.tsx` ; tests
+- [X] T023 [US2] Émettre `accueil-vu` dans `src/app/page.tsx` (composant client minimal) et `sujets-valides` à la validation des sujets dans `src/app/questionnaire/page.tsx`
+- [X] T024 [US2] Émettre `questionnaire-commence` au `start` réussi de `src/app/questionnaire/mode/page.tsx` et `questionnaire-termine` (une fois par entrée) dans `src/app/questionnaire/fin/page.tsx`, avec mode et version
+- [X] T025 [US2] Dans `src/app/resultats/ResultsApp.tsx` : `resultats-affiches` ou `resultats-partages-ouverts` (une fois par entrée) au rendu du classement selon le relais, version du lien décodé ; `partage` sur copie `copied` ou partage natif `shared`
+- [X] T026 [US2] CSP : `connect-src 'self' <adresse de collecte confirmée en T004>` dans `vercel.json` et valeur attendue dans `e2e/headers.spec.ts`
+- [X] T027 [US2] `e2e/measure.spec.ts` (SC-003, bloquant) : interception de l'adresse de collecte, séquences des 3 parcours d'US2, invariants § 2 du contrat comparés aux valeurs du parcours (fragment, réponses, sujets, identifiants, scores, rangs), aucun `Cookie`, aucune requête vers un autre hôte tiers
+- [X] T028 [US2] Compléter `e2e/measure.spec.ts` : rechargement des résultats non recompté (repli de R7 si le routeur perd `history.state`, à consigner dans research.md), lien partagé compté à part, DNT sans requête, requête avortée sans erreur console ni changement de rendu
+- [X] T029 [US2] `docs/indicateurs.md` : lecture du tunnel dans Umami (rapport Funnel, filtre `mode`, rapport Events), définitions et cibles des 3 indicateurs (data-model § 6), tableau hebdomadaire vide, seuil d'alerte de quota à 80 %
 - [ ] T030 [US2] Après fusion sur `main` : vérifier l'adresse publique (quickstart § 3, `PREVIEW_URL`), un parcours réel bureau et mobile, et l'arrivée des événements dans Umami ; consigner le résultat SC-001 dans ce fichier (fin de tasks.md)
 
 **Checkpoint** : lot A en production (P1 complet) ; soft launch possible.
@@ -165,3 +165,19 @@ Lot C1 : T039 et T042 en parallèle ; T046 à tout moment.
   et des adresses IP possibles dans les journaux techniques : la politique le dit (research R9).
   La politique décrit la mesure (A2) et le verdict (C1) avant leur mise en ligne.
   Textes des mentions et de la confidentialité à valider par adrien.
+
+### Lot A2 (2026-12-13)
+
+- **T016** : images et textes alternatifs produits par `pnpm exec tsx scripts/og/render.ts` (71 Ko).
+- **T017** : redéfinir `openGraph` sur `/resultats` écartait l'image héritée de la racine ; elle est
+  reprise des métadonnées parentes.
+- **T022** : « Voir mes résultats » était un `<a>` (rechargement complet) qui aurait perdu le relais
+  de R6 ; c'est maintenant un lien Next. Une reprise du même questionnaire ne compte pas un nouveau
+  `questionnaire-commence` (biais consigné dans `docs/indicateurs.md`).
+- **T026** : `site.test.ts` vérifie que la CSP de `vercel.json` porte l'origine de collecte.
+- **T027** : les tests e2e exigent le build de test ; script `build:e2e`, utilisé par `pnpm verify`
+  et la CI. Les trois tests de trafic existants admettent la seule requête de mesure, champs fermés
+  (`e2e/fixtures/measure.ts`) ; les projets e2e résolvent l'adresse de collecte en local.
+- **T028** : Next conserve `history.state.radarMeasured` (rechargement et retour non recomptés) : le
+  repli de R7 n'est pas nécessaire.
+- **T030** : à faire après fusion sur `main` (mise en production).
