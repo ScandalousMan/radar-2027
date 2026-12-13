@@ -35,8 +35,14 @@
         data/corpus/candidates.yaml et appuyée sur la source de statut déjà enregistrée
         (statusSource). Selon Brut, la candidature devait passer par une désignation de son parti
         et une primaire de la gauche, dont l'issue n'a pas été vérifiée dans cette mission.
+    - status: WITHDRAWN
+      at: { date: 2026-12-13, precision: day }
+      observedAt: 2026-12-13
+      evidence:
+        - marine-tondelier-candidature-003
+      note: "Désistement au profit de la candidature de Jean-Luc Mélenchon, après le vote des militants écologistes (accord approuvé à 67 % selon franceinfo)."
   createdAt: 2026-11-22
-  updatedAt: 2026-11-22
+  updatedAt: 2026-12-13
 - id: edouard-philippe
   name: Édouard Philippe
   party: Horizons

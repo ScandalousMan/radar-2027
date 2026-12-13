@@ -1386,3 +1386,37 @@
   journal: 2026-12-13-coeur-lot-5-c
   createdAt: 2026-12-13
   updatedAt: 2026-12-13
+
+- id: marine-tondelier-candidature-003
+  personality: marine-tondelier
+  kind: CANDIDACY
+  candidacyStatus: WITHDRAWN
+  journal: 2026-12-13-tondelier-statut-candidature
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Je quitte la course à l'Élysée, pas le débat présidentiel."
+  speaker: Marine Tondelier
+  context: >-
+    Publication Bluesky du 13 décembre 2026 (10 h 34 UTC), après le vote des militants écologistes. La
+    publication commence par : « Aujourd'hui, les Ecologistes ont décidé de rejoindre la coalition
+    autour de la candidature de Jean-Luc Mélenchon. » Désistement au profit de cette candidature.
+  verificationNotes: >-
+    Texte relevé le 2026-12-13 sur l'interface publique de Bluesky (compte marinetondelier.fr) et
+    enregistré avec --from-file. Résultat du vote rapporté par le direct de franceinfo du même jour
+    (accord approuvé à 67 %, participation de 75 % selon le parti).
+  source: marine-tondelier-renoncement-candidature
+  publisher: "Bluesky (compte de Marine Tondelier)"
+  locator: { kind: passage, value: "publication 3n4k7w2feb22h" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: "Publication du compte de l'intéressée."
+    attribution: "Première personne."
+    temporalRelevance: "Jour du résultat du vote."
+  statedAt: { date: 2026-12-13, precision: day }
+  researchedAt: 2026-12-13
+  verifiedAt: 2026-12-13
+  createdAt: 2026-12-13
+  updatedAt: 2026-12-13
