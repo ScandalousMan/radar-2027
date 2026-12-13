@@ -23,7 +23,7 @@ dans `src/core` ; aucun script tiers ; aucun champ de mesure hors contrat
 - [x] T001 Ajouter `@axe-core/playwright` en dépendance de développement (`pnpm add -D`), vérifier `pnpm-lock.yaml` et la configuration pnpm de `pnpm-workspace.yaml`
 - [x] T002 [P] Créer `src/lib/site.ts` (`url`, `repoUrl`, `contactEmail`, `measure { websiteId, endpoint, hosts }`, lecture de `NEXT_PUBLIC_MEASURE_HOSTS` et `NEXT_PUBLIC_MEASURE_WEBSITE_ID`, défauts de data-model.md § 2) et son test `src/lib/site.test.ts`
 - [x] T003 [P] Documenter `NEXT_PUBLIC_MEASURE_HOSTS` et `NEXT_PUBLIC_MEASURE_WEBSITE_ID` (facultatives, jamais requises) dans `.env.example`
-- [ ] T004 Action du propriétaire, à demander à adrien : créer le compte Umami Cloud **région UE** (offre Hobby), ajouter le site `radar-2027-six.vercel.app`, communiquer l'identifiant de site et l'adresse de collecte affichée ; reporter l'identifiant dans `src/lib/site.ts` et consigner région, limites et adresse dans research.md § R1
+- [x] T004 Action du propriétaire, à demander à adrien : créer le compte Umami Cloud **région UE** (offre Hobby), ajouter le site `radar-2027-six.vercel.app`, communiquer l'identifiant de site et l'adresse de collecte affichée ; reporter l'identifiant dans `src/lib/site.ts` et consigner région, limites et adresse dans research.md § R1
 
 ## Phase 2 : Foundational (bloquant pour US1 à US3)
 
@@ -153,8 +153,7 @@ Lot C1 : T039 et T042 en parallèle ; T046 à tout moment.
 
 ### Lot A1 (2026-12-13)
 
-- **T004** : identifiant de site reçu et enregistré, adresse de collecte vérifiée ; reste à cocher
-  après confirmation de la région UE par adrien.
+- **T004** faite le 2026-12-13 : nouveau compte gratuit, région UE confirmée par adrien.
 - **T009** : le test d'aperçu de partage est marqué `fixme` jusqu'à T016–T017 ; à réactiver en T018.
 - **T012** : pas de lien « Journal des changements » tant que `/journal` n'existe pas (un lien mort
   remplacerait l'autre) ; reporté dans T045. De même `/journal` n'est pas encore analysé par axe.

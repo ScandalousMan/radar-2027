@@ -29,8 +29,8 @@ Sources : [FAQ Umami Cloud](https://docs.umami.is/docs/cloud/faq),
 
 - **Relevé le 2026-12-13 (T004)** : compte gratuit dédié créé par le propriétaire ; identifiant de
   site dans `src/lib/site.ts` ; adresse de collecte `https://gateway.umami.is/api/send`, lue dans
-  `cloud.umami.is/script.js` (script non chargé par le site, R2). Région UE : **à confirmer** par
-  le propriétaire.
+  `cloud.umami.is/script.js` (script non chargé par le site, R2). Région **UE**, confirmée par le
+  propriétaire.
 
 ## R2 — Pas de script tiers : envoi direct à l'API de collecte
 
