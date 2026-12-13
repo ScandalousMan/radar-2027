@@ -39,7 +39,7 @@ description: "Liste des tâches — 010 Banque cœur"
 - [x] T015 [US4] Conversion des preuves en positions `draft` (sources enregistrées par `data:source`, citations retrouvées au cache)
 - [x] T016 [US4] Vérification indépendante et relecture (pratique > 10 éléments) ; `data:validate` vert
 - [x] T017 [US4] Rapport régénéré ; SC-004 mesuré (≥ 100 paires passées à renseignée ou épuisée, progrès des 5 candidats) ; PR de données du lot
-- [ ] T018 [US4] Lots suivants tant que des paires ouvertes rapportent (hors clôture de la spec, SC-005)
+- [x] T018 [US4] Lots suivants tant que des paires ouvertes rapportent (hors clôture de la spec, SC-005) — close le 2026-12-13 après le mini-lot 5
 
 ## Dépendances
 
@@ -50,4 +50,5 @@ Phase 1 → T009 (nouvelles questions candidates au cœur). T005 → T006 → T0
 - T014–T017 faites : lot 1 (Batho, Arthaud, Kazib, Asselineau, Philippe), 168 preuves, 74 positions relues (validation automatisée au nom d'adrien après vérification indépendante), dossier `data/relectures/2026-12-06-banque-coeur-lot-1.md`. SC-004 atteint : 268 paires passées à renseignée ou épuisée.
 - Branche rebasée sur main après la fusion de #43 (Villepin) : 18 déclarés, objectif 15 par question ; Villepin a ses 100 paires ouvertes, prioritaire pour le lot 2.
 - T018 lot 2 (2026-12-06) : Villepin (4 missions), Arthaud, Asselineau, Glucksmann, Attal ; 55 positions relues (validation automatisée au nom d'adrien), dossier `data/relectures/2026-12-06-banque-coeur-lot-2.md` ; 228 paires passées à renseignée ou épuisée (580 → 352 ouvertes), 5/100 questions à l'objectif.
-- T018 reste ouverte par construction (hors clôture, SC-005).
+- T018 lots 3 et 4 (2026-12-12) : dossiers `data/relectures/2026-12-12-banque-coeur-lot-3.md` et `-lot-4.md` ; 7/100 à l'objectif, 92 paires ouvertes.
+- T018 mini-lot 5 (2026-12-13) puis clôture, sur décision d'adrien : 10/100 à l'objectif, 80 paires ouvertes ; dossier `data/relectures/2026-12-13-banque-coeur-lot-5.md`. L'objectif (80 % des déclarés) est inchangé et reste suivi par le rapport (SC-005) ; une nouvelle campagne n'a lieu que sur demande.
