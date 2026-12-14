@@ -413,7 +413,7 @@ test.describe('US4 — fiche d’un candidat', { tag: '@parcours' }, () => {
     await expect(known).toContainText(msg('ui.questionDetail.yourAnswer'));
     await expect(known).toContainText(msg('ui.questionDetail.agreement'));
     await expect(known).toContainText(`Citation de ${first}`);
-    const link = known.getByRole('link');
+    const link = known.locator('a[href^="https://exemple.invalid/"]');
     await expect(link).toHaveAttribute('target', '_blank');
     await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
     await expect(link).toHaveAttribute('href', new RegExp(`^https://exemple\\.invalid/${first}/`));
@@ -451,6 +451,36 @@ test.describe('US4 — fiche d’un candidat', { tag: '@parcours' }, () => {
     await rankingItems(page).nth(2).locator('[data-open-candidate]').click();
     await page.getByRole('button', { name: msg('results.candidate.back') }).first().click();
     await expect(resultsHeading(page)).toBeVisible();
+  });
+});
+
+test.describe('012 US3 — signaler une erreur', { tag: '@parcours' }, () => {
+  test('depuis la fiche : formulaire prérempli en 2 clics, sans donnée du parcours (SC-004)', async ({ page }) => {
+    const state = stateFor('short', FOUR, cycle);
+    await openResults(page, state);
+    const fragment = new URL(page.url()).hash.slice(1);
+    const first = expectedBoard(state).ranked[0]!.candidate.id;
+    // Clic 1 : la fiche ; clic 2 : le lien.
+    await rankingItems(page).first().locator('[data-open-candidate]').click();
+    const row = page.locator('li[data-question]').filter({ has: page.getByRole('link', { name: msg('ui.questionDetail.reportEmailLabel') }) }).first();
+    const questionId = (await row.getAttribute('data-question'))!;
+    const link = row.getByRole('link', { name: `${msg('ui.questionDetail.report')} ${msg('ui.questionDetail.newTab')}` });
+    await expect(link).toHaveAttribute('target', '_blank');
+    const href = (await link.getAttribute('href'))!;
+    const url = new URL(href);
+    expect(url.pathname).toMatch(/\/issues\/new$/);
+    expect(url.searchParams.get('template')).toBe('signalement-position.yml');
+    expect([...url.searchParams.keys()].sort()).toEqual(['candidat', 'enonce', 'question', 'source', 'template', 'title', 'valeur', 'version']);
+    expect(url.searchParams.get('question')).toBe(questionId);
+    expect(url.searchParams.get('candidat')).toContain(`(${first})`);
+    expect(url.searchParams.get('source')).toContain(`https://exemple.invalid/${first}/`);
+    expect(url.searchParams.get('version')).toBe('1');
+    expect(href).not.toContain('#');
+    expect(href).not.toContain(fragment);
+    const email = decodeURIComponent((await row.getByRole('link', { name: msg('ui.questionDetail.reportEmailLabel') }).getAttribute('href'))!);
+    expect(email).not.toContain(fragment);
+    expect(email).not.toContain(msg('ui.questionDetail.yourAnswer'));
+    await expectNoHorizontalScroll(page);
   });
 });
 

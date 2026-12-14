@@ -1,0 +1,61 @@
+name: Signaler une erreur de position
+description: Une position affichée sur radar-2027 vous semble fausse ou mal sourcée.
+title: "[Signalement] "
+labels: [signalement, a-trier]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ce signalement est **public** : n'y écrivez aucune donnée personnelle, ni vos réponses au questionnaire.
+        Une position n'est corrigée qu'à partir d'une source vérifiée puis relue.
+  - type: input
+    id: question
+    attributes:
+      label: Question
+      description: Identifiant de la question.
+    validations:
+      required: true
+  - type: textarea
+    id: enonce
+    attributes:
+      label: Énoncé
+    validations:
+      required: true
+  - type: input
+    id: candidat
+    attributes:
+      label: Candidat
+    validations:
+      required: true
+  - type: input
+    id: valeur
+    attributes:
+      label: Valeur affichée
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Sources affichées
+      description: Une par ligne, avec sa date.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version des données
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Correction proposée
+    validations:
+      required: true
+  - type: input
+    id: source-appui
+    attributes:
+      label: Source à l'appui
+      description: Adresse d'une source publique qui justifie la correction.
+    validations:
+      required: true

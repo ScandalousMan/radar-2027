@@ -76,7 +76,9 @@
       },
       "accessedOn": "consultée le {date}",
       "newTab": "(nouvel onglet)",
-      "report": "Signaler une erreur sur cette position"
+      "report": "Signaler une erreur sur cette position",
+      "reportEmail": "par e-mail",
+      "reportEmailLabel": "Signaler une erreur sur cette position par e-mail"
     },
     "coverageList": {
       "coverage": "{percent} %",
@@ -161,7 +163,10 @@
       "source": "Source",
       "newTab": "(nouvel onglet)",
       "loading": "Chargement de la citation…",
-      "error": "Citation et source indisponibles."
+      "error": "Citation et source indisponibles.",
+      "report": "Signaler une erreur",
+      "reportEmail": "par e-mail",
+      "reportEmailLabel": "Signaler une erreur par e-mail"
     },
     "comparisonTable": {
       "caption": "Comparaison des candidats",
@@ -235,8 +240,7 @@
     },
     "noVersion": "Aucun jeu de données n’est encore publié. Les règles ci-dessus s’appliqueront dès la première version.",
     "report": {
-      "cta": "Signaler une erreur",
-      "positionTitle": "{candidate}/{question}"
+      "cta": "Signaler une erreur"
     },
     "license": "Les données publiées sont produites par le projet radar-2027 à partir des sources publiques citées.",
     "backToList": "Retour à la méthodologie",
@@ -524,6 +528,19 @@
     "rights": {
       "title": "Vos droits et contact",
       "body": "Vous pouvez demander l’accès, la rectification ou l’effacement des données qui vous concernent, ou vous opposer à leur traitement. Vous pouvez aussi saisir la CNIL (cnil.fr). Contact :"
+    }
+  },
+  "feedback": {
+    "report": {
+      "title": "[Signalement] {candidate} — {question}",
+      "question": "Question :",
+      "statement": "Énoncé :",
+      "candidate": "Candidat :",
+      "value": "Valeur affichée :",
+      "sources": "Sources affichées :",
+      "version": "Version des données :",
+      "correction": "Correction proposée :",
+      "support": "Source à l’appui :"
     }
   }
 }

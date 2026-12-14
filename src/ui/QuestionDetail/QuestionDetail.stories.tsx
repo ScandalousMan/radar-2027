@@ -14,6 +14,8 @@ const meta = {
     quote: 'Nous porterons le salaire minimum à un niveau nettement supérieur.',
     source: { title: 'Programme présidentiel 2027', date: '14 mars 2026', url: 'https://exemple.invalid/programme' },
     detailState: 'ready',
+    reportHref: 'https://github.com/ScandalousMan/radar-2027/issues/new?template=signalement-position.yml',
+    reportEmailHref: 'mailto:contact@exemple.fr?subject=%5BSignalement%5D',
   },
 } satisfies Meta<typeof QuestionDetail>;
 
@@ -30,4 +32,5 @@ export const Passee: Story = { name: 'Question passée', args: { answer: 'skippe
 export const CitationAbsente: Story = { name: 'Citation absente', args: { quote: null } };
 export const Chargement: Story = { name: 'Détail en chargement', args: { detailState: 'loading' } };
 export const Erreur: Story = { name: 'Détail en erreur', args: { detailState: 'error' } };
+export const SansSignalement: Story = { name: 'Sans lien de signalement', args: { reportHref: undefined, reportEmailHref: undefined } };
 export const Etroit320: Story = { name: 'Étroit 320 px', globals: { viewport: { value: 'mobile320', isRotated: false } } };

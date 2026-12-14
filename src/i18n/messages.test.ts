@@ -55,7 +55,6 @@ const REQUIRED_KEYS = [
   'methodology.version.summary',
   'methodology.noVersion',
   'methodology.report.cta',
-  'methodology.report.positionTitle',
   'methodology.license',
   'methodology.backToList',
   'ui.positionCard.value.minus2',
