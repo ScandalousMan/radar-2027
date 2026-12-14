@@ -46,5 +46,8 @@ describe('PositionCard', () => {
     rerender(<PositionCard {...props} old reportHref="https://github.com/x/y/issues/new?title=a%2Fb" />);
     expect(screen.getByText(text(fr.ui.positionCard.old))).toBeInTheDocument();
     expect(screen.getByRole('link', { name: fr.ui.positionCard.report })).toHaveAttribute('href', 'https://github.com/x/y/issues/new?title=a%2Fb');
+    expect(screen.queryByRole('link', { name: fr.ui.positionCard.reportEmailLabel })).not.toBeInTheDocument();
+    rerender(<PositionCard {...props} reportHref="https://github.com/x/y" reportEmailHref="mailto:a@exemple.fr" />);
+    expect(screen.getByRole('link', { name: fr.ui.positionCard.reportEmailLabel })).toHaveAttribute('href', 'mailto:a@exemple.fr');
   });
 });

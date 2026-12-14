@@ -6,8 +6,9 @@
 import { useFormatter, useTranslations } from 'next-intl';
 import { useRouter } from 'next/navigation';
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from 'react';
-import type { CandidateDetail } from '@/core';
+import type { CandidateDetail, ScaleValue } from '@/core';
 import { loadDetail } from '@/lib/dataset-client';
+import { buildReportUrl } from '@/lib/feedback/report';
 import { track, trackResults } from '@/lib/measure';
 import { formatPublishedAt, parseDay, type DateParts } from '@/lib/published-date';
 import { carryOver, draftFromResultState, needsConfirmation, type CarryResult } from '@/lib/questionnaire/from-result';
@@ -34,6 +35,7 @@ import { ResumePrompt } from '../ResumePrompt';
 
 const METHODOLOGY = '/methodologie#calcul';
 const RANKING: ViewState = { view: 'ranking' };
+const POSITION_KEYS = { [-2]: 'minus2', [-1]: 'minus1', 0: 'zero', 1: 'plus1', 2: 'plus2' } as const;
 
 type DetailState = { key: string; status: 'loading' | 'ready' | 'error'; detail: CandidateDetail | null };
 
@@ -64,6 +66,8 @@ function Shell({ title, headingRef, children }: { title: string; headingRef?: Re
 export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   const t = useTranslations('results');
   const tQuestionnaire = useTranslations('questionnaire');
+  const tReport = useTranslations('feedback.report');
+  const tPosition = useTranslations('ui.positionCard.value');
   const format = useFormatter();
   const router = useRouter();
   const [page, setPage] = useState<PageState>({ status: 'loading' });
@@ -367,6 +371,20 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
         const src = detailForSheet!.detail!.sources[position.quoteSource];
         return { quote: position.quote, source: src ? { title: src.title, url: src.url, date: formatPublishedAt(src.publishedAt, dateFormat) } : null };
       };
+      // Signalement (012) : données publiées seulement, jamais la réponse ni le score.
+      const reportOf = (q: { questionId: string; text: string; position: ScaleValue | null }) => {
+        if (q.position === null || detailState === 'loading') return {};
+        const published = detailForSheet?.detail;
+        const sources = (published?.positions[q.questionId]?.sources ?? []).flatMap((id) => {
+          const source = published?.sources[id];
+          return source ? [{ url: source.url, date: formatPublishedAt(source.publishedAt, dateFormat) }] : [];
+        });
+        const links = buildReportUrl(
+          { questionId: q.questionId, statement: q.text, candidateId: sheet.candidateId, candidateName: sheet.name, value: q.position, valueLabel: tPosition(POSITION_KEYS[q.position]), sources, version: ready.bank.version },
+          tReport,
+        );
+        return { reportHref: links.github, reportEmailHref: links.email };
+      };
       const inSelection = selected.includes(sheet.candidateId);
       return (
         <div className="flex flex-col gap-6">
@@ -434,7 +452,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
                 <ul className="flex flex-col gap-3">
                   {group.questions.map((q) => (
                     <li key={q.questionId} data-question={q.questionId}>
-                      <QuestionDetail text={q.text} themes={q.themeLabels} answer={q.answer} position={q.position} agreement={q.agreement} evidence={q.evidence} detailState={detailState} {...evidenceOf(q.questionId)} />
+                      <QuestionDetail text={q.text} themes={q.themeLabels} answer={q.answer} position={q.position} agreement={q.agreement} evidence={q.evidence} detailState={detailState} {...evidenceOf(q.questionId)} {...reportOf(q)} />
                     </li>
                   ))}
                 </ul>
@@ -449,7 +467,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
               <ul className="flex flex-col gap-3">
                 {sheet.skipped.map((q) => (
                   <li key={q.questionId} data-question={q.questionId}>
-                    <QuestionDetail text={q.text} themes={q.themeLabels} answer="skipped" position={q.position} agreement={null} evidence={q.evidence} detailState={detailState} {...evidenceOf(q.questionId)} />
+                    <QuestionDetail text={q.text} themes={q.themeLabels} answer="skipped" position={q.position} agreement={null} evidence={q.evidence} detailState={detailState} {...evidenceOf(q.questionId)} {...reportOf(q)} />
                   </li>
                 ))}
               </ul>

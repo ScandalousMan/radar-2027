@@ -1,13 +1,17 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { getTranslations } from 'next-intl/server';
+import { getFormatter, getTranslations } from 'next-intl/server';
 import { evidenceLevelFromCode } from '@/core/dataset';
 import { loadCurrentMain, loadDetail } from '@/lib/dataset';
+import { buildReportUrl } from '@/lib/feedback/report';
+import { formatPublishedAt, type DateParts } from '@/lib/published-date';
 import { PositionCard } from '@/ui/PositionCard';
 import { ProgressBar } from '@/ui/ProgressBar';
 
 type Params = { id: string };
+
+const POSITION_KEYS = { [-2]: 'minus2', [-1]: 'minus1', 0: 'zero', 1: 'plus1', 2: 'plus2' } as const;
 
 /**
  * Une page statique par candidat inclus de la version courante. Sans version publiée, l'export
@@ -38,6 +42,10 @@ export default async function CandidatePage({ params }: { params: Promise<Params
 
   const t = await getTranslations('methodology');
   const tc = await getTranslations('ui.coverageList');
+  const tPosition = await getTranslations('ui.positionCard.value');
+  const tReport = await getTranslations('feedback.report');
+  const format = await getFormatter();
+  const dateFormat = (date: Date, options: DateParts) => format.dateTime(date, options);
   const percent = Math.round(candidate.coverage * 100);
   const questions = new Map(main.questions.map((q) => [q.id, q]));
   const groups = main.themes
@@ -46,8 +54,6 @@ export default async function CandidatePage({ params }: { params: Promise<Params
       positions: Object.entries(detail.positions).filter(([qid]) => questions.get(qid)?.themes[0] === theme.id),
     }))
     .filter((g) => g.positions.length > 0);
-  const reportHref = (questionId: string) =>
-    main.governance.reportIssueUrl.replace('{title}', encodeURIComponent(t('report.positionTitle', { candidate: id, question: questionId })));
 
   return (
     <div className="flex flex-col gap-8">
@@ -71,23 +77,40 @@ export default async function CandidatePage({ params }: { params: Promise<Params
               {theme.label}
             </h3>
             <ul className="flex flex-col gap-4">
-              {positions.map(([qid, p]) => (
-                <li key={qid}>
-                  <PositionCard
-                    question={questions.get(qid)!.text}
-                    value={p.value}
-                    level={evidenceLevelFromCode[p.level]}
-                    quote={p.quote}
-                    justification={p.justification}
-                    old={p.old === true}
-                    sources={p.sources.flatMap((sid) => {
-                      const s = detail.sources[sid];
-                      return s ? [{ url: s.url, title: s.title, publishedAt: s.publishedAt, accessedAt: s.accessedAt }] : [];
-                    })}
-                    reportHref={reportHref(qid)}
-                  />
-                </li>
-              ))}
+              {positions.map(([qid, p]) => {
+                const sources = p.sources.flatMap((sid) => {
+                  const source = detail.sources[sid];
+                  return source ? [source] : [];
+                });
+                const report = buildReportUrl(
+                  {
+                    questionId: qid,
+                    statement: questions.get(qid)!.text,
+                    candidateId: id,
+                    candidateName: candidate.name,
+                    value: p.value,
+                    valueLabel: tPosition(POSITION_KEYS[p.value]),
+                    sources: sources.map((source) => ({ url: source.url, date: formatPublishedAt(source.publishedAt, dateFormat) })),
+                    version: main.version,
+                  },
+                  tReport,
+                );
+                return (
+                  <li key={qid}>
+                    <PositionCard
+                      question={questions.get(qid)!.text}
+                      value={p.value}
+                      level={evidenceLevelFromCode[p.level]}
+                      quote={p.quote}
+                      justification={p.justification}
+                      old={p.old === true}
+                      sources={sources.map(({ url, title, publishedAt, accessedAt }) => ({ url, title, publishedAt, accessedAt }))}
+                      reportHref={report.github}
+                      reportEmailHref={report.email}
+                    />
+                  </li>
+                );
+              })}
             </ul>
           </section>
         ))}

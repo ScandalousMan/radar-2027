@@ -82,14 +82,14 @@ dans `src/core` ; aucun script tiers ; aucun champ de mesure hors contrat
 
 Lot B (21/12) : T031–T038.
 
-- [ ] T031 [P] [US3] Formulaire `.github/ISSUE_TEMPLATE/signalement-position.yml` (champs du contrat report-and-feedback § 1, étiquettes `signalement`, `a-trier`) et `.github/ISSUE_TEMPLATE/config.yml` (lien de contact `mailto:`)
-- [ ] T032 [P] [US3] Créer les étiquettes GitHub `signalement`, `a-trier`, `erreur-position`, `source-manquante`, `formulation`, `bug`, `hors-perimetre` (`gh label create`)
-- [ ] T033 [P] [US3] `src/lib/feedback/report.ts` : `buildReportUrl` → `{ github, email }` (contrat § 2–3, encodage, troncature à 3 sources, < 8 000 caractères) ; `report.test.ts` : champs présents, aucune valeur du parcours (fragment, réponse, sujets, score, rang) pour un état connu
-- [ ] T034 [US3] `QuestionDetail` : props `reportHref` et `reportEmailHref`, lien « Signaler une erreur » et « par e-mail » quand la position est affichée, dans `src/ui/QuestionDetail/QuestionDetail.tsx`, stories, test ; clés `ui.questionDetail.report*`
-- [ ] T035 [US3] `PositionCard` : second lien « par e-mail » (`reportEmailHref`) à côté de `reportHref` dans `src/ui/PositionCard/PositionCard.tsx`, stories, test
+- [X] T031 [P] [US3] Formulaire `.github/ISSUE_TEMPLATE/signalement-position.yml` (champs du contrat report-and-feedback § 1, étiquettes `signalement`, `a-trier`) et `.github/ISSUE_TEMPLATE/config.yml` (lien de contact `mailto:`)
+- [X] T032 [P] [US3] Créer les étiquettes GitHub `signalement`, `a-trier`, `erreur-position`, `source-manquante`, `formulation`, `bug`, `hors-perimetre` (`gh label create`)
+- [X] T033 [P] [US3] `src/lib/feedback/report.ts` : `buildReportUrl` → `{ github, email }` (contrat § 2–3, encodage, troncature à 3 sources, < 8 000 caractères) ; `report.test.ts` : champs présents, aucune valeur du parcours (fragment, réponse, sujets, score, rang) pour un état connu
+- [X] T034 [US3] `QuestionDetail` : props `reportHref` et `reportEmailHref`, lien « Signaler une erreur » et « par e-mail » quand la position est affichée, dans `src/ui/QuestionDetail/QuestionDetail.tsx`, stories, test ; clés `ui.questionDetail.report*`
+- [X] T035 [US3] `PositionCard` : second lien « par e-mail » (`reportEmailHref`) à côté de `reportHref` dans `src/ui/PositionCard/PositionCard.tsx`, stories, test
 - [ ] T036 [US3] `ComparisonTable` : liens de signalement pour la cellule ouverte dans `src/ui/ComparisonTable/ComparisonTable.tsx`, stories, test
-- [ ] T037 [US3] Brancher `buildReportUrl` dans `src/app/resultats/ResultsApp.tsx` (fiche candidat et comparaison, sources du fichier de détail, version affichée) et dans `src/app/methodologie/candidats/[id]/page.tsx` (remplace l'usage de `governance.reportIssueUrl`)
-- [ ] T038 [US3] E2E `@parcours` dans `e2e/results.spec.ts` : depuis la fiche et la comparaison, le lien ouvre `issues/new?template=signalement-position.yml` avec les 6 champs attendus, sans `#` ni réponse (SC-004, 2 clics)
+- [X] T037 [US3] Brancher `buildReportUrl` dans `src/app/resultats/ResultsApp.tsx` (fiche candidat et comparaison, sources du fichier de détail, version affichée) et dans `src/app/methodologie/candidats/[id]/page.tsx` (remplace l'usage de `governance.reportIssueUrl`)
+- [X] T038 [US3] E2E `@parcours` dans `e2e/results.spec.ts` : depuis la fiche et la comparaison, le lien ouvre `issues/new?template=signalement-position.yml` avec les 6 champs attendus, sans `#` ni réponse (SC-004, 2 clics)
 
 Lot C1 : T039–T041.
 
@@ -211,3 +211,16 @@ Adresse `https://radar-2027-six.vercel.app`, déploiement Vercel réussi.
   vérifiés ci-dessus ; accessibilité couverte par `e2e/a11y.spec.ts` en CI (#52), non rejouée sur
   l'adresse publique. Restent : validation des textes légaux par adrien, essai de l'aperçu dans une
   messagerie, mise à jour du tableau de `spec.md` (T053).
+
+### Lot B (2026-12-14)
+
+- **T031** : le lien de contact de `config.yml` pointe vers `/mentions-legales` (qui porte le
+  `mailto:`) et non vers un `mailto:` : la documentation GitHub ne montre que des adresses web. Le
+  formulaire et le sélecteur n'existent qu'après fusion sur `main` : à essayer alors.
+- **T036** non faite : la comparaison n'affiche que des scores par thème, aucune position, et il n'y a
+  pas de « cellule ouverte ». Les liens de signalement sont dans la fiche (à un « Retour » de la
+  comparaison) et la méthodologie. À décider par adrien : en rester là, ou ajouter le détail par
+  question à la comparaison (nouvelle fonction).
+- **T037** : sources indisponibles (fichier de détail en erreur) : le lien est proposé sans sources.
+  `governance.reportIssueUrl` reste utilisé par le bouton général de la page méthodologie.
+- **T038** : couvre la fiche seulement (voir T036).

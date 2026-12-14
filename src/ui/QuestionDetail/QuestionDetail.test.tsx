@@ -57,6 +57,17 @@ describe('QuestionDetail', () => {
     expect(screen.getByText(L.error)).toBeInTheDocument();
   });
 
+  it('liens de signalement : seulement quand la position est affichée', () => {
+    const links = { reportHref: 'https://github.com/x/y/issues/new', reportEmailHref: 'mailto:a@exemple.fr' };
+    const github = { name: new RegExp(`^${L.report}\\s*\\(nouvel onglet\\)$`) };
+    const { rerender } = renderWithIntl(<QuestionDetail {...base} {...links} />);
+    expect(screen.getByRole('link', github)).toHaveAttribute('href', links.reportHref);
+    expect(screen.getByRole('link', github)).toHaveAttribute('target', '_blank');
+    expect(screen.getByRole('link', { name: L.reportEmailLabel })).toHaveAttribute('href', links.reportEmailHref);
+    rerender(<QuestionDetail {...base} {...links} position={null} agreement={null} evidence={null} />);
+    expect(screen.queryByRole('link')).toBeNull();
+  });
+
   it('signale un terme défini dans l’énoncé (009)', () => {
     renderWithIntl(
       <GlossaryProvider glossary={{ updatedAt: '2026-11-22', terms: [{ id: 'smic', label: 'salaire minimum', forms: ['salaire minimum'], definition: 'Définition.', sources: [{ url: 'https://www.service-public.fr/', title: 'Smic', publisher: 'Service-Public.fr' }] }] }}>
