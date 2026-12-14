@@ -105,23 +105,23 @@ Lot C1 : T039–T041.
 
 **Independent Test**: deux signalements fictifs suivis selon la procédure jusqu'à une entrée de journal visible (spec US4).
 
-- [ ] T042 [P] [US4] Schéma zod `JournalEntry` dans `scripts/data/lib/schema/journal.ts` et chargement facultatif dans `scripts/data/lib/corpus.ts` ; tests de schéma
-- [ ] T043 [US4] Règle de validation « une entrée de journal par version publiée, date = `publishedAt` » dans `scripts/data/lib/rules/` (inscrite dans `rules/index.ts`) ; test avec fixtures (entrée manquante, date fausse, version en double)
-- [ ] T044 [US4] Rédiger `data/corpus/journal.yaml` pour v1 à v6 depuis l'historique git et les PR de publication (#19, #23, #24, #28, #41, #50) ; `pnpm data:validate` vert (PR de données distincte si la constitution l'exige)
-- [ ] T045 [US4] Lecture serveur `src/lib/journal/load.server.ts` (+ test) et page `src/app/journal/page.tsx` (version décroissante, date, résumé, changements, liens `#n` vers les tickets) ; clés `journal.*` ; ajouter le lien « Journal des changements » au pied de page (reporté de T012), `/journal` à `e2e/a11y.spec.ts` et `e2e/launch.spec.ts`
-- [ ] T046 [US4] `docs/rituel-hebdomadaire.md` : 30 minutes chronométrées, relevé des indicateurs, tri par étiquettes, décisions, renvoi vers la recherche 008 et la relecture, publication, entrée de journal, masquage des données personnelles, campagne orientée (le volume n'est pas une preuve), propos injurieux
-- [ ] T047 [US4] Lier `data:publish` au journal : message d'aide de `scripts/data/publish.ts` rappelant d'ajouter l'entrée (la règle T043 bloque sinon) ; mention dans `data/README.md`
-- [ ] T048 [US4] Répétition de la procédure avec deux signalements fictifs (tickets étiquetés puis fermés), consigner la durée et les écarts à la fin de ce fichier
+- [X] T042 [P] [US4] Schéma zod `JournalEntry` dans `scripts/data/lib/schema/journal.ts` et chargement facultatif dans `scripts/data/lib/corpus.ts` ; tests de schéma
+- [X] T043 [US4] Règle de validation « une entrée de journal par version publiée, date = `publishedAt` » dans `scripts/data/lib/rules/` (inscrite dans `rules/index.ts`) ; test avec fixtures (entrée manquante, date fausse, version en double)
+- [X] T044 [US4] Rédiger `data/corpus/journal.yaml` pour v1 à v6 depuis l'historique git et les PR de publication (#19, #23, #24, #28, #41, #50) ; `pnpm data:validate` vert (PR de données distincte si la constitution l'exige)
+- [X] T045 [US4] Lecture serveur `src/lib/journal/load.server.ts` (+ test) et page `src/app/journal/page.tsx` (version décroissante, date, résumé, changements, liens `#n` vers les tickets) ; clés `journal.*` ; ajouter le lien « Journal des changements » au pied de page (reporté de T012), `/journal` à `e2e/a11y.spec.ts` et `e2e/launch.spec.ts`
+- [X] T046 [US4] `docs/rituel-hebdomadaire.md` : 30 minutes chronométrées, relevé des indicateurs, tri par étiquettes, décisions, renvoi vers la recherche 008 et la relecture, publication, entrée de journal, masquage des données personnelles, campagne orientée (le volume n'est pas une preuve), propos injurieux
+- [X] T047 [US4] Lier `data:publish` au journal : message d'aide de `scripts/data/publish.ts` rappelant d'ajouter l'entrée (la règle T043 bloque sinon) ; mention dans `data/README.md`
+- [X] T048 [US4] Répétition de la procédure avec deux signalements fictifs (tickets étiquetés puis fermés), consigner la durée et les écarts à la fin de ce fichier
 
 ## Phase 7 : Polish & Cross-Cutting
 
-- [ ] T049 [P] Mettre à jour `README.md` (adresse publique, mesure, signalement, journal) et la page méthodologie si elle décrit la vie privée (`src/app/methodologie/page.tsx`)
-- [ ] T050 [P] Vérifier la taille : module de mesure < 2 Ko compressés, image OG < 150 Ko ; consigner
-- [ ] T051 Relire `fr.json` : aucune chaîne en dur ajoutée, test `src/i18n/messages.test.ts` vert
-- [ ] T052 Exécuter `quickstart.md` § 1 à 5 en entier ; `pnpm verify` vert
-- [ ] T053 Mettre les lignes NO-GO de l'étape 0 de `spec.md` à leur état réel (GO/NO-GO) avec date
+- [X] T049 [P] Mettre à jour `README.md` (adresse publique, mesure, signalement, journal) et la page méthodologie si elle décrit la vie privée (`src/app/methodologie/page.tsx`)
+- [X] T050 [P] Vérifier la taille : module de mesure < 2 Ko compressés, image OG < 150 Ko ; consigner
+- [X] T051 Relire `fr.json` : aucune chaîne en dur ajoutée, test `src/i18n/messages.test.ts` vert
+- [X] T052 Exécuter `quickstart.md` § 1 à 5 en entier ; `pnpm verify` vert
+- [X] T053 Mettre les lignes NO-GO de l'étape 0 de `spec.md` à leur état réel (GO/NO-GO) avec date
 - [ ] T054 Préparer le message aux 10 testeurs (canal direct, 4 sensibilités au moins, SC-002) dans `docs/soft-launch.md`, à envoyer par adrien
-- [ ] T055 PR(s) par lot avec cases de conformité I à VII ; rebase sur `main` avant push
+- [X] T055 PR(s) par lot avec cases de conformité I à VII ; rebase sur `main` avant push
 
 ## Dependencies & Execution Order
 
@@ -236,3 +236,26 @@ Adresse `https://radar-2027-six.vercel.app`, déploiement Vercel réussi.
 - **Signalement en production** (vérifié le 2026-12-14, connecté, sans envoi) : titre, question,
   énoncé, candidat, valeur, source et version préremplis ; correction et source à l'appui vides ;
   étiquettes `signalement` et `a-trier` posées.
+
+### Lot C2 (2026-12-14)
+
+- **T043** : la règle `JOURNAL` refuse aussi une entrée pour une version non publiée (elle
+  apparaîtrait sur le site). Elle est muette sans `journal.yaml`, mais le build de `/journal` échoue.
+- **T044** : contenu tiré des différences entre les fichiers publiés v1 à v6 ; aucun ticket lié.
+  Même PR que le code : la constitution n'exige une PR distincte que pour les positions et sources.
+- **T045** : `src/` n'important pas `scripts/`, `load.server.ts` lit le YAML sans le revalider
+  (`data:validate` le fait). `journal` ajouté aux listes d'URL admises de deux tests de trafic.
+- **T048** : répétition faite par l'agent le 2026-12-14, 22 h 50 à 22 h 51, tickets #57 (étiqueté
+  `erreur-position`) et #58 (`hors-perimetre`), fermés « not planned ». Environ 20 secondes de
+  commandes : ce n'est pas la durée d'un rituel réel (lecture, recherche, relecture), à chronométrer
+  la semaine du 28/12. Aucune position modifiée, donc ni publication ni entrée de journal réelles
+  (règle couverte par les tests). Écarts : tickets créés par `gh`, le formulaire web n'a pas été
+  rempli ; `gh issue list` était vide juste après la création ; `data:publish` sans
+  `--min-coverage 8` proposerait une banque différente de la v6 (k = 6, 115 questions) : ajouté à la
+  procédure.
+- **T050** : module de mesure 1,3 Ko compressé (gzip, 2,7 Ko minifié) ; images de partage 72 Ko.
+- **T052** : `pnpm lint`, `typecheck`, `data:validate`, 1 474 tests (1 ignoré), Storybook, build et
+  132 e2e verts ; en-têtes de l'adresse publique verts. Le premier passage e2e a échoué en 404, un
+  autre serveur occupant le port 3000. Quickstart § 3 : parcours réel et pied de page repris de T030 ;
+  aperçu dans une messagerie non essayé. § 4 : couvert par les e2e, pas refait à la main.
+  `/journal` n'est en production qu'après fusion.

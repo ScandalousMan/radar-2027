@@ -1,0 +1,60 @@
+# Journal des changements public (spec 012), affiché sur /journal. Une entrée par version publiée,
+# par version croissante ; `date` = `publishedAt` de public/data/versions.json ; `reports` = numéros
+# des tickets GitHub à l'origine du changement. Procédure : docs/rituel-hebdomadaire.md.
+- version: 1
+  date: 2026-11-15
+  summary: Première publication du jeu de données.
+  changes:
+    - kind: question
+      text: 297 questions réparties en 17 thèmes.
+    - kind: candidat
+      text: 18 candidats déclarés.
+
+- version: 2
+  date: 2026-11-16
+  summary: Ajout du thème Éducation.
+  changes:
+    - kind: question
+      text: Nouveau thème Éducation, avec 13 questions (310 au total).
+
+- version: 3
+  date: 2026-11-21
+  summary: Choix des questions plus équilibré.
+  changes:
+    - kind: methode
+      text: Un questionnaire ne contient plus deux questions sur le même enjeu, et chaque thème reçoit sa part de questions. Les questions et les positions sont inchangées.
+
+- version: 4
+  date: 2026-11-22
+  summary: Correction de trois positions sur l’immigration après revue.
+  changes:
+    - kind: position
+      text: "Bruno Retailleau, « Le Parlement doit fixer chaque année un plafond du nombre d’étrangers admis au séjour » : de « Tout à fait d’accord » à « Plutôt d’accord »."
+    - kind: position
+      text: "Bruno Retailleau, « Les travailleurs sans titre de séjour employés dans des métiers en tension doivent pouvoir être régularisés » : de « Pas du tout d’accord » à « Plutôt pas d’accord »."
+    - kind: position
+      text: "Gabriel Attal, « Le droit du sol doit être supprimé pour l’acquisition de la nationalité française » : de « Pas du tout d’accord » à « Plutôt pas d’accord »."
+
+- version: 5
+  date: 2026-12-02
+  summary: Questionnaire resserré sur les questions les mieux documentées ; retrait de François Ruffin.
+  changes:
+    - kind: candidat
+      text: François Ruffin retiré (renoncement public).
+    - kind: methode
+      text: Le questionnaire retient les questions dont la position est connue pour le plus de candidats (au moins 7), soit 98 questions ; les autres restent en réserve.
+    - kind: position
+      text: 62 positions sourcées ajoutées sur les questions retenues.
+
+- version: 6
+  date: 2026-12-13
+  summary: Retrait de Marine Tondelier, arrivée de Dominique de Villepin, questions connues pour au moins 8 candidats.
+  changes:
+    - kind: candidat
+      text: Marine Tondelier retirée (renoncement public).
+    - kind: candidat
+      text: Dominique de Villepin ajouté (candidature déclarée).
+    - kind: methode
+      text: Une question doit désormais être documentée pour au moins 8 candidats ; 87 questions, dont 2 ajoutées et 13 mises en réserve.
+    - kind: position
+      text: 127 positions sourcées ajoutées sur les questions reprises de la version 5.

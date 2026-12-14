@@ -17,7 +17,7 @@ const FOOTER_LINK = 'inline-flex min-h-touch items-center rounded-sm underline-o
 
 /**
  * Gabarit de page : lien « aller au contenu » en premier élément focalisable, en-tête (nom du
- * site, bascule d'apparence), contenu principal, pied (méthodologie, mentions légales,
+ * site, bascule d'apparence), contenu principal, pied (méthodologie, journal, mentions légales,
  * confidentialité, contact).
  */
 export function PageShell({ children, className = '' }: PageShellProps) {
@@ -40,6 +40,9 @@ export function PageShell({ children, className = '' }: PageShellProps) {
         <nav aria-label={t('footer.label')} className="mx-auto flex w-full max-w-content flex-wrap gap-x-6 px-4 py-2 text-sm text-fg-muted">
           <Link href="/methodologie" className={FOOTER_LINK}>
             {t('footer.methodology')}
+          </Link>
+          <Link href="/journal" className={FOOTER_LINK}>
+            {t('footer.journal')}
           </Link>
           <Link href="/mentions-legales" className={FOOTER_LINK}>
             {t('footer.legal')}
