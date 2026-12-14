@@ -40,7 +40,7 @@ const resultsHeading = (page: Page) => page.getByRole('heading', { level: 1, nam
 /** Attend la fin du chargement : le titre « Vos résultats » s'affiche aussi pendant le calcul. */
 async function resultsShown(page: Page) {
   await expect(resultsHeading(page)).toBeVisible();
-  await expect(page.getByRole('heading', { level: 2, name: msg('results.ranking.title') })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 2, name: msg('results.ranking.title'), exact: true })).toBeVisible();
 }
 
 async function openResults(page: Page, state: ResultState) {
@@ -480,6 +480,22 @@ test.describe('012 US3 — signaler une erreur', { tag: '@parcours' }, () => {
     const email = decodeURIComponent((await row.getByRole('link', { name: msg('ui.questionDetail.reportEmailLabel') }).getAttribute('href'))!);
     expect(email).not.toContain(fragment);
     expect(email).not.toContain(msg('ui.questionDetail.yourAnswer'));
+    await expectNoHorizontalScroll(page);
+  });
+});
+
+test.describe('012 US3 — micro-feedback', { tag: '@parcours' }, () => {
+  test('après « Données insuffisantes », avant le partage, sans défilement horizontal', async ({ page }) => {
+    await page.unrouteAll();
+    await servePublished(page, { current: 2 });
+    await openResults(page, stateFor('short', FOUR, cycle, 2));
+    // `msg` rend des espaces ordinaires ; le texte brut garde les insécables.
+    const headings = (await main(page).getByRole('heading', { level: 2 }).allTextContents()).map((h) => h.replace(/\s/g, ' '));
+    const at = (title: string) => headings.indexOf(title);
+    expect(at(msg('ui.fairnessPrompt.question'))).toBeGreaterThan(at(msg('results.insufficient.title')));
+    expect(at(msg('ui.fairnessPrompt.question'))).toBeLessThan(at(msg('results.share.title')));
+    await main(page).getByRole('button', { name: msg('ui.fairnessPrompt.no') }).click();
+    await expect(main(page).getByRole('link', { name: msg('ui.fairnessPrompt.comment') })).toBeFocused();
     await expectNoHorizontalScroll(page);
   });
 });

@@ -9,6 +9,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode, type
 import type { CandidateDetail, ScaleValue } from '@/core';
 import { loadDetail } from '@/lib/dataset-client';
 import { buildReportUrl } from '@/lib/feedback/report';
+import { verdictMailto, verdictStep, type Verdict } from '@/lib/feedback/verdict';
 import { track, trackResults } from '@/lib/measure';
 import { formatPublishedAt, parseDay, type DateParts } from '@/lib/published-date';
 import { carryOver, draftFromResultState, needsConfirmation, type CarryResult } from '@/lib/questionnaire/from-result';
@@ -24,6 +25,7 @@ import { candidateSheet, comparisonView, resultsView } from '@/lib/results/view-
 import { Button, buttonClassName } from '@/ui/Button';
 import { ComparisonTable } from '@/ui/ComparisonTable';
 import { ConfirmDialog } from '@/ui/ConfirmDialog';
+import { FairnessPrompt } from '@/ui/FairnessPrompt';
 import { InsufficientList } from '@/ui/InsufficientList';
 import { Notice } from '@/ui/Notice';
 import { QuestionDetail } from '@/ui/QuestionDetail';
@@ -67,6 +69,8 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   const t = useTranslations('results');
   const tQuestionnaire = useTranslations('questionnaire');
   const tReport = useTranslations('feedback.report');
+  const tVerdict = useTranslations('feedback.verdict');
+  const tFairness = useTranslations('ui.fairnessPrompt');
   const tPosition = useTranslations('ui.positionCard.value');
   const format = useFormatter();
   const router = useRouter();
@@ -78,6 +82,8 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   const [detail, setDetail] = useState<DetailState | null>(null);
   const [pendingDraft, setPendingDraft] = useState<Draft | null>(null);
   const [storageNotice, setStorageNotice] = useState(false);
+  /** Conservé ici : une fiche ou une comparaison ne doit pas reposer la question (012, FR-013). */
+  const [verdict, setVerdict] = useState<Verdict | null>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
   /** Vue ouverte depuis le classement de cette page : « Retour » revient en arrière dans l'historique. */
   const pushedFromRanking = useRef(false);
@@ -104,6 +110,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
       setView(RANKING);
       setSelected([]);
       setDetail(null);
+      setVerdict(null);
       setPage({ status: 'loading' });
       setAttempt((a) => a + 1);
     };
@@ -598,6 +605,18 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
           </Button>
         </div>
       </section>
+      {results.noneRanked ? null : (
+        <FairnessPrompt
+          defaultVerdict={verdict}
+          onVerdict={(next) => {
+            setVerdict(next);
+            track(verdictStep(next), { mode: ready.state.mode, version: ready.bank.version });
+          }}
+          mailtoHref={(chosen) =>
+            verdictMailto({ label: tFairness(chosen === 'oui' ? 'yes' : chosen === 'non' ? 'no' : 'partly'), mode: ready.state.mode, version: ready.bank.version }, tVerdict)
+          }
+        />
+      )}
       {sharePanel}
       <div>
         <Button variant="secondary" onClick={modify}>

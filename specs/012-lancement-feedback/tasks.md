@@ -93,9 +93,9 @@ Lot B (21/12) : T031–T038.
 
 Lot C1 : T039–T041.
 
-- [ ] T039 [P] [US3] Composant `src/ui/FairnessPrompt/` (contrat § 5) : question, Oui / En partie / Non, état merci `aria-live`, lien e-mail facultatif ; props `onVerdict`, `mailtoHref` ; stories (question, merci × 3, sombre) et test ; clés `ui.fairnessPrompt.*`
-- [ ] T040 [US3] `src/lib/feedback/verdict.ts` : objet de l'e-mail (verdict, mode, version, sans corps) et nom d'étape `verdict-*` ; tests ; brancher `FairnessPrompt` dans `src/app/resultats/ResultsApp.tsx` après la liste « Données insuffisantes », avant le partage, avec `track`
-- [ ] T041 [US3] E2E : clic « En partie » → événement `verdict-en-partie` avec mode, lien e-mail sans réponse ni fragment, un seul verdict par affichage (`e2e/measure.spec.ts`, `e2e/results.spec.ts`)
+- [X] T039 [P] [US3] Composant `src/ui/FairnessPrompt/` (contrat § 5) : question, Oui / En partie / Non, état merci `aria-live`, lien e-mail facultatif ; props `onVerdict`, `mailtoHref` ; stories (question, merci × 3, sombre) et test ; clés `ui.fairnessPrompt.*`
+- [X] T040 [US3] `src/lib/feedback/verdict.ts` : objet de l'e-mail (verdict, mode, version, sans corps) et nom d'étape `verdict-*` ; tests ; brancher `FairnessPrompt` dans `src/app/resultats/ResultsApp.tsx` après la liste « Données insuffisantes », avant le partage, avec `track`
+- [X] T041 [US3] E2E : clic « En partie » → événement `verdict-en-partie` avec mode, lien e-mail sans réponse ni fragment, un seul verdict par affichage (`e2e/measure.spec.ts`, `e2e/results.spec.ts`)
 
 **Checkpoint** : US3 testable seule (signalement d'abord, micro-feedback ensuite).
 
@@ -224,3 +224,15 @@ Adresse `https://radar-2027-six.vercel.app`, déploiement Vercel réussi.
 - **T037** : sources indisponibles (fichier de détail en erreur) : le lien est proposé sans sources.
   `governance.reportIssueUrl` reste utilisé par le bouton général de la page méthodologie.
 - **T038** : couvre la fiche seulement (voir T036).
+
+### Lot C1 (2026-12-14)
+
+- **T039** : la question n'est pas posée quand aucun candidat n'est classé (rien à juger).
+  `FairnessPrompt` reçoit en plus `defaultVerdict` : `ResultsApp` garde le verdict pour qu'un
+  aller-retour vers une fiche ou une comparaison ne repose pas la question.
+- **T040** : placé après le bloc « Comparaison », juste avant le partage.
+- **T041** : le titre de la question contenant « Classement », les sélecteurs E2E du titre du
+  classement passent en `exact: true`.
+- **Signalement en production** : lien prérempli vérifié sur la fiche publique et gabarit rendu
+  sans erreur par GitHub ; préremplissage dans le formulaire **non vérifié** (connexion GitHub
+  requise).
