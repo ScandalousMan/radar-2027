@@ -70,7 +70,7 @@ dans `src/core` ; aucun script tiers ; aucun champ de mesure hors contrat
 - [X] T027 [US2] `e2e/measure.spec.ts` (SC-003, bloquant) : interception de l'adresse de collecte, séquences des 3 parcours d'US2, invariants § 2 du contrat comparés aux valeurs du parcours (fragment, réponses, sujets, identifiants, scores, rangs), aucun `Cookie`, aucune requête vers un autre hôte tiers
 - [X] T028 [US2] Compléter `e2e/measure.spec.ts` : rechargement des résultats non recompté (repli de R7 si le routeur perd `history.state`, à consigner dans research.md), lien partagé compté à part, DNT sans requête, requête avortée sans erreur console ni changement de rendu
 - [X] T029 [US2] `docs/indicateurs.md` : lecture du tunnel dans Umami (rapport Funnel, filtre `mode`, rapport Events), définitions et cibles des 3 indicateurs (data-model § 6), tableau hebdomadaire vide, seuil d'alerte de quota à 80 %
-- [ ] T030 [US2] Après fusion sur `main` : vérifier l'adresse publique (quickstart § 3, `PREVIEW_URL`), un parcours réel bureau et mobile, et l'arrivée des événements dans Umami ; consigner le résultat SC-001 dans ce fichier (fin de tasks.md)
+- [x] T030 [US2] Après fusion sur `main` : vérifier l'adresse publique (quickstart § 3, `PREVIEW_URL`), un parcours réel bureau et mobile, et l'arrivée des événements dans Umami ; consigner le résultat SC-001 dans ce fichier (fin de tasks.md)
 
 **Checkpoint** : lot A en production (P1 complet) ; soft launch possible.
 
@@ -181,3 +181,33 @@ Lot C1 : T039 et T042 en parallèle ; T046 à tout moment.
 - **T028** : Next conserve `history.state.radarMeasured` (rechargement et retour non recomptés) : le
   repli de R7 n'est pas nécessaire.
 - **T030** : à faire après fusion sur `main` (mise en production).
+
+### T030 — vérification de l'adresse publique (2026-12-13, après fusion de #52, commit `29c81fc`)
+
+Adresse `https://radar-2027-six.vercel.app`, déploiement Vercel réussi.
+
+- **En-têtes** : `PREVIEW_URL=… playwright test --project=preview` vert ; CSP avec
+  `connect-src 'self' https://gateway.umami.is`.
+- **Réponses** : `/`, `/resultats`, `/mentions-legales`, `/confidentialite`, `/methodologie`,
+  images de partage : 200 sans redirection (images en `image/png`, 71 Ko) ; métadonnées
+  `og:*` et `twitter:*` génériques sur `/` et `/resultats`.
+- **Parcours réel** (navigateur intégré de l'agent, parcours court, 25 questions), bureau puis
+  mobile (375 px, tactile) : accueil → sujets → mode → questionnaire → résultats → partage,
+  sans défilement horizontal ; seuls les termes de glossaire en ligne font moins de 44 px.
+  Couverture affichée sous « Données insuffisantes ». Mentions légales, confidentialité et lien
+  de contact présents (mobile).
+- **Mesure** : `accueil-vu`, `sujets-valides`, `questionnaire-commence`, `questionnaire-termine`,
+  `resultats-affiches`, `partage`, `resultats-partages-ouverts` envoyés ; collecte en 200, envois
+  acceptés par Umami (réponse avec `sessionId`, pas un rejet de robot ; corps non lu pour
+  `accueil-vu` et `resultats-partages-ouverts`, statut 200 seul). Corps sans `?` ni `#`.
+  Rechargement d'un lien partagé : aucun renvoi.
+- **Limites** : le navigateur intégré refuse le presse-papiers : la copie a été simulée pour
+  déclencher `partage` (sans elle, le repli « sélectionnez le lien » s'affiche, sans événement).
+  Parcours complet, aperçu dans une vraie messagerie et appareil physique non essayés.
+- **Trafic de test** : environ 13 événements le 13/12 au soir, à exclure des indicateurs.
+- **Tableau de bord Umami** : arrivée des événements confirmée par adrien le 2026-12-14.
+  T030 close.
+- **SC-001** (lignes NO-GO de l'étape 0) : mobile, aperçu de partage, mentions légales et contact
+  vérifiés ci-dessus ; accessibilité couverte par `e2e/a11y.spec.ts` en CI (#52), non rejouée sur
+  l'adresse publique. Restent : validation des textes légaux par adrien, essai de l'aperçu dans une
+  messagerie, mise à jour du tableau de `spec.md` (T053).
