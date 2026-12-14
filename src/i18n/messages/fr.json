@@ -176,6 +176,14 @@
       "undefined": "non calculable",
       "remove": "Retirer {name}"
     },
+    "fairnessPrompt": {
+      "question": "Le classement vous semble-t-il juste ?",
+      "yes": "Oui",
+      "partly": "En partie",
+      "no": "Non",
+      "thanks": "Merci",
+      "comment": "Ajouter un commentaire par e-mail"
+    },
     "sharePanel": {
       "copy": "Copier le lien",
       "copied": "Lien copié dans le presse-papiers.",
@@ -531,6 +539,9 @@
     }
   },
   "feedback": {
+    "verdict": {
+      "subject": "[radar-2027] Classement : {verdict} (mode {mode, select, short {court} other {complet}}, v{version})"
+    },
     "report": {
       "title": "[Signalement] {candidate} — {question}",
       "question": "Question :",

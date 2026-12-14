@@ -80,7 +80,7 @@ async function answer(page: Page, from: number, to: number, total: number) {
   }
 }
 
-const rankingTitle = (page: Page) => page.getByRole('heading', { level: 2, name: msg('results.ranking.title') });
+const rankingTitle = (page: Page) => page.getByRole('heading', { level: 2, name: msg('results.ranking.title'), exact: true });
 
 async function seeResults(page: Page) {
   await expect(page.getByRole('heading', { level: 1, name: msg('questionnaire.end.title') })).toBeVisible();
@@ -152,6 +152,34 @@ test('mode complet jusqu’aux résultats', async ({ page }) => {
   await seeResults(page);
   await expectEvents(page, sent, completed('complet'));
   expect(foreign).toEqual([]);
+});
+
+test('verdict : un événement avec le mode, e-mail sans réponse, une seule fois par affichage', async ({ page }) => {
+  const { sent, foreign, errors } = await collect(page);
+  const href = linkFor(stateFor('short', FOUR, () => 2));
+  await page.goto(href);
+  await expect(rankingTitle(page)).toBeVisible();
+  const prompt = page.getByRole('region', { name: msg('ui.fairnessPrompt.question') });
+  await prompt.getByRole('button', { name: msg('ui.fairnessPrompt.partly') }).click();
+  const opened = event('resultats-partages-ouverts', '/resultats', 'court');
+  await expectEvents(page, sent, [opened, event('verdict-en-partie', '/resultats', 'court')]);
+
+  const mailto = (await prompt.getByRole('link', { name: msg('ui.fairnessPrompt.comment') }).getAttribute('href'))!;
+  const url = new URL(mailto);
+  expect(url.protocol).toBe('mailto:');
+  expect([...url.searchParams.keys()]).toEqual(['subject']);
+  expect(url.searchParams.get('subject')).toContain('(mode court, v1)');
+  expect(mailto).not.toContain('#');
+  expect(mailto).not.toContain(href.split('#')[1]);
+
+  // Fiche puis retour : la question n'est pas reposée.
+  await page.locator('[data-open-candidate]').first().click();
+  await page.goBack();
+  await expect(prompt.getByText(msg('ui.fairnessPrompt.thanks'))).toBeVisible();
+  await expect(prompt.getByRole('button')).toHaveCount(0);
+  await expectEvents(page, sent, [opened, event('verdict-en-partie', '/resultats', 'court')]);
+  expect(foreign).toEqual([]);
+  expect(errors).toEqual([]);
 });
 
 test('lien partagé : compté à part, sans rien du parcours', async ({ page }) => {
