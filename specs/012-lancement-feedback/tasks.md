@@ -233,6 +233,6 @@ Adresse `https://radar-2027-six.vercel.app`, déploiement Vercel réussi.
 - **T040** : placé après le bloc « Comparaison », juste avant le partage.
 - **T041** : le titre de la question contenant « Classement », les sélecteurs E2E du titre du
   classement passent en `exact: true`.
-- **Signalement en production** : lien prérempli vérifié sur la fiche publique et gabarit rendu
-  sans erreur par GitHub ; préremplissage dans le formulaire **non vérifié** (connexion GitHub
-  requise).
+- **Signalement en production** (vérifié le 2026-12-14, connecté, sans envoi) : titre, question,
+  énoncé, candidat, valeur, source et version préremplis ; correction et source à l'appui vides ;
+  étiquettes `signalement` et `a-trier` posées.
