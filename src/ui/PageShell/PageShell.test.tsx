@@ -49,7 +49,7 @@ describe('PageShell', () => {
     expect(screen.getByRole('button', { name: 'Action' })).toHaveFocus();
   });
 
-  it('en-tête avec le nom du site, pied avec méthodologie, mentions, confidentialité et contact', () => {
+  it('en-tête avec le nom du site, pied avec méthodologie, journal, mentions, confidentialité et contact', () => {
     renderWithIntl(
       <PageShell>
         <p>Corps</p>
@@ -57,6 +57,7 @@ describe('PageShell', () => {
     );
     expect(screen.getByRole('link', { name: fr.common.siteName })).toHaveAttribute('href', '/');
     expect(screen.getByRole('link', { name: fr.common.footer.methodology })).toHaveAttribute('href', '/methodologie');
+    expect(screen.getByRole('link', { name: fr.common.footer.journal })).toHaveAttribute('href', '/journal');
     expect(screen.getByRole('link', { name: fr.common.footer.legal })).toHaveAttribute('href', '/mentions-legales');
     expect(screen.getByRole('link', { name: fr.common.footer.privacy })).toHaveAttribute('href', '/confidentialite');
     expect(screen.getByRole('link', { name: fr.common.footer.contact })).toHaveAttribute('href', 'mailto:radar.presidentielle.2027@gmail.com');

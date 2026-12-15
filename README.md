@@ -8,11 +8,23 @@ le répondant choisit **3 à 5 sujets qui comptent le plus pour lui**. Ces sujet
 plus dans le calcul, et le score global avec un candidat ne dépasse jamais l'accord sur ces sujets.
 Un candidat « très aligné » l'est donc d'abord là où ça compte.
 
+Site public : <https://radar-2027-six.vercel.app>.
+
+- **Signaler une erreur** : chaque position affichée porte un lien « Signaler une erreur » qui ouvre
+  un ticket public prérempli (ou un e-mail). Le traitement suit le
+  [rituel hebdomadaire](docs/rituel-hebdomadaire.md).
+- **Journal des changements** : [`/journal`](https://radar-2027-six.vercel.app/journal), alimenté à
+  chaque version par [`data/corpus/journal.yaml`](data/corpus/journal.yaml).
+- **Mesure d'usage** : comptage anonyme des étapes franchies (Umami, sans cookie), décrit sur la
+  page [confidentialité](https://radar-2027-six.vercel.app/confidentialite) ; lecture dans
+  [`docs/indicateurs.md`](docs/indicateurs.md).
+
 ## Principes
 
 - **Neutralité et traçabilité** : chaque position d'un candidat est sourcée et porte un niveau de
   preuve (programme officiel, livre ou plateforme, déclaration ou vote). Sans source, pas de score.
-- **Vie privée** : tout est calculé dans le navigateur ; rien n'est envoyé à un serveur. Le résultat
+- **Vie privée** : tout est calculé dans le navigateur ; ni les réponses ni les résultats ne sont
+  envoyés à un serveur. Le résultat
   se partage par une URL dont le fragment encode l'intégralité des réponses.
 - **Français d'abord**, internationalisation prête pour d'autres langues.
 
@@ -215,7 +227,7 @@ PREVIEW_URL=https://<domaine> pnpm e2e --project preview
 Les cinq en-têtes attendus sont listés dans
 [`specs/001-socle-design-system/contracts/ci-and-deploy.md`](specs/001-socle-design-system/contracts/ci-and-deploy.md).
 La CSP autorise `'unsafe-inline'` sur les scripts (données d'hydratation de Next.js et script
-d'apparence initial) et aucune origine tierce.
+d'apparence initial) ; la seule origine tierce est, pour `connect-src`, la collecte de la mesure d'usage.
 
 ### Outillage Spec Kit
 

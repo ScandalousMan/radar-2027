@@ -162,7 +162,7 @@ test.describe('US1 — répondre de bout en bout', () => {
       expect([...url.searchParams.keys()].filter((k) => k !== '_rsc'), url.href).toEqual([]);
       expect(url.hash).toBe('');
       const path = url.pathname;
-      expect(/^\/(_next\/|__next\.|data\/|questionnaire(\/|\.|$)|resultats|methodologie|mentions-legales|confidentialite|favicon|$)/.test(path), path).toBe(true);
+      expect(/^\/(_next\/|__next\.|data\/|questionnaire(\/|\.|$)|resultats|methodologie|journal|mentions-legales|confidentialite|favicon|$)/.test(path), path).toBe(true);
       for (const id of FOUR) expect(path, path).not.toContain(id);
       expect(path).not.toMatch(/short|full/);
     }

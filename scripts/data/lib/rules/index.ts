@@ -19,6 +19,7 @@ import { FR_019 } from './FR-019';
 import { FR_020 } from './FR-020';
 import { GLOSS } from './GLOSS';
 import { ID_UNIQUE } from './ID-UNIQUE';
+import { JOURNAL } from './JOURNAL';
 import { PUB_BUDGET } from './PUB-BUDGET';
 import { PUB_IMMUTABLE } from './PUB-IMMUTABLE';
 import { RECH_EVIDENCE } from './RECH-EVIDENCE';
@@ -72,6 +73,8 @@ export const RULES: Rule[] = [
   GLOSS,
   PUB_IMMUTABLE,
   PUB_BUDGET,
+  // Journal des changements (spec 012) : muette si data/corpus/journal.yaml est absent.
+  JOURNAL,
 ];
 
 /** Règles portant sur les sources et les positions (relecture d'une position, data:review). */

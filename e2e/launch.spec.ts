@@ -5,7 +5,7 @@ import { expectNoHorizontalScroll } from './fixtures/layout';
 import { msg, servePublished } from './fixtures/published';
 
 const CONTACT = 'radar.presidentielle.2027@gmail.com';
-const PAGES = ['/', '/questionnaire', '/resultats', '/methodologie', '/glossaire', '/mentions-legales', '/confidentialite'];
+const PAGES = ['/', '/questionnaire', '/resultats', '/methodologie', '/glossaire', '/journal', '/mentions-legales', '/confidentialite'];
 
 test.describe('prêt au lancement', { tag: '@parcours' }, () => {
   test.beforeEach(async ({ page }) => {
@@ -18,12 +18,21 @@ test.describe('prêt au lancement', { tag: '@parcours' }, () => {
       expect(response?.ok(), path).toBe(true);
       const footer = page.getByRole('navigation', { name: msg('common.footer.label') });
       await expect(footer.getByRole('link', { name: msg('common.footer.methodology') })).toHaveAttribute('href', '/methodologie');
+      await expect(footer.getByRole('link', { name: msg('common.footer.journal') })).toHaveAttribute('href', '/journal');
       await expect(footer.getByRole('link', { name: msg('common.footer.legal') })).toHaveAttribute('href', '/mentions-legales');
       await expect(footer.getByRole('link', { name: msg('common.footer.privacy') })).toHaveAttribute('href', '/confidentialite');
       await expect(footer.getByRole('link', { name: msg('common.footer.contact') })).toHaveAttribute('href', `mailto:${CONTACT}`);
       for (const link of await footer.getByRole('link').all()) expect((await link.boundingBox())!.height).toBeGreaterThanOrEqual(44);
       await expectNoHorizontalScroll(page);
     }
+  });
+
+  test('journal des changements : version la plus récente en premier', async ({ page }) => {
+    await page.goto('/journal');
+    await expect(page.getByRole('heading', { level: 1, name: msg('journal.title') })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 2 }).last()).toContainText('Version 1,');
+    await expect(page.getByRole('heading', { level: 2 }).first()).not.toContainText('Version 1,');
+    await expectNoHorizontalScroll(page);
   });
 
   test('mentions légales : éditeur, hébergeur, contact', async ({ page }) => {

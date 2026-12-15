@@ -11,6 +11,7 @@ import {
   CoreBankEntrySchema,
   GlossaryEntrySchema,
   GovernanceFileSchema,
+  JournalEntrySchema,
   PositionSchema,
   QuestionSchema,
   SourceSchema,
@@ -142,6 +143,9 @@ export function loadCorpus(corpusDir: string): LoadedCorpus {
   // Banque cœur (spec 010) : facultative.
   const coreBankFile = join(corpusDir, 'banque-coeur.yaml');
   if (existsSync(coreBankFile)) corpus.coreBank = loadList(coreBankFile, 'banque-coeur.yaml', CoreBankEntrySchema, violations);
+  // Journal des changements (spec 012) : facultatif.
+  const journalFile = join(corpusDir, 'journal.yaml');
+  if (existsSync(journalFile)) corpus.journal = loadList(journalFile, 'journal.yaml', JournalEntrySchema, violations);
   return { corpus, violations };
 }
 

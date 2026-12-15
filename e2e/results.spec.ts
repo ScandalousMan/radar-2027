@@ -604,7 +604,7 @@ test.describe('Transversal', () => {
       expect([...url.searchParams.keys()].filter((k) => k !== '_rsc'), raw).toEqual([]);
       if (url.pathname.startsWith('/data/')) expect(url.search, raw).toBe('');
       expect(raw.includes(payload.slice(0, 12)), raw).toBe(false);
-      expect(/^\/(_next\/|__next\.|data\/versions\.json$|data\/glossary\.json$|data\/versions\/\d+\/main\.json$|data\/versions\/\d+\/candidates\/[a-z0-9-]+\.json$|resultats(\/|\.|$)|methodologie|questionnaire|mentions-legales|confidentialite|favicon|$)/.test(url.pathname), url.pathname).toBe(true);
+      expect(/^\/(_next\/|__next\.|data\/versions\.json$|data\/glossary\.json$|data\/versions\/\d+\/main\.json$|data\/versions\/\d+\/candidates\/[a-z0-9-]+\.json$|resultats(\/|\.|$)|methodologie|questionnaire|journal|mentions-legales|confidentialite|favicon|$)/.test(url.pathname), url.pathname).toBe(true);
     }
   });
 

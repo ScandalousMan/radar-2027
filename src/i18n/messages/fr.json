@@ -10,6 +10,7 @@
     "footer": {
       "label": "Liens du site",
       "methodology": "Méthodologie",
+      "journal": "Journal des changements",
       "legal": "Mentions légales",
       "privacy": "Confidentialité",
       "contact": "Contact"
@@ -458,6 +459,21 @@
       "updatedAt": "Mis à jour le {date}"
     },
     "methodologyLink": "Consulter le glossaire des termes techniques"
+  },
+  "journal": {
+    "title": "Journal des changements",
+    "description": "Ce qui a changé dans les données et les règles de radar-2027, version après version.",
+    "intro": "Chaque version publiée du jeu de données, de la plus récente à la plus ancienne. Un lien de résultats se rejoue toujours sur la version qui l’a produit.",
+    "version": "Version {version}, publiée le {date}",
+    "kind": {
+      "candidat": "Candidats",
+      "position": "Positions",
+      "question": "Questions",
+      "methode": "Méthode",
+      "site": "Site"
+    },
+    "report": "signalement n° {number}",
+    "newTab": "(nouvel onglet)"
   },
   "legal": {
     "title": "Mentions légales",

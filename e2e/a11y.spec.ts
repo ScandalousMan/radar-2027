@@ -1,6 +1,5 @@
 // Accessibilité des pages composées (012, FR-002, contracts/pages-and-metadata.md § 6) : axe sur
 // chaque page du parcours, thèmes clair et sombre ; échec sur `serious` ou `critical`.
-// `/journal` sera ajouté avec la page (T045).
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { expectNoHorizontalScroll } from './fixtures/layout';
@@ -26,8 +25,8 @@ for (const colorScheme of ['light', 'dark'] as const) {
       await servePublished(page);
     });
 
-    test('accueil, méthodologie, mentions légales, confidentialité', async ({ page }) => {
-      for (const path of ['/', '/methodologie', '/mentions-legales', '/confidentialite']) {
+    test('accueil, méthodologie, journal, mentions légales, confidentialité', async ({ page }) => {
+      for (const path of ['/', '/methodologie', '/journal', '/mentions-legales', '/confidentialite']) {
         await page.goto(path);
         await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
         await check(page);
