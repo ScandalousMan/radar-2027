@@ -484,6 +484,35 @@ test.describe('012 US3 — signaler une erreur', { tag: '@parcours' }, () => {
   });
 });
 
+test.describe('012 US3 — signaler depuis la comparaison', { tag: '@parcours' }, () => {
+  test('thème déplié : positions côte à côte, formulaire prérempli en 2 clics, détail chargé à ce moment (SC-004)', async ({ page }) => {
+    const detailRequests: string[] = [];
+    page.on('request', (r) => {
+      if (r.url().includes('/candidates/')) detailRequests.push(new URL(r.url()).pathname);
+    });
+    const state = stateFor('short', FOUR, cycle);
+    await openResults(page, state);
+    const fragment = new URL(page.url()).hash.slice(1);
+    const ids = expectedBoard(state).ranked.map((s) => s.candidate.id).slice(0, 2);
+    for (const id of ids) await main(page).locator(`[data-compare-candidate="${id}"]`).click();
+    await page.getByRole('button', { name: msg('results.compare.action', { count: 2 }) }).click();
+    await expect(page.getByRole('heading', { level: 2, name: msg('results.compare.detailTitle') })).toBeVisible();
+    expect(detailRequests).toEqual([]);
+    // Clic 1 : le thème ; clic 2 : le lien.
+    await main(page).locator('details[data-group] > summary').first().click();
+    const row = main(page).locator('details[open] li[data-question]').filter({ has: page.getByRole('link', { name: new RegExp(msg('ui.questionDetail.report')) }) }).first();
+    const link = row.getByRole('link', { name: new RegExp(`${msg('ui.questionDetail.report')} · `) }).first();
+    const url = new URL((await link.getAttribute('href'))!);
+    expect(url.searchParams.get('template')).toBe('signalement-position.yml');
+    expect(url.searchParams.get('question')).toBe(await row.getAttribute('data-question'));
+    expect(url.searchParams.get('source')).toContain('https://exemple.invalid/');
+    expect(url.href).not.toContain(fragment);
+    expect(detailRequests.sort()).toEqual(ids.map((id) => `/data/versions/1/candidates/${id}.json`).sort());
+    await page.setViewportSize({ width: 320, height: 720 });
+    await expectNoHorizontalScroll(page);
+  });
+});
+
 test.describe('012 US3 — micro-feedback', { tag: '@parcours' }, () => {
   test('après « Données insuffisantes », avant le partage, sans défilement horizontal', async ({ page }) => {
     await page.unrouteAll();

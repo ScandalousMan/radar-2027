@@ -87,7 +87,7 @@ Lot B (21/12) : T031–T038.
 - [X] T033 [P] [US3] `src/lib/feedback/report.ts` : `buildReportUrl` → `{ github, email }` (contrat § 2–3, encodage, troncature à 3 sources, < 8 000 caractères) ; `report.test.ts` : champs présents, aucune valeur du parcours (fragment, réponse, sujets, score, rang) pour un état connu
 - [X] T034 [US3] `QuestionDetail` : props `reportHref` et `reportEmailHref`, lien « Signaler une erreur » et « par e-mail » quand la position est affichée, dans `src/ui/QuestionDetail/QuestionDetail.tsx`, stories, test ; clés `ui.questionDetail.report*`
 - [X] T035 [US3] `PositionCard` : second lien « par e-mail » (`reportEmailHref`) à côté de `reportHref` dans `src/ui/PositionCard/PositionCard.tsx`, stories, test
-- [ ] T036 [US3] `ComparisonTable` : liens de signalement pour la cellule ouverte dans `src/ui/ComparisonTable/ComparisonTable.tsx`, stories, test
+- [X] T036 [US3] Comparaison : détail par question dépliable par thème, avec source et liens de signalement (`src/ui/ComparisonDetail/`, `src/ui/PositionEvidence/`), stories, test, e2e
 - [X] T037 [US3] Brancher `buildReportUrl` dans `src/app/resultats/ResultsApp.tsx` (fiche candidat et comparaison, sources du fichier de détail, version affichée) et dans `src/app/methodologie/candidats/[id]/page.tsx` (remplace l'usage de `governance.reportIssueUrl`)
 - [X] T038 [US3] E2E `@parcours` dans `e2e/results.spec.ts` : depuis la fiche et la comparaison, le lien ouvre `issues/new?template=signalement-position.yml` avec les 6 champs attendus, sans `#` ni réponse (SC-004, 2 clics)
 
@@ -269,3 +269,11 @@ Adresse `https://radar-2027-six.vercel.app`, déploiement Vercel réussi.
 - **Aperçu de partage en messagerie** : essai validé. Étape 0 : toutes les lignes NO-GO sont
   traitées le 20/12, après l'échéance de SC-001 (18/12).
 - **T054** : message pas encore envoyé ; adrien l'envoie le 21/12, après un dernier essai.
+
+### T036 (2026-12-20)
+
+- adrien choisit d'ajouter le détail par question à la comparaison. La comparaison n'avait pas de
+  « cellule ouverte » : un bloc dépliable par thème, sous le tableau, montre pour chaque candidat la
+  position, le palier d'accord, la preuve, la citation, la source et le signalement. Questions
+  répondues seulement, groupées comme la fiche (une fois chacune, thème principal). Les fichiers de
+  détail ne sont chargés qu'au premier dépliage. 005 : complète FR-019, lien de partage inchangé.

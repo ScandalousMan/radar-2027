@@ -21,8 +21,9 @@ import { pushView, readView, replaceView } from '@/lib/results/history';
 import { loadResults } from '@/lib/results/load';
 import { canShareNatively, copyLink, shareNatively } from '@/lib/results/share';
 import { MAX_COMPARED, MIN_COMPARED, OTHERS_KEY, type PageState, type ReadyData, type ViewState } from '@/lib/results/types';
-import { candidateSheet, comparisonView, resultsView } from '@/lib/results/view-model';
+import { candidateSheet, comparisonDetail, comparisonView, resultsView } from '@/lib/results/view-model';
 import { Button, buttonClassName } from '@/ui/Button';
+import { ComparisonDetail } from '@/ui/ComparisonDetail';
 import { ComparisonTable } from '@/ui/ComparisonTable';
 import { ConfirmDialog } from '@/ui/ConfirmDialog';
 import { FairnessPrompt } from '@/ui/FairnessPrompt';
@@ -80,6 +81,9 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   const [selected, setSelected] = useState<string[]>([]);
   const [announcement, setAnnouncement] = useState('');
   const [detail, setDetail] = useState<DetailState | null>(null);
+  /** Fichiers de détail de la comparaison, par `version/candidat`, demandés au premier dépliage. */
+  const [compareDetails, setCompareDetails] = useState<Readonly<Record<string, DetailState>>>({});
+  const [compareWanted, setCompareWanted] = useState(false);
   const [pendingDraft, setPendingDraft] = useState<Draft | null>(null);
   const [storageNotice, setStorageNotice] = useState(false);
   /** Conservé ici : une fiche ou une comparaison ne doit pas reposer la question (012, FR-013). */
@@ -169,6 +173,26 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [detailKey, fetcher]);
 
+  const compareKey = data && view.view === 'compare' && compareWanted ? view.candidateIds.join(',') : null;
+  useEffect(() => {
+    if (!data || view.view !== 'compare' || !compareKey) return;
+    let cancelled = false;
+    for (const id of view.candidateIds) {
+      const key = `${data.bank.version}/${id}`;
+      const done = (entry: Omit<DetailState, 'key'>) => !cancelled && setCompareDetails((all) => ({ ...all, [key]: { key, ...entry } }));
+      // `loadDetail` garde en cache : un candidat déjà lu ne repart pas sur le réseau.
+      loadDetail(data.bank.version, id, fetcher).then(
+        (value) => done({ status: 'ready', detail: value }),
+        () => done({ status: 'error', detail: null }),
+      );
+    }
+    return () => {
+      cancelled = true;
+    };
+    // `view.candidateIds` est contenu dans `compareKey`.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [compareKey, fetcher]);
+
   const openView = useCallback((next: ViewState) => {
     if (next.view === 'candidate') lastCandidate.current = next.candidateId;
     rankingScroll.current = window.scrollY;
@@ -254,6 +278,33 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
         : undefined,
     };
   }, [data, preview]);
+
+  /** Citation, source et signalement d’une position : fiche et comparaison (012). */
+  const positionExtras = (
+    ready: ReadyData,
+    published: CandidateDetail | null,
+    state: DetailState['status'],
+    candidate: { candidateId: string; name: string },
+    q: { questionId: string; text: string; position: ScaleValue | null },
+  ) => {
+    const position = published?.positions[q.questionId];
+    const src = position ? published!.sources[position.quoteSource] : undefined;
+    const evidence = {
+      quote: position?.quote ?? null,
+      source: src ? { title: src.title, url: src.url, date: formatPublishedAt(src.publishedAt, dateFormat) } : null,
+    };
+    // Signalement : données publiées seulement, jamais la réponse ni le score.
+    if (q.position === null || state === 'loading') return evidence;
+    const sources = (position?.sources ?? []).flatMap((id) => {
+      const source = published?.sources[id];
+      return source ? [{ url: source.url, date: formatPublishedAt(source.publishedAt, dateFormat) }] : [];
+    });
+    const links = buildReportUrl(
+      { questionId: q.questionId, statement: q.text, candidateId: candidate.candidateId, candidateName: candidate.name, value: q.position, valueLabel: tPosition(POSITION_KEYS[q.position]), sources, version: ready.bank.version },
+      tReport,
+    );
+    return { ...evidence, reportHref: links.github, reportEmailHref: links.email };
+  };
 
   // États sans résultat : aucun nom, pourcentage ni sujet clé (SC-005).
   if (page.status === 'loading') {
@@ -372,26 +423,8 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
     if (sheet) {
       const detailForSheet = detail?.key === detailKey ? detail : null;
       const detailState = detailForSheet?.status ?? 'loading';
-      const evidenceOf = (questionId: string) => {
-        const position = detailForSheet?.detail?.positions[questionId];
-        if (!position) return { quote: null, source: null };
-        const src = detailForSheet!.detail!.sources[position.quoteSource];
-        return { quote: position.quote, source: src ? { title: src.title, url: src.url, date: formatPublishedAt(src.publishedAt, dateFormat) } : null };
-      };
-      // Signalement (012) : données publiées seulement, jamais la réponse ni le score.
-      const reportOf = (q: { questionId: string; text: string; position: ScaleValue | null }) => {
-        if (q.position === null || detailState === 'loading') return {};
-        const published = detailForSheet?.detail;
-        const sources = (published?.positions[q.questionId]?.sources ?? []).flatMap((id) => {
-          const source = published?.sources[id];
-          return source ? [{ url: source.url, date: formatPublishedAt(source.publishedAt, dateFormat) }] : [];
-        });
-        const links = buildReportUrl(
-          { questionId: q.questionId, statement: q.text, candidateId: sheet.candidateId, candidateName: sheet.name, value: q.position, valueLabel: tPosition(POSITION_KEYS[q.position]), sources, version: ready.bank.version },
-          tReport,
-        );
-        return { reportHref: links.github, reportEmailHref: links.email };
-      };
+      const extrasOf = (q: { questionId: string; text: string; position: ScaleValue | null }) =>
+        positionExtras(ready, detailForSheet?.detail ?? null, detailState, sheet, q);
       const inSelection = selected.includes(sheet.candidateId);
       return (
         <div className="flex flex-col gap-6">
@@ -459,7 +492,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
                 <ul className="flex flex-col gap-3">
                   {group.questions.map((q) => (
                     <li key={q.questionId} data-question={q.questionId}>
-                      <QuestionDetail text={q.text} themes={q.themeLabels} answer={q.answer} position={q.position} agreement={q.agreement} evidence={q.evidence} detailState={detailState} {...evidenceOf(q.questionId)} {...reportOf(q)} />
+                      <QuestionDetail text={q.text} themes={q.themeLabels} answer={q.answer} position={q.position} agreement={q.agreement} evidence={q.evidence} detailState={detailState} {...extrasOf(q)} />
                     </li>
                   ))}
                 </ul>
@@ -474,7 +507,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
               <ul className="flex flex-col gap-3">
                 {sheet.skipped.map((q) => (
                   <li key={q.questionId} data-question={q.questionId}>
-                    <QuestionDetail text={q.text} themes={q.themeLabels} answer="skipped" position={q.position} agreement={null} evidence={q.evidence} detailState={detailState} {...evidenceOf(q.questionId)} {...reportOf(q)} />
+                    <QuestionDetail text={q.text} themes={q.themeLabels} answer="skipped" position={q.position} agreement={null} evidence={q.evidence} detailState={detailState} {...extrasOf(q)} />
                   </li>
                 ))}
               </ul>
@@ -498,6 +531,17 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
 
   if (view.view === 'compare') {
     const comparison = comparisonView(ready, view.candidateIds);
+    const groups = comparisonDetail(ready, view.candidateIds).map((group) => ({
+      ...group,
+      questions: group.questions.map((q) => ({
+        ...q,
+        cells: q.cells.map((cell) => {
+          const loaded = compareDetails[`${ready.bank.version}/${cell.candidateId}`];
+          const detailState = loaded?.status ?? 'loading';
+          return { ...cell, detailState, ...positionExtras(ready, loaded?.detail ?? null, detailState, cell, { questionId: q.questionId, text: q.text, position: cell.position }) };
+        }),
+      })),
+    }));
     return (
       <div className="flex flex-col gap-6">
         <div>
@@ -525,6 +569,15 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
             }
           }}
         />
+        {groups.length > 0 ? (
+          <section aria-labelledby="compare-detail-title" className="flex flex-col gap-3">
+            <h2 id="compare-detail-title" className="text-xl font-semibold">
+              {t('compare.detailTitle')}
+            </h2>
+            <p className="text-sm text-fg-muted">{t('compare.detailIntro')}</p>
+            <ComparisonDetail groups={groups} onOpen={() => setCompareWanted(true)} />
+          </section>
+        ) : null}
         <p>
           <a href={METHODOLOGY} className={linkClass}>
             {t('header.methodology')}

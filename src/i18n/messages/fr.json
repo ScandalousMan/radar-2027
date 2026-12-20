@@ -169,6 +169,9 @@
       "reportEmail": "par e-mail",
       "reportEmailLabel": "Signaler une erreur par e-mail"
     },
+    "comparisonDetail": {
+      "count": "{count, plural, one {# question} other {# questions}}"
+    },
     "comparisonTable": {
       "caption": "Comparaison des candidats",
       "theme": "Thème",
@@ -375,6 +378,8 @@
       "methodology": "Voir la règle dans la méthodologie"
     },
     "compare": {
+      "detailTitle": "Détail par question",
+      "detailIntro": "Ouvrez un thème pour voir la position de chaque candidat, sa source, et signaler une erreur.",
       "title": "Comparaison",
       "intro": "Sélectionnez de 2 à 3 candidats avec « Comparer », puis ouvrez la comparaison.",
       "selected": "{count, plural, =0 {Aucun candidat sélectionné} one {# candidat sélectionné} other {# candidats sélectionnés}} sur 3",

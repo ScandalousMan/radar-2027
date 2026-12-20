@@ -7,6 +7,7 @@ import { agreementOf } from './agreement';
 import {
   OTHERS_KEY,
   type CandidateSheet,
+  type ComparisonDetailView,
   type ComparisonView,
   type InsufficientRow,
   type QuestionGroup,
@@ -174,4 +175,26 @@ export function comparisonView(data: ReadyData, ids: readonly string[]): Compari
   const template = sheets[0]?.themes ?? [];
   const rows = template.map((t, r) => ({ key: t.key, label: t.label, priority: t.priority, values: sheets.map((s) => s.themes[r]!.percent) }));
   return { columns, rows };
+}
+
+/**
+ * Détail par question de la comparaison (012, T036) : mêmes groupes que la fiche (chaque question
+ * une seule fois, sous son thème principal), une cellule par candidat dans l'ordre des colonnes.
+ */
+export function comparisonDetail(data: ReadyData, ids: readonly string[]): ComparisonDetailView {
+  const sheets = ids.map((id) => candidateSheet(data, id)).filter((s): s is CandidateSheet => s !== null).slice(0, 3);
+  const byId = sheets.map((s) => new Map(s.groups.flatMap((g) => g.questions).map((q) => [q.questionId, q])));
+  return (sheets[0]?.groups ?? []).map((group) => ({
+    key: group.key,
+    label: group.label,
+    questions: group.questions.map((q) => ({
+      questionId: q.questionId,
+      text: q.text,
+      answer: q.answer,
+      cells: sheets.map((s, i) => {
+        const own = byId[i]!.get(q.questionId)!;
+        return { candidateId: s.candidateId, name: s.name, slot: (i + 1) as 1 | 2 | 3, position: own.position, agreement: own.agreement, evidence: own.evidence };
+      }),
+    })),
+  }));
 }

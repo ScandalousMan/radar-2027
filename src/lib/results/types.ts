@@ -135,6 +135,17 @@ export type ComparisonRow = { readonly key: ThemeKey; readonly label: string; re
 
 export type ComparisonView = { readonly columns: readonly ComparisonColumn[]; readonly rows: readonly ComparisonRow[] };
 
+export type ComparisonDetailView = readonly {
+  readonly key: ThemeKey;
+  readonly label: string;
+  readonly questions: readonly {
+    readonly questionId: string;
+    readonly text: string;
+    readonly answer: ScaleValue;
+    readonly cells: readonly (Pick<ComparisonColumn, 'candidateId' | 'name' | 'slot'> & Pick<QuestionRow, 'position' | 'agreement' | 'evidence'>)[];
+  }[];
+}[];
+
 /** Vue affichée, portée par `history.state.radarResults` (R1). */
 export type ViewState =
   | { readonly view: 'ranking' }
