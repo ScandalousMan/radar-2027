@@ -9,7 +9,7 @@ rituel hebdomadaire. Numéro 012 : le 011 est pris par `011-programmes-exemplari
 
 ## Contexte : état réel au 2026-12-13 (étape 0)
 
-Lignes NO-GO mises à jour le 2026-12-14 (T053).
+Lignes NO-GO mises à jour le 2026-12-14 (T053), puis le 2026-12-20 (validations d’adrien).
 
 Jeu de données publié : **version 6** (PR #50, fusionnée le 2026-12-13), 17 candidats déclarés,
 k = 8, 87 questions actives.
@@ -22,8 +22,8 @@ k = 8, 87 questions actives.
 | E2E | Les cinq parcours du Principe V sont couverts, sur un seul profil : Chromium de bureau | GO |
 | Mobile | Projet e2e `mobile` à 375 px en CI ; parcours réel à 375 px sur l'adresse publique (T030, 13/12) ; aucun débordement sur les pages publiques (14/12). Aucun appareil physique essayé. | GO (14/12) |
 | Accessibilité | axe en CI sur chaque page, thèmes clair et sombre ; rejoué le 14/12 sur l'adresse publique (bureau et 375 px) : aucune violation sérieuse ni critique. | GO (14/12) |
-| Aperçu de partage | Titre, description et image génériques sur l'accueil et les résultats, vérifiés sur l'adresse publique (T030). Pas encore essayé dans une messagerie. | GO (13/12), essai en messagerie à faire |
-| Mentions légales | Publiées (`/mentions-legales`, `/confidentialite`) ; textes à valider par adrien. | GO (13/12), validation des textes à faire |
+| Aperçu de partage | Titre, description et image génériques sur l'accueil et les résultats, vérifiés sur l'adresse publique (T030). Essai en messagerie validé par adrien (20/12). | GO (20/12) |
+| Mentions légales | Publiées (`/mentions-legales`, `/confidentialite`) ; textes validés par adrien (20/12), avec responsable du traitement et base légale ajoutés à la confidentialité. | GO (20/12) |
 | Contact du propriétaire | Lien « Contact » au pied de chaque page. | GO (13/12) |
 
 Le gel des campagnes de recherche (010, T018) reste en vigueur : aucun constat de l'étape 0

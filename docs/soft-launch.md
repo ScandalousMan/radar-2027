@@ -1,10 +1,12 @@
-# Soft launch — du 17 au 20 décembre 2026
+# Soft launch — à partir du 21 décembre 2026
+
+Prévu du 17 au 20/12, reporté : envoi à partir du 21/12.
 
 Objectif (012, SC-002) : au moins **10 testeurs** couvrant au moins **4 sensibilités
 politiques** terminent un parcours, et au moins **7** donnent un retour. Retours par canal
 direct (message ou e-mail), aucun développement.
 
-## Message à envoyer (par adrien, un par un, jeudi 17/12)
+## Message à envoyer (par adrien, un par un, à partir du 21/12)
 
 > Salut [prénom],
 >
@@ -18,7 +20,7 @@ direct (message ou e-mail), aucun développement.
 > sur téléphone ou ordinateur. Tes réponses restent dans ton navigateur ; le site compte
 > seulement, de façon anonyme, les étapes franchies.
 >
-> Ensuite, réponds-moi simplement, avant dimanche 20 au soir :
+> Ensuite, réponds-moi simplement, sous deux jours si tu peux :
 >
 > 1. As-tu été jusqu'aux résultats ? En mode court ou complet, sur téléphone ou ordinateur ?
 > 2. Le classement te semble-t-il juste : oui, en partie ou non ? Pourquoi ?
@@ -33,10 +35,10 @@ direct (message ou e-mail), aucun développement.
 >
 > Merci !
 
-## Relance (samedi 19/12, à ceux qui n'ont pas répondu)
+## Relance (deux jours après l'envoi, à ceux qui n'ont pas répondu)
 
-> Salut [prénom], as-tu eu 5 minutes pour essayer radar-2027 ? Un retour d'une ligne avant
-> dimanche soir me suffit : https://radar-2027-six.vercel.app
+> Salut [prénom], as-tu eu 5 minutes pour essayer radar-2027 ? Un retour d'une ligne me
+> suffit : https://radar-2027-six.vercel.app
 
 ## Suivi
 
@@ -53,4 +55,4 @@ reportés ici.
 | « Oui » ou « En partie » (question 2) | — | |
 
 Envoyer à plus de 10 personnes (12 à 15) laisse une marge pour les non-réponses. Les erreurs
-de position signalées sont à vérifier et corriger le 21/12, avant l'ouverture du 22.
+de position signalées sont à vérifier et corriger avant l'ouverture (prévue le 22/12).

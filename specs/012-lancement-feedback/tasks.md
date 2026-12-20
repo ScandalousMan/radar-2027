@@ -259,3 +259,13 @@ Adresse `https://radar-2027-six.vercel.app`, déploiement Vercel réussi.
   autre serveur occupant le port 3000. Quickstart § 3 : parcours réel et pied de page repris de T030 ;
   aperçu dans une messagerie non essayé. § 4 : couvert par les e2e, pas refait à la main.
   `/journal` n'est en production qu'après fusion.
+
+### Validations du propriétaire (2026-12-20)
+
+- **Mentions légales** : texte validé tel quel.
+- **Confidentialité** : texte validé, avec l'ajout du responsable du traitement et de la base légale
+  (intérêt légitime).
+- **Journal des changements** (v1 à v6) : texte validé tel quel.
+- **Aperçu de partage en messagerie** : essai validé. Étape 0 : toutes les lignes NO-GO sont
+  traitées le 20/12, après l'échéance de SC-001 (18/12).
+- **T054** : message pas encore envoyé ; adrien l'envoie le 21/12, après un dernier essai.

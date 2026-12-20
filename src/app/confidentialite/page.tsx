@@ -67,6 +67,7 @@ export default async function PrivacyPage() {
       </section>
       <section className={SECTION}>
         <h2 className={H2}>{t('rights.title')}</h2>
+        <p>{t('rights.controller')}</p>
         <p>
           {t('rights.body')}{' '}
           <a href={`mailto:${site.contactEmail}`} className={LINK}>
