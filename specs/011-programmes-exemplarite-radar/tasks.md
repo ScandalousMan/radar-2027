@@ -37,9 +37,9 @@ description: "Liste des tâches — 011 Programmes publiés, thème Exemplarité
 **Purpose**: partir de `main` après les PR #42 (010, banque cœur) et #43 (Villepin), et figer les résultats de la v5 avant de toucher au cœur.
 
 - [X] T001 `main` (PR #42, #43 et suivantes, jusqu'à #63) fusionné dans la branche le 2026-12-21 ; 17 candidats `declared` (Ruffin et Tondelier retirés).
-- [ ] T002 Produire `src/lib/results/replay-v7.fixture.json` avec `pnpm tsx scripts/results/replay-fixture.ts --version 7` (v7 est la version courante ; v5 et v6 avec `--allow-older` si la garde du script le permet) et committer ces fixtures seules, avant toute autre tâche du cœur.
-- [ ] T003 Ajouter les versions figées en T002 à la liste `VERSIONS` de `src/lib/results/replay.test.ts` ; `pnpm vitest run src/lib/results </dev/null` vert. Dépend de T002.
-- [ ] T004 [P] Épingler sur `public/data/versions/5/main.json` les audits qui lisent « la version courante » (`src/core/selection/balanced.audit.test.ts`, `src/core/selection/coverage-audit.test.ts`), sans changer leurs assertions, pour qu'ils restent valides après les publications 011. Dépend de T001.
+- [X] T002 Produire `src/lib/results/replay-v7.fixture.json` avec `pnpm tsx scripts/results/replay-fixture.ts --version 7` (v7 est la version courante ; v5 et v6 avec `--allow-older` si la garde du script le permet) et committer ces fixtures seules, avant toute autre tâche du cœur.
+- [X] T003 Ajouter les versions figées en T002 à la liste `VERSIONS` de `src/lib/results/replay.test.ts` ; `pnpm vitest run src/lib/results </dev/null` vert. Dépend de T002.
+- [X] T004 [P] Épingler sur `public/data/versions/5/main.json` les audits qui lisent « la version courante » (`src/core/selection/balanced.audit.test.ts`, `src/core/selection/coverage-audit.test.ts`), sans changer leurs assertions, pour qu'ils restent valides après les publications 011. Dépend de T001.
 
 **Checkpoint**: base verte, rejeux v1 à v7 figés et testés.
 
