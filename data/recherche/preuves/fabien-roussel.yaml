@@ -1947,3 +1947,257 @@
   journal: 2026-12-13-coeur-lot-5-c
   createdAt: 2026-12-13
   updatedAt: 2026-12-13
+
+- id: fabien-roussel-societe-001
+  personality: fabien-roussel
+  kind: POSITION
+  theme: societe
+  question: societe-aide-active-a-mourir
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: PARAPHRASE
+  paraphrase: >-
+    Fabien Roussel a voté contre les amendements de suppression de l'article 5 du projet de loi sur la
+    fin de vie, article qui définit l'aide à mourir et l'autorise.
+  speaker: Fabien Roussel
+  actionScope: >-
+    Scrutin n° 4034 (16e législature), amendement de suppression n° 50 et identiques à l'article 5, première
+    lecture, vote contre ; amendements rejetés. Texte de la commission n° 2634, article 5 : https://www.assemblee-nationale.fr/dyn/opendata/PRJLANR5L16BTC2634.html
+    ; scrutin : https://www.assemblee-nationale.fr/dyn/16/scrutins/4034
+  context: Groupe GDR partagé (4 pour, 5 contre).
+  verificationNotes: >-
+    Page officielle du scrutin ouverte le 2026-12-21 et enregistrée en texte ; nom retrouvé dans la liste
+    nominative indiquée. Article 5 lu dans le texte de la commission.
+  source: fabien-roussel-assemblee-nationale-scrutin-n-4034-16e-legislature-suppressi
+  publisher: Assemblée nationale
+  locator: {kind: passage, value: 'liste nominative « Contre », Gauche démocrate et républicaine'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: 16e législature, député
+  rationale:
+    interpretation: >-
+      Vote contre la suppression de l'article 5, qui définit et autorise l'aide à mourir : sens inversé,
+      soutien à l'article. Qualifiée : un seul article, en première lecture interrompue par la dissolution.
+      Valeur suggérée : +1 pour ce vote seul ; +2 avec la déclaration de 2022.
+  statedAt: {date: 2024-06-04, precision: day}
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+
+- id: fabien-roussel-societe-002
+  personality: fabien-roussel
+  kind: POSITION
+  theme: societe
+  question: societe-aide-active-a-mourir
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: PARAPHRASE
+  paraphrase: >-
+    Selon franceinfo, Fabien Roussel a rappelé sur France Inter qu'il est personnellement « favorable
+    » à l'euthanasie et souhaite que les propositions de la Convention citoyenne sur la fin de vie puissent
+    être traduites dans la loi, sans que le manque de soins palliatifs en soit la cause.
+  speaker: Fabien Roussel
+  context: Ouverture de la Convention citoyenne sur la fin de vie.
+  verificationNotes: >-
+    Page ouverte et enregistrée le 2026-12-21. Seul le mot « favorable » est entre guillemets ; l'émission
+    France Inter d'origine n'a pas été réécoutée.
+  source: fabien-roussel-fin-de-vie-fabien-roussel-souhaite-que-les-propositions-de-l
+  publisher: franceinfo
+  locator: {kind: passage, value: quatrième paragraphe}
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: 2022, secrétaire national du PCF et député
+  rationale:
+    interpretation: >-
+      franceinfo rapporte que Roussel se dit personnellement favorable à l'euthanasie, avec réserves (soins
+      palliatifs, liberté de vote). Propos de 2022, corroboré par le vote de 2024. Valeur suggérée : +2
+      avec le vote (le relecteur peut retenir +1 au vu des réserves).
+  statedAt: {date: 2022-12-10, precision: day}
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+
+- id: fabien-roussel-defense-007
+  personality: fabien-roussel
+  kind: POSITION
+  theme: defense
+  question: defense-armes-ukraine
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: >-
+    Invite le Gouvernement, en lien avec ses partenaires européens, à poursuivre et à renforcer les livraisons
+    d'armes à destination de l'Ukraine
+  speaker: Fabien Roussel
+  actionScope: >-
+    Scrutin n° 652 (16e législature), proposition de résolution (art. 34-1) de soutien à l'Ukraine, vote
+    pour ; adoptée (303 pour, 1 contre). https://www.assemblee-nationale.fr/dyn/16/scrutins/652 ; texte
+    adopté T.A. n° 39, point 20.
+  context: >-
+    La citation est le texte de la résolution votée, pas un propos de Roussel. Le scrutin est enregistré
+    sous fabien-roussel-assemblee-nationale-scrutin-n-652-16e-legislature-resolution.
+  verificationNotes: >-
+    Page officielle du scrutin ouverte le 2026-12-21 et enregistrée en texte ; nom retrouvé dans la liste
+    nominative indiquée. Texte adopté lu en entier pour les passages sur les armes.
+  source: fabien-roussel-assemblee-nationale-resolution-t-a-n-39-affirmant-le-soutien
+  publisher: Assemblée nationale
+  locator: {kind: paragraph, value: 'point 20 de la résolution ; scrutin n° 652, liste « Pour »'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: 16e législature, député
+  rationale:
+    interpretation: "Vote nominatif pour une résolution dont le point 20 demande de « renforcer les livraisons d'armes ». Qualifiée : résolution d'ensemble sur le soutien à l'Ukraine. Pris seul, ce vote vaudrait +1, mais les propos plus récents de 2024 (defense-003 et defense-004) limitent le soutien à des armes de défense et au niveau existant, avec vote contre l'accord de sécurité (scrutin n° 3461). Arbitrage humain : ne pas transcrire le vote seul."
+  statedAt: {date: 2022-11-30, precision: day}
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+
+- id: fabien-roussel-energie-002
+  personality: fabien-roussel
+  kind: POSITION
+  theme: energie
+  question: energie-supprimer-aides-solaire-eolien
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: >-
+    Ce projet visera à une forte croissance de la production électrique, en investissant dans les énergies
+    renouve- lables (solaire, éolien et surtout dans l'hydraulique
+  speaker: Fabien Roussel
+  context: Programme présidentiel 2022 « La France des jours heureux », préfacé par Fabien Roussel.
+  verificationNotes: Texte en cache de la source relu ; césure « renouve- lables » conservée telle quelle.
+  source: fabien-roussel-programme-presidentielle-2022-la-france-des-jours-heureux-fa
+  publisher: PCF (programme de campagne)
+  locator: {kind: passage, value: chapitre « Décarboner la production et la consommation énergétiques
+      »}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: >-
+      Le programme signé prévoit d'investir dans le solaire et l'éolien : sens contraire d'une suppression
+      des aides. Qualifiée : il ne nomme pas les aides ; propos de 2022 hostiles à l'éolien en mer (energie-001).
+      Valeur suggérée : -1.
+  statedAt: {date: 2022-01, precision: month}
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+
+- id: fabien-roussel-economie-006
+  personality: fabien-roussel
+  kind: POSITION
+  theme: economie
+  question: economie-controle-rachats-etrangers
+  qualification: EXPLICIT_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: >-
+    Donner à la Nation la possibilité de racheter ou, à l'inverse, d'empêcher le rachat de ces pépites
+    par des intérêts divergents ou prédateurs
+  speaker: Parti communiste français
+  context: >-
+    Cahier thématique « Paix et défense nationale » ; la phrase vise les PME critiques et jeunes pousses
+    rachetées par des fonds étrangers.
+  verificationNotes: Texte en cache relu ; aucune signature de Roussel dans le document.
+  source: fabien-roussel-cahiers-thematiques-des-jours-heureux-paix-et-defense-nation
+  publisher: PCF
+  locator: {kind: page, value: folio 58}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARTY_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: 2026, document du PCF
+  rationale:
+    interpretation: >-
+      Position collective du PCF : permettre à la Nation d'empêcher des rachats d'entreprises critiques.
+      Ce n'est pas une position personnelle de Roussel : ne fonde aucune position à elle seule. Aucune
+      valeur suggérée.
+  statedAt: {date: 2026-05, precision: month}
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+
+- id: fabien-roussel-economie-007
+  personality: fabien-roussel
+  kind: POSITION
+  theme: economie
+  question: economie-supprimer-agences-etat
+  qualification: AMBIGUOUS
+  quoteStatus: VERIFIED_QUOTE
+  quote: >-
+    Les Agences régionales de santé, véritables bras ar- més mis en place par les pouvoirs précédents
+    pour asphyxier les hôpitaux, seront remplacées par des services régionaux démocratiques de l'État
+  speaker: Fabien Roussel
+  context: Volet santé du programme 2022.
+  verificationNotes: Texte en cache relu.
+  source: fabien-roussel-programme-presidentielle-2022-la-france-des-jours-heureux-fa
+  publisher: PCF (programme de campagne)
+  locator: {kind: passage, value: chapitre santé}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    interpretation: >-
+      Remplacer les agences régionales de santé par des services de l'État est une réorganisation démocratique,
+      pas une suppression d'opérateurs au sens de l'énoncé (économie de structures). Aucune valeur suggérée.
+  statedAt: {date: 2022-01, precision: month}
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+
+- id: fabien-roussel-environnement-002
+  personality: fabien-roussel
+  kind: POSITION
+  theme: environnement
+  question: environnement-assouplir-artificialisation
+  qualification: AMBIGUOUS
+  quoteStatus: PARAPHRASE
+  paraphrase: >-
+    Fabien Roussel a voté pour l'ensemble de la proposition de loi visant à renforcer l'accompagnement
+    des élus locaux dans la mise en œuvre de la lutte contre l'artificialisation des sols.
+  speaker: Fabien Roussel
+  actionScope: >-
+    Scrutin n° 2046 (16e législature), ensemble, première lecture, vote pour ; adopté (437 pour, 4 contre).
+    Texte adopté T.A. n° 142 : https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L16BTA0142.html
+    ; scrutin : https://www.assemblee-nationale.fr/dyn/16/scrutins/2046
+  context: Recherche des votes contraires aux positions publiées (spec 014, T013).
+  verificationNotes: >-
+    Page officielle du scrutin ouverte le 2026-12-21 et enregistrée en texte ; nom retrouvé dans la liste
+    nominative indiquée. Texte adopté lu pour la garantie communale et le forfait national ; explication
+    de vote non relue.
+  source: fabien-roussel-assemblee-nationale-scrutin-n-2046-16e-legislature-artificia
+  publisher: Assemblée nationale
+  locator: {kind: passage, value: 'liste nominative « Pour », Gauche démocrate et républicaine'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: 16e législature, député
+  rationale:
+    interpretation: >-
+      Vote pour un texte qui conserve les objectifs de réduction mais ajoute des souplesses (garantie
+      d'un hectare pour les communes peu denses, forfait national pour les grands projets). Tension avec
+      la position publiée -1, sans contradiction nette. Aucune valeur suggérée.
+  statedAt: {date: 2023-06-27, precision: day}
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21

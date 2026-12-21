@@ -2497,3 +2497,203 @@
   journal: 2026-12-13-coeur-lot-5-c
   createdAt: 2026-12-13
   updatedAt: 2026-12-13
+
+- id: marine-le-pen-sante-006
+  personality: marine-le-pen
+  kind: POSITION
+  theme: sante
+  question: sante-hausse-franchises-medicales
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: M. Robert Le Bourgeois Mme Marine Le Pen Mme Nadine Lechon
+  speaker: Marine Le Pen
+  context: 'Scrutin public n° 3598 sur l’amendement de suppression n° 477 de Mme Corneloup et les identiques à l’article
+    18 du PLFSS 2026 : adopté (197 pour, 23 contre).'
+  verificationNotes: Page officielle du scrutin et page de l’amendement n° 477 lues.
+  source: marine-le-pen-scrutin-n-3598-votes-nominatifs-page-officielle-texte-copie
+  publisher: Assemblée nationale
+  locator:
+    kind: passage
+    value: 'groupe Rassemblement National, Pour : 72'
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  actionScope: 'Vote nominatif « pour » l’amendement de suppression n° 477 et identiques à l’article 18, première
+    lecture. Le même jour, elle vote aussi pour l’amendement n° 358 (franchise appliquée aux bénéficiaires de l’AME,
+    scrutin n° 3599) : extension à un public précis, pas une hausse générale.'
+  temporalRelevance: DATED
+  period: 17e législature (PLFSS 2026)
+  rationale:
+    attribution: Vote nominatif personnel.
+    interpretation: 'A voté pour la suppression de l’article 18 du PLFSS 2026, qui créait une participation sur
+      les soins dentaires et étendait la franchise aux dispositifs médicaux : vote contre une hausse du reste à
+      charge. Vote seul : valeur suggérée -1. Cohérent avec l’amendement identique n° 1663 du groupe RN (sante-001),
+      non signé nommément.'
+    temporalRelevance: '2025.'
+  statedAt:
+    date: 2025-11-08
+    precision: day
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-nda-melenchon-le-pen
+  corroborations:
+  - source: marine-le-pen-scrutin-n-3598-suppression-de-l-article-18-du-plfss-2026-fra
+    locator:
+      kind: passage
+      value: titre du scrutin
+    quoteStatus: PARAPHRASE
+    verifiedAt: 2026-12-21
+    journal: 2026-12-21-votes-lot-b-nda-melenchon-le-pen
+    note: 'Page officielle (titre seul conservé) : même scrutin, non indépendante.'
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+- id: marine-le-pen-sante-007
+  personality: marine-le-pen
+  kind: POSITION
+  theme: sante
+  question: sante-regulation-installation-medecins
+  qualification: EXPLICIT_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: 'Régulation à l''installation : engagement des futurs praticiens à exercer pendant une certaine durée dans
+    les zones déficitaires, implantation limitée dans les zones surdotées pour les médecins conventionnés.'
+  speaker: Marine Le Pen
+  context: Ambition Santé 2027 (site de la FHF), « 5 questions à Marine Le Pen », campagne présidentielle de 2022.
+  verificationNotes: 'Passage retrouvé mot pour mot dans le texte en cache ; la page ne porte pas de date : l’année
+    2022 est déduite du contenu (échéance « d’ici à 2027 », candidats de 2022 sur le site).'
+  source: marine-le-pen-ambition-sante-fhf-5-questions-a-marine-le-pen-campagne-pres
+  publisher: Fédération hospitalière de France
+  locator:
+    kind: passage
+    value: réponse à la première question, « Régulation à l’installation »
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    attribution: Réponses écrites présentées comme celles de Marine Le Pen aux cinq questions de la Fédération hospitalière
+      de France.
+    sourceQuality: Réponses reproduites par un tiers (FHF).
+    interpretation: 'Demande une implantation limitée dans les zones surdotées pour les médecins conventionnés :
+      soutien à l’énoncé. Mais son livret de 2022 ne propose que la modulation des tarifs (sante-003), l’entourage
+      presse rapporte le maintien de la liberté d’installation, et le groupe RN a voté contre la régulation en 2025
+      (sante-002). Contradiction à arbitrer ; valeur suggérée +1 au plus.'
+    temporalRelevance: Campagne 2022, contredite ensuite par le groupe.
+  statedAt:
+    date: '2022'
+    precision: year
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-nda-melenchon-le-pen
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+- id: marine-le-pen-transport-003
+  personality: marine-le-pen
+  kind: POSITION
+  theme: transport
+  question: transport-subventionner-fret-ferroviaire
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: Cet amendement vise à ajouter un objectif sur le fret ferroviaire. Le fret ferroviaire a vocation à avoir
+    une place encore plus grande à l'avenir, en vue de désengorger les grands axes routiers et décarboner le transport
+    de marchandises.
+  speaker: Marine Le Pen
+  context: Amendement du groupe RN au projet de loi sur les services express régionaux métropolitains (n° 1290),
+    rejeté.
+  verificationNotes: PDF lu en entier ; extrait retrouvé mot pour mot.
+  source: marine-le-pen-amendement-n-227-rn-au-projet-de-loi-n-1290-cosigne-par-mme
+  publisher: Assemblée nationale
+  locator:
+    kind: amendment
+    value: n° 227 à l’article premier, exposé sommaire
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  actionScope: Cosignature de l’amendement n° 227 (objectif de fret ferroviaire), première lecture ; rejeté.
+  temporalRelevance: DATED
+  period: 16e législature (2023)
+  rationale:
+    attribution: 'Cosignature personnelle : « Mme Le Pen » figure dans la liste des auteurs du PDF.'
+    interpretation: 'Veut donner au fret une place plus grande pour désengorger les routes : soutien à l’objectif
+      de report modal, pas à une subvention de l’État (instrument non établi). Valeur suggérée : +1, ou aucune si
+      l’instrument est exigé.'
+    temporalRelevance: '2023.'
+  statedAt:
+    date: 2023-06-08
+    precision: day
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-nda-melenchon-le-pen
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+- id: marine-le-pen-numerique-002
+  personality: marine-le-pen
+  kind: POSITION
+  theme: numerique
+  question: numerique-assouplir-regles-ia
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: PARAPHRASE
+  paraphrase: Selon Clubic, Bruno Retailleau, soutenu par Marine Le Pen, veut « simplifier » les règles européennes
+    du numérique, de l’AI Act au RGPD.
+  speaker: Marine Le Pen
+  context: Clubic résume le débat BFMTV du 4 décembre 2026 sur l’intelligence artificielle.
+  verificationNotes: 'Paraphrase du média : ne peut pas fonder seule une position.'
+  source: marine-le-pen-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentiel
+  publisher: Clubic
+  locator:
+    kind: passage
+    value: résumé du débat, paragraphe sur les règles européennes
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: LOW
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    attribution: Reformulation d’un média d’un propos tenu à la télévision, sans citation de Marine Le Pen.
+    interpretation: 'Le média indique qu’elle soutient Bruno Retailleau, qui veut « simplifier » les règles européennes
+      du numérique, AI Act compris : va dans le sens de l’énoncé. Valeur suggérée : +1, à confirmer à l’écoute.'
+    temporalRelevance: Décembre 2026.
+  statedAt:
+    date: 2026-12-04
+    precision: day
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-nda-melenchon-le-pen
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+- id: marine-le-pen-securite-003
+  personality: marine-le-pen
+  kind: POSITION
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: PARAPHRASE
+  paraphrase: Selon Clubic, Bruno Retailleau et Marine Le Pen se sont retrouvés sur la reconnaissance faciale, qu’ils
+    veulent davantage utiliser pour la sécurité.
+  speaker: Marine Le Pen
+  context: Clubic résume le débat BFMTV du 4 décembre 2026.
+  verificationNotes: Paraphrase du média, non vérifiée à l’écoute.
+  source: marine-le-pen-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentiel
+  publisher: Clubic
+  locator:
+    kind: passage
+    value: résumé du débat, paragraphe sur la reconnaissance faciale
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: LOW
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    attribution: Reformulation d’un média, sans citation de Marine Le Pen ; les autres comptes rendus lus ne lui
+      attribuent pas de phrase sur ce point.
+    interpretation: 'Veut davantage utiliser la reconnaissance faciale pour la sécurité ; ni le temps réel, ni l’espace
+      public, ni la police ne sont précisés. Valeur suggérée : +1, à confirmer à l’écoute.'
+    temporalRelevance: Décembre 2026.
+  statedAt:
+    date: 2026-12-04
+    precision: day
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-nda-melenchon-le-pen
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21

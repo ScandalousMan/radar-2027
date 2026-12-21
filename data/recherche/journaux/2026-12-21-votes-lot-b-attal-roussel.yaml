@@ -1,0 +1,890 @@
+# Journal de mission (spec 008 ; votes, spec 014 lot B : Attal et Roussel).
+id: 2026-12-21-votes-lot-b-attal-roussel
+mode: COMPARISON
+author: claude
+model: sonnet
+request: 'Spec 014, lot B (T011, T013) : chercher pour Gabriel Attal (30 questions) et Fabien Roussel (20 questions)
+  des votes nominatifs puis des déclarations primaires sur les questions sans position, et les votes contraires
+  aux positions publiées ; aucune écriture dans positions/ ni signalements.yaml ; pas de commit.'
+startedAt: '2026-12-21'
+completedAt: '2026-12-21'
+state: completed
+scope:
+  personalities:
+  - gabriel-attal
+  - fabien-roussel
+  themes:
+  - agriculture
+  - defense
+  - democratie
+  - economie
+  - education
+  - energie
+  - environnement
+  - fiscalite
+  - immigration
+  - institutions
+  - international
+  - justice
+  - numerique
+  - sante
+  - securite
+  - societe
+  - transport
+  - travail
+  questions:
+  - agriculture-retenues-eau-irrigation
+  - defense-armes-ukraine
+  - defense-renoncer-modernisation-dissuasion
+  - democratie-referendum-initiative-citoyenne
+  - democratie-referendum-reserve-elus-v2
+  - economie-accords-libre-echange
+  - economie-alleger-regles-entreprises
+  - economie-controle-rachats-etrangers
+  - economie-prix-energie-reglementes
+  - economie-supprimer-agences-etat
+  - education-salaires-enseignants-15-pourcent
+  - energie-supprimer-aides-solaire-eolien
+  - environnement-assouplir-artificialisation
+  - environnement-calendrier-logements-mal-isoles
+  - environnement-taxe-carbone-importations
+  - fiscalite-baisse-prelevements-obligatoires
+  - fiscalite-reduire-droits-succession
+  - fiscalite-taxe-benefices-exceptionnels
+  - immigration-ame-soins-urgents
+  - immigration-asile-examen-hors-europe-v2
+  - immigration-condamnes-perte-titre-sejour
+  - immigration-prestations-duree-residence
+  - immigration-regularisation-cinq-ans
+  - immigration-titre-sejour-longue-duree
+  - institutions-competences-retour-etat-v2
+  - institutions-proportionnelle-legislatives
+  - institutions-supprimer-senat
+  - international-aide-developpement-0-7
+  - international-primaute-loi-nationale-v2
+  - international-quitter-commandement-otan
+  - justice-comparution-immediate-mineurs
+  - justice-peines-minimales-recidive
+  - justice-sanction-financiere-parents
+  - numerique-assouplir-regles-ia
+  - sante-centres-sante-publics
+  - sante-regulation-installation-medecins
+  - securite-hausse-effectifs-police
+  - securite-reconnaissance-faciale-police
+  - societe-aide-active-a-mourir
+  - societe-signes-religieux-universite
+  - societe-uniforme-ecole-publique
+  - transport-autoroutes-concedees-v2
+  - transport-concurrence-ferroviaire
+  - transport-petites-lignes-maintenues
+  - transport-subventionner-fret-ferroviaire
+  - travail-retraite-62-ans
+  - travail-smic-au-dela-inflation
+queries:
+- at: '2026-12-21'
+  query: 'lecture préalable : spec 014, data/README.md, liste du lot B-b, preuves et positions d''Attal et de Roussel,
+    registres de sources'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-21'
+  query: recherche plein texte dans les sources en cache d'Attal et de Roussel (mots clés par question)
+  category: EXISTING_CORPUS
+  tool: grep
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "référendum d'initiative" --term "initiative citoyenne" --term "référendum" [democratie-referendum-initiative-citoyenne]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "référendum d'initiative" --term "initiative citoyenne" --term "référendum" [democratie-referendum-reserve-elus-v2]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "libre-échange" --term "CETA" --term "accord économique et commercial" --term "Mercosur" [economie-accords-libre-echange]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "tarifs réglementés" --term "tarif réglementé" --term "prix de l'énergie" --term "bouclier tarifaire" --term
+    "prix de l'électricité" [economie-prix-energie-reglementes]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "traitement des enseignants" --term "rémunération des enseignants" --term "salaire des enseignants" --term "point
+    d'indice" [education-salaires-enseignants-15-pourcent]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "artificialisation" --term "zéro artificialisation" [environnement-assouplir-artificialisation]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "passoires thermiques" --term "décence énergétique" --term "performance énergétique" --term "logements énergivores"
+    --term "diagnostic de performance" [environnement-calendrier-logements-mal-isoles]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "bénéfices exceptionnels" --term "superprofits" --term "contribution exceptionnelle" --term "contribution temporaire
+    de solidarité" --term "surprofits" [fiscalite-taxe-benefices-exceptionnels]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "aide médicale" [immigration-ame-soins-urgents]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "demandes d'asile" --term "pays tiers" --term "asile" [immigration-asile-examen-hors-europe-v2]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "titre de séjour" --term "double peine" --term "expulsion" --term "étrangers condamnés" [immigration-condamnes-perte-titre-sejour]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "prestations sociales" --term "condition de résidence" --term "allocations familiales" --term "cinq ans de résidence"
+    --term "durée de résidence" [immigration-prestations-duree-residence]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "régularisation" [immigration-regularisation-cinq-ans]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "carte de résident" --term "titre de séjour pluriannuel" --term "carte de séjour pluriannuelle" --term "longue
+    durée" [immigration-titre-sejour-longue-duree]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "décentralisation" --term "collectivités territoriales" --term "compétences des" [institutions-competences-retour-etat-v2]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "proportionnelle" [institutions-proportionnelle-legislatives]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "aide publique au développement" --term "développement solidaire" --term "0,7" [international-aide-developpement-0-7]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "primauté" --term "droit de l'Union européenne" --term "constitutionnelle relative à la souveraineté" [international-primaute-loi-nationale-v2]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "OTAN" --term "commandement intégré" --term "Atlantique nord" [international-quitter-commandement-otan]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "centres de santé" --term "médecins salariés" --term "centre de santé" [sante-centres-sante-publics]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "installation des médecins" --term "déserts médicaux" --term "liberté d'installation" --term "accès aux soins"
+    [sante-regulation-installation-medecins]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "effectifs de police" --term "policiers et gendarmes" --term "orientation et de programmation du ministère de
+    l'intérieur" --term "programmation du ministère" [securite-hausse-effectifs-police]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "reconnaissance faciale" --term "biométrique" [securite-reconnaissance-faciale-police]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "signes religieux" --term "voile" --term "signes ou tenues" [societe-signes-religieux-universite]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "autoroute" --term "concession" [transport-autoroutes-concedees-v2]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "ouverture à la concurrence" --term "nouveau pacte ferroviaire" --term "ferroviaire" [transport-concurrence-ferroviaire]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "petites lignes" --term "lignes de desserte fine" [transport-petites-lignes-maintenues]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "fret" [transport-subventionner-fret-ferroviaire]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "62 ans" --term "âge légal" --term "âge d'ouverture du droit" --term "retraite" [travail-retraite-62-ans]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate gabriel-attal --term
+    "salaire minimum" --term "SMIC" --term "salaire minimum de croissance" [travail-smic-au-dela-inflation]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "stockage de l'eau" --term "stockage d'eau" --term "retenue" --term "bassines" --term "ouvrages de stockage"
+    --term "irrigation" [agriculture-retenues-eau-irrigation]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "Ukraine" [defense-armes-ukraine]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "dissuasion" --term "nucléaire militaire" --term "armes nucléaires" --term "programmation militaire" [defense-renoncer-modernisation-dissuasion]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "simplification" --term "création d'entreprise" --term "PACTE" --term "croissance et la transformation des entreprises"
+    [economie-alleger-regles-entreprises]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "investissements étrangers" --term "investisseurs étrangers" [economie-controle-rachats-etrangers]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "agences de l'État" --term "opérateurs de l'État" --term "suppression d'agences" --term "agence" [economie-supprimer-agences-etat]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "photovoltaïque" --term "éolien" --term "énergies renouvelables" [energie-supprimer-aides-solaire-eolien]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "passoires thermiques" --term "décence énergétique" --term "performance énergétique" --term "logements énergivores"
+    --term "diagnostic de performance" [environnement-calendrier-logements-mal-isoles]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "carbone aux frontières" --term "taxe carbone" --term "ajustement carbone" [environnement-taxe-carbone-importations]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "prélèvements obligatoires" --term "programmation des finances publiques" [fiscalite-baisse-prelevements-obligatoires]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "droits de succession" --term "droits de mutation" --term "succession" --term "transmission" [fiscalite-reduire-droits-succession]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "Sénat" [institutions-supprimer-senat]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "comparution immédiate" --term "comparution différée" --term "justice des mineurs" --term "délinquance des mineurs"
+    [justice-comparution-immediate-mineurs]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "peines minimales" --term "peine plancher" --term "peines planchers" --term "récidive" [justice-peines-minimales-recidive]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "responsabilité parentale" --term "responsabilité des parents" --term "autorité parentale" --term "parents"
+    [justice-sanction-financiere-parents]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "intelligence artificielle" [numerique-assouplir-regles-ia]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "reconnaissance faciale" --term "biométrique" [securite-reconnaissance-faciale-police]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "aide à mourir" --term "fin de vie" --term "euthanasie" [societe-aide-active-a-mourir]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "signes religieux" --term "voile" --term "signes ou tenues" [societe-signes-religieux-universite]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: data:votes (index des archives 15e-17e, même filtre titre et dossier) --candidate fabien-roussel --term
+    "uniforme" --term "tenue unique" [societe-uniforme-ecole-publique]
+  category: ASSEMBLEE_NATIONALE
+  tool: pnpm data:votes
+- at: '2026-12-21'
+  query: pages officielles des scrutins 17/456, 660, 661, 662, 673, 217, 218, 4747, 4748, 2269, 2270, 10102, 10502
+    ; 15/942, 477, 464, 1209 ; 16/652, 3461, 4034, 2046, et amendements et textes visés
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-21'
+  query: téléchargement et recherche plein texte des 458 pages /programme et /actualites d'attalpresident.fr (sitemap),
+    mots clés par question
+  category: CAMPAIGN_SITE
+  tool: curl+grep
+- at: '2026-12-21'
+  query: Fabien Roussel "aide à mourir" je suis favorable euthanasie entretien 2025 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Fabien Roussel uniforme à l'école interview 2023 2024
+  category: TV_RADIO_DEBATES
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Fabien Roussel "uniforme" à l'école Télématin décembre 2023
+  category: TV_RADIO_DEBATES
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Fabien Roussel fin de vie "aide à mourir" déclaration 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Gabriel Attal retraite 2027 âge légal 62 ans programme
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Gabriel Attal signes religieux à l'université voile étudiantes
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Gabriel Attal voile à l'université ministre de l'Éducation interview
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Gabriel Attal scrutin proportionnel législatives déclaration
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Gabriel Attal proportionnelle 2021 interview
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Gabriel Attal OTAN commandement intégré
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Gabriel Attal passoires thermiques calendrier DPE
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Gabriel Attal SNCF concurrence petites lignes autoroutes concessions fret
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Gabriel Attal référendum d'initiative citoyenne RIC
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Gabriel Attal ZAN artificialisation des sols
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Gabriel Attal primauté du droit européen aide au développement autoroutes centres de santé
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Gabriel Attal prestations sociales étrangers cinq ans de résidence
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Gabriel Attal étrangers condamnés titre de séjour asile hors UE
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Gabriel Attal SMIC coup de pouce effectifs de police
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Fabien Roussel Ukraine livraisons d'armes
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Fabien Roussel signes religieux à l'université
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Fabien Roussel peines planchers comparution immédiate mineurs parents
+  category: PARLIAMENTARY_ARCHIVES
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Fabien Roussel Sénat suppression
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Fabien Roussel taxe carbone aux frontières
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Fabien Roussel investissements étrangers rachat veto
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Fabien Roussel intelligence artificielle AI Act
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Fabien Roussel impôts prélèvements obligatoires
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Fabien Roussel agences de l'État opérateurs
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Fabien Roussel droits de succession
+  category: PARLIAMENTARY_ARCHIVES
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Fabien Roussel simplification création d'entreprise TPE
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: questionnaire I4CE aux candidats 2022, réponse de l'équipe de Fabien Roussel
+  category: SPECIALIZED_PUBLICATIONS
+  tool: curl
+categoriesExplored:
+- ASSEMBLEE_NATIONALE
+- CAMPAIGN_SITE
+- EXISTING_CORPUS
+- FULL_INTERVIEWS
+- NATIONAL_MEDIA
+- PARLIAMENTARY_ARCHIVES
+- SPECIALIZED_PUBLICATIONS
+- TV_RADIO_DEBATES
+categoriesNotExplored:
+- category: SOCIAL_MEDIA
+  reason: Publications sous authentification non consultées.
+- category: ORIGINAL_VIDEOS
+  reason: Aucune vidéo écoutée ni transcription vérifiée.
+- category: EUROPEAN_PARLIAMENT
+  reason: 'Sans objet : ni Attal ni Roussel n''y ont siégé sur la période utile.'
+- category: SENAT
+  reason: 'Sans objet : aucun des deux n''a été sénateur.'
+- category: REGIONAL_MEDIA
+  reason: Non exploré faute de temps.
+exhaustive: false
+sourcesConsulted:
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/660
+  title: 'Assemblée nationale, scrutin n° 660 (17e législature) : amendement n° 33 à l''article premier, décence
+    énergétique'
+  outcome: retained
+  source: gabriel-attal-assemblee-nationale-scrutin-n-660-17e-legislature-amendement
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/217
+  title: 'Assemblée nationale, scrutin n° 217 (17e législature) : proposition de loi annulant les dernières réformes
+    des retraites'
+  outcome: retained
+  source: gabriel-attal-assemblee-nationale-scrutin-n-217-17e-legislature-propositio
+- url: https://attalpresident.fr/actualites/gabriel-attal-1000-euros-chaque-bebe
+  title: 'Gabriel Attal veut 1 000 euros pour chaque bébé (retraites : supprimer l''âge légal)'
+  outcome: retained
+  source: gabriel-attal-gabriel-attal-veut-1-000-euros-pour-chaque-bebe-retraites-su
+- url: https://attalpresident.fr/actualites/gabriel-attal-veut-faire-du-maire-lelu-le-plus-puissant-de-france-2
+  title: Gabriel Attal veut faire du maire l'élu le plus puissant de France (site de campagne)
+  outcome: retained
+  source: gabriel-attal-gabriel-attal-veut-faire-du-maire-l-elu-le-plus-puissant-de
+- url: https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges
+  title: Gabriel Attal débat avec les Français à Blois et à Bourges (site de campagne)
+  outcome: retained
+  source: gabriel-attal-gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges-s
+- url: https://attalpresident.fr/actualites/gabriel-attal-rtl-retablir-ordre-jeunesse-avenir-france
+  title: 'Gabriel Attal sur RTL : rétablir l''ordre (site de campagne)'
+  outcome: retained
+  source: gabriel-attal-gabriel-attal-sur-rtl-retablir-l-ordre-site-de-campagne
+- url: https://attalpresident.fr/programme/mesures/plan-messmer-2
+  title: 'Réduire notre dépendance énergétique : plan Messmer II'
+  outcome: retained
+  source: gabriel-attal-reduire-notre-dependance-energetique-plan-messmer-ii
+- url: https://www.assemblee-nationale.fr/dyn/15/scrutins/942
+  title: 'Assemblée nationale, scrutin n° 942 (15e législature) : nouveau pacte ferroviaire, texte de la commission
+    mixte paritaire'
+  outcome: retained
+  source: gabriel-attal-assemblee-nationale-scrutin-n-942-15e-legislature-nouveau-pa
+- url: https://www.assemblee-nationale.fr/dyn/16/scrutins/4034
+  title: 'Assemblée nationale, scrutin n° 4034 (16e législature) : suppression de l''article 5, aide à mourir'
+  outcome: retained
+  source: fabien-roussel-assemblee-nationale-scrutin-n-4034-16e-legislature-suppressi
+- url: https://www.franceinfo.fr/societe/euthanasie/fabien-roussel-souhaite-que-les-futures-propositions-de-la-convention-citoyenne-sur-la-fin-de-vie-puissent-etre-traduites-dans-la-loi_5536551.html
+  title: 'Fin de vie : Fabien Roussel souhaite que les propositions de la Convention citoyenne soient traduites
+    dans la loi (franceinfo)'
+  outcome: retained
+  source: fabien-roussel-fin-de-vie-fabien-roussel-souhaite-que-les-propositions-de-l
+- url: https://www.assemblee-nationale.fr/dyn/opendata/RIONANR5L16BTA0039.html
+  title: Assemblée nationale, résolution T.A. n° 39 affirmant le soutien à l'Ukraine
+  outcome: retained
+  source: fabien-roussel-assemblee-nationale-resolution-t-a-n-39-affirmant-le-soutien
+- url: https://xn--ambitionsant2022-mqb.fhf.fr/medias/exe-la-france-des-jours-heureux-livre-stc-compressed-6232177c5af32228446743.pdf
+  title: Programme présidentielle 2022 « La France des Jours heureux » (Fabien Roussel, livre, PDF)
+  outcome: retained
+  source: fabien-roussel-programme-presidentielle-2022-la-france-des-jours-heureux-fa
+- url: https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf
+  title: 'Cahiers thématiques des Jours heureux : Paix et défense nationale (PCF, PDF)'
+  outcome: retained
+  source: fabien-roussel-cahiers-thematiques-des-jours-heureux-paix-et-defense-nation
+- url: https://www.assemblee-nationale.fr/dyn/16/scrutins/2046
+  title: 'Assemblée nationale, scrutin n° 2046 (16e législature) : artificialisation des sols, ensemble'
+  outcome: retained
+  source: fabien-roussel-assemblee-nationale-scrutin-n-2046-16e-legislature-artificia
+- url: https://www.elyseescope.com/candidat/fabien-roussel/sante-q28-
+  title: ÉlyséeScope, Roussel santé
+  outcome: rejected
+  reason: 'Comparateur de candidats : piste seulement.'
+- url: https://monvote2027.fr/candidat/roussel
+  title: MonVote2027, Roussel
+  outcome: rejected
+  reason: 'Agrégateur : piste seulement.'
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/218
+  title: Scrutin n° 218, expulsion d'étrangers
+  outcome: rejected
+  reason: Autre mesure que la perte du titre de séjour ; preuve immigration-005 existante.
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/456
+  title: Scrutin n° 456, déclaration sur le Mercosur
+  outcome: rejected
+  reason: Porte sur un accord précis, pas sur le nombre d'accords de libre-échange.
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/10502
+  title: Scrutin n° 10502, relance et décentralisation du logement
+  outcome: rejected
+  reason: 'Texte sectoriel : n''établit pas de position sur un transfert vers l''État.'
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/4748
+  title: Scrutin n° 4748, renouvellement des titres de séjour
+  outcome: rejected
+  reason: Vote contre un amendement restrictif seulement ; preuve immigration-007 existante.
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/2269
+  title: Scrutin n° 2269, allocations familiales
+  outcome: rejected
+  reason: L'amendement ne concerne pas les étrangers.
+- url: https://www.assemblee-nationale.fr/dyn/15/scrutins/1209
+  title: Scrutin n° 1209, loi PACTE (Roussel contre)
+  outcome: rejected
+  reason: 'Texte fourre-tout : le vote contre ne prouve pas une position sur l''allègement des règles.'
+- url: https://www.i4ce.org/wp-content/uploads/Reponse-F.Roussel-1.pdf
+  title: I4CE, réponse de l'équipe Roussel, mars 2022
+  outcome: rejected
+  reason: Taxe sur les importations agricoles hors normes, pas sur les émissions de gaz à effet de serre.
+evidenceAdded:
+- gabriel-attal-environnement-001
+- gabriel-attal-travail-002
+- gabriel-attal-travail-003
+- gabriel-attal-institutions-001
+- gabriel-attal-sante-002
+- gabriel-attal-securite-003
+- gabriel-attal-economie-002
+- gabriel-attal-transport-001
+- fabien-roussel-societe-001
+- fabien-roussel-societe-002
+- fabien-roussel-defense-007
+- fabien-roussel-energie-002
+- fabien-roussel-economie-006
+- fabien-roussel-economie-007
+- fabien-roussel-environnement-002
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: gabriel-attal-immigration-007
+  note: Scrutin n° 4748 déjà enregistré.
+- evidence: gabriel-attal-immigration-005
+  note: Scrutin n° 218 déjà enregistré.
+- evidence: fabien-roussel-defense-004
+  note: Explication liée au scrutin n° 3461 déjà enregistrée.
+verified:
+- Citations des nouvelles preuves extraites du texte en cache des sources enregistrées.
+- Noms retrouvés dans les listes nominatives des pages officielles de scrutin.
+toVerify:
+- Contenu article par article du pacte ferroviaire (scrutin n° 942) et du texte voté au scrutin n° 217.
+- Explications de vote des groupes non relues pour les scrutins 660, 661, 2046, 4034.
+- Original France Inter de décembre 2022 (Roussel, euthanasie) non réécouté.
+- Vidéo Télématin du 18 décembre 2023 (Roussel, uniforme) non retrouvée.
+contradictions:
+- evidence:
+  - fabien-roussel-defense-007
+  - fabien-roussel-defense-003
+  - fabien-roussel-defense-004
+  note: 'Ukraine : vote de 2022 pour le renforcement des livraisons d''armes ; en 2024, soutien limité aux armes
+    de défense et au niveau existant.'
+- evidence:
+  - fabien-roussel-environnement-002
+  note: 'T013 : tension entre la position publiée environnement-assouplir-artificialisation (-1) et le vote pour
+    le texte du scrutin n° 2046, qui assouplit les modalités sans abandonner les objectifs.'
+gaps:
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: democratie
+  question: democratie-referendum-initiative-citoyenne
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : référendum d''initiative,
+    initiative citoyenne, référendum.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: democratie
+  question: democratie-referendum-reserve-elus-v2
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : référendum d''initiative,
+    initiative citoyenne, référendum.'
+- kind: NO_PERSONAL_POSITION
+  personality: gabriel-attal
+  theme: economie
+  question: economie-accords-libre-echange
+  evidence:
+  - gabriel-attal-economie-001
+  note: 'Seulement opposition au Mercosur et clauses miroir (economie-001) : pas de position sur davantage d''accords.
+    Termes data:votes : libre-échange, CETA, accord économique et commercial, Mercosur.'
+- kind: NO_PERSONAL_POSITION
+  personality: gabriel-attal
+  theme: economie
+  question: economie-prix-energie-reglementes
+  evidence:
+  - gabriel-attal-economie-002
+  note: 'Objectif de prix de l''électricité sans réglementation (economie-002). Termes data:votes : tarifs réglementés,
+    tarif réglementé, prix de l''énergie, bouclier tarifaire, prix de l''électricité.'
+- kind: NO_PERSONAL_POSITION
+  personality: gabriel-attal
+  theme: education
+  question: education-salaires-enseignants-15-pourcent
+  evidence:
+  - gabriel-attal-education-001
+  note: 'Hausse en euros annoncée (education-001), aucun pourcentage. Termes data:votes : traitement des enseignants,
+    rémunération des enseignants, salaire des enseignants, point d''indice.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: environnement
+  question: environnement-assouplir-artificialisation
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : artificialisation, zéro artificialisation.'
+- kind: NO_PERSONAL_POSITION
+  personality: gabriel-attal
+  theme: immigration
+  question: immigration-asile-examen-hors-europe-v2
+  evidence:
+  - gabriel-attal-immigration-006
+  note: 'Refus de centres de retour dans des pays tiers, pas d''examen de l''asile (immigration-006). Termes data:votes
+    : demandes d''asile, pays tiers, asile.'
+- kind: NO_PERSONAL_POSITION
+  personality: gabriel-attal
+  theme: immigration
+  question: immigration-condamnes-perte-titre-sejour
+  evidence:
+  - gabriel-attal-immigration-005
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : titre de séjour, double peine,
+    expulsion, étrangers condamnés.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: immigration
+  question: immigration-prestations-duree-residence
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : prestations sociales, condition
+    de résidence, allocations familiales, cinq ans de résidence, durée de résidence.'
+- kind: NO_PERSONAL_POSITION
+  personality: gabriel-attal
+  theme: immigration
+  question: immigration-regularisation-cinq-ans
+  evidence:
+  - gabriel-attal-immigration-009
+  note: 'Seulement la coordination Schengen (immigration-009). Termes data:votes : régularisation.'
+- kind: NO_PERSONAL_POSITION
+  personality: gabriel-attal
+  theme: immigration
+  question: immigration-titre-sejour-longue-duree
+  evidence:
+  - gabriel-attal-immigration-007
+  note: 'Votes contre des amendements restrictifs seulement (immigration-007). Termes data:votes : carte de résident,
+    titre de séjour pluriannuel, carte de séjour pluriannuelle, longue durée.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: institutions
+  question: institutions-proportionnelle-legislatives
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : proportionnelle.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: international
+  question: international-aide-developpement-0-7
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : aide publique au développement,
+    développement solidaire, 0,7.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: international
+  question: international-primaute-loi-nationale-v2
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : primauté, droit de l''Union
+    européenne, constitutionnelle relative à la souveraineté.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: international
+  question: international-quitter-commandement-otan
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : OTAN, commandement intégré,
+    Atlantique nord.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: sante
+  question: sante-centres-sante-publics
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : centres de santé, médecins
+    salariés, centre de santé.'
+- kind: NO_PERSONAL_POSITION
+  personality: gabriel-attal
+  theme: securite
+  question: securite-hausse-effectifs-police
+  evidence:
+  - gabriel-attal-securite-001
+  note: 'Sanctuarisation des effectifs sans objectif de hausse (securite-001). Termes data:votes : effectifs de
+    police, policiers et gendarmes, orientation et de programmation du ministère de l''intérieur, programmation
+    du ministère.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: societe
+  question: societe-signes-religieux-universite
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : signes religieux, voile, signes
+    ou tenues.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: transport
+  question: transport-autoroutes-concedees-v2
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : autoroute, concession.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: transport
+  question: transport-petites-lignes-maintenues
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : petites lignes, lignes de
+    desserte fine.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: transport
+  question: transport-subventionner-fret-ferroviaire
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : fret.'
+- kind: NO_PERSONAL_POSITION
+  personality: gabriel-attal
+  theme: travail
+  question: travail-smic-au-dela-inflation
+  evidence:
+  - gabriel-attal-travail-001
+  note: 'Priorité au net par les charges, sans position sur le SMIC au-delà de l''inflation (travail-001). Termes
+    data:votes : salaire minimum, SMIC, salaire minimum de croissance.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: economie
+  question: economie-alleger-regles-entreprises
+  note: 'Vote contre PACTE non exploitable ; aucune déclaration trouvée. Termes data:votes : simplification, création
+    d''entreprise, PACTE, croissance et la transformation des entreprises.'
+- kind: PARTY_POSITION_ONLY
+  personality: fabien-roussel
+  theme: economie
+  question: economie-controle-rachats-etrangers
+  evidence:
+  - fabien-roussel-economie-006
+  note: 'Position du PCF seulement (economie-006). Termes data:votes : investissements étrangers, investisseurs
+    étrangers.'
+- kind: NO_PERSONAL_POSITION
+  personality: fabien-roussel
+  theme: economie
+  question: economie-supprimer-agences-etat
+  evidence:
+  - fabien-roussel-economie-007
+  note: 'Remplacement des ARS seulement (economie-007, ambigu). Termes data:votes : agences de l''État, opérateurs
+    de l''État, suppression d''agences, agence.'
+- kind: PARTY_POSITION_ONLY
+  personality: fabien-roussel
+  theme: environnement
+  question: environnement-calendrier-logements-mal-isoles
+  evidence:
+  - fabien-roussel-environnement-001
+  note: 'Approbation dans un cahier du PCF seulement (environnement-001) ; aucun vote nominatif sur le calendrier.
+    Termes data:votes : passoires thermiques, décence énergétique, performance énergétique, logements énergivores,
+    diagnostic de performance.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: environnement
+  question: environnement-taxe-carbone-importations
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : carbone aux frontières, taxe
+    carbone, ajustement carbone.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: fiscalite
+  question: fiscalite-baisse-prelevements-obligatoires
+  note: 'Hausses et baisses ciblées, rien sur le niveau total. Termes data:votes : prélèvements obligatoires, programmation
+    des finances publiques.'
+- kind: NO_PERSONAL_POSITION
+  personality: fabien-roussel
+  theme: fiscalite
+  question: fiscalite-reduire-droits-succession
+  evidence:
+  - fabien-roussel-fiscalite-001
+  - fabien-roussel-fiscalite-002
+  note: 'Réforme redistributive, sens ambigu (fiscalite-001, 002). Termes data:votes : droits de succession, droits
+    de mutation, succession, transmission.'
+- kind: NO_PERSONAL_POSITION
+  personality: fabien-roussel
+  theme: institutions
+  question: institutions-supprimer-senat
+  evidence:
+  - fabien-roussel-institutions-004
+  note: 'Seulement une « transformation démocratique » du Sénat (institutions-004). Termes data:votes : Sénat.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: justice
+  question: justice-comparution-immediate-mineurs
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : comparution immédiate, comparution
+    différée, justice des mineurs, délinquance des mineurs.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: justice
+  question: justice-peines-minimales-recidive
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : peines minimales, peine plancher,
+    peines planchers, récidive.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: justice
+  question: justice-sanction-financiere-parents
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : responsabilité parentale,
+    responsabilité des parents, autorité parentale, parents.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: numerique
+  question: numerique-assouplir-regles-ia
+  note: 'Orientation collective du PCF sur l''IA, rien sur les règles européennes. Termes data:votes : intelligence
+    artificielle.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: societe
+  question: societe-signes-religieux-universite
+  note: 'Aucune prise de position personnelle utilisable trouvée. Termes data:votes : signes religieux, voile, signes
+    ou tenues.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: fabien-roussel
+  theme: societe
+  question: societe-uniforme-ecole-publique
+  note: 'Opposition rapportée à Télématin (décembre 2023) sur un site comparateur seulement ; original non retrouvé.
+    Termes data:votes : uniforme, tenue unique.'
+signals: []

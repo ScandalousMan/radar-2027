@@ -1,0 +1,902 @@
+# Journal 2026-12-21-votes-lot-b-batho (spec 014, lot B).
+id: 2026-12-21-votes-lot-b-batho
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Spec 014 lot B (T010, T013) : pour les 54 questions publiées sans position de Delphine Batho, chercher un vote nominatif
+  puis des preuves personnelles ; relever les votes contredisant ses positions publiées. Aucune écriture dans les positions
+  ni les signalements.'
+startedAt: '2026-12-21'
+completedAt: '2026-12-21'
+state: completed
+scope:
+  personalities:
+  - delphine-batho
+  themes:
+  - agriculture
+  - defense
+  - democratie
+  - economie
+  - education
+  - energie
+  - fiscalite
+  - immigration
+  - institutions
+  - international
+  - justice
+  - numerique
+  - sante
+  - securite
+  - societe
+  - transport
+  - travail
+  questions:
+  - agriculture-prix-plancher-agricoles
+  - defense-dissuasion-protection-europe-v2
+  - defense-renoncer-modernisation-dissuasion
+  - democratie-champ-referendum-inchange
+  - democratie-referendum-exceptionnel
+  - democratie-referendum-initiative-citoyenne
+  - democratie-referendum-reserve-elus-v2
+  - economie-alleger-regles-entreprises
+  - economie-baisse-depense-publique
+  - economie-prix-energie-reglementes
+  - economie-supprimer-agences-etat
+  - education-postes-baisse-demographique
+  - education-salaires-enseignants-15-pourcent
+  - energie-accelerer-eolien-terrestre
+  - energie-petits-reacteurs-modulaires
+  - energie-suspendre-nouvelles-eoliennes
+  - fiscalite-baisse-impot-societes
+  - fiscalite-baisse-prelevements-obligatoires
+  - fiscalite-reduire-droits-succession
+  - immigration-ame-soins-urgents
+  - immigration-amende-sejour-irregulier
+  - immigration-asile-examen-hors-europe-v2
+  - immigration-condamnes-perte-titre-sejour
+  - immigration-prestations-duree-residence
+  - immigration-regroupement-familial-ressources
+  - immigration-regularisation-cinq-ans
+  - immigration-regularisation-metiers-tension
+  - immigration-supprimer-droit-du-sol
+  - immigration-titre-sejour-longue-duree
+  - immigration-visas-professions-qualifiees-v2
+  - institutions-proportionnelle-legislatives
+  - institutions-supprimer-senat
+  - international-primaute-loi-nationale-v2
+  - international-quitter-commandement-otan
+  - international-renegocier-traites-competences
+  - international-sortir-marche-europeen-electricite
+  - justice-arret-construction-prisons
+  - justice-comparution-immediate-mineurs
+  - justice-courtes-peines-alternatives
+  - justice-sanction-financiere-parents
+  - justice-supprimer-reductions-automatiques
+  - numerique-logiciels-libres-administration
+  - numerique-taxe-plateformes
+  - sante-hausse-franchises-medicales
+  - securite-hausse-effectifs-police
+  - securite-pouvoirs-polices-municipales
+  - societe-signes-religieux-universite
+  - societe-uniforme-ecole-publique
+  - transport-autoroutes-concedees-v2
+  - transport-concurrence-ferroviaire
+  - travail-duree-travail-accord-entreprise
+  - travail-retraite-62-ans
+  - travail-retraite-capitalisation
+  - travail-smic-au-dela-inflation
+queries:
+- at: '2026-12-21'
+  query: 'lecture du corpus : questions, positions, preuves, journaux Batho antérieurs, registre des sources'
+  category: EXISTING_CORPUS
+  tool: Bash
+- at: '2026-12-21'
+  query: 'agriculture-prix-plancher-agricoles : votes nominatifs, termes « prix plancher | prix planchers | rémunération des
+    agriculteurs | prix d''achat des produits agricoles »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'defense-dissuasion-protection-europe-v2 : votes nominatifs, termes « dissuasion | nucléaire militaire | programmation
+    militaire »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'defense-renoncer-modernisation-dissuasion : votes nominatifs, termes « dissuasion | nucléaire militaire | programmation
+    militaire »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'democratie-champ-referendum-inchange : votes nominatifs, termes « référendum | référendaire | initiative citoyenne
+    | article 11 »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'democratie-referendum-exceptionnel : votes nominatifs, termes « référendum | référendaire | initiative citoyenne
+    | article 11 »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'democratie-referendum-initiative-citoyenne : votes nominatifs, termes « référendum | référendaire | initiative citoyenne
+    | article 11 »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'democratie-referendum-reserve-elus-v2 : votes nominatifs, termes « référendum | référendaire | initiative citoyenne
+    | article 11 »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'economie-alleger-regles-entreprises : votes nominatifs, termes « simplification de la vie économique | croissance
+    et la transformation des entreprises | création d''entreprise | PACTE »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'economie-baisse-depense-publique : votes nominatifs, termes « dépense publique | programmation des finances publiques
+    »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'economie-prix-energie-reglementes : votes nominatifs, termes « tarifs réglementés | prix de l''électricité | bouclier
+    tarifaire | tarif réglementé | prix de l''énergie | nationalisation d''Électricité »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'economie-supprimer-agences-etat : votes nominatifs, termes « opérateurs de l''État | agences de l''État | suppression
+    des agences »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'education-postes-baisse-demographique : votes nominatifs, termes « postes d''enseignants | suppressions de postes
+    | classes »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'education-salaires-enseignants-15-pourcent : votes nominatifs, termes « rémunération des enseignants | salaire des
+    enseignants | enseignants »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'energie-accelerer-eolien-terrestre : votes nominatifs, termes « éolien | éolienne | énergies renouvelables »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'energie-petits-reacteurs-modulaires : votes nominatifs, termes « petits réacteurs | réacteurs modulaires | relance
+    du nucléaire | nucléaire »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'energie-suspendre-nouvelles-eoliennes : votes nominatifs, termes « éolien | éolienne | énergies renouvelables »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'fiscalite-baisse-impot-societes : votes nominatifs, termes « impôt sur les sociétés »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'fiscalite-baisse-prelevements-obligatoires : votes nominatifs, termes « prélèvements obligatoires | programmation
+    des finances »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'fiscalite-reduire-droits-succession : votes nominatifs, termes « succession | transmission »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'immigration-ame-soins-urgents : votes nominatifs, termes « aide médicale | soins urgents »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'immigration-amende-sejour-irregulier : votes nominatifs, termes « aide médicale | soins urgents »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'immigration-asile-examen-hors-europe-v2 : votes nominatifs, termes « asile | pays tiers »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'immigration-condamnes-perte-titre-sejour : votes nominatifs, termes « titre de séjour | carte de séjour | expulsion
+    | menace grave à l''ordre public »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'immigration-prestations-duree-residence : votes nominatifs, termes « prestations sociales | préférence nationale
+    | durée de résidence | allocations familiales aux étrangers »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'immigration-regroupement-familial-ressources : votes nominatifs, termes « regroupement familial »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'immigration-regularisation-cinq-ans : votes nominatifs, termes « régularisation | métiers en tension | sans titre
+    de séjour »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'immigration-regularisation-metiers-tension : votes nominatifs, termes « régularisation | métiers en tension | sans
+    titre de séjour »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'immigration-supprimer-droit-du-sol : votes nominatifs, termes « droit du sol | nationalité française | acquisition
+    de la nationalité | Mayotte »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'immigration-titre-sejour-longue-duree : votes nominatifs, termes « titre de séjour | carte de séjour | expulsion
+    | menace grave à l''ordre public »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'immigration-visas-professions-qualifiees-v2 : votes nominatifs, termes « visa | passeport talent | travailleurs
+    étrangers »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'institutions-proportionnelle-legislatives : votes nominatifs, termes « proportionnelle | mode de scrutin | élection
+    des députés »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'institutions-supprimer-senat : votes nominatifs, termes « Sénat »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'international-primaute-loi-nationale-v2 : votes nominatifs, termes « primauté | droit de l''Union européenne | souveraineté
+    nationale | supériorité »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'international-quitter-commandement-otan : votes nominatifs, termes « OTAN | alliance atlantique | commandement intégré
+    »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'international-renegocier-traites-competences : votes nominatifs, termes « traités européens | traité sur l''Union
+    | compétences de l''Union »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'international-sortir-marche-europeen-electricite : votes nominatifs, termes « marché européen de l''électricité
+    | marché de l''électricité »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'justice-arret-construction-prisons : votes nominatifs, termes « places de prison | pénitentiaire | programmation
+    et de réforme pour la justice | orientation et de programmation du ministère de la justice »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'justice-comparution-immediate-mineurs : votes nominatifs, termes « comparution immédiate | justice des mineurs |
+    mineurs délinquants | délinquance des mineurs | responsabilité des parents »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'justice-courtes-peines-alternatives : votes nominatifs, termes « courtes peines | peines alternatives | peine d''emprisonnement
+    »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'justice-sanction-financiere-parents : votes nominatifs, termes « comparution immédiate | justice des mineurs | mineurs
+    délinquants | délinquance des mineurs | responsabilité des parents »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'justice-supprimer-reductions-automatiques : votes nominatifs, termes « réductions de peine | réduction de peine
+    | confiance dans l''institution judiciaire »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'numerique-logiciels-libres-administration : votes nominatifs, termes « logiciel | souveraineté numérique | résilience
+    des infrastructures | République numérique »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'numerique-taxe-plateformes : votes nominatifs, termes « taxe sur les services numériques | plateformes numériques
+    | géants du numérique »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'sante-hausse-franchises-medicales : votes nominatifs, termes « franchise | franchises médicales | financement de
+    la sécurité sociale »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'securite-hausse-effectifs-police : votes nominatifs, termes « effectifs de police | gendarmerie | programmation
+    du ministère de l''intérieur | LOPMI »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'securite-pouvoirs-polices-municipales : votes nominatifs, termes « polices municipales | police municipale »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'societe-signes-religieux-universite : votes nominatifs, termes « signes religieux | université | séparatisme | principes
+    de la République »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'societe-uniforme-ecole-publique : votes nominatifs, termes « uniforme | tenue »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'transport-autoroutes-concedees-v2 : votes nominatifs, termes « autoroute | concessions autoroutières »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'transport-concurrence-ferroviaire : votes nominatifs, termes « ferroviaire | SNCF »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'travail-duree-travail-accord-entreprise : votes nominatifs, termes « durée du travail | 35 heures | accords d''entreprise
+    | dialogue social »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'travail-retraite-62-ans : votes nominatifs, termes « retraite | 62 ans »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'travail-retraite-capitalisation : votes nominatifs, termes « capitalisation | épargne retraite | fonds de pension
+    | PACTE »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: 'travail-smic-au-dela-inflation : votes nominatifs, termes « SMIC | salaire minimum | pouvoir d''achat »'
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (searchLeads)
+- at: '2026-12-21'
+  query: votes nominatifs, expression « revenu digne|revenu des agriculteurs|agriculteurs »
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (loadScrutins, filtre sur titre et dossier)
+- at: '2026-12-21'
+  query: votes nominatifs, expression « electricite de france|edf|tarifs reglementes »
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (loadScrutins, filtre sur titre et dossier)
+- at: '2026-12-21'
+  query: votes nominatifs, expression « moratoire|eolienne »
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (loadScrutins, filtre sur titre et dossier)
+- at: '2026-12-21'
+  query: votes nominatifs, expression « referendum »
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (loadScrutins, filtre sur titre et dossier)
+- at: '2026-12-21'
+  query: votes nominatifs, expression « mineurs delinquants »
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (loadScrutins, filtre sur titre et dossier)
+- at: '2026-12-21'
+  query: votes nominatifs, expression « nationalite|a mayotte »
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (loadScrutins, filtre sur titre et dossier)
+- at: '2026-12-21'
+  query: votes nominatifs, expression « glyphosate|neonicotino|bassines|retenues »
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (loadScrutins, filtre sur titre et dossier)
+- at: '2026-12-21'
+  query: votes nominatifs, expression « faibles emissions|libre-echange|mercosur|ceta »
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (loadScrutins, filtre sur titre et dossier)
+- at: '2026-12-21'
+  query: votes nominatifs, expression « abrogation de la retraite »
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (loadScrutins, filtre sur titre et dossier)
+- at: '2026-12-21'
+  query: votes nominatifs, expression « principes de la republique »
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (loadScrutins, filtre sur titre et dossier)
+- at: '2026-12-21'
+  query: votes nominatifs, expression « energie et au climat »
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (loadScrutins, filtre sur titre et dossier)
+- at: '2026-12-21'
+  query: votes nominatifs, expression « deserts medicaux|installation des medecins »
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (loadScrutins, filtre sur titre et dossier)
+- at: '2026-12-21'
+  query: votes nominatifs, expression « article 18 du PLFSS 2026 »
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (loadScrutins, filtre sur titre et dossier)
+- at: '2026-12-21'
+  query: votes nominatifs, expression « renouvellement de titres|sejour irregulier »
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (loadScrutins, filtre sur titre et dossier)
+- at: '2026-12-21'
+  query: votes nominatifs, expression « accord franco-algerien|hydroelectri|autoroutier|peage »
+  category: ASSEMBLEE_NATIONALE
+  tool: data:votes (loadScrutins, filtre sur titre et dossier)
+- at: '2026-12-21'
+  query: 'balayage des signataires « Batho » : PJL 1943 (immigration 2023), amendements en séance 1 à 800'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl + pdftotext
+- at: '2026-12-21'
+  query: 'balayage des signataires « Batho » : PJL 857 (immigration 2018), amendements 1 à 900'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl + pdftotext
+- at: '2026-12-21'
+  query: 'balayage des signataires « Batho » : PJL 851 (ferroviaire 2018), amendements 1 à 420'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl + pdftotext
+- at: '2026-12-21'
+  query: 'balayage des signataires « Batho » : PJL 3797 (principes de la République), amendements 1 à 2700'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl + pdftotext
+- at: '2026-12-21'
+  query: 'balayage des signataires « Batho » : PJL 1396 (justice 2018), amendements 1 à 1700'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl + pdftotext
+- at: '2026-12-21'
+  query: 'balayage des signataires « Batho » : PPL 628 (mineurs délinquants), amendements 1 à 150'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl + pdftotext
+- at: '2026-12-21'
+  query: 'balayage des signataires « Batho » : PJL 1907 (PLFSS 2026), amendements 1 à 2000'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl + pdftotext
+- at: '2026-12-21'
+  query: 'balayage des signataires « Batho » : PJL 917 (nucléaire 2023), amendements 1 à 700'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl + pdftotext
+- at: '2026-12-21'
+  query: 'balayage des signataires « Batho » : PJL 144 (pouvoir d’achat 2022), amendements 1 à 1100'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl + pdftotext
+- at: '2026-12-21'
+  query: 'balayage des signataires « Batho » : PJL 1779 (résilience et cybersécurité), amendements 1 à 500'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl + pdftotext
+- at: '2026-12-21'
+  query: 'PPL n° 959, 1154, 1352 ; PPL 2231, 211, 1905, 2010, 238 : recherche de la signature'
+  category: PARLIAMENTARY_ARCHIVES
+  tool: curl + pdftotext
+- at: '2026-12-21'
+  query: Delphine Batho ouverture à la concurrence ferroviaire 2018
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Delphine Batho loi immigration 2023 vote préférence nationale communiqué
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Delphine Batho dissuasion nucléaire Europe 2025 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Delphine Batho prix planchers agriculteurs
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Batho petits réacteurs modulaires SMR
+  category: PARLIAMENTARY_ARCHIVES
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Delphine Batho retraite 62 ans abroger réforme
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Delphine Batho scrutin proportionnel proposition de loi
+  category: PARLIAMENTARY_ARCHIVES
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Delphine Batho franchises médicales
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Delphine Batho aide médicale de l’État
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Delphine Batho comparution immédiate mineurs vote
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Delphine Batho moratoire éolien
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Delphine Batho simplification de la vie économique vote explication
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Delphine Batho programmation des finances publiques dépense vote
+  category: PARLIAMENTARY_ARCHIVES
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Delphine Batho résilience cybersécurité logiciels libres amendement
+  category: ASSEMBLEE_NATIONALE
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Delphine Batho 2026 entretien SMIC retraite référendum OTAN programme
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-21'
+  query: Delphine Batho voile université laïcité
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+categoriesExplored:
+- ASSEMBLEE_NATIONALE
+- EXISTING_CORPUS
+- NATIONAL_MEDIA
+- PARLIAMENTARY_ARCHIVES
+categoriesNotExplored:
+- category: SOCIAL_MEDIA
+  reason: comptes sous authentification
+- category: TV_RADIO_DEBATES
+  reason: enregistrements non transcrits
+- category: PERSONAL_SITE
+  reason: déjà lu en entier par la mission du 2026-12-05 (cache), non relancé
+exhaustive: false
+sourcesConsulted:
+- url: https://www.assemblee-nationale.fr/dyn/16/textes/l16b0959_proposition-loi.pdf
+  title: 'PPL n° 959 (article 11) : l''âge légal de départ à la retraite ne peut être fixé au-delà de 62 ans'
+  outcome: retained
+  source: delphine-batho-ppl-n-959-article-11-l-age-legal-de-depart-a-la-retraite-ne
+- url: https://www.assemblee-nationale.fr/dyn/16/textes/l16b1154_proposition-loi.pdf
+  title: 'PPL n° 1154 : abroger le décalage de l''âge légal de 62 à 64 ans'
+  outcome: retained
+  source: delphine-batho-ppl-n-1154-abroger-le-decalage-de-l-age-legal-de-62-a-64-ans
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/2257#liste-nominative
+  title: 'Scrutin n° 2257, liste nominative : résolution visant à abroger la réforme des retraites de 2023'
+  outcome: retained
+  source: delphine-batho-scrutin-n-2257-liste-nominative-resolution-visant-a-abroger
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/217
+  title: 'Assemblée nationale, scrutin n° 217 (17e législature) : proposition de loi annulant les dernières réformes des retraites'
+  outcome: retained
+  source: gabriel-attal-assemblee-nationale-scrutin-n-217-17e-legislature-propositio
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/0851/AN/133.pdf
+  title: Amendement n° 133 au projet de loi pour un nouveau pacte ferroviaire
+  outcome: retained
+  source: delphine-batho-amendement-n-133-au-projet-de-loi-pour-un-nouveau-pacte-ferr
+- url: https://www.assemblee-nationale.fr/dyn/15/scrutins/942
+  title: 'Assemblée nationale, scrutin n° 942 (15e législature) : nouveau pacte ferroviaire, texte de la commission mixte
+    paritaire'
+  outcome: retained
+  source: gabriel-attal-assemblee-nationale-scrutin-n-942-15e-legislature-nouveau-pa
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/1624#liste-nominative
+  title: 'Scrutin n° 1624, liste nominative : PPL justice des mineurs délinquants et de leurs parents (CMP)'
+  outcome: retained
+  source: delphine-batho-scrutin-n-1624-liste-nominative-ppl-justice-des-mineurs-deli
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/3598#liste-nominative
+  title: 'Scrutin n° 3598, liste nominative : suppression de l''article 18 du PLFSS 2026'
+  outcome: retained
+  source: delphine-batho-scrutin-n-3598-liste-nominative-suppression-de-l-article-18
+- url: https://reporterre.net/Delphine-Batho-La-decroissance-est-le-seul-projet-politique-reellement-alternatif
+  title: 'Delphine Batho : « La décroissance est le seul projet politique réellement alternatif » (Reporterre, primaire écologiste
+    2021)'
+  outcome: retained
+  source: delphine-batho-reporterre-2021-09
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/0857/AN/356.pdf
+  title: Amendement n° 356, projet de loi immigration et droit d'asile (2018)
+  outcome: retained
+  source: delphine-batho-amendement-n-356-projet-de-loi-immigration-et-droit-d-asile
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/0443/CION-DVP/CD930.pdf
+  title: Amendement n° CD930 (suppression de l'article 1er CA, avis conforme des ABF pour l'éolien terrestre, projet de loi
+    accélération des énergies renouvelables) (Assemblée nationale, cosigné par Mme Batho)
+  outcome: retained
+  source: delphine-batho-amendement-n-cd930-suppression-de-l-article-1er-ca-avis-conf
+- url: https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QG3077.pdf
+  title: Question au Gouvernement n° 3077 de Mme Delphine Batho (LOPPSI 2, suppressions de postes de policiers et gendarmes),
+    JO du 16 mars 2011
+  outcome: retained
+  source: delphine-batho-question-au-gouvernement-n-3077-de-mme-delphine-batho-loppsi
+- url: https://reporterre.net/Delphine-Batho-Je-ne-multiplie-pas-les-candidatures-a-gauche-je-suis-la-seule-candidate-de-l-ecologie
+  title: 'Delphine Batho : « Je ne multiplie pas les candidatures à gauche, je suis la seule candidate de l’écologie » (Reporterre)'
+  outcome: retained
+  source: delphine-batho-reporterre-2026-10
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/0851/AN/165.pdf
+  title: Amendement n° 165 au projet de loi pour un nouveau pacte ferroviaire
+  outcome: retained
+  source: delphine-batho-amendement-n-165-au-projet-de-loi-pour-un-nouveau-pacte-ferr
+- url: https://www.assemblee-nationale.fr/dyn/17/textes/l17t0111_texte-adopte-seance.pdf
+  title: 'Texte adopté n° 111 (CMP) : autorité de la justice à l''égard des mineurs délinquants et de leurs parents'
+  outcome: retained
+  source: delphine-batho-texte-adopte-n-111-cmp-autorite-de-la-justice-a-l-egard-des
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/0917/AN/3.pdf
+  title: Amendement n° 3, projet de loi accélération du nucléaire (2023)
+  outcome: retained
+  source: delphine-batho-amendement-n-3-projet-de-loi-acceleration-du-nucleaire-2023
+- url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b1907_projet-loi.pdf
+  title: 'PLFSS 2026 (n° 1907), texte déposé : article 18 (franchises et participations forfaitaires)'
+  outcome: retained
+  source: delphine-batho-plfss-2026-n-1907-texte-depose-article-18-franchises-et-part
+- url: https://www.politis.fr/articles/2023/12/nupes-unie-face-a-la-loi-immigration-darmanin-la-gauche-reve-de-recoller-les-morceaux/
+  title: Politis, loi immigration 2023
+  outcome: rejected
+  reason: propos sur la motion de rejet (procédure), ne porte sur aucune mesure des questions
+- url: https://datan.fr/votes/legislature-16/vote_3213
+  title: Datan, scrutin 16/3213
+  outcome: rejected
+  reason: agrégation secondaire, piste seulement
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/2257
+  title: Page de scrutin sans liste (stub de 234 caractères enregistré, non cité)
+  outcome: rejected
+  reason: liste des votes absente du texte téléchargé ; remplacée par la version liste nominative
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/1624
+  title: Page de scrutin sans liste (stub enregistré, non cité)
+  outcome: rejected
+  reason: liste des votes absente du texte téléchargé
+- url: https://www.assemblee-nationale.fr/16/pdf/propositions/pion2231.pdf
+  title: PPL n° 2231 (prix planchers)
+  outcome: rejected
+  reason: Delphine Batho absente des signataires
+evidenceAdded: &id001
+- delphine-batho-travail-003
+- delphine-batho-travail-004
+- delphine-batho-travail-005
+- delphine-batho-travail-006
+- delphine-batho-transport-002
+- delphine-batho-transport-003
+- delphine-batho-justice-002
+- delphine-batho-justice-003
+- delphine-batho-sante-002
+- delphine-batho-democratie-001
+- delphine-batho-immigration-002
+- delphine-batho-energie-010
+- delphine-batho-securite-004
+- delphine-batho-defense-006
+- delphine-batho-economie-005
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: delphine-batho-immigration-001
+  note: preuve antérieure sur la même question, non dupliquée
+- evidence: delphine-batho-economie-002
+  note: preuve antérieure sur la même question, non dupliquée
+- evidence: delphine-batho-international-001
+  note: preuve antérieure sur la même question, non dupliquée
+- evidence: delphine-batho-energie-005
+  note: preuve antérieure sur la même question, non dupliquée
+- evidence: delphine-batho-energie-006
+  note: preuve antérieure sur la même question, non dupliquée
+- evidence: delphine-batho-transport-001
+  note: preuve antérieure sur la même question, non dupliquée
+- evidence: delphine-batho-energie-007
+  note: preuve antérieure sur la même question, non dupliquée
+- evidence: delphine-batho-securite-003
+  note: preuve antérieure sur la même question, non dupliquée
+- evidence: delphine-batho-energie-008
+  note: preuve antérieure sur la même question, non dupliquée
+- evidence: delphine-batho-energie-009
+  note: preuve antérieure sur la même question, non dupliquée
+verified: *id001
+toVerify:
+- censure éventuelle par le Conseil constitutionnel d’articles de la loi sur les mineurs délinquants (non vérifiée)
+- 'vote en première lecture ferroviaire (15/477) : liste nominative non relue, sens tiré des archives data:votes'
+- 'scrutins 17/6736 et 7905 : voir sources déjà enregistrées pour 7905 ; 6736 non ouvert'
+contradictions:
+- evidence:
+  - delphine-batho-travail-006
+  - delphine-batho-travail-003
+  note: Vote contre la PPL RN d’annulation des réformes (17/217, 2024-10-31) alors qu’elle cosigne le plafond à 62 ans (2023)
+    et vote l’abrogation (2025). Aucune explication de vote relevée.
+gaps:
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: agriculture
+  question: agriculture-prix-plancher-agricoles
+  note: 'Aucun vote nominatif (pas de vote d''elle retrouvé sur la PPL n° 2231) ; PPL n° 2231 sans sa signature. Termes data:votes
+    : prix plancher, prix planchers, rémunération des agriculteurs, prix d''achat des produits agricoles.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: defense
+  question: defense-dissuasion-protection-europe-v2
+  note: 'Les votes LPM 2018, 2023, 2026 portent sur des programmations globales ; aucun propos sur la protection nucléaire
+    des partenaires européens. Termes data:votes : dissuasion, nucléaire militaire, programmation militaire.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: defense
+  question: defense-renoncer-modernisation-dissuasion
+  note: 'Vote pour l''actualisation de la LPM et déclaration globale (defense-006, ambigu) : aucune valeur suggérée ; à arbitrer.
+    Termes data:votes : dissuasion, nucléaire militaire, programmation militaire.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: democratie
+  question: democratie-champ-referendum-inchange
+  note: 'Aucun propos sur le champ de l''article 11. Termes data:votes : référendum, référendaire, initiative citoyenne, article
+    11.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: democratie
+  question: democratie-referendum-initiative-citoyenne
+  note: 'Seul vote : scrutin 15/1712 (contre la motion de renvoi en commission d''une PPL constitutionnelle sur le RIC), vote
+    de procédure non retenu. Termes data:votes : référendum, référendaire, initiative citoyenne, article 11.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: democratie
+  question: democratie-referendum-reserve-elus-v2
+  note: 'Aucun vote ni propos sur l''auteur du déclenchement. Termes data:votes : référendum, référendaire, initiative citoyenne,
+    article 11.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: economie
+  question: economie-alleger-regles-entreprises
+  note: 'Votes contre le PJL de simplification (17/2458, 17/6184), texte à objets multiples ; propos ambigu (economie-005).
+    Aucune valeur. Termes data:votes : simplification de la vie économique, croissance et la transformation des entreprises,
+    création d''entreprise, PACTE.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: economie
+  question: economie-baisse-depense-publique
+  note: 'Votes contre les LPFP 2017 (15/183) et 2022 (16/361) : textes globaux, motif individuel non documenté. En 2021 elle
+    récuse le PIB comme base de programmation, sans se prononcer sur le niveau de dépense. Termes data:votes : dépense publique,
+    programmation des finances publiques.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: economie
+  question: economie-supprimer-agences-etat
+  note: 'Aucun vote au titre pertinent ; aucune preuve personnelle nouvelle. Termes data:votes : opérateurs de l''État, agences
+    de l''État, suppression des agences.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: education
+  question: education-postes-baisse-demographique
+  note: 'Aucun vote au titre pertinent ; aucune preuve personnelle nouvelle. Termes data:votes : postes d''enseignants, suppressions
+    de postes, classes.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: education
+  question: education-salaires-enseignants-15-pourcent
+  note: 'Aucun vote au titre pertinent. Termes data:votes : rémunération des enseignants, salaire des enseignants, enseignants.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: energie
+  question: energie-petits-reacteurs-modulaires
+  note: 'Votes contre les lois de 2023-2024 sur le nucléaire et cosignature de la suppression de l''article 1er (amendement
+    n° 3, 2023) : relance et procédures, pas le financement des SMR. Non déduit. Termes data:votes : petits réacteurs, réacteurs
+    modulaires, relance du nucléaire, nucléaire.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: fiscalite
+  question: fiscalite-baisse-impot-societes
+  note: 'Aucun vote au titre pertinent ; aucune preuve personnelle nouvelle. Termes data:votes : impôt sur les sociétés.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: fiscalite
+  question: fiscalite-baisse-prelevements-obligatoires
+  note: 'Mêmes votes globaux sur les LPFP ; rien sur le niveau des prélèvements. Termes data:votes : prélèvements obligatoires,
+    programmation des finances.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: fiscalite
+  question: fiscalite-reduire-droits-succession
+  note: 'Aucun vote au titre pertinent ; aucune preuve personnelle nouvelle. Termes data:votes : succession, transmission.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-ame-soins-urgents
+  note: 'Aucun vote ni amendement sur l''AME retrouvé. Termes data:votes : aide médicale, soins urgents.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-amende-sejour-irregulier
+  note: 'Cosignature 2018 n° 336 : peine d''emprisonnement et retenue, pas l''amende. Vote contre le texte CMP 2023 : global.
+    Termes data:votes : aide médicale, soins urgents.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-asile-examen-hors-europe-v2
+  note: 'Amendements 2018 sur l''asile sans examen hors UE. Termes data:votes : asile, pays tiers.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-condamnes-perte-titre-sejour
+  note: 'Scrutin 17/218 (suppression de l''article facilitant l''expulsion) : expulsion, pas retrait du titre après une peine
+    ferme. Termes data:votes : titre de séjour, carte de séjour, expulsion, menace grave à l''ordre public.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-prestations-duree-residence
+  note: 'Vote contre la CMP 2023 (16/3213), texte global : non utilisé. Motion de rejet 16/3203 : elle n''a pas suivi son
+    groupe, vote de procédure. Termes data:votes : prestations sociales, préférence nationale, durée de résidence, allocations
+    familiales aux étrangers.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-regroupement-familial-ressources
+  note: 'Amendements 2018 sur la réunification des réfugiés seulement ; vote 2023 global. Termes data:votes : regroupement
+    familial.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-supprimer-droit-du-sol
+  note: 'Votes sur Mayotte : loi d''urgence, hors sujet ; vote 2023 global. Termes data:votes : droit du sol, nationalité
+    française, acquisition de la nationalité, Mayotte.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-titre-sejour-longue-duree
+  note: 'Aucun vote ni amendement sur la délivrance de titres longue durée. Termes data:votes : titre de séjour, carte de
+    séjour, expulsion, menace grave à l''ordre public.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-visas-professions-qualifiees-v2
+  note: 'Aucun vote isolé sur le passeport talent. Termes data:votes : visa, passeport talent, travailleurs étrangers.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: institutions
+  question: institutions-proportionnelle-legislatives
+  note: 'En 2021 elle veut « changer le mode d''élection du Parlement » sans dire proportionnelle ; PPL n° 211, 1905 et 2010
+    sans sa signature. Termes data:votes : proportionnelle, mode de scrutin, élection des députés.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: institutions
+  question: institutions-supprimer-senat
+  note: 'Aucun vote au titre pertinent ; aucune preuve personnelle nouvelle. Termes data:votes : Sénat.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: international
+  question: international-primaute-loi-nationale-v2
+  note: '17/1203 (adaptation au droit de l''UE) : transposition, hors sujet. Termes data:votes : primauté, droit de l''Union
+    européenne, souveraineté nationale, supériorité.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: international
+  question: international-quitter-commandement-otan
+  note: 'Aucun vote nominatif. Termes data:votes : OTAN, alliance atlantique, commandement intégré.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: international
+  question: international-renegocier-traites-competences
+  note: 'Aucun vote au titre pertinent ; aucune preuve personnelle nouvelle. Termes data:votes : traités européens, traité
+    sur l''Union, compétences de l''Union.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: justice
+  question: justice-arret-construction-prisons
+  note: 'Aucun amendement signé sur la loi justice 2018 (n° 1396). Termes data:votes : places de prison, pénitentiaire, programmation
+    et de réforme pour la justice, orientation et de programmation du ministère de la justice.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: justice
+  question: justice-courtes-peines-alternatives
+  note: 'Aucun amendement signé sur la loi justice 2018. Termes data:votes : courtes peines, peines alternatives, peine d''emprisonnement.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: justice
+  question: justice-supprimer-reductions-automatiques
+  note: 'Aucun amendement signé sur la loi justice 2018. Termes data:votes : réductions de peine, réduction de peine, confiance
+    dans l''institution judiciaire.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: numerique
+  question: numerique-logiciels-libres-administration
+  note: 'Vote pour l''ensemble de la loi résilience (17/9916), sans priorité au logiciel libre ; aucun amendement d''elle
+    en séance (n° 1779). Termes data:votes : logiciel, souveraineté numérique, résilience des infrastructures, République
+    numérique.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: numerique
+  question: numerique-taxe-plateformes
+  note: 'Aucun vote au titre pertinent ; aucune preuve personnelle nouvelle. Termes data:votes : taxe sur les services numériques,
+    plateformes numériques, géants du numérique.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: societe
+  question: societe-signes-religieux-universite
+  note: 'Abstention sur la loi principes de la République (15/3421) : une abstention seule ne vaut rien ; aucun amendement
+    signé (n° 3797). Termes data:votes : signes religieux, université, séparatisme, principes de la République.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: societe
+  question: societe-uniforme-ecole-publique
+  note: 'Aucun vote au titre pertinent ; aucune preuve personnelle nouvelle. Termes data:votes : uniforme, tenue.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: travail
+  question: travail-duree-travail-accord-entreprise
+  note: 'Votes contre les ordonnances travail 2017 (15/49, 106, 314) : dialogue social, pas la durée légale au-delà de 35
+    h. Termes data:votes : durée du travail, 35 heures, accords d''entreprise, dialogue social.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: travail
+  question: travail-retraite-capitalisation
+  note: 'Aucun vote nominatif sur la capitalisation. Termes data:votes : capitalisation, épargne retraite, fonds de pension,
+    PACTE.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: travail
+  question: travail-smic-au-dela-inflation
+  note: 'Aucun amendement SMIC signé sur la loi pouvoir d''achat 2022 ; votes d''ensemble hors sujet. Termes data:votes :
+    SMIC, salaire minimum, pouvoir d''achat.'
+signals: []

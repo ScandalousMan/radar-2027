@@ -1,0 +1,550 @@
+# Journal de mission, spec 014 lot B, mission C.
+
+id: 2026-12-21-votes-lot-b-nda-melenchon-le-pen
+mode: COMPARISON
+author: claude
+model: sonnet
+request: 'Spec 014, lot B, mission C (T012 et T013) : positions manquantes de Dupont-Aignan (16), Mélenchon (16)
+  et Le Pen (7), votes nominatifs d’abord, puis sources primaires ; votes contraires aux positions publiées.'
+startedAt: 2026-12-21
+completedAt: 2026-12-21
+state: completed
+scope:
+  personalities:
+  - nicolas-dupont-aignan
+  - jean-luc-melenchon
+  - marine-le-pen
+  themes:
+  - agriculture
+  - defense
+  - economie
+  - education
+  - energie
+  - immigration
+  - institutions
+  - international
+  - justice
+  - numerique
+  - sante
+  - securite
+  - societe
+  - transport
+  - travail
+  questions:
+  - agriculture-pesticides-moitie-2030
+  - agriculture-retenues-eau-irrigation
+  - defense-armes-ukraine
+  - defense-reduire-budget-armees
+  - defense-renoncer-modernisation-dissuasion
+  - economie-reduire-nombre-fonctionnaires
+  - education-postes-baisse-demographique
+  - energie-supprimer-aides-solaire-eolien
+  - environnement-taxe-carbone-importations
+  - fiscalite-baisse-impot-societes
+  - fiscalite-reduire-allegements-cotisations
+  - immigration-amende-sejour-irregulier
+  - immigration-asile-examen-hors-europe-v2
+  - immigration-condamnes-perte-titre-sejour
+  - immigration-prestations-duree-residence
+  - immigration-regroupement-familial-ressources
+  - immigration-titre-sejour-longue-duree
+  - institutions-supprimer-senat
+  - international-aide-developpement-0-7
+  - justice-arret-construction-prisons
+  - justice-comparution-immediate-mineurs
+  - justice-peines-minimales-recidive
+  - justice-sanction-financiere-parents
+  - numerique-assouplir-regles-ia
+  - sante-centres-sante-publics
+  - sante-hausse-franchises-medicales
+  - sante-regulation-installation-medecins
+  - securite-pouvoirs-polices-municipales
+  - securite-reconnaissance-faciale-police
+  - societe-signes-religieux-universite
+  - societe-uniforme-ecole-publique
+  - transport-subventionner-fret-ferroviaire
+  - travail-durcir-indemnisation-chomage
+  - travail-duree-travail-accord-entreprise
+queries:
+- at: 2026-12-21
+  query: lecture de la liste du lot, de la spec 014, des preuves, positions et sources des trois personnalités ;
+    grep des textes en cache
+  category: EXISTING_CORPUS
+  tool: Bash
+- at: 2026-12-21
+  query: pnpm data:votes search --candidate jean-luc-melenchon --term Ukraine
+  category: ASSEMBLEE_NATIONALE
+  tool: Bash
+- at: 2026-12-21
+  query: 'recherche de titres dans les votes nominatifs de nicolas-dupont-aignan (archives .cache/scrutins, mêmes
+    identifiants que data:votes) : pesticid|phytopharma|néonicotinoïde|Duplomb|alimentation saine ; retenue|stockage
+    de l eau|irrigation ; fonctionnaire|fonction publique ; enseignant ; carbone|MACF|aux frontières ; allègement|cotisations
+    ; titre de séjour|immigration|asile ; aide publique au développement|développement solidaire ; comparution immédiate|mineurs|délinquant
+    ; santé|soins|médecin|franchise ; chômage|assurance|emploi|travail ; ferroviaire|fret|SNCF|mobilités ; intelligence
+    artificielle|numérique ; finances|programmation'
+  category: ASSEMBLEE_NATIONALE
+  tool: script Python
+- at: 2026-12-21
+  query: 'recherche de titres dans les votes nominatifs de jean-luc-melenchon (archives .cache/scrutins, mêmes identifiants
+    que data:votes) : Ukraine ; programmation militaire|défense|dissuasion|nucléaire ; éolien|solaire|photovoltaïque|renouvelable
+    ; impôt sur les sociétés ; séjour irrégulier|immigration|asile|regroupement ; Sénat|constitutionnelle ; prison|pénitentiaire|justice
+    ; récidive|peine ; parents|délinquant ; police municipale|sécurité globale ; principes de la République|religieux
+    ; loi de finances'
+  category: ASSEMBLEE_NATIONALE
+  tool: script Python
+- at: 2026-12-21
+  query: 'recherche de titres dans les votes nominatifs de marine-le-pen (archives .cache/scrutins, mêmes identifiants
+    que data:votes) : fonction publique|fonctionnaire|emplois publics ; intelligence artificielle|numérique ; centres
+    de santé|accès aux soins|désert ; franchise ; installation|médecin ; reconnaissance faciale|jeux Olympiques|vidéoprotection|sécurité
+    globale ; ferroviaire|fret|SNCF ; méga-bassines|récidive|allègements'
+  category: ASSEMBLEE_NATIONALE
+  tool: script Python
+- at: 2026-12-21
+  query: pages des scrutins et des amendements visés (PLF, LPM, loi immigration, principes de la République, sécurité
+    globale, justice, PLFSS 2026) ; JSON open data des amendements des textes 911, 765, 857, 1396 et 3527 filtrés
+    sur la signature PA2150
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: 2026-12-21
+  query: 'API WordPress debout-la-france.fr : franchises médicales, assurance chômage, fonctionnaires, 35 heures,
+    fret ferroviaire, bassines, néonicotinoïdes, irrigation, aide au développement, comparution immédiate, mineurs
+    délinquants, intelligence artificielle, centres de santé, liberté d’installation, enseignants, taxe carbone,
+    titre de séjour'
+  category: PARTY_SITE
+  tool: curl
+- at: 2026-12-21
+  query: Dupont-Aignan franchises médicales doublement 2025
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-21
+  query: Dupont-Aignan assurance chômage réforme 2024
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-21
+  query: Dupont-Aignan fonctionnaires supprimer postes ou recruter
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: 2026-12-21
+  query: Dupont-Aignan retenues d’eau bassines irrigation
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-21
+  query: Dupont-Aignan loi Duplomb pesticides acétamipride
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-21
+  query: Dupont-Aignan 35 heures accord d’entreprise
+  category: CAMPAIGN_SITE
+  tool: WebSearch
+- at: 2026-12-21
+  query: Dupont-Aignan 0,7 % aide publique au développement
+  category: ASSEMBLEE_NATIONALE
+  tool: WebSearch
+- at: 2026-12-21
+  query: Dupont-Aignan titre de séjour carte de résident
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-21
+  query: Dupont-Aignan comparution immédiate mineurs
+  category: ASSEMBLEE_NATIONALE
+  tool: WebSearch
+- at: 2026-12-21
+  query: Dupont-Aignan trop de fonctionnaires Sud Radio
+  category: TV_RADIO_DEBATES
+  tool: WebSearch
+- at: 2026-12-21
+  query: Dupont-Aignan installation des médecins désert médical
+  category: ASSEMBLEE_NATIONALE
+  tool: WebSearch
+- at: 2026-12-21
+  query: Dupont-Aignan néonicotinoïdes betteraves abstention
+  category: FACT_CHECKING
+  tool: WebSearch
+- at: 2026-12-21
+  query: Dupont-Aignan fret ferroviaire train des primeurs
+  category: REGIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-21
+  query: Mélenchon livraisons d’armes Ukraine 2025 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-21
+  query: Mélenchon Politico Ukraine armes longue portée
+  category: PRESS_AGENCIES
+  tool: WebSearch
+- at: 2026-12-21
+  query: Mélenchon budget militaire réarmement
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-21
+  query: Mélenchon émeutes 2023 amendes aux parents
+  category: TV_RADIO_DEBATES
+  tool: WebSearch
+- at: 2026-12-21
+  query: Mélenchon prestations sociales cinq ans de résidence
+  category: PERSONAL_SITE
+  tool: WebSearch
+- at: 2026-12-21
+  query: Mélenchon double peine titre de séjour
+  category: HISTORICAL_ARCHIVES
+  tool: WebSearch
+- at: 2026-12-21
+  query: Mélenchon asile centres hors Union européenne Albanie
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-21
+  query: Marine Le Pen reconnaissance faciale temps réel
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-21
+  query: Marine Le Pen IA Act réglementation européenne
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: 2026-12-21
+  query: Marine Le Pen IA Act débat BFMTV 4 décembre 2026 reconnaissance faciale
+  category: TV_RADIO_DEBATES
+  tool: WebSearch
+- at: 2026-12-21
+  query: Marine Le Pen fret ferroviaire ferroutage 2022
+  category: CAMPAIGN_SITE
+  tool: WebSearch
+- at: 2026-12-21
+  query: Marine Le Pen 223 000 fonctionnaires contre-budget
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-21
+  query: Marine Le Pen centres de santé installation médecins
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: 2026-12-21
+  query: Marine Le Pen franchises médicales doublement
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-21
+  query: Marine Le Pen liberté d’installation des médecins
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: 2026-12-21
+  query: Marine Le Pen suppression de postes fonctionnaires décembre 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+categoriesExplored:
+- ASSEMBLEE_NATIONALE
+- CAMPAIGN_SITE
+- EXISTING_CORPUS
+- FACT_CHECKING
+- FULL_INTERVIEWS
+- HISTORICAL_ARCHIVES
+- NATIONAL_MEDIA
+- PARTY_SITE
+- PERSONAL_SITE
+- PRESS_AGENCIES
+- REGIONAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+- TV_RADIO_DEBATES
+categoriesNotExplored:
+- category: SOCIAL_MEDIA
+  reason: X sous authentification.
+- category: ORIGINAL_VIDEOS
+  reason: Aucune écoute possible ; débat BFMTV du 4 décembre 2026 connu par comptes rendus.
+- category: SENAT
+  reason: Mandat sénatorial de Mélenchon (avant 2010) non recherché.
+- category: EUROPEAN_PARLIAMENT
+  reason: Votes européens non recherchés (hors périmètre de la spec).
+exhaustive: false
+sourcesConsulted:
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/0765/AN/27.pdf
+  title: Amendement n° 27 (LFI) à l'article 2 du projet de LPM 2019-2025, cosigné par J.-L. Mélenchon
+  outcome: retained
+  source: jean-luc-melenchon-amendement-n-27-lfi-a-l-article-2-du-projet-de-lpm-2019-2025
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/0911/AN/1272.pdf
+  title: Amendement n° 1272 (LFI) à l'article 5 du projet de loi constitutionnelle, cosigné par J.-L. Mélenchon
+  outcome: retained
+  source: jean-luc-melenchon-amendement-n-1272-lfi-a-l-article-5-du-projet-de-loi-constit
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/1396/AN/279.pdf
+  title: Amendement n° 279 (LFI) au projet de loi de programmation 2018-2022 pour la justice, cosigné par J.-L.
+    Mélenchon
+  outcome: retained
+  source: jean-luc-melenchon-amendement-n-279-lfi-au-projet-de-loi-de-programmation-2018
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/3527/AN/737.pdf
+  title: Amendement n° 737 (LFI) à l'article 1er de la proposition de loi sécurité globale, cosigné par J.-L. Mélenchon
+  outcome: retained
+  source: jean-luc-melenchon-amendement-n-737-lfi-a-l-article-1er-de-la-proposition-de-lo
+- url: https://questions.assemblee-nationale.fr/dyn/15/scrutins/478
+  title: Scrutin n° 478, votes nominatifs (page officielle, texte copié)
+  outcome: retained
+  source: jean-luc-melenchon-scrutin-n-478-votes-nominatifs-page-officielle-texte-copie
+- url: https://questions.assemblee-nationale.fr/dyn/15/scrutins/3351
+  title: Scrutin n° 3351, votes nominatifs (page officielle, texte copié)
+  outcome: retained
+  source: jean-luc-melenchon-scrutin-n-3351-votes-nominatifs-page-officielle-texte-copie
+- url: https://questions.assemblee-nationale.fr/dyn/15/scrutins/3352
+  title: Scrutin n° 3352, votes nominatifs (page officielle, texte copié)
+  outcome: retained
+  source: jean-luc-melenchon-scrutin-n-3352-votes-nominatifs-page-officielle-texte-copie
+- url: https://www.debout-la-france.fr/actualite/reforme-de-lassurance-chomage-le-gouvernement-punit-tous-les-chomeurs-plutot-que-de-lutter/
+  title: 'Réforme de l''assurance chômage : le Gouvernement punit tous les chômeurs (communiqué signé N. Dupont-Aignan)'
+  outcome: retained
+  source: nicolas-dupont-aignan-reforme-de-l-assurance-chomage-le-gouvernement-punit-tous-le
+- url: https://www.debout-la-france.fr/actualite/reforme-de-lassurance-chomage-provocation-ou-inconscience/
+  title: 'Réforme de l''assurance chômage : provocation ou inconscience ? (communiqué de N. Dupont-Aignan)'
+  outcome: retained
+  source: nicolas-dupont-aignan-reforme-de-l-assurance-chomage-provocation-ou-inconscience-c
+- url: https://www.debout-la-france.fr/actualite/pourquoi-je-vote-la-motion-de-censure-%c2%b7-assemblee-nationale-05-02-24/
+  title: « Pourquoi je vote la motion de censure ! », intervention de N. Dupont-Aignan à l'Assemblée
+  outcome: retained
+  source: nicolas-dupont-aignan-pourquoi-je-vote-la-motion-de-censure-intervention-de-n-dupo
+- url: https://questions.assemblee-nationale.fr/dyn/16/scrutins/830
+  title: Scrutin n° 830, votes nominatifs (page officielle, texte copié)
+  outcome: retained
+  source: nicolas-dupont-aignan-scrutin-n-830-votes-nominatifs-page-officielle-texte-copie
+- url: https://questions.assemblee-nationale.fr/dyn/17/scrutins/3598
+  title: Scrutin n° 3598, votes nominatifs (page officielle, texte copié)
+  outcome: retained
+  source: marine-le-pen-scrutin-n-3598-votes-nominatifs-page-officielle-texte-copie
+- url: https://www.ambitionsante2027.com/questions-aux-candidats/marine-le-pen
+  title: Ambition Santé (FHF), 5 questions à Marine Le Pen, campagne présidentielle 2022
+  outcome: retained
+  source: marine-le-pen-ambition-sante-fhf-5-questions-a-marine-le-pen-campagne-pres
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/1290/AN/227.pdf
+  title: 'Amendement n° 227 (RN) au projet de loi (n° 1290), cosigné par Mme Le Pen : fret ferroviaire'
+  outcome: retained
+  source: marine-le-pen-amendement-n-227-rn-au-projet-de-loi-n-1290-cosigne-par-mme
+- url: https://www.clubic.com/actualite-642916-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentielle.html
+  title: Quelle IA souveraine veulent les candidats à la présidentielle ? (Clubic)
+  outcome: retained
+  source: marine-le-pen-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentiel
+- url: https://www.banquedesterritoires.fr/sites/default/files/2022-03/Integrales_reponses_questionnaire_TDIE_2022.pdf
+  title: Questionnaire TDIE 2022 (transports)
+  outcome: inaccessible
+  reason: 'Page introuvable (404) : réponses non lues.'
+- url: https://intelligence-artificielle.com/cinq-candidats-a-la-presidentielle-debattent-de-lia-lors-du-sommet-adopt-ai/
+  title: Compte rendu du débat IA
+  outcome: inaccessible
+  reason: Réponse 403, non contournée.
+- url: https://actualitte.com/article/100740/politique-publique/nicolas-dupont-aignan-on-a-assez-de-mediatheques-et-trop-de-fonctionnaires
+  title: « On a assez de médiathèques », et trop de fonctionnaires
+  outcome: rejected
+  reason: La phrase sur le nombre de fonctionnaires vient d’un commentaire de lecteur, pas de Dupont-Aignan.
+- url: https://www.ambitionsante2027.com/questions-aux-candidats/nicolas-dupont-aignan
+  title: Ambition Santé, Dupont-Aignan
+  outcome: rejected
+  reason: Page sans réponses exploitables sur les questions cherchées.
+evidenceAdded:
+- jean-luc-melenchon-defense-010
+- jean-luc-melenchon-institutions-003
+- jean-luc-melenchon-justice-005
+- jean-luc-melenchon-securite-003
+- jean-luc-melenchon-immigration-009
+- jean-luc-melenchon-societe-005
+- jean-luc-melenchon-societe-006
+- nicolas-dupont-aignan-travail-002
+- nicolas-dupont-aignan-travail-003
+- nicolas-dupont-aignan-sante-003
+- nicolas-dupont-aignan-societe-002
+- marine-le-pen-sante-006
+- marine-le-pen-sante-007
+- marine-le-pen-transport-003
+- marine-le-pen-numerique-002
+- marine-le-pen-securite-003
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: marine-le-pen-sante-001
+  note: 'Amendement n° 1663 du groupe RN (article 18) déjà enregistré : le vote personnel n° 3598 est ajouté comme
+    preuve distincte.'
+verified:
+- Citations des nouvelles preuves extraites du texte en cache des sources enregistrées.
+- Noms retrouvés dans les listes nominatives des pages officielles de scrutin et dans les listes de signataires
+  des PDF d’amendements.
+toVerify:
+- 'Écoute du débat BFMTV du 4 décembre 2026 (Le Pen : IA et reconnaissance faciale).'
+- 'Date exacte des réponses de Le Pen à la FHF (déduite : 2022).'
+- 'T013 : seuls les textes entiers et les amendements des thèmes du lot ont été comparés aux positions publiées,
+  pas tous les votes.'
+contradictions:
+- evidence:
+  - nicolas-dupont-aignan-societe-002
+  note: Vote de 2023 contre la tenue uniforme, contraire à la position publiée +2 (programme 2026).
+- evidence:
+  - marine-le-pen-sante-007
+  - marine-le-pen-sante-002
+  note: Réponse de 2022 favorable à la régulation en zones surdotées, vote du groupe RN contre en 2025.
+- evidence:
+  - nicolas-dupont-aignan-environnement-001
+  - nicolas-dupont-aignan-environnement-002
+  note: 'Taxe carbone aux importations : soutien en 2018, critique du MACF sur les engrais en 2026 (preuves existantes).'
+gaps:
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: agriculture
+  question: agriculture-pesticides-moitie-2030
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : pesticid, phytopharma, néonicotinoïde, Duplomb,
+    alimentation saine (Égalim : texte fourre-tout ; betteraves 2020 : abstention). Site du parti et presse : rien
+    de personnel.'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: agriculture
+  question: agriculture-retenues-eau-irrigation
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : retenue, stockage de l’eau, irrigation (0).
+    Projet agriculture, site du parti, presse : rien.'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: economie
+  question: economie-reduire-nombre-fonctionnaires
+  evidence:
+  - nicolas-dupont-aignan-economie-001
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : fonctionnaire, fonction publique (vote contre
+    la loi de transformation de 2019, texte qui ne fixe pas d’effectif). Seule preuve : economie-001 (ambiguë).'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: education
+  question: education-postes-baisse-demographique
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : enseignant, postes d’enseignants. Projet
+    éducation et site du parti : rien sur les effectifs.'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: immigration
+  question: immigration-titre-sejour-longue-duree
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : titre de séjour, immigration (textes entiers
+    seulement). Livrets immigration : rien sur la carte de dix ans.'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: international
+  question: international-aide-developpement-0-7
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : aide publique au développement, développement
+    solidaire (abstention en 2021). Aucune cible chiffrée trouvée.'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: justice
+  question: justice-comparution-immediate-mineurs
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : comparution immédiate, mineurs, délinquant.
+    Seul un article du parti (2025) évoque la censure de la loi Attal, sans position de Dupont-Aignan.'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: numerique
+  question: numerique-assouplir-regles-ia
+  evidence:
+  - nicolas-dupont-aignan-numerique-001
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : intelligence artificielle, numérique (loi
+    SREN : hors sujet). Preuve existante ambiguë ; un article du parti (2024) critique la « surrèglementation »
+    sans être de lui.'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: sante
+  question: sante-centres-sante-publics
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : santé, soins, médecin (loi santé 2019 :
+    texte entier). Projet santé et site : rien sur des centres publics salariés.'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: sante
+  question: sante-regulation-installation-medecins
+  evidence:
+  - nicolas-dupont-aignan-sante-001
+  - nicolas-dupont-aignan-sante-002
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : installation, médecin. Aucune position nette
+    (sante-001, sante-002 inchangées).'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: travail
+  question: travail-duree-travail-accord-entreprise
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : travail, emploi (aucun texte sur la durée
+    légale). Projet économie : seulement la défiscalisation des heures supplémentaires.'
+- kind: NOT_FOUND
+  personality: jean-luc-melenchon
+  theme: defense
+  question: defense-armes-ukraine
+  evidence:
+  - jean-luc-melenchon-defense-005
+  - jean-luc-melenchon-defense-006
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : Ukraine (0 : il quitte l’Assemblée en juin
+    2022). Seules preuves : programme et accord de coalition.'
+- kind: NOT_FOUND
+  personality: jean-luc-melenchon
+  theme: defense
+  question: defense-reduire-budget-armees
+  evidence:
+  - jean-luc-melenchon-defense-001
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : programmation militaire, défense (LPM 2018
+    : texte entier). Aucune demande de réduction.'
+- kind: NOT_FOUND
+  personality: jean-luc-melenchon
+  theme: energie
+  question: energie-supprimer-aides-solaire-eolien
+  evidence:
+  - jean-luc-melenchon-energie-001
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : éolien, solaire, renouvelable (une résolution
+    méditerranéenne). Rien sur les aides.'
+- kind: NOT_FOUND
+  personality: jean-luc-melenchon
+  theme: immigration
+  question: immigration-amende-sejour-irregulier
+  evidence:
+  - jean-luc-melenchon-immigration-002
+  - jean-luc-melenchon-immigration-003
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : séjour irrégulier, immigration. Preuves
+    existantes ambiguës.'
+- kind: NOT_FOUND
+  personality: jean-luc-melenchon
+  theme: immigration
+  question: immigration-prestations-duree-residence
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : prestations, immigration (amendements de
+    2018). Rien de personnel sur un délai de cinq ans.'
+- kind: NO_PERSONAL_POSITION
+  personality: jean-luc-melenchon
+  theme: justice
+  question: justice-peines-minimales-recidive
+  evidence:
+  - jean-luc-melenchon-justice-004
+  note: Aucun vote nominatif (récidive, peine) ni propos personnel ; seule une position du groupe LFI (justice-004).
+- kind: NOT_FOUND
+  personality: jean-luc-melenchon
+  theme: justice
+  question: justice-sanction-financiere-parents
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : parents, délinquant (0). Rien sur ses propos
+    de 2023.'
+- kind: CONTRADICTORY_SOURCES
+  personality: marine-le-pen
+  theme: economie
+  question: economie-reduire-nombre-fonctionnaires
+  evidence:
+  - marine-le-pen-economie-001
+  - marine-le-pen-economie-003
+  - marine-le-pen-economie-006
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : fonction publique (abstention sur la loi
+    de 2019), PLF 2025-2026. Preuves existantes contradictoires.'
+- kind: NOT_FOUND
+  personality: marine-le-pen
+  theme: sante
+  question: sante-centres-sante-publics
+  evidence:
+  - marine-le-pen-sante-005
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : centres de santé, désert (0). Seuls « maisons
+    et centres de santé » (2022), sans statut public ni salariat.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: marine-le-pen
+  theme: numerique
+  question: numerique-assouplir-regles-ia
+  evidence:
+  - marine-le-pen-numerique-002
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : intelligence artificielle, numérique. Seule
+    une paraphrase de Clubic (numerique-002) : pas de citation.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: marine-le-pen
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  evidence:
+  - marine-le-pen-securite-003
+  note: 'Aucun vote nominatif portant sur la mesure ; termes cherchés : reconnaissance faciale, jeux Olympiques,
+    sécurité globale (la loi JO 2024 excluait la reconnaissance faciale). Seule une paraphrase de Clubic (securite-003).'
+- kind: CONTRADICTORY_SOURCES
+  personality: marine-le-pen
+  theme: sante
+  question: sante-regulation-installation-medecins
+  evidence:
+  - marine-le-pen-sante-007
+  - marine-le-pen-sante-002
+  - marine-le-pen-sante-003
+  note: Réponse écrite de 2022 favorable à une limitation en zones surdotées, contraire au vote du groupe RN de
+    2025 ; aucun vote personnel (scrutins 1213, 1214, 1607).
+signals: []
