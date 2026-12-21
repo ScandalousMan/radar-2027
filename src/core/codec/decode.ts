@@ -3,7 +3,7 @@
 // état partiel n'est produit. La sélection d'un ancien lien est reconstruite avec la seule
 // `BankVersion` passée en argument, celle que désigne l'octet de version (FR-039).
 import type { BankVersion } from '../bank';
-import { selectQuestions } from '../selection';
+import { selectionSize, selectQuestions } from '../selection';
 import { LINK_FORMAT_VERSION, MAX_PRIORITIES, MIN_PRIORITIES, type Answer, type DecodeResult, type Mode, type RejectionReason, type ResultState } from '../types';
 import { decodeBase64Url } from './base64url';
 import { codeToAnswer, unpackAnswers } from './bits';
@@ -54,7 +54,7 @@ export function decodeFragment(fragment: string, bank: BankVersion): DecodeResul
   if (header.maskIndices.some((t) => t >= bank.themes.length)) return reject('invalid-content');
 
   const priorities = header.maskIndices.map((t) => bank.themes[t]!.id);
-  const n = selectQuestions(bank, header.mode, priorities).items.length;
+  const n = selectionSize(selectQuestions(bank, header.mode, priorities));
   if (bytes.length !== expectedPayloadLength(n)) return reject('invalid-length');
   if (crc8(bytes.subarray(0, bytes.length - 1)) !== bytes[bytes.length - 1]) return reject('invalid-checksum');
 

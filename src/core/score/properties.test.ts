@@ -2,9 +2,10 @@
 // SC-005 : plafond strict, bande « très aligné » impossible sans P ≥ 80, partition, déterminisme.
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { syntheticBank } from '../bank/fixtures';
-import { selectQuestions } from '../selection';
-import type { Answer, Mode, ResultState } from '../types';
+import { bankFromDataset } from '../bank';
+import { syntheticBank, syntheticDatasetRules45 } from '../bank/fixtures';
+import { selectQuestions, selectionSize } from '../selection';
+import { StateError, type Answer, type Mode, type ResultState } from '../types';
 import { scoreCandidates } from './score';
 
 const bank = syntheticBank();
@@ -44,5 +45,44 @@ describe('propriétés du score (SC-005)', () => {
     const answers = selection.items.map((_, i) => ([-2, -1, 0, 1, 2] as const)[i % 5]!);
     const board = scoreCandidates({ bank, selection, state: { bankVersion: 1, mode: 'full', priorities: ['t00', 't05', 't10'], answers }, versionCount: 1 });
     expect(board.ranked.length).toBeGreaterThan(0);
+  });
+});
+
+describe('score indépendant du bloc d’Exemplarité (011 T043, FR-014)', () => {
+  const bank5 = bankFromDataset(syntheticDatasetRules45(5));
+  const bank4 = bankFromDataset(syntheticDatasetRules45(4));
+  const arb = fc.tuple(
+    fc.constantFrom<Mode>('full', 'short'),
+    fc.uniqueArray(fc.constantFrom(...themeIds), { minLength: 3, maxLength: 5 }),
+    fc.infiniteStream(arbAnswer),
+    fc.infiniteStream(arbAnswer),
+    fc.infiniteStream(arbAnswer),
+  );
+
+  it('changer toute réponse du bloc ne change aucun champ ; même classement que sans bloc', () => {
+    fc.assert(
+      fc.property(arb, ([mode, priorities, political, blockA, blockB]) => {
+        const selection = selectQuestions(bank5, mode, priorities);
+        const n = selection.exemplarity.length;
+        expect(n).toBeGreaterThan(0);
+        const base = [...political.take(selection.items.length)];
+        const board = (block: Answer[]) => scoreCandidates({ bank: bank5, selection, state: { bankVersion: 1, mode, priorities, answers: [...base, ...block] }, versionCount: 1 });
+        const a = board([...blockA.take(n)]);
+        expect(board([...blockB.take(n)])).toEqual(a);
+        const without = scoreCandidates({ bank: bank4, selection: selectQuestions(bank4, mode, priorities), state: { bankVersion: 1, mode, priorities, answers: base }, versionCount: 1 });
+        expect(a).toEqual(without);
+      }),
+      { numRuns: 100 },
+    );
+  });
+
+  it('réponses du bloc absentes ou invalides : StateError', () => {
+    const priorities = ['t00', 't05', 't10'];
+    const selection = selectQuestions(bank5, 'short', priorities);
+    const answers: Answer[] = Array<Answer>(selectionSize(selection)).fill(1);
+    const run = (a: Answer[]) => () => scoreCandidates({ bank: bank5, selection, state: { bankVersion: 1, mode: 'short', priorities, answers: a }, versionCount: 1 });
+    expect(run(answers)).not.toThrow();
+    expect(run(answers.slice(0, selection.items.length))).toThrow(StateError);
+    expect(run([...answers.slice(0, -1), 3 as never])).toThrow(StateError);
   });
 });

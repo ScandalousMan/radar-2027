@@ -3,7 +3,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { bankFromDataset, type BankQuestion, type BankVersion } from '../bank';
+import { bankFromDataset, NO_EXEMPLARITY, type BankQuestion, type BankVersion } from '../bank';
 import type { MainDataset } from '../dataset';
 import { SHORT_PER_THEME, type Mode } from '../types';
 import { fillCommon } from './fill-common';
@@ -27,6 +27,7 @@ function bankOf(T: number, specs: readonly (readonly [number, number, number, nu
     questionById: new Map(questions.map((q) => [q.id, q])),
     candidates: [],
     positions: new Map(),
+    exemplarity: NO_EXEMPLARITY,
   };
 }
 

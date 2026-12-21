@@ -81,17 +81,99 @@ export type PublishedQuestion = {
   discriminant: number;
   /** Enjeu (007 FR-001) : deux questions du même enjeu ne figurent jamais dans la même liste. Présent si `selectionRules` vaut 2 ou plus. */
   subject?: string;
-  /** Couverture (009 FR-001) : nombre de cases non `null` de la colonne dans `positions`. Présente si et seulement si `selectionRules` vaut 3 ou 4. */
+  /** Couverture (009 FR-001) : nombre de cases non `null` de la colonne dans `positions`. Présente si et seulement si `selectionRules` vaut 3 ou plus. */
   coverage?: number;
+};
+
+// ── Exemplarité (011, contracts/published-dataset.md) : bloc publié à part, jamais dans `themes`,
+// `questions` ni `positions`, donc jamais dans le score (FR-014). Listes fermées partagées avec les
+// schémas des scripts de données.
+
+/** Catégories d'un élément de parcours (FR-010). */
+export const EX_CATEGORIES = ['condamnation_definitive', 'procedure_en_cours', 'soutien_condamne'] as const;
+export type ExCategory = (typeof EX_CATEGORIES)[number];
+
+/** Stades de procédure (R7) ; absent pour `soutien_condamne`. */
+export const EX_STAGES = [
+  'enquete_annoncee',
+  'information_judiciaire',
+  'mise_en_examen',
+  'renvoi',
+  'condamnation_premiere_instance',
+  'condamnation_appel',
+  'condamnation_definitive',
+] as const;
+export type ExStage = (typeof EX_STAGES)[number];
+
+/** Domaines des faits (R7), utilisés par les critères. */
+export const EX_DOMAINS = ['probite', 'financement_politique', 'fiscal', 'atteinte_personnes', 'expression', 'autre'] as const;
+export type ExDomain = (typeof EX_DOMAINS)[number];
+
+/** Natures de source d'un fait judiciaire (R8). */
+export const EX_SOURCE_NATURES = ['decision', 'communique_officiel', 'presse'] as const;
+export type ExSourceNature = (typeof EX_SOURCE_NATURES)[number];
+
+/** Issues qui closent un élément ; un élément clos n'est jamais publié (FR-012). */
+export const EX_OUTCOMES = ['relaxe', 'acquittement', 'non_lieu', 'classement', 'prescription', 'infirmation'] as const;
+export type ExOutcome = (typeof EX_OUTCOMES)[number];
+
+/** Identifiant réservé du thème Exemplarité dans le corpus ; interdit dans `MainDataset.themes`. */
+export const EXEMPLARITY_THEME_ID = 'exemplarite';
+
+/** Nombre minimal de questions du bloc (FR-015). */
+export const MIN_EXEMPLARITY_QUESTIONS = 6;
+
+/** Critère fermé d'une question : les éléments d'une des catégories et d'un des domaines. */
+export type ExCriterion = { categories: readonly ExCategory[]; domains: readonly ExDomain[] | 'all' };
+
+export type PublishedExQuestion = {
+  id: string;
+  text: string;
+  /** Reformulation neutre de l'exigence, affichée dans la rubrique. */
+  principle: string;
+  /** `+` : l'accord exprime l'exigence ; `-` : le désaccord l'exprime. */
+  polarity: Polarity;
+  criterion: ExCriterion;
+};
+
+export type PublishedExElement = {
+  id: string;
+  category: ExCategory;
+  stage?: ExStage;
+  domain: ExDomain;
+  /** Qualification exacte des faits selon la décision ou l'acte. */
+  qualification: string;
+  court: string;
+  date: DateWithPrecision;
+  sentence?: string;
+  officialAnnouncement?: { by: 'parquet' | 'juridiction'; at: string };
+  support?: { quote: string; quoteSource: string; at: string; supported: { name: string; qualification: string; court: string; date: DateWithPrecision; source: string } };
+  sources: { source: string; nature: ExSourceNature }[];
+  verifiedAt: string;
+};
+
+export type PublishedExSource = { url: string; title: string; publishedAt: DateWithPrecision; accessedAt: string; archiveUrl?: string };
+
+export type PublishedExemplarity = {
+  label: string;
+  description: string;
+  /** Ordre canonique = ordre de présentation dans le bloc. */
+  questions: PublishedExQuestion[];
+  /** Pour chaque candidat de `candidates`, ses éléments publiés (liste vide autorisée). */
+  elements: Record<string, PublishedExElement[]>;
+  /** Pour chaque candidat, date de la dernière recherche documentée (« aucun fait relevé à la date du … »). */
+  checkedAt: Record<string, string>;
+  /** Sources citées par les éléments. */
+  sources: Record<string, PublishedExSource>;
 };
 
 /** `public/data/versions/<n>/main.json`. */
 export type MainDataset = {
   version: number;
   publishedAt: string;
-  /** Règles de sélection : absent = règles de 003 (v1, v2), `2` = par enjeu et par ancrage (007), `3` = par couverture (009), `4` = 3 avec mode court commun (013). */
-  selectionRules?: 2 | 3 | 4;
-  /** Minimum de couverture `k` de la banque active (009 R4). Présent si et seulement si `selectionRules` vaut 3 ou 4. */
+  /** Règles de sélection : absent = règles de 003 (v1, v2), `2` = par enjeu et par ancrage (007), `3` = par couverture (009), `4` = 3 avec mode court commun (013), `5` = 4 + bloc d'Exemplarité en fin de sélection (011). */
+  selectionRules?: 2 | 3 | 4 | 5;
+  /** Minimum de couverture `k` de la banque active (009 R4). Présent si et seulement si `selectionRules` vaut 3 ou plus. */
   minQuestionCoverage?: number;
   themes: PublishedTheme[];
   candidates: PublishedCandidate[];
@@ -100,6 +182,8 @@ export type MainDataset = {
   /** Pour chaque candidat inclus, un tableau aligné sur `questions`. */
   positions: Record<string, PositionCell[]>;
   governance: Governance;
+  /** Bloc d'Exemplarité (011). Présent si et seulement si `selectionRules` vaut 5. */
+  exemplarity?: PublishedExemplarity;
 };
 
 export type PublishedSource = {

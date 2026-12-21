@@ -2,7 +2,7 @@
 // Entièrement déterministes (formules, aucun aléatoire) ; la banque réelle n'est jamais lue.
 // Non réexporté par `bank/index.ts`, sauf les banques des exemples A et B, utilisées par
 // `score/examples.ts`.
-import type { EvidenceCode, MainDataset, PositionCell, PublishedQuestion, ScaleValue } from '../dataset';
+import type { EvidenceCode, ExCategory, ExDomain, MainDataset, PositionCell, PublishedExElement, PublishedExemplarity, PublishedQuestion, ScaleValue } from '../dataset';
 import type { Selection } from '../selection/types';
 import type { Mode } from '../types';
 import { bankFromDataset, type BankVersion } from './bank';
@@ -93,6 +93,51 @@ export function syntheticBankRules3(options: SyntheticOptions & { minQuestionCov
   return bankFromDataset(syntheticDatasetRules3(options));
 }
 
+const EX_DATE = { date: '2026-05-14', precision: 'day' as const };
+
+/** Élément fictif (aucune personne réelle) ; un seul communiqué fictif pour source. */
+export function fictitiousElement(id: string, category: ExCategory, domain: ExDomain): PublishedExElement {
+  const base = { id, domain, qualification: 'qualification fictive', court: 'Juridiction fictive', date: EX_DATE, sources: [{ source: 'communique-fictif', nature: 'communique_officiel' as const }], verifiedAt: '2027-01-12' };
+  if (category === 'condamnation_definitive') return { ...base, category, stage: 'condamnation_definitive' };
+  if (category === 'procedure_en_cours') return { ...base, category, stage: 'mise_en_examen' };
+  return {
+    ...base,
+    category,
+    support: { quote: 'Citation fictive.', quoteSource: 'communique-fictif', at: '2026-05-14', supported: { name: 'Personne fictive', qualification: 'qualification fictive', court: 'Juridiction fictive', date: EX_DATE, source: 'communique-fictif' } },
+  };
+}
+
+/** Bloc d'Exemplarité fictif : `questions` questions de polarités alternées, éléments donnés par candidat. */
+export function syntheticExemplarity(candidateIds: readonly string[], elements: Readonly<Record<string, PublishedExElement[]>> = {}, questions = 7): PublishedExemplarity {
+  const criteria: PublishedExemplarity['questions'][number]['criterion'][] = [
+    { categories: ['condamnation_definitive'], domains: ['probite'] },
+    { categories: ['procedure_en_cours'], domains: 'all' },
+    { categories: ['soutien_condamne'], domains: 'all' },
+    { categories: ['condamnation_definitive', 'procedure_en_cours'], domains: ['probite', 'financement_politique'] },
+  ];
+  return {
+    label: 'Exemplarité',
+    description: 'Bloc fictif.',
+    questions: Array.from({ length: questions }, (_, i) => ({ id: `ex-q${pad(i)}`, text: `Énoncé d’exemplarité ${i}.`, principle: `le principe fictif ${i}`, polarity: i % 2 === 0 ? ('+' as const) : ('-' as const), criterion: criteria[i % criteria.length]! })),
+    elements: Object.fromEntries(candidateIds.map((id) => [id, elements[id] ?? []])),
+    checkedAt: Object.fromEntries(candidateIds.map((id) => [id, '2027-01-12'])),
+    sources: { 'communique-fictif': { url: 'https://exemple.fr/communique-fictif', title: 'Communiqué fictif', publishedAt: EX_DATE, accessedAt: '2027-01-12' } },
+  };
+}
+
+/** Jeu synthétique en règles 4 (013) ou 5 (011) : le second est le premier plus un bloc d'Exemplarité fictif. */
+export function syntheticDatasetRules45(rules: 4 | 5, options: SyntheticOptions & { exemplarityQuestions?: number } = {}): MainDataset {
+  const { exemplarityQuestions, ...rest } = options;
+  const ds: MainDataset = { ...syntheticDatasetRules3(rest), selectionRules: rules };
+  if (rules === 4) return ds;
+  const ids = ds.candidates.map((c) => c.id);
+  const elements: Record<string, PublishedExElement[]> = {
+    c00: [fictitiousElement('c00-exe-001', 'condamnation_definitive', 'probite'), fictitiousElement('c00-exe-002', 'soutien_condamne', 'expression')],
+    c01: [fictitiousElement('c01-exe-001', 'procedure_en_cours', 'financement_politique')],
+  };
+  return { ...ds, exemplarity: syntheticExemplarity(ids, elements, exemplarityQuestions) };
+}
+
 /** Banque synthétique : `T` thèmes de `perTheme` questions, `D_q = 2 − MM/perTheme`. */
 export function syntheticBank(options: SyntheticOptions = {}): BankVersion {
   return bankFromDataset(syntheticDataset(options));
@@ -178,6 +223,7 @@ export function selectionOf(bank: BankVersion, questionIds: readonly string[], m
     mode,
     priorityIndices,
     quotas: bank.themes.map(() => 0),
+    exemplarity: [],
     items: questionIds.map((id, position) => {
       const question = bank.questionById.get(id);
       if (!question) throw new RangeError(`question inconnue ${id}`);

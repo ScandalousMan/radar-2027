@@ -1,5 +1,5 @@
 // Types de la sélection (data-model.md § 5).
-import type { BankQuestion } from '../bank';
+import type { BankExemplarityQuestion, BankQuestion } from '../bank';
 import type { Mode } from '../types';
 
 export type SelectedQuestion = {
@@ -20,4 +20,14 @@ export type Selection = {
   readonly quotas: readonly number[];
   /** Questions dans l'ordre de présentation. */
   readonly items: readonly SelectedQuestion[];
+  /**
+   * Bloc d'Exemplarité (011) : toutes les questions du bloc en ordre canonique, présentées après
+   * `items` ; vide avant les règles 5. Jamais lu par le score (FR-014).
+   */
+  readonly exemplarity: readonly BankExemplarityQuestion[];
 };
+
+/** Nombre total de réponses d'un état : sélection politique, puis bloc d'Exemplarité. */
+export function selectionSize(selection: Pick<Selection, 'items' | 'exemplarity'>): number {
+  return selection.items.length + selection.exemplarity.length;
+}
