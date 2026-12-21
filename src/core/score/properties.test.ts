@@ -49,8 +49,8 @@ describe('propriétés du score (SC-005)', () => {
 });
 
 describe('score indépendant du bloc d’Exemplarité (011 T043, FR-014)', () => {
-  const bank5 = bankFromDataset(syntheticDatasetRules45(5));
-  const bank4 = bankFromDataset(syntheticDatasetRules45(4));
+  const bank5 = bankFromDataset(syntheticDatasetRules45(5, { candidates: 6 }));
+  const bank4 = bankFromDataset(syntheticDatasetRules45(4, { candidates: 6 }));
   const arb = fc.tuple(
     fc.constantFrom<Mode>('full', 'short'),
     fc.uniqueArray(fc.constantFrom(...themeIds), { minLength: 3, maxLength: 5 }),

@@ -21,6 +21,11 @@ function codeOf(dir: string): string | undefined {
     .sort((a, b) => b.length - a.length)[0];
 }
 
+/** Corpus réel du dépôt, chargé une seule fois : ~1,5 s seul, plus de 5 s sous la charge parallèle de la suite complète. */
+const REPO_TIMEOUT = { timeout: 60_000 };
+let repo: ReturnType<typeof validate> | undefined;
+const repoReport = () => (repo ??= validate(resolvePaths({}, {}), { noCache: true }));
+
 describe('data:validate (SC-001)', () => {
   it('au moins dix fixtures de violation, chacune nommée d’après une règle', () => {
     expect(fixtures.length).toBeGreaterThanOrEqual(10);
@@ -56,16 +61,16 @@ describe('data:validate (SC-001)', () => {
   });
 
   // Le dépôt est public : un élément réel, même en brouillon, y serait déjà publié (011 R16 a).
-  it('aucun élément ni journal d’Exemplarité dans le dépôt sans relecture juridique consignée', async () => {
-    const { ctx } = await validate(resolvePaths({}, {}), { noCache: true });
+  it('aucun élément ni journal d’Exemplarité dans le dépôt sans relecture juridique consignée', REPO_TIMEOUT, async () => {
+    const { ctx } = await repoReport();
     if (ctx.legalReviews!.length > 0) return;
     expect([...ctx.corpus.exemplarity.elements.keys()]).toEqual([]);
     expect([...ctx.research!.journals.values()].filter((j) => j.scope.themes.includes('exemplarite')).map((j) => j.id)).toEqual([]);
     expect([...ctx.corpus.sources.values()].flat().filter((s) => s.kind === 'fait_judiciaire').map((s) => s.id)).toEqual([]);
   });
 
-  it('le corpus du dépôt est conforme', async () => {
-    const report = await validate(resolvePaths({}, {}), { noCache: true });
+  it('le corpus du dépôt est conforme', REPO_TIMEOUT, async () => {
+    const report = await repoReport();
     expect(report.violations).toEqual([]);
   });
 });
