@@ -4,13 +4,15 @@
 
 **Created**: 2026-12-21
 
-**Status**: Draft, à valider par le propriétaire avant `/speckit-plan`
+**Status**: Validée sur le plafond ±1 (propriétaire, 2026-12-21)
 
 **Input**: « On m'a recommandé d'utiliser les votes réellement exprimés par les candidats ou leurs groupes à l'Assemblée nationale pour documenter leur positionnement. Ces votes pourraient même permettre de renforcer la banque de questions, surtout sur les thèmes qui manquent de questions sourcées. »
 
 ## Décision du propriétaire (2026-12-21)
 
 Seul le **vote nominatif** du candidat peut devenir une position. Le vote de son **groupe** est affiché à côté comme contexte, sans effet sur la proximité. FR-013a de la 002 reste inchangée.
+
+Une position fondée sur un seul vote est **plafonnée à ±1** (FR-005). La règle des cosignatures d'amendement (−2 conservé) ne change pas : une cosignature est une initiative personnelle, un vote ne dit pas l'intensité.
 
 ## Ce que les votes peuvent apporter (mesuré le 2026-12-21)
 
@@ -120,7 +122,18 @@ Aucun objectif chiffré de couverture n'est fixé : le nombre de votes réelleme
 
 Hors périmètre : scrutins du Sénat et du Parlement européen, à traiter ensuite avec les mêmes règles pour Bruno Retailleau et Raphaël Glucksmann.
 
-## Points à valider
+## Positions déjà publiées à relire (lot B)
 
-1. **FR-005** plafonne à ±1 une position fondée sur un seul vote. C'est plus strict que la règle des cosignatures d'amendement, qui gardent −2 : un vote ne dit pas l'intensité, alors qu'une cosignature est une initiative.
-2. Les positions déjà publiées qui reposent sur un vote seul à ±2 seraient à relire dans le lot B.
+Sept positions `reviewed` valent ±2 et ne citent que des votes. Aucune n'est modifiée par cette spec ; chacune est soumise au propriétaire dans la PR de données.
+
+| Candidat | Question | Valeur | Votes cités | Banque v7 |
+|---|---|---|---|---|
+| Delphine Batho | `travail-retraite-au-dela-64-ans` | −2 | 1 | active |
+| Gabriel Attal | `immigration-amende-sejour-irregulier` | −2 | 1 | active |
+| Gabriel Attal | `societe-aide-active-a-mourir` | +2 | 3 lectures du même texte | active |
+| Marine Le Pen | `societe-aide-active-a-mourir` | −2 | 2 lectures du même texte | active |
+| Raphaël Glucksmann | `securite-reconnaissance-faciale-police` | −2 | plusieurs amendements, une séance | active |
+| Bruno Retailleau | `justice-imprescriptibilite-crimes-sexuels-mineurs` | +2 | 1 | réserve |
+| Bruno Retailleau | `economie-nationaliser-arcelormittal` | −2 | 1 | réserve |
+
+**Reste à trancher** : plusieurs lectures du même texte comptent-elles comme un seul vote ? Proposition : oui, elles confirment le sens et non l'intensité.

@@ -1,0 +1,40 @@
+# Tasks: Votes parlementaires comme source de positions
+
+**Input**: [spec.md](spec.md), [plan.md](plan.md)
+
+## Lot A — recherche des votes (US1)
+
+- [X] T001 Lecture ZIP sans dépendance : `scripts/data/lib/votes/zip.ts`.
+- [X] T002 Projection d'un scrutin et recherche de pistes : `scripts/data/lib/votes/scrutins.ts`.
+- [X] T003 Commande `pnpm data:votes fetch|search` et index local : `scripts/data/votes.ts`.
+- [X] T004 `assembleeId` dans le schéma et pour les six candidats concernés.
+- [X] T005 Tests sur archives fictives : `scripts/data/votes.test.ts`.
+- [X] T006 SC-001 sur échantillon : 14 votes de candidats comparés à 8 pages officielles, 0 écart.
+- [X] T007 Mode d'emploi dans `data/README.md` et renvoi dans le skill de recherche.
+
+## Lot B — campagne (US1, PR de données)
+
+- [ ] T010 [P] Delphine Batho : 54 positions manquantes de la banque active.
+- [ ] T011 [P] Gabriel Attal (30) et Fabien Roussel (20).
+- [ ] T012 [P] Nicolas Dupont-Aignan (16), Jean-Luc Mélenchon (16) et Marine Le Pen (7).
+- [ ] T013 Chercher, pour les mêmes candidats, les votes qui contredisent une position publiée (FR-009).
+- [ ] T014 Soumettre au propriétaire les sept positions à ±2 fondées sur des votes seuls.
+- [ ] T015 Règle `VOTE-CAP` (R5), test et fixture de violation. Dépend de T014.
+- [ ] T016 Vérification indépendante, relecture, rapport de couverture avant et après pour les 17 candidats (FR-010).
+
+T010 à T012 sont confiées à trois agents : journaux et preuves dans des fichiers propres à chaque candidat, positions en brouillon seulement.
+
+## Lot C — affichage (US2)
+
+- [ ] T020 [P] Contrat et schéma du vote et de la répartition du groupe dans le fichier détail.
+- [ ] T021 `PositionEvidence` : objet, date, sens du vote, répartition du groupe ; story et test.
+- [ ] T022 Test SC-003 : sans les données de groupe, scores, rangs et couverture identiques.
+
+## Lot D — banque (US3)
+
+- [ ] T030 Questions de réserve de Santé, Sécurité, Numérique et Société documentables par des votes.
+- [ ] T031 Nouvelles questions, seulement si 8 candidats sont documentables, dont 2 sans vote à l'Assemblée.
+
+## Lot E — publication
+
+- [ ] T040 Nouvelle version des données, entrée de journal, fixture de rejeu.
