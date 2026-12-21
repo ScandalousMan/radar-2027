@@ -1927,3 +1927,88 @@
   reviewer: adrien
   reviewedAt: 2026-12-06
   reviewedHash: sha256:4347af8688b64264df5ea7ca61d4605df6bdecf3685347c813d21fab47c7ecd2
+
+- question: international-quitter-commandement-otan
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - raphael-glucksmann-presse-diplomatique-2026-12-18
+  quote: "La France restera dans le commandement intégré, l'Europe renforcera son influence au sein de l'Alliance"
+  quoteSource: raphael-glucksmann-presse-diplomatique-2026-12-18
+  justification: "Le compte rendu de son audition par la presse diplomatique indique que la France resterait dans le commandement intégré (18 décembre 2026) ; propos rapporté par la journaliste, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  reviewedHash: sha256:7fd387ac8c26dee6bc14b3ff6c80cc0e6092530e1aec483c337ed217455f983f
+
+- question: economie-alleger-regles-entreprises
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - raphael-glucksmann-debat-industrie-transcription
+  quote: "On va, pour les industries stratégiques, accélérer et alléger tout le processus bureaucratique et normatif."
+  quoteSource: raphael-glucksmann-debat-industrie-transcription
+  justification: "Il veut alléger les procédures et les normes pour les industries stratégiques, mais refuse une dérégulation générale (2 décembre 2026), d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  reviewedHash: sha256:2faed78360875a32aacc47c7fee9f8995b4b4c71c99e6b58879653b6522634a9
+
+- question: economie-reduire-nombre-fonctionnaires
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - raphael-glucksmann-bfmtv-adopt-ai-2026-12-04
+  quote: "L'IA ne doit pas permettre de supprimer des postes de fonctionnaires, mais de créer du lien avec les Français, il faut réhumaniser la fonction publique"
+  quoteSource: raphael-glucksmann-bfmtv-adopt-ai-2026-12-04
+  justification: "Il refuse que l'IA serve à supprimer des postes de fonctionnaires (4 décembre 2026), sans se prononcer sur l'effectif total, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  reviewedHash: sha256:2626ebf15894fb26557c7cf6178317ace2958d033995f52fa8d36cb4a42a986e
+
+- question: fiscalite-supprimer-impots-production
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - raphael-glucksmann-grand-oral-france-industrie
+  quote: "Il n'y aura pas de grand soir sur les impôts de production"
+  quoteSource: raphael-glucksmann-grand-oral-france-industrie
+  justification: "Il écarte une suppression d'ensemble des impôts de production (décembre 2026), sans exclure un ajustement, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  reviewedHash: sha256:5dc81aa5d342830da70ae309105d32a062e378db7f5db751f6bdacfde3b4c4e5
+
+- question: travail-retraite-capitalisation
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - raphael-glucksmann-franceinfo-2026-11-19
+  quote: "Non, parce que je pense que ce qu'il faut faire, là, c'est sauver le système par répartition."
+  quoteSource: raphael-glucksmann-franceinfo-2026-11-19
+  justification: "Interrogé sur une part de capitalisation, il répond non et défend la répartition (19 novembre 2026), d'où -2."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  reviewedHash: sha256:f787ad669b09db5aa7b286cbef57e38ca798650db985d072544ebd76e5eaecc6
