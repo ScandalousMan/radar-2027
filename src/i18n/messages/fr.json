@@ -92,13 +92,13 @@
     "modeChoice": {
       "short": {
         "title": "Mode court",
-        "duration": "Environ 3 minutes",
-        "detail": "Seuls vos sujets clés sont détaillés ; les autres thèmes sont effleurés."
+        "duration": "Environ 4 minutes",
+        "detail": "Deux questions par thème, les mêmes pour tout le monde."
       },
       "full": {
         "title": "Mode complet",
         "duration": "Environ 10 minutes",
-        "detail": "Tous les thèmes sont détaillés, vos sujets clés davantage."
+        "detail": "Tous les thèmes sont détaillés."
       },
       "questions": "{count, plural, one {# question} other {# questions}}"
     },
@@ -212,11 +212,13 @@
       "title": "Choix des questions",
       "subject": "Chaque question porte sur un enjeu précis, par exemple l’âge légal de départ à la retraite. Un questionnaire ne contient jamais deux questions du même enjeu, même quand elles relèvent de thèmes différents.",
       "coverage": "Chaque thème reçoit au moins {short, plural, one {# question} other {# questions}} en mode court et {full, plural, one {# question} other {# questions}} en mode complet, que vous l’ayez choisi comme sujet clé ou non, tant qu’il compte assez d’enjeux différents.",
+      "common": "En mode court, chaque thème reçoit {short, plural, one {# question} other {# questions}}, et la liste est la même pour tout le monde. En mode complet, chaque thème reçoit au moins {full, plural, one {# question} other {# questions}}, tant qu’il compte assez d’enjeux différents.",
       "priorities": "Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres thèmes leur part minimale. Dans un thème, les questions retenues sont celles qui départagent le mieux les candidats."
     },
     "coverage": {
       "title": "Questions renseignées en priorité",
       "priorities": "Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres thèmes leur part minimale. Dans un thème, les questions retenues sont d’abord celles pour lesquelles la position du plus grand nombre de candidats est connue, puis celles qui départagent le mieux les candidats.",
+      "common": "Les sujets clés que vous choisissez ne changent pas les questions du mode court : ils changent leur ordre et leur poids dans le score. Dans un thème, les questions retenues sont d’abord celles pour lesquelles la position du plus grand nombre de candidats est connue, puis celles qui départagent le mieux les candidats.",
       "why": "Un candidat n’est classé que si sa position est connue pour au moins {threshold} % des questions auxquelles vous répondez. Privilégier les questions renseignées permet de comparer vos réponses au plus grand nombre de candidats, avec la même règle pour tous.",
       "bank": "Cette version retient {count, plural, one {# question} other {# questions}} : celles dont la position est connue pour au moins {k, plural, one {# candidat} other {# candidats}}, complétées au besoin pour que chaque thème garde au moins {floor} enjeux différents. Les autres questions restent en réserve et reviendront dès que leurs positions seront documentées.",
       "aggregators": "Les sites qui rassemblent les programmes des candidats servent seulement de pistes de recherche : chaque position publiée cite une source primaire, jamais un tel site."
@@ -313,7 +315,7 @@
     "confirm": {
       "change": {
         "title": "Modifier vos choix ?",
-        "description": "La liste des questions dépend de vos sujets clés et du mode : vos réponses en cours seront perdues.",
+        "description": "L’ordre des questions dépend de vos sujets clés, et leur liste du mode : vos réponses en cours seront perdues.",
         "confirm": "Modifier et recommencer"
       },
       "restart": {
