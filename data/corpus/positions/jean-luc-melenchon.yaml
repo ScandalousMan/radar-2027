@@ -3380,3 +3380,82 @@
   reviewer: adrien
   reviewedAt: 2026-12-12
   reviewedHash: sha256:cb4713467a63c4f90f19a782736181b30fa2c396af5b0ba365977c89b05c49b7
+
+# Spec 014, lot B (2026-12-21) : positions transcrites par l'agent depuis les preuves de data/recherche
+# (journaux 2026-12-21-votes-lot-b-*), après vérification des citations et des votes nominatifs.
+
+- question: institutions-supprimer-senat
+  value: 2
+  evidence: declaration_vote
+  sources:
+    - jean-luc-melenchon-amendement-n-1272-lfi-a-l-article-5-du-projet-de-loi-constit
+  quote: "Nous considérons cette institution comme inutile et illégitime, eu égard à son mode de désignation, de fonctionnement, son rôle législatif et sa justification institutionnelle."
+  quoteSource: jean-luc-melenchon-amendement-n-1272-lfi-a-l-article-5-du-projet-de-loi-constit
+  justification: "Amendement n° 1272 cosigné (révision constitutionnelle, juillet 2018) : le Sénat est jugé « inutile et illégitime » ; l'exposé regrette que le Gouvernement n'aille pas jusqu'à sa suppression."
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+
+- question: justice-arret-construction-prisons
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - jean-luc-melenchon-amendement-n-279-lfi-au-projet-de-loi-de-programmation-2018
+  quote: "Notre Groupe parlementaire conteste la pertinence d'un fort accroissement du parc carcéral comme moyen de lutte contre la surpopulation carcérale."
+  quoteSource: jean-luc-melenchon-amendement-n-279-lfi-au-projet-de-loi-de-programmation-2018
+  justification: "Amendement n° 279 cosigné (programmation de la justice, novembre 2018) : le groupe « conteste la pertinence d'un fort accroissement du parc carcéral » ; soutien partiel, sans demande d'arrêt total."
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+
+- question: securite-pouvoirs-polices-municipales
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - jean-luc-melenchon-amendement-n-737-lfi-a-l-article-1er-de-la-proposition-de-lo
+  quote: "Nous avons besoin d'une police Républicaine, pas de l'extension des polices municipales et des pouvoirs de leurs policiers, ni d'une extension de la sécurité privée, encouragée par cette proposition de loi."
+  quoteSource: jean-luc-melenchon-amendement-n-737-lfi-a-l-article-1er-de-la-proposition-de-lo
+  justification: "Amendement n° 737 cosigné (sécurité globale, novembre 2020) : « pas de l'extension des polices municipales et des pouvoirs de leurs policiers », contre l'article qui expérimentait des pouvoirs de police judiciaire."
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+
+- question: immigration-condamnes-perte-titre-sejour
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - jean-luc-melenchon-scrutin-n-478-votes-nominatifs-page-officielle-texte-copie
+  quote: "La France insoumise (17 membres) Contre : 6 M. Ugo Bernalicis Mme Caroline Fiat M. Jean-Luc Mélenchon"
+  quoteSource: jean-luc-melenchon-scrutin-n-478-votes-nominatifs-page-officielle-texte-copie
+  justification: "Assemblée nationale (17 avril 2018) : vote « Contre » l'amendement permettant de retirer la carte de séjour d'un étranger condamné à au moins un an de prison ferme. Vote seul : valeur plafonnée à ±1."
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+
+- question: societe-signes-religieux-universite
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - jean-luc-melenchon-scrutin-n-3351-votes-nominatifs-page-officielle-texte-copie
+    - jean-luc-melenchon-scrutin-n-3352-votes-nominatifs-page-officielle-texte-copie
+  quote: "La France insoumise (17 membres) Contre : 6 M. Éric Coquerel M. Alexis Corbière M. Jean-Luc Mélenchon"
+  quoteSource: jean-luc-melenchon-scrutin-n-3351-votes-nominatifs-page-officielle-texte-copie
+  justification: "Assemblée nationale (3 février 2021) : vote « Contre » deux amendements étendant l'interdiction des signes religieux ostensibles à l'enseignement supérieur (scrutins 15/3351 et 3352, même séance, comptés pour un seul vote). Valeur plafonnée à ±1."
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21

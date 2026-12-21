@@ -1474,3 +1474,78 @@
   reviewer: adrien
   reviewedAt: 2026-12-21
   reviewedHash: sha256:40788de371d40ebafa2fe5dd72ffd95c14b413fd625f329c02aca14b04cc900f
+
+# Spec 014, lot B (2026-12-21) : positions transcrites par l'agent depuis les preuves de data/recherche
+# (journaux 2026-12-21-votes-lot-b-*), après vérification des citations et des votes nominatifs.
+
+- question: environnement-calendrier-logements-mal-isoles
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-assemblee-nationale-scrutin-n-660-17e-legislature-amendement
+  quote: "Ensemble pour la République (95 membres) Contre : 11 M. Gabriel Attal"
+  quoteSource: gabriel-attal-assemblee-nationale-scrutin-n-660-17e-legislature-amendement
+  justification: "Assemblée nationale (29 janvier 2025) : vote « Contre » les amendements qui reportaient l'interdiction de louer les logements les moins bien isolés (scrutins 17/660 et 661, comptés pour un seul vote). Vote seul : valeur plafonnée à ±1."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+
+- question: travail-retraite-62-ans
+  value: -2
+  evidence: programme
+  sources:
+    - gabriel-attal-gabriel-attal-veut-1-000-euros-pour-chaque-bebe-retraites-su
+    - gabriel-attal-assemblee-nationale-scrutin-n-217-17e-legislature-propositio
+  quote: "Seule comptera la durée de cotisation, avec de vraies décotes et surcotes : chacun pourra partir plus tôt avec une pension plus faible, ou plus tard pour toucher davantage."
+  quoteSource: gabriel-attal-gabriel-attal-veut-1-000-euros-pour-chaque-bebe-retraites-su
+  justification: "Site de campagne (3 décembre 2026) : « Seule comptera la durée de cotisation », donc plus d'âge légal, ce qui exclut un âge légal ramené à 62 ans ; il a aussi voté contre l'annulation des réformes des retraites (scrutin 17/217, 2024)."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+
+- question: transport-concurrence-ferroviaire
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-assemblee-nationale-scrutin-n-942-15e-legislature-nouveau-pa
+  quote: "M. Christophe Arend M. Gabriel Attal"
+  quoteSource: gabriel-attal-assemblee-nationale-scrutin-n-942-15e-legislature-nouveau-pa
+  justification: "Assemblée nationale (13 juin 2018) : vote « Pour » le nouveau pacte ferroviaire, dont l'ouverture à la concurrence est un objet central (scrutins 15/477 et 942, comptés pour un seul vote). Vote seul : valeur plafonnée à ±1."
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+
+- question: institutions-competences-retour-etat-v2
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-gabriel-attal-veut-faire-du-maire-l-elu-le-plus-puissant-de
+  quote: "faire du maire l'élu disposant des plus grandes marges de manœuvre et de décision, en accordant davantage de confiance aux acteurs locaux."
+  quoteSource: gabriel-attal-gabriel-attal-veut-faire-du-maire-l-elu-le-plus-puissant-de
+  justification: "Site de campagne (25 novembre 2026) : faire du maire l'élu disposant « des plus grandes marges de manœuvre et de décision » ; sens contraire d'un transfert de compétences des collectivités vers l'État."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+
+- question: sante-regulation-installation-medecins
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges-s
+  quote: "Imposer aux généralistes leur lieu d'installation serait contre-productif, car on ne réussirait pas à couvrir tous les besoins."
+  quoteSource: gabriel-attal-gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges-s
+  justification: "Site de campagne (octobre 2026) : imposer aux généralistes leur lieu d'installation « serait contre-productif » ; refus d'une régulation contraignante de l'installation."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
