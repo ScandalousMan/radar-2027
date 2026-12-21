@@ -1,0 +1,658 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis ; banque cœur 010, T018).
+# Marine Le Pen, lot 3-b de la banque cœur : 17 questions cœur ouvertes (immigration, santé, transport, agriculture, environnement, société, sécurité) ; mission interrompue par la limite de recherche web.
+id: 2026-12-07-coeur-marine-le-pen-lot-3-b
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, campagne lot 3 (tâche T018), personnalité marine-le-pen, thèmes
+  immigration, sante, transport, agriculture, environnement, societe, securite (17 questions cœur ouvertes) : chercher
+  une position personnelle qualifiée (propos, écrit signé, programme personnel de 2022 ou de 2027, vote nominatif,
+  cosignature) ou documenter l''absence, dans les deux sens de polarité ; ne pas relancer les requêtes des journaux
+  antérieurs ; aucune écriture dans positions/, questions/, candidates, personnalites.yaml ni signalements.yaml
+  ; pas de commit. Identifiant de journal conservé du 7 décembre 2026 pour la cohérence du lot ; mission menée le
+  8 décembre 2026.'
+startedAt: 2026-12-08
+completedAt: 2026-12-12
+state: completed
+scope:
+  personalities:
+  - marine-le-pen
+  themes:
+  - immigration
+  - sante
+  - transport
+  - agriculture
+  - environnement
+  - societe
+  - securite
+  questions:
+  - immigration-visas-professions-qualifiees-v2
+  - immigration-voies-legales-travail-ue
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - sante-centres-sante-publics
+  - sante-hausse-franchises-medicales
+  - sante-regulation-installation-medecins
+  - transport-petites-lignes-maintenues
+  - transport-subventionner-fret-ferroviaire
+  - transport-concurrence-ferroviaire
+  - agriculture-pesticides-moitie-2030
+  - agriculture-alleger-normes-agricoles
+  - environnement-taxe-carbone-importations
+  - environnement-assouplir-artificialisation
+  - societe-interdire-voile-mineures-espace-public
+  - societe-signes-religieux-competitions-sportives
+  - securite-recepisse-controles-identite
+queries:
+- at: 2026-12-08
+  query: 'lecture préalable : data/recherche/preuves/marine-le-pen.yaml (31 preuves), journaux 2026-11-22-amorcage-registre,
+    2026-11-28-campagne-marine-le-pen-lot-5, 2026-12-01-campagne-marine-le-pen-lot-7 et 2026-12-07-coeur-marine-le-pen-lot-3-a,
+    questions/{immigration,sante,transport,agriculture,environnement,societe,securite}.yaml (17 énoncés), sources/marine-le-pen.yaml
+    (54 sources)'
+  category: EXISTING_CORPUS
+  tool: read
+- at: 2026-12-08
+  query: 'recherche plein texte (script Python) dans les 54 textes en cache déjà enregistrés de Marine Le Pen :
+    visa, immigration de travail, logement social, centres de santé, franchise, installation des médecins, ferroviaire,
+    SNCF, fret, petites lignes, pesticide, phytosanitaire, normes agricoles, artificialisation, taxe carbone, voile,
+    signes religieux, récépissé, contrôles d''identité'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: 2026-12-08
+  query: Marine Le Pen dénoncer accord franco-algérien 1968 "accord de 1968" candidate dénonciation
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: site:assemblee-nationale.fr proposition de loi résolution dénonciation accord franco-algérien 1968 Rassemblement
+    national Marine Le Pen cosignataire
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen logement social priorité nationale Hénin-Beaumont 13 septembre 2026 discours "priorité" Français
+    HLM texte
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen visas travail professions qualifiées immigration professionnelle "métiers en tension" régularisation
+    travailleurs RN 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen immigration légale Union européenne "pacte" migrations "voies légales" Parlement européen
+    RN contre pacte asile immigration travail
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen centres de santé publics médecins salariés propositions santé 2027 candidate "centres de
+    santé"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: site:assemblee-nationale.fr Marine Le Pen proposition de loi centres de santé médecins salariés désert
+    médical département
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen franchises médicales doublement Lecornu "franchises" RN refuse Le Pen déclaration décembre
+    2025 OR 2026 reste à charge
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen petites lignes ferroviaires maintenir "petites lignes" TER fermeture déclaration RN
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen fret ferroviaire SNCF Fret Perpignan-Rungis subvention aide État fret "fret" Rassemblement
+    national
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen ouverture à la concurrence SNCF TGV TER privatisation ferroviaire "concurrence" RN refuse
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: https://www.assemblee-nationale.fr/dyn/docs/PNREANR5L17B1778.pdf (proposition de résolution n° 1778, 9
+    septembre 2025 ; enregistrée via data:source fetch)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+- at: 2026-12-08
+  query: 'https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip (32 Mo,
+    téléchargé hors du dépôt ; filtre sur l''identifiant PA720614 et recherche par titre : accord franco-algérien,
+    pesticides, agriculteur, ferroviaire, artificialisation, logement, voile, signes religieux, contrôles d''identité,
+    franchises, centres de santé, visas)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: 2026-12-08
+  query: https://www.assemblee-nationale.fr/dyn/17/scrutins/3260 puis https://www.assemblee-nationale.fr/dyn/17/scrutins/3260/
+    (page officielle du scrutin n° 3260, 30 octobre 2025 ; la première adresse n'a livré que 402 caractères, la
+    seconde a été enregistrée à partir du texte de la page avec --from-file)
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: 2026-12-08
+  query: https://www.assemblee-nationale.fr/dyn/16/amendements/1680C/AN/2034.pdf (amendement n° II-2034 au PLF 2024,
+    30 octobre 2023 ; enregistré via data:source fetch)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+- at: 2026-12-08
+  query: 'https://www.assemblee-nationale.fr/dyn/17/amendements/1907/AN/1060.pdf (amendement n° 1060 après l''article
+    18 du PLFSS 2026, scrutin n° 3603 où elle vote pour : texte lu, hors énoncé)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: 2026-12-08
+  query: https://www.publicsenat.fr/actualites/politique/marine-le-pen-nous-nous-battrons-pour-que-la-sncf-reste-un-service-public-83969
+    (dépêche AFP du 22 mars 2018 ; enregistrée via data:source fetch)
+  category: PRESS_AGENCIES
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://www.sudradio.fr/societe/le-pen-veut-mettre-la-priorite-nationale-au-centre-dun-grand-chantier-sur-le-logement
+    (HTTP 404) ; https://www.boursedirect.fr/fr/actualites/categorie/politique/le-pen-veut-mettre-la-priorite-nationale-au-centre-d-un-grand-chantier-sur-le-logement-afp-a1e80616269b6f1b64fdf5069cbb0387965a669a
+    (HTTP 403, non contourné)
+  category: PRESS_AGENCIES
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://edito.seloger.com/actualites/france/hlm-dpe-bureaux-vides-programme-de-marine-pen-logement-article-23716.html
+    ; https://www.batiweb.com/actualites/legislation/marine-le-pen-propositions-logement-2027-49281 (lus, ZAN et
+    priorité nationale ; presse secondaire non enregistrée, remplacée par le discours original)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont (discours de rentrée du 13
+    septembre 2026, texte intégral ; enregistré via data:source fetch)
+  category: SPEECHES_PRESS_CONFERENCES
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://marinelepen.com/actualites (liste du journal de campagne) puis https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement
+    (19 novembre 2026), https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne
+    (14 octobre 2026) ; enregistrés via data:source fetch
+  category: CAMPAIGN_SITE
+  tool: web_fetch
+- at: 2026-12-08
+  query: 'https://marinelepen.com/actualites/discours-de-marine-le-pen-a-rome (6 décembre 2026) et https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer
+    (27 novembre 2026) : lus, aucun passage sur les 17 questions ; non enregistrés'
+  category: CAMPAIGN_SITE
+  tool: web_fetch
+- at: 2026-12-12
+  query: 'reprise de mission : relecture du journal (état interrupted, 24 requêtes) et des 14 preuves déjà écrites
+    ; aucune requête déjà consignée relancée'
+  category: EXISTING_CORPUS
+  tool: read
+- at: 2026-12-12
+  query: Marine Le Pen récépissé contrôle d'identité discriminations contrôles au faciès récépissé RN refuse police
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: '"récépissé" contrôles d''identité proposition de loi Assemblée nationale vote Rassemblement national contre
+    amendement 2025 OR 2026'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Le Pen loi Duplomb vote pesticides acétamipride réduction de moitié pesticides Ecophyto RN position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Le Pen abroger loi Duplomb amendement interdire importation acétamipride novembre 2025 cosignataire
+    Le Pen
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Le Pen agriculteurs normes environnementales alléger "normes" agricoles surtransposition programme
+    présidentielle 2027 agriculture
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Le Pen interdire voile mineures filles espace public proposition de loi RN voile enfants
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Le Pen voile moins de 15 ans mineures Attal interdiction réaction RN "mineures" voile Le Pen déclaration
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Le Pen médecins installation liberté d'installation régulation désert médical candidate 2026 "Le
+    Pen" coercition médecins
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Le Pen régulation installation médecins zones surdotées proposition de loi Garot Rassemblement national
+    vote contre "liberté d'installation" 2025
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Le Pen taxe carbone aux frontières mécanisme d'ajustement carbone MACF "Le Pen" RN position importations
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Le Pen Bruxelles 14 octobre 2026 "taxe carbone aux frontières" contribution budget européen intensité carbone
+    climato-hypocrisie
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Le Pen zéro artificialisation nette ZAN supprimer maires ruraux déclaration candidate
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Le Pen ZAN "zéro artificialisation nette" proposition de loi abroger Rassemblement national vote
+    Assemblée TRACE 2025 scrutin
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Le Pen voile sport compétitions sportives interdire signes religieux athlètes fédérations hijab
+    RN
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Rassemblement national proposition de loi signes religieux compétitions sportives interdiction Marine Le
+    Pen signataire OR cosignataire laïcité dans le sport
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Le Pen franchises médicales "franchises" doublement décret Rist RN Le Pen "inacceptable" OR "scandaleux"
+    malades reste à charge
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Rassemblement national fret ferroviaire proposition amendement aide au fret "fret ferroviaire" Le Pen camions
+    report modal subvention
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: scrutin public nouveau pacte ferroviaire projet de loi 2018 Assemblée nationale vote Front national "pacte
+    ferroviaire" ouverture à la concurrence Le Pen vote contre
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Marine Le Pen immigration de travail quotas visas "immigration choisie" talents qualifiés régularisation
+    sans-papiers travailleurs RN proposition 2026 programme immigration
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Rassemblement national carte bleue européenne directive permis unique immigration légale vote Patriotes
+    Parlement européen Bardella Le Pen
+  category: EUROPEAN_PARLIAMENT
+  tool: web_search
+- at: 2026-12-12
+  query: Rassemblement national petites lignes ferroviaires amendement budget 2026 rénovation "petites lignes" Le
+    Pen députés RN ruralité train
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-12
+  query: Le Pen logement social "priorité nationale" Français HLM étrangers 15 % locataires proposition RN réaction
+    Conseil d'État constitutionnalité 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: https://www.publicsenat.fr/actualites/politique/prix-planchers-dans-lagriculture-un-prix-garanti-ne-peut-fonctionner-que-si-on-nimpose-pas-la-multiplication-des-normes-estime-marine-le-pen
+    (28 février 2024 ; enregistré via data:source fetch)
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: 2026-12-12
+  query: 'https://www.assemblee-nationale.fr/dyn/17/amendements/1959/CION-ECO/CE46.pdf (enregistré) et CE45.pdf
+    (lu, même liste de signataires, non enregistré) : amendements du 14 novembre 2025 à la proposition de loi n°
+    1959'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+- at: 2026-12-12
+  query: https://www.publicsenat.fr/actualites/politique/immigration-mesures-choc-pour-le-pen-grandes-lignes-pour-macron-59303
+    (24 avril 2017 ; enregistré via data:source fetch)
+  category: PRESS_AGENCIES
+  tool: web_fetch
+- at: 2026-12-12
+  query: 'https://www.publicsenat.fr/actualites/politique/interdiction-du-voile-la-proposition-de-marine-le-pen-est-elle-applicable-203096
+    (19 avril 2022) et https://www.publicsenat.fr/actualites/politique/sanctionner-le-port-du-voile-par-une-amende-le-rn-maintient-sa-proposition-polemique-et-inconstitutionnelle
+    (31 août 2026) : lus, aucune mention des mineures ; non enregistrés'
+  category: PRESS_AGENCIES
+  tool: web_fetch
+- at: 2026-12-12
+  query: 'https://www.assemblee-nationale.fr/dyn/16/textes/l16b1585_proposition-loi.pdf (PPL RN n° 1585, 20 juillet
+    2023, signes religieux dans les compétitions sportives : Marine Le Pen absente de la liste des signataires)
+    et https://www.assemblee-nationale.fr/dyn/17/textes/l17b0509_proposition-loi.pdf (PPL EPR n° 509, signataires
+    sans Marine Le Pen)'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+categoriesExplored:
+- EXISTING_CORPUS
+- NATIONAL_MEDIA
+- ASSEMBLEE_NATIONALE
+- PRESS_AGENCIES
+- SPECIALIZED_PUBLICATIONS
+- CAMPAIGN_SITE
+- SPEECHES_PRESS_CONFERENCES
+categoriesNotExplored:
+- category: SOCIAL_MEDIA
+  reason: Aucun accès aux réseaux sociaux de Marine Le Pen (authentification, non contournée).
+- category: TV_RADIO_DEBATES
+  reason: Enregistrements non écoutés ; aucune transcription officielle récupérée.
+- category: FULL_INTERVIEWS
+  reason: Pas d'entretien intégral transcrit officiellement ; sites protégés (HTTP 403) non contournés.
+- category: SENAT
+  reason: Aucun mandat sénatorial ; aucune question ou amendement de sa part au Sénat.
+- category: EUROPEAN_PARLIAMENT
+  reason: Marine Le Pen n'est pas eurodéputée ; la seule requête (votes des Patriotes sur la carte bleue et le permis
+    unique) n'a donné aucun vote nominatif exploitable.
+- category: FACT_CHECKING
+  reason: Non explorée.
+exhaustive: false
+sourcesConsulted:
+- url: https://www.assemblee-nationale.fr/dyn/docs/PNREANR5L17B1778.pdf
+  title: Proposition de résolution n° 1778 visant à dénoncer les accords franco-algériens du 27 décembre 1968 (Assemblée
+    nationale, 9 septembre 2025) ; le titre enregistré au registre (« tendant à la dénonciation de l'accord franco-algérien…
+    ») est inexact et ne peut être corrigé que par l'orchestrateur
+  outcome: retained
+  source: marine-le-pen-proposition-de-resolution-n-1778-tendant-a-la-denonciation-d
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/3260/
+  title: 'Analyse du scrutin n°3260 : proposition de résolution visant à dénoncer les accords franco-algériens du
+    27 décembre 1968 (Assemblée nationale, 30 octobre 2025)'
+  outcome: retained
+  source: marine-le-pen-scrutin-3260-accords-franco-algeriens
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/3260
+  title: Analyse du scrutin n°3260 (première collecte, source marine-le-pen-analyse-du-scrutin-n-3260-proposition-de-resolution-visant-a)
+  outcome: rejected
+  reason: 'texte en cache tronqué (402 caractères d''en-tête, sans liste nominative) : source enregistrée par erreur
+    de collecte, inutilisée, remplacée par marine-le-pen-scrutin-3260-accords-franco-algeriens ; à écarter du registre
+    par l''orchestrateur'
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/1680C/AN/2034.pdf
+  title: Amendement n° II-2034 au PLF 2024 (Assemblée nationale, 30 octobre 2023)
+  outcome: retained
+  source: marine-le-pen-amendement-n-ii-2034-de-mme-mathilde-paris-et-plusieurs-depu
+- url: https://www.publicsenat.fr/actualites/politique/marine-le-pen-nous-nous-battrons-pour-que-la-sncf-reste-un-service-public-83969
+  title: 'Marine Le Pen: « nous nous battrons pour que la SNCF reste un service public » (Public Sénat, 22 mars
+    2018)'
+  outcome: retained
+  source: marine-le-pen-marine-le-pen-nous-nous-battrons-pour-que-la-sncf-reste-un-s
+- url: https://marinelepen.com/actualites/discours-de-marine-le-pen-a-henin-beaumont
+  title: Discours de Marine Le Pen à Hénin-Beaumont (13 septembre 2026)
+  outcome: retained
+  source: marine-le-pen-discours-de-marine-le-pen-a-henin-beaumont
+- url: https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement
+  title: '« Libérer la construction » : au Grand Oral de la Construction (19 novembre 2026)'
+  outcome: retained
+  source: marine-le-pen-liberer-la-construction-au-grand-oral-de-la-construction-mar
+- url: https://marinelepen.com/actualites/deplacement-a-bruxelles-pour-une-renaissance-europeenne
+  title: Déplacement à Bruxelles – Pour une Renaissance européenne (14 octobre 2026)
+  outcome: retained
+  source: marine-le-pen-deplacement-a-bruxelles-pour-une-renaissance-europeenne
+- url: https://mlafrance.fr/pdfs/manifeste-m-la-france-programme-presidentiel.pdf
+  title: 'M la France : mon programme présidentiel (déjà au registre)'
+  outcome: retained
+  source: marine-le-pen-programme-2022
+- url: https://mlafrance.fr/pdfs/projet-l-agriculture.pdf
+  title: Livret agriculture, projet présidentiel (déjà au registre)
+  outcome: retained
+  source: marine-le-pen-livret-agriculture-projet-presidentiel-mlafrance-fr-campagne
+- url: https://mlafrance.fr/pdfs/projet-la-sante.pdf
+  title: Livret santé, projet présidentiel (déjà au registre)
+  outcome: retained
+  source: marine-le-pen-livret-sante-projet-presidentiel-mlafrance-fr-campagne-2022
+- url: https://www.lagazettefrance.fr/article/interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progressive
+  title: 'Interdiction du voile : Le Pen veut « le faire de manière progressive » (dépêche AFP, déjà au registre)'
+  outcome: retained
+  source: marine-le-pen-interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progre
+- url: https://www.assemblee-nationale.fr/dyn/17/amendements/1907/AN/1060.pdf
+  title: Amendement n° 1060 de M. Lauzzana après l'article 18 du PLFSS 2026
+  outcome: rejected
+  reason: 'lu : modifie les règles de suspension du tiers payant en cas de fraude, hors énoncé sur les franchises
+    ; non enregistré'
+- url: https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip
+  title: 'Données ouvertes : scrutins de la 17e législature'
+  outcome: rejected
+  reason: 'outil de repérage et de contrôle (sens du vote, vote par délégation) ; les preuves s''appuient sur la
+    page officielle du scrutin. Pistes non exploitées : scrutin n° 2957 (loi visant à lever les contraintes à l''exercice
+    du métier d''agriculteur, CMP, 8 juillet 2025, vote « pour » par délégation, texte non lu) et n° 10102 (projet
+    de loi relance et décentralisation du logement, 24 novembre 2026, « pour » par délégation, texte non lu)'
+- url: https://edito.seloger.com/actualites/france/hlm-dpe-bureaux-vides-programme-de-marine-pen-logement-article-23716.html
+  title: 'MaPrimeRénov'', DPE, HLM : le plan logement de Marine Le Pen pour 2027 (SeLoger)'
+  outcome: rejected
+  reason: presse secondaire rapportant la suppression du ZAN ; remplacée par le discours original publié sur le
+    site de campagne ; non enregistrée
+- url: https://www.batiweb.com/actualites/legislation/marine-le-pen-propositions-logement-2027-49281
+  title: 'Logement : les premières propositions de Marine Le Pen pour 2027 (Batiweb, 14 septembre 2026)'
+  outcome: rejected
+  reason: presse secondaire rapportant la suppression du ZAN (« norme idéologique ») ; remplacée par le discours
+    original ; non enregistrée
+- url: https://marinelepen.com/actualites/discours-de-marine-le-pen-a-rome
+  title: Discours de Marine Le Pen à Rome (6 décembre 2026)
+  outcome: rejected
+  reason: lu, aucun passage sur les 17 questions ; non enregistré
+- url: https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer
+  title: 'La France au grand large : une vision pour l''Outre-mer (27 novembre 2026)'
+  outcome: rejected
+  reason: lu, aucun passage sur les 17 questions (agriculture ultramarine seulement) ; non enregistré
+- url: https://www.sudradio.fr/societe/le-pen-veut-mettre-la-priorite-nationale-au-centre-dun-grand-chantier-sur-le-logement
+  title: Le Pen veut mettre la priorité nationale au centre d'un grand chantier sur le logement (Sud Radio)
+  outcome: inaccessible
+  reason: HTTP 404 (page non trouvée)
+- url: https://www.boursedirect.fr/fr/actualites/categorie/politique/le-pen-veut-mettre-la-priorite-nationale-au-centre-d-un-grand-chantier-sur-le-logement-afp-a1e80616269b6f1b64fdf5069cbb0387965a669a
+  title: Le Pen veut mettre la priorité nationale au centre d'un grand chantier sur le logement (AFP, Bourse Direct)
+  outcome: inaccessible
+  reason: HTTP 403, non contourné
+- url: https://www.elyseescope.com/questions/marine-le-pen-sante-2027
+  title: 'Marine Le Pen et la santé : ses positions pour 2027 (ÉlyséeScope)'
+  outcome: rejected
+  reason: 'agrégateur : piste seulement, non ouvert ni utilisé'
+- url: https://www.publicsenat.fr/actualites/politique/prix-planchers-dans-lagriculture-un-prix-garanti-ne-peut-fonctionner-que-si-on-nimpose-pas-la-multiplication-des-normes-estime-marine-le-pen
+  title: 'Prix planchers dans l’agriculture : « Si on ne supprime pas la surtransposition des normes, le prix garanti
+    sera un échec », estime Marine Le Pen (Public Sénat, 28 février 2024)'
+  outcome: retained
+  source: marine-le-pen-prix-planchers-dans-l-agriculture-si-on-ne-supprime-pas-la-s
+- url: https://www.assemblee-nationale.fr/dyn/17/amendements/1959/CION-ECO/CE46.pdf
+  title: Amendement n° CE46 à l'article 3 de la proposition de loi n° 1959 (Assemblée nationale, 14 novembre 2025)
+  outcome: retained
+  source: marine-le-pen-amendement-n-ce46-a-l-article-3-de-la-proposition-de-loi-n-1
+- url: https://www.assemblee-nationale.fr/dyn/17/amendements/1959/CION-ECO/CE45.pdf
+  title: Amendement n° CE45 à l'article 2 de la proposition de loi n° 1959 (Assemblée nationale, 14 novembre 2025)
+  outcome: rejected
+  reason: lu ; même liste de signataires et même argumentaire que CE46 (défense de la loi Duplomb) ; non enregistré
+    pour éviter un doublon
+- url: https://www.publicsenat.fr/actualites/politique/immigration-mesures-choc-pour-le-pen-grandes-lignes-pour-macron-59303
+  title: 'Immigration: mesures choc pour Le Pen, grandes lignes pour Macron (Public Sénat, 24 avril 2017)'
+  outcome: retained
+  source: marine-le-pen-immigration-mesures-choc-pour-le-pen-grandes-lignes-pour-mac
+- url: https://www.publicsenat.fr/actualites/politique/interdiction-du-voile-la-proposition-de-marine-le-pen-est-elle-applicable-203096
+  title: 'Interdiction du voile : la proposition de Marine Le Pen est-elle applicable ? (Public Sénat, 19 avril
+    2022)'
+  outcome: rejected
+  reason: lu ; vise l'espace public sans distinguer les mineures ; non enregistré
+- url: https://www.publicsenat.fr/actualites/politique/sanctionner-le-port-du-voile-par-une-amende-le-rn-maintient-sa-proposition-polemique-et-inconstitutionnelle
+  title: 'Sanctionner le port du voile par une amende : le RN maintient sa proposition (Public Sénat, 31 août 2026)'
+  outcome: rejected
+  reason: lu ; propos de J.-P. Tanguy, pas de Marine Le Pen, sans mention des mineures ; non enregistré
+- url: https://www.assemblee-nationale.fr/dyn/16/textes/l16b1585_proposition-loi.pdf
+  title: Proposition de loi n° 1585 visant à interdire le port de signes religieux et politiques ostensibles dans
+    les compétitions et les événements sportifs (20 juillet 2023)
+  outcome: rejected
+  reason: 'lu en entier : Marine Le Pen absente de la liste des signataires ; non enregistré'
+- url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b0509_proposition-loi.pdf
+  title: Proposition de loi n° 509 visant à renforcer le principe de laïcité dans les compétitions sportives (29
+    octobre 2024)
+  outcome: rejected
+  reason: 'lu : signataires EPR, Marine Le Pen absente ; texte retiré le 9 juillet 2025 ; non enregistré'
+- url: https://votons-2027.fr/candidats/le-pen/programme/immigration
+  title: Immigration · présidentielle 2027 (votons-2027.fr)
+  outcome: rejected
+  reason: 'agrégateur : piste seulement (quotas annuels, réduction des visas), non ouvert'
+- url: https://www.elyseescope.com/questions/marine-le-pen-et-la-question-de-l-immigration
+  title: 'Marine Le Pen et l''immigration : quelles propositions pour 2027 ? (ÉlyséeScope)'
+  outcome: rejected
+  reason: 'agrégateur : piste seulement, non ouvert'
+evidenceAdded:
+- marine-le-pen-immigration-001
+- marine-le-pen-immigration-002
+- marine-le-pen-immigration-003
+- marine-le-pen-immigration-004
+- marine-le-pen-immigration-005
+- marine-le-pen-transport-001
+- marine-le-pen-transport-002
+- marine-le-pen-environnement-001
+- marine-le-pen-environnement-002
+- marine-le-pen-environnement-003
+- marine-le-pen-agriculture-001
+- marine-le-pen-sante-005
+- marine-le-pen-societe-006
+- marine-le-pen-societe-007
+- marine-le-pen-agriculture-002
+- marine-le-pen-agriculture-003
+- marine-le-pen-immigration-006
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: marine-le-pen-societe-003
+  note: La dépêche AFP du 16 septembre 2026 (La Gazette France) déjà utilisée pour le voile à l'université sert
+    aussi aux questions sur les fédérations sportives (societe-006) et sur les mineures (societe-007) avec des passages
+    distincts de la citation de societe-003 ; la citation identique a été écartée (règle RECH-EVIDENCE de doublon).
+- evidence: marine-le-pen-sante-001
+  note: Position de groupe RN sur les franchises (amendement n° 1663) déjà enregistrée ; aucune preuve personnelle
+    nouvelle, rien ajouté.
+- evidence: marine-le-pen-sante-002
+  note: Vote de groupe sur la régulation de l'installation des médecins déjà enregistré ; aucune preuve personnelle
+    nouvelle, rien ajouté.
+verified:
+- marine-le-pen-immigration-001
+- marine-le-pen-immigration-002
+- marine-le-pen-immigration-003
+- marine-le-pen-immigration-004
+- marine-le-pen-immigration-005
+- marine-le-pen-transport-001
+- marine-le-pen-transport-002
+- marine-le-pen-environnement-001
+- marine-le-pen-environnement-002
+- marine-le-pen-environnement-003
+- marine-le-pen-agriculture-001
+- marine-le-pen-sante-005
+- marine-le-pen-societe-006
+- marine-le-pen-societe-007
+- marine-le-pen-agriculture-002
+- marine-le-pen-agriculture-003
+- marine-le-pen-immigration-006
+toVerify:
+- marine-le-pen-societe-006
+- marine-le-pen-societe-007
+- marine-le-pen-immigration-005
+- marine-le-pen-environnement-001
+- marine-le-pen-immigration-006
+contradictions: []
+gaps:
+- kind: NO_PERSONAL_POSITION
+  personality: marine-le-pen
+  theme: sante
+  question: sante-centres-sante-publics
+  evidence:
+  - marine-le-pen-sante-005
+  note: 'Requêtes : « Marine Le Pen centres de santé publics médecins salariés propositions santé 2027 candidate
+    "centres de santé" » ; « site:assemblee-nationale.fr Marine Le Pen proposition de loi centres de santé médecins
+    salariés désert médical département ». Résultats : aucun propos, programme 2027, texte parlementaire ni vote
+    de Marine Le Pen sur des centres de santé publics employant des médecins salariés ; le modèle est associé à
+    d''autres formations dans les résultats. Seule trouvaille : le livret santé de 2022, qui veut « Augmenter le
+    nombre de maisons et de centres de santé » sans dire qu''ils sont publics, que les médecins y sont salariés
+    ni qu''il y en ait un par département (marine-le-pen-sante-005, AMBIGUOUS). Aucune position supposée.'
+- kind: HISTORICAL_ONLY
+  personality: marine-le-pen
+  theme: transport
+  question: transport-concurrence-ferroviaire
+  evidence:
+  - marine-le-pen-transport-002
+  note: 'Requêtes : « Marine Le Pen ouverture à la concurrence SNCF TGV TER privatisation ferroviaire "concurrence"
+    RN refuse » ; « scrutin public nouveau pacte ferroviaire projet de loi 2018 Assemblée nationale vote Front national
+    "pacte ferroviaire" ouverture à la concurrence Le Pen vote contre ». Seule déclaration trouvée : AFP du 22 mars
+    2018 (marine-le-pen-transport-002), opposée à la mise en concurrence de la SNCF ; la seconde requête n''a pas
+    donné la ventilation du vote final du 17 avril 2018 pour son groupe ni de vote personnel ; aucune prise de parole
+    récente sur l''ouverture à la concurrence du transport de voyageurs trouvée.'
+- kind: NOT_FOUND
+  personality: marine-le-pen
+  theme: securite
+  question: securite-recepisse-controles-identite
+  evidence: []
+  note: 'Requêtes : « Marine Le Pen récépissé contrôle d''identité discriminations contrôles au faciès récépissé
+    RN refuse police » ; « "récépissé" contrôles d''identité proposition de loi Assemblée nationale vote Rassemblement
+    national contre amendement 2025 OR 2026 ». Résultats : aucun propos, vote ni amendement de Marine Le Pen sur
+    le récépissé de contrôle d''identité ; seuls apparaissent des textes d''autres auteurs (proposition de loi n°
+    1841, amendements CL72 et CL299 au projet de loi sur les polices municipales) dont les signataires n''ont pas
+    été établis ; le livret sécurité de 2022 ne contient aucun passage sur le sujet. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: marine-le-pen
+  theme: immigration
+  question: immigration-voies-legales-travail-ue
+  evidence: []
+  note: 'Requêtes : « Marine Le Pen immigration légale Union européenne "pacte" migrations "voies légales" Parlement
+    européen RN contre pacte asile immigration travail » ; « Rassemblement national carte bleue européenne directive
+    permis unique immigration légale vote Patriotes Parlement européen Bardella Le Pen ». Résultats : aucune déclaration
+    ni acte de Marine Le Pen sur l''ouverture par l''Union européenne de voies d''immigration légale pour le travail
+    ; seules ressortent son opposition générale au pacte migratoire de 2024 et la politique de visas conditionnés
+    aux réadmissions, hors énoncé ; aucun vote nominatif des Patriotes sur la carte bleue ou le permis unique n''a
+    été trouvé. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: marine-le-pen
+  theme: transport
+  question: transport-subventionner-fret-ferroviaire
+  evidence: []
+  note: 'Requêtes : « Marine Le Pen fret ferroviaire SNCF Fret Perpignan-Rungis subvention aide État fret "fret"
+    Rassemblement national » ; « Rassemblement national fret ferroviaire proposition amendement aide au fret "fret
+    ferroviaire" Le Pen camions report modal subvention ». Résultats : aucune déclaration, aucun amendement ni vote
+    de Marine Le Pen sur une subvention publique au fret ferroviaire ; seules des questions écrites d''autres députés
+    RN sur Fret SNCF sont citées par les résultats, non lues ; le livret écologie de 2022 ne traite que du « rail
+    » en général. Aucune position supposée.'
+- kind: NO_PERSONAL_POSITION
+  personality: marine-le-pen
+  theme: sante
+  question: sante-hausse-franchises-medicales
+  evidence:
+  - marine-le-pen-sante-001
+  note: 'Requêtes : « Marine Le Pen franchises médicales doublement Lecornu "franchises" RN refuse Le Pen déclaration
+    décembre 2025 OR 2026 reste à charge » ; « Marine Le Pen franchises médicales "franchises" doublement décret
+    Rist RN Le Pen "inacceptable" OR "scandaleux" malades reste à charge ». Seule position trouvée : celle du groupe
+    RN, par l''amendement n° 1663 de suppression de l''article 18 du PLFSS 2026 (marine-le-pen-sante-001, position
+    de groupe, qui ne vaut pas position personnelle) ; les résultats de 2026 indiquent que le Rassemblement national
+    a critiqué le doublement des plafonds sans citer de propos de Marine Le Pen.'
+- kind: NO_PERSONAL_POSITION
+  personality: marine-le-pen
+  theme: sante
+  question: sante-regulation-installation-medecins
+  evidence:
+  - marine-le-pen-sante-002
+  - marine-le-pen-sante-003
+  note: 'Requêtes : « Marine Le Pen médecins installation liberté d''installation régulation désert médical candidate
+    2026 "Le Pen" coercition médecins » ; « Marine Le Pen régulation installation médecins zones surdotées proposition
+    de loi Garot Rassemblement national vote contre "liberté d''installation" 2025 ». Seules positions trouvées
+    : vote de groupe RN contre l''amendement de rétablissement de l''article 1er le 2 avril 2025 puis abstention
+    du groupe au vote final du 7 mai 2025 (marine-le-pen-sante-002, positions de groupe) et livret santé de 2022
+    fondé sur des incitations financières, sans régulation (marine-le-pen-sante-003, NO_DIRECT_EVIDENCE) ; aucun
+    propos personnel de 2026 sur la régulation de l''installation (la presse de 2017 et de 2022 rapporte seulement
+    qu''elle ne revient pas sur la liberté d''installation, sans citation retrouvée).'
+- kind: NO_PERSONAL_POSITION
+  personality: marine-le-pen
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  evidence:
+  - marine-le-pen-societe-007
+  note: 'Requêtes : « Marine Le Pen interdire voile mineures filles espace public proposition de loi RN voile enfants
+    » ; « Marine Le Pen voile moins de 15 ans mineures Attal interdiction réaction RN "mineures" voile Le Pen déclaration
+    ». Seule preuve : l''objectif général d''« interdire le voile » en 2026 par étapes, sans mention des mineures
+    (marine-le-pen-societe-007, AMBIGUOUS) ; la proposition de loi n° 2167 sur le voilement des mineures est un
+    texte du groupe LR (supprimé en commission) et la proposition d''interdire le voile aux moins de 15 ans est
+    celle d''Attal ; aucun propos de Marine Le Pen sur les mineures n''a été trouvé.'
+- kind: HISTORICAL_ONLY
+  personality: marine-le-pen
+  theme: immigration
+  question: immigration-visas-professions-qualifiees-v2
+  evidence:
+  - marine-le-pen-immigration-005
+  - marine-le-pen-immigration-006
+  note: 'Requêtes : « Marine Le Pen visas travail professions qualifiées immigration professionnelle "métiers en
+    tension" régularisation travailleurs RN 2026 » ; « Marine Le Pen immigration de travail quotas visas "immigration
+    choisie" talents qualifiés régularisation sans-papiers travailleurs RN proposition 2026 programme immigration
+    ». Seuls éléments : moratoire sur les visas longue durée de 2017 (immigration-006, ancien) et taxe d''embauche
+    de 2026 sur un instrument différent (immigration-005, AMBIGUOUS) ; aucune position actuelle sur les conditions
+    de délivrance des visas de travail ; les pistes d''agrégateurs (quotas annuels votés par le Parlement) ne sont
+    pas des preuves.'
+- kind: HISTORICAL_ONLY
+  personality: marine-le-pen
+  theme: agriculture
+  question: agriculture-pesticides-moitie-2030
+  evidence:
+  - marine-le-pen-agriculture-001
+  note: 'Requêtes : « Marine Le Pen loi Duplomb vote pesticides acétamipride réduction de moitié pesticides Ecophyto
+    RN position » ; « Marine Le Pen abroger loi Duplomb amendement interdire importation acétamipride novembre 2025
+    cosignataire Le Pen ». Seule preuve : le livret agriculture de 2022 (agriculture-001, opposition déduite) ;
+    en 2025 le groupe RN, avec sa signature, défend la loi Duplomb contre son abrogation (agriculture-003), sans
+    propos sur un objectif chiffré de réduction ; aucun propos sur l''objectif de réduire de moitié l''usage des
+    pesticides d''ici 2030 n''a été trouvé.'
+signals: []

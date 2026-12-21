@@ -33,7 +33,7 @@ describe('MainDatasetSchema, règles de sélection 2 (007)', () => {
   });
 
   it.each<[string, (ds: MainDataset) => void]>([
-    ['règles 4', (ds) => void ((ds as { selectionRules: number }).selectionRules = 4)],
+    ['règles 5', (ds) => void ((ds as { selectionRules: number }).selectionRules = 5)],
     ['règles 3 sans minQuestionCoverage ni couverture', (ds) => void ((ds as { selectionRules: number }).selectionRules = 3)],
     ['couverture hors règles 3', (ds) => void (ds.questions[0]!.coverage = 1)],
     ['minQuestionCoverage hors règles 3', (ds) => void (ds.minQuestionCoverage = 1)],

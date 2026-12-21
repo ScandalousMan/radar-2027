@@ -1,0 +1,511 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis ; banque cœur 010, T018).
+# Nicolas Dupont-Aignan, lot 3 (partie a) de la banque cœur : 20 questions cœur ouvertes (thèmes international, fiscalité, économie, numérique, travail, défense, démocratie, énergie, institutions).
+id: 2026-12-07-coeur-nicolas-dupont-aignan-lot-3-a
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: "Mission PERSONALITY, spec 010 banque cœur, campagne lot 3 (tâche T018), personnalité nicolas-dupont-aignan, partie a (thèmes international, fiscalité, économie, numérique, travail, défense, démocratie,\
+  \ énergie, institutions) : chercher une position personnelle qualifiée (propos, écrit signé, vote nominatif, amendement ou proposition de loi) ou documenter l'absence sur 20 questions cœur ouvertes, dans\
+  \ les deux sens de polarité ; au moins deux requêtes ciblées nouvelles par question ; aucune écriture dans positions/, questions/, candidates, personnalites.yaml ni signalements.yaml ; pas de commit."
+startedAt: '2026-12-07'
+completedAt: '2026-12-07'
+state: completed
+scope:
+  personalities:
+  - nicolas-dupont-aignan
+  themes:
+  - international
+  - fiscalite
+  - economie
+  - numerique
+  - travail
+  - defense
+  - democratie
+  - energie
+  - institutions
+  questions:
+  - international-aide-developpement-0-7
+  - international-renegocier-traites-competences
+  - international-utiliser-avoirs-russes-geles
+  - international-reconnaissance-etat-palestine
+  - international-sortir-marche-europeen-electricite
+  - fiscalite-impot-fortune-retabli
+  - fiscalite-baisse-prelevements-obligatoires
+  - fiscalite-reduire-allegements-cotisations
+  - fiscalite-taxe-benefices-exceptionnels
+  - economie-reduire-nombre-fonctionnaires
+  - economie-privatiser-audiovisuel-public
+  - economie-nationaliser-arcelormittal
+  - numerique-assouplir-regles-ia
+  - numerique-donnees-sante-hebergeurs-europeens
+  - travail-durcir-indemnisation-chomage
+  - travail-duree-travail-accord-entreprise
+  - defense-dissuasion-protection-europe-v2
+  - democratie-referendum-politique-immigration
+  - energie-nouveaux-reacteurs-au-dela-epr2
+  - institutions-proportionnelle-legislatives
+queries:
+- at: '2026-12-07'
+  query: "lecture préalable : data/recherche/preuves/nicolas-dupont-aignan.yaml (1 preuve de candidature), personnalites.yaml, journal 2026-11-22-amorcage-registre, énoncés des 20 questions (questions/*.yaml),\
+    \ 28 sources enregistrées de Nicolas Dupont-Aignan"
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-07'
+  query: "recherche plein texte dans les textes en cache des 28 sources de Nicolas Dupont-Aignan (projets Debout la France 2026, profession de foi 2022, entretien Sud Radio du 2026-05-18) : fortune, prélèvements\
+    \ obligatoires, fonctionnaires, audiovisuel, Arcelor, nationalis, hébergeu, chômage, 35 heures, dissuasion, référendum, EPR, proportionnelle, Palestin, avoirs, Ukraine, 0,7, renégoci"
+  category: EXISTING_CORPUS
+  tool: grep
+- at: '2026-12-07'
+  query: Dupont-Aignan "aide publique au développement" 0,7 % revenu national brut
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan aide publique au développement supprimer amendement budget Assemblée
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan renégocier les traités européens rendre des compétences aux États
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: site:assemblee-nationale.fr Dupont-Aignan proposition de résolution traités européens renégociation
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan avoirs russes gelés financer l'Ukraine
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan "avoirs russes" saisie prêt de réparation Ukraine Euroclear
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan "intervention volontaire" avoirs russes confiscation Ukraine février 2024 France Soir
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan guerre en Ukraine financement européen "90 milliards" avoirs gelés russes "Dupont-Aignan" 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan reconnaissance de l'État de Palestine Macron
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan Palestine ONU septembre 2025 reconnaître État palestinien Debout la France
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan marché européen de l'électricité sortir prix national électricité entretien
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: site:debout-la-france.fr marché européen électricité sortir EDF monopole prix
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan impôt sur la fortune ISF rétablir taxe Zucman position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan amendement ISF impôt de solidarité sur la fortune scrutin Assemblée nationale Debout la France
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan "impôt sur la fortune" OR "ISF" OR "IFI" "Debout la France" supprimer OR rétablir OR "taxer les riches" entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: "votes nominatifs de l'acteur PA1206 (Nicolas Dupont-Aignan), 15e législature : scrutins n° 156 à 163 (article 11 du PLF 2018, suppression de l'ISF et création de l'IFI) ; 16e législature : scrutin\
+    \ n° 325 (amendement n° 2657 rétablissant l'ISF, PLF 2023) : aucun vote de sa part"
+  category: ASSEMBLEE_NATIONALE
+  tool: data
+- at: '2026-12-07'
+  query: Dupont-Aignan baisser les prélèvements obligatoires baisse des impôts programme présidentielle 2027
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan "taux de prélèvements obligatoires" OR "pression fiscale" réduire milliards d'euros d'impôts
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan allègements de charges patronales exonérations cotisations employeurs réduire OR supprimer
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan "charges patronales" baisser exonérations entreprises qui produisent en France projet 2027 Debout la France économie
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan superprofits taxe exceptionnelle bénéfices TotalEnergies taxer
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan taxer les superdividendes "contribution exceptionnelle" grandes entreprises amendement 2022
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan nombre de fonctionnaires supprimer postes réduire effectifs fonction publique
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan supprimer postes fonctionnaires agences d'État programme chiffrage "fonctionnaires" Debout la France économies
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan audiovisuel public privatiser France Télévisions Radio France
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan redevance audiovisuelle France Télévisions holding réforme audiovisuel public vote Assemblée
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan audiovisuel public "France Télévisions" BBC publicité programme 2022 "Dupont-Aignan" service public télévision
+  category: CAMPAIGN_SITE
+  tool: web_search
+- at: '2026-12-07'
+  query: "lecture de la page « Projet : culture et patrimoine » de Debout la France (API du site, mise à jour le 2026-12-04) : mesure « Sauver l'audiovisuel public »"
+  category: PARTY_SITE
+  tool: read
+- at: '2026-12-07'
+  query: Dupont-Aignan ArcelorMittal nationaliser sidérurgie
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan Arcelor Dunkerque Florange hauts fourneaux Etat nationalisation acier
+  category: REGIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan Florange ArcelorMittal Mittal "nationalisation" 2012 OR 2013 OR 2025 Debout la République sidérurgie État actionnaire
+  category: HISTORICAL_ARCHIVES
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan AI Act règlement européen intelligence artificielle assouplir OR abroger
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan IA régulation européenne "intelligence artificielle" Bruxelles normes entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan Health Data Hub Microsoft données de santé hébergement souverain
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan données de santé hébergeurs européens cloud souverain santé "Dupont-Aignan"
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan assurance chômage durcir indemnisation réforme allocations chômage position
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan chômeurs "assurance chômage" dégressivité OR durcissement OR "contrôle des chômeurs" entretien
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-07'
+  query: "votes nominatifs de l'acteur PA1206 (Nicolas Dupont-Aignan), 16e législature : 185 scrutins relevés dans Scrutins.json.zip (10 107 912 octets) ; lecture de l'analyse du scrutin n° 236 (ensemble\
+    \ du projet de loi plein emploi, 11 octobre 2022) et du texte adopté (articles 1er et 1er bis A)"
+  category: ASSEMBLEE_NATIONALE
+  tool: data
+- at: '2026-12-07'
+  query: Dupont-Aignan 35 heures durée légale du travail accord d'entreprise heures supplémentaires
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan "durée du travail" négociation entreprise "35 heures" Debout la France programme travailler plus
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan "heures supplémentaires" "35 heures" Debout la France programme durée légale assouplir OR supprimer "temps de travail" 2027
+  category: CAMPAIGN_SITE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan dissuasion nucléaire européenne Macron parapluie nucléaire Europe
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan "dissuasion" "partager" OR "européaniser" OR "mutualiser" force de frappe Allemagne
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: '"Dupont-Aignan" dissuasion "Finlande" "Estonie" Macron "parapluie nucléaire" X "maître de sa bombe"'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan référendum sur l'immigration proposer référendum immigration question
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan Public Sénat 2023 "référendum sur l'immigration" pétition proposition de loi référendaire article 11
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan nouveaux EPR construire réacteurs nucléaires 14 EPR relancer nucléaire
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan nucléaire petits réacteurs modulaires Astrid thorium EPR2 programme énergie Debout la France
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-07'
+  query: Dupont-Aignan proportionnelle élections législatives dose de proportionnelle scrutin
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: site:assemblee-nationale.fr Dupont-Aignan proposition de loi scrutin proportionnel élection des députés vote
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+categoriesExplored:
+- ASSEMBLEE_NATIONALE
+- CAMPAIGN_SITE
+- EXISTING_CORPUS
+- FULL_INTERVIEWS
+- HISTORICAL_ARCHIVES
+- NATIONAL_MEDIA
+- PARTY_SITE
+- REGIONAL_MEDIA
+categoriesNotExplored:
+- category: ORIGINAL_VIDEOS
+  reason: Les entretiens radio et télévision n'ont pas été écoutés ; seuls les comptes rendus écrits des médias sont lus.
+- category: TV_RADIO_DEBATES
+  reason: Aucun enregistrement ni transcription intégrale écoutés ; l'entretien Sud Radio du 4 mars 2025 n'est lu qu'en compte rendu écrit.
+- category: SOCIAL_MEDIA
+  reason: "Le compte X de Nicolas Dupont-Aignan n'est pas consultable sans authentification : le message de septembre 2026 sur la dissuasion n'est lu qu'à travers TASS (traduction anglaise)."
+- category: SENAT
+  reason: Seule la proposition de loi n° 459 (2018) est lue ; aucune recherche systématique dans les travaux du Sénat (il n'y a jamais siégé).
+- category: EUROPEAN_PARLIAMENT
+  reason: Hors périmètre de la mission.
+exhaustive: false
+sourcesConsulted:
+- url: https://www.debout-la-france.fr/projet/affaires-europeennes/
+  title: "Projet : affaires européennes, texte intégral (Debout la France)"
+  outcome: retained
+  source: nicolas-dupont-aignan-projet-europe-integral
+- url: https://www.debout-la-france.fr/wp-json/wp/v2/dt_portfolio/54514
+  title: "Projet : économie, texte intégral avec les 30 mesures (Debout la France)"
+  outcome: retained
+  source: nicolas-dupont-aignan-projet-economie-integral
+- url: https://www.debout-la-france.fr/projet/affaires-etrangeres/
+  title: "Projet : affaires étrangères (Debout la France)"
+  outcome: retained
+  source: nicolas-dupont-aignan-projet-affaires-etrangeres
+- url: https://www.debout-la-france.fr/projet/intelligence-artificielle/
+  title: "Projet : intelligence artificielle (Debout la France)"
+  outcome: retained
+  source: nicolas-dupont-aignan-projet-intelligence-artificielle
+- url: https://www.debout-la-france.fr/projet/culture-patrimoine/
+  title: "Projet : culture et patrimoine (Debout la France, texte de la page, mis à jour le 4 décembre 2026)"
+  outcome: retained
+  source: nicolas-dupont-aignan-projet-culture-page
+- url: https://www.debout-la-france.fr/projet/sciences-souverainete-industrielle/
+  title: "Projet : sciences, souveraineté industrielle et numérique (Debout la France, texte de la page)"
+  outcome: retained
+  source: nicolas-dupont-aignan-projet-sciences-page
+- url: https://www.debout-la-france.fr/wp-content/uploads/2025/07/Communique-de-presse-mis-en-page.pdf
+  title: "Communiqué de Debout la France : Munich commercial, la France doit remplacer l'Union européenne ou la quitter (juillet 2025)"
+  outcome: retained
+  source: nicolas-dupont-aignan-communique-2025-07-ue
+- url: https://www.debout-la-france.fr/sites/default/files/proposition_de_loi_gilets_jaunes_vff_1.pdf
+  title: Proposition de loi visant à établir un ordre juste en France (Debout la France)
+  outcome: retained
+  source: nicolas-dupont-aignan-ppl-gilets-jaunes-2018
+- url: https://www.debout-la-france.fr/wp-content/uploads/2022/07/Le-chiffrage-du-projet_VFIN.pdf
+  title: Le chiffrage du projet 2022-2027 (Debout la France)
+  outcome: retained
+  source: nicolas-dupont-aignan-chiffrage-projet-2022
+- url: https://www.senat.fr/leg/ppl17-459.pdf
+  title: Proposition de loi n° 459 (Sénat, 2017-2018), référendum sur le contrôle de l'immigration
+  outcome: retained
+  source: nicolas-dupont-aignan-ppl-immigration-referendaire-2018
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/0911/AN/187.pdf
+  title: Amendement n° 187 au projet de loi constitutionnelle n° 911 (Assemblée nationale)
+  outcome: retained
+  source: nicolas-dupont-aignan-amendement-187-proportionnelle-2018
+- url: https://www.assemblee-nationale.fr/15/pdf/propositions/pion1618.pdf
+  title: Proposition de loi constitutionnelle n° 1618 (Assemblée nationale)
+  outcome: retained
+  source: nicolas-dupont-aignan-ppl-constitutionnelle-1618-2019
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/0917/AN/180.pdf
+  title: Amendement n° 180 au projet de loi n° 917 sur de nouvelles installations nucléaires (Assemblée nationale)
+  outcome: retained
+  source: nicolas-dupont-aignan-amendement-180-nucleaire-2023
+- url: https://www.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE87662.pdf
+  title: Question écrite n° 87662 sur les profits des compagnies pétrolières (Assemblée nationale)
+  outcome: retained
+  source: nicolas-dupont-aignan-qe-87662-profits-petroliers-2006
+- url: https://www.assemblee-nationale.fr/dyn/16/scrutins/236
+  title: Analyse du scrutin public n° 236 (Assemblée nationale, 16e législature)
+  outcome: retained
+  source: nicolas-dupont-aignan-an-scrutin-236-page
+- url: https://www.sudradio.fr/linvite-politique/ukraine-nous-avons-la-chance-davoir-donald-trump-qui-veut-la-paix-affirme-nicolas-dupont-aignan
+  title: Sud Radio, 4 mars 2025, entretien avec Nicolas Dupont-Aignan
+  outcome: retained
+  source: nicolas-dupont-aignan-sudradio-2025-03-04
+- url: https://www.publicsenat.fr/actualites/politique/annecy-drame-apres-drame-on-ne-tire-jamais-les-lecons-de-labsence-de-frontieres-alerte-nicolas-dupont-aignan
+  title: Public Sénat, 19 juin 2023, Nicolas Dupont-Aignan réclame un référendum sur l'immigration
+  outcome: retained
+  source: nicolas-dupont-aignan-publicsenat-2023-06-19
+- url: https://www.lafinancepourtous.com/2022/03/29/elections-presidentielles-les-propositions-des-candidats-sur-les-impots/
+  title: La finance pour tous, 29 mars 2022, propositions fiscales des candidats
+  outcome: retained
+  source: nicolas-dupont-aignan-lafinancepourtous-2022-03-29
+- url: https://tass.com/world/2187991
+  title: TASS, 15 septembre 2026, Nicolas Dupont-Aignan et le parapluie nucléaire
+  outcome: retained
+  source: nicolas-dupont-aignan-tass-2026-09-15
+- url: https://www.sudradio.fr/politique/dupont-aignan-les-chomeurs-ne-sont-pas-des-faineants
+  title: Sud Radio, 10 octobre 2014, « Les chômeurs ne sont pas des fainéants »
+  outcome: rejected
+  reason: Entretien de 2014 (la page indique « vendredi 10 octobre 2014 ») sur les contrôles de chômeurs ; trop ancien et sans lien direct avec les règles d'indemnisation.
+- url: https://www.europe1.fr/node/729978
+  title: Europe 1, analyse du programme 2022 (audiovisuel public, publicité)
+  outcome: inaccessible
+  reason: Page derrière une protection anti-robot (Cloudflare) du site, non contournée.
+- url: https://nouveau-monde.ca/braquage-des-actifs-russes-en-europe-attention-au-retour-de-baton/
+  title: nouveau-monde.ca, reprise d'un texte d'opinion de France-Soir sur les avoirs russes
+  outcome: rejected
+  reason: Texte d'opinion repris par un site tiers, évoquant une « intervention volontaire » de Nicolas Dupont-Aignan en février 2024 ; non ouvert à la source, non vérifié.
+- url: https://www.elyseescope.com/questions/nicolas-dupont-aignan-fiscalite-2027
+  title: ÉlyséeScope, Nicolas Dupont-Aignan et la fiscalité (2027)
+  outcome: rejected
+  reason: Agrégateur de positions, signalé par la recherche, non ouvert ; piste seulement.
+- url: https://votons-2027.fr/candidats/dupont-aignan/programme
+  title: votons-2027.fr, programme de Nicolas Dupont-Aignan
+  outcome: rejected
+  reason: Agrégateur de positions, signalé par la recherche, non ouvert ; piste seulement.
+evidenceAdded:
+- nicolas-dupont-aignan-international-001
+- nicolas-dupont-aignan-international-002
+- nicolas-dupont-aignan-international-003
+- nicolas-dupont-aignan-international-004
+- nicolas-dupont-aignan-international-005
+- nicolas-dupont-aignan-fiscalite-001
+- nicolas-dupont-aignan-fiscalite-002
+- nicolas-dupont-aignan-fiscalite-003
+- nicolas-dupont-aignan-fiscalite-004
+- nicolas-dupont-aignan-economie-001
+- nicolas-dupont-aignan-economie-002
+- nicolas-dupont-aignan-numerique-001
+- nicolas-dupont-aignan-numerique-002
+- nicolas-dupont-aignan-travail-001
+- nicolas-dupont-aignan-defense-001
+- nicolas-dupont-aignan-democratie-001
+- nicolas-dupont-aignan-energie-001
+- nicolas-dupont-aignan-institutions-001
+verified:
+- Toutes les citations VERIFIED_QUOTE retrouvées mot pour mot dans les textes en cache des sources du registre (contrôle de pnpm data:validate).
+toVerify:
+- Écouter l'entretien Sud Radio du 4 mars 2025 (dissuasion « il ne faut pas la partager ») et retrouver le message X de septembre 2026 cité en traduction par TASS.
+- Confirmer la date du communiqué de juillet 2025 (déduite de l'adresse de téléversement et du contenu) et celle de la proposition de loi Gilets jaunes (fin 2018, déduite du contenu).
+- Vérifier si la proposition de loi Gilets jaunes (ISF rétabli dans ses conditions de 2017) a été enregistrée à l'Assemblée nationale ou au Sénat.
+- Lire l'analyse d'Europe 1 du programme 2022 (audiovisuel public) si le site redevient accessible.
+- "Problème de registre : le titre de la source nicolas-dupont-aignan-tass-2026-09-15 est « TASS test » (erreur de saisie à la création) ; les sources nicolas-dupont-aignan-question-orale-sans-debat-n-116-de-nicolas-dupont-aignan-sur\
+  \ (date 2022 au lieu de janvier 2023), nicolas-dupont-aignan-an-scrutin-236-plein-emploi (texte de 211 caractères sans le vote), nicolas-dupont-aignan-projet-culture-integral et nicolas-dupont-aignan-projet-sciences-numerique-integral\
+  \ (cache en JSON brut) sont à corriger ou à ignorer."
+gaps:
+- kind: NO_PERSONAL_POSITION
+  personality: nicolas-dupont-aignan
+  theme: international
+  question: international-aide-developpement-0-7
+  evidence:
+  - nicolas-dupont-aignan-international-002
+  note: "Requêtes : « Dupont-Aignan \"aide publique au développement\" 0,7 % revenu national brut » ; « Dupont-Aignan aide publique au développement supprimer amendement budget Assemblée ». Seule une mesure\
+    \ sur l'orientation de l'aide au développement (la concentrer sur les pays francophones, supprimer le gaspillage de l'aide multilatérale gérée par l'Union européenne) est retrouvée dans le projet affaires\
+    \ étrangères 2026 ; aucun niveau ni seuil de 0,7 % du revenu national brut dans les pages du projet lues, ni d'amendement de Nicolas Dupont-Aignan sur l'aide publique au développement dans les résultats."
+- kind: NO_PERSONAL_POSITION
+  personality: nicolas-dupont-aignan
+  theme: international
+  question: international-utiliser-avoirs-russes-geles
+  evidence:
+  - nicolas-dupont-aignan-international-003
+  note: "Requêtes : « Dupont-Aignan avoirs russes gelés financer l'Ukraine » ; « Dupont-Aignan \"avoirs russes\" saisie prêt de réparation Ukraine Euroclear » ; « Dupont-Aignan \"intervention volontaire\"\
+    \ avoirs russes confiscation Ukraine février 2024 France Soir » ; « Dupont-Aignan guerre en Ukraine financement européen \"90 milliards\" avoirs gelés russes \"Dupont-Aignan\" 2026 ». Aucune déclaration\
+    \ sur les avoirs de la banque centrale russe : seul le projet 2027 veut mettre fin aux aides à l'Ukraine et l'entretien Sud Radio du 2026-05-18 critique le prêt européen de 90 milliards ; aucune des\
+    \ deux sources ne vise les avoirs gelés. Piste non retenue : un texte d'opinion de France-Soir repris par nouveau-monde.ca évoque une « intervention volontaire » de Nicolas Dupont-Aignan en février\
+    \ 2024 sur la confiscation des avoirs ; non ouvert à la source, non vérifié."
+- kind: NO_PERSONAL_POSITION
+  personality: nicolas-dupont-aignan
+  theme: international
+  question: international-reconnaissance-etat-palestine
+  evidence:
+  - nicolas-dupont-aignan-international-004
+  note: "Requêtes : « Dupont-Aignan reconnaissance de l'État de Palestine Macron » ; « Dupont-Aignan Palestine ONU septembre 2025 reconnaître État palestinien Debout la France ». Aucune déclaration retrouvée\
+    \ sur la reconnaissance de l'État de Palestine par la France en septembre 2025 ; le projet affaires étrangères 2026 parle seulement d'un accord de paix durable entre Israël et les Palestiniens. Un comparatif\
+    \ Public Sénat des propositions de politique étrangère des candidats (sans date) évoque une solution à deux États : non ouvert, non retenu."
+- kind: HISTORICAL_ONLY
+  personality: nicolas-dupont-aignan
+  theme: fiscalite
+  question: fiscalite-taxe-benefices-exceptionnels
+  evidence:
+  - nicolas-dupont-aignan-fiscalite-004
+  note: "Requêtes : « Dupont-Aignan superprofits taxe exceptionnelle bénéfices TotalEnergies taxer » ; « Dupont-Aignan taxer les superdividendes \"contribution exceptionnelle\" grandes entreprises amendement\
+    \ 2022 ». Seule une question écrite de mars 2006 (12e législature, n° 87662) demande au ministre son sentiment sur une taxation des profits des compagnies pétrolières affectée aux transports collectifs,\
+    \ sans exprimer de position ; aucun propos ou acte sur une taxe sur les bénéfices exceptionnels depuis, ni dans les amendements des 15e et 16e législatures recoupés."
+- kind: NO_PERSONAL_POSITION
+  personality: nicolas-dupont-aignan
+  theme: economie
+  question: economie-reduire-nombre-fonctionnaires
+  evidence:
+  - nicolas-dupont-aignan-economie-001
+  note: "Requêtes : « Dupont-Aignan nombre de fonctionnaires supprimer postes réduire effectifs fonction publique » ; « Dupont-Aignan supprimer postes fonctionnaires agences d'État programme chiffrage \"\
+    fonctionnaires\" Debout la France économies ». Seul le chiffrage 2022 évoque le « redéploiement de 150 000 fonctionnaires partant à la retraite » (7,5 milliards par an), formule ambiguë (redéployer\
+    \ n'est ni supprimer ni remplacer) ; le projet 2027 prévoit de supprimer des agences d'État (ADEME, ARS), l'échelon régional et de réduire à 500 le nombre de députés, sans parler du nombre de fonctionnaires."
+- kind: NO_PERSONAL_POSITION
+  personality: nicolas-dupont-aignan
+  theme: economie
+  question: economie-privatiser-audiovisuel-public
+  evidence:
+  - nicolas-dupont-aignan-economie-002
+  note: "Requêtes : « Dupont-Aignan audiovisuel public privatiser France Télévisions Radio France » ; « Dupont-Aignan redevance audiovisuelle France Télévisions holding réforme audiovisuel public vote Assemblée\
+    \ » ; « Dupont-Aignan audiovisuel public \"France Télévisions\" BBC publicité programme 2022 \"Dupont-Aignan\" service public télévision » ; « lecture de la page « Projet : culture et patrimoine » de\
+    \ Debout la France (API du site, mise à jour le 2026-12-04) : mesure « Sauver l'audiovisuel public » ». Le projet culture 2026 veut « sauver » l'audiovisuel public (deux chaînes de télévision, deux\
+    \ de radio, budget divisé par deux) sans parler de privatisation : QUALIFIED_OPPOSITION déduite d'un engagement contraire, non d'un rejet explicite de la privatisation. Piste inaccessible : une analyse\
+    \ d'Europe 1 du programme 2022 (publicité sur France Télévisions) est derrière une protection anti-robot, non contournée."
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: economie
+  question: economie-nationaliser-arcelormittal
+  note: "Requêtes : « Dupont-Aignan ArcelorMittal nationaliser sidérurgie » ; « Dupont-Aignan Arcelor Dunkerque Florange hauts fourneaux Etat nationalisation acier » ; « Dupont-Aignan Florange ArcelorMittal\
+    \ Mittal \"nationalisation\" 2012 OR 2013 OR 2025 Debout la République sidérurgie État actionnaire ». Aucune déclaration, aucun amendement ni vote de Nicolas Dupont-Aignan sur la nationalisation d'ArcelorMittal\
+    \ (ni sur Florange en 2012-2013) : les résultats portent sur la proposition de loi de nationalisation de novembre 2025 et sur d'autres élus ; il n'était plus député à cette date. Le projet 2027 évoque\
+    \ seulement les « fleurons » bradés à des acheteurs étrangers et propose de nationaliser les barrages privatisés et de renationaliser les autoroutes, sans lien avec l'acier. Aucune position supposée."
+- kind: NO_PERSONAL_POSITION
+  personality: nicolas-dupont-aignan
+  theme: numerique
+  question: numerique-assouplir-regles-ia
+  evidence:
+  - nicolas-dupont-aignan-numerique-001
+  note: "Requêtes : « Dupont-Aignan AI Act règlement européen intelligence artificielle assouplir OR abroger » ; « Dupont-Aignan IA régulation européenne \"intelligence artificielle\" Bruxelles normes entretien\
+    \ ». Le projet IA 2026 juge l'AI Act « imposé » et veut retrouver une voie nationale, mais prévoit une régulation nationale (agence de l'éthique et de la sécurité des IA, audits, interdiction des biais)\
+    \ et dit vouloir une régulation « équilibrée » ; aucune déclaration pour assouplir ou durcir les règles européennes."
+- kind: NO_PERSONAL_POSITION
+  personality: nicolas-dupont-aignan
+  theme: numerique
+  question: numerique-donnees-sante-hebergeurs-europeens
+  evidence:
+  - nicolas-dupont-aignan-numerique-002
+  note: "Requêtes : « Dupont-Aignan Health Data Hub Microsoft données de santé hébergement souverain » ; « Dupont-Aignan données de santé hébergeurs européens cloud souverain santé \"Dupont-Aignan\" ».\
+    \ Aucune déclaration sur l'hébergement des données de santé (Health Data Hub, Microsoft). Le projet sciences et numérique demande l'hébergement en France des données des usagers français par des acteurs\
+    \ indépendants ou étatiques et la sortie de GAIA-X ; le projet IA 2026 cite la certification HDS et un cloud souverain indépendant des solutions étrangères : exigences nationales sur les données en\
+    \ général, non sur les données de santé ni sur des hébergeurs européens."
+- kind: NO_PERSONAL_POSITION
+  personality: nicolas-dupont-aignan
+  theme: travail
+  question: travail-durcir-indemnisation-chomage
+  evidence:
+  - nicolas-dupont-aignan-travail-001
+  note: "Requêtes : « Dupont-Aignan assurance chômage durcir indemnisation réforme allocations chômage position » ; « Dupont-Aignan chômeurs \"assurance chômage\" dégressivité OR durcissement OR \"contrôle\
+    \ des chômeurs\" entretien » ; « votes nominatifs de l'acteur PA1206 (Nicolas Dupont-Aignan), 16e législature : 185 scrutins relevés dans Scrutins.json.zip (10 107 912 octets) ; lecture de l'analyse\
+    \ du scrutin n° 236 (ensemble du projet de loi plein emploi, 11 octobre 2022) et du texte adopté (articles 1er et 1er bis A) ». Seul le vote « contre » du 11 octobre 2022 sur l'ensemble du projet de\
+    \ loi plein emploi (article 1er : décret fixant les règles de l'assurance chômage ; article 1er bis A : abandon de poste présumé démission) est retrouvé, sans explication de vote. Un entretien Sud Radio\
+    \ du vendredi 10 octobre 2014 (« les chômeurs ne sont pas des fainéants »), repris dans des résumés sans année, porte sur les contrôles et date de 2014 : non retenu."
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: travail
+  question: travail-duree-travail-accord-entreprise
+  note: "Requêtes : « Dupont-Aignan 35 heures durée légale du travail accord d'entreprise heures supplémentaires » ; « Dupont-Aignan \"durée du travail\" négociation entreprise \"35 heures\" Debout la France\
+    \ programme travailler plus » ; « Dupont-Aignan \"heures supplémentaires\" \"35 heures\" Debout la France programme durée légale assouplir OR supprimer \"temps de travail\" 2027 ». Aucune déclaration,\
+    \ aucun amendement ni proposition sur la durée légale du travail ou sa fixation par accord d'entreprise : les pages du projet 2027 lues ne parlent que de défiscaliser les heures supplémentaires au-delà\
+    \ de 1 607 heures par an et la profession de foi 2022 de revaloriser les salaires de 8 %. Aucune position supposée."

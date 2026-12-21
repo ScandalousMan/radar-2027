@@ -29,8 +29,10 @@
     "data:publish": "tsx scripts/data/publish.ts",
     "data:costs": "tsx scripts/data/costs.ts",
     "data:gaps": "tsx scripts/data/gaps.ts",
+    "data:core": "tsx scripts/data/core.ts",
     "data:glossary": "tsx scripts/data/glossary.ts",
-    "verify": "pnpm lint && pnpm typecheck && pnpm data:validate && pnpm test && pnpm storybook:build && pnpm build && pnpm e2e"
+    "build:e2e": "NEXT_PUBLIC_MEASURE_HOSTS=localhost NEXT_PUBLIC_MEASURE_WEBSITE_ID=00000000-0000-0000-0000-000000000000 next build",
+    "verify": "pnpm lint && pnpm typecheck && pnpm data:validate && pnpm test && pnpm storybook:build && pnpm build:e2e && pnpm e2e"
   },
   "dependencies": {
     "next": "16.4.5",
@@ -41,6 +43,7 @@
   },
   "devDependencies": {
     "@anthropic-ai/sdk": "1.6.0",
+    "@axe-core/playwright": "4.14.1",
     "@mozilla/readability": "0.6.0",
     "@playwright/test": "1.65.0",
     "@storybook/addon-a11y": "10.6.6",

@@ -1,0 +1,617 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis ; banque cœur 010, T018).
+# Gabriel Attal, lot 2 de la banque cœur : 44 questions cœur ouvertes.
+id: 2026-12-06-coeur-gabriel-attal-lot-2
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, campagne lot 2 (tâche T018), personnalité gabriel-attal : chercher une position personnelle qualifiée (propos, écrit signé, vote nominatif, amendement ou proposition de loi cosignés) ou documenter l''absence sur 44 questions cœur ouvertes ; deux sens de polarité ; ne pas relancer les requêtes des lots 1 à 7 et du 2026-11-27 ; aucune écriture dans positions/, questions/, candidates, personnalites.yaml ni signalements.yaml ; pas de commit.'
+startedAt: 2026-12-06
+completedAt: 2026-12-06
+state: completed
+scope:
+  personalities:
+  - gabriel-attal
+  themes:
+  - international
+  - democratie
+  - economie
+  - institutions
+  - transport
+  - fiscalite
+  - immigration
+  - agriculture
+  - energie
+  - environnement
+  - societe
+  - defense
+  - education
+  - justice
+  - numerique
+  - sante
+  - securite
+  - travail
+  questions:
+  - international-primaute-loi-nationale-v2
+  - international-aide-developpement-0-7
+  - international-renegocier-traites-competences
+  - international-quitter-commandement-otan
+  - international-utiliser-avoirs-russes-geles
+  - international-reconnaissance-etat-palestine
+  - international-sortir-marche-europeen-electricite
+  - democratie-referendum-initiative-citoyenne
+  - democratie-referendum-exceptionnel
+  - democratie-champ-referendum-inchange
+  - democratie-referendum-politique-immigration
+  - economie-accords-libre-echange
+  - economie-prix-energie-reglementes
+  - economie-nationaliser-arcelormittal
+  - economie-privatiser-audiovisuel-public
+  - institutions-proportionnelle-legislatives
+  - institutions-competences-retour-etat-v2
+  - institutions-supprimer-senat
+  - institutions-autonomie-fiscale-collectivites
+  - transport-petites-lignes-maintenues
+  - transport-autoroutes-concedees-v2
+  - transport-subventionner-fret-ferroviaire
+  - transport-concurrence-ferroviaire
+  - fiscalite-impot-fortune-retabli
+  - fiscalite-reduire-allegements-cotisations
+  - fiscalite-taxe-benefices-exceptionnels
+  - immigration-ame-soins-urgents
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - agriculture-alleger-normes-agricoles
+  - agriculture-retenues-eau-irrigation
+  - energie-reduire-part-nucleaire
+  - energie-supprimer-aides-solaire-eolien
+  - environnement-assouplir-artificialisation
+  - environnement-calendrier-logements-mal-isoles
+  - societe-interdire-voile-mineures-espace-public
+  - societe-signes-religieux-competitions-sportives
+  - defense-renoncer-modernisation-dissuasion
+  - education-salaires-enseignants-15-pourcent
+  - justice-majorite-penale-16-ans
+  - numerique-donnees-sante-hebergeurs-europeens
+  - sante-centres-sante-publics
+  - securite-recepisse-controles-identite
+  - travail-smic-au-dela-inflation
+queries:
+- at: '2026-12-06'
+  query: 'lecture préalable : énoncés des 44 questions (questions/*.yaml), journaux 2026-11-27, 2026-11-28, 2026-11-29 et 2026-12-01 (requêtes, lacunes, sources), preuves/gabriel-attal.yaml (20 preuves), positions/gabriel-attal.yaml, sources/gabriel-attal.yaml (37 sources), data/relectures/2026-12-06-banque-coeur-lot-1.md'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-06'
+  query: 'recherche plein texte dans les 37 textes en cache des sources d''Attal : référendum, OTAN, nucléaire, SMIC, audiovisuel, Sénat, proportionnelle, libre-échange, autoroute, fret, ferroviaire, fortune, cotisations, artificialisation, irrigation, normes, voile, dissuasion, algérien, logement social, décentralisation, passoire, salaire, préférence'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: '2026-12-06'
+  query: 'téléchargement hors dépôt de Scrutins.json.zip (17e législature, 10 362 fichiers) et recherche dans les titres de tous les scrutins, avec le vote nominatif de l''acteur PA722190 (Gabriel Attal), des mots : algérien / 1968 ; fortune ; superprofit, bénéfices exceptionnels, contribution exceptionnelle ; proportionnelle ; sénat ; référendum ; arcelor, nationalis ; audiovisuel public'
+  category: ASSEMBLEE_NATIONALE
+  tool: data
+- at: '2026-12-06'
+  query: 'mêmes scrutins : voile, signes religieux ; majorité pénale, mineurs ; récépissé, contrôles d''identité ; logement social ; centres de santé ; hébergeurs, données de santé ; nucléaire, réacteur ; artificialisation, ZAN ; retenue, irrigation ; palestine, israël ; otan ; cotisations, allègements ; smic ; développement ; dissuasion, programmation militaire ; ferroviaire, fret, petites lignes, SNCF ; autoroute ; libre-échange, Mercosur'
+  category: ASSEMBLEE_NATIONALE
+  tool: data
+- at: '2026-12-06'
+  query: 'mêmes scrutins : éolien, photovoltaïque, solaire ; DPE, rénovation, passoire ; agricole, agriculture ; énergie, électricité, prix ; collectivités, décentralisation, compétences ; sport ; enseignant, école ; salaire ; avoirs, Ukraine ; impôt, patrimoine ; étrangers, séjour, immigration'
+  category: ASSEMBLEE_NATIONALE
+  tool: data
+- at: '2026-12-06'
+  query: Gabriel Attal référendum immigration "Attal" référendum sur l'immigration position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal proposition de loi interdire voile mineures espace public cosignataire
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal OTAN commandement intégré OR "marché européen de l'électricité" OR "avoirs russes" Attal déclare
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal majorité pénale 16 ans justice des mineurs proposition de loi
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: '"présentée par M. Gabriel ATTAL" proposition de loi assemblee-nationale.fr 17e législature'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-06'
+  query: Attal tribune Le Monde avoirs russes gelés saisir Ukraine mars 2025 Gabriel Attal
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal reconnaissance État de Palestine Macron septembre 2025 Attal Palestine
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal accord franco-algérien 1968 dénoncer Attal 1968
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Attal Figaro tribune "accord de 1968" "poser les limites" Algérie Sansal texte intégral
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal ISF rétablir impôt sur la fortune Attal refuse OR rejette taxe Zucman
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal superprofits taxe exceptionnelle bénéfices entreprises Attal contre OR favorable
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal proportionnelle élections législatives scrutin proportionnel Attal position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal ArcelorMittal nationalisation Attal sidérurgie Dunkerque
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal ZAN artificialisation des sols assouplir Attal zéro artificialisation nette
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal retenues d'eau bassines irrigation agriculteurs Attal
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal Mercosur accord libre-échange Attal position candidat
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal audiovisuel public privatisation OR holding France Médias Attal redevance
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Attal taxe Zucman "je suis contre" OR "pas favorable" OR "opposé" impôt sur la fortune financière 2025
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Attal voile mineures interdire le voile pour les mineures "je suis favorable" entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Attal "majorité pénale" 16 ans OR "abaisser la majorité pénale" Attal propose
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Attal "récépissé" contrôles d'identité Attal OR Renaissance position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Attal "logements sociaux" "priorité nationale" OR "préférence nationale" Attal refuse Français prioritaires logement social
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal nucléaire "part du nucléaire" OR "fermeture de réacteurs" OR Fessenheim Attal énergie programme
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal SMIC "au-delà de l'inflation" OR "revaloriser le SMIC" OR "coup de pouce" Attal salaire minimum position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal voile sport compétitions sportives interdire signes religieux sportives proposition de loi
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal autoroutes concessions sociétés concessionnaires nationaliser OR taxer OR renationaliser Attal
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal SNCF ouverture à la concurrence trains OR "petites lignes" OR fret ferroviaire Attal candidat
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal "aide publique au développement" 0,7 % revenu national brut Attal budget aide au développement
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal primauté du droit européen OR "renégocier les traités" OR "supériorité du droit national" Attal Constitution européenne
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal référendum d'initiative citoyenne OR "référendum d'initiative partagée" pétition Attal propose référendum 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal supprimer le Sénat OR "réforme du Sénat" OR "supprimer un échelon" collectivités autonomie fiscale Attal
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Politico interview Gabriel Attal 24 September 2026 frozen Russian assets seize Ukraine
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: attalpresident.fr programme mesures "clauses miroir" accords commerciaux Mercosur Gabriel Attal
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Conseil constitutionnel censure loi interdiction réseaux sociaux moins de 15 ans Attal référendum La Tribune dimanche date
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: texte adopté proposition de loi visant à lever les contraintes à l'exercice du métier d'agriculteur CMP 8 juillet 2025 article 5 stockage de l'eau
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-06'
+  query: proposition de loi instaurant un impôt plancher de 2 % sur le patrimoine des ultra riches texte adopté 20 février 2025
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal allègements de cotisations patronales réduire exonérations bas salaires désmicardiser Attal 2026 programme
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal DPE passoires thermiques interdiction de location calendrier report Attal logements énergivores
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal subventions éolien solaire aides renouvelables supprimer OR maintenir Attal photovoltaïque tarif de rachat
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal Health Data Hub hébergement données de santé cloud souverain européen Attal
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: Gabriel Attal centres de santé médecins salariés départements centres de santé Attal désert médical proposition
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-06'
+  query: 'récupération par pnpm data:source fetch : dépêche Le360 sur la tribune d''Attal (accord de 1968), L''Info durable (AFP) sur le référendum réseaux sociaux et sur la passe d''armes Retailleau-Attal, Toute l''Europe (2 articles), amendement n° 5 (PPRE n° 1001), PPL n° 1706, QAG n° 83, texte adopté n° 58, texte adopté n° 162'
+  category: PRESS_AGENCIES
+  tool: fetch
+- at: '2026-12-06'
+  query: 'tentatives de récupération non abouties (HTTP 403 ou texte vide) : Medias24, Europe 1 (2 articles), vie-publique.fr (discours du 24 mai 2024), Sud Radio ; WebFetch sans effet sur Public Sénat (pas de citation directe d''Attal)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: fetch
+- at: 2026-12-06
+  query: Gabriel Attal prix de l'électricité bouclier tarifaire tarifs réglementés énergie ménages
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-06
+  query: Gabriel Attal Palestine reconnaissance Renaissance 2025 Attal réagit reconnaissance État palestinien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-06
+  query: Gabriel Attal OTAN commandement intégré Attal "OTAN" défense européenne candidat
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-06
+  query: 'récupération par pnpm data:source fetch : Public Sénat (29 mai 2024, Attal et la reconnaissance d''un État palestinien) ; Energynews (page de vérification anti-robot, 69 caractères, inexploitable)'
+  category: PARLIAMENTARY_ARCHIVES
+  tool: fetch
+categoriesExplored:
+- ASSEMBLEE_NATIONALE
+- EXISTING_CORPUS
+- NATIONAL_MEDIA
+- PARLIAMENTARY_ARCHIVES
+- PRESS_AGENCIES
+- SPECIALIZED_PUBLICATIONS
+categoriesNotExplored:
+- category: SOCIAL_MEDIA
+  reason: Messages de X cités par l'AFP lus seulement de seconde main ; aucun accès direct au réseau (authentification).
+- category: FULL_INTERVIEWS
+  reason: Pas de transcription officielle d'entretien intégral récupérable ; la vidéo franceinfo déjà enregistrée n'a qu'une transcription automatique.
+- category: TV_RADIO_DEBATES
+  reason: L'agent n'écoute pas l'audio ; aucun enregistrement vérifié à l'oreille.
+exhaustive: false
+sourcesConsulted:
+- url: https://fr.le360.ma/monde/fin-des-accords-franco-algeriens-de-1968-et-des-passe-droits-voici-les-mesures-durgence-que-gabriel_NUDNDHWKAVAI7LWPV775GSQ5YI/
+  title: Le360, tribune d'Attal sur l'accord de 1968
+  outcome: retained
+  source: gabriel-attal-fin-des-accords-franco-algeriens-de-1968-les-mesures-d-urgen
+- url: https://www.assemblee-nationale.fr/dyn/17/amendements/1001/AN/5.pdf
+  title: Amendement n° 5 (Le Grip, Attal, Anglade), PPRE n° 1001
+  outcome: retained
+  source: gabriel-attal-amendement-n-5-le-grip-attal-anglade-a-la-proposition-de-res
+- url: https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17B1706.pdf
+  title: Proposition de loi n° 1706 (avoirs souverains gelés)
+  outcome: retained
+  source: gabriel-attal-proposition-de-loi-n-1706-sanctions-internationales-avoirs-r
+- url: https://www.touteleurope.eu/?p=326328
+  title: Toute l'Europe, Gabriel Attal et l'Europe (3 décembre 2026)
+  outcome: retained
+  source: gabriel-attal-toute-l-europe-p-326328
+- url: https://www.touteleurope.eu/?p=329199
+  title: Toute l'Europe, Bruno Retailleau et l'Europe
+  outcome: rejected
+  reason: Concerne un autre candidat (Retailleau) ; enregistré par erreur d'identifiant dans le registre d'Attal, aucune preuve n'en est tirée.
+- url: https://www.linfodurable.fr/attal-appelle-un-referendum-sur-l-interdiction-des-reseaux-aux-moins-de-15-ans-58605
+  title: L'Info durable (AFP), Attal appelle à un référendum
+  outcome: retained
+  source: gabriel-attal-attal-appelle-a-un-referendum-sur-l-interdiction-des-reseaux
+- url: https://www.linfodurable.fr/passe-darmes-retailleau-attal-sur-les-energies-renouvelables-51902
+  title: L'Info durable (AFP), passe d'armes Retailleau-Attal
+  outcome: retained
+  source: gabriel-attal-passe-d-armes-retailleau-attal-sur-les-energies-renouvelable
+- url: https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG83.pdf
+  title: QAG n° 83, réponse de Gabriel Attal (superprofits)
+  outcome: retained
+  source: gabriel-attal-question-au-gouvernement-n-83-reponse-de-gabriel-attal-minis
+- url: https://www.assemblee-nationale.fr/dyn/17/textes/l17t0058_texte-adopte-provisoire.pdf
+  title: Texte adopté n° 58 (impôt plancher de 2 %)
+  outcome: retained
+  source: gabriel-attal-texte-adopte-n-58-proposition-de-loi-instaurant-un-impot-pla
+- url: https://questions.assemblee-nationale.fr/dyn/17/textes/l17t0162_texte-adopte-provisoire.pdf
+  title: Texte adopté n° 162 (loi Duplomb, CMP)
+  outcome: retained
+  source: gabriel-attal-texte-adopte-n-162-proposition-de-loi-visant-a-lever-les-con
+- url: https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip#VTANR5L17V881
+  title: Scrutin n° 881, vote nominatif (extrait des données ouvertes)
+  outcome: retained
+  source: gabriel-attal-an-scrutin-881-donnees-ouvertes
+- url: https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip#VTANR5L17V2957
+  title: Scrutin n° 2957, vote nominatif (extrait des données ouvertes)
+  outcome: retained
+  source: gabriel-attal-an-scrutin-2957-donnees-ouvertes
+- url: https://questions.assemblee-nationale.fr/dyn/17/scrutins/881
+  title: Page du scrutin n° 881
+  outcome: rejected
+  reason: La récupération automatique ne restitue que l'en-tête (liste des votes chargée en JavaScript) ; doublons enregistrés par erreur (ids ...-881-ensemble-... et ...-881-assemblee-nationale-fr-dyn-1), non utilisés.
+- url: https://questions.assemblee-nationale.fr/dyn/17/scrutins/2957
+  title: Page du scrutin n° 2957
+  outcome: rejected
+  reason: 'Même limite : en-tête seulement ; doublons enregistrés par erreur (ids ...-2957-ensemble-... et ...-2957-assemblee-nationale-fr-dyn), non utilisés.'
+- url: https://medias24.com/agence-presse/gabriel-attal-appelle-a-denoncer-laccord-franco-algerien-de-1968/
+  title: Medias24, Attal appelle à dénoncer l'accord de 1968
+  outcome: inaccessible
+  reason: HTTP 403 à la récupération
+- url: https://www.vie-publique.fr/discours/294282-gabriel-attal-24052024-point-d-etape-lutte-contre-delinquance-mineurs
+  title: Vie-publique.fr, discours du 24 mai 2024 sur la délinquance des mineurs
+  outcome: inaccessible
+  reason: Texte extrait vide à la récupération ; la question sur la majorité pénale n'a pu être vérifiée.
+- url: https://www.europe1.fr/politique/rapport-sur-les-freres-musulmans-comment-gabriel-attal-se-saisit-il-du-dossier-de-lentrisme-freriste-753332
+  title: Europe 1, Attal et le dossier frériste
+  outcome: inaccessible
+  reason: HTTP 403
+- url: https://www.publicsenat.fr/actualites/politique/gabriel-attal-propose-dinterdire-le-voile-pour-les-moins-de-15-ans-et-souhaite-une-nouvelle-loi-separatisme
+  title: Public Sénat, Renaissance veut interdire le voile pour les moins de 15 ans (21 mai 2025)
+  outcome: rejected
+  reason: 'Résumé seulement (WebFetch) : proposition attribuée au parti, sans citation directe d''Attal ; non enregistré.'
+- url: https://www.sudradio.fr/societe/reseaux-sociaux-attal-alimente-le-debat-sur-le-referendum
+  title: Sud Radio, Attal alimente le débat sur le référendum
+  outcome: inaccessible
+  reason: Texte non récupérable ; la même dépêche AFP est lue via L'Info durable.
+- url: https://www.publicsenat.fr/actualites/parlementaire/gaza-la-reconnaissance-dun-etat-palestinien-nest-pas-un-tabou-mais-doit-etre-utile-au-processus-declare-gabriel-attal
+  title: 'Public Sénat, Attal : la reconnaissance d''un État palestinien « pas un tabou » (29 mai 2024)'
+  outcome: retained
+  source: gabriel-attal-gaza-la-reconnaissance-d-un-etat-palestinien-n-est-pas-un-ta
+- url: https://energynews.pro/france-attal-confirme-la-fin-du-bouclier-tarifaire-pour-fin-2024
+  title: Energynews, Attal confirme la fin du bouclier tarifaire (2024)
+  outcome: inaccessible
+  reason: Page de contrôle anti-robot, contenu non récupéré ; non contournée. Enregistrée au registre par la commande sous l'id gabriel-attal-france-attal-confirme-la-fin-du-bouclier-tarifaire-pour-fin, inutilisable.
+evidenceAdded:
+- gabriel-attal-immigration-010
+- gabriel-attal-international-001
+- gabriel-attal-international-002
+- gabriel-attal-international-003
+- gabriel-attal-fiscalite-001
+- gabriel-attal-fiscalite-002
+- gabriel-attal-democratie-001
+- gabriel-attal-democratie-002
+- gabriel-attal-democratie-003
+- gabriel-attal-defense-001
+- gabriel-attal-agriculture-001
+- gabriel-attal-agriculture-002
+- gabriel-attal-energie-001
+- gabriel-attal-education-001
+- gabriel-attal-travail-001
+- gabriel-attal-economie-001
+- gabriel-attal-societe-008
+- gabriel-attal-international-004
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: gabriel-attal-immigration-004
+  note: 'immigration-ame-soins-urgents : la preuve existante (déclaration de politique générale du 30 janvier 2024, QUALIFIED_OPPOSITION, VERIFIED_QUOTE, PERSONAL_DIRECT) satisfait déjà l''issue (a) ; aucune nouvelle preuve ajoutée, aucune requête nouvelle utile en l''absence de recherche web (quota).'
+- evidence: gabriel-attal-defense-001
+  note: La citation sur la dissuasion « avancée » est déjà utilisée par la position publiée sur defense-dissuasion-protection-europe-v2 ; c'est une autre question, preuve distincte et non un doublon.
+verified:
+- gabriel-attal-international-001
+- gabriel-attal-international-002
+- gabriel-attal-fiscalite-001
+- gabriel-attal-fiscalite-002
+- gabriel-attal-democratie-001
+- gabriel-attal-defense-001
+- gabriel-attal-agriculture-001
+- gabriel-attal-agriculture-002
+- gabriel-attal-education-001
+- gabriel-attal-travail-001
+- gabriel-attal-societe-008
+toVerify:
+- gabriel-attal-immigration-010
+- gabriel-attal-international-001
+- gabriel-attal-democratie-002
+- gabriel-attal-energie-001
+- gabriel-attal-international-004
+contradictions: []
+gaps:
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: international
+  question: international-primaute-loi-nationale-v2
+  note: 'Requêtes : « primauté du droit européen / renégocier les traités / supériorité du droit national » et lecture de l''article de Toute l''Europe du 3 décembre 2026 sur le programme d''Attal (2 articles du même média, dont l''un concerne Bruno Retailleau, non retenu) ; les propos de primauté trouvés dans les résultats étaient ceux de Retailleau, pas d''Attal. Attal parle d''un « saut fédéral » sans dire quoi faire en cas de conflit entre loi nationale et règle européenne ; aucun propos sur l''énoncé.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: international
+  question: international-aide-developpement-0-7
+  note: 'Requêtes ciblées : « aide publique au développement 0,7 % » avec le nom d''Attal ; titres de tous les scrutins de la 17e législature (« développement »). Les résultats ne le citent pas ; les baisses de l''aide 2024 sont des décisions du gouvernement qu''il dirigeait, non une prise de position personnelle sur 0,7 %. Aucun propos ni vote trouvé.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: international
+  question: international-quitter-commandement-otan
+  note: 'Deux requêtes web (OTAN, commandement intégré, retrait), titres de scrutins (« otan ») et lecture de l''article Toute l''Europe sur le programme : aucune déclaration d''Attal sur le commandement intégré (les résultats ne le citent pas). Un propos de mars 2024 sur la division de l''OTAN par Poutine (Premier ministre) est sans rapport avec l''énoncé.'
+- kind: NO_PERSONAL_POSITION
+  personality: gabriel-attal
+  theme: international
+  question: international-reconnaissance-etat-palestine
+  evidence:
+  - gabriel-attal-international-004
+  note: 'Seule preuve : gabriel-attal-international-004 (CONDITIONAL_POSITION, 29 mai 2024) : la reconnaissance n''est « pas un tabou » mais doit servir un accord global ; propos antérieurs de seize mois à l''acte du 22 septembre 2025. Aucune réaction d''Attal à la reconnaissance elle-même retrouvée (un média rapporte qu''il aurait tweeté sur le Ballon d''Or ; non vérifié, ne vaudrait pas position). Requêtes : deux requêtes web sur la reconnaissance, scrutins (« palestin », « israël »), lecture de l''article Public Sénat.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: international
+  question: international-sortir-marche-europeen-electricite
+  note: 'Requête web (OTAN, marché européen de l''électricité) sans résultat sur Attal ; scrutins (« énergie », « électricité », « prix ») sans texte sur le marché de l''électricité ; texte de Toute l''Europe : Attal veut développer les interconnexions énergétiques et le stockage à l''échelle européenne, ce qui n''est pas une position sur la sortie du marché. Aucun propos direct.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: democratie
+  question: democratie-referendum-initiative-citoyenne
+  note: 'Requêtes : « référendum d''initiative citoyenne / partagée / pétition Attal » ; lecture de la fiche « journée référendaire annuelle » et de la dépêche AFP sur le référendum réseaux sociaux. Attal propose un référendum à l''initiative du pouvoir (journée annuelle, demande au président) ; aucun propos sur une pétition d''électeurs. Voir aussi gabriel-attal-democratie-001 et -002, qui relèvent d''une autre question.'
+- kind: NO_PERSONAL_POSITION
+  personality: gabriel-attal
+  theme: democratie
+  question: democratie-champ-referendum-inchange
+  evidence:
+  - gabriel-attal-democratie-003
+  note: 'Seule preuve : gabriel-attal-democratie-003 (NO_DIRECT_EVIDENCE) : Attal juge le référendum possible à champ constant (« politique sociale », article 11). Aucun propos sur l''extension ou le maintien du champ ; la requête sur l''initiative citoyenne et la lecture de la fiche « journée référendaire » (« grands choix du pays », sujets discutés avec les partenaires sociaux) n''apportent rien de plus.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: democratie
+  question: democratie-referendum-politique-immigration
+  note: 'Requête web « Attal référendum immigration » : les résultats citent Bardella et Retailleau, pas Attal ; la fiche « journée référendaire » ne cite aucune question à poser ; lecture du programme « frontières » (préférence travail) sans référendum. Aucun propos d''Attal pour ou contre un référendum sur l''immigration retrouvé (les deux sens cherchés).'
+- kind: NO_PERSONAL_POSITION
+  personality: gabriel-attal
+  theme: economie
+  question: economie-accords-libre-echange
+  evidence:
+  - gabriel-attal-economie-001
+  note: 'Preuve gabriel-attal-economie-001 (AMBIGUOUS, paraphrase de Toute l''Europe) : opposé au Mercosur, veut généraliser les clauses miroirs ; aucun propos sur le nombre d''accords à conclure. Scrutin n° 456 (26 novembre 2024, déclaration du Gouvernement sur le Mercosur, Attal « pour ») relevé sans lire le texte : non retenu. Requêtes : Mercosur / clauses miroirs, scrutins (« libre-échange », « Mercosur »).'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: economie
+  question: economie-nationaliser-arcelormittal
+  note: 'Requête web « Attal ArcelorMittal nationalisation » sans résultat sur lui. Attal ne figure dans aucun des 176 scrutins de la 17e législature portant sur la proposition de loi de nationalisation d''ArcelorMittal France (première lecture du 27 novembre 2025, deuxième lecture de juin 2026), vérifiés dans les données ouvertes : absent ou non votant. Aucun propos retrouvé.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: economie
+  question: economie-privatiser-audiovisuel-public
+  note: 'Requête web « audiovisuel public privatisation / holding » : seul propos ancien et indirect (député LREM, holding de l''audiovisuel public, date non précisée, via CB News, non lu). Scrutins : Attal vote « pour » l''ensemble de la loi organique sur le financement de l''audiovisuel public (n° 451, 20 novembre 2024) et « contre » la motion de rejet de la réforme holding (n° 2873, 30 juin 2025) ; textes non lus, aucune déduction. Aucun propos sur la privatisation.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: institutions
+  question: institutions-proportionnelle-legislatives
+  note: 'Requête web « Attal proportionnelle législatives » : en avril-mai 2025, des médias rapportent la position de son groupe (le député Pierre Cazeneuve, qui l''accompagnait chez le Premier ministre, juge le sujet non prioritaire) ; ce n''est pas un propos d''Attal. Aucun scrutin sur le mode d''élection des députés dans la 17e législature (titres « proportionnelle », « scrutin ») : le scrutin n° 1303 vise les municipales. Aucun propos personnel retrouvé.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: institutions
+  question: institutions-competences-retour-etat-v2
+  note: 'Requête web combinée sur les collectivités (supprimer un échelon, autonomie fiscale) et lecture du programme : Attal veut « supprimer un échelon de collectivité » et « cent mille postes en moins dans l''État et les collectivités » (fiche LCI du 25 août 2026, texte en cache, sans détail), et annonçait en 2024 une loi de décentralisation. Aucune position sur le transfert de compétences des collectivités à l''État. Scrutins (« compétences », « collectivités ») : seulement le projet de loi sur la décentralisation du logement (n° 10102), non lu.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: institutions
+  question: institutions-supprimer-senat
+  note: 'Requête web « supprimer le Sénat / réforme du Sénat » avec le nom d''Attal : aucun résultat ; titres de scrutins (« sénat ») : sans objet ; aucun propos. En 2024 il évoquait au Sénat sa stratégie, sans remise en cause de l''institution.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: institutions
+  question: institutions-autonomie-fiscale-collectivites
+  note: 'Requête web (collectivités, autonomie fiscale) : aucune déclaration d''Attal sur l''autonomie fiscale ; en janvier 2024 il annonçait un « choc de décentralisation » et une loi sur les compétences (déclaration de politique générale en cache), sans ligne sur la fiscalité locale. Le texte Renaissance « nouvelle donne » évoque la décentralisation d''un dispositif de rénovation, sans rapport.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: transport
+  question: transport-petites-lignes-maintenues
+  note: 'Requête web « SNCF concurrence, petites lignes, fret » avec Attal : aucun résultat ; scrutins (« ferroviaire », « petites lignes », « SNCF ») : aucun ; programme et fiches en cache : rien sur les petites lignes. Aucun propos.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: transport
+  question: transport-autoroutes-concedees-v2
+  note: 'Requête web « Attal autoroutes concessions » : aucune position d''Attal (les résultats évoquent Borne et Royal) ; scrutin « autoroute » : aucun. Un article sur un débat de candidats ne traite pas des autoroutes. Aucun propos.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: transport
+  question: transport-subventionner-fret-ferroviaire
+  note: 'Même requête web sur le fret ferroviaire (aucun résultat sur Attal) et scrutins (« fret », « ferroviaire ») sans objet ; programme en cache : le mot « fret » n''apparaît que dans une réponse de 2024 sans rapport (RER métropolitains). Aucun propos.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: transport
+  question: transport-concurrence-ferroviaire
+  note: 'Même requête web (concurrence ferroviaire) et scrutins : aucun résultat pour Attal. Les résultats ne portent que sur des rapports du Sénat et de l''ART. Aucun propos.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: fiscalite
+  question: fiscalite-reduire-allegements-cotisations
+  note: 'Requête web sur les allègements de cotisations patronales : l''actualité (gel du barème des allègements en 2026) cite des proches d''Attal et des députés Renaissance qui y voient une hausse déguisée d''impôt, mais pas Attal lui-même ; en 2024 il annonçait vouloir « désmicardiser » en réformant les aides autour du SMIC (déclaration de politique générale, non rattachée à l''énoncé). Scrutins (« cotisations », « allègements ») : aucun. Aucun propos personnel exploitable.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  note: 'Requête web « priorité nationale / préférence nationale logement social » : rien d''Attal ; en 2024 il annonçait plus de pouvoir des maires pour attribuer les logements sociaux, sans critère de nationalité ; programme « préférence travail » ne vise pas le logement social. Scrutins (« logement social ») : aucun sur la priorité nationale. Aucun propos.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: energie
+  question: energie-reduire-part-nucleaire
+  note: 'Requête web « part du nucléaire, fermeture de réacteurs » : Attal Premier ministre a réaffirmé le virage pro-nucléaire (déclaration de politique générale, via Public Sénat, non lu) ; en juillet 2025 il écrit « pendant que nous relançons le nucléaire pour demain » (gabriel-attal-energie-001, contexte). Aucune phrase sur la part du nucléaire dans la production d''électricité ; le vote « contre » la PPL RN de programmation énergétique (scrutin n° 2653, 24 juin 2025) porte sur un texte global non lu.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: environnement
+  question: environnement-assouplir-artificialisation
+  note: 'Requête web « ZAN assouplir » : le gouvernement Attal est lié à l''assouplissement du ZAN dans le projet de loi de simplification (source secondaire d''expert, non attribuée à lui) ; aucun propos personnel ; scrutins (« artificialisation », « zan ») : aucun scrutin dédié. Aucune position personnelle retrouvée.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: environnement
+  question: environnement-calendrier-logements-mal-isoles
+  note: 'Requête web « DPE, passoires thermiques, calendrier » : les résultats sont des sources de 2023-2024 sur le gouvernement ; les annonces de report d''octobre 2024 relèvent du gouvernement Barnier. En 2024, la déclaration de politique générale promet de « revoir les DPE » (cache), sans évoquer le calendrier de l''interdiction de louer. Scrutins : aucun. Aucun propos sur le calendrier.'
+- kind: NO_PERSONAL_POSITION
+  personality: gabriel-attal
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  evidence:
+  - gabriel-attal-societe-008
+  note: 'Preuve gabriel-attal-societe-008 : position de Renaissance (restitution des conventions de mai 2025, PARTY_POSITION, QUALIFIED_SUPPORT). Aucun propos personnel d''Attal lu : Public Sénat (21 mai 2025) attribue la proposition au parti sans citation directe, Europe 1 inaccessible (403), la proposition de loi n° 2167 sur le voile est de M. Wauquiez et ne le cite pas parmi ses signataires. Requêtes : PPL cosignataire, entretien, scrutins (« voile », « religieux »).'
+- kind: PARTY_POSITION_ONLY
+  personality: gabriel-attal
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  evidence:
+  - gabriel-attal-societe-008
+  note: Seule la position de Renaissance (mai 2025) est établie ; voir gabriel-attal-societe-008.
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: societe
+  question: societe-signes-religieux-competitions-sportives
+  note: 'Requête web « voile sport compétitions » avec Attal : résultats sur des textes sénatoriaux (Savin) et LR, sans cosignature d''Attal ; scrutins (« sport », « religieux », « laïcité ») : aucun vote sur le sujet ; propos de Renaissance sur le voile des mineures sans rapport avec le sport. Aucune position retrouvée.'
+- kind: NO_PERSONAL_POSITION
+  personality: gabriel-attal
+  theme: education
+  question: education-salaires-enseignants-15-pourcent
+  evidence:
+  - gabriel-attal-education-001
+  note: 'Preuve gabriel-attal-education-001 (AMBIGUOUS) : hausse de 200 à 500 euros net par mois selon la carrière, sans pourcentage ; entretien franceinfo déjà enregistré (« plus 200 à 500 € en fonction du moment dans la carrière », transcription automatique non vérifiée). Rien ne permet de conclure à au moins 15 % pour tous. Requêtes : lecture des pages du programme et du meeting de Lyon, texte de l''entretien.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: justice
+  question: justice-majorite-penale-16-ans
+  note: 'Requêtes web : « majorité pénale 16 ans » (2 requêtes). Sa proposition de loi n° 448 « restaurer l''autorité de la justice à l''égard des mineurs délinquants » (scrutins n° 805, 13 février 2025, et n° 1624 sur le texte de la CMP, « pour ») limite l''excuse de minorité pour les récidivistes de 16 à 17 ans ; des médias disent qu''il a demandé en mai 2024 au garde des Sceaux de réfléchir à l''abaissement de la majorité pénale (discours du 24 mai 2024 inaccessible à la récupération, non vérifié). Aucune déclaration vérifiée sur l''énoncé.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: numerique
+  question: numerique-donnees-sante-hebergeurs-europeens
+  note: 'Requête web « Health Data Hub, cloud souverain » : aucune déclaration d''Attal ; le choix de Scaleway en 2026 relève du gouvernement de l''époque ; scrutins (« hébergeurs », « données de santé ») : aucun. Aucun propos.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: sante
+  question: sante-centres-sante-publics
+  note: 'Requête web « centres de santé, médecins salariés, départements » : aucun propos d''Attal ; scrutins (« centres de santé ») : aucun ; le texte du programme et la question au gouvernement n° 1791 (déserts médicaux, 2024) ne mentionnent pas de centres de santé publics. Aucune position.'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: securite
+  question: securite-recepisse-controles-identite
+  note: 'Requête web « Attal récépissé contrôles d''identité » : aucun propos d''Attal ni de Renaissance ; un amendement d''un autre groupe évoque l''idée sans lien avec lui. Scrutins (« récépissé », « contrôles d''identité ») : aucun. Aucune position retrouvée.'
+- kind: NO_PERSONAL_POSITION
+  personality: gabriel-attal
+  theme: travail
+  question: travail-smic-au-dela-inflation
+  evidence:
+  - gabriel-attal-travail-001
+  note: 'Preuve gabriel-attal-travail-001 (NO_DIRECT_EVIDENCE) : constat du SMIC « salaire plafond » et objectif de hausse des salaires par d''autres leviers ; en 2024, comme Premier ministre, « désmicardiser » en réformant les aides (non lu à la source) et opposition rapportée à un SMIC à 1 600 euros net (presse, non vérifié). Rien sur une hausse au-delà de l''inflation. Requêtes : SMIC / coup de pouce / inflation, scrutins (« smic », « salaire »).'
+- kind: NOT_FOUND
+  personality: gabriel-attal
+  theme: economie
+  question: economie-prix-energie-reglementes
+  note: 'Requête web (bouclier tarifaire, tarifs réglementés) et balayage des titres de scrutins (« énergie », « électricité », « prix ») et des textes en cache : seules des annonces de Premier ministre en 2024 sont signalées par des résumés (baisse annoncée de 15 % des factures d''électricité, fin progressive du bouclier tarifaire) ; la page Energynews est derrière un contrôle anti-robot, non contournée, et aucune source primaire n''a été lue. Aucune prise de position de campagne sur la réglementation des prix de l''énergie pour les ménages retrouvée. Pistes non vérifiées, à ne pas lire comme position.'
+signals: []

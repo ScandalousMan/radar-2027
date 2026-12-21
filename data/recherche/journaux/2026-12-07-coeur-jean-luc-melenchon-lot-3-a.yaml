@@ -1,0 +1,355 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis ; banque cœur 010, T018).
+# Jean-Luc Mélenchon, lot 3-a de la banque cœur : 15 questions cœur ouvertes (defense, economie, international, democratie, energie, fiscalite, institutions).
+id: 2026-12-07-coeur-jean-luc-melenchon-lot-3-a
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, campagne lot 3 (tâche T018), personnalité jean-luc-melenchon,
+  moitié « a » des thèmes (defense, economie, international, democratie, energie, fiscalite, institutions)
+  : chercher une position personnelle qualifiée ou documenter l''absence sur 15 questions cœur ouvertes
+  ; deux sens de polarité ; au moins deux requêtes ciblées nouvelles par question ; aucune écriture dans
+  positions/, questions/, candidates, personnalites.yaml ni signalements.yaml ; pas de commit.'
+startedAt: '2026-12-07'
+completedAt: '2026-12-08'
+state: completed
+scope:
+  personalities: [jean-luc-melenchon]
+  themes: [defense, economie, international, democratie, energie, fiscalite, institutions]
+  questions: [defense-reduire-budget-armees, defense-renoncer-modernisation-dissuasion, defense-armes-ukraine,
+    defense-dissuasion-protection-europe-v2, economie-alleger-regles-entreprises, economie-privatiser-audiovisuel-public,
+    economie-nationaliser-arcelormittal, international-utiliser-avoirs-russes-geles, international-reconnaissance-etat-palestine,
+    international-sortir-marche-europeen-electricite, democratie-champ-referendum-inchange, democratie-referendum-politique-immigration,
+    energie-supprimer-aides-solaire-eolien, fiscalite-baisse-impot-societes, institutions-supprimer-senat]
+queries:
+- {at: '2026-12-07', query: 'lecture préalable : questions/{defense,economie,international,democratie,energie,fiscalite,institutions}.yaml
+    (énoncés des 15 questions), positions/jean-luc-melenchon.yaml (aucune position sur ces questions),
+    sources/jean-luc-melenchon.yaml (46 sources de programme), preuves/jean-luc-melenchon.yaml (1 preuve
+    de candidature), journal 2026-11-22-amorcage-registre (statut seulement), data/relectures/2026-12-06-banque-coeur-lot-2.md',
+  category: EXISTING_CORPUS, tool: read}
+- {at: '2026-12-07', query: 'recherche plein texte dans les 46 textes en cache des sources de Jean-Luc
+    Mélenchon (programme L''Avenir en commun 2027, livrets 2022, plans thématiques, comptes publics) :
+    dissuasion, nucléaire, armées, budget de la défense, PIB, Ukraine, avoirs, Palestine, marché de l''électricité,
+    ArcelorMittal, audiovisuel public, Sénat, référendum, RIC, immigration, impôt sur les sociétés, éolien,
+    solaire, simplification des règles des entreprises', category: EXISTING_CORPUS, tool: grep}
+- {at: '2026-12-07', query: 'Mélenchon budget des armées hausse dépenses militaires 3,5 % du PIB refuse
+    "Mélenchon" 2026', category: NATIONAL_MEDIA, tool: web_search}
+- {at: '2026-12-07', query: Mélenchon "loi de programmation militaire" vote contre budget défense réarmement
+    "insoumis" Mélenchon blog, category: ASSEMBLEE_NATIONALE, tool: web_search}
+- {at: '2026-12-07', query: Mélenchon dissuasion nucléaire modernisation SNLE 3G "Mélenchon" garder la
+    bombe atomique position, category: NATIONAL_MEDIA, tool: web_search}
+- {at: '2026-12-07', query: Mélenchon Macron dissuasion avancée européenne discours nucléaire "parapluie"
+    réaction Mélenchon mars 2026, category: NATIONAL_MEDIA, tool: web_search}
+- {at: '2026-12-07', query: Mélenchon livraisons d'armes Ukraine "armes" Zelensky Mélenchon refuse OR
+    favorable livrer davantage entretien 2026, category: NATIONAL_MEDIA, tool: web_search}
+- {at: '2026-12-07', query: Mélenchon "avoirs russes" gelés Ukraine prêt de réparation Euroclear insoumis
+    position, category: ASSEMBLEE_NATIONALE, tool: web_search}
+- {at: '2026-12-07', query: Mélenchon reconnaissance État de Palestine Macron ONU septembre 2025 "Mélenchon"
+    réaction reconnaître "trop tard" OR "symbole" OR "enfin", category: NATIONAL_MEDIA, tool: web_search}
+- {at: '2026-12-07', query: Mélenchon "marché européen de l'électricité" sortir prix électricité nucléaire
+    EDF "Mélenchon" déclaration, category: ASSEMBLEE_NATIONALE, tool: web_search}
+- {at: '2026-12-07', query: Mélenchon supprimer le Sénat monocaméral "Sénat" abolir Constituante 6e République
+    Mélenchon, category: PARLIAMENTARY_ARCHIVES, tool: web_search}
+- {at: '2026-12-07', query: Mélenchon référendum sur l'immigration Ciotti Retailleau Bardella "référendum"
+    immigration Mélenchon répond, category: NATIONAL_MEDIA, tool: web_search}
+- {at: '2026-12-08', query: Mélenchon "dissuasion nucléaire" renouvellement sous-marins porte-avions 2027
+    programme insoumis moderniser OR abandonner, category: NATIONAL_MEDIA, tool: web_search}
+- {at: '2026-12-08', query: Mélenchon "livrer des armes" OR "livraisons d'armes" Ukraine "Mélenchon" cobelligérant
+    Macron missiles Scalp, category: NATIONAL_MEDIA, tool: web_search}
+- {at: '2026-12-08', query: Mélenchon "actifs russes" OR "avoirs de la banque centrale russe" confisquer
+    reconstruction Ukraine France insoumise Mélenchon X, category: ASSEMBLEE_NATIONALE, tool: web_search}
+- {at: '2026-12-08', query: Mélenchon 22 septembre 2025 France reconnaît État de Palestine ONU Macron
+    Mélenchon tweet "reconnaissance" embargo Israël, category: NATIONAL_MEDIA, tool: web_search}
+- {at: '2026-12-08', query: Mélenchon éoliennes solaire subventions "Mélenchon" renouvelables aides publiques
+    RN suppression moratoire réponse, category: SPECIALIZED_PUBLICATIONS, tool: web_search}
+- {at: '2026-12-08', query: '"Mélenchon" "référendum" immigration "droit du sol" Bardella juin 2026 Mélenchon
+    répond X référendum sur l''immigration inutile OR dangereux', category: NATIONAL_MEDIA, tool: web_search}
+- {at: '2026-12-08', query: Mélenchon "Sénat" "supprimer" OR "abolir" OR "supprimé" 2026 présidentielle
+    2027 insoumis chambre haute Constituante "Mélenchon", category: PARLIAMENTARY_ARCHIVES, tool: web_search}
+- {at: '2026-12-08', query: Mélenchon aides publiques éolien photovoltaïque "tarif d'achat" OR "subventions"
+    renouvelables financement planification écologique pôle public énergie 2027 insoumis chiffrage, category: SPECIALIZED_PUBLICATIONS,
+  tool: web_search}
+- {at: '2026-12-08', query: Mélenchon dissuasion nucléaire "SNLE" OR "sous-marins" "loi de programmation
+    militaire" actualisation 2026 insoumis Mélenchon "dissuasion" X message, category: ASSEMBLEE_NATIONALE,
+  tool: web_search}
+- {at: '2026-12-08', query: '"Mélenchon" "supprimer le Sénat" OR "suppression du Sénat" "Avenir en commun"
+    2027 mesure programme "Constituante" chambre unique', category: NATIONAL_MEDIA, tool: web_search}
+- {at: '2026-12-08', query: Mélenchon électricité "marché européen" "sortir" OR "sortie" énergie insoumis
+    programme 2027 tarifs réglementés ARENH désobéir Union européenne, category: SPECIALIZED_PUBLICATIONS,
+  tool: web_search}
+- {at: '2026-12-08', query: Mélenchon "engagements de Macron avec l'Allemagne n'engagent que lui" dissuasion
+    commandement partagé X 18 juillet, category: SOCIAL_MEDIA, tool: web_search}
+- {at: '2026-12-08', query: Mélenchon "avoirs russes" blog OR tweet OR entretien "banque centrale de Russie"
+    saisie Ukraine insoumis Coquerel proposition de loi 1706 position Mélenchon, category: ASSEMBLEE_NATIONALE,
+  tool: web_search}
+- {at: '2026-12-08', query: accord LFI Écologistes décembre 2026 Ukraine "fourniture d'armes" soutien
+    financier France continuera protocole d'accord texte, category: NATIONAL_MEDIA, tool: web_search}
+- {at: '2026-12-08', query: Mélenchon impôt sur les sociétés taux baisse hausse "impôt sur les sociétés"
+    PME grandes entreprises insoumis 2027 programme taux progressif, category: CAMPAIGN_SITE, tool: web_search}
+- {at: '2026-12-08', query: Mélenchon ArcelorMittal nationalisation Dunkerque Fos sidérurgie "Mélenchon"
+    nationaliser acier 2026, category: NATIONAL_MEDIA, tool: web_search}
+- {at: '2026-12-08', query: Mélenchon audiovisuel public France Télévisions Radio France privatisation
+    réforme Dati holding insoumis service public "Mélenchon" redevance contribution audiovisuelle, category: NATIONAL_MEDIA,
+  tool: web_search}
+- {at: '2026-12-08', query: '"Mélenchon" ArcelorMittal "nationaliser" OR "nationalisation" meeting OR
+    tweet OR entretien sidérurgie souveraineté industrielle acier décarboné programme', category: NATIONAL_MEDIA,
+  tool: web_search}
+- {at: '2026-12-08', query: Mélenchon "audiovisuel public" "privatiser" OR "privatisation" OR "vendre
+    France 2" Bolloré CNews Mélenchon défend service public télévision 2026, category: NATIONAL_MEDIA,
+  tool: web_search}
+- {at: '2026-12-08', query: 'Mélenchon "impôt sur les sociétés" "33,3 %" OR "baisser" OR "baisse" entreprises
+    insoumis Mélenchon entretien patronat Medef 2026 fiscalité des entreprises', category: ASSEMBLEE_NATIONALE,
+  tool: web_search}
+- {at: '2026-12-08', query: Mélenchon PME TPE "simplification" OR "paperasse" OR "normes" création d'entreprise
+    charges administratives insoumis programme 2027 petites entreprises entretien, category: NATIONAL_MEDIA,
+  tool: web_search}
+- {at: '2026-12-08', query: Mélenchon référendum "article 11" élargir champ du référendum "tous les domaines"
+    OR "toute la loi" Macron référendum élargi insoumis position RIC, category: PARLIAMENTARY_ARCHIVES,
+  tool: web_search}
+- {at: '2026-12-08', query: Mélenchon élargissement du référendum Macron "Saint-Denis" OR "élargir le
+    champ du référendum" réforme constitutionnelle 2025 Mélenchon réaction référendum d'initiative citoyenne,
+  category: NATIONAL_MEDIA, tool: web_search}
+- {at: '2026-12-08', query: Mélenchon droit de veto comités d'entreprise droits des salariés cogestion
+    "entreprises" patrons "règles" Mélenchon Medef rencontre programme "chefs d'entreprise" 2026, category: SPECIALIZED_PUBLICATIONS,
+  tool: web_search}
+- {at: '2026-12-08', query: 'recherche interne au site melenchon2027.fr : mot « Sénat » (page de résultats
+    vide, gabarit non rempli)', category: CAMPAIGN_SITE, tool: web_fetch}
+categoriesExplored: [EXISTING_CORPUS, NATIONAL_MEDIA, ASSEMBLEE_NATIONALE, PARLIAMENTARY_ARCHIVES, CAMPAIGN_SITE,
+  SPECIALIZED_PUBLICATIONS, SOCIAL_MEDIA]
+categoriesNotExplored:
+- {category: SENAT, reason: 'Mélenchon n''est plus parlementaire depuis 2022 : pas de vote ni d''amendement
+    à chercher (XVe législature non explorée faute de requêtes restantes)'}
+- {category: SOCIAL_MEDIA, reason: 'X non consultable sans authentification : messages du 25 juillet 2025
+    et du 18 juillet 2026 connus par des articles seulement ; recherche web sur le texte du message de
+    juillet 2026 sans résultat autre que l''article'}
+- {category: PERSONAL_SITE, reason: 'blog melenchon.fr non interrogé par requête dédiée : la recherche
+    interne de melenchon2027.fr n''a rien rendu et les requêtes web n''ont pas ramené de note du blog'}
+- {category: FULL_INTERVIEWS, reason: 'entretiens intégraux (radio, télévision) non écoutés : transcriptions
+    automatiques exclues de VERIFIED_QUOTE'}
+exhaustive: false
+sourcesConsulted:
+- {url: 'https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2', title: 'L''Avenir en commun
+    2027 : Chapitre 2 : Une France indépendante au service de la paix (melenchon2027.fr)', outcome: retained,
+  source: jean-luc-melenchon-aec-un-monde-ordonne-ch2}
+- {url: 'https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1', title: 'L''Avenir en commun
+    2027, chapitre : se libérer du libéralisme en Europe (melenchon2027.fr)', outcome: retained, source: jean-luc-melenchon-aec-europe}
+- {url: 'https://melenchon2027.fr/wp-content/uploads/2024/02/Livret_UP_05_DEFENSE_web-ok.pdf', title: 'Livret
+    de l''Union populaire 2022 : Défense (melenchon2027.fr, PDF)', outcome: retained, source: jean-luc-melenchon-livret-de-l-union-populaire-2022-defense-melenchon2027-fr-pd}
+- {url: 'https://lcp.fr/actualites/etat-de-palestine-les-principales-reactions-a-l-annonce-de-macron-391199',
+  title: 'Etat de Palestine : les principales réactions à l''annonce de Macron (LCP)', outcome: retained,
+  source: jean-luc-melenchon-etat-de-palestine-les-principales-reactions-a-l-annonce-de-m}
+- {url: 'https://lanouvelletribune.info/2026/07/france-allemagne-melenchon-soppose-a-un-commandement-partage-du-nucleaire-francais/',
+  title: 'France-Allemagne : Mélenchon s''oppose à un commandement partagé du nucléaire français (La Nouvelle
+    Tribune)', outcome: retained, source: jean-luc-melenchon-france-allemagne-melenchon-s-oppose-a-un-commandement-partag}
+- {url: 'https://www.publicsenat.fr/actualites/politique/l-essentiel-du-programme-de-jean-luc-melenchon-58714',
+  title: L'essentiel du programme de Jean-Luc Mélenchon (Public Sénat), outcome: retained, source: jean-luc-melenchon-l-essentiel-du-programme-de-jean-luc-melenchon-public-senat}
+- {url: 'https://www.publicsenat.fr/actualites/politique/service-et-otan-melenchon-detaille-son-programme-de-defense-58091',
+  title: 'Service et OTAN: Mélenchon détaille son programme de défense (Public Sénat, 31 mars 2017)',
+  outcome: rejected, reason: 'campagne 2017 ; propos « C''est la stratégie qui commande, pas le budget
+    » lu mais non enregistré (hors période, source non ajoutée au registre)'}
+- {url: 'https://lcp.fr/actualites/accuse-de-se-faire-le-porte-parole-du-kremlin-jean-luc-melenchon-replique-sur-l-ukraine',
+  title: 'Accusé de se faire le « porte-parole du Kremlin », Jean-Luc Mélenchon réplique sur l''Ukraine
+    (LCP, 10 novembre 2026)', outcome: rejected, reason: 'lu : aucun passage sur les livraisons d''armes
+    (négociations de paix, référendums dans le Donbass) ; non enregistré'}
+- {url: 'https://fr.euronews.com/2024/05/26/jean-luc-melenchon-appelle-la-france-a-reconnaitre-letat-palestinien',
+  title: 'Jean-Luc Mélenchon appelle la France à reconnaître l''État palestinien (Euronews, 26 mai 2024)',
+  outcome: rejected, reason: 'propos de mai 2024 antérieurs à l''acte de septembre 2025 (« La France doit
+    reconnaître l''État palestinien maintenant ») ; lu par résumé de page, non enregistré, piste pour
+    une corroboration future'}
+- {url: 'https://www.elyseescope.com/le-radar/jean-luc-melenchon-ukraine-critique', title: 'ÉlyséeScope
+    2027 : Jean-Luc Mélenchon, Ukraine (piste)', outcome: rejected, reason: 'agrégateur de pistes, non
+    ouvert, jamais une preuve'}
+- {url: 'https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les',
+  title: 'Présidentielle, législatives, Ukraine, 6e République: ce que contient l''accord entre les insoumis
+    et les écologistes (LCP)', outcome: retained, source: jean-luc-melenchon-presidentielle-legislatives-ukraine-6e-republique-ce-que-con}
+- {url: 'https://www.publicsenat.fr/actualites/politique/senatoriales-apres-sa-percee-aux-municipales-lfi-espere-faire-son-entree-au-senat',
+  title: 'Sénatoriales : après sa percée aux municipales, LFI espère faire son entrée au Sénat (Public
+    Sénat)', outcome: retained, source: jean-luc-melenchon-senatoriales-apres-sa-percee-aux-municipales-lfi-espere-fair}
+- {url: 'https://www.publicsenat.fr/actualites/politique/exclusif-le-temps-passe-et-gerard-larcher-ne-se-bonifie-pas-le-coup-de-griffe-de-jean-luc-melenchon-au-president-du-senat',
+  title: 'Le temps passe et Gérard Larcher ne se bonifie pas : le coup de griffe de Jean-Luc Mélenchon
+    au président du Sénat (Public Sénat, 1er octobre 2026)', outcome: rejected, reason: 'le journaliste
+    écrit que le programme « prévoit la suppression du Sénat » sans citation de Mélenchon sur ce point
+    ; lu par résumé de page, non enregistré'}
+- {url: 'https://www.publicsenat.fr/actualites/international/reconnaissance-de-letat-de-palestine-par-macron-la-droite-fustige-la-duplicite-du-president-la-gauche-salue-une-decision-moralement-necessaire',
+  title: 'Reconnaissance de l''État de Palestine par Macron : la droite fustige la duplicité, la gauche
+    salue une décision moralement nécessaire (Public Sénat, 25 juillet 2025)', outcome: rejected, reason: 'même
+    message sur X que celui rapporté par LCP, non indépendant ; lu par résumé de page, non enregistré'}
+- {url: 'https://www.lagazettefrance.fr/article/charge-du-gouvernement-contre-melenchon-accuse-d-etre-un-telegraphiste-du-kremlin',
+  title: 'Charge du gouvernement contre Mélenchon accusé d''être un télégraphiste du Kremlin (La Gazette
+    de la France, 18 novembre 2026)', outcome: rejected, reason: 'cobelligérance et soldats français,
+    aucun propos sur les livraisons d''armes ; non enregistré'}
+- {url: 'https://www.ilfoglio.it/en/world/2026/12/03/news/ecco-lintesa-sullucraina-tra-melenchon-e-verdi-a-cui-dovrebbbe-guardare-anche-il-campo-largo--415584',
+  title: 'Il Foglio (3 décembre 2026) : l''accord sur l''Ukraine entre Mélenchon et les Verts', outcome: rejected,
+  reason: traduction anglaise d'un article italien reprenant l'accord LFI-Écologistes ; l'article LCP
+    en français est retenu à la place}
+- {url: 'https://selectra.info/energie/actualites/marche/presidentielle-2027-facture-electricite-candidats',
+  title: 'Présidentielle 2027 : la facture d''électricité selon les candidats (Selectra)', outcome: rejected,
+  reason: 'comparatif commercial secondaire : relève que le programme (rubrique « Annuler la libéralisation
+    du marché de l''électricité et du gaz ») ne nomme pas le marché européen ; ne mentionne pas le chapitre
+    Europe qui prévoit « la sortie coordonnée du marché européen de l''énergie » ; non enregistré'}
+- {url: 'https://www.publicsenat.fr/actualites/non-classe/le-ric-des-insoumis-rejete-a-l-assemblee-nationale-138267',
+  title: 'Le RIC des Insoumis rejeté à l''Assemblée nationale (Public Sénat, 21 février 2019)', outcome: rejected,
+  reason: 'proposition de loi constitutionnelle de 2019 du groupe LFI (RIC pour abroger, proposer une
+    loi, révoquer) lue par résumé de page ; ne tranche pas le champ thématique ; non enregistré'}
+- {url: 'https://fr.euronews.com/2025/11/28/lassemblee-nationale-approuve-la-nationalisation-darcelormittal-un-vote-seulement-symboliq',
+  title: 'L''Assemblée nationale approuve la nationalisation d''ArcelorMittal, un vote seulement symbolique
+    ? (Euronews, 28 novembre 2025)', outcome: rejected, reason: 'propos de Mélenchon sur la proposition
+    de loi de son groupe (« Cette nuit, une page d''histoire à l''Assemblée nationale ») : réaction au
+    vote d''un texte LFI sans énoncé de la nationalisation ; lu par résumé de page, non enregistré ; piste
+    pour une corroboration future de economie-003'}
+- {url: 'https://lcp.fr/actualites/presidentielle-2027-les-insoumis-lancent-la-campagne-de-jean-luc-melenchon-dans-l',
+  title: 'Présidentielle 2027 : les insoumis lancent la campagne de Jean-Luc Mélenchon… dans l''hémicycle
+    (LCP, 5 mai 2026)', outcome: rejected, reason: motion de rejet de l'actualisation de la loi de programmation
+    militaire défendue par le groupe LFI ; aucun chiffre de budget ni propos sur la dissuasion ; non enregistré}
+- {url: 'https://www.sudradio.fr/societe/en-revisant-la-constitution-par-referendum-le-rn-au-pouvoir-ouvrirait-une-crise-majeure',
+  title: 'En révisant la Constitution par référendum, le RN au pouvoir ouvrirait une crise majeure (Sud
+    Radio)', outcome: inaccessible, reason: HTTP 404 à l'ouverture}
+- {url: 'https://melenchon2027.fr/?s=S%C3%A9nat', title: 'melenchon2027.fr, recherche interne « Sénat
+    »', outcome: inaccessible, reason: page de résultats sans contenu (gabarit non rempli)}
+evidenceAdded: [jean-luc-melenchon-defense-001, jean-luc-melenchon-defense-002, jean-luc-melenchon-defense-003,
+  jean-luc-melenchon-defense-004, jean-luc-melenchon-defense-005, jean-luc-melenchon-economie-001, jean-luc-melenchon-economie-002,
+  jean-luc-melenchon-economie-003, jean-luc-melenchon-international-001, jean-luc-melenchon-international-002,
+  jean-luc-melenchon-democratie-001, jean-luc-melenchon-energie-001, jean-luc-melenchon-fiscalite-001,
+  jean-luc-melenchon-institutions-001, jean-luc-melenchon-defense-006, jean-luc-melenchon-institutions-002]
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified: ['Toutes les citations VERIFIED_QUOTE retrouvées mot pour mot dans les textes en cache (contrôle
+    automatisé de la sous-chaîne) : defense-001, -002, -003, -005 ; economie-001, -002, -003 ; international-002
+    ; democratie-001 ; energie-001 ; fiscalite-001 ; institutions-001, -002.']
+toVerify: ['jean-luc-melenchon-defense-004 : message d''origine sur X du 18 juillet 2026 à retrouver',
+  'jean-luc-melenchon-international-001 : message d''origine sur X du 25 juillet 2025 (même texte chez
+    LCP et Public Sénat) ; chercher une réaction à la reconnaissance effective du 22 septembre 2025',
+  'jean-luc-melenchon-defense-006 : texte intégral de l''accord LFI-Écologistes à ouvrir après validation
+    par les adhérents écologistes (mi-décembre 2026)', 'jean-luc-melenchon-international-002 : un comparatif
+    de presse (Selectra) lit le programme comme ne nommant pas le marché européen ; le chapitre Europe
+    parle de « sortie coordonnée du marché européen de l''énergie » (à arbitrer)', 'jean-luc-melenchon-defense-002
+    : chercher une position 2026 de Mélenchon sur la modernisation (SNLE 3G, loi de programmation militaire)']
+contradictions: []
+gaps:
+- kind: NO_PERSONAL_POSITION
+  personality: jean-luc-melenchon
+  theme: defense
+  question: defense-reduire-budget-armees
+  evidence: [jean-luc-melenchon-defense-001]
+  note: 'Requêtes : « Mélenchon budget des armées hausse dépenses militaires 3,5 % du PIB refuse "Mélenchon"
+    2026 » ; « Mélenchon "loi de programmation militaire" vote contre budget défense réarmement "insoumis"
+    Mélenchon blog ». Preuve jean-luc-melenchon-defense-001 (programme 2027, AMBIGUOUS) : rejet du « tribut
+    » de 5 % du PIB exigé par les États-Unis, sans trajectoire de baisse du budget des armées ni pourcentage
+    cible ; priorité à l''investissement dans le renseignement, le spatial et le cyber et création d''un
+    pôle public de l''armement. Les résultats des deux requêtes sont des documents parlementaires (scrutins
+    du 4 mai 2026 sur l''actualisation de la loi de programmation militaire, motion de rejet défendue
+    par le groupe LFI, article de LCP du 5 mai 2026 sans chiffre de budget) qui relèvent de la position
+    du groupe, sans vote nominatif possible pour Mélenchon, non député. Le propos de 2017 « C''est la
+    stratégie qui commande, pas le budget » (Public Sénat, 31 mars 2017) a été lu mais non enregistré
+    (campagne passée). Aucune position n''est supposée.'
+- kind: HISTORICAL_ONLY
+  personality: jean-luc-melenchon
+  theme: defense
+  question: defense-renoncer-modernisation-dissuasion
+  evidence: [jean-luc-melenchon-defense-002]
+  note: 'Requêtes : « Mélenchon dissuasion nucléaire modernisation SNLE 3G "Mélenchon" garder la bombe
+    atomique position » ; « Mélenchon "dissuasion nucléaire" renouvellement sous-marins porte-avions 2027
+    programme insoumis moderniser OR abandonner » ; « Mélenchon dissuasion nucléaire "SNLE" OR "sous-marins"
+    "loi de programmation militaire" actualisation 2026 insoumis Mélenchon "dissuasion" X message ». Seul
+    le livret « Défense » de 2022 documente la position (conservation de l''arsenal tant qu''il n''existe
+    pas de processus multilatéral crédible de désarmement, doutes sur le programme SNLE 3G et piste d''une
+    dissuasion spatiale) ; le programme 2027 propose seulement de relancer le désarmement et de participer
+    comme observateur au TIAN. Les amendements du groupe LFI à l''actualisation de la loi de programmation
+    militaire (mai 2026 : « commissariat » chargé d''étudier une action dissuasive alternative, amendement
+    réaffirmant la souveraineté de la dissuasion) ont été vus dans les résultats de recherche mais non
+    ouverts : position de groupe, sans vote nominatif possible pour Mélenchon. Propos conditionnel et
+    d''une élection passée : paire laissée ouverte.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: jean-luc-melenchon
+  theme: defense
+  question: defense-dissuasion-protection-europe-v2
+  evidence: [jean-luc-melenchon-defense-004]
+  note: 'Requêtes : « Mélenchon Macron dissuasion avancée européenne discours nucléaire "parapluie" réaction
+    Mélenchon mars 2026 » ; « Mélenchon "engagements de Macron avec l''Allemagne n''engagent que lui"
+    dissuasion commandement partagé X 18 juillet ». Preuve jean-luc-melenchon-defense-004 : « absolument
+    inacceptable » (commandement partagé de la dissuasion, message sur X du 18 juillet 2026) connu par
+    La Nouvelle Tribune seulement ; le message d''origine n''a pas pu être retrouvé (adresse non fournie,
+    X non consulté, la requête 12 ne ramène que cet article). La preuve defense-003 (livret 2022, VERIFIED_QUOTE)
+    porte l''opposition explicite. Aucune réaction de Mélenchon au discours de l''Île Longue du 2 mars
+    2026 n''a été trouvée.'
+- kind: NO_PERSONAL_POSITION
+  personality: jean-luc-melenchon
+  theme: defense
+  question: defense-armes-ukraine
+  evidence: [jean-luc-melenchon-defense-005, jean-luc-melenchon-defense-006]
+  note: 'Requêtes : « Mélenchon livraisons d''armes Ukraine "armes" Zelensky Mélenchon refuse OR favorable
+    livrer davantage entretien 2026 » ; « Mélenchon "livrer des armes" OR "livraisons d''armes" Ukraine
+    "Mélenchon" cobelligérant Macron missiles Scalp » ; « accord LFI Écologistes décembre 2026 Ukraine
+    "fourniture d''armes" soutien financier France continuera protocole d''accord texte ». Preuve jean-luc-melenchon-defense-005
+    (programme 2027, NO_DIRECT_EVIDENCE) : seule mesure diplomatique (cessez-le-feu, négociations). Preuve
+    jean-luc-melenchon-defense-006 (accord LFI-Écologistes du 1er décembre 2026 rapporté par LCP, COALITION_POSITION,
+    UNVERIFIED_QUOTE) : poursuite de la « livraison des armes et du matériel civil nécessaires à sa défense
+    » tant que la guerre dure, sans « davantage » et sans que l''accord soit validé ni son texte ouvert.
+    Propos personnels de Mélenchon lus (LCP 10 novembre 2026, La Gazette 18 novembre 2026 : « Nous ne
+    devons en aucun cas devenir cobelligérant en Ukraine ») : ni livraison ni refus de livraison d''armes
+    ; ÉlyséeScope (agrégateur) écarté. Aucune position personnelle sur « livrer davantage d''armes » ;
+    aucune position supposée.'
+- {kind: NOT_FOUND, personality: jean-luc-melenchon, theme: international, question: international-utiliser-avoirs-russes-geles,
+  note: 'Requêtes : « Mélenchon "avoirs russes" gelés Ukraine prêt de réparation Euroclear insoumis position
+    » ; « Mélenchon "actifs russes" OR "avoirs de la banque centrale russe" confisquer reconstruction
+    Ukraine France insoumise Mélenchon X » ; « Mélenchon "avoirs russes" blog OR tweet OR entretien "banque
+    centrale de Russie" saisie Ukraine insoumis Coquerel proposition de loi 1706 position Mélenchon ».
+    Aucune déclaration, aucun écrit ni aucune mesure de programme de Jean-Luc Mélenchon sur l''utilisation
+    des avoirs gelés de la banque centrale russe : les résultats sont des documents parlementaires (proposition
+    de loi n° 1706 sur la saisie d''avoirs souverains gelés, amendements portés par des députés LFI dont
+    un sur les avoirs privés, présentation par le président de la commission des finances) qui relèvent
+    du groupe, non ouverts, sans vote nominatif possible pour Mélenchon, non député ; aucune occurrence
+    dans les textes en cache du programme. Aucune position n''est supposée.'}
+- kind: REPORTED_UNVERIFIABLE
+  personality: jean-luc-melenchon
+  theme: international
+  question: international-reconnaissance-etat-palestine
+  evidence: [jean-luc-melenchon-international-001]
+  note: 'Requêtes : « Mélenchon reconnaissance État de Palestine Macron ONU septembre 2025 "Mélenchon"
+    réaction reconnaître "trop tard" OR "symbole" OR "enfin" » ; « Mélenchon 22 septembre 2025 France
+    reconnaît État de Palestine ONU Macron Mélenchon tweet "reconnaissance" embargo Israël ». Preuve jean-luc-melenchon-international-001
+    : message sur X du 25 juillet 2025 (« La victoire morale est là mais on connaît la technique des annonces
+    différées de Macron ») lu dans l''article de LCP seulement, non ouvert à la source ; Public Sénat
+    (25 juillet 2025) rapporte le même message avec « Pourquoi en septembre et pas maintenant ? Et l''embargo
+    sur les armes ? Et la rupture de l''accord de coopération ? » (même message, non indépendant, non
+    enregistré). Propos tenu à l''annonce et non après la reconnaissance du 22 septembre 2025, DATED.
+    Aucune réaction personnelle de Mélenchon au 22 septembre 2025 retrouvée ; un propos de mai 2024 («
+    La France doit reconnaître l''État palestinien maintenant », Euronews) est antérieur à l''acte.'
+- {kind: NOT_FOUND, personality: jean-luc-melenchon, theme: democratie, question: democratie-referendum-politique-immigration,
+  note: 'Requêtes : « Mélenchon référendum sur l''immigration Ciotti Retailleau Bardella "référendum"
+    immigration Mélenchon répond » ; « "Mélenchon" "référendum" immigration "droit du sol" Bardella juin
+    2026 Mélenchon répond X référendum sur l''immigration inutile OR dangereux ». Aucune prise de position
+    de Jean-Luc Mélenchon sur l''organisation d''un référendum sur la politique d''immigration : les résultats
+    portent sur les propositions de référendum de LR (Retailleau, Ciotti) et du RN (Bardella) et, pour
+    juin 2026, sur sa réplique sur X à Jordan Bardella sur le droit du sol (rapportée par Le Tribunal
+    du Net, non ouverte), qui ne parle pas de référendum ; aucune occurrence « référendum » liée à l''immigration
+    dans les textes en cache du programme. Aucune position n''est supposée.'}
+- kind: NO_PERSONAL_POSITION
+  personality: jean-luc-melenchon
+  theme: energie
+  question: energie-supprimer-aides-solaire-eolien
+  evidence: [jean-luc-melenchon-democratie-001]
+  note: 'Requêtes : « Mélenchon éoliennes solaire subventions "Mélenchon" renouvelables aides publiques
+    RN suppression moratoire réponse » ; « Mélenchon aides publiques éolien photovoltaïque "tarif d''achat"
+    OR "subventions" renouvelables financement planification écologique pôle public énergie 2027 insoumis
+    chiffrage ». Preuve jean-luc-melenchon-energie-001 (programme 2027, NO_DIRECT_EVIDENCE) : objectif
+    de 100 % d''énergies renouvelables, sans propos sur les aides à la production solaire et éolienne
+    ; les articles de presse trouvés (Les Énergies Renouvelables, Selectra, Effy, ÉlyséeScope) résument
+    le programme sans mentionner le régime d''aides ; un chiffre de 25 milliards d''euros pour les renouvelables
+    date de la campagne de 2017. Aucune position n''est déduite d''un objectif voisin.'
+- kind: NO_PERSONAL_POSITION
+  personality: jean-luc-melenchon
+  theme: institutions
+  question: institutions-supprimer-senat
+  evidence: [jean-luc-melenchon-institutions-001, jean-luc-melenchon-institutions-002]
+  note: 'Requêtes : « Mélenchon supprimer le Sénat monocaméral "Sénat" abolir Constituante 6e République
+    Mélenchon » ; « Mélenchon "Sénat" "supprimer" OR "abolir" OR "supprimé" 2026 présidentielle 2027 insoumis
+    chambre haute Constituante "Mélenchon" » ; « "Mélenchon" "supprimer le Sénat" OR "suppression du Sénat"
+    "Avenir en commun" 2027 mesure programme "Constituante" chambre unique » ; recherche interne melenchon2027.fr
+    « Sénat » sans résultat. Aucune parole ni aucun écrit de Mélenchon sur la suppression du Sénat : preuve
+    institutions-001 (synthèse de Public Sénat du 13 avril 2017, texte de la rédaction, programme 2017)
+    et preuve institutions-002 (Paul Vannier, LFI, 27 mars 2026 : « On veut supprimer le Sénat, oui. »),
+    position du mouvement ; Public Sénat écrit en 2026 que son programme « prévoit la suppression du Sénat
+    » sans citation, mais la mesure n''apparaît ni dans les textes en cache de L''Avenir en commun 2027
+    ni dans le livret 6e République de 2022. Aucune position n''est supposée.'
+signals: []

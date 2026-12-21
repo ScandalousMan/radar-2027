@@ -312,3 +312,39 @@
     single-claim: true
     both-ends-defensible: true
   introducedIn: 1
+
+# Spec 010 (2026-12-05) : sujet largement débattu absent de la banque, dossier data/relectures/2026-12-05-sujets-debattus.md
+- id: travail-pensions-indexees-inflation
+  text: "Les pensions de retraite doivent être revalorisées chaque année au moins au niveau de l'inflation."
+  themes:
+    - travail
+  subject: travail-pensions-indexees-inflation
+  polarity: "+"
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-05
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+  introducedIn: 6
+- id: travail-reduire-jours-feries
+  text: "Le nombre de jours fériés doit être réduit."
+  themes:
+    - travail
+  subject: travail-reduire-jours-feries
+  polarity: "-"
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-05
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+  introducedIn: 6

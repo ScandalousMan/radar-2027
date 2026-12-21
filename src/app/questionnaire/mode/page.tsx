@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
+import { track } from '@/lib/measure';
 import { ROUTES } from '@/lib/questionnaire/guards';
 import { firstUnanswered } from '@/lib/questionnaire/reducer';
 import { useQuestionnaire } from '@/lib/questionnaire/store';
@@ -22,12 +23,18 @@ export default function ModeStep() {
   if (load.status !== 'ready' || !allowed || !load.selections) return null;
   const { selections } = load;
 
+  /** Une reprise du même questionnaire n'est pas un nouveau départ : elle n'est pas comptée. */
+  const started = () => {
+    if (choice.mode) track('questionnaire-commence', { mode: choice.mode, version: load.bank.version });
+  };
+
   const onContinue = () => {
     const result = start();
     if (result === 'needs-confirmation') return setConfirming(true);
     // Même triplet (R13) : reprise à la première question non traitée, même si l'historique du
     // navigateur a ramené le curseur en arrière.
     if (result === 'resumed' && draft) dispatch({ type: 'goTo', position: firstUnanswered(draft) });
+    if (result === 'started') started();
     router.push(ROUTES.questions);
   };
 
@@ -62,6 +69,7 @@ export default function ModeStep() {
         onConfirm={() => {
           setConfirming(false);
           confirmStart();
+          started();
           router.push(ROUTES.questions);
         }}
       />

@@ -1,0 +1,857 @@
+# Journal de mission (spec 008, FR-029 ; mission cœur de la spec 010, lot 1).
+# Édouard Philippe, 57 questions cœur ouvertes : preuves de position ou lacunes par question.
+id: 2026-12-05-coeur-edouard-philippe-lot-1
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission déléguée par l''orchestrateur (spec 010, banque cœur, lot 1), mode PERSONALITY limité aux 57 questions cœur ouvertes d''Édouard
+  Philippe (fichier scratchpad lot1/edouard-philippe.md) : prises de position personnelles en preuves (idéalement VERIFIED_QUOTE de qualité A
+  avec question et qualification), sinon lacune NOT_FOUND ou NO_PERSONAL_POSITION portant personality et question ; propos de Premier ministre
+  datés en HISTORICAL ou DATED ; aucune écriture dans personnalites.yaml, signalements.yaml, positions, questions ni candidates.'
+startedAt: &id001 2026-12-05
+completedAt: *id001
+state: completed
+scope:
+  personalities:
+  - edouard-philippe
+  themes:
+  - immigration
+  - economie
+  - international
+  - democratie
+  - fiscalite
+  - institutions
+  - energie
+  - environnement
+  - societe
+  - transport
+  - agriculture
+  - defense
+  - education
+  - numerique
+  - sante
+  - securite
+  - travail
+  questions:
+  - immigration-regularisation-metiers-tension
+  - immigration-ame-soins-urgents
+  - immigration-asile-examen-hors-europe-v2
+  - immigration-amende-sejour-irregulier
+  - immigration-titre-sejour-longue-duree
+  - immigration-visas-professions-qualifiees-v2
+  - immigration-voies-legales-travail-ue
+  - immigration-vote-local-etrangers-v2
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - economie-accords-libre-echange
+  - economie-participations-etat-industrie
+  - economie-prix-energie-reglementes
+  - economie-controle-rachats-etrangers
+  - economie-nationaliser-arcelormittal
+  - economie-privatiser-audiovisuel-public
+  - international-primaute-loi-nationale-v2
+  - international-aide-developpement-0-7
+  - international-quitter-commandement-otan
+  - international-reconnaissance-etat-palestine
+  - international-sortir-marche-europeen-electricite
+  - international-utiliser-avoirs-russes-geles
+  - democratie-referendum-exceptionnel
+  - democratie-referendum-initiative-citoyenne
+  - democratie-champ-referendum-inchange
+  - democratie-referendum-politique-immigration
+  - fiscalite-reduire-droits-succession
+  - fiscalite-baisse-prelevements-obligatoires
+  - fiscalite-baisse-impot-societes
+  - fiscalite-reduire-allegements-cotisations
+  - institutions-competences-retour-etat-v2
+  - institutions-proportionnelle-legislatives
+  - institutions-supprimer-senat
+  - institutions-autonomie-fiscale-collectivites
+  - energie-accelerer-eolien-terrestre
+  - energie-petits-reacteurs-modulaires
+  - energie-supprimer-aides-solaire-eolien
+  - environnement-supprimer-zfe
+  - environnement-assouplir-artificialisation
+  - environnement-calendrier-logements-mal-isoles
+  - societe-aide-active-a-mourir
+  - societe-interdire-voile-mineures-espace-public
+  - societe-signes-religieux-competitions-sportives
+  - transport-petites-lignes-maintenues
+  - transport-autoroutes-concedees-v2
+  - transport-concurrence-ferroviaire
+  - agriculture-pesticides-moitie-2030
+  - agriculture-prix-plancher-agricoles
+  - defense-armes-ukraine
+  - defense-dissuasion-protection-europe-v2
+  - education-postes-baisse-demographique
+  - education-groupes-de-niveau-college
+  - numerique-taxe-plateformes
+  - numerique-donnees-sante-hebergeurs-europeens
+  - sante-centres-sante-publics
+  - securite-recepisse-controles-identite
+  - travail-smic-au-dela-inflation
+queries:
+- at: 2026-12-05
+  query: 'lecture préalable du corpus : preuves, positions (aucune position sur les 57 questions), sources enregistrées et journaux 2026-11-28
+    et 2026-11-29 d''Édouard Philippe, énoncés des questions du lot : immigration-regularisation-metiers-tension, immigration-ame-soins-urgents,
+    immigration-asile-examen-hors-europe-v2, immigration-amende-sejour-irregulier, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2,
+    immigration-voies-legales-travail-ue, immigration-vote-local-etrangers-v2, immigration-denoncer-accord-franco-algerien-1968, immigration-francais-prioritaires-logement-social,
+    economie-accords-libre-echange, economie-participations-etat-industrie, economie-prix-energie-reglementes, economie-controle-rachats-etrangers,
+    economie-nationaliser-arcelormittal, economie-privatiser-audiovisuel-public, international-primaute-loi-nationale-v2, international-aide-developpement-0-7,
+    international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-sortir-marche-europeen-electricite, international-utiliser-avoirs-russes-geles,
+    democratie-referendum-exceptionnel, democratie-referendum-initiative-citoyenne, democratie-champ-referendum-inchange, democratie-referendum-politique-immigration,
+    fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-baisse-impot-societes, fiscalite-reduire-allegements-cotisations,
+    institutions-competences-retour-etat-v2, institutions-proportionnelle-legislatives, institutions-supprimer-senat, institutions-autonomie-fiscale-collectivites,
+    energie-accelerer-eolien-terrestre, energie-petits-reacteurs-modulaires, energie-supprimer-aides-solaire-eolien, environnement-supprimer-zfe,
+    environnement-assouplir-artificialisation, environnement-calendrier-logements-mal-isoles, societe-aide-active-a-mourir, societe-interdire-voile-mineures-espace-public,
+    societe-signes-religieux-competitions-sportives, transport-petites-lignes-maintenues, transport-autoroutes-concedees-v2, transport-concurrence-ferroviaire,
+    agriculture-pesticides-moitie-2030, agriculture-prix-plancher-agricoles, defense-armes-ukraine, defense-dissuasion-protection-europe-v2, education-postes-baisse-demographique,
+    education-groupes-de-niveau-college, numerique-taxe-plateformes, numerique-donnees-sante-hebergeurs-europeens, sante-centres-sante-publics,
+    securite-recepisse-controles-identite, travail-smic-au-dela-inflation'
+  category: EXISTING_CORPUS
+  tool: read
+- at: 2026-12-05
+  query: 'plein texte du cache local (programme edouardphilippe.fr : 18 pages, discours de Reims et de l''Adidas Arena, entretien franceinfo éducation)
+    pour les mots clés de chacune des questions : immigration-regularisation-metiers-tension, immigration-ame-soins-urgents, immigration-asile-examen-hors-europe-v2,
+    immigration-amende-sejour-irregulier, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue,
+    immigration-vote-local-etrangers-v2, immigration-denoncer-accord-franco-algerien-1968, immigration-francais-prioritaires-logement-social,
+    economie-accords-libre-echange, economie-participations-etat-industrie, economie-prix-energie-reglementes, economie-controle-rachats-etrangers,
+    economie-nationaliser-arcelormittal, economie-privatiser-audiovisuel-public, international-primaute-loi-nationale-v2, international-aide-developpement-0-7,
+    international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-sortir-marche-europeen-electricite, international-utiliser-avoirs-russes-geles,
+    democratie-referendum-exceptionnel, democratie-referendum-initiative-citoyenne, democratie-champ-referendum-inchange, democratie-referendum-politique-immigration,
+    fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-baisse-impot-societes, fiscalite-reduire-allegements-cotisations,
+    institutions-competences-retour-etat-v2, institutions-proportionnelle-legislatives, institutions-supprimer-senat, institutions-autonomie-fiscale-collectivites,
+    energie-accelerer-eolien-terrestre, energie-petits-reacteurs-modulaires, energie-supprimer-aides-solaire-eolien, environnement-supprimer-zfe,
+    environnement-assouplir-artificialisation, environnement-calendrier-logements-mal-isoles, societe-aide-active-a-mourir, societe-interdire-voile-mineures-espace-public,
+    societe-signes-religieux-competitions-sportives, transport-petites-lignes-maintenues, transport-autoroutes-concedees-v2, transport-concurrence-ferroviaire,
+    agriculture-pesticides-moitie-2030, agriculture-prix-plancher-agricoles, defense-armes-ukraine, defense-dissuasion-protection-europe-v2, education-postes-baisse-demographique,
+    education-groupes-de-niveau-college, numerique-taxe-plateformes, numerique-donnees-sante-hebergeurs-europeens, sante-centres-sante-publics,
+    securite-recepisse-controles-identite, travail-smic-au-dela-inflation'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: 2026-12-05
+  query: 'lecture intégrale des pages Immigration, Sécurité, Entreprises, Comptes publics, Énergie, Défense, École, Travail, Adaptation climatique,
+    Intelligence artificielle, Santé et des priorités « Avec Édouard 2027 » (écarts sur les questions du lot) : immigration-regularisation-metiers-tension,
+    immigration-ame-soins-urgents, immigration-asile-examen-hors-europe-v2, immigration-amende-sejour-irregulier, immigration-titre-sejour-longue-duree,
+    immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-vote-local-etrangers-v2, immigration-denoncer-accord-franco-algerien-1968,
+    immigration-francais-prioritaires-logement-social, economie-accords-libre-echange, economie-participations-etat-industrie, economie-prix-energie-reglementes,
+    economie-controle-rachats-etrangers, economie-nationaliser-arcelormittal, economie-privatiser-audiovisuel-public, international-primaute-loi-nationale-v2,
+    international-aide-developpement-0-7, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-sortir-marche-europeen-electricite,
+    international-utiliser-avoirs-russes-geles, democratie-referendum-exceptionnel, democratie-referendum-initiative-citoyenne, democratie-champ-referendum-inchange,
+    democratie-referendum-politique-immigration, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-baisse-impot-societes,
+    fiscalite-reduire-allegements-cotisations, institutions-competences-retour-etat-v2, institutions-proportionnelle-legislatives, institutions-supprimer-senat,
+    institutions-autonomie-fiscale-collectivites, energie-accelerer-eolien-terrestre, energie-petits-reacteurs-modulaires, energie-supprimer-aides-solaire-eolien,
+    environnement-supprimer-zfe, environnement-assouplir-artificialisation, environnement-calendrier-logements-mal-isoles, societe-aide-active-a-mourir,
+    societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives, transport-petites-lignes-maintenues, transport-autoroutes-concedees-v2,
+    transport-concurrence-ferroviaire, agriculture-pesticides-moitie-2030, agriculture-prix-plancher-agricoles, defense-armes-ukraine, defense-dissuasion-protection-europe-v2,
+    education-postes-baisse-demographique, education-groupes-de-niveau-college, numerique-taxe-plateformes, numerique-donnees-sante-hebergeurs-europeens,
+    sante-centres-sante-publics, securite-recepisse-controles-identite, travail-smic-au-dela-inflation'
+  category: CAMPAIGN_SITE
+  tool: read
+- at: 2026-12-05
+  query: 'https://www.edouardphilippe.fr/programme (index : 18 pages, dont Logement et Handicap non enregistrées) : immigration-francais-prioritaires-logement-social,
+    environnement-calendrier-logements-mal-isoles, institutions-competences-retour-etat-v2, institutions-autonomie-fiscale-collectivites, fiscalite-reduire-droits-succession'
+  category: CAMPAIGN_SITE
+  tool: web_fetch
+- at: 2026-12-05
+  query: 'https://www.edouardphilippe.fr/programme/logement et /handicap (data:source fetch) : immigration-francais-prioritaires-logement-social,
+    environnement-calendrier-logements-mal-isoles, institutions-competences-retour-etat-v2, institutions-autonomie-fiscale-collectivites, sante-centres-sante-publics'
+  category: CAMPAIGN_SITE
+  tool: data:source fetch
+- at: 2026-12-05
+  query: 'discours de Reims (10 mai 2026) et de l''Adidas Arena (5 juillet 2026) relus en entier : immigration-denoncer-accord-franco-algerien-1968,
+    immigration-regularisation-metiers-tension, immigration-visas-professions-qualifiees-v2, education-postes-baisse-demographique, education-groupes-de-niveau-college,
+    institutions-competences-retour-etat-v2, institutions-autonomie-fiscale-collectivites, energie-accelerer-eolien-terrestre, societe-interdire-voile-mineures-espace-public,
+    democratie-referendum-politique-immigration'
+  category: SPEECHES_PRESS_CONFERENCES
+  tool: read
+- at: 2026-12-05
+  query: 'tribune « Le moment gaullien de l''Europe » (Le Grand Continent, 18 juin 2026) lue en entier : energie-petits-reacteurs-modulaires,
+    defense-armes-ukraine, defense-dissuasion-protection-europe-v2, economie-controle-rachats-etrangers, economie-accords-libre-echange, international-primaute-loi-nationale-v2,
+    international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-utiliser-avoirs-russes-geles, international-aide-developpement-0-7,
+    international-reconnaissance-etat-palestine, numerique-taxe-plateformes, numerique-donnees-sante-hebergeurs-europeens, energie-accelerer-eolien-terrestre,
+    energie-supprimer-aides-solaire-eolien'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: data:source fetch
+- at: 2026-12-05
+  query: Édouard Philippe programme institutions réforme Sénat proportionnelle référendum collectivités 2027 (institutions-supprimer-senat, institutions-proportionnelle-legislatives,
+    institutions-autonomie-fiscale-collectivites, democratie-referendum-exceptionnel, democratie-referendum-initiative-citoyenne, democratie-champ-referendum-inchange)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe proportionnelle élections législatives Sénat supprimer (institutions-proportionnelle-legislatives, institutions-supprimer-senat)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe référendum d'initiative citoyenne RIC position (democratie-referendum-initiative-citoyenne, democratie-referendum-exceptionnel,
+    democratie-champ-referendum-inchange)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: 'Public Sénat « Gilets jaunes : Philippe annonce un débat sur le RIC » (16 décembre 2018), « Grand débat : un référendum ne peut pas
+    être le seul point de sortie » (30 janvier 2019) : democratie-referendum-initiative-citoyenne, democratie-referendum-exceptionnel, democratie-champ-referendum-inchange'
+  category: NATIONAL_MEDIA
+  tool: data:source fetch
+- at: 2026-12-05
+  query: 'Public Sénat « Une dose de proportionnelle est indispensable » (20 juin 2017) et discours de Matignon du 4 avril 2018 (info.gouv.fr)
+    : institutions-proportionnelle-legislatives, institutions-supprimer-senat, institutions-autonomie-fiscale-collectivites'
+  category: GOVERNMENT
+  tool: data:source fetch
+- at: 2026-12-05
+  query: Édouard Philippe référendum sur l'immigration Constitution référendum immigration opposé ou favorable (democratie-referendum-politique-immigration)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe zones à faibles émissions ZFE supprimer position (environnement-supprimer-zfe)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe ZFE zones à faibles émissions Le Havre maire supprimer ou maintenir ou assouplir (environnement-supprimer-zfe)
+  category: REGIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe contrôles d'identité récépissé OR zéro artificialisation nette OR prix planchers agriculteurs (securite-recepisse-controles-identite,
+    environnement-assouplir-artificialisation, agriculture-prix-plancher-agricoles)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe agriculteurs prix planchers Egalim rémunération producteurs 2026 candidat (agriculture-prix-plancher-agricoles)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe pesticides interdiction glyphosate loi Duplomb agriculteurs 2026 (agriculture-pesticides-moitie-2030)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe reconnaissance de l'État de Palestine Macron septembre 2025 réaction (international-reconnaissance-etat-palestine)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe communiqué reconnaissance État palestinien précipitée otages cessez-le-feu Horizons juillet 2025 (international-reconnaissance-etat-palestine)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: https://lcp.fr/actualites/etat-de-palestine-les-principales-reactions-a-l-annonce-de-macron-391199 (international-reconnaissance-etat-palestine)
+  category: PRESS_AGENCIES
+  tool: web_fetch
+- at: 2026-12-05
+  query: 'https://www.europe1.fr/international/reconnaissance-dun-etat-palestinien-comment-se-justifie-emmanuel-macron-les-reactions-politiques-en-france-765515
+    (international-reconnaissance-etat-palestine) : HTTP 403, page non lue'
+  category: NATIONAL_MEDIA
+  tool: data:source fetch
+- at: 2026-12-05
+  query: 'Édouard Philippe Palestine reconnaissance communiqué (domaines horizonsleparti.fr, edouardphilippe.fr, franceinfo.fr, publicsenat.fr,
+    lcp.fr) et lecture HTML de deux articles Public Sénat de septembre 2025 : aucune mention d''Édouard Philippe (international-reconnaissance-etat-palestine)'
+  category: PARTY_SITE
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe aide médicale d'État AME réforme déclaration (immigration-ame-soins-urgents)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe immigration vote des étrangers élections locales OR titre de séjour OR délit de séjour irrégulier Horizons (immigration-vote-local-etrangers-v2,
+    immigration-amende-sejour-irregulier, immigration-titre-sejour-longue-duree, immigration-ame-soins-urgents)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe asile centres hors Union européenne externalisation examen demandes d'asile hubs de retour (immigration-asile-examen-hors-europe-v2)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: 'LCP, « Édouard Philippe veut diviser par deux l''immigration légale » (L''Heure de vérité, France 2, 8 octobre 2026) : immigration-titre-sejour-longue-duree,
+    immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-regularisation-metiers-tension, immigration-asile-examen-hors-europe-v2'
+  category: FULL_INTERVIEWS
+  tool: data:source fetch
+- at: 2026-12-05
+  query: 'Public Sénat, « Immigration : Philippe détaille son plan pour une immigration maîtrisée » (6 novembre 2019, quotas, AME) : immigration-visas-professions-qualifiees-v2,
+    immigration-voies-legales-travail-ue, immigration-ame-soins-urgents'
+  category: NATIONAL_MEDIA
+  tool: data:source fetch
+- at: 2026-12-05
+  query: Édouard Philippe Mercosur accord libre-échange position (economie-accords-libre-echange)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: 'https://www.reussir.fr/agriculture-massif-central/le-gouvernement-enterre-laccord-ue-mercosur-assurent-les-syndicats (article de décembre
+    2019, propos de seconde main : economie-accords-libre-echange)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-05
+  query: Édouard Philippe ArcelorMittal nationalisation Dunkerque (economie-nationaliser-arcelormittal)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe audiovisuel public privatisation France Télévisions (economie-privatiser-audiovisuel-public)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe prix de l'électricité tarifs réglementés marché européen de l'électricité EDF participation de l'État (economie-prix-energie-reglementes,
+    economie-participations-etat-industrie, international-sortir-marche-europeen-electricite)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe avoirs russes gelés financer Ukraine (international-utiliser-avoirs-russes-geles)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe avoirs russes mis à disposition OR pleinement Ukraine Attal saisie (international-utiliser-avoirs-russes-geles)
+  category: PRESS_AGENCIES
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe avoirs russes passer à l'étape supérieure OR franchir un cap OR changer de braquet Ukraine mars 2025 (international-utiliser-avoirs-russes-geles)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: 'https://www.kyivpost.com/post/48274 (dépêche AFP en anglais, propos d''Édouard Philippe : international-utiliser-avoirs-russes-geles)'
+  category: PRESS_AGENCIES
+  tool: data:source fetch
+- at: 2026-12-05
+  query: Édouard Philippe dissuasion nucléaire européenne partager protection partenaires européens (defense-dissuasion-protection-europe-v2)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe OTAN commandement intégré maintien atlantisme Horizons programme Europe défense (international-quitter-commandement-otan)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: 'Édouard Philippe Figaro entretien « pilier européen de l''Otan » Ukraine service militaire volontaire (international-quitter-commandement-otan,
+    defense-armes-ukraine) : entretien payant non consulté'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: 'Euronews, « Édouard Philippe a rencontré Volodymyr Zelensky à Kyiv » (26 mai 2026) : defense-armes-ukraine, international-quitter-commandement-otan'
+  category: NATIONAL_MEDIA
+  tool: data:source fetch
+- at: 2026-12-05
+  query: Édouard Philippe aide publique au développement 0,7 % revenu national brut réduire (international-aide-developpement-0-7)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe éoliennes terrestres moratoire éolien entretien (energie-accelerer-eolien-terrestre)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe aides publiques solaire éolien subventions renouvelables supprimer OR réduire nucléaire priorité 2026 (energie-supprimer-aides-solaire-eolien,
+    energie-accelerer-eolien-terrestre)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe petits réacteurs modulaires SMR nucléaire entretien (energie-petits-reacteurs-modulaires)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe impôt sur les sociétés baisse taux IS candidat Horizons (fiscalite-baisse-impot-societes)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe allègements de cotisations patronales bas salaires trappe à bas salaires réduire exonérations Horizons (fiscalite-reduire-allegements-cotisations)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe SMIC coup de pouce augmentation salaire minimum (travail-smic-au-dela-inflation)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: 'Public Sénat (AFP), « Smic : revalorisation légale au 1er janvier mais pas de coup de pouce » (28 novembre 2018) : travail-smic-au-dela-inflation'
+  category: PRESS_AGENCIES
+  tool: data:source fetch
+- at: 2026-12-05
+  query: Édouard Philippe SNCF petites lignes ouverture à la concurrence autoroutes concessions (transport-petites-lignes-maintenues, transport-concurrence-ferroviaire,
+    transport-autoroutes-concedees-v2)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: 'Public Sénat (AFP), « SNCF : le gouvernement veut la fin du statut de cheminot, pas des petites lignes » et Banque des Territoires (26
+    février 2018) : transport-petites-lignes-maintenues, transport-concurrence-ferroviaire'
+  category: PRESS_AGENCIES
+  tool: data:source fetch
+- at: 2026-12-05
+  query: 'https://www.info.gouv.fr/discours/10024-presentation-de-la-methode-et-du-calendrier-de-la-reforme-ferroviaire (HTTP 403, non lu : transport-concurrence-ferroviaire,
+    transport-petites-lignes-maintenues)'
+  category: GOVERNMENT
+  tool: data:source fetch
+- at: 2026-12-05
+  query: Édouard Philippe autoroutes concessions privées péages sociétés d'autoroutes reprise par l'État (transport-autoroutes-concedees-v2)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe voile mineures espace public loi interdiction fillettes OR sportives signes religieux (societe-interdire-voile-mineures-espace-public,
+    societe-signes-religieux-competitions-sportives)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Philippe Horizons programme voile mineures interdiction sportifs compétitions signes religieux (societe-interdire-voile-mineures-espace-public,
+    societe-signes-religieux-competitions-sportives)
+  category: PARTY_SITE
+  tool: web_search
+- at: 2026-12-05
+  query: 'Public Sénat, « Interdiction du voile : il y a plus important à faire » (16 octobre 2019, accompagnatrices scolaires) : societe-interdire-voile-mineures-espace-public,
+    societe-signes-religieux-competitions-sportives'
+  category: NATIONAL_MEDIA
+  tool: data:source fetch
+- at: 2026-12-05
+  query: Édouard Philippe aide à mourir loi fin de vie 2026 promulgation position candidat euthanasie (societe-aide-active-a-mourir)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe groupes de niveau collège choc des savoirs Attal Philippe avis (education-groupes-de-niveau-college)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: 'entretien franceinfo « Nos services publics » (12 novembre 2026, sous-titres automatiques en cache, éducation) : education-groupes-de-niveau-college,
+    education-postes-baisse-demographique'
+  category: FULL_INTERVIEWS
+  tool: grep
+- at: 2026-12-05
+  query: Édouard Philippe taxe GAFA services numériques taxe sur le chiffre d'affaires plateformes (numerique-taxe-plateformes)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe Health Data Hub hébergement données de santé souveraineté Microsoft cloud européen (numerique-donnees-sante-hebergeurs-europeens)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-05
+  query: Édouard Philippe centres de santé publics médecins salariés départements OR maisons de santé déserts médicaux proposition (sante-centres-sante-publics)
+  category: NATIONAL_MEDIA
+  tool: web_search
+categoriesExplored:
+- CAMPAIGN_SITE
+- EXISTING_CORPUS
+- FULL_INTERVIEWS
+- GOVERNMENT
+- NATIONAL_MEDIA
+- PARTY_SITE
+- PRESS_AGENCIES
+- REGIONAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+- SPEECHES_PRESS_CONFERENCES
+categoriesNotExplored:
+- category: TV_RADIO_DEBATES
+  reason: L'agent n'écoute pas l'audio ; les émissions citées (France 2, France Inter, BFMTV, RMC) ne sont lues qu'en comptes rendus écrits.
+- category: ORIGINAL_VIDEOS
+  reason: Vidéos non visionnées ; aucune transcription officielle trouvée.
+- category: SOCIAL_MEDIA
+  reason: Comptes X d'Édouard Philippe et d'Horizons non explorés (authentification et recherche non disponibles).
+- category: ASSEMBLEE_NATIONALE
+  reason: Édouard Philippe n'est pas parlementaire ; les comptes rendus de séance ne sont apparus qu'au travers de la recherche web, sans propos
+    personnel.
+exhaustive: false
+sourcesConsulted:
+- url: https://www.edouardphilippe.fr/programme/immigration
+  title: 'Programme : immigration'
+  outcome: retained
+  source: edouard-philippe-programme-immigration-edouardphilippe-fr
+- url: https://www.edouardphilippe.fr/programme/entreprises
+  title: 'Programme : entreprises'
+  outcome: retained
+  source: edouard-philippe-programme-entreprises-edouardphilippe-fr
+- url: https://www.edouardphilippe.fr/programme/logement
+  title: 'Programme : logement'
+  outcome: retained
+  source: edouard-philippe-programme-logement-edouardphilippe-fr
+- url: https://www.edouardphilippe.fr/programme/handicap
+  title: 'Programme : handicap'
+  outcome: rejected
+  reason: Enregistrée, sans lien avec les 57 questions du lot.
+- url: https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure
+  title: Pour une France plus sûre
+  outcome: retained
+  source: edouard-philippe-priorites-surete
+- url: https://horizonsleparti.fr/discours-dedouard-philippe-lors-du-conseil-national-a-reims-10-mai-2026/
+  title: Discours de Reims, 10 mai 2026
+  outcome: retained
+  source: edouard-philippe-discours-reims-2026-05
+- url: https://horizonsleparti.fr/discours-dedouard-philippe-lors-de-son-grand-meeting-a-ladidas-arena-5-juillet-2026/
+  title: Discours de l'Adidas Arena, 5 juillet 2026
+  outcome: retained
+  source: edouard-philippe-discours-adidas-arena-2026-07
+- url: https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/
+  title: Le moment gaullien de l'Europe (Le Grand Continent, 18 juin 2026)
+  outcome: retained
+  source: edouard-philippe-le-moment-gaullien-de-l-europe-edouard-philippe-le-grand-con
+- url: https://lcp.fr/actualites/edouard-philippe-veut-diviser-par-deux-l-immigration-legale-et-propose-un-moratoire-sur
+  title: Édouard Philippe veut « diviser par deux » l'immigration légale (LCP)
+  outcome: retained
+  source: edouard-philippe-edouard-philippe-veut-diviser-par-deux-l-immigration-legale
+- url: https://www.publicsenat.fr/actualites/politique/une-dose-de-proportionnelle-est-indispensable-pour-edouard-philippe-75018
+  title: Une dose de proportionnelle est « indispensable »
+  outcome: retained
+  source: edouard-philippe-une-dose-de-proportionnelle-est-indispensable-pour-edouard-p
+- url: https://www.info.gouv.fr/upload/media/default/0001/01/2018_04_discours_de_m._edouard_philippe_premier_ministre_-_reforme_des_institutions_-_mercredi_4_avril_2018.pdf
+  title: Discours du Premier ministre, réforme des institutions, 4 avril 2018
+  outcome: retained
+  source: edouard-philippe-discours-d-edouard-philippe-premier-ministre-reforme-des-ins
+- url: https://www.publicsenat.fr/actualites/politique/gilets-jaunes-philippe-annonce-un-debat-sur-le-referendum-d-initiative-citoyenne
+  title: 'Gilets jaunes : Philippe annonce un débat sur le RIC'
+  outcome: retained
+  source: edouard-philippe-gilets-jaunes-philippe-annonce-un-debat-sur-le-referendum-d
+- url: https://www.publicsenat.fr/actualites/politique/grand-debat-pour-philippe-un-referendum-ne-peut-pas-etre-le-seul-point-de-sortie
+  title: 'Grand débat : un référendum « ne peut pas être le seul point de sortie »'
+  outcome: retained
+  source: edouard-philippe-grand-debat-pour-philippe-un-referendum-ne-peut-pas-etre-le
+- url: https://www.publicsenat.fr/actualites/politique/smic-revalorisation-legale-au-1er-janvier-mais-pas-de-coup-de-pouce-135932
+  title: 'Smic : « Revalorisation légale » au 1er janvier mais « pas de coup de pouce »'
+  outcome: retained
+  source: edouard-philippe-smic-revalorisation-legale-au-1er-janvier-mais-pas-de-coup-d
+- url: https://www.publicsenat.fr/actualites/politique/sncf-le-gouvernement-veut-la-fin-du-statut-de-cheminot-pas-des-petites-lignes
+  title: 'SNCF : le gouvernement veut la fin du statut de cheminot, pas des petites lignes'
+  outcome: retained
+  source: edouard-philippe-sncf-le-gouvernement-veut-la-fin-du-statut-de-cheminot-pas-d
+- url: https://www.banquedesterritoires.fr/reforme-du-rail-edouard-philippe-annonce-la-couleur-et-preserve-les-petites-lignes
+  title: Réforme du rail (Banque des Territoires)
+  outcome: retained
+  source: edouard-philippe-reforme-du-rail-edouard-philippe-annonce-la-couleur-et-prese
+- url: https://www.kyivpost.com/post/48274
+  title: Kyiv Post, avoirs russes gelés
+  outcome: retained
+  source: edouard-philippe-kyiv-post-avoirs-russes-geles-propos-d-edouard-philippe
+- url: https://fr.euronews.com/my-europe/2026/05/26/edouard-philippe-a-rencontre-volodymyr-zelensky-a-kyiv
+  title: Édouard Philippe a rencontré Volodymyr Zelensky à Kyiv (Euronews)
+  outcome: retained
+  source: edouard-philippe-edouard-philippe-a-rencontre-volodymyr-zelensky-a-kyiv-euron
+- url: https://www.publicsenat.fr/actualites/non-classe/immigration-philippe-detaille-son-plan-pour-une-immigration-maitrisee-146904
+  title: 'Immigration : Philippe détaille son plan (Public Sénat, 2019)'
+  outcome: rejected
+  reason: 'Plan du gouvernement de novembre 2019 rapporté par l''AFP : position de gouvernement, aucune citation personnelle utile aux questions
+    ; source enregistrée par la fetch.'
+- url: https://www.publicsenat.fr/actualites/politique/interdiction-du-voile-il-y-a-plus-important-a-faire-dans-la-lutte-contre-le
+  title: 'Interdiction du voile : « Il y a plus important à faire » (2019)'
+  outcome: rejected
+  reason: Concerne les accompagnatrices de sorties scolaires, pas les mineures dans l'espace public ; enregistrée, non utilisée comme preuve.
+- url: https://www.europe1.fr/international/reconnaissance-dun-etat-palestinien-comment-se-justifie-emmanuel-macron-les-reactions-politiques-en-france-765515
+  title: Europe 1, réactions à la reconnaissance de la Palestine
+  outcome: inaccessible
+  reason: HTTP 403 à la récupération automatique ; le résumé du moteur attribue à Philippe de « fortes réserves » (communiqué), non vérifié.
+- url: https://www.info.gouv.fr/discours/10024-presentation-de-la-methode-et-du-calendrier-de-la-reforme-ferroviaire
+  title: Présentation de la méthode de la réforme ferroviaire (info.gouv.fr)
+  outcome: inaccessible
+  reason: HTTP 403 à la récupération automatique.
+- url: https://www.reussir.fr/agriculture-massif-central/le-gouvernement-enterre-laccord-ue-mercosur-assurent-les-syndicats
+  title: Réussir, Mercosur (11 décembre 2019)
+  outcome: rejected
+  reason: Propos de décembre 2019 rapportés de seconde main par un syndicat agricole ; hors sujet pour la question sur davantage d'accords.
+- url: https://www.elyseescope.com/candidat/edouard-philippe
+  title: ÉlyséeScope (Philippe)
+  outcome: rejected
+  reason: 'Agrégateur : piste seulement (affirme une opposition à la proportionnelle le 22 mai 2025 et le maintien dans l''OTAN, sans source primaire
+    vérifiée).'
+- url: https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa
+  title: LCP, 18 novembre 2026 (Philippe, réformes radicales)
+  outcome: rejected
+  reason: Aucun propos sur référendum, règle d'or, proportionnelle ni Sénat dans le texte lu.
+evidenceAdded:
+- edouard-philippe-immigration-003
+- edouard-philippe-immigration-004
+- edouard-philippe-immigration-005
+- edouard-philippe-immigration-006
+- edouard-philippe-immigration-007
+- edouard-philippe-immigration-008
+- edouard-philippe-environnement-001
+- edouard-philippe-fiscalite-001
+- edouard-philippe-fiscalite-002
+- edouard-philippe-institutions-001
+- edouard-philippe-institutions-002
+- edouard-philippe-institutions-003
+- edouard-philippe-democratie-001
+- edouard-philippe-democratie-002
+- edouard-philippe-democratie-003
+- edouard-philippe-travail-001
+- edouard-philippe-transport-001
+- edouard-philippe-energie-001
+- edouard-philippe-defense-001
+- edouard-philippe-economie-001
+- edouard-philippe-economie-002
+- edouard-philippe-international-001
+- edouard-philippe-education-001
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: edouard-philippe-societe-001
+  note: 'Aucune nouvelle preuve sur societe-aide-active-a-mourir : le TF1 de janvier 2025 reste la seule position personnelle (QUALIFIED_OPPOSITION,
+    B, DATED) et la recherche du lot n''a trouvé aucune réaction à la loi de juillet 2026.'
+- evidence: edouard-philippe-democratie-002
+  note: 'edouard-philippe-democratie-003 reprend volontairement la même citation (Les Échos, 16 décembre 2018) pour une autre question : ne pas
+    compter comme deux corroborations.'
+verified:
+- 'Toutes les citations VERIFIED_QUOTE ont été comparées par script au texte brut en cache (espaces normalisés) : 21 preuves, 0 écart.'
+- 'Programme edouardphilippe.fr : pages Logement (20 novembre 2026) et Handicap enregistrées dans cette mission ; les 18 pages ont été lues en
+  entier ou cherchées par mot clé.'
+- 'Discours de l''Adidas Arena : l''en-tête du texte porte « 5 juillet 2025 » mais le registre et le contexte (« été 2026 ») indiquent 2026 ;
+  le 5 juillet 2026 est un dimanche.'
+toVerify:
+- 'Entretien de France 2 du 8 octobre 2026 (L''Heure de vérité) : transcription intégrale pour le passage sur les titres de séjour (edouard-philippe-immigration-006)
+  et sur l''immigration de travail.'
+- 'Original français des propos sur les avoirs russes (edouard-philippe-international-001) : date et formulation, à chercher dans les agences
+  françaises de mars 2025.'
+- 'Communiqué de Philippe sur la reconnaissance de l''État de Palestine (juillet 2025) : Europe 1 inaccessible (403) ; chercher sur horizonsleparti.fr
+  ou X.'
+- 'Volume 1 du programme (18 novembre 2026), conférences de presse sur les institutions (dissolution, référendums sur les retraites par capitalisation,
+  la règle d''or, les ordonnances) : annoncés par la presse, textes primaires non retrouvés.'
+- 'Interview de la proportionnelle de mai 2025 citée par un agrégateur : source primaire non retrouvée.'
+contradictions:
+- evidence:
+  - edouard-philippe-democratie-001
+  - edouard-philippe-democratie-002
+  note: 'Décembre 2018 : « Je ne vois pas comment on peut être contre son principe » (référendum, RIC cité) ; 30 janvier 2019 : opposition redite
+    au RIC. Chronologie conservée : le principe du référendum est admis mais le RIC est refusé ; pas de contradiction non résolue.'
+gaps:
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: immigration
+  question: immigration-ame-soins-urgents
+  note: 'Programme (18 pages), discours de Reims et de l''Adidas Arena, tribune du Grand Continent, entretiens et presse : aucune phrase sur l''aide
+    médicale d''État ; seule une mesure de 2019 (gouvernement, hors AME au sens de l''énoncé) apparaît. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: edouard-philippe
+  theme: immigration
+  question: immigration-asile-examen-hors-europe-v2
+  note: Le programme propose des « centres de retour » à l'étranger pour exécuter les éloignements (immigration-008, NO_DIRECT_EVIDENCE) et suspendre
+    l'enregistrement des demandes d'asile à Mayotte et en Guyane ; aucun propos sur l'examen des demandes d'asile hors de l'Union.
+  evidence:
+  - edouard-philippe-immigration-008
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: immigration
+  question: immigration-amende-sejour-irregulier
+  note: Aucune prise de position sur une amende ou un délit de séjour irrégulier dans le programme, les discours, la presse (seule la position
+    de Retailleau apparaît dans les résultats). Ne vaut ni neutralité ni opposition.
+- kind: NO_PERSONAL_POSITION
+  personality: edouard-philippe
+  theme: immigration
+  question: immigration-visas-professions-qualifiees-v2
+  note: Reconnaît le besoin d'accueillir médecins, aides-soignants, ingénieurs et veut des quotas (immigration-007, AMBIGUOUS) ; aucun propos
+    sur l'assouplissement des conditions de délivrance des visas de travail.
+  evidence:
+  - edouard-philippe-immigration-007
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: immigration
+  question: immigration-voies-legales-travail-ue
+  note: Aucun propos sur l'ouverture par l'Union de voies légales d'immigration de travail (quotas nationaux seulement, programme et LCP du 9
+    octobre 2026) ; la tribune du Grand Continent n'aborde pas le sujet.
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: immigration
+  question: immigration-vote-local-etrangers-v2
+  note: Aucune occurrence « droit de vote des étrangers » ni « vote local » dans le programme, les discours, la tribune et les résultats de recherche.
+    Ne vaut ni neutralité ni opposition.
+- kind: NO_PERSONAL_POSITION
+  personality: edouard-philippe
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  note: Le programme Logement confie aux maires l'attribution des logements sociaux sans mention d'une priorité nationale ; aucun propos sur une
+    priorité aux ressortissants français.
+- kind: NO_PERSONAL_POSITION
+  personality: edouard-philippe
+  theme: economie
+  question: economie-accords-libre-echange
+  note: 'Tribune du Grand Continent : « partenariats » commerciaux avec l''Inde, le Brésil, etc. et « réciprocité » (economie-002, AMBIGUOUS)
+    ; aucun accord de libre-échange nommé ; le seul propos sur le Mercosur (2019) est de seconde main.'
+  evidence:
+  - edouard-philippe-economie-002
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: economie
+  question: economie-participations-etat-industrie
+  note: Aucune phrase sur des prises de participation de l'État dans l'industrie stratégique (programme, discours, tribune, presse) ; le programme
+    parle de baisse des impôts de production et de préférence européenne. Ne vaut ni neutralité ni opposition.
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: economie
+  question: economie-prix-energie-reglementes
+  note: Aucune position personnelle retrouvée sur la régulation des prix de l'énergie des ménages (seules des réponses de 2019 sur les tarifs
+    réglementés dans un contexte gouvernemental). Ne vaut ni neutralité ni opposition.
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: economie
+  question: economie-nationaliser-arcelormittal
+  note: 'Aucun propos sur la nationalisation d''ArcelorMittal : le programme et la tribune évoquent la sauvegarde de l''industrie sidérurgique
+    par la préférence européenne et le prix du carbone aux frontières, sans citer ArcelorMittal ni la nationalisation.'
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: economie
+  question: economie-privatiser-audiovisuel-public
+  note: Aucune position personnelle retrouvée (ni dans le programme, ni dans la presse ; la réforme France Médias de 2019 est une position de
+    gouvernement). Ne vaut ni neutralité ni opposition.
+- kind: NO_PERSONAL_POSITION
+  personality: edouard-philippe
+  theme: international
+  question: international-primaute-loi-nationale-v2
+  note: 'La tribune propose une « subsidiarité stratégique » : « Toutes les fois où la France peut être plus forte en étant la France, elle doit
+    choisir la France » ; rejette le choix binaire fédéralisme/souverainisme ; aucun propos sur l''application de la loi nationale contre une
+    règle européenne.'
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: international
+  question: international-aide-developpement-0-7
+  note: Aucune déclaration sur le seuil de 0,7 % ni sur l'aide publique au développement (programme, discours, tribune, presse).
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: international
+  question: international-quitter-commandement-otan
+  note: 'Aucun propos sur le commandement intégré : la tribune dit « Notre camp est celui des démocraties » et « L''alliance n''implique pas la
+    subordination » ; Euronews (26 mai 2026) le montre favorable à l''adhésion de l''Ukraine à l''OTAN ; un « pilier européen de l''Otan » est
+    rapporté par Le Figaro (payant, non lu). Ne vaut ni neutralité ni opposition.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: edouard-philippe
+  theme: international
+  question: international-reconnaissance-etat-palestine
+  note: 'Europe 1 (25 juillet 2025) rapporterait un communiqué d''Édouard Philippe exprimant de « fortes réserves » sur l''absence de libération
+    des otages et de cessez-le-feu : page inaccessible (403), texte du communiqué non retrouvé, date exacte non établie. Aucun propos postérieur
+    à la reconnaissance du 22 septembre 2025 retrouvé.'
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: international
+  question: international-sortir-marche-europeen-electricite
+  note: Aucun propos sur une sortie du marché européen de l'électricité ; la tribune propose un « pacte européen d'abondance décarbonée » (interconnexions,
+    nucléaire) sans traiter du mécanisme de prix.
+- kind: REPORTED_UNVERIFIABLE
+  personality: edouard-philippe
+  theme: international
+  question: international-utiliser-avoirs-russes-geles
+  note: Une dépêche reprise en anglais par Kyiv Post rapporte que Philippe soutient une saisie (international-001, PARAPHRASE) ; le propos français
+    original et la date n'ont pas été retrouvés après trois recherches.
+  evidence:
+  - edouard-philippe-international-001
+- kind: NO_PERSONAL_POSITION
+  personality: edouard-philippe
+  theme: democratie
+  question: democratie-champ-referendum-inchange
+  note: Seuls propos de 2018 et 2019 (Premier ministre) sur les sujets du référendum en général (democratie-003, AMBIGUOUS) ; rien sur l'article
+    11 ni sur l'extension à tous les domaines de la loi.
+  evidence:
+  - edouard-philippe-democratie-003
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: democratie
+  question: democratie-referendum-politique-immigration
+  note: Aucun propos d'Édouard Philippe sur un référendum sur la politique d'immigration retrouvé ; son seul propos proche (France Inter, 2 septembre
+    2026) juge « inconstitutionnelle » la proposition du RN de référendum sur le voile. Ne vaut ni neutralité ni opposition.
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: fiscalite
+  question: fiscalite-baisse-impot-societes
+  note: Le programme baisse les impôts de production (50 Md€), pas l'impôt sur les sociétés ; aucune proposition de baisse du taux de l'IS retrouvée
+    (le taux de 25 % relève de son passage à Matignon). Ne vaut ni neutralité ni opposition.
+- kind: NO_PERSONAL_POSITION
+  personality: edouard-philippe
+  theme: fiscalite
+  question: fiscalite-reduire-allegements-cotisations
+  note: Le programme critique des exonérations qui ont « enfermé plus de 3 millions de Français au niveau du SMIC » mais ne propose pas leur réduction
+    et ajoute une exonération des cotisations patronales au-delà de la 37e heure ; aucun propos explicite sur le sujet de l'énoncé.
+- kind: NO_PERSONAL_POSITION
+  personality: edouard-philippe
+  theme: institutions
+  question: institutions-supprimer-senat
+  note: Seule une position de gouvernement du 4 avril 2018 (Sénat conservé, réduit de 30 %, institutions-003, GOVERNMENT_POSITION) ; aucun propos
+    personnel sur la suppression du Sénat retrouvé.
+  evidence:
+  - edouard-philippe-institutions-003
+- kind: NO_PERSONAL_POSITION
+  personality: edouard-philippe
+  theme: institutions
+  question: institutions-autonomie-fiscale-collectivites
+  note: Le programme affecte aux maires la TVA des logements neufs construits dans leur commune et veut « faire confiance au bloc communal » ;
+    ce transfert de recette n'établit pas une position sur l'autonomie fiscale (pouvoir de taux ou d'assiette).
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: energie
+  question: energie-accelerer-eolien-terrestre
+  note: La tribune demande de réduire les délais de permis pour « un parc renouvelable » et de développer « les renouvelables là où ils sont efficaces
+    » ; aucun propos sur l'éolien terrestre en particulier (le programme dit « développer les renouvelables »).
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: energie
+  question: energie-supprimer-aides-solaire-eolien
+  note: Aucun propos sur la suppression des aides publiques au solaire et à l'éolien ; le programme veut « développer les renouvelables aux côtés
+    du nucléaire ».
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: environnement
+  question: environnement-supprimer-zfe
+  note: Aucune position personnelle retrouvée sur la suppression des ZFE (Le Havre en a instauré une au 1er janvier 2025 ; pas de déclaration
+    de Philippe). Ne vaut ni neutralité ni opposition.
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: environnement
+  question: environnement-assouplir-artificialisation
+  note: Aucun propos sur les objectifs d'artificialisation (ZAN) ; le programme Logement propose un moratoire sur les normes de construction et
+    des zones d'accélération du logement, sans mention du ZAN.
+- kind: NO_PERSONAL_POSITION
+  personality: edouard-philippe
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  note: 'Seul propos voisin : France Inter, 2 septembre 2026, contre une interdiction générale du voile dans l''espace public (edouard-philippe-societe-002,
+    déjà enregistrée) ; aucun propos sur une interdiction visant les seules mineures ; 2019 : opposition à une loi sur les accompagnatrices scolaires.'
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: societe
+  question: societe-signes-religieux-competitions-sportives
+  note: Aucun propos sur les signes religieux dans les compétitions sportives retrouvé (programme, discours, presse). Ne vaut ni neutralité ni
+    opposition.
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: transport
+  question: transport-autoroutes-concedees-v2
+  note: Aucun propos sur les concessions autoroutières (programme, discours, presse).
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: transport
+  question: transport-concurrence-ferroviaire
+  note: En 2018 la dépêche AFP évoque seulement « une ouverture du rail à la concurrence se prépare » sans propos personnel cité ; aucun propos
+    de 2026 (programme, discours) sur l'ouverture à la concurrence ; page info.gouv.fr du 26 février 2018 inaccessible (403).
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: agriculture
+  question: agriculture-pesticides-moitie-2030
+  note: Aucun propos sur la réduction de moitié des pesticides ; le programme parle de zéro surtransposition agricole et de stockage de l'eau.
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: agriculture
+  question: agriculture-prix-plancher-agricoles
+  note: Aucun propos sur des prix planchers garantis (programme, discours, presse) ; le programme propose des territoires de souveraineté alimentaire
+    et un plan de transmission.
+- kind: NO_PERSONAL_POSITION
+  personality: edouard-philippe
+  theme: defense
+  question: defense-dissuasion-protection-europe-v2
+  note: 'Programme et tribune : dissuasion « modernisée », « autonome » (héritage gaullien) ; aucun propos sur l''extension explicite de la doctrine
+    à la protection des partenaires européens (le discours présidentiel de mars 2026 n''est pas de lui).'
+- kind: NO_PERSONAL_POSITION
+  personality: edouard-philippe
+  theme: education
+  question: education-postes-baisse-demographique
+  note: 'Discours de l''Adidas Arena : la baisse d''un million d''élèves comme « chance » pour mieux payer les professeurs (education-001, AMBIGUOUS)
+    ; aucune phrase sur le maintien ou la réduction du nombre de postes.'
+  evidence:
+  - edouard-philippe-education-001
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: education
+  question: education-groupes-de-niveau-college
+  note: Aucun propos sur les groupes de niveau au collège (programme École, discours, entretien franceinfo du 12 novembre 2026, presse).
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: numerique
+  question: numerique-taxe-plateformes
+  note: La taxe sur le numérique de 2019 est une position de gouvernement ; aucun propos personnel sur un impôt sur le chiffre d'affaires des
+    plateformes ; la tribune parle de régulation et de commande publique européenne.
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: numerique
+  question: numerique-donnees-sante-hebergeurs-europeens
+  note: Le programme Santé propose un assistant médical IA « souverain et hébergé en France » ; aucun propos sur l'hébergement exclusif des données
+    de santé par des entreprises européennes.
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: sante
+  question: sante-centres-sante-publics
+  note: Le programme Santé évoque « hôpitaux locaux, maisons de santé et centres médicaux territoriaux » pour l'obligation de solidarité des médecins
+    ; rien sur des centres de santé publics avec médecins salariés dans chaque département (les 600 médecins salariés de 2019 relèvent d'un plan
+    de gouvernement).
+- kind: NOT_FOUND
+  personality: edouard-philippe
+  theme: securite
+  question: securite-recepisse-controles-identite
+  note: Aucun propos sur un récépissé de contrôle d'identité (programme Sécurité, discours, presse).
+signals: []

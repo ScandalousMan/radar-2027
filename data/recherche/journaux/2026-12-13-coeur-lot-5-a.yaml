@@ -1,0 +1,371 @@
+# Journal de mission (spec 008 ; banque cœur 010, T018). Mini-lot 5-a.
+id: 2026-12-13-coeur-lot-5-a
+mode: COMPARISON
+author: claude
+model: sonnet
+request: 'Spec 010 banque cœur, mini-lot 5 (T018), mode COMPARISON : position personnelle qualifiée ou lacune documentée
+  sur 8 paires (Édouard Philippe : défense-armes-Ukraine, référendum exceptionnel, régularisation métiers en tension,
+  compétences retour État ; Delphine Batho : défense-armes-Ukraine, éolien terrestre, régularisation métiers en
+  tension ; Raphaël Glucksmann : compétences retour État) ; preuves nouvelles et plus directes, dans les deux sens
+  de polarité, sans rejouer les requêtes des lots précédents ; aucune écriture dans positions/, questions/, personnalites.yaml
+  ni signalements.yaml ; pas de commit. Reprise après une interruption réseau (ECONNREFUSED).'
+startedAt: '2026-12-13'
+completedAt: '2026-12-13'
+state: completed
+scope:
+  personalities:
+  - edouard-philippe
+  - delphine-batho
+  - raphael-glucksmann
+  themes:
+  - defense
+  - democratie
+  - immigration
+  - institutions
+  - energie
+  questions:
+  - defense-armes-ukraine
+  - democratie-referendum-exceptionnel
+  - immigration-regularisation-metiers-tension
+  - institutions-competences-retour-etat-v2
+  - energie-accelerer-eolien-terrestre
+queries:
+- at: '2026-12-13'
+  query: 'lecture préalable : journaux cœur lot 1 (Batho, Philippe) et lot 2 (Glucksmann), journaux 2026-11-28/29
+    Philippe, preuves et positions des trois personnalités, relectures banque cœur lots 1 à 4, énoncés des cinq
+    questions'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-13'
+  query: Libération tribune septembre 2023 travailleurs sans papiers métiers en tension régularisation signataires
+    députés "Delphine Batho"
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: '2026-12-13'
+  query: 'lecture LCP et Public Sénat sur la tribune transpartisane de septembre 2023 : liste des signataires, Mme
+    Batho absente (immigration-regularisation-metiers-tension, Batho)'
+  category: NATIONAL_MEDIA
+  tool: curl
+- at: '2026-12-13'
+  query: amendement projet de loi immigration 2023 titre de séjour métiers en tension de plein droit "Mme Batho"
+    assemblee-nationale.fr amendements 1855
+  category: ASSEMBLEE_NATIONALE
+  tool: WebSearch
+- at: '2026-12-13'
+  query: 'lecture des amendements CL636, CL638, CL1172, CL1247, CL1744 (n° 1855) et 1047, 1532, 1544, 2454 (n° 1943)
+    : signataires (Batho)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-13'
+  query: Delphine Batho 2024 2025 2026 régularisation travailleurs sans papiers métiers en tension déclaration députée
+    Génération écologie
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Delphine Batho ministre de l'Écologie 2013 "éolien" "il faut accélérer" développement éolien terrestre
+    discours
+  category: HISTORICAL_ARCHIVES
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Delphine Batho primaire écologiste 2021 programme éolien Ukraine livraisons d'armes Batho 2022 entretien
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Delphine Batho Ukraine "livrer" armes OR munitions OR "défense antiaérienne" députée déclaration 2025 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Delphine Batho 2025 2026 éolien terrestre "il faut" accélérer renouvelables moratoire vote contre députée
+    Deux-Sèvres
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Delphine Batho discours 2021 primaire écologiste éoliennes "développer l'éolien" décroissance énergie renouvelable
+    programme Batho
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Batho séance Assemblée juin 2025 moratoire éolien solaire "Mme Delphine Batho" compte rendu éolien terrestre
+    Gremillet
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-13'
+  query: scrutin 12 mars 2024 Assemblée nationale déclaration du gouvernement accord de sécurité France Ukraine
+    scrutin n° analyse écologiste Batho vote pour
+  category: ASSEMBLEE_NATIONALE
+  tool: WebSearch
+- at: '2026-12-13'
+  query: 'scrutins publics n° 3461 (XVIe, accord de sécurité franco-ukrainien), n° 823 (accélération des énergies
+    renouvelables), n° 2580 (XVIIe, moratoire éolien) : listes nominatives (Batho)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-13'
+  query: 'comptes rendus intégraux de 2013 (Sénat 17 janvier et 14 février ; Assemblée 13/20130169.pdf) : interventions
+    de Mme Batho ministre sur l''éolien terrestre'
+  category: PARLIAMENTARY_ARCHIVES
+  tool: curl
+- at: '2026-12-13'
+  query: fiche Datan des votes de Mme Batho (piste de repérage des scrutins, vérifiés ensuite sur assemblee-nationale.fr)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: curl
+- at: '2026-12-13'
+  query: Édouard Philippe 2026 entretien décentralisation "l'État doit reprendre" compétence départements aide sociale
+    à l'enfance OR santé OR éducation
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Édouard Philippe référendum 2026 "référendum" candidat présidentielle "je ne suis pas" OR "il faut" référendums
+    Constitution entretien octobre novembre 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Édouard Philippe Ukraine 2023 OR 2024 OR 2025 "plus d'armes" OR "livrer des armes" OR "aide militaire"
+    Ukraine entretien
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Édouard Philippe "métiers en tension" régularisation 2023 entretien L'Express OR France Inter loi immigration
+    article 3 Philippe
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-13'
+  query: 'Le Grand Continent, « Comment Édouard Philippe veut présider la France » (11 décembre 2026) lu en entier
+    : référendum, compétences, Ukraine, immigration'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: curl
+- at: '2026-12-13'
+  query: 'edouardphilippe.fr : index du programme et pages protection de l''enfance, santé, école, famille, handicap,
+    outre-mer, adaptation climatique, logement (transfert de compétences vers l''État)'
+  category: CAMPAIGN_SITE
+  tool: curl
+- at: '2026-12-13'
+  query: Édouard Philippe franceinfo 12 novembre 2026 programme "décentralisation" compétences État doit confier
+    collectivités annonce Philippe maires préfets
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Édouard Philippe 2022 invasion russe "livrer des armes" Ukraine interview BFMTV OR RTL OR "France Inter"
+    Philippe
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Édouard Philippe Ukraine novembre décembre 2026 déclaration "aider l'Ukraine" armes présidentielle débat
+    Philippe Le Pen Ukraine
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Édouard Philippe Zelensky décembre 2022 visite Ukraine Philippe "militaire" armes "continuer à livrer"
+  category: REGIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-13'
+  query: '"couper le robinet" Aliot Édouard Philippe réaction aide à l''Ukraine armes Philippe répond Le Pen 2026'
+  category: PRESS_AGENCIES
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Édouard Philippe 2025 2026 "décentralisation" Le Havre discours élus "l'Etat doit reprendre" OR "recentraliser"
+    OR "rendre à l'Etat" compétence maire Philippe
+  category: GOVERNMENT
+  tool: WebSearch
+- at: '2026-12-13'
+  query: 'info.gouv.fr, discours du Premier ministre au Congrès des Régions de France (Marseille, 27 septembre 2018,
+    PDF) : recentralisation, répartition des compétences'
+  category: GOVERNMENT
+  tool: curl
+- at: '2026-12-13'
+  query: Raphaël Glucksmann 2026 décentralisation compétences État régions départements entretien "nouvel acte"
+    transférer compétences
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Glucksmann congrès Départements de France OR Régions de France 2026 discours décentralisation maires compétences
+    Place publique projet
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Maire-info candidats présidentielle 2027 décentralisation Philippe Glucksmann compétences régions départements
+    big bang territorial propositions
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Raphaël Glucksmann programme 2027 "clarification des compétences" loi de décentralisation État régions
+    départements projet Place publique texte
+  category: CAMPAIGN_SITE
+  tool: WebSearch
+- at: '2026-12-13'
+  query: Glucksmann meeting Villette 6 décembre 2026 "décentralisé" "le maire ne sera plus l'obligé du préfet" discours
+  category: SPEECHES_PRESS_CONFERENCES
+  tool: WebSearch
+- at: '2026-12-13'
+  query: 'glucks2027.fr (accueil, meeting-paris) et partisocialiste92.fr (discours du 6 décembre 2026 : page sans
+    texte)'
+  category: CAMPAIGN_SITE
+  tool: curl
+- at: '2026-12-13'
+  query: 'amendements de séance n° 1 à 2700 au projet de loi immigration (XVIe, texte n° 1943) balayés pour la signature
+    « Mme Batho » : seul l''amendement n° 444 (recours suspensif devant la CNDA) trouvé, sans lien avec la régularisation
+    (immigration-regularisation-metiers-tension)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-13'
+  query: site:questions.assemblee-nationale.fr "Delphine Batho" question écrite travailleurs sans papiers régularisation
+    préfecture Deux-Sèvres apprenti étranger titre de séjour
+  category: PARLIAMENTARY_ARCHIVES
+  tool: WebSearch
+- at: '2026-12-13'
+  query: questions écrites XIIIe législature n° 22192, 29046, 21932, 81779 (aucune de Mme Batho)
+  category: PARLIAMENTARY_ARCHIVES
+  tool: curl
+categoriesExplored:
+- ASSEMBLEE_NATIONALE
+- CAMPAIGN_SITE
+- EXISTING_CORPUS
+- FULL_INTERVIEWS
+- GOVERNMENT
+- HISTORICAL_ARCHIVES
+- NATIONAL_MEDIA
+- PARLIAMENTARY_ARCHIVES
+- PRESS_AGENCIES
+- REGIONAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+- SPEECHES_PRESS_CONFERENCES
+categoriesNotExplored:
+- category: SOCIAL_MEDIA
+  reason: 'Publications X et Facebook sous authentification : connues seulement par reprise de presse.'
+- category: ORIGINAL_VIDEOS
+  reason: Aucune vidéo écoutée ni transcription non automatique trouvée.
+- category: TV_RADIO_DEBATES
+  reason: Débats et émissions de décembre 2026 non transcrits.
+- category: EUROPEAN_PARLIAMENT
+  reason: Sans objet pour les paires traitées.
+- category: SENAT
+  reason: Aucune des trois personnalités n'est sénateur ; seules les séances de 2013 (Mme Batho ministre) ont été
+    lues, sous PARLIAMENTARY_ARCHIVES.
+exhaustive: false
+sourcesConsulted:
+- url: https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/
+  title: Comment Édouard Philippe veut présider la France. Entretien exclusif (Le Grand Continent)
+  outcome: retained
+  source: edouard-philippe-comment-edouard-philippe-veut-presider-la-france-entretien-e
+- url: https://www.lagazettefrance.fr/article/passe-d-armes-entre-le-pen-et-philippe-sur-l-aide-a-l-ukraine
+  title: 'Aide à l''Ukraine : passe d''armes entre Le Pen et Philippe (AFP, La Gazette France)'
+  outcome: retained
+  source: edouard-philippe-aide-a-l-ukraine-passe-d-armes-entre-le-pen-et-philippe-afp
+- url: https://www.tendanceouest.com/actualite-405019-le-havre-edouard-philippe-en-visite-en-ukraine-sans-zelensky
+  title: Le Havre. Édouard Philippe en visite en Ukraine, sans Zelensky (Tendance Ouest)
+  outcome: retained
+  source: edouard-philippe-le-havre-edouard-philippe-en-visite-en-ukraine-sans-zelensky
+- url: https://www.info.gouv.fr/upload/media/default/0001/01/2018_09_discours_edouard_philippe_-_congres_des_regions_de_france_a_marseille_-_27.09.2018.pdf
+  title: Discours d'Édouard Philippe au Congrès des Régions de France à Marseille (Premier ministre)
+  outcome: retained
+  source: edouard-philippe-discours-d-edouard-philippe-au-congres-des-regions-de-france
+- url: https://www.arabnews.fr/france/immigration-edouard-philippe-propose-des-quotas-de-regularisations-452111
+  title: 'Immigration : Édouard Philippe propose des quotas de régularisations (AFP, Arab News)'
+  outcome: retained
+  source: edouard-philippe-immigration-edouard-philippe-propose-des-quotas-de-regularis
+- url: https://www.senat.fr/seances/s201302/s20130214/s20130214_mono.html
+  title: 'Sénat, séance du 14 février 2013 : compte rendu intégral (Delphine Batho, ministre de l''Écologie)'
+  outcome: retained
+  source: delphine-batho-senat-seance-du-14-fevrier-2013-compte-rendu-integral-delphi
+- url: https://www.assemblee-nationale.fr/dyn/16/scrutins/3461#liste-nominative
+  title: 'Scrutin public n° 3461 : liste nominative des votes (accord de sécurité franco-ukrainien, 12 mars 2024)'
+  outcome: retained
+  source: delphine-batho-scrutin-public-n-3461-liste-nominative-des-votes-accord-de-s
+- url: https://www.assemblee-nationale.fr/dyn/16/scrutins/823#liste-nominative
+  title: 'Scrutin public n° 823 : liste nominative des votes (accélération des énergies renouvelables, 10 janvier
+    2023)'
+  outcome: retained
+  source: delphine-batho-scrutin-public-n-823-liste-nominative-des-votes-acceleration
+- url: https://www.publicsenat.fr/actualites/politique/narcotrafic-raphael-glucksmann-defend-une-politique-sans-naivete-aucune-sur-la-securite
+  title: 'Narcotrafic : Raphaël Glucksmann défend « une politique sans naïveté aucune sur la sécurité » (Public
+    Sénat)'
+  outcome: retained
+  source: raphael-glucksmann-narcotrafic-raphael-glucksmann-defend-une-politique-sans-nai
+- url: https://lcp.fr/actualites/immigration-des-deputes-de-la-majorite-de-la-nupes-et-de-liot-font-tribune-commune-pour
+  title: Tribune transpartisane sur la régularisation (LCP)
+  outcome: rejected
+  reason: Mme Batho absente des signataires cités.
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/1943/AN/444.pdf
+  title: Amendement n° 444 (projet de loi immigration)
+  outcome: rejected
+  reason: Sans lien avec l'énoncé (recours suspensif devant la CNDA).
+- url: https://mesinfos.fr/ile-de-france/edouard-philippe-j-ai-une-grande-confiance-dans-la-capacite-de-notre-pays-120798.html
+  title: Entretien d'Édouard Philippe (Affiches Parisiennes)
+  outcome: inaccessible
+  reason: Page de contrôle anti-robot, non contournée.
+- url: https://acteurspublics.fr/articles/raphael-glucksmann-veut-que-le-maire-ne-soit-plus-loblige-du-prefet/
+  title: Raphaël Glucksmann veut que le maire ne soit plus « l'obligé du préfet » (Acteurs Publics)
+  outcome: rejected
+  reason: 'Article réservé à un compte (un article offert par jour) : non enregistré.'
+- url: https://partisocialiste92.fr/2026/12/07/discours-raphael-glucksmann-6-decembre-2026-meeting-la-villette/
+  title: Discours du 6 décembre 2026 (PS 92)
+  outcome: rejected
+  reason: Page sans texte exploitable.
+- url: https://www.maire-info.com/article.php?param=31360
+  title: Les élus régionaux rejettent tout nouveau big bang territorial (Maire-info)
+  outcome: rejected
+  reason: 'Récit d''un tiers : Glucksmann et Philippe n''envisagent pas de modifier l''architecture ; aucun propos
+    personnel sur un transfert de compétences.'
+- url: https://www.parlons-politique.fr/elections/referendum-en-france-les-electeurs-peuvent-ils-vraiment-decider-des-retraites-et-des-regles-dimmigration_32816/
+  title: Référendum en France (Parlons Politique)
+  outcome: rejected
+  reason: Synthèse secondaire ; la source primaire (Le Grand Continent) est retenue.
+- url: https://datan.fr/deputes/deux-sevres-79/depute_delphine-batho/votes
+  title: Votes de Mme Batho (Datan)
+  outcome: rejected
+  reason: Piste de repérage seulement ; scrutins vérifiés sur assemblee-nationale.fr.
+evidenceAdded:
+- edouard-philippe-democratie-004
+- edouard-philippe-defense-002
+- edouard-philippe-defense-003
+- edouard-philippe-institutions-004
+- edouard-philippe-immigration-009
+- delphine-batho-defense-005
+- delphine-batho-energie-008
+- delphine-batho-energie-009
+- raphael-glucksmann-institutions-002
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: delphine-batho-defense-003
+  note: 'Résolution n° 2225 cosignée déjà enregistrée au lot 1 : non réenregistrée.'
+- evidence: edouard-philippe-immigration-005
+  note: Programme « pas de régularisation massive » déjà enregistré.
+verified:
+- Citations et segments de listes nominatives retrouvés dans le texte en cache des sources.
+toVerify:
+- 'Publications X d''Édouard Philippe (20 décembre 2022, 4 septembre 2026) : original non consulté.'
+- Entretien original du JDD du 10 décembre 2023 (lu par la dépêche AFP).
+- 'Discours de Raphaël Glucksmann du 6 décembre 2026 : texte intégral ou enregistrement à consulter.'
+- 'Deux entrées de registre redondantes à retirer par un humain (pages de scrutin réduites à l''en-tête) : delphine-batho-scrutin-public-n-3461-accord-de-securite-franco-ukrainien-12,
+  delphine-batho-scrutin-public-n-823-projet-de-loi-d-acceleration-de-la-prod.'
+contradictions:
+- evidence:
+  - delphine-batho-energie-008
+  - delphine-batho-energie-005
+  - delphine-batho-energie-007
+  - delphine-batho-energie-006
+  note: 'Éolien terrestre : en 2013, ministre, elle veut lever les blocages à l''implantation ; en 2022, elle refuse
+    un avis conforme des ABF paralysant (pour) mais veut inscrire la saturation visuelle (contre) et revendique
+    une loi permettant de refuser un projet. Aucune explication personnelle directe de l''évolution.'
+- evidence:
+  - edouard-philippe-democratie-004
+  - edouard-philippe-democratie-002
+  note: 'Référendum : 2018, réserves sur les sujets et les conditions ; 2026, votations annuelles proposées. Évolution
+    liée au programme de campagne, propos non directement contraires.'
+- evidence:
+  - edouard-philippe-immigration-009
+  - edouard-philippe-immigration-005
+  note: 'Régularisation : quotas pour les métiers en tension (2023) puis refus de la régularisation massive (2026)
+    ; pas d''opposition directe, voie ciblée non reconduite explicitement en 2026.'
+gaps:
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-regularisation-metiers-tension
+  evidence:
+  - delphine-batho-immigration-001
+  note: 'Aucune preuve nouvelle ni plus directe : tribune transpartisane de septembre 2023 non signée, aucun amendement
+    de séance signé par elle sur la régularisation (projet de loi immigration 2023), pas de question écrite repérée.
+    Seul le propos de 2021 existe (écarté à la vérification du lot 1 comme trop indirect). L''absence ne vaut ni
+    neutralité ni opposition.'
+signals: []

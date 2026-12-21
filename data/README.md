@@ -18,6 +18,7 @@ data/
 │   ├── sources/<candidate-id>.yaml      # sources propres à un candidat
 │   ├── sources/commun.yaml              # sources partagées par plusieurs candidats
 │   ├── positions/<candidate-id>.yaml    # positions d'un candidat, une par question au plus
+│   ├── journal.yaml                     # journal des changements public (spec 012), une entrée par version
 │   └── glossaire.yaml                   # termes définis des énoncés (spec 009), relus avant publication
 ├── campagnes/<theme-id>/                # journaux de campagne : sources.md (recherche), enonces.md (rédaction)
 ├── recherche/                           # corpus de preuves de la recherche (spec 008), jamais publié ni scoré
@@ -35,6 +36,13 @@ Le **texte des sources** n'est pas versionné : il vit dans le cache local `.cac
 (ou `RADAR_SOURCE_CACHE_DIR`), un fichier `<empreinte>.txt` par source. Seule l'empreinte
 SHA-256 du texte normalisé est commitée (`contentHash`). Sans cache (CI), la validation signale
 `CACHE-MISSING` au lieu de vérifier les citations ; la publication exige le cache.
+
+## Journal des changements (spec 012)
+
+Après chaque `pnpm data:publish --next`, ajouter à `corpus/journal.yaml` l'entrée de la version
+(numéro, `publishedAt`, résumé, changements, tickets liés), dans la même pull request : la règle
+`JOURNAL` de `pnpm data:validate` refuse une version publiée sans entrée. La page `/journal` lit ce
+fichier au build. Procédure : [`docs/rituel-hebdomadaire.md`](../docs/rituel-hebdomadaire.md).
 
 ## Axe à dimensions (spec 006)
 

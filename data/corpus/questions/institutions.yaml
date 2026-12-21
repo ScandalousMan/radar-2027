@@ -333,3 +333,22 @@
     single-claim: true
     both-ends-defensible: true
   introducedIn: 1
+
+# Spec 010 (2026-12-05) : sujet largement débattu absent de la banque, dossier data/relectures/2026-12-05-sujets-debattus.md
+- id: institutions-cumul-maire-parlementaire
+  text: "Un député ou un sénateur doit pouvoir être en même temps maire de sa commune."
+  themes:
+    - institutions
+  subject: institutions-cumul-maire-parlementaire
+  polarity: "+"
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-05
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+  introducedIn: 6

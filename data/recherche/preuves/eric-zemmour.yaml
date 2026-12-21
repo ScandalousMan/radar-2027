@@ -215,3 +215,980 @@
   journal: 2026-12-01-campagne-eric-zemmour-lot-7
   createdAt: 2026-12-01
   updatedAt: 2026-12-01
+- id: eric-zemmour-travail-001
+  personality: eric-zemmour
+  kind: POSITION
+  theme: travail
+  question: travail-retraite-au-dela-64-ans
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: augmenter la durée de travail et donc le fait de partir plus tard à la retraite
+  speaker: Éric Zemmour
+  context: 'Direct de l''émission « La France en face » (CNews et Europe 1) du 19 mai 2026, question sur les retraites. Zemmour estime que le système par répartition est « condamné », refuse d''augmenter les cotisations ou de baisser les pensions, et dit qu''il faudra « augmenter la durée de travail et donc le fait de partir plus tard à la retraite ». Il précise : « Aujourd''hui, on est à 43 ans de cotisation, on peut augmenter à 44, 45, 46 ans », et veut y ajouter une part de capitalisation.'
+  verificationNotes: 'Citation retrouvée mot pour mot dans le texte brut en cache du compte rendu en direct d''Europe 1 (le diffuseur de l''émission), qui la met entre guillemets. L''enregistrement de l''émission n''a pas été écouté et aucune transcription officielle n''est disponible : la phrase est celle du compte rendu du diffuseur. Aucun âge légal chiffré n''est prononcé.'
+  source: eric-zemmour-eric-zemmour-dans-la-france-en-face-cnews-europe-1-ce-qu-il
+  publisher: Europe 1 (direct de « La France en face », CNews/Europe 1)
+  locator:
+    kind: passage
+    value: entrée du direct de 21:40 (heure de l'émission) « On va être obligé de travailler plus longtemps »
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027 (pré-campagne)
+  rationale:
+    sourceQuality: Compte rendu en direct publié par Europe 1, co-diffuseur de l'émission ; secondaire (le propos est rapporté, pas transcrit officiellement).
+    quote: Texte identique à celui du cache, hormis les guillemets du compte rendu.
+    attribution: Propos tenus à la première personne par Zemmour lors d'un entretien en direct.
+    interpretation: 'L''énoncé vise l''âge légal de départ « au-delà de 64 ans ». Zemmour veut que l''on parte plus tard à la retraite et raisonne en durée de cotisation (44 à 46 ans) : soutien au recul du départ effectif, mais par la durée et sans chiffrer l''âge légal, avec un volet capitalisation. Soutien plus étroit que l''énoncé. Valeur suggérée : +1'
+    temporalRelevance: Propos du 19 mai 2026, moins de 12 mois.
+  statedAt:
+    date: 2026-05-19
+    precision: day
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: eric-zemmour-travail-002
+  personality: eric-zemmour
+  kind: POSITION
+  theme: travail
+  question: travail-retraite-au-dela-64-ans
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Porter à 64 ans l'âge légal de départ à la retraite à horizon 2030, à raison d'une augmentation d'un trimestre par an à compter de 2023, avec des aménagements pour les carrières longues ou pénibles
+  speaker: Éric Zemmour
+  context: Programme présidentiel 2022 « Pour que la France reste la France », chapitre sur les travailleurs, rubrique retraites.
+  verificationNotes: 'Passage retrouvé mot pour mot dans le texte brut en cache du PDF, sans pagination exploitable : localisation par rubrique. Le programme chiffre aussi une hausse d''un an de la durée de cotisation d''ici la fin du quinquennat (chapitre « La reconquête chiffrée et financée »).'
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne, PDF hébergé par la FHF)
+  locator:
+    kind: passage
+    value: chapitre « Protéger les travailleurs et valoriser le travail », rubrique « Je mènerai une réforme courageuse et juste pour assurer l'équilibre de nos retraites », première mesure
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel du candidat, copie hébergée par un tiers (FHF).
+    quote: Texte identique à celui du cache.
+    attribution: Programme signé du candidat.
+    interpretation: 'En 2022, l''âge légal était de 62 ans : 64 ans était alors un relèvement. Depuis la réforme de 2023, 64 ans est la loi en vigueur ; la mesure ne dit donc rien d''un âge « au-delà de 64 ans ». Pas de position à écrire.'
+    temporalRelevance: Programme 2022, autre élection ; la corroboration récente (19 mai 2026, eric-zemmour-travail-001) porte sur la durée de cotisation.
+  statedAt:
+    date: 2022-03-16
+    precision: day
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: eric-zemmour-travail-003
+  personality: eric-zemmour
+  kind: POSITION
+  theme: travail
+  question: travail-durcir-indemnisation-chomage
+  qualification: EXPLICIT_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: PARAPHRASE
+  paraphrase: 'Interrogé sur CNEWS et Europe 1 le 26 novembre 2026 (« Objectif Élysée 2027 »), Éric Zemmour propose, selon Economie Matin, de ramener l''indemnisation chômage à douze mois (contre dix-huit dans le cas présenté), avec une allocation dégressive (75 % du salaire au départ, 50 % en fin de période), d''exiger trois mois de travail pour un mois indemnisé et de supprimer la prise en compte des ruptures conventionnelles ; économie annoncée : 30 milliards d''euros pour l''ensemble de sa réforme (chiffrage de son équipe).'
+  speaker: Éric Zemmour
+  context: Compte rendu écrit d'un entretien télévisé et radiophonique du 26 novembre 2026. L'article ne reproduit aucune phrase de Zemmour entre guillemets.
+  verificationNotes: Texte brut lu dans le cache du registre. Reprise journalistique sans citation directe ; l'enregistrement d'« Objectif Élysée 2027 » (Europe 1 / CNEWS), bloqué par Cloudflare pour la récupération automatique, n'a pas été écouté et aucune transcription n'a été trouvée.
+  source: eric-zemmour-assurance-chomage-eric-zemmour-veut-exclure-les-ruptures-con
+  publisher: Economie Matin (Politique Matin)
+  locator:
+    kind: paragraph
+    value: premier paragraphe et paragraphe « Ce que propose Éric Zemmour pour l'assurance chômage »
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: Site d'information économique ; compte rendu secondaire, sans citation du candidat.
+    attribution: Mesures présentées comme exposées par Zemmour à l'antenne ; paroles exactes non retrouvées.
+    interpretation: 'Raccourcir la durée d''indemnisation, la rendre dégressive, durcir la condition d''affiliation (3 mois travaillés pour 1 mois indemnisé) et exclure les ruptures conventionnelles correspond à un durcissement des règles : soutien explicite sur le fond, mais seulement rapporté. Non retenable en l''état comme citation vérifiée. Valeur suggérée : +2 (à confirmer par l''enregistrement)'
+    temporalRelevance: Propos du 26 novembre 2026.
+  statedAt:
+    date: 2026-11-26
+    precision: day
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: eric-zemmour-travail-004
+  personality: eric-zemmour
+  kind: POSITION
+  theme: travail
+  question: travail-smic-au-dela-inflation
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: 10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG
+  speaker: Éric Zemmour
+  context: Page « Nos priorités pour les Français » du site de campagne 2027 (version consultée le 2026-11-14).
+  verificationNotes: 'Passage retrouvé mot pour mot dans le texte en cache. Date de mise en ligne inconnue (publication au registre : 2026). La page ne mentionne ni le SMIC ni l''inflation.'
+  source: eric-zemmour-nos-priorites-pour-les-francais-ericzemmour-fr-campagne-2027
+  publisher: Éric Zemmour (site de campagne ericzemmour.fr)
+  locator:
+    kind: passage
+    value: priorité « Dépenser moins pour taxer moins »
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: UNDETERMINED
+  period: campagne présidentielle 2027 (page non datée)
+  rationale:
+    sourceQuality: Site officiel de campagne du candidat.
+    attribution: Page publiée par la campagne, sans signature individuelle mais site personnel du candidat.
+    interpretation: 'La hausse de revenus passe par la suppression de la CSG (net), pas par une revalorisation du SMIC brut au-delà de l''inflation. Le programme 2022 allait dans le même sens (baisse de la CSG dégressive « du SMIC à 2 000 euros »). Aucun propos sur le SMIC lui-même : pas de lien direct avec l''énoncé. Pas de position à écrire.'
+    temporalRelevance: Date des propos inconnue (page de campagne 2027).
+  statedAt: unknown
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: eric-zemmour-travail-005
+  personality: eric-zemmour
+  kind: POSITION
+  theme: travail
+  question: travail-duree-travail-accord-entreprise
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: il faut globalement travailler plus
+  speaker: Éric Zemmour
+  context: 'Direct de « La France en face » du 19 mai 2026 : Zemmour dit qu''« il faut globalement travailler plus » tout en nuançant (« paradoxalement le pays d''Europe où les gens qui travaillent beaucoup sont les gens qui travaillent le plus »), et dénonce un système qui « punit le travail ».'
+  verificationNotes: Citation retrouvée mot pour mot dans le cache du compte rendu d'Europe 1 (propos rapporté par le diffuseur, enregistrement non écouté). Aucune mention des 35 heures, de la durée légale ni de la négociation d'entreprise dans le cache ; recherche web sans résultat.
+  source: eric-zemmour-eric-zemmour-dans-la-france-en-face-cnews-europe-1-ce-qu-il
+  publisher: Europe 1 (direct de « La France en face », CNews/Europe 1)
+  locator:
+    kind: passage
+    value: entrée du direct de 21:54 « Nous avons un système qui puni le travail et qui favorise l'inactivité »
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027 (pré-campagne)
+  rationale:
+    sourceQuality: Compte rendu en direct du diffuseur, secondaire.
+    quote: Texte identique à celui du cache.
+    attribution: Propos à la première personne.
+    interpretation: « Travailler plus » est un objectif général (durée de carrière, heures travaillées) ; l'énoncé porte sur la fixation de la durée légale par accord d'entreprise au-delà de 35 heures, mécanisme non évoqué. Pas de lien direct. Pas de position à écrire.
+    temporalRelevance: Propos du 19 mai 2026.
+  statedAt:
+    date: 2026-05-19
+    precision: day
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: eric-zemmour-democratie-001
+  personality: eric-zemmour
+  kind: POSITION
+  theme: democratie
+  question: democratie-referendum-politique-immigration
+  qualification: EXPLICIT_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: ce n'est pas à un juge de gouverner à la place du peuple
+  speaker: Éric Zemmour
+  context: 'Entretien au 20 heures de TF1 du 10 novembre 2026 (déclaration officielle de candidature). Selon l''AFP : « Interrogé sur la constitutionnalité de ces mesures, Éric Zemmour a promis un référendum sur "la politique migratoire globalement", car "ce n''est pas à un juge de gouverner à la place du peuple" ».'
+  verificationNotes: 'Fragment entre guillemets retrouvé mot pour mot dans le texte brut en cache de la dépêche AFP reprise par La Gazette France (publiée le 11 novembre 2026). La promesse d''un référendum sur « la politique migratoire globalement » est formulée par l''AFP avec ce second fragment entre guillemets ; l''enregistrement de TF1 n''a pas été écouté. Corroboration indépendante : i24NEWS (même jour) rapporte « il propose l''organisation d''un référendum sur l''immigration » (agence non identifiée, non enregistrée).'
+  source: eric-zemmour-eric-zemmour-annonce-sa-candidature-a-la-presidentielle-la-g
+  publisher: La Gazette France (avec AFP)
+  locator:
+    kind: paragraph
+    value: troisième paragraphe
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: Dépêche d'agence reprise par un média établi ; secondaire.
+    quote: Texte identique à celui du cache (guillemets droits).
+    attribution: Propos tenus par Zemmour en direct à la télévision, rapportés par l'AFP.
+    interpretation: 'Zemmour promet un référendum sur l''ensemble de la politique migratoire : soutien explicite et complet à l''énoncé, justifié par la primauté du peuple sur les juges. Valeur suggérée : +2'
+    temporalRelevance: Propos du 10 novembre 2026, moins de 12 mois.
+  statedAt:
+    date: 2026-11-10
+    precision: day
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+  publishedAt:
+    date: 2026-11-11
+    precision: day
+- id: eric-zemmour-democratie-002
+  personality: eric-zemmour
+  kind: POSITION
+  theme: democratie
+  question: democratie-referendum-politique-immigration
+  qualification: EXPLICIT_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Organiser, en même temps que les élections législatives suivant l'élection présidentielle, un grand référendum sur l'immigration, la sécurité et la justice pour soumettre à l'approbation des Français mes mesures prioritaires dans ces domaines
+  speaker: Éric Zemmour
+  context: Programme présidentiel 2022 « Pour que la France reste la France ».
+  verificationNotes: 'Passage retrouvé mot pour mot dans le texte brut en cache du PDF, sans pagination exploitable : localisation par rubrique. Même mesure rapportée par Public Sénat le 15 février 2022 et dans la conférence de presse de présentation du programme.'
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne, PDF hébergé par la FHF)
+  locator:
+    kind: passage
+    value: chapitre « Rendre la parole au peuple », rubrique « Je redonnerai la parole au peuple français grâce au référendum », première mesure
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel du candidat, copie hébergée par un tiers (FHF).
+    quote: Texte identique à celui du cache.
+    attribution: Programme signé du candidat.
+    interpretation: 'Référendum sur l''immigration inscrit au programme 2022 : soutien explicite à l''énoncé, corroboré en 2026 (eric-zemmour-democratie-001). Valeur suggérée : +2'
+    temporalRelevance: Programme 2022, mais repris en novembre 2026 (eric-zemmour-democratie-001).
+  statedAt:
+    date: 2022-03-16
+    precision: day
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: eric-zemmour-democratie-003
+  personality: eric-zemmour
+  kind: POSITION
+  theme: democratie
+  question: democratie-champ-referendum-inchange
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Favoriser l'usage du référendum afin de faire adopter directement par le peuple français les mesures les plus importantes qui intéressent la vie de la Nation
+  speaker: Éric Zemmour
+  context: Programme présidentiel 2022. La même rubrique prévoit un référendum sur l'immigration, la sécurité et la justice (domaines hors du champ actuel de l'article 11 d'après l'énoncé de la question) et un référendum obligatoire pour toute révision de la Constitution, ratification de traité européen ou élargissement de l'Union européenne.
+  verificationNotes: Passage retrouvé mot pour mot dans le texte brut en cache du PDF. Le programme ne mentionne pas l'article 11 ni l'extension du champ du référendum législatif. L'ouverture à des domaines hors du champ actuel est déduite de la mesure sur l'immigration, la sécurité et la justice.
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne, PDF hébergé par la FHF)
+  locator:
+    kind: passage
+    value: chapitre « Rendre la parole au peuple », rubrique « Je redonnerai la parole au peuple français grâce au référendum », deuxième mesure
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel du candidat, copie hébergée par un tiers (FHF).
+    quote: Texte identique à celui du cache.
+    attribution: Programme signé du candidat.
+    interpretation: 'L''énoncé demande de maintenir le champ actuel du référendum législatif. Zemmour veut en faire un usage large (« les mesures les plus importantes qui intéressent la vie de la Nation ») et l''appliquer à l''immigration, la sécurité et la justice, ce qui va vers une extension. Opposition seulement déduite (aucune phrase ne parle du champ de l''article 11) : valeur plus faible. Valeur suggérée : -1'
+    temporalRelevance: Programme 2022 ; le référendum sur la politique migratoire est repris en novembre 2026 (eric-zemmour-democratie-001), ce qui corrobore l'orientation sans parler du champ.
+  statedAt:
+    date: 2022-03-16
+    precision: day
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: eric-zemmour-democratie-004
+  personality: eric-zemmour
+  kind: POSITION
+  theme: democratie
+  question: democratie-referendum-initiative-citoyenne
+  qualification: AMBIGUOUS
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Il faut envisager des référendums d'initiative citoyenne, ça nourrira la démocratie
+  speaker: Éric Zemmour
+  context: 'Article de Public Sénat du 15 février 2022 sur les référendums dans les programmes : « En septembre dernier [2021], à l''approche de sa candidature, il prenait cependant ses distances. "Il faut envisager des référendums d''initiative citoyenne, ça nourrira la démocratie", soutenait Eric Zemmour, "mais je continue de préférer que ce soit le Président qui ose en proposer aux Français". » Le même paragraphe rapporte qu''en décembre 2018, alors journaliste au Figaro, il écrivait que « Le RIC serait le seul moyen de rétablir un authentique suffrage universel », et conclut : « Pas de RIC pour Eric Zemmour » dans le programme de 2022.'
+  verificationNotes: Citation retrouvée mot pour mot dans le texte brut en cache de Public Sénat ; l'article en rapporte l'origine (septembre 2021) sans la sourcer. La réserve (« je continue de préférer que ce soit le Président ») n'est pas incluse dans le champ quote mais figure dans le contexte. La citation de 2018 est rapportée par le même article et n'a pas été retrouvée à la source (Figaro).
+  source: eric-zemmour-presidentielle-ric-rip-50-nuances-de-referendums-dans-les-pr
+  publisher: Public Sénat
+  locator:
+    kind: paragraph
+    value: paragraphe « Eric Zemmour »
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: HISTORICAL
+  period: automne 2021 (avant la candidature de 2022)
+  rationale:
+    sourceQuality: Presse parlementaire reconnue ; citations rapportées, originaux non retrouvés.
+    quote: Texte identique à celui du cache (guillemets droits, sans les espaces intérieurs du compte rendu).
+    attribution: Propos personnels de Zemmour, journaliste puis candidat potentiel.
+    interpretation: 'Évolution : soutien franc au RIC en 2018, ouverture réservée en 2021 (« il faut envisager », mais préférence pour l''initiative du Président), puis aucun RIC dans le programme 2022 (rapporté par l''article). Aucun propos sur une pétition d''un nombre fixé d''électeurs. Ne permet pas de conclure.'
+    temporalRelevance: Propos de septembre 2021, avant la campagne de 2022, sans corroboration récente.
+  statedAt:
+    date: 2021-09
+    precision: month
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: eric-zemmour-economie-001
+  personality: eric-zemmour
+  kind: POSITION
+  theme: economie
+  question: economie-reduire-nombre-fonctionnaires
+  qualification: EXPLICIT_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Il n'y a pas trop de médecins, il y a trop d'emplois publics
+  speaker: Éric Zemmour
+  context: 'Grand oral des candidats sur les services publics (journée spéciale Radio France/franceinfo du 12 novembre 2026). Public Sénat : « Éric Zemmour pousse la logique encore plus loin, avec un objectif de 800 000 suppressions de postes en cinq ans, tout en sanctuarisant les enseignants, policiers, militaires et soignants. "Il n''y a pas trop de médecins, il y a trop d''emplois publics", tranche-t-il. »'
+  verificationNotes: Citation retrouvée mot pour mot dans le texte brut en cache de l'article de Public Sénat. L'objectif de 800 000 suppressions est un résumé du journaliste (même passage que eric-zemmour-securite-003, utilisé pour une autre question) ; l'enregistrement de l'émission n'a pas été dépouillé.
+  source: eric-zemmour-presidentielle-2027-que-retenir-du-grand-oral-des-candidats
+  publisher: Public Sénat
+  locator:
+    kind: paragraph
+    value: section sur la fonction publique, paragraphe sur Éric Zemmour
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: Presse parlementaire reconnue, compte rendu d'une émission ; secondaire.
+    quote: Texte identique à celui du cache.
+    attribution: Propos à la première personne, attribués par Public Sénat à Zemmour.
+    interpretation: 'Zemmour juge qu''il y a « trop d''emplois publics » et vise 800 000 suppressions de postes en cinq ans (résumé du journaliste), en épargnant enseignants, policiers, militaires et soignants. « Emplois publics » est plus large que « fonctionnaires » mais l''objectif de baisse du nombre d''agents est explicite et chiffré. Soutien explicite à l''énoncé. Valeur suggérée : +2'
+    temporalRelevance: Propos du 12 novembre 2026, moins de 12 mois.
+  statedAt:
+    date: 2026-11-12
+    precision: day
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+  corroborations:
+  - source: eric-zemmour-discours-port-marly-2026
+    locator:
+      kind: paragraph
+      value: section « Le double message de l'IA »
+    quoteStatus: PARAPHRASE
+    verifiedAt: 2026-12-07
+    journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+    note: 'Analyse de l''Institut Montaigne du discours du 13 septembre 2026 à Port-Marly : l''IA permettrait de libérer la France de deux « boulets », l''immigration et « le trop grand nombre de fonctionnaires qui ont vocation à être en partie remplacés par des IA et des robots » (paraphrase de l''analyste, non une citation du discours). Source indépendante du grand oral.'
+- id: eric-zemmour-economie-002
+  personality: eric-zemmour
+  kind: POSITION
+  theme: economie
+  question: economie-privatiser-audiovisuel-public
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Privatiser les chaînes généralistes et d'information du service public audiovisuel (France 2, France Inter et France Info TV)
+  speaker: Éric Zemmour
+  context: 'Programme présidentiel 2022. La rubrique prévoit aussi de recentrer le reste de l''audiovisuel public (France 5, France Culture, Arte, France Musique, France 24, TV5 Monde, RFI) et de transférer gratuitement France 3 et France Bleu aux collectivités locales. Le chapitre pouvoir d''achat : « Supprimer la redevance audiovisuelle (138 euros par an et par foyer) grâce à la privatisation des principales chaînes de l''audiovisuel public ».'
+  verificationNotes: Passage retrouvé mot pour mot dans le texte brut en cache du PDF, sans pagination exploitable (le pied de page voisin indique la page 62). Aucune reprise du thème retrouvée dans les sources 2026 (priorités 2027 sans audiovisuel).
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne, PDF hébergé par la FHF)
+  locator:
+    kind: passage
+    value: chapitre sur la culture, rubrique « Je restructurerai l'audiovisuel public », première mesure
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel du candidat, copie hébergée par un tiers (FHF).
+    quote: Texte identique à celui du cache.
+    attribution: Programme signé du candidat.
+    interpretation: 'Privatisation des chaînes généralistes et d''information (France 2, France Inter, France Info TV), maintien d''un audiovisuel public recentré sur la culture et l''international : soutien partiel à « l''audiovisuel public doit être privatisé ». Valeur suggérée : +1'
+    temporalRelevance: Programme 2022 ; aucune corroboration récente trouvée.
+  statedAt:
+    date: 2022-03-16
+    precision: day
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: eric-zemmour-fiscalite-001
+  personality: eric-zemmour
+  kind: POSITION
+  theme: fiscalite
+  question: fiscalite-taxe-benefices-exceptionnels
+  qualification: EXPLICIT_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: La surtaxation éventuelle de Total ne mettrait pas un sou dans la poche des Français
+  speaker: Éric Zemmour
+  context: 'Invité de RTL le dimanche 3 mai 2026, Zemmour qualifie de « raisonnement grotesque » la proposition de loi du PS taxant les superprofits de TotalEnergies : « cette surtaxation va être sur les profits en France. Or, c''est une entreprise mondialisée et les juristes vont s''amuser pour que Total paie le minimum ». Il y voit « l''essence même du socialisme » et la conséquence de « la loi du marché ».'
+  verificationNotes: Citation (et les autres fragments) retrouvée mot pour mot dans le texte brut en cache de l'article, qui reprend les propos de RTL entre guillemets ; l'enregistrement n'a pas été écouté. Article repéré via un agrégateur (info.fr), non retenu comme source.
+  source: eric-zemmour-taxation-des-super-profits-de-totalenergies-eric-zemmour-den
+  publisher: Orange Actualités (6Médias)
+  locator:
+    kind: paragraph
+    value: paragraphe « Pas un sou dans la poche des Français »
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027 (pré-campagne)
+  rationale:
+    sourceQuality: Article de média d'information reprenant des propos à l'antenne ; secondaire.
+    quote: Texte identique à celui du cache.
+    attribution: Propos à la première personne lors d'un entretien radiophonique.
+    interpretation: 'Zemmour rejette la taxation des superprofits proposée par le PS, avec un argument pratique (optimisation, effet nul sur les ménages) et un argument de principe (« l''essence même du socialisme »). L''opposition est explicite mais le propos vise TotalEnergies et la proposition de loi du PS, pas toutes les « grandes entreprises ». Valeur suggérée : -1'
+    temporalRelevance: Propos du 3 mai 2026, moins de 12 mois.
+  statedAt:
+    date: 2026-05-03
+    precision: day
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: eric-zemmour-institutions-001
+  personality: eric-zemmour
+  kind: POSITION
+  theme: institutions
+  question: institutions-autonomie-fiscale-collectivites
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Réduction des crédits budgétaires aux collectivités territoriales permise par la réorientation d'une partie des crédits de la politique de la ville
+  speaker: Éric Zemmour
+  context: Programme présidentiel 2022, chapitre de chiffrage. Le même programme veut « rationaliser le processus de décentralisation » (conseiller territorial, retour de compétences aux communes). Maire-info (30 mars 2022) y relève aussi la poursuite de la contractualisation État-collectivités sur les dépenses de fonctionnement (article non enregistré).
+  verificationNotes: Passage retrouvé mot pour mot dans le texte brut en cache du PDF. Aucune mention de l'autonomie fiscale, des impôts locaux ou des ressources propres des collectivités dans le programme (recherche plein texte).
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne, PDF hébergé par la FHF)
+  locator:
+    kind: passage
+    value: chapitre « La reconquête chiffrée et financée », plan d'économies de 15 milliards d'euros
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel du candidat, copie hébergée par un tiers (FHF).
+    quote: Texte identique à celui du cache.
+    attribution: Programme signé du candidat.
+    interpretation: Baisser les crédits budgétaires de l'État aux collectivités et rationaliser la décentralisation ne dit rien d'une plus grande autonomie fiscale (ressources propres, pouvoir de taux). Pas de lien direct. Pas de position à écrire.
+    temporalRelevance: Programme 2022, aucune corroboration récente.
+  statedAt:
+    date: 2022-03-16
+    precision: day
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: eric-zemmour-international-001
+  personality: eric-zemmour
+  kind: POSITION
+  theme: international
+  question: international-sortir-marche-europeen-electricite
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Baisser les factures d'électricité des Français en réduisant les taxes sur l'énergie, en supprimant les règles de concurrence du marché européen de l'électricité qui obligent notamment EDF à vendre un quart de sa production d'électricité à des concurrents artificiels.
+  speaker: Reconquête !
+  context: Programme « Notre projet pour l'Europe des nations et de la civilisation » (92 propositions), présenté comme celui de la liste « soutenue par Éric Zemmour » aux européennes du 9 juin 2024. Le texte ne porte pas la signature personnelle de Zemmour.
+  verificationNotes: 'Passage retrouvé mot pour mot dans le texte brut en cache (PDF hébergé par l''OJIM ; la copie assets.ericzemmour.fr du registre a le même contenu). Position de parti : ne vaut pas position personnelle.'
+  source: eric-zemmour-notre-projet-pour-l-europe-des-nations-et-de-la-civilisation
+  publisher: Reconquête ! (programme des élections européennes de 2024, PDF hébergé par l'OJIM)
+  locator:
+    kind: passage
+    value: chapitre sur la souveraineté énergétique et minière de l'Europe (recherche et innovation)
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARTY_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: élections européennes de 2024
+  rationale:
+    sourceQuality: Programme officiel de la liste, copie hébergée par un tiers.
+    quote: Texte identique à celui du cache.
+    attribution: Position du parti pour une élection où Zemmour n'était pas candidat ; la liste est « soutenue » par lui mais le document n'est pas signé de lui.
+    interpretation: Supprimer les règles de concurrence du marché européen de l'électricité (ARENH) va vers une sortie des règles du marché européen sans dire « sortir du marché ». Soutien partiel, position collective. Pas de valeur à suggérer.
+    temporalRelevance: Programme européen 2024, autre élection.
+  statedAt:
+    date: 2024-05
+    precision: month
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: eric-zemmour-international-002
+  personality: eric-zemmour
+  kind: POSITION
+  theme: international
+  question: international-sortir-marche-europeen-electricite
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: en remplaçant le dispositif ARENH, qui oblige EDF à vendre un quart de son électricité nucléaire à ses concurrents à un prix ne permettant pas de couvrir tous ses coûts, par un nouveau tarif régulé pour l'électricité nucléaire
+  speaker: Éric Zemmour
+  context: 'Programme présidentiel 2022 : mesure destinée à faire bénéficier les entreprises de la compétitivité du parc nucléaire existant.'
+  verificationNotes: Passage retrouvé mot pour mot dans le texte brut en cache du PDF, sans pagination exploitable. Le programme ne parle ni de sortie du marché européen de l'électricité ni des règles européennes de formation des prix.
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne, PDF hébergé par la FHF)
+  locator:
+    kind: passage
+    value: rubrique « Je relancerai la filière nucléaire », mesure sur les entreprises et le dispositif ARENH
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel du candidat, copie hébergée par un tiers (FHF).
+    quote: Texte identique à celui du cache.
+    attribution: Programme signé du candidat.
+    interpretation: Remplacer l'ARENH par un tarif régulé nucléaire est une réforme du mécanisme français de partage de la rente ; elle ne dit pas si la France doit sortir du marché européen. Pas de lien direct. Pas de position à écrire.
+    temporalRelevance: Programme 2022 ; l'ARENH a pris fin au 1er janvier 2026 selon Selectra (source non retenue).
+  statedAt:
+    date: 2022-03-16
+    precision: day
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: eric-zemmour-defense-001
+  personality: eric-zemmour
+  kind: POSITION
+  theme: defense
+  question: defense-dissuasion-protection-europe-v2
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Refuser la création d'une armée européenne, tout partage de la dissuasion nucléaire française et de notre siège au Conseil de sécurité de l'ONU, souhaités par Emmanuel Macron.
+  speaker: Reconquête !
+  context: Programme « Notre projet pour l'Europe des nations et de la civilisation » (92 propositions), liste « soutenue par Éric Zemmour » aux européennes du 9 juin 2024. Document de parti, non signé personnellement.
+  verificationNotes: Passage retrouvé mot pour mot dans le texte brut en cache (PDF OJIM). Les propos de Macron visés datent d'avril 2024 (Sorbonne) ; le discours de l'Île Longue de mars 2026 (« dissuasion avancée ») est postérieur au document.
+  source: eric-zemmour-notre-projet-pour-l-europe-des-nations-et-de-la-civilisation
+  publisher: Reconquête ! (programme des élections européennes de 2024, PDF hébergé par l'OJIM)
+  locator:
+    kind: passage
+    value: chapitre sur la défense, rubrique sur l'armée européenne
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARTY_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: élections européennes de 2024
+  rationale:
+    sourceQuality: Programme officiel de la liste, copie hébergée par un tiers.
+    quote: Texte identique à celui du cache.
+    attribution: Position de parti ; document non signé de Zemmour.
+    interpretation: 'Refus explicite de tout partage de la dissuasion avec des partenaires, ce qui s''oppose à étendre explicitement la doctrine à la protection des partenaires européens, mais « partage » n''est pas exactement « extension de la doctrine ». Position collective : pas de valeur à suggérer.'
+    temporalRelevance: Programme européen 2024, antérieur au discours de l'Île Longue (2 mars 2026).
+  statedAt:
+    date: 2024-05
+    precision: month
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: eric-zemmour-defense-002
+  personality: eric-zemmour
+  kind: POSITION
+  theme: defense
+  question: defense-dissuasion-protection-europe-v2
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: nous devons préserver et moderniser notre dissuasion nucléaire indépendante, qui est le socle de notre défense. Celle-ci protège notre territoire, notre population, nos intérêts vitaux.
+  speaker: Éric Zemmour
+  context: Texte de la présentation du programme Défense (février 2022), copie archivée par la Wayback Machine (2022-05-26) du site de campagne.
+  verificationNotes: Passage retrouvé mot pour mot dans le texte brut en cache. Texte d'un discours/communiqué publié sur son site ; date exacte de présentation non retrouvée (février 2022 d'après le registre).
+  source: eric-zemmour-discours-programme-defense-2022
+  publisher: Éric Zemmour (présentation du programme Défense, ericzemmour.fr, archive Wayback Machine)
+  locator:
+    kind: passage
+    value: partie sur la dissuasion nucléaire, après les outre-mer
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Site de campagne du candidat, via archive.
+    quote: Texte identique à celui du cache.
+    attribution: Discours du candidat publié sur son site.
+    interpretation: 'La dissuasion « indépendante » protège « notre territoire, notre population, nos intérêts vitaux » : formulation nationale, sans mention des partenaires européens. Pas d''affirmation sur l''extension de la doctrine. Pas de lien direct.'
+    temporalRelevance: Propos de 2022, antérieurs à « la dissuasion avancée » de mars 2026.
+  statedAt:
+    date: 2022-02
+    precision: month
+  researchedAt: 2026-12-07
+  verifiedAt: 2026-12-07
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-a
+  createdAt: 2026-12-07
+  updatedAt: 2026-12-07
+- id: eric-zemmour-immigration-001
+  personality: eric-zemmour
+  kind: POSITION
+  theme: immigration
+  question: immigration-denoncer-accord-franco-algerien-1968
+  qualification: EXPLICIT_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Dénoncer les accords bilatéraux facilitant l'immigration, en particulier l'accord franco-algérien de 1968, pour mettre un terme aux privilèges migratoires
+  speaker: Éric Zemmour
+  context: 'Programme présidentiel 2022, chapitre sur l''immigration, rubrique « Je stopperai les flux migratoires » : l''accord franco-algérien de 1968 est nommé expressément parmi les accords bilatéraux à dénoncer.'
+  verificationNotes: 'Passage retrouvé mot pour mot dans le texte brut en cache du PDF. Numéro de page non vérifié (le cache est un texte continu sans pagination) : localisation par chapitre et rubrique.'
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne 2022, PDF hébergé par la FHF)
+  locator:
+    kind: passage
+    value: chapitre immigration, rubrique « Je stopperai les flux migratoires »
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel du candidat de 2022, copie hébergée par un tiers (FHF).
+    quote: Texte identique à celui du cache du PDF (extraction de texte brut, mise en forme à puces « n »).
+    attribution: Programme signé du candidat.
+    interpretation: 'L''énoncé demande que la France dénonce l''accord franco-algérien de 1968. Le programme reprend exactement cet instrument (« Dénoncer … l''accord franco-algérien de 1968 ») pour mettre fin à des « privilèges migratoires » : soutien explicite et complet à l''énoncé. Aucune reprise de cette mesure précise n''a été retrouvée dans les propos de 2026 lus (le direct Europe 1 du 19 mai 2026 parle de bloquer les transferts d''argent vers l''Algérie et d''interdire de soins aux dignitaires algériens, sans citer l''accord). Valeur suggérée : +2'
+    temporalRelevance: 'Programme de 2022 (publication 2022-03-16), non corroboré par une source récente (moins de 12 mois) : période révolue.'
+  statedAt:
+    date: 2022-03-16
+    precision: day
+  researchedAt: 2026-12-08
+  verifiedAt: 2026-12-08
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-b
+  createdAt: 2026-12-08
+  updatedAt: 2026-12-08
+- id: eric-zemmour-immigration-002
+  personality: eric-zemmour
+  kind: POSITION
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  qualification: EXPLICIT_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Réserver les aides sociales non-contributives, les allocations familiales et le logement social aux Français.
+  speaker: Éric Zemmour
+  context: 'Page « Nos priorités pour les Français » du site de campagne 2027, priorité #2 « Préférence nationale : Français d''abord » (version consultée le 2026-11-14).'
+  verificationNotes: 'Phrase retrouvée mot pour mot dans le texte en cache (qui correspond à la version consultée le 2026-11-14 de la page). Date de mise en ligne inconnue (publication au registre : 2026). La page réserve le logement social aux Français, ce qui est plus fort que « prioritaires ».'
+  source: eric-zemmour-nos-priorites-pour-les-francais-ericzemmour-fr-campagne-2027
+  publisher: Éric Zemmour (site de campagne ericzemmour.fr)
+  locator:
+    kind: passage
+    value: 'priorité « Préférence nationale : Français d''abord »'
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: UNDETERMINED
+  period: campagne présidentielle 2027 (page non datée)
+  rationale:
+    sourceQuality: Site officiel de campagne du candidat.
+    quote: Texte identique à celui du cache.
+    attribution: Page publiée par la campagne, sans signature individuelle mais site personnel du candidat.
+    interpretation: 'L''énoncé demande que les ressortissants français soient prioritaires pour l''attribution des logements sociaux. La page 2027 va plus loin (réservation du logement social aux Français) : l''énoncé est couvert et dépassé. Le programme de 2022 dit la même chose (eric-zemmour-immigration-003). Valeur suggérée : +2'
+    temporalRelevance: 'Date de mise en ligne de la page inconnue : actualité indéterminée (statedAt inconnu), page consultée en novembre 2026.'
+  statedAt: unknown
+  researchedAt: 2026-12-08
+  verifiedAt: 2026-12-08
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-b
+  createdAt: 2026-12-08
+  updatedAt: 2026-12-08
+- id: eric-zemmour-immigration-003
+  personality: eric-zemmour
+  kind: POSITION
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  qualification: EXPLICIT_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Réserver aux Français, en priorité les plus modestes, l'attribution des logements sociaux
+  speaker: Éric Zemmour
+  context: Programme présidentiel 2022, rubrique « Je remettrai le logement social au service des Français les plus modestes ». La même page du programme prévoit aussi de supprimer le droit au logement opposable, de mettre fin au financement de logements sociaux dans les villes qui en comptent déjà plus d'un tiers et d'abroger la loi SRU.
+  verificationNotes: 'Passage retrouvé mot pour mot dans le texte brut en cache du PDF. Numéro de page non vérifié (le cache est un texte continu sans pagination) : localisation par chapitre et rubrique.'
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne 2022, PDF hébergé par la FHF)
+  locator:
+    kind: passage
+    value: chapitre logement, rubrique « Je remettrai le logement social au service des Français les plus modestes », première mesure
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel du candidat de 2022, copie hébergée par un tiers (FHF).
+    quote: Texte identique à celui du cache du PDF (extraction de texte brut, mise en forme à puces « n »).
+    attribution: Programme signé du candidat.
+    interpretation: 'Mesure explicite et identique dans l''esprit à l''énoncé : réserver l''attribution des logements sociaux aux Français (« en priorité les plus modestes »). Corroborée en 2026 par la page de campagne (eric-zemmour-immigration-002). Valeur suggérée : +2'
+    temporalRelevance: Programme de 2022 ; la page de campagne 2027 reprend la mesure (eric-zemmour-immigration-002), ce qui corrobore l'orientation, sans date de mise en ligne.
+  statedAt:
+    date: 2022-03-16
+    precision: day
+  researchedAt: 2026-12-08
+  verifiedAt: 2026-12-08
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-b
+  createdAt: 2026-12-08
+  updatedAt: 2026-12-08
+- id: eric-zemmour-education-001
+  personality: eric-zemmour
+  kind: POSITION
+  theme: education
+  question: education-salaires-enseignants-15-pourcent
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Revaloriser les salaires des enseignants en accélérant la progression des carrières et en attribuant des Primes d'Excellence Professorale fondées sur la qualité de la transmission du savoir évaluée grâce à de plus fréquentes inspections
+  speaker: Éric Zemmour
+  context: Programme présidentiel 2022, rubrique « Je revaloriserai le rôle et le statut des enseignants », seconde mesure (la première supprime les INSPE et durcit les concours).
+  verificationNotes: 'Passage retrouvé mot pour mot dans le texte brut en cache du PDF. Numéro de page non vérifié (le cache est un texte continu sans pagination) : localisation par chapitre et rubrique.'
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne 2022, PDF hébergé par la FHF)
+  locator:
+    kind: passage
+    value: chapitre école, rubrique « Je revaloriserai le rôle et le statut des enseignants », seconde mesure
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel du candidat de 2022, copie hébergée par un tiers (FHF).
+    quote: Texte identique à celui du cache du PDF (extraction de texte brut, mise en forme à puces « n »).
+    attribution: Programme signé du candidat.
+    interpretation: 'Soutien à une revalorisation des salaires des enseignants, mais sans montant ni pourcentage, sans échéance de quinquennat, et par deux leviers (accélération des carrières, primes d''excellence au mérite) qui ne profitent pas à « l''ensemble » des enseignants. Plus étroit que l''énoncé (« au moins 15 % » pour tous) : soutien qualifié, le seuil de 15 % n''est pas établi. Aucun propos de 2026 sur les salaires des enseignants n''a été trouvé (le grand oral du 12 novembre 2026 le cite pour la fin du collège unique et les méthodes traditionnelles, pas pour les salaires). Valeur suggérée : +1'
+    temporalRelevance: 'Programme de 2022 (publication 2022-03-16), non corroboré par une source récente (moins de 12 mois) : période révolue.'
+  statedAt:
+    date: 2022-03-16
+    precision: day
+  researchedAt: 2026-12-08
+  verifiedAt: 2026-12-08
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-b
+  createdAt: 2026-12-08
+  updatedAt: 2026-12-08
+- id: eric-zemmour-education-002
+  personality: eric-zemmour
+  kind: POSITION
+  theme: education
+  question: education-postes-baisse-demographique
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Donner davantage de visibilité et de garanties aux habitants des communes rurales sur le maintien de classes dans les écoles en suspendant la fermeture des écoles rurales sans l'accord du maire
+  speaker: Éric Zemmour
+  context: Programme présidentiel 2022, mesure sur le maintien des classes dans les écoles rurales (rubrique « École » du chapitre sur les territoires ruraux, juste avant « Je permettrai aux territoires ruraux de s'insérer pleinement dans les réseaux nationaux »). Le programme ne mentionne ni la baisse démographique, ni le nombre de postes.
+  verificationNotes: 'Passage retrouvé mot pour mot dans le texte brut en cache du PDF. Numéro de page non vérifié (le cache est un texte continu sans pagination) : localisation par chapitre et rubrique.'
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne 2022, PDF hébergé par la FHF)
+  locator:
+    kind: passage
+    value: chapitre ruralité, rubrique « École » (mesure précédant « Je permettrai aux territoires ruraux de s'insérer pleinement dans les réseaux nationaux de communication et de transport »)
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel du candidat de 2022, copie hébergée par un tiers (FHF).
+    quote: Texte identique à celui du cache du PDF (extraction de texte brut, mise en forme à puces « n »).
+    attribution: Programme signé du candidat.
+    interpretation: 'L''énoncé demande de maintenir le nombre de postes d''enseignants malgré la baisse du nombre d''élèves. La mesure ne vise que la fermeture des écoles rurales (moratoire sans accord du maire) : elle va dans le sens du maintien de classes donc de postes dans les territoires ruraux, mais ne parle ni des postes d''enseignants ni de la démographie. Soutien étroit, déduit. Valeur suggérée : +1'
+    temporalRelevance: 'Programme de 2022 (publication 2022-03-16), non corroboré par une source récente (moins de 12 mois) : période révolue.'
+  statedAt:
+    date: 2022-03-16
+    precision: day
+  researchedAt: 2026-12-08
+  verifiedAt: 2026-12-08
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-b
+  createdAt: 2026-12-08
+  updatedAt: 2026-12-08
+- id: eric-zemmour-education-003
+  personality: eric-zemmour
+  kind: POSITION
+  theme: education
+  question: education-postes-baisse-demographique
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: PARAPHRASE
+  paraphrase: Au grand oral du 12 novembre 2026, Zemmour fixe un objectif de 800 000 suppressions de postes publics en cinq ans mais exempte les enseignants (résumé du journaliste de Public Sénat).
+  speaker: Éric Zemmour
+  context: 'Grand oral des candidats sur les services publics (journée spéciale Radio France/franceinfo du 12 novembre 2026). Public Sénat, section sur la fonction publique : « Éric Zemmour pousse la logique encore plus loin, avec un objectif de 800 000 suppressions de postes en cinq ans, tout en sanctuarisant les enseignants, policiers, militaires et soignants. »'
+  verificationNotes: Phrase de synthèse du journaliste de Public Sénat, retrouvée dans le texte brut en cache ; aucune citation directe de Zemmour sur les enseignants. Même passage que eric-zemmour-economie-001 et eric-zemmour-securite-003, utilisé ici pour une autre question. L'enregistrement de l'émission n'a pas été dépouillé.
+  source: eric-zemmour-presidentielle-2027-que-retenir-du-grand-oral-des-candidats
+  publisher: Public Sénat
+  locator:
+    kind: passage
+    value: paragraphe sur Éric Zemmour, section sur la fonction publique
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: MEDIUM
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: Presse parlementaire reconnue ; compte rendu d'une émission, secondaire ; résumé du journaliste, non une citation.
+    attribution: Position attribuée à Zemmour par le journaliste à propos de son passage au grand oral ; confiance moyenne car le propos exact n'est pas cité.
+    interpretation: 'Zemmour exempte les enseignants de ses 800 000 suppressions de postes en cinq ans : il maintient donc leur nombre dans un contexte de forte baisse des effectifs publics. Le texte ne mentionne ni la baisse démographique des élèves ni un maintien explicite du nombre de postes ; le sens (pas de suppression de postes d''enseignants) est celui d''un soutien partiel à l''énoncé. Valeur suggérée : +1'
+    temporalRelevance: Propos du 12 novembre 2026, moins de 12 mois.
+  statedAt:
+    date: 2026-11-12
+    precision: day
+  researchedAt: 2026-12-08
+  verifiedAt: 2026-12-08
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-b
+  createdAt: 2026-12-08
+  updatedAt: 2026-12-08
+- id: eric-zemmour-societe-001
+  personality: eric-zemmour
+  kind: POSITION
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Interdire le port du voile islamique dans l'espace public, afin de faire respecter le principe de discrétion de la pratique religieuse
+  speaker: Éric Zemmour
+  context: Programme présidentiel 2022, rubrique « Je mettrai un terme à l'islamisation de notre pays ». Une autre mesure du programme (rubrique « Je protègerai les femmes ») prévoit d'interdire le port du voile dans l'espace public. La profession de foi de 2022 reprend « Interdire le port du voile islamique dans l'espace public ».
+  verificationNotes: 'Passage retrouvé mot pour mot dans le texte brut en cache du PDF. Numéro de page non vérifié (le cache est un texte continu sans pagination) : localisation par chapitre et rubrique.'
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne 2022, PDF hébergé par la FHF)
+  locator:
+    kind: passage
+    value: rubrique « Je mettrai un terme à l'islamisation de notre pays », première mesure
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel du candidat de 2022, copie hébergée par un tiers (FHF).
+    quote: Texte identique à celui du cache du PDF (extraction de texte brut, mise en forme à puces « n »).
+    attribution: Programme signé du candidat.
+    interpretation: 'L''énoncé vise l''interdiction du voile aux seules mineures. Le programme interdit le voile à toutes les femmes dans l''espace public, ce qui inclut les mineures, mais ne parle jamais des mineures ni de l''âge : mesure plus large que l''énoncé, soutien déduit. Soutien qualifié, non explicite sur l''objet précis. Valeur suggérée : +1'
+    temporalRelevance: 'Programme de 2022 (publication 2022-03-16), non corroboré par une source récente (moins de 12 mois) : période révolue.'
+  statedAt:
+    date: 2022-03-16
+    precision: day
+  researchedAt: 2026-12-08
+  verifiedAt: 2026-12-08
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-b
+  createdAt: 2026-12-08
+  updatedAt: 2026-12-08
+- id: eric-zemmour-societe-002
+  personality: eric-zemmour
+  kind: POSITION
+  theme: societe
+  question: societe-signes-religieux-competitions-sportives
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Interdire aux athlètes voilées de concourir en compétitions officielles
+  speaker: Éric Zemmour
+  context: Programme présidentiel 2022, rubrique « Je protègerai le sport de la propagande idéologique et des lobbies », à côté d'un « devoir de neutralité politique à tout le mouvement sportif (athlètes, dirigeants) ».
+  verificationNotes: 'Passage retrouvé mot pour mot dans le texte brut en cache du PDF. Numéro de page non vérifié (le cache est un texte continu sans pagination) : localisation par chapitre et rubrique.'
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne 2022, PDF hébergé par la FHF)
+  locator:
+    kind: passage
+    value: chapitre sport, rubrique « Je protègerai le sport de la propagande idéologique et des lobbies », troisième mesure
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel du candidat de 2022, copie hébergée par un tiers (FHF).
+    quote: Texte identique à celui du cache du PDF (extraction de texte brut, mise en forme à puces « n »).
+    attribution: Programme signé du candidat.
+    interpretation: 'L''énoncé vise l''interdiction aux sportifs participant à des compétitions de tout signe religieux ostensible. Zemmour vise le seul voile (athlètes voilées) en compétitions officielles : mesure explicite mais plus étroite que l''énoncé (un seul signe, sportives seulement). Soutien qualifié. Valeur suggérée : +1'
+    temporalRelevance: 'Programme de 2022 (publication 2022-03-16), non corroboré par une source récente (moins de 12 mois) : période révolue.'
+  statedAt:
+    date: 2022-03-16
+    precision: day
+  researchedAt: 2026-12-08
+  verifiedAt: 2026-12-08
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-b
+  createdAt: 2026-12-08
+  updatedAt: 2026-12-08
+- id: eric-zemmour-transport-001
+  personality: eric-zemmour
+  kind: POSITION
+  theme: transport
+  question: transport-concurrence-ferroviaire
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Refaire des lignes de trains " de proximité " la priorité budgétaire de la SNCF en identifiant les lignes à moderniser et en soutenant les politiques de désenclavement par le train
+  speaker: Éric Zemmour
+  context: Programme présidentiel 2022, mesure de désenclavement des territoires ruraux (rubrique « Je permettrai aux territoires ruraux de s'insérer pleinement dans les réseaux nationaux de communication et de transport »).
+  verificationNotes: 'Passage retrouvé mot pour mot dans le texte brut en cache du PDF. Numéro de page non vérifié (le cache est un texte continu sans pagination) : localisation par chapitre et rubrique. Les guillemets internes de la citation (" de proximité ") sont ceux du texte en cache.'
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne 2022, PDF hébergé par la FHF)
+  locator:
+    kind: passage
+    value: chapitre ruralité, rubrique « Je permettrai aux territoires ruraux de s'insérer pleinement dans les réseaux nationaux de communication et de transport », dernière mesure
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel du candidat de 2022, copie hébergée par un tiers (FHF).
+    quote: Texte identique à celui du cache du PDF (extraction de texte brut, mise en forme à puces « n »).
+    attribution: Programme signé du candidat.
+    interpretation: 'Mesure sur les priorités budgétaires de la SNCF pour les lignes de proximité. Ne dit rien de l''ouverture du transport ferroviaire de voyageurs à la concurrence : pas de lien direct avec l''énoncé. Le programme ne comporte aucune occurrence de « concurrence » ferroviaire. Pas de position à écrire.'
+    temporalRelevance: 'Programme de 2022 (publication 2022-03-16), non corroboré par une source récente (moins de 12 mois) : période révolue.'
+  statedAt:
+    date: 2022-03-16
+    precision: day
+  researchedAt: 2026-12-08
+  verifiedAt: 2026-12-08
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-b
+  createdAt: 2026-12-08
+  updatedAt: 2026-12-08
+- id: eric-zemmour-agriculture-001
+  personality: eric-zemmour
+  kind: POSITION
+  theme: agriculture
+  question: agriculture-prix-plancher-agricoles
+  qualification: NO_DIRECT_EVIDENCE
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Faire en sorte que la grande distribution ne puisse plus imposer ses prix aux producteurs en mettant fin aux regroupements de plusieurs enseignes au sein de centrales d'achat communes
+  speaker: Éric Zemmour
+  context: Programme présidentiel 2022, rubrique « Je permettrai aux agriculteurs d'être mieux rémunérés », première mesure (la seconde privilégie les circuits courts).
+  verificationNotes: 'Passage retrouvé mot pour mot dans le texte brut en cache du PDF. Numéro de page non vérifié (le cache est un texte continu sans pagination) : localisation par chapitre et rubrique.'
+  source: eric-zemmour-programme-2022-pdf
+  publisher: Éric Zemmour (programme de campagne 2022, PDF hébergé par la FHF)
+  locator:
+    kind: passage
+    value: chapitre agriculture, rubrique « Je permettrai aux agriculteurs d'être mieux rémunérés », première mesure
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: campagne présidentielle 2022
+  rationale:
+    sourceQuality: Programme officiel du candidat de 2022, copie hébergée par un tiers (FHF).
+    quote: Texte identique à celui du cache du PDF (extraction de texte brut, mise en forme à puces « n »).
+    attribution: Programme signé du candidat.
+    interpretation: 'L''objectif (mieux rémunérer les agriculteurs) rejoint celui des prix planchers, mais l''instrument est différent : fin des centrales d''achat communes de la grande distribution, et non fixation de prix plancher garantis par produit. Ne permet pas de conclure sur l''énoncé : pas de lien direct. Une recherche dans le cache du programme européen 2024 de Reconquête et du programme 2022 ne trouve ni « prix plancher » ni « prix minimum » ni « prix garanti ». Pas de position à écrire.'
+    temporalRelevance: 'Programme de 2022 (publication 2022-03-16), non corroboré par une source récente (moins de 12 mois) : période révolue.'
+  statedAt:
+    date: 2022-03-16
+    precision: day
+  researchedAt: 2026-12-08
+  verifiedAt: 2026-12-08
+  journal: 2026-12-07-coeur-eric-zemmour-lot-3-b
+  createdAt: 2026-12-08
+  updatedAt: 2026-12-08

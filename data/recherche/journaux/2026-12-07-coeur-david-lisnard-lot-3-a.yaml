@@ -1,0 +1,445 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis ; banque cœur 010, T018).
+# David Lisnard, lot 3-a de la banque cœur : 16 questions cœur ouvertes (thèmes international, fiscalite, defense, economie, democratie, institutions, numerique, travail).
+id: 2026-12-07-coeur-david-lisnard-lot-3-a
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, campagne lot 3 (tâche T018), personnalité david-lisnard, moitié « a » des thèmes (international, fiscalite, defense, economie, democratie, institutions, numerique, travail) : chercher une position personnelle qualifiée (propos, écrit signé, programme, vote ou amendement cosigné) ou documenter l''absence sur 16 questions cœur ouvertes ; deux sens de polarité ; au moins deux requêtes ciblées nouvelles par question ; ne pas relancer les requêtes des journaux 2026-11-22-amorcage-registre, 2026-11-22-campagne-lisnard-economie et 2026-11-28-campagne-david-lisnard-lot-5 ; aucune écriture dans positions/, questions/, candidates, personnalites.yaml ni signalements.yaml ; pas de commit.'
+startedAt: 2026-12-07
+completedAt: 2026-12-07
+state: completed
+scope:
+  personalities:
+  - david-lisnard
+  themes:
+  - international
+  - fiscalite
+  - defense
+  - economie
+  - democratie
+  - institutions
+  - numerique
+  - travail
+  questions:
+  - international-aide-developpement-0-7
+  - international-quitter-commandement-otan
+  - international-utiliser-avoirs-russes-geles
+  - international-reconnaissance-etat-palestine
+  - international-sortir-marche-europeen-electricite
+  - fiscalite-impot-fortune-retabli
+  - fiscalite-reduire-allegements-cotisations
+  - fiscalite-taxe-benefices-exceptionnels
+  - defense-reduire-budget-armees
+  - defense-armes-ukraine
+  - economie-privatiser-audiovisuel-public
+  - economie-nationaliser-arcelormittal
+  - democratie-referendum-politique-immigration
+  - institutions-proportionnelle-legislatives
+  - numerique-assouplir-regles-ia
+  - travail-smic-au-dela-inflation
+queries:
+- at: 2026-12-07
+  query: 'lecture préalable : questions/{international,fiscalite,defense,economie,democratie,institutions,numerique,travail}.yaml (énoncés des 16 questions), positions/david-lisnard.yaml (aucune position sur ces questions), sources/david-lisnard.yaml (29 sources), preuves/david-lisnard.yaml (11 preuves), journaux 2026-11-22-amorcage-registre, 2026-11-22-campagne-lisnard-economie, 2026-11-28-campagne-david-lisnard-lot-5, data/relectures/2026-12-06-banque-coeur-lot-2.md'
+  category: EXISTING_CORPUS
+  tool: read
+- at: 2026-12-07
+  query: 'recherche plein texte dans les 29 textes en cache des sources de David Lisnard : OTAN, Palestine, avoirs russes, aide publique au développement, 0,7, fortune, IFI, exceptionnel, allègements, cotisations, armées, Ukraine, audiovisuel, ArcelorMittal, référendum, proportionnelle, scrutin, SMIC, marché européen de l''électricité, AI Act'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: 2026-12-07
+  query: 'téléchargement hors dépôt des 114 pages FAQ de unenouvelleenergie.fr/questions/ puis recherche plein texte : OTAN, Palestine, avoirs russes, aide au développement, ISF, fortune, superprofits, audiovisuel, ArcelorMittal, proportionnelle, SMIC, marché européen, AI Act'
+  category: PARTY_SITE
+  tool: curl+python
+- at: 2026-12-07
+  query: 'téléchargement hors dépôt des archives d''actualités unenouvelleenergie.fr/actualites/2025/01 à 2026/12 (693 liens, 522 articles lus) puis recherche plein texte : OTAN, Palestin, avoirs russes, aide publique au développement, IFI, surtaxe, ArcelorMittal, audiovisuel public, proportionnelle, SMIC, marché européen de l''électricité, AI Act, budget de la défense'
+  category: PARTY_SITE
+  tool: curl+python
+- at: 2026-12-07
+  query: Lisnard "0,7 %" aide publique au développement
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard aide au développement "supprimer" OR "réduire" OR "conditionner" pays africains aide publique
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard "aide publique au développement" réduction dépenses publiques programme Nouvelle Énergie économies
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard OTAN "commandement intégré" France
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: David Lisnard Otan alliance atlantique "sortir" OR "rester" défense européenne autonomie stratégique
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard OTAN Trump Europe pilier européen défense atlantique "Lisnard"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard "avoirs russes" gelés Ukraine
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard gel avoirs russes OR "actifs russes" OR "prêt de réparations" Ukraine Euroclear
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard Palestine reconnaissance Macron septembre 2025 État palestinien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: '"Lisnard" "État palestinien" reconnaissance "faute" OR "erreur" OR "symbole" maire de Cannes'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: '"Lisnard" Palestine Hamas Gaza Israël tribune candidat 2027 position'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: '"Lisnard" "marché européen de l''électricité" OR "prix de l''électricité" découpler gaz nucléaire sortir'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard électricité nucléaire "marché européen" contrat long terme EDF prix industriels sortir de l'Europe de l'énergie
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: '"Lisnard" ISF OR "impôt sur la fortune" rétablir OR supprimer IFI financiers'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard Zucman taxe grandes fortunes "illusion dangereuse" impôt patrimoine
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard allègements de charges bas salaires "trappe à bas salaires" baisse des charges 2 et 4 SMIC réforme exonérations Fillon
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: lecture ciblée du fac-similé de La Lettre du Made in France (7 mai 2026, réponse sur le coût du travail) et de la page FAQ « Quel candidat veut baisser les charges des entreprises ? » en cache
+  category: PARTY_SITE
+  tool: read
+- at: 2026-12-07
+  query: Lisnard "taxe" "superprofits" OR "profits exceptionnels" OR "surtaxe" TotalEnergies grandes entreprises impôt exceptionnel refus
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard contribution exceptionnelle grandes entreprises surtaxe IS budget 2026 supprimer entreprises "Lisnard"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard "budget de la défense" OR "budget des armées" augmenter 3 % PIB réarmement financer dette
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard défense réarmement 2,5 % PIB loi de programmation militaire actualisation "Lisnard" armées crédits
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard Sud Radio Ukraine "envoyer des armes" Russie ne gagne pas cette guerre février 2024
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard livraisons armes Ukraine soutien militaire Kiev missiles "Lisnard" maire de Cannes
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard franceinfo 7 mai 2026 "France 2" privatisée audiovisuel public chaînes fermées fusionnées vendues
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: David Lisnard privatiser France Télévisions Radio France redevance audiovisuel public
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard ArcelorMittal nationalisation sidérurgie Dunkerque Fos État
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard acier sidérurgie souveraineté industrielle ArcelorMittal "Lisnard" nationaliser OR nationalisation OR "État actionnaire"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard référendum immigration Bayeux article 11 Retailleau "référendum" droit du sol candidat
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: '"Lisnard" "référendum" "immigration" "maîtriser les flux migratoires" meeting Saint-Raphaël OR "La Gagne" 2026'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard "proportionnelle" législatives Assemblée nationale scrutin majoritaire "dose de proportionnelle"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard VIe République proportionnelle "mode de scrutin" Ve République gouvernabilité chronique L'Opinion institutions
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard "AI Act" OR "règlement sur l'intelligence artificielle" Europe régule innovation moratoire normes IA entretien 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard IA européenne régulation "Bruxelles" intelligence artificielle "colonie numérique" Mistral souveraineté candidat 2027
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: Lisnard SMIC "coup de pouce" OR "revalorisation" OR "augmenter le SMIC" OR "smic" salaire minimum candidat
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: '"Lisnard" SMIC "salaire minimum" hausse inflation indexation candidat Nouvelle Énergie programme salaires'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-07
+  query: ouverture de https://www.francetransactions.com/actus/actualites-socio-economiques/presidentielle-2027-smic-salaires.html (comparatif des propositions salariales, lecture de la section Lisnard)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-07
+  query: ouverture de https://www.sudradio.fr/linvite-politique/ukraine-emmanuel-macron-a-affaibli-la-position-de-loccident-juge-david-lisnard (entretien Sud Radio du 29 février 2024)
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: 2026-12-07
+  query: ouverture et lecture intégrale de l'entretien du Crif du 6 novembre 2025 (crif.org, « le plan de paix à Gaza est conditionné au désarmement du Hamas »)
+  category: FULL_INTERVIEWS
+  tool: pnpm data:source fetch
+- at: 2026-12-07
+  query: ouverture et lecture intégrale du grand entretien du Diplomate Média du 29 juin 2026 (lediplomate.media, stratégie de la France dans le nouveau désordre mondial)
+  category: FULL_INTERVIEWS
+  tool: pnpm data:source fetch
+- at: 2026-12-07
+  query: ouverture et lecture intégrale du grand entretien du Diplomate d'octobre 2025 reproduit par Nouvelle Énergie (« L'autorité républicaine n'est pas l'ennemie de la liberté »)
+  category: FULL_INTERVIEWS
+  tool: pnpm data:source fetch
+- at: 2026-12-07
+  query: ouverture de la page franceinfo du « 8h30 franceinfo » du 6 mai 2026 (carburants, audiovisuel public, campagne 2027) et du compte rendu de Nouvelle Énergie
+  category: NATIONAL_MEDIA
+  tool: pnpm data:source fetch
+- at: 2026-12-07
+  query: 'lecture des chroniques et tribunes signées publiées par Nouvelle Énergie : « Budget : la jeunesse sacrifiée » (29 janvier 2026), « La dette est le prix de notre soumission » (6 novembre 2025), « Légitimité légale, légitimité politique » (9 octobre 2025), « Changer de logiciel fiscal » (16 avril 2026), « Dissuasion nucléaire » (6 mars 2026)'
+  category: PARTY_SITE
+  tool: pnpm data:source fetch
+- at: 2026-12-07
+  query: lecture des pages FAQ de Nouvelle Énergie « renforcer l'armée » et « position sur la guerre en Ukraine » (citations RMC avril 2026 et Sud Radio février 2024), des comptes rendus des émissions RCFM (24 septembre 2025) et BFMTV (16 septembre 2025)
+  category: PARTY_SITE
+  tool: pnpm data:source fetch
+- at: 2026-12-07
+  query: publication de David Lisnard sur X du 10 novembre 2026 (@davidlisnard, réponse sur l'IFI et les droits de succession), lue via l'API publique du miroir fxtwitter.com
+  category: SOCIAL_MEDIA
+  tool: curl
+- at: 2026-12-07
+  query: 'tentative d''ouverture du PDF du discours de Saint-Raphaël du 3 juillet 2026 (nouvelle-energie-media-prod.s3.fr-par.scw.cloud et unenouvelleenergie.fr/app/uploads/2026/07/Discours-de-David-Lisnard-a-Saint-Raphael.pdf) : refus HTTP 403, non contourné'
+  category: SPEECHES_PRESS_CONFERENCES
+  tool: pnpm data:source fetch
+categoriesExplored:
+- EXISTING_CORPUS
+- PARTY_SITE
+- NATIONAL_MEDIA
+- FULL_INTERVIEWS
+- SOCIAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+- SPEECHES_PRESS_CONFERENCES
+categoriesNotExplored:
+- category: ASSEMBLEE_NATIONALE
+  reason: 'David Lisnard n''est ni député ni sénateur (maire de Cannes, président de l''AMF) : ni vote nominatif, ni amendement, ni proposition de loi cosignés ; aucune recherche de scrutin.'
+- category: SENAT
+  reason: 'Même raison : pas de mandat parlementaire.'
+- category: TV_RADIO_DEBATES
+  reason: L'agent n'écoute pas l'audio ; les émissions citées (franceinfo, RMC, Sud Radio, BFMTV, RCFM) n'ont été lues qu'à travers des comptes rendus écrits.
+- category: ORIGINAL_VIDEOS
+  reason: 'Vidéos YouTube de meetings liées par la FAQ de Nouvelle Énergie : transcription automatique seulement, non retenable (VERIFIED_QUOTE exclu).'
+- category: PERSONAL_SITE
+  reason: 'Site de campagne lisnard2027.fr : page d''attente (« le site de campagne ouvre prochainement »), sans contenu ; le projet est publié sur unenouvelleenergie.fr (catégorie PARTY_SITE).'
+exhaustive: false
+sourcesConsulted:
+- url: https://www.crif.org/fr/content/lentretien-du-crif-david-lisnard-le-plan-de-paix-a-gaza-est-conditionne-au-desarmement-du-hamas
+  title: 'L''entretien du Crif : David Lisnard, le plan de paix à Gaza est conditionné au désarmement du Hamas (Crif)'
+  outcome: retained
+  source: david-lisnard-l-entretien-du-crif-david-lisnard-le-plan-de-paix-a-gaza-est
+- url: https://lediplomate.media/exclusif-grand-entretien-david-lisnard-strategie-france-dans-nouveau-desordre-mondial/
+  title: 'Grand entretien avec David Lisnard : quelle stratégie pour la France dans le nouveau désordre mondial (Le Diplomate Média)'
+  outcome: retained
+  source: david-lisnard-grand-entretien-avec-david-lisnard-quelle-strategie-pour-la
+- url: https://www.unenouvelleenergie.fr/lautorite-republicaine-nest-pas-lennemie-de-la-liberte-elle-en-est-la-condition/
+  title: '« L''autorité républicaine n''est pas l''ennemie de la liberté : elle en est la condition », grand entretien du Diplomate avec David Lisnard (reproduit par Nouvelle Énergie)'
+  outcome: retained
+  source: david-lisnard-l-autorite-republicaine-n-est-pas-l-ennemie-de-la-liberte-el
+- url: https://www.unenouvelleenergie.fr/budget-la-jeunesse-sacrifiee/
+  title: 'Budget : la jeunesse sacrifiée, chronique de David Lisnard pour L''Opinion (Nouvelle Énergie)'
+  outcome: retained
+  source: david-lisnard-budget-la-jeunesse-sacrifiee-chronique-de-david-lisnard-pour
+- url: https://www.unenouvelleenergie.fr/la-dette-est-le-prix-de-notre-soumission-et-inversement/
+  title: La dette est le prix de notre soumission, et inversement, chronique de David Lisnard pour L'Opinion (Nouvelle Énergie)
+  outcome: retained
+  source: david-lisnard-la-dette-est-le-prix-de-notre-soumission-et-inversement-chro
+- url: https://www.unenouvelleenergie.fr/legitimite-legale-legitimite-politique-la-difficile-equation-presidentielle/
+  title: 'Légitimité légale, légitimité politique : la difficile équation présidentielle, chronique de David Lisnard pour L''Opinion (Nouvelle Énergie)'
+  outcome: retained
+  source: david-lisnard-legitimite-legale-legitimite-politique-la-difficile-equation
+- url: https://www.unenouvelleenergie.fr/changer-de-logiciel-fiscal/
+  title: Changer de logiciel fiscal, tribune de David Lisnard parue sur Atlantico (Nouvelle Énergie)
+  outcome: retained
+  source: david-lisnard-changer-de-logiciel-fiscal-tribune-de-david-lisnard-parue-su
+- url: https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/carburants-campagne-2027-le-8h30-franceinfo-de-david-lisnard_7955699.html
+  title: Carburants, campagne 2027... Le « 8h30 franceinfo » de David Lisnard (franceinfo, 6 mai 2026)
+  outcome: retained
+  source: david-lisnard-carburants-campagne-2027-le-8h30-franceinfo-de-david-lisnard
+- url: https://x.com/davidlisnard/status/2120183825732919759
+  title: Publication de David Lisnard sur X, 10 novembre 2026 (réponse sur la taxe foncière, l'IFI et les droits de succession)
+  outcome: retained
+  source: david-lisnard-publication-de-david-lisnard-sur-x-10-novembre-2026-reponse
+- url: https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/
+  title: Quel candidat à la présidentielle 2027 veut renforcer l'armée ? (FAQ Nouvelle Énergie)
+  outcome: retained
+  source: david-lisnard-quel-candidat-a-la-presidentielle-2027-veut-renforcer-l-arme
+- url: https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/
+  title: Quelle est la position de David Lisnard sur la guerre en Ukraine ? (FAQ Nouvelle Énergie)
+  outcome: retained
+  source: david-lisnard-quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukr
+- url: https://www.unenouvelleenergie.fr/david-lisnard-en-corse-je-ne-cherche-pas-a-plaire-je-cherche-a-convaincre/
+  title: David Lisnard en Corse, « Je ne cherche pas à plaire, je cherche à convaincre » (PuliticaMente, RCFM, compte rendu Nouvelle Énergie)
+  outcome: retained
+  source: david-lisnard-david-lisnard-en-corse-je-ne-cherche-pas-a-plaire-je-cherche
+- url: https://www.unenouvelleenergie.fr/la-droite-ne-doit-pas-etre-la-rustine-du-titanic/
+  title: « La droite ne doit pas être la rustine du Titanic », 60 Minutes Fauvelle sur BFMTV (compte rendu Nouvelle Énergie)
+  outcome: retained
+  source: david-lisnard-la-droite-ne-doit-pas-etre-la-rustine-du-titanic-60-minutes
+- url: https://www.unenouvelleenergie.fr/david-lisnard-sur-franceinfo-le-probleme-francais-est-devenu-un-probleme-de-suradministration-et-dimpuissance-publique/
+  title: David Lisnard sur franceinfo, « Le problème français est devenu un problème de suradministration et d'impuissance publique » (8h30 franceinfo du 6 mai 2026, compte rendu Nouvelle Énergie)
+  outcome: retained
+  source: david-lisnard-david-lisnard-sur-franceinfo-le-probleme-francais-est-devenu
+- url: https://www.unenouvelleenergie.fr/dissuasion-nucleaire-ce-que-le-discours-du-president-de-la-republique-dit-et-ce-quil-ne-dit-pas/
+  title: 'Dissuasion nucléaire : ce que le discours du président de la République dit et ce qu''il ne dit pas (Nouvelle Énergie)'
+  outcome: retained
+  source: david-lisnard-dissuasion-nucleaire-ce-que-le-discours-du-president-de-la-r
+- url: https://www.institutmolinari.org/wp-content/uploads/2026/05/2026-05-07-LA-LETTRE-DU-MADE-IN-FRANCE.pdf
+  title: 'David Lisnard : « la réindustrialisation est une priorité nationale » (La Lettre du Made in France, 7 mai 2026, fac-similé Institut Molinari)'
+  outcome: retained
+  source: david-lisnard-entretien-lettre-made-in-france-2026-05
+- url: https://www.unenouvelleenergie.fr/david-lisnard-redresser-la-france-ne-se-resume-pas-a-un-slogan/
+  title: « Redresser la France ne se résume pas à un slogan », entretien au JDNews (Nouvelle Énergie)
+  outcome: retained
+  source: david-lisnard-entretien-jdnews-2026-10
+- url: https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf
+  title: Discours de David Lisnard à Bayeux, 17 juin 2026 (Nouvelle Énergie, PDF)
+  outcome: retained
+  source: david-lisnard-discours-bayeux-2026
+- url: https://www.unenouvelleenergie.fr/notre-programme/immigration/
+  title: 'Programme 2027 : immigration (Nouvelle Énergie)'
+  outcome: retained
+  source: david-lisnard-programme-immigration
+- url: https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/07/Discours-de-David-Lisnard-a-Saint-Raphael.pdf
+  title: Discours de David Lisnard à Saint-Raphaël, 3 juillet 2026 (PDF)
+  outcome: inaccessible
+  reason: Refus HTTP 403 sur les deux adresses connues (nouvelle-energie-media-prod.s3.fr-par.scw.cloud et unenouvelleenergie.fr/app/uploads) ; non contourné, aucun texte en cache.
+- url: https://www.francetransactions.com/actus/actualites-socio-economiques/presidentielle-2027-smic-salaires.html
+  title: 'Présidentielle 2027 : SMIC à 1 700 euros, baisse des cotisations, heures supplémentaires… Qui promet quoi aux salariés ?'
+  outcome: rejected
+  reason: Comparatif de presse secondaire sans source rattachée aux propos de Lisnard ; indique seulement « Pas de montant spécifique annoncé » pour le SMIC. Piste de contexte, non enregistrée.
+- url: https://www.sudradio.fr/linvite-politique/ukraine-emmanuel-macron-a-affaibli-la-position-de-loccident-juge-david-lisnard
+  title: 'Sud Radio, Ukraine : Emmanuel Macron a affaibli la position de l''Occident, juge David Lisnard (29 février 2024)'
+  outcome: rejected
+  reason: Article lu, ne reprend pas la phrase sur l'envoi d'armes (seulement « Nous n'avons pas les réserves de munitions pour envoyer notre armée ») ; non enregistré, la phrase citée par la FAQ reste non confirmée.
+- url: https://www.elyseescope.com/le-radar/immigration-les-propositions-de-david-lisnard-pour-2027
+  title: 'ÉlyséeScope 2027, immigration : les propositions de David Lisnard'
+  outcome: rejected
+  reason: Agrégateur ou comparateur de campagne apparu dans les résultats de recherche ; non ouvert, aucune preuve tirée (piste seulement).
+- url: https://en.wikipedia.org/wiki/David_Lisnard
+  title: David Lisnard (Wikipédia)
+  outcome: rejected
+  reason: 'Agrégateur : piste seulement, non ouvert.'
+evidenceAdded:
+- david-lisnard-international-001
+- david-lisnard-international-002
+- david-lisnard-international-003
+- david-lisnard-international-004
+- david-lisnard-international-005
+- david-lisnard-international-006
+- david-lisnard-international-007
+- david-lisnard-fiscalite-001
+- david-lisnard-fiscalite-002
+- david-lisnard-fiscalite-003
+- david-lisnard-fiscalite-004
+- david-lisnard-fiscalite-005
+- david-lisnard-fiscalite-006
+- david-lisnard-defense-001
+- david-lisnard-defense-002
+- david-lisnard-defense-003
+- david-lisnard-defense-004
+- david-lisnard-economie-007
+- david-lisnard-democratie-001
+- david-lisnard-democratie-002
+- david-lisnard-institutions-001
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: david-lisnard-numerique-001
+  note: 'numerique-assouplir-regles-ia : les preuves existantes numerique-001 (CONDITIONAL_POSITION, juin 2024) et numerique-002 (QUALIFIED_SUPPORT, Livre noir 2026) satisfont l''issue ; la FAQ de Nouvelle Énergie sur l''IA répète, pour le discours « En finir avec la bureaucratie » du 22 avril 2026, une phrase très proche de numerique-002 (« L''Europe, elle, régule ce qu''elle n''a pas su inventer et ce qu''elle ne sait plus produire ») mais sans mention de l''AI Act ; aucune nouvelle preuve ajoutée, la page n''est pas enregistrée.'
+- evidence: david-lisnard-economie-004
+  note: 'economie-nationaliser-arcelormittal : la preuve economie-004 (participations de l''État, QUALIFIED_OPPOSITION) concerne une autre question ; pas de rattachement par déduction.'
+- evidence: david-lisnard-economie-001
+  note: 'fiscalite-reduire-allegements-cotisations : le passage de l''entretien de La Lettre du Made in France sur les allègements est dans la même source que economie-001 mais sur un autre passage et une autre question ; preuve distincte (fiscalite-004).'
+verified:
+- david-lisnard-international-001
+- david-lisnard-international-002
+- david-lisnard-international-003
+- david-lisnard-international-004
+- david-lisnard-international-005
+- david-lisnard-international-006
+- david-lisnard-fiscalite-001
+- david-lisnard-fiscalite-002
+- david-lisnard-fiscalite-004
+- david-lisnard-fiscalite-005
+- david-lisnard-defense-001
+- david-lisnard-defense-004
+- david-lisnard-democratie-001
+- david-lisnard-democratie-002
+- david-lisnard-institutions-001
+toVerify:
+- david-lisnard-international-007
+- david-lisnard-fiscalite-003
+- david-lisnard-fiscalite-006
+- david-lisnard-defense-002
+- david-lisnard-defense-003
+- david-lisnard-economie-007
+contradictions: []
+gaps:
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: international
+  question: international-utiliser-avoirs-russes-geles
+  note: 'Requêtes : « Lisnard "avoirs russes" gelés Ukraine » ; « Lisnard gel avoirs russes OR "actifs russes" OR "prêt de réparations" Ukraine Euroclear ». Aucun propos, écrit, vote ni signature de David Lisnard sur l''utilisation des avoirs gelés de la banque centrale russe ; les résultats ne traitent que du débat général (prêt de réparations, Euroclear) ; la recherche plein texte des 114 pages FAQ, des 522 articles du site de Nouvelle Énergie et des 29 textes en cache n''a trouvé aucune occurrence de « avoirs russes ». Le grand entretien du Diplomate (juin 2026, david-lisnard-international-002 et -004) évoque le soutien à l''Ukraine et la reconstruction sans parler du financement. Aucune position n''est supposée.'
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: economie
+  question: economie-nationaliser-arcelormittal
+  note: 'Requêtes : « Lisnard ArcelorMittal nationalisation sidérurgie Dunkerque Fos État » ; « Lisnard acier sidérurgie souveraineté industrielle ArcelorMittal "Lisnard" nationaliser OR nationalisation OR "État actionnaire" ». Aucun propos de David Lisnard sur ArcelorMittal, la sidérurgie ou une nationalisation ; les résultats sont des textes parlementaires (propositions de loi de nationalisation, rapports) qui ne le citent pas ; aucune occurrence dans les 114 pages FAQ, les 522 articles du site et les 29 textes en cache. Seule la preuve economie-004 (7 mai 2026, rejet de « la planification colbertiste » et des « champions désignés », réserve pour les défaillances systémiques) traite des participations de l''État en général, sans citer ArcelorMittal : non rattachée à cette question, pas de position déduite.'
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: travail
+  question: travail-smic-au-dela-inflation
+  note: 'Requêtes : « Lisnard SMIC "coup de pouce" OR "revalorisation" OR "augmenter le SMIC" OR "smic" salaire minimum candidat » ; « "Lisnard" SMIC "salaire minimum" hausse inflation indexation candidat Nouvelle Énergie programme salaires ». Aucune prise de position de David Lisnard sur la revalorisation du SMIC au-delà de l''inflation : ses propositions salariales passent par la baisse des cotisations (« cotiser moins pour gagner plus », FAQ de Nouvelle Énergie) ; un comparatif de presse (francetransactions.com, 17 novembre 2026, secondaire, non retenu) indique « Pas de montant spécifique annoncé » pour le SMIC ; l''entretien du JDNews cite le salaire minimum néerlandais sans proposition. Aucune position n''est supposée.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: david-lisnard
+  theme: economie
+  question: economie-privatiser-audiovisuel-public
+  evidence:
+  - david-lisnard-economie-007
+  note: 'Requêtes : « Lisnard franceinfo 7 mai 2026 "France 2" privatisée audiovisuel public chaînes fermées fusionnées vendues » ; « David Lisnard privatiser France Télévisions Radio France redevance audiovisuel public ». Preuve david-lisnard-economie-007 : propos de l''émission « 8h30 franceinfo » du 6 mai 2026 (privatisation de France 2, deux grandes chaînes publiques conservées) lu dans le compte rendu écrit de franceinfo (UNVERIFIED_QUOTE) ; l''émission n''a pas été écoutée, aucune transcription officielle n''est disponible, et trois transcriptions écrites diffèrent (franceinfo, FAQ de Nouvelle Énergie, compte rendu du parti). Position plus étroite que l''énoncé (France 2 seulement) : à confirmer à l''écoute avant d''en tirer une valeur.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: david-lisnard
+  theme: defense
+  question: defense-armes-ukraine
+  evidence:
+  - david-lisnard-defense-003
+  - david-lisnard-defense-004
+  note: 'Requêtes : « Lisnard Sud Radio Ukraine "envoyer des armes" Russie ne gagne pas cette guerre février 2024 » ; « Lisnard livraisons armes Ukraine soutien militaire Kiev missiles "Lisnard" maire de Cannes ». Preuve david-lisnard-defense-003 : « l''urgence pour l''Ukraine, c''est d''envoyer des armes. Déjà de les produire. » (Sud Radio, 29 février 2024) connue par la FAQ de Nouvelle Énergie seulement (UNVERIFIED_QUOTE, propos ancien d''un élu local, DATED) ; la page Sud Radio ouverte ne reprend pas cette phrase. Preuve david-lisnard-defense-004 (juin 2026) : « le soutien à l''Ukraine » figure parmi les priorités de la sécurité dure, sans lien direct avec la livraison d''armes supplémentaires (NO_DIRECT_EVIDENCE). Aucune position récente sur « livrer davantage d''armes ».'
+- kind: PRIMARY_INACCESSIBLE
+  personality: david-lisnard
+  theme: democratie
+  question: democratie-referendum-politique-immigration
+  note: 'Requêtes : « Lisnard référendum immigration Bayeux article 11 Retailleau "référendum" droit du sol candidat » ; « "Lisnard" "référendum" "immigration" "maîtriser les flux migratoires" meeting Saint-Raphaël OR "La Gagne" 2026 ». Le texte intégral du discours de Saint-Raphaël du 3 juillet 2026 (PDF publié par Nouvelle Énergie), cité par la FAQ du parti sur le référendum et l''immigration (élargissement de l''article 11, « le dernier mot doit revenir au peuple »), répond HTTP 403 aux deux adresses connues ; non contourné. Les preuves david-lisnard-democratie-001 et -002 reposent sur l''entretien du JDNews et le discours de Bayeux, lus en entier.'
+signals: []

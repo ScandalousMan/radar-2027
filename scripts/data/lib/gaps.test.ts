@@ -18,16 +18,20 @@ describe('computeGaps sur la fixture minimale', () => {
     expect(rows.map((r) => r.rank)).toEqual(rows.map((_, i) => i + 1));
   });
 
-  it('gain Σ 1/m calculé à la main : banque de 9 questions sélectionnée entière dans les deux modes', () => {
+  it('gain Σ 1/m calculé à la main : banque de 9 questions, entière en complet, 2 par thème en court (013)', () => {
     const ctx = researchContext();
     const bank = computeActiveBank(ctx);
     expect(bank.active).toHaveLength(9);
     const { rows } = computeGaps(ctx, ctx.research);
-    // dupont : 2 connues sur 9, il en faut 6 (60 %) → m = 4 ; 2 sélections → gain 2 × 1/4.
-    // martin : 1 connue sur 9 → m = 5 → gain 2 × 1/5.
-    for (const r of rows.filter((x) => x.bank === 'active')) expect(r.gain).toBe(r.candidate === 'dupont' ? 0.5 : 0.4);
-    // Réserve promouvable (c_q = k − 1 = 0) : banque de 10 questions, il en faut 6 → dupont m = 4, martin m = 5.
-    for (const r of rows.filter((x) => x.bank === 'reserve-promotable')) expect(r.gain).toBe(r.candidate === 'dupont' ? 0.5 : 0.4);
+    // Complet, 9 questions, il en faut 6 (60 %) : dupont 2 connues → 1/4 ; martin 1 connue → 1/5.
+    // Court, 6 questions, il en faut 4 : dupont 2 connues → 1/2 ; martin 1 connue → 1/3. Trois questions n'y sont pas.
+    const notInShort = new Set(['economie-q03', 'environnement-q03', 'sante-q03']);
+    for (const r of rows.filter((x) => x.bank === 'active')) {
+      const inShort = !notInShort.has(r.question);
+      expect(r.gain).toBe(r.candidate === 'dupont' ? (inShort ? 0.75 : 0.25) : inShort ? 0.5333 : 0.2);
+    }
+    // Réserve promouvable (c_q = k − 1 = 0) : banque de 10 questions, il en faut 6 ; jamais dans le mode court.
+    for (const r of rows.filter((x) => x.bank === 'reserve-promotable')) expect(r.gain).toBe(r.candidate === 'dupont' ? 0.25 : 0.2);
     expect(rows.filter((r) => r.bank === 'reserve')).toEqual([]);
   });
 

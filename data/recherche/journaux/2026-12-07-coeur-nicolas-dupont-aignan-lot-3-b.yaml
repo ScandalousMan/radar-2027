@@ -1,0 +1,533 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis ; banque cœur 010, T018).
+# Nicolas Dupont-Aignan, lot 3 (partie b) de la banque cœur : 19 questions cœur ouvertes (thèmes immigration, santé, agriculture, éducation, justice, sécurité, société, environnement, transport). Reprise du 2026-12-08 après rétablissement du budget de recherches web.
+id: 2026-12-07-coeur-nicolas-dupont-aignan-lot-3-b
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, campagne lot 3 (tâche T018), personnalité nicolas-dupont-aignan, partie b (thèmes immigration, sante, agriculture, education, justice, securite, societe,
+  environnement, transport) : chercher une position personnelle qualifiée (propos, écrit signé, vote nominatif, amendement ou proposition de loi) ou documenter l''absence sur 19 questions cœur ouvertes,
+  dans les deux sens de polarité ; au moins deux requêtes ciblées nouvelles par question ; aucune écriture dans positions/, questions/, candidates, personnalites.yaml ni signalements.yaml ; pas de commit.'
+startedAt: '2026-12-07'
+completedAt: '2026-12-08'
+state: completed
+scope:
+  personalities:
+  - nicolas-dupont-aignan
+  themes:
+  - immigration
+  - sante
+  - agriculture
+  - education
+  - justice
+  - securite
+  - societe
+  - environnement
+  - transport
+  questions:
+  - immigration-titre-sejour-longue-duree
+  - immigration-visas-professions-qualifiees-v2
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - sante-centres-sante-publics
+  - sante-hausse-franchises-medicales
+  - sante-regulation-installation-medecins
+  - agriculture-pesticides-moitie-2030
+  - agriculture-retenues-eau-irrigation
+  - education-universite-sans-selection
+  - education-postes-baisse-demographique
+  - justice-supprimer-reductions-automatiques
+  - justice-comparution-immediate-mineurs
+  - securite-reconnaissance-faciale-police
+  - securite-recepisse-controles-identite
+  - societe-interdire-voile-mineures-espace-public
+  - societe-signes-religieux-competitions-sportives
+  - environnement-taxe-carbone-importations
+  - transport-subventionner-fret-ferroviaire
+queries:
+- at: '2026-12-07'
+  query: 'lecture préalable : data/recherche/preuves/nicolas-dupont-aignan.yaml (preuves de la mission -a), journaux 2026-11-22-amorcage-registre et 2026-12-07-coeur-nicolas-dupont-aignan-lot-3-a, énoncés
+    des 19 questions (questions/*.yaml), 47 sources enregistrées de Nicolas Dupont-Aignan'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-07'
+  query: 'recherche plein texte dans les textes en cache des sources de Nicolas Dupont-Aignan (projets 2026 immigration, santé, agriculture, éducation, enseignement supérieur, justice, sécurité, environnement,
+    famille, logement, équilibre du territoire, économie ; chiffrage 2022 ; profession de foi 2022 ; proposition de loi de 2018 ; Sud Radio 2025 et 2026) : titre de séjour, visa, algérien, logement social,
+    centre de santé, franchise, installation des médecins, pesticide, retenue d''eau, sélection, postes d''enseignants, remise de peine, comparution immédiate, reconnaissance faciale, récépissé, voile,
+    signes religieux sportifs, taxe carbone, fret'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: '2026-12-08'
+  query: Dupont-Aignan "titre de séjour" "carte de résident" Debout la France livret immigration 2026
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-08'
+  query: site:assemblee-nationale.fr Dupont-Aignan amendement titre de séjour carte de résident projet de loi immigration
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan visas de travail immigration professionnelle "hautement qualifiés" suspension immigration légale cinq ans
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan immigration professionnelle "visa" travailleurs étrangers pénuries main-d'œuvre régularisation métiers en tension
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan accord franco-algérien 1968 dénoncer Algérie
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan 1968 Algériens accord "Dupont-Aignan" Sud Radio Algérie visas laissez-passer consulaires
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-08'
+  query: '"Dupont-Aignan" "accords de 1968" Algérie dénonciation immigration algérienne régime dérogatoire'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan logements sociaux priorité Français préférence nationale
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan HLM logement social Français d'abord étrangers attribution amendement OR proposition
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan centres de santé municipaux médecins salariés déserts médicaux
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan maisons de santé hôpital par département médecins salariés fonctionnaires santé programme 2027
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan franchises médicales
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan PLFSS franchises médicales doublement vote OR amendement
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan régulation installation médecins liberté d'installation zones surdotées
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan proposition de loi Garot régulation installation médecins vote
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: debout-la-france.fr wp-content uploads 2026 Livret Santé Debout la France projet 2027 santé
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan pesticides réduire glyphosate néonicotinoïdes loi Duplomb vote
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan agriculture produits phytosanitaires interdire importations normes pesticides agriculteurs "Dupont-Aignan"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: '"Dupont-Aignan" agriculteurs pesticides "glyphosate" OR "phytosanitaires" entretien FNSEA Mercosur normes'
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan bassines retenues d'eau irrigation agriculteurs Sainte-Soline
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan sécheresse stockage de l'eau agriculteurs réserves collinaires irrigation question écrite
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan Parcoursup sélection université bachelier orientation
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan "sélection" université licence entretien EducPros "l'université doit rester nationale"
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan suppression postes enseignants baisse démographique élèves budget Éducation nationale
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan classes surchargées fermetures de classes professeurs recrutement programme éducation 2027 effectifs enseignants
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan réductions de peine automatiques supprimer peines exécutées intégralité
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan proposition de loi réduction de peine automatique crédit de réduction de peine supprimer 2021 OR 2022 OR 2023
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan mineurs de 16 ans comparution immédiate majorité pénale justice des mineurs
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan jeunes délinquants jugés comme des adultes 16 ans comparution immédiate émeutes juillet 2023
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: '"Dupont-Aignan" mineurs délinquants "comparution immédiate" OR "majorité pénale" Debout la France proposition 2024 2025'
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan reconnaissance faciale police vidéosurveillance algorithmique
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan reconnaissance faciale sécurité caméras intelligence artificielle police Debout la France projet
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan récépissé contrôle d'identité contrôles au faciès police
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan police contrôles d'identité traçabilité attestation de contrôle amendement proposition de loi
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan voile mineures espace public interdire fillettes proposition de loi
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan interdire le voile dans l'espace public burqa islam voile loi séparatisme position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: '"Dupont-Aignan" voile islamique interdit espace public 2026 Debout la France laïcité mosquées proposition'
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan voile sport compétitions sportives signes religieux fédérations laïcité
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan proposition de loi laïcité sport hijab footballeuses basketteuses interdiction
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan taxe carbone aux frontières mécanisme d'ajustement carbone
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan taxe sur les importations empreinte carbone produits importés frontières environnement 2027
+  category: PARTY_SITE
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan fret ferroviaire ferroutage SNCF Fret marchandises train camions
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Dupont-Aignan ferroutage modèle suisse redevance poids lourds transport routier rail marchandises amendement OR question
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-08'
+  query: lecture de la proposition de loi n° 3091 (13 janvier 2011), de la question au Gouvernement n° 1727 (19 novembre 2009), de l'amendement n° 692 (16 mars 2023), de la question écrite n° 15698 (15
+    janvier 2013) et de la question écrite n° 71911 (23 février 2010) de Nicolas Dupont-Aignan sur assemblee-nationale.fr
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+- at: '2026-12-08'
+  query: lecture de l'entretien de L'Étudiant du 12 avril 2017 (sélection à l'entrée de l'université) et de l'introduction, accessible, de l'article du Quotidien du médecin du 18 mai 2011 (« veut limiter
+    la liberté d'installation », suite réservée aux abonnés)
+  category: FULL_INTERVIEWS
+  tool: web_fetch
+- at: '2026-12-08'
+  query: lecture des livrets PDF « Immigration et assimilation » (3 mars 2026) et « Famille » (2 janvier 2026) de Debout la France, et de la question orale n° 653 du 5 mars 2024 (libre-échange, agriculture)
+  category: PARTY_SITE
+  tool: web_fetch
+categoriesExplored:
+- EXISTING_CORPUS
+- ASSEMBLEE_NATIONALE
+- FULL_INTERVIEWS
+- NATIONAL_MEDIA
+- PARTY_SITE
+- SPECIALIZED_PUBLICATIONS
+categoriesNotExplored:
+- category: ORIGINAL_VIDEOS
+  reason: Aucun enregistrement vidéo ou audio écouté ; entretiens lus en texte seulement.
+- category: TV_RADIO_DEBATES
+  reason: Aucune transcription intégrale de débat audiovisuel retrouvée ou écoutée.
+- category: SOCIAL_MEDIA
+  reason: Compte X non consultable sans authentification.
+- category: SENAT
+  reason: Nicolas Dupont-Aignan n'a jamais siégé au Sénat ; aucune recherche systématique dans ses travaux.
+- category: EUROPEAN_PARLIAMENT
+  reason: Hors périmètre de la mission.
+- category: HISTORICAL_ARCHIVES
+  reason: Pas de recherche dans des archives de presse anciennes au-delà des résultats du moteur.
+- category: REGIONAL_MEDIA
+  reason: Aucune requête sur la presse régionale.
+- category: PRESS_AGENCIES
+  reason: Aucune requête sur les agences de presse.
+exhaustive: false
+sourcesConsulted:
+- url: https://www.debout-la-france.fr/wp-json/wp/v2/dt_portfolio/54498
+  title: 'Projet : immigration et assimilation, texte intégral avec les 27 mesures (Debout la France, API du site)'
+  outcome: retained
+  source: nicolas-dupont-aignan-projet-immigration-integral
+- url: https://www.debout-la-france.fr/projet/famille/
+  title: 'Projet : famille (Debout la France)'
+  outcome: retained
+  source: nicolas-dupont-aignan-projet-famille
+- url: https://www.debout-la-france.fr/projet/sante/
+  title: 'Projet : santé (Debout la France)'
+  outcome: retained
+  source: nicolas-dupont-aignan-projet-sante
+- url: https://www.debout-la-france.fr/projet/enseignement-superieur/
+  title: 'Projet : enseignement supérieur (Debout la France)'
+  outcome: retained
+  source: nicolas-dupont-aignan-projet-enseignement-superieur
+- url: https://www.debout-la-france.fr/projet/justice/
+  title: 'Projet : justice (Debout la France)'
+  outcome: retained
+  source: nicolas-dupont-aignan-projet-justice
+- url: https://www.debout-la-france.fr/wp-json/wp/v2/dt_portfolio/65935
+  title: 'Projet : sécurité, texte intégral avec les 30 mesures (Debout la France, API du site)'
+  outcome: retained
+  source: nicolas-dupont-aignan-projet-securite-integral
+- url: https://www.debout-la-france.fr/sites/default/files/proposition_de_loi_gilets_jaunes_vff_1.pdf
+  title: Proposition de loi visant à établir un ordre juste en France (Debout la France)
+  outcome: retained
+  source: nicolas-dupont-aignan-ppl-gilets-jaunes-2018
+- url: https://www.debout-la-france.fr/wp-json/wp/v2/dt_portfolio/54514
+  title: 'Projet : économie, texte intégral avec les 30 mesures (Debout la France)'
+  outcome: retained
+  source: nicolas-dupont-aignan-projet-economie-integral
+- url: https://www.debout-la-france.fr/wp-content/uploads/2022/07/Le-chiffrage-du-projet_VFIN.pdf
+  title: Le chiffrage du projet 2022-2027 de Nicolas Dupont-Aignan (Debout la France, présidentielle 2022)
+  outcome: retained
+  source: nicolas-dupont-aignan-chiffrage-projet-2022
+- url: https://www.debout-la-france.fr/wp-content/uploads/2026/03/Immigration-et-assimilation-2026_03-03_Livret.pdf
+  title: Immigration et assimilation, livret du projet 2027 (Debout la France, 3 mars 2026)
+  outcome: retained
+  source: nicolas-dupont-aignan-immigration-et-assimilation-livret-du-projet-2027-debout-la
+- url: https://www.debout-la-france.fr/wp-content/uploads/2026/01/Famille-2026_01-02_Livret.pdf
+  title: Famille, livret du projet 2027 (Debout la France, 2 janvier 2026)
+  outcome: retained
+  source: nicolas-dupont-aignan-famille-livret-du-projet-2027-debout-la-france-2-janvier-202
+- url: https://www.assemblee-nationale.fr/13/pdf/propositions/pion3091.pdf
+  title: Proposition de loi n° 3091 visant à modifier le seuil de la période de sûreté et supprimer la remise de peine automatique (Assemblée nationale, 13e législature)
+  outcome: retained
+  source: nicolas-dupont-aignan-proposition-de-loi-n-3091-visant-a-modifier-le-seuil-de-la-p
+- url: https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QG1727.pdf
+  title: Question au Gouvernement n° 1727, peines de prison non appliquées (Assemblée nationale, 13e législature)
+  outcome: retained
+  source: nicolas-dupont-aignan-question-au-gouvernement-n-1727-peines-de-prison-non-appliqu
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/0939/AN/692.pdf
+  title: Amendement n° 692 à l'article 7 du projet de loi relatif aux jeux Olympiques et Paralympiques de 2024 (Assemblée nationale)
+  outcome: retained
+  source: nicolas-dupont-aignan-amendement-n-692-a-l-article-7-du-projet-de-loi-relatif-aux
+- url: https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE15698.pdf
+  title: Question écrite n° 15698 sur la neutralité sportive (Assemblée nationale, 14e législature)
+  outcome: retained
+  source: nicolas-dupont-aignan-question-ecrite-n-15698-sur-la-neutralite-sportive-assemblee
+- url: https://www.letudiant.fr/etudes/nicolas-dupont-aignan-je-suis-oppose-a-la-selection-a-l-entree-a-l-universite.html
+  title: 'Nicolas Dupont-Aignan : « Je suis opposé à la sélection à l''entrée de l''université » (L''Étudiant)'
+  outcome: retained
+  source: nicolas-dupont-aignan-nicolas-dupont-aignan-je-suis-oppose-a-la-selection-a-l-entr
+- url: https://www.lequotidiendumedecin.fr/liberal/exercice/nicolas-dupont-aignan-veut-limiter-la-liberte-dinstallation
+  title: Nicolas Dupont-Aignan veut limiter la liberté d'installation (Le Quotidien du médecin, 18 mai 2011)
+  outcome: inaccessible
+  reason: Article réservé aux abonnés au-delà de l'introduction, non contourné.
+- url: https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE71911.pdf
+  title: Question écrite n° 71911 sur les frais pharmaceutiques (Assemblée nationale, 13e législature)
+  outcome: rejected
+  reason: Question de 2010 sur le remboursement de l'homéopathie ; mentionne la franchise de 0,50 euro sans se prononcer sur son niveau ; non enregistrée, sans lien avec l'énoncé.
+- url: https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QOSD653.pdf
+  title: Question orale n° 653 sur la politique de libre-échange (Assemblée nationale, 16e législature, 5 mars 2024)
+  outcome: rejected
+  reason: Critique les accords de libre-échange et les normes écologiques imposées aux agriculteurs ; aucune position sur la réduction des pesticides ; non enregistrée.
+- url: https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QG453.pdf
+  title: Question au Gouvernement n° 453 (Assemblée nationale, 16e législature)
+  outcome: rejected
+  reason: 'Question de Mme Alexandra Martin ; Nicolas Dupont-Aignan n''y applaudit qu''une proposition de loi d''une autre députée : pas de position personnelle exprimée.'
+- url: https://votons-2027.fr/candidats/dupont-aignan/programme/immigration
+  title: votons-2027.fr, programme de Nicolas Dupont-Aignan, immigration
+  outcome: rejected
+  reason: Agrégateur, piste seulement ; non ouvert ; renvoie au site de Debout la France.
+- url: https://www.elyseescope.com/questions/nicolas-dupont-aignan-sante-2027
+  title: ÉlyséeScope, Nicolas Dupont-Aignan et la santé (2027)
+  outcome: rejected
+  reason: Agrégateur, piste seulement ; non ouvert.
+- url: https://www.elyseescope.com/questions/nicolas-dupont-aignan-education-2027
+  title: ÉlyséeScope, Nicolas Dupont-Aignan et l'éducation (2027)
+  outcome: rejected
+  reason: Agrégateur, piste seulement ; non ouvert.
+evidenceAdded:
+- nicolas-dupont-aignan-education-001
+- nicolas-dupont-aignan-education-002
+- nicolas-dupont-aignan-education-003
+- nicolas-dupont-aignan-environnement-001
+- nicolas-dupont-aignan-environnement-002
+- nicolas-dupont-aignan-immigration-001
+- nicolas-dupont-aignan-immigration-002
+- nicolas-dupont-aignan-immigration-003
+- nicolas-dupont-aignan-justice-001
+- nicolas-dupont-aignan-justice-002
+- nicolas-dupont-aignan-justice-003
+- nicolas-dupont-aignan-sante-001
+- nicolas-dupont-aignan-sante-002
+- nicolas-dupont-aignan-securite-001
+- nicolas-dupont-aignan-societe-001
+- nicolas-dupont-aignan-transport-001
+evidenceCorroborated:
+- nicolas-dupont-aignan-immigration-001
+- nicolas-dupont-aignan-immigration-002
+- nicolas-dupont-aignan-immigration-003
+- nicolas-dupont-aignan-environnement-001
+evidenceCorrected:
+- nicolas-dupont-aignan-environnement-001
+- nicolas-dupont-aignan-transport-001
+- nicolas-dupont-aignan-immigration-001
+- nicolas-dupont-aignan-immigration-002
+- nicolas-dupont-aignan-immigration-003
+- nicolas-dupont-aignan-sante-001
+- nicolas-dupont-aignan-education-001
+- nicolas-dupont-aignan-justice-001
+- nicolas-dupont-aignan-justice-002
+duplicatesAvoided:
+- evidence: nicolas-dupont-aignan-sante-001
+  note: 'La même mesure (bourse contre installation en zone sous-dotée) figure dans le chiffrage 2022 : ajoutée en corroboration, pas en preuve distincte.'
+- evidence: nicolas-dupont-aignan-immigration-002
+  note: 'Les livrets PDF de 2026 reprennent les pages projet déjà enregistrées : ajoutés en corroboration, pas en preuves distinctes.'
+verified:
+- Toutes les citations VERIFIED_QUOTE retrouvées mot pour mot dans les textes en cache des sources du registre (contrôle de pnpm data:validate).
+toVerify:
+- 'nicolas-dupont-aignan-transport-001 : soutien à l''objectif (fret ferroviaire massif) sans instrument de subvention ; QUALIFIED_SUPPORT à confirmer à la relecture.'
+- 'nicolas-dupont-aignan-environnement-001 et -002 : texte de 2018 favorable à la taxe carbone sur les importations, page agriculture 2026 critique le MACF sur les engrais ; contradiction non résolue, arbitrage
+  humain.'
+- 'Les propos oraux (radio, télévision) n''ont pas été écoutés : aucun entretien audio exploité.'
+contradictions:
+- evidence:
+  - nicolas-dupont-aignan-environnement-001
+  - nicolas-dupont-aignan-environnement-002
+  note: 'La proposition de loi de 2018 (article 6) soumet les importations à une taxe carbone ; la page agriculture 2026 cite le MACF (taxe sur les engrais, jusqu''à 400 € la tonne) parmi les contraintes
+    qui menacent les exploitations. Pas d''explication fiable (instrument national contre mécanisme européen, effet sur les engrais seulement ?) : contradiction non résolue.'
+gaps:
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: immigration
+  question: immigration-titre-sejour-longue-duree
+  note: 'Requêtes : « Dupont-Aignan "titre de séjour" "carte de résident" Debout la France livret immigration 2026 » ; « site:assemblee-nationale.fr Dupont-Aignan amendement titre de séjour carte de résident
+    projet de loi immigration ». Aucune prise de position sur la facilité d''obtenir un titre de séjour de longue durée ou une carte de résident : le livret et le projet immigration 2026 parlent de suspension
+    du regroupement familial, de régularisation interdite, de retrait du titre pour les étrangers condamnés et de naturalisation après 10 ans, pas de titre de longue durée ; aucun amendement de Nicolas
+    Dupont-Aignan retrouvé dans les dossiers de l''Assemblée sur les titres de séjour.'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: sante
+  question: sante-centres-sante-publics
+  note: 'Requêtes : « Dupont-Aignan centres de santé municipaux médecins salariés déserts médicaux » ; « Dupont-Aignan maisons de santé hôpital par département médecins salariés fonctionnaires santé programme
+    2027 ». Seules mesures retrouvées : un établissement de santé (hôpital, maternité) par département, des maisons et camions de santé (chiffrage 2022) et une bourse contre installation en zone sous-dotée
+    ; aucune mention de centres de santé publics ni de médecins salariés dans le projet santé ni dans les articles du Quotidien du médecin lus (titres) ; ÉlyséeScope (agrégateur) non ouvert.'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: sante
+  question: sante-hausse-franchises-medicales
+  note: 'Requêtes : « Dupont-Aignan franchises médicales » ; « Dupont-Aignan PLFSS franchises médicales doublement vote OR amendement ». Aucune prise de position sur le niveau des franchises : la question
+    écrite n° 71911 (2010, homéopathie) mentionne la franchise de 0,50 euro sans se prononcer, le projet santé critique la baisse du remboursement des médicaments ; aucun amendement ou vote de Nicolas Dupont-Aignan
+    sur les franchises trouvé (il n''est plus député depuis 2024, les PLFSS 2025-2026 sont donc sans lui).'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: agriculture
+  question: agriculture-pesticides-moitie-2030
+  note: 'Requêtes : « Dupont-Aignan pesticides réduire glyphosate néonicotinoïdes loi Duplomb vote » ; « Dupont-Aignan agriculture produits phytosanitaires interdire importations normes pesticides agriculteurs
+    "Dupont-Aignan" » ; « "Dupont-Aignan" agriculteurs pesticides "glyphosate" OR "phytosanitaires" entretien FNSEA Mercosur normes ». Aucune déclaration, aucun amendement ni vote de Nicolas Dupont-Aignan
+    sur la réduction de moitié des pesticides ; le projet agriculture 2026 veut « la fin du pacte vert européen » et des normes miroirs aux frontières sans chiffrer l''usage des pesticides, et la question
+    orale n° 653 (2024) dénonce les normes écologiques imposées aux agriculteurs face aux importations (lue, non retenue).'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: agriculture
+  question: agriculture-retenues-eau-irrigation
+  note: 'Requêtes : « Dupont-Aignan bassines retenues d''eau irrigation agriculteurs Sainte-Soline » ; « Dupont-Aignan sécheresse stockage de l''eau agriculteurs réserves collinaires irrigation question
+    écrite ». Aucune prise de position sur les retenues d''eau ou bassines : les 15 mesures du projet agriculture 2026 ne mentionnent ni irrigation ni stockage de l''eau ; aucune question écrite ni amendement
+    de Nicolas Dupont-Aignan sur le sujet retrouvé dans les résultats.'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: securite
+  question: securite-recepisse-controles-identite
+  note: 'Requêtes : « Dupont-Aignan récépissé contrôle d''identité contrôles au faciès police » ; « Dupont-Aignan police contrôles d''identité traçabilité attestation de contrôle amendement proposition
+    de loi ». Aucune prise de position sur un récépissé de contrôle d''identité ; le seul texte retrouvé (amendement n° 433, janvier 2022, projet de loi sur la crise sanitaire) réserve les contrôles d''identité
+    aux forces de l''ordre, sans lien avec le récépissé ; le projet sécurité 2026 n''évoque pas les contrôles d''identité.'
+- kind: NOT_FOUND
+  personality: nicolas-dupont-aignan
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  note: 'Requêtes : « Dupont-Aignan voile mineures espace public interdire fillettes proposition de loi » ; « Dupont-Aignan interdire le voile dans l''espace public burqa islam voile loi séparatisme position
+    » ; « "Dupont-Aignan" voile islamique interdit espace public 2026 Debout la France laïcité mosquées proposition ». Aucune prise de position sur l''interdiction du voile pour les mineures dans l''espace
+    public ni sur le voile dans l''espace public en général ; les seuls propos retrouvés sont de 2017 (charte aux imams : pas d''obligation du voile) et la proposition de loi n° 2167 (Wauquiez, 2025) ne
+    mentionne pas Nicolas Dupont-Aignan ; le projet immigration 2026 interdit les signes religieux visibles dans le service public, pas dans l''espace public.'
+- kind: NO_PERSONAL_POSITION
+  personality: nicolas-dupont-aignan
+  theme: immigration
+  question: immigration-denoncer-accord-franco-algerien-1968
+  evidence:
+  - nicolas-dupont-aignan-immigration-002
+  note: 'Requêtes : « Dupont-Aignan accord franco-algérien 1968 dénoncer Algérie » ; « Dupont-Aignan 1968 Algériens accord "Dupont-Aignan" Sud Radio Algérie visas laissez-passer consulaires » ; « "Dupont-Aignan"
+    "accords de 1968" Algérie dénonciation immigration algérienne régime dérogatoire ». Seule une mesure voisine est retrouvée (« supprimer le régime d''exception accordé aux Algériens » en matière de regroupement
+    familial, projet immigration 2026 et livret du 3 mars 2026) sans mention de l''accord de 1968 ; les résolutions de dénonciation (RN, LR, UDR) ne comptent pas Nicolas Dupont-Aignan parmi leurs signataires
+    dans les résultats ; l''entretien Sud Radio du 18 mai 2026 évoque la visite de Gérald Darmanin à Alger sans citer l''accord.'
+- kind: NO_PERSONAL_POSITION
+  personality: nicolas-dupont-aignan
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  evidence:
+  - nicolas-dupont-aignan-immigration-003
+  note: 'Requêtes : « Dupont-Aignan logements sociaux priorité Français préférence nationale » ; « Dupont-Aignan HLM logement social Français d''abord étrangers attribution amendement OR proposition ».
+    Seule une priorité d''attribution aux familles avec enfants « selon des critères de stabilité et d''ancienneté en France » est retrouvée (projet famille, livret du 2 janvier 2026) ; aucune proposition
+    réservant ou priorisant les logements sociaux aux Français, les résultats ne l''attribuant qu''à Marine Le Pen et à d''autres députés.'
+- kind: NO_PERSONAL_POSITION
+  personality: nicolas-dupont-aignan
+  theme: sante
+  question: sante-regulation-installation-medecins
+  evidence:
+  - nicolas-dupont-aignan-sante-001
+  - nicolas-dupont-aignan-sante-002
+  note: 'Requêtes : « Dupont-Aignan régulation installation médecins liberté d''installation zones surdotées » ; « Dupont-Aignan proposition de loi Garot régulation installation médecins vote ». Seuls sont
+    retrouvés une bourse contre installation en zone sous-dotée (projet santé et chiffrage 2022, sante-001, sans régulation des zones bien dotées) et, de 2011, un titre du Quotidien du médecin (« veut limiter
+    la liberté d''installation », sante-002) dont la suite est réservée aux abonnés ; Nicolas Dupont-Aignan n''est plus député et ne figure pas dans les débats sur la proposition de loi Garot de 2025.'
+- kind: PRIMARY_INACCESSIBLE
+  personality: nicolas-dupont-aignan
+  theme: sante
+  question: sante-regulation-installation-medecins
+  evidence:
+  - nicolas-dupont-aignan-sante-002
+  note: 'Requêtes : « Dupont-Aignan régulation installation médecins liberté d''installation zones surdotées » ; « Dupont-Aignan proposition de loi Garot régulation installation médecins vote ». Article
+    du Quotidien du médecin du 18 mai 2011, introduction seule lisible, suite réservée aux abonnés, non contournée : la portée de la limitation de la liberté d''installation n''est pas établie.'
+- kind: NO_PERSONAL_POSITION
+  personality: nicolas-dupont-aignan
+  theme: education
+  question: education-postes-baisse-demographique
+  evidence:
+  - nicolas-dupont-aignan-education-003
+  note: 'Requêtes : « Dupont-Aignan suppression postes enseignants baisse démographique élèves budget Éducation nationale » ; « Dupont-Aignan classes surchargées fermetures de classes professeurs recrutement
+    programme éducation 2027 effectifs enseignants ». Seule une mesure sur les regroupements pédagogiques et la fermeture mécanique de classes rurales est retrouvée (projet équilibre du territoire 2026)
+    ; aucune prise de position sur le nombre de postes d''enseignants face à la baisse démographique, le projet éducation proposant une hausse de 15 % des salaires nets et un recrutement de professeurs
+    des écoles scientifiques ; ÉlyséeScope (agrégateur) évoque une baisse des effectifs par classe, non ouvert.'
+- kind: NO_PERSONAL_POSITION
+  personality: nicolas-dupont-aignan
+  theme: justice
+  question: justice-comparution-immediate-mineurs
+  evidence:
+  - nicolas-dupont-aignan-justice-002
+  note: 'Requêtes : « Dupont-Aignan mineurs de 16 ans comparution immédiate majorité pénale justice des mineurs » ; « Dupont-Aignan jeunes délinquants jugés comme des adultes 16 ans comparution immédiate
+    émeutes juillet 2023 » ; « "Dupont-Aignan" mineurs délinquants "comparution immédiate" OR "majorité pénale" Debout la France proposition 2024 2025 ». Seule une mesure voisine est retrouvée (« Baisser
+    la majorité pénale à 16 ans » et abrogation de l''ordonnance de 1945, projet justice 2026) sans mention de la comparution immédiate ; l''article 4 de la proposition de loi Attal-Terlier (comparution
+    immédiate pour les mineurs d''au moins 16 ans) est cité sans lien avec Nicolas Dupont-Aignan, et une question de la XIe législature sur la majorité pénale (non ouverte) est trop ancienne.'
+- kind: CONTRADICTORY_SOURCES
+  personality: nicolas-dupont-aignan
+  theme: environnement
+  question: environnement-taxe-carbone-importations
+  evidence:
+  - nicolas-dupont-aignan-environnement-001
+  - nicolas-dupont-aignan-environnement-002
+  note: 'Requêtes : « Dupont-Aignan taxe carbone aux frontières mécanisme d''ajustement carbone » ; « Dupont-Aignan taxe sur les importations empreinte carbone produits importés frontières environnement
+    2027 ». La proposition de loi de 2018 (article 6) taxe les importations selon leur empreinte carbone (environnement-001) alors que la page agriculture 2026 présente le MACF européen sur les engrais
+    comme une contrainte menaçant les exploitations (environnement-002) ; aucun propos de Nicolas Dupont-Aignan sur la taxe carbone aux frontières retrouvé entre les deux ; contradiction non résolue.'
+signals: []

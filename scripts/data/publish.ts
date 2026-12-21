@@ -180,6 +180,7 @@ async function main(argv: string[]): Promise<number> {
   }
   for (const w of r.warnings) warn(w);
   info(`Version ${r.version} publiée (${r.files.length} fichiers) ; registre mis à jour.`);
+  info(`À faire : ajouter l'entrée de la version ${r.version} à data/corpus/journal.yaml (docs/rituel-hebdomadaire.md, étape 5), sinon pnpm data:validate échoue.`);
   return 0;
 }
 

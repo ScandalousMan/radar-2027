@@ -1,0 +1,1296 @@
+id: 2026-12-05-coeur-delphine-batho-lot-1
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission déléguée par l''orchestrateur (spec 010, banque cœur, lot 1), reprise d''une mission interrompue : mode PERSONALITY limité aux
+  89 questions cœur ouvertes de Delphine Batho (fichier scratchpad lot1/delphine-batho.md). Exploiter d''abord les 20 sources enregistrées par
+  le premier chercheur (dont les requêtes sont perdues et ne sont pas reconstituées ici), puis chercher des prises de position personnelles ;
+  preuves de position (VERIFIED_QUOTE de qualité A si possible) ou lacunes qualifiées. Aucune écriture dans personnalites.yaml, signalements.yaml,
+  positions, questions ni candidates.'
+startedAt: '2026-12-05'
+completedAt: '2026-12-05'
+state: completed
+interruption: "Dernier passage : les 14 paires restantes sont traitées (2 preuves, 12 lacunes) ; les 89 paires ont désormais une preuve ou une lacune. Limite : budget de recherche web épuisé en fin de passage (vote 2014 sur l'individualisation des peines non recherché, exploration web de la fin non extensible) ; recherches sans SENAT ni audiovisuel."
+scope:
+  personalities:
+  - delphine-batho
+  themes:
+  - immigration
+  - economie
+  - international
+  - justice
+  - fiscalite
+  - energie
+  - societe
+  - travail
+  - defense
+  - democratie
+  - education
+  - securite
+  - environnement
+  - institutions
+  - numerique
+  - sante
+  - transport
+  - agriculture
+  questions:
+  - immigration-regularisation-metiers-tension
+  - immigration-supprimer-droit-du-sol
+  - immigration-regroupement-familial-ressources
+  - immigration-ame-soins-urgents
+  - immigration-asile-examen-hors-europe-v2
+  - immigration-condamnes-perte-titre-sejour
+  - immigration-prestations-duree-residence
+  - immigration-amende-sejour-irregulier
+  - immigration-titre-sejour-longue-duree
+  - immigration-visas-professions-qualifiees-v2
+  - immigration-voies-legales-travail-ue
+  - immigration-vote-local-etrangers-v2
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - economie-baisse-depense-publique
+  - economie-participations-etat-industrie
+  - economie-prix-energie-reglementes
+  - economie-alleger-regles-entreprises
+  - economie-supprimer-agences-etat
+  - economie-controle-rachats-etrangers
+  - economie-reduire-nombre-fonctionnaires
+  - economie-nationaliser-arcelormittal
+  - economie-privatiser-audiovisuel-public
+  - international-primaute-loi-nationale-v2
+  - international-renegocier-traites-competences
+  - international-aide-developpement-0-7
+  - international-quitter-commandement-otan
+  - international-reconnaissance-etat-palestine
+  - international-sortir-marche-europeen-electricite
+  - international-utiliser-avoirs-russes-geles
+  - justice-arret-construction-prisons
+  - justice-courtes-peines-alternatives
+  - justice-supprimer-reductions-automatiques
+  - justice-comparution-immediate-mineurs
+  - justice-peines-minimales-recidive
+  - justice-majorite-penale-16-ans
+  - justice-sanction-financiere-parents
+  - fiscalite-reduire-droits-succession
+  - fiscalite-baisse-prelevements-obligatoires
+  - fiscalite-impot-fortune-retabli
+  - fiscalite-baisse-impot-societes
+  - fiscalite-reduire-allegements-cotisations
+  - fiscalite-supprimer-impots-production
+  - energie-reduire-part-nucleaire
+  - energie-accelerer-eolien-terrestre
+  - energie-nouveaux-reacteurs-au-dela-epr2
+  - energie-petits-reacteurs-modulaires
+  - energie-supprimer-aides-solaire-eolien
+  - societe-uniforme-ecole-publique
+  - societe-aide-active-a-mourir
+  - societe-signes-religieux-universite
+  - societe-interdire-voile-mineures-espace-public
+  - societe-signes-religieux-competitions-sportives
+  - travail-durcir-indemnisation-chomage
+  - travail-retraite-au-dela-64-ans
+  - travail-retraite-capitalisation
+  - travail-smic-au-dela-inflation
+  - travail-duree-travail-accord-entreprise
+  - defense-reduire-budget-armees
+  - defense-armes-ukraine
+  - defense-renoncer-modernisation-dissuasion
+  - defense-dissuasion-protection-europe-v2
+  - democratie-referendum-exceptionnel
+  - democratie-referendum-initiative-citoyenne
+  - democratie-champ-referendum-inchange
+  - democratie-referendum-politique-immigration
+  - education-salaires-enseignants-15-pourcent
+  - education-universite-sans-selection
+  - education-postes-baisse-demographique
+  - education-groupes-de-niveau-college
+  - securite-hausse-effectifs-police
+  - securite-pouvoirs-polices-municipales
+  - securite-reconnaissance-faciale-police
+  - securite-recepisse-controles-identite
+  - environnement-supprimer-zfe
+  - environnement-taxe-carbone-importations
+  - environnement-calendrier-logements-mal-isoles
+  - institutions-proportionnelle-legislatives
+  - institutions-supprimer-senat
+  - institutions-autonomie-fiscale-collectivites
+  - numerique-logiciels-libres-administration
+  - numerique-taxe-plateformes
+  - numerique-donnees-sante-hebergeurs-europeens
+  - sante-hausse-franchises-medicales
+  - sante-production-publique-medicaments
+  - sante-centres-sante-publics
+  - transport-autoroutes-concedees-v2
+  - transport-concurrence-ferroviaire
+  - agriculture-prix-plancher-agricoles
+queries:
+- at: '2026-12-05'
+  query: 'lecture préalable : questions/*.yaml (énoncés des 89 paires), positions/delphine-batho.yaml (11 positions relues, aucune sur les 89
+    paires), sources/delphine-batho.yaml (20 sources enregistrées par un premier chercheur dont les requêtes sont perdues, non reconstituées),
+    preuves/delphine-batho.yaml (1 preuve CANDIDACY), journaux et signalements existants'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-05'
+  query: lecture du texte brut en cache des sources du registre (programme delphinebatho.fr, Reporterre 2021 et 2026, audition 2023, scrutins,
+    amendements, question écrite, PPL 768, pages « en actes », Objectif Gard) puis grep par question sur les 89 paires
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-05'
+  query: Delphine Batho ZFE zones à faibles émissions suppression vote Assemblée (environnement-supprimer-zfe)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'https://www.assemblee-nationale.fr/dyn/16/amendements/0257/AN/9.pdf (amendement n° 9, PPL n° 257 ZFE : Batho non signataire)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: https://www.assemblee-nationale.fr/dyn/16/amendements/0257/CION-DVP/CD2.pdf (amendement CD2 signé par Mme Batho ; enregistré par data:source
+    fetch)
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: Delphine Batho scrutin proportionnelle élections législatives proposition de loi (institutions-proportionnelle-legislatives)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: lecture complète du site delphinebatho.fr via l'API WordPress (76 articles + pages priorités et « en actes »), grep par mots-clés des
+    70 énoncés restants (immigration, nationalité, séjour, éolien, nucléaire, OTAN, Palestine, Ukraine, référendum, proportionnelle, Sénat, police,
+    prison, justice, mineurs, voile, laïcité, uniforme, retraite, SMIC, salaire, fonctionnaire, dépense publique, impôt, succession, audiovisuel,
+    ArcelorMittal, numérique, plateforme, médicament, franchise, autoroute, ferroviaire, prix plancher, université, enseignant, dissuasion, traité,
+    aide au développement, logiciel libre) ; toutes les 70 questions
+  category: PERSONAL_SITE
+  tool: curl
+- at: '2026-12-05'
+  query: grep des 37 sources du registre de Mme Batho (texte en cache) sur les mêmes mots-clés ; toutes les 70 questions restantes
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-05'
+  query: Delphine Batho éoliennes saturation paysage proposition de loi refus projet éolien (energie-accelerer-eolien-terrestre)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: '"Batho" éolien terrestre "saturation visuelle" amendement loi accélération énergies renouvelables (energie-accelerer-eolien-terrestre)'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendements CD597, CD930, CD128, CD179, CE1207 au PJL n° 443 (accélération des énergies renouvelables) : signataires lus dans les PDF
+    (energie-accelerer-eolien-terrestre)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: Delphine Batho avoirs russes gelés Ukraine (international-utiliser-avoirs-russes-geles)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: proposition de résolution n° 2225 (avoirs russes gelés), PDF intégral lu ; texte adopté n° 70 et scrutin n° 988 (résolution européenne
+    soutien à l'Ukraine) lus (international-utiliser-avoirs-russes-geles ; defense-armes-ukraine)
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: Delphine Batho reconnaissance faciale (securite-reconnaissance-faciale-police)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendement n° 943 (Sécurité globale, drones) et amendement n° 12 (PPLC 1322) ; PPL n° 1317 interdiction de la reconnaissance faciale
+    : signataires lus (securite-reconnaissance-faciale-police)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: amendement "Mme Batho" récépissé contrôles d'identité discriminatoires (securite-recepisse-controles-identite)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendements n° 812, 563, 822, 1132 (LOPMI n° 436), CL340 et CL661 (PPL 343), CL72 (PPL 2464) : signataires lus (securite-recepisse-controles-identite)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: amendement "Mme Batho" Parcoursup université sélection inscription bacheliers (education-universite-sans-selection)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendements n° 109, 110, 113 (PJL orientation et réussite des étudiants n° 446) : signataires lus (education-universite-sans-selection)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: amendement "Mme Batho" aide publique au développement 0,7 % revenu national brut (international-aide-developpement-0-7)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendements n° AE508 (PJL 3699) et n° 440 (PJL 3887) : signataires lus (international-aide-developpement-0-7)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: amendement "Mme Batho" impôts de production CVAE suppression (fiscalite-supprimer-impots-production)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendement n° I-2066 (PLF 2021) : signataires et texte lus (fiscalite-supprimer-impots-production)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: Delphine Batho autoroutes concessions privatisation barrages SNCF concurrence ferroviaire (transport-autoroutes-concedees-v2 ; transport-concurrence-ferroviaire)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: https://www.lyoncapitale.fr/?p=93253 (Batho compare les barrages aux autoroutes, 17 octobre 2014) ; enregistré (transport-autoroutes-concedees-v2)
+  category: REGIONAL_MEDIA
+  tool: curl
+- at: '2026-12-05'
+  query: Delphine Batho dépense publique baisse réduction nombre de fonctionnaires agences de l'État suppression entretien (economie-baisse-depense-publique
+    ; economie-reduire-nombre-fonctionnaires ; economie-supprimer-agences-etat)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" agences opérateurs de l'État suppression normes entreprises simplification allègement (economie-supprimer-agences-etat
+    ; economie-alleger-regles-entreprises)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: audition de Mme Batho du 9 février 2023 (compte rendu n° 42, texte en cache), passage sur la DGEC et le non-remplacement d'un départ
+    à la retraite sur deux (economie-reduire-nombre-fonctionnaires)
+  category: ASSEMBLEE_NATIONALE
+  tool: read
+- at: '2026-12-05'
+  query: Delphine Batho droit du sol nationalité supprimer (immigration-supprimer-droit-du-sol)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: site:delphinebatho.fr droit du sol immigration régularisation (immigration-supprimer-droit-du-sol)
+  category: PERSONAL_SITE
+  tool: web_search
+- at: '2026-12-05'
+  query: PPLC n° 1374 (droit du sol, signataires), scrutins n° 695, 708 (PPL Mayotte, nationalité) lus (immigration-supprimer-droit-du-sol)
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: Delphine Batho aide médicale d'État AME (immigration-ame-soins-urgents)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho AME accord franco-algérien logement social préférence nationale déclaration (immigration-ame-soins-urgents ; immigration-denoncer-accord-franco-algerien-1968
+    ; immigration-francais-prioritaires-logement-social)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho accord franco-algérien 1968 (immigration-denoncer-accord-franco-algerien-1968)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" logement social attribution priorité nationale ressortissants français (immigration-francais-prioritaires-logement-social)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho regroupement familial titre de séjour prestations sociales étrangers résidence amende séjour irrégulier (immigration-regroupement-familial-ressources
+    ; immigration-prestations-duree-residence ; immigration-amende-sejour-irregulier ; immigration-titre-sejour-longue-duree)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" regroupement familial conditions de ressources prestations non contributives résidence délit de séjour irrégulier
+    titre de séjour pluriannuel (immigration-regroupement-familial-ressources ; immigration-prestations-duree-residence ; immigration-amende-sejour-irregulier
+    ; immigration-titre-sejour-longue-duree)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" asile étrangers condamnés titre de séjour vote local étrangers voies légales visas travail projet de loi immigration
+    (immigration-asile-examen-hors-europe-v2 ; immigration-condamnes-perte-titre-sejour ; immigration-vote-local-etrangers-v2 ; immigration-voies-legales-travail-ue
+    ; immigration-visas-professions-qualifiees-v2)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho immigration asile centres hors Union européenne étrangers condamnés vote des étrangers élections locales visas voies légales
+    travail (immigration-asile-examen-hors-europe-v2 ; immigration-condamnes-perte-titre-sejour ; immigration-vote-local-etrangers-v2 ; immigration-voies-legales-travail-ue
+    ; immigration-visas-professions-qualifiees-v2)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho reconnaissance État de Palestine (international-reconnaissance-etat-palestine)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho Palestine Israël Gaza reconnaissance Macron réaction (international-reconnaissance-etat-palestine)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho OTAN commandement intégré (international-quitter-commandement-otan)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" dissuasion nucléaire modernisation loi de programmation militaire arsenal Palestine OTAN commandement intégré
+    (international-quitter-commandement-otan ; defense-renoncer-modernisation-dissuasion ; defense-dissuasion-protection-europe-v2 ; international-reconnaissance-etat-palestine)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho dissuasion nucléaire européenne (defense-renoncer-modernisation-dissuasion ; defense-dissuasion-protection-europe-v2)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho ArcelorMittal nationalisation (economie-nationaliser-arcelormittal)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'scrutin public n° 4438 (27 novembre 2025, PPL nationalisation d''ArcelorMittal France, ensemble) : liste nominative lue, nom de Mme
+    Batho absent ; PPL n° 1537 : signataires lus (economie-nationaliser-arcelormittal)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: Delphine Batho audiovisuel public privatisation (economie-privatiser-audiovisuel-public)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho France Télévisions Radio France audiovisuel public budget défense indépendance (economie-privatiser-audiovisuel-public)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho référendum d'initiative citoyenne (democratie-referendum-initiative-citoyenne)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" ou "Delphine Batho" référendum article 11 Constitution révision référendum initiative partagée (democratie-referendum-initiative-citoyenne
+    ; democratie-referendum-exceptionnel ; democratie-champ-referendum-inchange ; democratie-referendum-politique-immigration)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: 'PPLC n° 2260 (RIC délibératif) : signataires lus (democratie-referendum-initiative-citoyenne)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: Delphine Batho référendum immigration référendum exceptionnel champ du référendum Constitution VIe République présidentialisme (democratie-referendum-politique-immigration
+    ; democratie-referendum-exceptionnel ; democratie-champ-referendum-inchange)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho police municipale pouvoirs polices municipales (securite-pouvoirs-polices-municipales)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho effectifs police gendarmerie hausse recrutements policiers polices municipales pouvoirs (securite-pouvoirs-polices-municipales
+    ; securite-hausse-effectifs-police)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'PPL n° 236 (compétences judiciaires des polices municipales) : signataires lus (securite-pouvoirs-polices-municipales)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: Delphine Batho prison surpopulation carcérale places de prison construction (justice-arret-construction-prisons)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" peines de prison courtes alternatives à l'incarcération construction établissements pénitentiaires (justice-arret-construction-prisons
+    ; justice-courtes-peines-alternatives)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho peines planchers récidive réductions de peine automatiques majorité pénale 16 ans comparution immédiate mineurs (justice-peines-minimales-recidive
+    ; justice-supprimer-reductions-automatiques ; justice-majorite-penale-16-ans ; justice-comparution-immediate-mineurs)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" mineurs délinquants parents sanction justice des mineurs code de la justice pénale (justice-comparution-immediate-mineurs
+    ; justice-majorite-penale-16-ans ; justice-sanction-financiere-parents)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" droits de succession donation (fiscalite-reduire-droits-succession)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" impôt sur les sociétés taux baisse prélèvements obligatoires projet de loi de finances (fiscalite-baisse-impot-societes
+    ; fiscalite-baisse-prelevements-obligatoires)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho impôt sur les sociétés droits de succession prélèvements obligatoires baisse impôts entreprises écologiste fiscalité (fiscalite-baisse-impot-societes
+    ; fiscalite-reduire-droits-succession ; fiscalite-baisse-prelevements-obligatoires)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho EPR petits réacteurs modulaires SMR nouveaux réacteurs nucléaire position (energie-petits-reacteurs-modulaires)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendement "Mme Batho" petits réacteurs modulaires nucléaire financement nouveaux réacteurs EPR2 programmation énergie climat (energie-petits-reacteurs-modulaires)
+    ; amendement n° CE388 lu : Mme Batho non signataire'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho voile mineures interdiction signes religieux laïcité entretien (societe-interdire-voile-mineures-espace-public ; societe-signes-religieux-universite)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" laïcité signes religieux sportifs compétitions uniforme école étudiants université voile (societe-signes-religieux-universite
+    ; societe-interdire-voile-mineures-espace-public ; societe-signes-religieux-competitions-sportives ; societe-uniforme-ecole-publique)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: 'PPL n° 2167 (interdire le voilement des mineures dans l''espace public) : signataires lus (societe-interdire-voile-mineures-espace-public)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: Delphine Batho SMIC augmentation salaires entretien (travail-smic-au-dela-inflation)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho retraite par capitalisation fonds de pension retraites âge légal 64 ans position (travail-retraite-capitalisation)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho 35 heures durée du travail accord d'entreprise SMIC retraite capitalisation écologiste (travail-duree-travail-accord-entreprise
+    ; travail-smic-au-dela-inflation ; travail-retraite-capitalisation)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" durée légale du travail 35 heures accord d'entreprise salaire minimum (travail-duree-travail-accord-entreprise
+    ; travail-smic-au-dela-inflation)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho taxe plateformes numériques GAFAM logiciels libres souveraineté numérique (numerique-taxe-plateformes ; numerique-logiciels-libres-administration)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" taxe services numériques GAFAM (numerique-taxe-plateformes)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho Health Data Hub données de santé hébergeur souverain européen logiciels libres administration (numerique-donnees-sante-hebergeurs-europeens
+    ; numerique-logiciels-libres-administration)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "présenté par" "Mme Batho" franchises médicales (sante-hausse-franchises-medicales)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" PLFSS 2026 franchises médicales doublement (sante-hausse-franchises-medicales)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" médicaments production publique pôle public du médicament pénurie (sante-production-publique-medicaments)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho franchises médicales hausse médicaments essentiels production publique pôle public (sante-hausse-franchises-medicales
+    ; sante-production-publique-medicaments)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendement "Mme Batho" ouverture à la concurrence ferroviaire SNCF TER voyageurs autoroutes concessions (transport-concurrence-ferroviaire)
+    ; amendements CD154, CD169 (PJL pacte ferroviaire n° 764) lus : Mme Batho non signataire'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho prix planchers agricoles agriculteurs prix garantis loi Egalim (agriculture-prix-plancher-agricoles)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'proposition de loi prix planchers agricoles Pochon signataires Batho garantir revenu agriculteurs (agriculture-prix-plancher-agricoles)
+    ; PPL n° 2231 lue : Mme Batho non signataire'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho Union européenne primauté droit européen renégocier traités souveraineté (international-primaute-loi-nationale-v2 ; international-renegocier-traites-competences)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'https://votons-2027.fr/candidats/batho/programme/europe et /immigration : page d''un comparateur (piste seulement), 25 mesures reprises
+    de delphinebatho.fr, aucune mesure sur les traités, l''immigration ou le droit du sol'
+  category: CAMPAIGN_SITE
+  tool: curl
+- at: '2026-12-05'
+  query: Delphine Batho suppression du Sénat bicamérisme proportionnelle législatives Sénat réforme institutions (institutions-supprimer-senat)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho Sénat supprimer proportionnelle référendum constitution (institutions-supprimer-senat)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: Delphine Batho groupes de niveau collège choc des savoirs postes enseignants baisse démographique élèves (education-postes-baisse-demographique
+    ; education-groupes-de-niveau-college)
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: amendement "Mme Batho" enseignants rémunération revalorisation postes professeurs budget éducation (education-salaires-enseignants-15-pourcent
+    ; education-postes-baisse-demographique)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: 'Delphine Batho question écrite effectifs police gendarmerie suppression de postes 2010 2011 (securite-hausse-effectifs-police)'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'questions écrites n° 68600 et 109369 (personnels administratifs police, CRS), questions au Gouvernement n° 3077, 3462, 2942 (effectifs police et gendarmerie) : auteure et texte lus dans les PDF (securite-hausse-effectifs-police)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: 'Delphine Batho loi Ciotti absentéisme scolaire suppression allocations familiales vote 2010 (justice-sanction-financiere-parents)'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'scrutin n° 582 du 29 juin 2010 (ensemble de la proposition de loi visant à lutter contre l''absentéisme scolaire), liste nominative lue : Mme Batho parmi les votants contre (justice-sanction-financiere-parents)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: 'Delphine Batho parents mineurs délinquants responsabilité financière amende parents proposition (justice-sanction-financiere-parents)'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendement "Mme Batho" réductions de peine crédits de réduction automatique OR "courtes peines" OR "peines alternatives" OR "mineurs délinquants" parents (justice-courtes-peines-alternatives ; justice-supprimer-reductions-automatiques ; justice-sanction-financiere-parents)'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: 'Delphine Batho prison peines alternatives courtes peines surpopulation carcérale réductions de peine (justice-courtes-peines-alternatives ; justice-supprimer-reductions-automatiques)'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendements 17e législature n° 0628/AN/18, 0448/CION_LOIS/CL22, 0628/AN/39 (mineurs délinquants et parents) : signataires lus, Mme Batho absente (justice-sanction-financiere-parents ; justice-courtes-peines-alternatives)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: 'Delphine Batho peines planchers récidive loi 2007 vote Batho députée (justice-peines-minimales-recidive)'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'https://www.conseil-constitutionnel.fr/decision/2007/2007554DC.htm (décision 2007-554 DC, saisine par 60 députés dont Mme Batho, peines minimales en cas de récidive) ; enregistré (justice-peines-minimales-recidive)'
+  category: PARLIAMENTARY_ARCHIVES
+  tool: curl
+- at: '2026-12-05'
+  query: 'Delphine Batho uniforme à l''école obligatoire tenue unique (societe-uniforme-ecole-publique)'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'Delphine Batho signes religieux sportifs compétitions hijab interdiction proposition de loi sport laïcité (societe-signes-religieux-competitions-sportives)'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendement "Mme Batho" signes religieux sportifs compétitions sport laïcité OR uniforme école OR groupes de niveau (societe-signes-religieux-competitions-sportives ; societe-uniforme-ecole-publique ; education-groupes-de-niveau-college)'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendements 15e et 17e législature n° 4994/AN/1 (PPL sport), 2797/AN/332 (signes religieux sport) : signataires lus, Mme Batho absente (societe-signes-religieux-competitions-sportives)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: 'Delphine Batho données de santé hébergement Microsoft Health Data Hub souveraineté européen (numerique-donnees-sante-hebergeurs-europeens)'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendement "Mme Batho" données de santé hébergement "Health Data Hub" Cloud Act souveraineté (numerique-donnees-sante-hebergeurs-europeens)'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendements 0481/CSVIEECO/1207 et 1191/AN/1113 (souveraineté numérique, Cloud Act) : signataires lus, Mme Batho absente (numerique-donnees-sante-hebergeurs-europeens)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: 'Delphine Batho primauté du droit national droit européen renégociation traités européens souveraineté (international-primaute-loi-nationale-v2 ; international-renegocier-traites-competences)'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: '"Delphine Batho" "groupes de niveau" collège (education-groupes-de-niveau-college)'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: '"Delphine Batho" enseignants salaire revalorisation professeurs augmentation programme Génération écologie (education-salaires-enseignants-15-pourcent) ; page agrégateur votons-2027.fr/candidats/batho/programme/education lue comme piste seulement'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendements PLF 2023 n° II-1357 et II-995, PLF 2024 n° II-128, PLF 2025 n° II-1883 (mission Enseignement scolaire, rémunérations) : signataires lus, Mme Batho absente (education-salaires-enseignants-15-pourcent)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: '"Delphine Batho" simplification normes entreprises dépense publique "dépenses publiques" réduire déficit (economie-alleger-regles-entreprises ; economie-baisse-depense-publique)'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-05'
+  query: 'amendements PLF 2026 n° CF829, 1906C/AN/674, 2247/AN/2876, 0324C/AN/3974 (effectifs police et gendarmerie) : signataires lus, Mme Batho absente (securite-hausse-effectifs-police)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: '2026-12-05'
+  query: 'tentatives d''accès aux listes de scrutins de la 14e législature (loi relative à l''individualisation des peines, 2014) : pages introuvables ; budget de recherche web épuisé, vote 2014 non établi (justice-peines-minimales-recidive ; justice-courtes-peines-alternatives ; justice-supprimer-reductions-automatiques)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+categoriesExplored:
+- EXISTING_CORPUS
+- ASSEMBLEE_NATIONALE
+- NATIONAL_MEDIA
+- PERSONAL_SITE
+- CAMPAIGN_SITE
+- REGIONAL_MEDIA
+- PARLIAMENTARY_ARCHIVES
+categoriesNotExplored:
+- category: SENAT
+  reason: 'Budget d''usage limité : non lancé dans cette reprise (hors textes déjà en cache)'
+- category: FULL_INTERVIEWS
+  reason: 'Budget d''usage limité : non lancé dans cette reprise (hors textes déjà en cache)'
+- category: TV_RADIO_DEBATES
+  reason: 'Budget d''usage limité : non lancé dans cette reprise (hors textes déjà en cache)'
+- category: ORIGINAL_VIDEOS
+  reason: 'Budget d''usage limité : non lancé dans cette reprise (hors textes déjà en cache)'
+- category: SOCIAL_MEDIA
+  reason: 'Budget d''usage limité : non lancé dans cette reprise (hors textes déjà en cache)'
+exhaustive: false
+sourcesConsulted:
+- url: https://reporterre.net/Delphine-Batho-Je-ne-multiplie-pas-les-candidatures-a-gauche-je-suis-la-seule-candidate-de-l-ecologie
+  title: 'Delphine Batho : « Je ne multiplie pas les candidatures à gauche, je suis la seule candidate de l’écologie » (Reporterre)'
+  outcome: retained
+  source: delphine-batho-reporterre-2026-10
+- url: https://reporterre.net/Delphine-Batho-La-decroissance-est-le-seul-projet-politique-reellement-alternatif
+  title: 'Delphine Batho : « La décroissance est le seul projet politique réellement alternatif » (Reporterre, primaire écologiste 2021)'
+  outcome: retained
+  source: delphine-batho-reporterre-2021-09
+- url: https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/ceindener/l16ceindener2223042_compte-rendu.pdf
+  title: Commission d'enquête sur la perte de souveraineté et d'indépendance énergétique de la France, audition de Mme Delphine Batho, 9 février
+    2023 (compte rendu n° 42)
+  outcome: retained
+  source: delphine-batho-audition-souverainete-energetique-2023-02
+- url: https://delphinebatho.fr/priorites/la-republique-terrestre/#premieres-propositions
+  title: La République terrestre, version complète avec les premières propositions (site de Delphine Batho, texte du contenu de la page)
+  outcome: retained
+  source: delphine-batho-priorite-republique-terrestre-complet
+- url: https://delphinebatho.fr/priorites/la-pleine-sante/#premieres-propositions
+  title: La pleine santé, version complète avec les premières propositions (site de Delphine Batho, texte du contenu de la page)
+  outcome: retained
+  source: delphine-batho-priorite-pleine-sante-complet
+- url: https://questions.assemblee-nationale.fr/dyn/17/scrutins/468#liste-des-votes
+  title: Scrutin public n° 468, amendement de suppression n° 4 de M. Sitzenstuhl à l'article 1er de la PPL d'abrogation de la retraite à 64 ans
+    (Assemblée nationale, analyse du scrutin, texte de la page)
+  outcome: retained
+  source: delphine-batho-an-scrutin-17-468-retraite-64
+- url: https://questions.assemblee-nationale.fr/dyn/17/scrutins/8280#liste-des-votes
+  title: Scrutin public n° 8280, ensemble de la PPL relative au droit à l'aide à mourir (lecture définitive) (Assemblée nationale, analyse du
+    scrutin, texte de la page)
+  outcome: retained
+  source: delphine-batho-an-scrutin-17-8280-aide-a-mourir-definitive
+- url: https://questions.assemblee-nationale.fr/dyn/17/scrutins/2107#liste-des-votes
+  title: Scrutin public n° 2107, ensemble de la PPL relative au droit à l'aide à mourir (première lecture) (Assemblée nationale, analyse du scrutin,
+    texte de la page)
+  outcome: retained
+  source: delphine-batho-an-scrutin-17-2107-aide-a-mourir-1re
+- url: https://questions.assemblee-nationale.fr/dyn/17/scrutins/7905#liste-des-votes
+  title: Scrutin public n° 7905, ensemble du projet de loi actualisant la programmation militaire 2024-2030 (texte de la CMP) (Assemblée nationale,
+    analyse du scrutin, texte de la page)
+  outcome: retained
+  source: delphine-batho-an-scrutin-17-7905-lpm-cmp
+- url: https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE4417.pdf
+  title: Question écrite n° 4417 de Mme Delphine Batho sur le projet d'arrêté modifiant le soutien au photovoltaïque sur bâtiments (Assemblée
+    nationale)
+  outcome: retained
+  source: delphine-batho-qe-4417-photovoltaique
+- url: https://www.assemblee-nationale.fr/dyn/17/amendements/0278/AN/3.pdf
+  title: Amendement n° 3 de suppression de l'article unique de la PPL « Réduire les contraintes énergétiques pesant sur l'offre locative » (groupe
+    Écologiste et social, Assemblée nationale)
+  outcome: retained
+  source: delphine-batho-am-0278-3-dpe-calendrier
+- url: https://www.assemblee-nationale.fr/dyn/17/amendements/1907/AN/303.pdf
+  title: Amendement n° 303 (Rect) après l'article 8 du PLFSS pour 2026, allègements généraux de cotisations (groupe Écologiste et social, Assemblée
+    nationale)
+  outcome: retained
+  source: delphine-batho-am-plfss-2026-303-allegements
+- url: https://www.assemblee-nationale.fr/dyn/17/amendements/2805/CION-SOC/AS1.pdf
+  title: Amendement n° AS1 de suppression de l'article unique du projet de loi sur l'avenant du 25 février 2026 à l'accord assurance chômage (groupe
+    Écologiste et social, Assemblée nationale)
+  outcome: retained
+  source: delphine-batho-am-2805-as1-assurance-chomage
+- url: https://www.assemblee-nationale.fr/dyn/17/amendements/3389/AN/38.pdf
+  title: Amendement n° 38 à la PPL « Contrôle réel des investissements étrangers en France » (groupe Écologiste et social, Assemblée nationale)
+  outcome: retained
+  source: delphine-batho-am-3389-38-investissements-etrangers
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/0257/CION-DVP/CD2.pdf
+  title: Amendement n° CD2 de suppression de l'article 2 de la PPL visant à supprimer les zones à faibles émissions mobilité (Écologiste - NUPES,
+    commission, Assemblée nationale)
+  outcome: retained
+  source: delphine-batho-amendement-n-cd2-de-suppression-de-l-article-2-de-la-ppl-vis
+- url: https://www.assemblee-nationale.fr/dyn/17/amendements/1907/AN/1665.pdf
+  title: 'Amendement n° 1665 (PLFSS 2026) : amendement LFI dont Mme Batho n''est pas signataire'
+  outcome: rejected
+  reason: 'Source enregistrée par le premier chercheur ; liste des signataires lue : Mme Batho n''en fait pas partie, aucune position personnelle'
+- url: https://www.assemblee-nationale.fr/17/pdf/propositions/pion0768.pdf
+  title: PPL n° 768, impôt plancher de 2 % (Eva Sas, Clémentine Autain et les membres du groupe)
+  outcome: rejected
+  reason: 'Mme Batho n''apparaît que dans la liste des membres du groupe ; impôt plancher sur les ultra-riches, instrument différent d''un impôt
+    sur la fortune rétabli : pas de preuve de position personnelle'
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/0257/AN/9.pdf
+  title: Amendement n° 9, PPL n° 257 (majorité présidentielle)
+  outcome: rejected
+  reason: Mme Batho non signataire ; amendement d'un autre groupe
+- url: https://www.assemblee-nationale.fr/dyn/16/textes/l16b2225_proposition-resolution.pdf
+  title: Proposition de résolution n° 2225 relative à l'utilisation des avoirs russes gelés au profit de l'effort de guerre et de la reconstruction
+    de l'Ukraine (Assemblée nationale, cosignée par Mme Batho)
+  outcome: retained
+  source: delphine-batho-proposition-de-resolution-n-2225-relative-a-l-utilisation-de
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/3527/AN/943.pdf
+  title: Amendement n° 943 (art. 22, PPL Sécurité globale) interdisant la reconnaissance faciale par drones (Assemblée nationale, cosigné par
+    Mme Batho)
+  outcome: retained
+  source: delphine-batho-amendement-n-943-art-22-ppl-securite-globale-interdisant-la
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/3699/CION_AFETR/AE508.pdf
+  title: 'Amendement n° AE508 (art. 1er, projet de loi de programmation lutte contre les inégalités mondiales) : objectif d''APD de 0,7 % du RNB
+    (Assemblée nationale, cosigné par Mme Batho)'
+  outcome: retained
+  source: delphine-batho-amendement-n-ae508-art-1er-projet-de-loi-de-programmation-lu
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/3887/AN/440.pdf
+  title: 'Amendement n° 440 (art. 1er, projet de loi de programmation lutte contre les inégalités mondiales) : objectif d''APD de 0,7 % du RNB
+    (Assemblée nationale, séance, cosigné par Mme Batho)'
+  outcome: retained
+  source: delphine-batho-amendement-n-440-art-1er-projet-de-loi-de-programmation-lutt
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/3360A/AN/2066.pdf
+  title: Amendement n° I-2066 (art. 3, PLF 2021) excluant les grandes entreprises de la baisse de CVAE (Assemblée nationale, cosigné par Mme Batho)
+  outcome: retained
+  source: delphine-batho-amendement-n-i-2066-art-3-plf-2021-excluant-les-grandes-entr
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/0443/CION-DVP/CD930.pdf
+  title: Amendement n° CD930 (suppression de l'article 1er CA, avis conforme des ABF pour l'éolien terrestre, projet de loi accélération des énergies
+    renouvelables) (Assemblée nationale, cosigné par Mme Batho)
+  outcome: retained
+  source: delphine-batho-amendement-n-cd930-suppression-de-l-article-1er-ca-avis-conf
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/0443/CION-DVP/CD597.pdf
+  title: Amendement n° CD597 (saturation visuelle, éolien terrestre, projet de loi accélération des énergies renouvelables) (Assemblée nationale,
+    première signataire Mme Batho)
+  outcome: retained
+  source: delphine-batho-amendement-n-cd597-saturation-visuelle-eolien-terrestre-proj
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/0446/AN/109.pdf
+  title: 'Amendement n° 109 (art. 1er, projet de loi orientation et réussite des étudiants) : exclusion de toute sélection à l''université (Assemblée
+    nationale, cosigné par Mme Batho)'
+  outcome: retained
+  source: delphine-batho-amendement-n-109-art-1er-projet-de-loi-orientation-et-reussi
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/0436/AN/812.pdf
+  title: 'Amendement n° 812 (art. 1er, rapport annexé, LOPMI) : traçabilité des contrôles d''identité (récépissé) (Assemblée nationale, cosigné
+    par Mme Batho)'
+  outcome: retained
+  source: delphine-batho-amendement-n-812-art-1er-rapport-annexe-lopmi-tracabilite-de
+- url: https://www.lyoncapitale.fr/?p=93253
+  title: Batho compare les barrages aux autoroutes (Lyon Capitale, invitée politique de Sud Radio)
+  outcome: retained
+  source: delphine-batho-batho-compare-les-barrages-aux-autoroutes-lyon-capitale-invi
+- url: https://questions.assemblee-nationale.fr/dyn/17/textes/l17t0070_texte-adopte-seance.pdf
+  title: Texte adopté n° 70, résolution européenne appelant au renforcement du soutien à l'Ukraine (Assemblée nationale, 12 mars 2025)
+  outcome: retained
+  source: delphine-batho-texte-adopte-n-70-resolution-europeenne-appelant-au-renforce
+- url: https://votons-2027.fr/candidats/batho/programme/europe
+  title: 'Programme Batho 2027 : 25 mesures GE, résumé (Votons)'
+  outcome: rejected
+  reason: 'comparateur citoyen (piste seulement) : les 25 mesures reprennent delphinebatho.fr, déjà en cache ; aucune mesure sur les traités,
+    le droit du sol ou l''immigration trouvée dans le texte récupéré'
+- url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b1537_proposition-loi.pdf
+  title: PPL n° 1537 nationalisation des sites sidérurgiques
+  outcome: rejected
+  reason: Mme Batho non signataire
+- url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b1317_proposition-loi.pdf
+  title: PPL n° 1317 interdiction de la reconnaissance faciale
+  outcome: rejected
+  reason: Mme Batho non signataire
+- url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b0236_proposition-loi.pdf
+  title: PPL n° 236 compétences judiciaires des polices municipales
+  outcome: rejected
+  reason: Mme Batho non signataire
+- url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b1374_proposition-loi.pdf
+  title: PPLC n° 1374 droit du sol
+  outcome: rejected
+  reason: Mme Batho non signataire
+- url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b2260_proposition-loi.pdf
+  title: PPLC n° 2260 RIC délibératif
+  outcome: rejected
+  reason: Mme Batho non signataire
+- url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b2167_proposition-loi.pdf
+  title: PPL n° 2167 interdire le voilement des mineures
+  outcome: rejected
+  reason: Mme Batho non signataire
+- url: https://www.assemblee-nationale.fr/16/pdf/propositions/pion2231.pdf
+  title: PPL n° 2231 prix planchers (Marie Pochon)
+  outcome: rejected
+  reason: Mme Batho non signataire
+- url: https://www.assemblee-nationale.fr/dyn/17/amendements/0463/CION-ECO/CE388.pdf
+  title: Amendement n° CE388 (LPEC, SMR/EPR2)
+  outcome: rejected
+  reason: Mme Batho non signataire
+- url: https://questions.assemblee-nationale.fr/dyn/17/scrutins/4438
+  title: Scrutin public n° 4438 (nationalisation d'ArcelorMittal France)
+  outcome: rejected
+  reason: 'nom de Mme Batho absent de la liste nominative : pas de vote exprimé retrouvé'
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/0446/AN/113.pdf
+  title: Amendement n° 113 (PJL orientation et réussite des étudiants)
+  outcome: rejected
+  reason: 'amendement sur les boursiers dans les filières sélectives : sans rapport avec l''énoncé (les amendements n° 109 et 110, mêmes signataires,
+    sont retenus via le n° 109)'
+- url: https://www.conseil-constitutionnel.fr/decision/2007/2007554DC.htm
+  title: Décision n° 2007-554 DC du 9 août 2007 (saisine par 60 députés dont Mme Batho)
+  outcome: retained
+  source: delphine-batho-decision-n-2007-554-dc-du-9-aout-2007-loi-renforcant-la-lutt
+- url: https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QG3077.pdf
+  title: Question au Gouvernement n° 3077 de Mme Batho (LOPPSI 2), JO du 16 mars 2011
+  outcome: retained
+  source: delphine-batho-question-au-gouvernement-n-3077-de-mme-delphine-batho-loppsi
+- url: https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QG3462.pdf
+  title: Question au Gouvernement n° 3462 de Mme Batho (Cour des comptes, sécurité publique), JO du 14 juillet 2011
+  outcome: retained
+  source: delphine-batho-question-au-gouvernement-n-3462-de-mme-delphine-batho-rappor
+- url: https://www.assemblee-nationale.fr/13/scrutins/jo0582.asp
+  title: Scrutin n° 582 du 29 juin 2010 (PPL visant à lutter contre l'absentéisme scolaire)
+  outcome: rejected
+  reason: 'Mme Batho a voté contre, mais le texte porte sur l''absentéisme scolaire (suspension des allocations familiales), non sur les mineurs délinquants : sans lien direct avec l''énoncé, non enregistré comme preuve ; texte de la loi non relu'
+- url: https://votons-2027.fr/candidats/batho/programme/education
+  title: Votons 2027, Delphine Batho, éducation
+  outcome: rejected
+  reason: 'agrégateur : une seule mesure d''éducation (classes vertes), sans rapport avec les énoncés ; piste seulement'
+- url: https://questions.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE68600.pdf
+  title: Question écrite n° 68600 de Mme Batho (personnels administratifs de la police nationale)
+  outcome: rejected
+  reason: 'demande un plan de recrutement de personnels administratifs : trop étroit pour l''énoncé sur les effectifs de police et de gendarmerie (+10 %) ; non enregistrée'
+evidenceAdded:
+- delphine-batho-travail-001
+- delphine-batho-fiscalite-001
+- delphine-batho-economie-001
+- delphine-batho-environnement-001
+- delphine-batho-energie-001
+- delphine-batho-societe-001
+- delphine-batho-societe-002
+- delphine-batho-travail-002
+- delphine-batho-defense-001
+- delphine-batho-defense-002
+- delphine-batho-energie-002
+- delphine-batho-energie-003
+- delphine-batho-fiscalite-002
+- delphine-batho-environnement-002
+- delphine-batho-immigration-001
+- delphine-batho-energie-004
+- delphine-batho-economie-002
+- delphine-batho-economie-003
+- delphine-batho-international-001
+- delphine-batho-institutions-001
+- delphine-batho-sante-001
+- delphine-batho-environnement-003
+- delphine-batho-international-002
+- delphine-batho-defense-003
+- delphine-batho-securite-001
+- delphine-batho-securite-002
+- delphine-batho-education-001
+- delphine-batho-international-003
+- delphine-batho-fiscalite-003
+- delphine-batho-energie-005
+- delphine-batho-energie-006
+- delphine-batho-energie-007
+- delphine-batho-economie-004
+- delphine-batho-transport-001
+- delphine-batho-defense-004
+- delphine-batho-justice-001
+- delphine-batho-securite-003
+evidenceCorroborated: []
+evidenceCorrected:
+- delphine-batho-fiscalite-001
+duplicatesAvoided: []
+verified:
+- 'Second passage : les 13 nouvelles citations VERIFIED_QUOTE retrouvées mot pour mot (espaces normalisés) dans le texte en cache ; signataires des amendements et des résolutions relus dans les PDF ; liste nominative du scrutin n° 988 relue'
+- Les 22 citations VERIFIED_QUOTE retrouvées mot pour mot (espaces normalisés) dans le texte brut en cache ; signataires et listes de votes relus
+  nominativement
+toVerify:
+- 'Scrutins 7905 (LPM), 1243 (nucléaire) et 988 (résolution Ukraine) : contenu des textes votés non relu ; 1243 et 988 non utilisés comme preuves'
+- 'Aide à mourir : critères exacts de la loi non relus (preuves qualifiées)'
+- 'Pages du PDF de l''audition du 9 février 2023 : localisation par passage seulement'
+- 'Second passage : delphine-batho-transport-001 (Lyon Capitale, 2014) cite un extrait d''émission de Sud Radio non réécouté ; qualité B'
+- 'Second passage : texte final de la loi d''accélération des énergies renouvelables non relu (suite donnée à l''amendement de saturation visuelle)'
+- 'Second passage : scrutins n° 695, 708, 805 (PPL Mayotte, PPL Attal mineurs) : liste nominative non exploitable dans le texte récupéré, aucun vote de Mme Batho établi'
+contradictions: []
+gaps:
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-supprimer-droit-du-sol
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition. Textes ouverts :
+    PPLC n° 1374 (droit du sol) non signée par Mme Batho ; scrutins n° 695 et 708 (PPL Mayotte) sans liste nominative exploitable. Seule piste
+    liée : sa mention, dans « en actes », qu''elle a refusé la motion de rejet préalable sur le projet de loi immigration (déjà enregistrée, delphine-batho-immigration-001),
+    qui ne dit rien du droit du sol.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-regroupement-familial-ressources
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-ame-soins-urgents
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-asile-examen-hors-europe-v2
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-condamnes-perte-titre-sejour
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-prestations-duree-residence
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-amende-sejour-irregulier
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-titre-sejour-longue-duree
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-visas-professions-qualifiees-v2
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-voies-legales-travail-ue
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-vote-local-etrangers-v2
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-denoncer-accord-franco-algerien-1968
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: economie
+  question: economie-supprimer-agences-etat
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: economie
+  question: economie-nationaliser-arcelormittal
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition. PPL n° 1537 non
+    signée par Mme Batho ; scrutin n° 4438 (27 novembre 2025, ensemble de la PPL de nationalisation d''ArcelorMittal France) : son nom n''apparaît
+    pas dans la liste nominative lue (pas de vote exprimé retrouvé ; non-votant ou absente, non établi).'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: economie
+  question: economie-privatiser-audiovisuel-public
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: international
+  question: international-quitter-commandement-otan
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition. Un résultat de recherche
+    attribuant à Mme Batho un engagement de rapport sur la réintégration dans l''OTAN est une erreur d''attribution (propos du ministre Lecornu,
+    LPM 2023) : écarté.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: international
+  question: international-reconnaissance-etat-palestine
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: justice
+  question: justice-arret-construction-prisons
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: justice
+  question: justice-comparution-immediate-mineurs
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: justice
+  question: justice-majorite-penale-16-ans
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: fiscalite
+  question: fiscalite-reduire-droits-succession
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: fiscalite
+  question: fiscalite-baisse-prelevements-obligatoires
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: fiscalite
+  question: fiscalite-baisse-impot-societes
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: energie
+  question: energie-petits-reacteurs-modulaires
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition. Amendement n° CE388
+    (LPEC, suppression des SMR/EPR2 de la loi) signé par d''autres écologistes, pas par Mme Batho. Ses critiques de 2023 sur les nouveaux réacteurs
+    (delphine-batho-energie-004) visent les EPR2, pas le financement des SMR.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: societe
+  question: societe-signes-religieux-universite
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition. PPL n° 2167 (interdire
+    le voilement des mineures) non signée par Mme Batho.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: travail
+  question: travail-retraite-capitalisation
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition. Une page d''un site
+    d''agrégation (ÉlyséeScope, non ouverte, non retenue) évoquerait l''utilisation de fonds de retraite pour des investissements verts : piste
+    non vérifiée, ne vaut pas preuve.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: travail
+  question: travail-smic-au-dela-inflation
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: travail
+  question: travail-duree-travail-accord-entreprise
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: defense
+  question: defense-renoncer-modernisation-dissuasion
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: defense
+  question: defense-dissuasion-protection-europe-v2
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: democratie
+  question: democratie-referendum-exceptionnel
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: democratie
+  question: democratie-referendum-initiative-citoyenne
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition. PPLC n° 2260 (RIC
+    délibératif) non signée par Mme Batho. Piste non exploitée : dans Reporterre 2021 (source registre delphine-batho-reporterre-2021-09) elle
+    se dit favorable à une remise en cause par référendum de l''élection du président au suffrage universel, ce qui ne répond pas à l''énoncé.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: democratie
+  question: democratie-champ-referendum-inchange
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: democratie
+  question: democratie-referendum-politique-immigration
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: education
+  question: education-postes-baisse-demographique
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: securite
+  question: securite-pouvoirs-polices-municipales
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition. PPL n° 236 (compétences
+    judiciaires des polices municipales) non signée par Mme Batho.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: institutions
+  question: institutions-proportionnelle-legislatives
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: institutions
+  question: institutions-supprimer-senat
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition. Une synthèse de
+    recherche rapporte une défense du bicamérisme par la ministre Batho en 2013 (réforme du collège électoral sénatorial) : source non ouverte,
+    non retenue.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: numerique
+  question: numerique-logiciels-libres-administration
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: numerique
+  question: numerique-taxe-plateformes
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: sante
+  question: sante-hausse-franchises-medicales
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: sante
+  question: sante-production-publique-medicaments
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: transport
+  question: transport-concurrence-ferroviaire
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition. Amendements CD154
+    et CD169 (pacte ferroviaire, 2018) lus : Mme Batho non signataire ; un amendement n° 154 cité par une synthèse de recherche n''a pas été retrouvé.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: agriculture
+  question: agriculture-prix-plancher-agricoles
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées dans NATIONAL_MEDIA et/ou ASSEMBLEE_NATIONALE (voir queries, identifiant
+    de la question dans le texte), lecture intégrale par mots-clés du site delphinebatho.fr (API WordPress, 76 articles et pages) et du texte
+    en cache des sources déjà enregistrées. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition. PPL n° 2231 (prix
+    planchers, Marie Pochon) lue : Mme Batho non signataire.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: economie
+  question: economie-baisse-depense-publique
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées (NATIONAL_MEDIA, ASSEMBLEE_NATIONALE), lecture par mots-clés du site delphinebatho.fr et du cache du registre (voir queries, identifiant dans le texte). Elle critique la RGPP (2011) mais ne se prononce pas sur la trajectoire de la dépense publique en proportion du PIB. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: economie
+  question: economie-alleger-regles-entreprises
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées (NATIONAL_MEDIA, ASSEMBLEE_NATIONALE), lecture par mots-clés du site delphinebatho.fr et du cache du registre. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: international
+  question: international-primaute-loi-nationale-v2
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées (NATIONAL_MEDIA), lecture par mots-clés du site delphinebatho.fr et du cache du registre. Aucun amendement ni propos retrouvé sur la primauté du droit de l''Union. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: international
+  question: international-renegocier-traites-competences
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées (NATIONAL_MEDIA), lecture par mots-clés du site delphinebatho.fr et du cache du registre. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: justice
+  question: justice-courtes-peines-alternatives
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées (NATIONAL_MEDIA, ASSEMBLEE_NATIONALE), amendements consultés sans sa signature. Son vote sur la loi de 2014 sur l''individualisation des peines n''a pas pu être recherché (budget de recherche web épuisé). Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: justice
+  question: justice-supprimer-reductions-automatiques
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées (NATIONAL_MEDIA, ASSEMBLEE_NATIONALE), amendements consultés sans sa signature. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: delphine-batho
+  theme: justice
+  question: justice-sanction-financiere-parents
+  note: 'Aucune position personnelle sur la sanction financière des parents de mineurs délinquants : requêtes ciblées (NATIONAL_MEDIA, ASSEMBLEE_NATIONALE), amendements sur les mineurs délinquants et leurs parents (17e législature) sans sa signature. Seule piste : elle a voté contre l''ensemble de la PPL sur l''absentéisme scolaire (scrutin n° 582 du 29 juin 2010, suspension des allocations familiales), texte qui ne vise pas les mineurs délinquants et dont le contenu n''a pas été relu : non retenu comme preuve. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: societe
+  question: societe-uniforme-ecole-publique
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées (NATIONAL_MEDIA, ASSEMBLEE_NATIONALE), lecture par mots-clés du site delphinebatho.fr et du cache du registre. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: societe
+  question: societe-signes-religieux-competitions-sportives
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées (NATIONAL_MEDIA, ASSEMBLEE_NATIONALE), amendements et PPL sur la laïcité dans le sport consultés sans sa signature. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: education
+  question: education-salaires-enseignants-15-pourcent
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées (NATIONAL_MEDIA, ASSEMBLEE_NATIONALE), amendements budgétaires sur les rémunérations de l''enseignement scolaire consultés sans sa signature ; agrégateur votons-2027.fr lu comme piste seulement (une seule mesure d''éducation, sans rapport). Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: education
+  question: education-groupes-de-niveau-college
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées (NATIONAL_MEDIA, ASSEMBLEE_NATIONALE), lecture par mots-clés du site delphinebatho.fr et du cache du registre. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: delphine-batho
+  theme: numerique
+  question: numerique-donnees-sante-hebergeurs-europeens
+  note: 'Recherche sans position personnelle trouvée : requêtes ciblées (NATIONAL_MEDIA, ASSEMBLEE_NATIONALE), amendements sur la souveraineté numérique consultés sans sa signature. Aucune position n''est supposée ; l''absence ne vaut ni neutralité ni opposition.'
+signals: []

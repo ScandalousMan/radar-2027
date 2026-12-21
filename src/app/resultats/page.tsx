@@ -2,17 +2,20 @@
 // génériques, identiques pour tous les liens (aucune réponse, aucun sujet, aucun nom, aucun
 // score) ; le HTML statique ne contient que le titre et l'état « chargement ». Le fragment est
 // lu côté client par `ResultsApp`.
-import type { Metadata } from 'next';
+import type { Metadata, ResolvingMetadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { GlossaryProvider } from '@/lib/glossary/GlossaryProvider';
 import { ResultsApp } from './ResultsApp';
 
-export async function generateMetadata(): Promise<Metadata> {
+export async function generateMetadata(_props: unknown, parent: ResolvingMetadata): Promise<Metadata> {
   const t = await getTranslations('results.meta');
+  // Redéfinir `openGraph` écarte l'image héritée : elle est reprise de la racine (012, FR-003).
+  const inherited = await parent;
   return {
     title: t('title'),
     description: t('description'),
-    openGraph: { title: t('title'), description: t('description'), type: 'website' },
+    openGraph: { title: t('title'), description: t('description'), type: 'website', images: inherited.openGraph?.images },
+    twitter: { card: 'summary_large_image', images: inherited.twitter?.images },
   };
 }
 

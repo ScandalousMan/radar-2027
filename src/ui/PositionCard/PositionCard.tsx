@@ -19,6 +19,8 @@ export type PositionCardProps = {
   sources: PositionCardSource[];
   /** Lien de signalement prérempli ; absent : pas de lien. */
   reportHref?: string;
+  /** Même signalement par e-mail, pour qui n'a pas de compte GitHub. */
+  reportEmailHref?: string;
   className?: string;
 };
 
@@ -26,7 +28,7 @@ const VALUE_KEYS = { [-2]: 'minus2', [-1]: 'minus1', 0: 'zero', 1: 'plus1', 2: '
 const SCALE: ScaleValue[] = [-2, -1, 0, 1, 2];
 
 /** Position d'un candidat : valeur sur l'échelle, niveau de preuve, citation, justification, sources datées. */
-export function PositionCard({ question, value, level, quote, justification, old = false, sources, reportHref, className }: PositionCardProps) {
+export function PositionCard({ question, value, level, quote, justification, old = false, sources, reportHref, reportEmailHref, className }: PositionCardProps) {
   const t = useTranslations('ui.positionCard');
   const format = useFormatter();
   const dateFormat = (date: Date, options: DateParts) => format.dateTime(date, options);
@@ -91,10 +93,15 @@ export function PositionCard({ question, value, level, quote, justification, old
         </div>
 
         {reportHref ? (
-          <div>
+          <div className="flex flex-wrap items-center gap-2">
             <Button variant="ghost" size="sm" href={reportHref} target="_blank" rel="noopener noreferrer">
               {t('report')}
             </Button>
+            {reportEmailHref ? (
+              <Button variant="ghost" size="sm" href={reportEmailHref} aria-label={t('reportEmailLabel')}>
+                {t('reportEmail')}
+              </Button>
+            ) : null}
           </div>
         ) : null}
       </div>

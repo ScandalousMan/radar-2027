@@ -56,7 +56,9 @@ jobs:
         run: pnpm storybook:build
 
       - name: build
-        run: pnpm build
+        # Build de test : mesure active sur localhost avec un identifiant factice (012). Les e2e
+        # interceptent l'adresse de collecte : rien n'atteint Umami.
+        run: pnpm build:e2e
 
       - name: e2e
         run: pnpm e2e

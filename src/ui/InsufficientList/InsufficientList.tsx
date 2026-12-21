@@ -1,11 +1,13 @@
 'use client';
 
+import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import { useId } from 'react';
 import { buttonClassName } from '../Button/classes';
 import { CompareToggle } from '../RankingList/CompareToggle';
 
-export type InsufficientRowView = { id: string; name: string; unknown: number; answered: number; withdrawn: boolean };
+/** `coverage` : part (0 à 1) des questions de la version publiée où la position du candidat est connue. */
+export type InsufficientRowView = { id: string; name: string; unknown: number; answered: number; coverage: number; withdrawn: boolean };
 
 export type InsufficientListProps = {
   rows: readonly InsufficientRowView[];
@@ -33,7 +35,12 @@ export function InsufficientList({ rows, selected, maxSelected = 3, onOpen, onTo
       <h2 id={headingId} className="text-xl font-semibold">
         {tResults('insufficient.title')}
       </h2>
-      <p className="text-sm text-fg-muted">{tResults('insufficient.intro')}</p>
+      <p className="text-sm text-fg-muted">
+        {tResults('insufficient.intro')}{' '}
+        <Link href="/methodologie#calcul" className="rounded-sm text-accent underline underline-offset-4">
+          {tResults('insufficient.methodology')}
+        </Link>
+      </p>
       <ul className="flex flex-col gap-3">
         {rows.map((row) => (
           <li key={row.id} data-candidate={row.id} className="flex flex-col gap-3 rounded-lg border border-dashed border-border bg-bg p-4 text-fg-muted">
@@ -43,6 +50,8 @@ export function InsufficientList({ rows, selected, maxSelected = 3, onOpen, onTo
                 <span className="font-medium">{t('status')}</span>
                 {' · '}
                 {t('unknown', { unknown: row.unknown, answered: row.answered })}
+                {' · '}
+                {t('coverage', { percent: Math.round(row.coverage * 100) })}
                 {row.withdrawn ? (
                   <>
                     {' · '}

@@ -3,6 +3,8 @@
 import { expect, test, type Page } from '@playwright/test';
 import { decodeFragment } from '../src/core/codec/decode';
 import type { Answer, Mode } from '../src/core/types';
+import { expectNoHorizontalScroll } from './fixtures/layout';
+import { isCleanMeasureRequest, MEASURE_ENDPOINT } from './fixtures/measure';
 import { bankOf, expectedSelection, msg, servePublished } from './fixtures/published';
 
 const KEY = 'radar-questionnaire';
@@ -30,6 +32,7 @@ async function chooseThemes(page: Page, ids: readonly string[]) {
   await page.goto('/questionnaire');
   await expect(page.getByRole('heading', { level: 1, name: msg('questionnaire.themes.title') })).toBeVisible();
   for (const id of ids) await page.getByRole('button', { name: id, exact: true }).click();
+  await expectNoHorizontalScroll(page);
 }
 
 async function startQuestionnaire(page: Page, mode: Mode, ids: readonly string[]) {
@@ -37,8 +40,10 @@ async function startQuestionnaire(page: Page, mode: Mode, ids: readonly string[]
   await page.getByRole('button', { name: msg('questionnaire.themes.continue') }).click();
   await expect(page).toHaveURL(/\/questionnaire\/mode$/);
   await page.getByText(msg(`ui.modeChoice.${mode}.title`), { exact: true }).click();
+  await expectNoHorizontalScroll(page);
   await page.getByRole('button', { name: msg('questionnaire.mode.continue') }).click();
   await expect(page).toHaveURL(/\/questionnaire\/questions$/);
+  await expectNoHorizontalScroll(page);
 }
 
 /** Répond à la question n (1-based) par un clic, qui enregistre et avance (R7). */
@@ -51,6 +56,7 @@ async function answer(page: Page, n: number, total: number, value: Exclude<Answe
 async function answerAll(page: Page, total: number, valueAt: (i: number) => Exclude<Answer, 'unanswered'>) {
   for (let i = 0; i < total; i++) await answer(page, i + 1, total, valueAt(i));
   await expect(page.getByRole('heading', { level: 1, name: msg('questionnaire.end.title') })).toBeVisible();
+  await expectNoHorizontalScroll(page);
 }
 
 async function decodedResults(page: Page) {
@@ -68,7 +74,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 test.describe('US1 — répondre de bout en bout', () => {
-  test('accueil → fin, mode court : 25 questions, lien de résultats décodable', async ({ page }) => {
+  test('accueil → fin, mode court : 25 questions, lien de résultats décodable', { tag: '@parcours' }, async ({ page }) => {
     await startQuestionnaire(page, 'short', FOUR);
     await expect(progress(page, 1, 25)).toBeVisible();
     await answerAll(page, 25, cycle);
@@ -82,7 +88,7 @@ test.describe('US1 — répondre de bout en bout', () => {
     expect(await storedDraft(page), 'le brouillon est conservé (FR-026)').not.toBeNull();
   });
 
-  test('mode complet : 3 sujets, 100 questions', async ({ page }) => {
+  test('mode complet : 3 sujets, 100 questions', { tag: '@parcours' }, async ({ page }) => {
     test.setTimeout(120_000);
     await startQuestionnaire(page, 'full', THREE);
     await expect(progress(page, 1, 100)).toBeVisible();
@@ -115,7 +121,7 @@ test.describe('US1 — répondre de bout en bout', () => {
     expect(statements[0]).toEqual(expectedSelection('full', THREE).items.map((item) => item.question.text));
   });
 
-  test('sélection bornée : 2 sujets refusés, sixième refusé', async ({ page }) => {
+  test('sélection bornée : 2 sujets refusés, sixième refusé', { tag: '@parcours' }, async ({ page }) => {
     await chooseThemes(page, ['t01', 't02']);
     await expect(page.getByRole('button', { name: msg('questionnaire.themes.continue') })).toBeDisabled();
     await expect(page.getByText('Choisissez encore 1 sujet (minimum 3).')).toBeVisible();
@@ -135,9 +141,16 @@ test.describe('US1 — répondre de bout en bout', () => {
     await expect(page.getByRole('main').getByRole('alert')).toHaveCount(0);
   });
 
-  test('trafic : seules des requêtes locales, sans donnée du répondant (SC-008)', async ({ page }) => {
+  test('trafic : requêtes locales et mesure bornée, sans donnée du répondant (SC-008)', async ({ page }) => {
     const requests: { url: URL; method: string; body: string | null }[] = [];
-    page.on('request', (request) => requests.push({ url: new URL(request.url()), method: request.method(), body: request.postData() }));
+    page.on('request', (request) => {
+      // La mesure est contrôlée à part ; tout le reste doit rester local et sans corps.
+      if (isCleanMeasureRequest(request)) {
+        for (const id of FOUR) expect(request.postData(), MEASURE_ENDPOINT).not.toContain(id);
+        return;
+      }
+      requests.push({ url: new URL(request.url()), method: request.method(), body: request.postData() });
+    });
     await startQuestionnaire(page, 'short', FOUR);
     await answerAll(page, 25, cycle);
     expect(requests.length).toBeGreaterThan(0);
@@ -149,7 +162,7 @@ test.describe('US1 — répondre de bout en bout', () => {
       expect([...url.searchParams.keys()].filter((k) => k !== '_rsc'), url.href).toEqual([]);
       expect(url.hash).toBe('');
       const path = url.pathname;
-      expect(/^\/(_next\/|__next\.|data\/|questionnaire(\/|\.|$)|resultats|methodologie|a-propos|favicon|$)/.test(path), path).toBe(true);
+      expect(/^\/(_next\/|__next\.|data\/|questionnaire(\/|\.|$)|resultats|methodologie|journal|mentions-legales|confidentialite|favicon|$)/.test(path), path).toBe(true);
       for (const id of FOUR) expect(path, path).not.toContain(id);
       expect(path).not.toMatch(/short|full/);
     }
@@ -471,11 +484,6 @@ test.describe('accessibilité', () => {
     await answerAll(page, 25, () => 'skipped');
     await noHorizontalScroll();
   });
-
-  // SC-006 : `@axe-core/playwright` n'est pas une dépendance du projet (aucun ajout sans l'accord
-  // du propriétaire, T059). La vérification automatisée est couverte par les stories de chaque
-  // composant du parcours, exécutées avec l'addon a11y bloquant dans les projets Vitest
-  // `storybook` et `storybook-sombre` (ConfirmDialog ouvert, QuestionCard, ModeChoice, …).
 });
 
 test.describe('009 — banque en règles de sélection 3', () => {

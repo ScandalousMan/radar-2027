@@ -1,0 +1,716 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis ; banque cœur 010, T018).
+# Marine Le Pen, lot 3-a de la banque cœur : 15 questions cœur ouvertes (économie, institutions, international, défense, travail, démocratie, numérique).
+id: 2026-12-07-coeur-marine-le-pen-lot-3-a
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, campagne lot 3 (tâche T018), personnalité marine-le-pen, thèmes
+  economie, institutions, international, defense, travail, democratie, numerique (15 questions cœur ouvertes) :
+  chercher une position personnelle qualifiée (propos, écrit signé, programme personnel de 2022 ou de 2027, vote
+  nominatif, cosignature) ou documenter l''absence, dans les deux sens de polarité ; ne pas relancer les requêtes
+  des journaux 2026-11-22, 2026-11-28 et 2026-12-01 ; aucune écriture dans positions/, questions/, candidates, personnalites.yaml
+  ni signalements.yaml ; pas de commit. Identifiant de journal conservé du 7 décembre 2026 (première tentative interrompue
+  avant toute écriture) ; mission menée le 8 décembre 2026.'
+startedAt: 2026-12-08
+completedAt: 2026-12-08
+state: completed
+scope:
+  personalities:
+  - marine-le-pen
+  themes:
+  - economie
+  - institutions
+  - international
+  - defense
+  - travail
+  - democratie
+  - numerique
+  questions:
+  - economie-reduire-nombre-fonctionnaires
+  - economie-privatiser-audiovisuel-public
+  - economie-nationaliser-arcelormittal
+  - institutions-competences-retour-etat-v2
+  - institutions-autonomie-fiscale-collectivites
+  - institutions-supprimer-senat
+  - international-utiliser-avoirs-russes-geles
+  - international-reconnaissance-etat-palestine
+  - international-sortir-marche-europeen-electricite
+  - defense-armes-ukraine
+  - defense-dissuasion-protection-europe-v2
+  - travail-retraite-capitalisation
+  - travail-smic-au-dela-inflation
+  - democratie-referendum-politique-immigration
+  - numerique-assouplir-regles-ia
+queries:
+- at: 2026-12-08
+  query: 'lecture préalable : data/recherche/preuves/marine-le-pen.yaml (12 preuves), journaux 2026-11-22-amorcage-registre,
+    2026-11-28-campagne-marine-le-pen-lot-5 et 2026-12-01-campagne-marine-le-pen-lot-7 (requêtes, lacunes), questions/{economie,institutions,international,defense,travail,democratie,numerique}.yaml
+    (15 énoncés), sources/marine-le-pen.yaml (35 sources), data/relectures/2026-12-06-banque-coeur-lot-2.md'
+  category: EXISTING_CORPUS
+  tool: read
+- at: 2026-12-08
+  query: 'recherche plein texte (script Python) dans les 35 textes en cache déjà enregistrés de Marine Le Pen :
+    fonctionnaire, audiovisuel, Arcelor, collectivités, Sénat, avoirs, Palestine, électricité, Ukraine, dissuasion,
+    capitalisation, SMIC, référendum, intelligence artificielle'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: 2026-12-08
+  query: Marine Le Pen référendum immigration "dès mon arrivée" Constitution 2027 candidate entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen nationalisation ArcelorMittal RN vote proposition de loi nationalisation sidérurgie
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen supprimer le Sénat OR "réforme du Sénat" Rassemblement national institutions
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen avoirs russes gelés Euroclear prêt de réparation Ukraine RN position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen reconnaissance de l'État de Palestine Macron septembre 2025 réaction
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen livraison d'armes Ukraine missiles Taurus "Le Pen" refuse armes Kiev 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Le Pen missiles longue portée Ukraine frappes territoire russe "franchir" ligne rouge Rassemblement national
+    armes Kiev
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen Public Sénat "avoirs russes" bilan intérêts gelés comprendre à quoi servent
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen dissuasion nucléaire européenne Macron "dissuasion" partage européenne Le Pen refuse parapluie
+    2026 discours Île Longue
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen "retraite par capitalisation" OR "capitalisation" retraites RN refuse fonds de pension 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen SMIC augmentation "SMIC" candidate 2027 revalorisation salaires proposition
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen intelligence artificielle règlement européen AI Act assouplir RN position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen ArcelorMittal "golden share" sidérurgie déclaration candidate visite Dunkerque OR Fos acier
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen fonctionnaires supprimer postes réduire effectifs fonction publique non-remplacement 2027
+    programme
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen privatisation audiovisuel public France Télévisions Radio France redevance 2026 candidate
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen "révolution référendaire" Sénat supprimer OR fusion Assemblée Constitution détaille
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen collectivités locales autonomie financière dotations maires "millefeuille" décentralisation
+    2026 candidate propositions territoires
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen sortir du marché européen de l'électricité 2026 prix électricité baisse 30 % EDF candidate
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Le Pen "Hamastan" OR "faute grave" reconnaissance Palestine Macron 22 septembre 2025 X message cheffe des
+    députés RN
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen "dissuasion" "doit rester française" OR "ne doit pas être partagée" Macron dissuasion avancée
+    communiqué RN 2 mars 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen capitalisation retraites juin 2026 "facultative" OR "volontaire" "pour ceux qui" pilier de
+    capitalisation Ciotti Bardella divergence
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen "Smic" indexation OR "coup de pouce" LCI 25 novembre 2026 hausse de salaire 10 % cotisations
+    gel
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen IA "AI Act" OR "règles européennes" intelligence artificielle "Objectif Élysée" innovation
+    Europe réglementation freiner
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Le Pen audiovisuel public privatiser 2026 "France Télévisions" "Marine Le Pen" juin OR septembre OR octobre
+    OR novembre 2026 programme RN privatisation
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: proposition de résolution Liot saisie des avoirs russes Assemblée nationale vote 12 mars 2025 Rassemblement
+    national scrutin résultat
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen RTL mars 2026 dissuasion nucléaire F-35 "acheter" matériel français alliés européens interview
+    retranscription
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen recentraliser État compétences régions départements RSA lycées formation professionnelle
+    "rendre à l'État" projet RN 2027
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen droit européen électricité "marché" prix "Bruxelles" ARENH 2026 entretien "sortir" Le Pen
+    électricité baisser factures candidate déclaration
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Le Pen Ukraine septembre 2026 "former" soldats ukrainiens fournir équipement "aide financière" réduire
+    sans livrer davantage armes candidate RN entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen "référendum sur l'immigration" 2026 candidate "six mois" OR "premier référendum" priorité
+    nationale Constitution déclaration TF1 OR BFMTV OR LCI
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen Medef 27 août 2026 débat électricité "coûts de production" prix marché européen intervention
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Rassemblement national programme 2027 numérique intelligence artificielle souveraineté réglementation "AI
+    Act" Tanguy OR Bardella OR "Le Pen" simplification règles européennes IA
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: '"Le Pen" dissuasion nucléaire française "doit rester" française "partager" samedi Macron discussion dissuasion
+    européenne Merz'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen Public Sénat OR LCP OR AFP dissuasion avancée réaction "prend acte" communiqué Le Pen Bardella
+    dispersion moyens nucléaires territoire européen
+  category: PRESS_AGENCIES
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen "garder tous les fonctionnaires" OR "pas de suppression" fonctionnaires IA Adopt AI Grand
+    Palais décembre 2026 service public patients commissariats
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen centralisation TVA collectivités "autonomie fiscale" OR "pouvoir fiscal" associations d'élus
+    réaction contre-budget RN octobre 2026 AMF OR "Régions de France"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: Marine Le Pen 2026 "l'État" reprendre compétences collectivités supprimer métropoles intercommunalités
+    départements régions compétences clarifier "Le Pen" Orléans OR contre-budget transfert à l'État
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-08
+  query: https://www.assemblee-nationale.fr/dyn/16/textes/l16b2120_proposition-loi.pdf (proposition de loi constitutionnelle
+    n° 2120 « Citoyenneté-Identité-Immigration », 25 janvier 2024 ; enregistrée via data:source fetch)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+- at: 2026-12-08
+  query: 'https://www.assemblee-nationale.fr/dyn/17/scrutins/7380 ; /7362 ; /7367 ; /4356 à /4362 (listes nominatives
+    des scrutins sur la nationalisation d''ArcelorMittal France : le nom de Marine Le Pen n''apparaît dans aucune
+    liste)'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: 2026-12-08
+  query: https://lcp.fr/actualites/arcelormittal-au-terme-d-un-bras-de-fer-dans-l-hemicycle-l-assemblee-vote-a-nouveau-en
+    (11 juin 2026 ; enregistré via data:source fetch)
+  category: PRESS_AGENCIES
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d
+    (3 décembre 2026 ; enregistré via data:source fetch) ; https://lcp.fr/actualites/etat-de-palestine-les-principales-reactions-a-l-annonce-de-macron-391199
+    (25 juillet 2025 ; déjà au registre sous une autre personnalité)
+  category: PRESS_AGENCIES
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://lcp.fr/actualites/ukraine-marine-le-pen-revendique-un-soutien-sans-faille-mais-veut-fermer-le-robinet
+    (17 novembre 2026 ; enregistré) ; https://www.parismatch.be/actualites/monde/2026/10/15/presidentielle-francaise-si-elle-arrive-a-lelysee-marine-le-pen-promet-de-couper-laide-a-lukraine-je-ne-prends-personne-en-traitre-EKOIX7JLGZBBTPVJXNLDVDTVXY/
+    (15 octobre 2026 ; enregistré)
+  category: PRESS_AGENCIES
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://www.publicsenat.fr/actualites/international/guerre-en-ukraine-5-questions-sur-les-avoirs-russes-ces-200-milliards-deuros-qui-dorment-dans-les-caisses-europeennes
+    (10 mars 2025 ; enregistré)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://actu.orange.fr/politique/dissuasion-nucleaire-marine-le-pen-s-oppose-fermement-au-partage-de-l-arsenal-avec-l-europe-magic-CNT000002s6eg7.html
+    (25 septembre 2026 ; enregistré) ; https://actu.orange.fr/france/ukraine-partage-de-la-dissuasion-nucleaire-francaise-c-est-non-pour-marine-le-pen-magic-CNT000002hGSpO.html
+    (1er mars 2025 ; enregistré) ; https://fr.businessam.be/?p=225052 (4 mars 2026 ; enregistré)
+  category: PRESS_AGENCIES
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://www.publicsenat.fr/actualites/international/dissuasion-nucleaire-emmanuel-macron-annonce-une-evolution-majeure-en-lui-donnant-une-dimension-europeenne
+    (2 mars 2026 ; enregistré, contexte du discours de l'Île Longue, non utilisé comme preuve)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-08
+  query: 'https://www.europe1.fr/node/666146 et https://www.europe1.fr/node/75197 (Europe 1 : protection Cloudflare,
+    HTTP 403, non contournée) ; https://www.france24.com/fr/info-en-continu/20250301-la-france-ne-doit-pas-partager-sa-dissuasion-nucl%C3%A9aire-qui-doit-rester-fran%C3%A7aise-estime-le-pen
+    (HTTP 403, non contourné)'
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://lcp.fr/actualites/reforme-des-retraites-c-est-quoi-la-capitalisation-obligatoire-que-marine-le-pen-veut
+    (17 novembre 2026 ; enregistré) ; https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen
+    (17 novembre 2026 ; enregistré)
+  category: PRESS_AGENCIES
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://econostrum.info/marine-le-pen-soppose-hausse-salaires-imposee/ (6 novembre 2026 ; enregistré via
+    data:source fetch)
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f
+    (6 octobre 2026 ; enregistré) ; https://acteurspublics.fr/articles/la-reforme-de-letat-et-des-collectivites-au-coeur-des-economies-programmees-par-le-rn/
+    (6 octobre 2026 ; enregistré)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://www.maire-info.com/election-presidentielle/ce-que-propose-marine-le-pen-pour-les-collectivites-territoriales-art26-26339
+    (2022 ; enregistré)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://acteurspublics.fr/articles/rediff-marine-le-pen-je-propose-que-letat-reprenne-certaines-competences
+    (28 mars 2017 ; enregistré)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://www.publicsenat.fr/actualites/politique/marine-le-pen-veut-reduire-le-nombre-de-deputes-et-un-senat-allege-52359
+    (3 janvier 2017 ; enregistré)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: 2026-12-08
+  query: https://www.ozap.com/actu/il-y-a-un-probleme-evident-de-neutralite-du-service-public-marine-le-pen-veut-limiter-les-pouvoirs-de-larcom-a-laudiovisuel-public/652730
+    (3 décembre 2025, Puremédias/AFP ; enregistré) ; relecture du PDF « 22 mesures pour 2022 » (page 3, mesure 6)
+  category: PRESS_AGENCIES
+  tool: web_fetch
+- at: 2026-12-08
+  query: relecture du PDF « 22 mesures pour 2022 » (page 5, énergie) et du livret entreprise de 2024 (texte en cache)
+    ; https://www.publicsenat.fr/actualites/politique/marche-europeen-de-lelectricite-sortie-ou-reforme-les-paradoxes-de-la-normalisation-du-rn
+    (23 avril 2026 ; déjà au registre sous Bruno Retailleau, relu dans le cache)
+  category: PARTY_SITE
+  tool: read
+- at: 2026-12-08
+  query: https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir
+    (4 décembre 2026 ; enregistré) ; https://www.clubic.com/actualite-642916-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentielle.html
+    (5 décembre 2026 ; enregistré)
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: 2026-12-08
+  query: relecture du texte en cache de la dépêche AFP du 16 septembre 2026 (La Gazette France, déjà au registre)
+    et du programme 2022 (page 8 du PDF)
+  category: PRESS_AGENCIES
+  tool: read
+- at: 2026-12-08
+  query: https://euronews.com/2026/11/16 et fr.euronews.com/2026/11/17 (HTTP 406, non contourné)
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+categoriesExplored:
+- EXISTING_CORPUS
+- NATIONAL_MEDIA
+- PRESS_AGENCIES
+- SPECIALIZED_PUBLICATIONS
+- ASSEMBLEE_NATIONALE
+- PARTY_SITE
+categoriesNotExplored:
+- category: SOCIAL_MEDIA
+  reason: Aucun accès aux réseaux sociaux de Marine Le Pen (authentification, non contournée).
+- category: TV_RADIO_DEBATES
+  reason: Enregistrements (BFMTV du 4 décembre 2026, RTL, VRT, LCI du 16 septembre 2026, Politico) non écoutés ;
+    aucune transcription officielle récupérable.
+- category: FULL_INTERVIEWS
+  reason: Pas d'entretien intégral transcrit officiellement ; Europe 1 et France 24 bloquent la récupération automatique
+    (Cloudflare, HTTP 403, non contournés).
+- category: EUROPEAN_PARLIAMENT
+  reason: Marine Le Pen n'est pas eurodéputée ; les votes du groupe Patriotes ne sont pas les siens.
+- category: SENAT
+  reason: Aucun mandat sénatorial ; aucune question ou amendement de sa part au Sénat.
+exhaustive: false
+sourcesConsulted:
+- url: https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d
+  title: Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance par la France d'un Etat de Palestine
+    (LCP) (nouvelle source)
+  outcome: retained
+  source: marine-le-pen-si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reco
+- url: https://lcp.fr/actualites/ukraine-marine-le-pen-revendique-un-soutien-sans-faille-mais-veut-fermer-le-robinet
+  title: 'Ukraine : Marine Le Pen revendique un « soutien sans faille » mais veut fermer le robinet financier (LCP)
+    (nouvelle source)'
+  outcome: retained
+  source: marine-le-pen-ukraine-marine-le-pen-revendique-un-soutien-sans-faille-mais
+- url: https://lcp.fr/actualites/reforme-des-retraites-c-est-quoi-la-capitalisation-obligatoire-que-marine-le-pen-veut
+  title: 'Réforme des retraites : c''est quoi la capitalisation obligatoire que Marine Le Pen veut mettre en place
+    ? (LCP) (nouvelle source)'
+  outcome: retained
+  source: marine-le-pen-reforme-des-retraites-c-est-quoi-la-capitalisation-obligatoi
+- url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen
+  title: 'Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ? (Public Sénat)
+    (nouvelle source)'
+  outcome: retained
+  source: marine-le-pen-presidentielle-2027-que-contient-la-reforme-des-retraites-pr
+- url: https://lcp.fr/actualites/arcelormittal-au-terme-d-un-bras-de-fer-dans-l-hemicycle-l-assemblee-vote-a-nouveau-en
+  title: 'ArcelorMittal : au terme d''un bras de fer dans l''hémicycle, l''Assemblée vote à nouveau en faveur de
+    la nationalisation (LCP) (nouvelle source)'
+  outcome: retained
+  source: marine-le-pen-arcelormittal-au-terme-d-un-bras-de-fer-dans-l-hemicycle-l-a
+- url: https://econostrum.info/marine-le-pen-soppose-hausse-salaires-imposee/
+  title: '« On rentre dans l''URSS » : Marine Le Pen s''oppose à une hausse des salaires imposée par l''État (Econostrum)
+    (nouvelle source)'
+  outcome: retained
+  source: marine-le-pen-on-rentre-dans-l-urss-marine-le-pen-s-oppose-a-une-hausse-de
+- url: https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f
+  title: '140 milliards d''euros d''économies d''ici 2032 : « l''effort radical » proposé par Marine Le Pen pour
+    « redresser » les finances publiques (Public Sénat) (nouvelle source)'
+  outcome: retained
+  source: marine-le-pen-140-milliards-d-euros-d-economies-d-ici-2032-l-effort-radica
+- url: https://www.publicsenat.fr/actualites/politique/marine-le-pen-veut-reduire-le-nombre-de-deputes-et-un-senat-allege-52359
+  title: Marine Le Pen veut réduire le nombre de députés et un Sénat allégé (Public Sénat) (nouvelle source)
+  outcome: retained
+  source: marine-le-pen-marine-le-pen-veut-reduire-le-nombre-de-deputes-et-un-senat
+- url: https://www.ozap.com/actu/il-y-a-un-probleme-evident-de-neutralite-du-service-public-marine-le-pen-veut-limiter-les-pouvoirs-de-larcom-a-laudiovisuel-public/652730
+  title: '« Il y a un problème évident de neutralité du service public » : Marine Le Pen veut limiter les pouvoirs
+    de l''Arcom à l''audiovisuel public (Puremédias) (nouvelle source)'
+  outcome: retained
+  source: marine-le-pen-il-y-a-un-probleme-evident-de-neutralite-du-service-public-m
+- url: https://www.maire-info.com/election-presidentielle/ce-que-propose-marine-le-pen-pour-les-collectivites-territoriales-art26-26339
+  title: Ce que propose Marine Le Pen pour les collectivités territoriales (Maire-info) (nouvelle source)
+  outcome: retained
+  source: marine-le-pen-ce-que-propose-marine-le-pen-pour-les-collectivites-territor
+- url: https://fr.businessam.be/?p=225052
+  title: Le Pen plaide en faveur d'une dissuasion nucléaire partagée via la vente d'armes nucléaires françaises
+    à des alliés européens (Business AM FR) (nouvelle source)
+  outcome: retained
+  source: marine-le-pen-le-pen-plaide-en-faveur-d-une-dissuasion-nucleaire-partagee
+- url: https://www.publicsenat.fr/actualites/international/dissuasion-nucleaire-emmanuel-macron-annonce-une-evolution-majeure-en-lui-donnant-une-dimension-europeenne
+  title: 'Dissuasion nucléaire : Emmanuel Macron annonce « une évolution majeure » en lui donnant « une dimension
+    européenne » (Public Sénat) (nouvelle source)'
+  outcome: retained
+  source: marine-le-pen-dissuasion-nucleaire-emmanuel-macron-annonce-une-evolution-m
+- url: https://www.publicsenat.fr/actualites/international/guerre-en-ukraine-5-questions-sur-les-avoirs-russes-ces-200-milliards-deuros-qui-dorment-dans-les-caisses-europeennes
+  title: 'Guerre en Ukraine : 5 questions sur les avoirs russes, ces 200 milliards d''euros gelés dans les banques
+    européennes (Public Sénat) (nouvelle source)'
+  outcome: retained
+  source: marine-le-pen-guerre-en-ukraine-5-questions-sur-les-avoirs-russes-ces-200
+- url: https://acteurspublics.fr/articles/la-reforme-de-letat-et-des-collectivites-au-coeur-des-economies-programmees-par-le-rn/
+  title: La réforme de l'État et des collectivités au cœur des économies programmées par le RN (Acteurs Publics)
+    (nouvelle source)
+  outcome: retained
+  source: marine-le-pen-la-reforme-de-l-etat-et-des-collectivites-au-c-ur-des-econom
+- url: https://acteurspublics.fr/articles/rediff-marine-le-pen-je-propose-que-letat-reprenne-certaines-competences
+  title: '[Rediff] Marine Le Pen : « Je propose que l''État reprenne certaines compétences » (Acteurs Publics) (nouvelle
+    source)'
+  outcome: retained
+  source: marine-le-pen-rediff-marine-le-pen-je-propose-que-l-etat-reprenne-certaine
+- url: https://www.clubic.com/actualite-642916-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentielle.html
+  title: Quelle IA souveraine veulent les candidats à la présidentielle ? (Clubic) (nouvelle source)
+  outcome: retained
+  source: marine-le-pen-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentiel
+- url: https://www.assemblee-nationale.fr/dyn/16/textes/l16b2120_proposition-loi.pdf
+  title: Proposition de loi constitutionnelle n° 2120 « Citoyenneté-Identité-Immigration » (Assemblée nationale,
+    XVIe législature, 25 janvier 2024) (nouvelle source)
+  outcome: retained
+  source: marine-le-pen-proposition-de-loi-constitutionnelle-n-2120-citoyennete-iden
+- url: https://www.parismatch.be/actualites/monde/2026/10/15/presidentielle-francaise-si-elle-arrive-a-lelysee-marine-le-pen-promet-de-couper-laide-a-lukraine-je-ne-prends-personne-en-traitre-EKOIX7JLGZBBTPVJXNLDVDTVXY/
+  title: 'Présidentielle française - Si elle arrive à l''Elysée, Marine Le Pen promet de couper l''aide à l''Ukraine
+    : « Je ne prends personne en traître » (Paris Match Belgique) (nouvelle source)'
+  outcome: retained
+  source: marine-le-pen-presidentielle-francaise-si-elle-arrive-a-l-elysee-marine-le
+- url: https://actu.orange.fr/politique/dissuasion-nucleaire-marine-le-pen-s-oppose-fermement-au-partage-de-l-arsenal-avec-l-europe-magic-CNT000002s6eg7.html
+  title: 'Dissuasion nucléaire : Marine Le Pen s''oppose fermement au partage de l''arsenal avec l''Europe (Orange
+    Actualités) (nouvelle source)'
+  outcome: retained
+  source: marine-le-pen-dissuasion-nucleaire-marine-le-pen-s-oppose-fermement-au-par
+- url: https://actu.orange.fr/france/ukraine-partage-de-la-dissuasion-nucleaire-francaise-c-est-non-pour-marine-le-pen-magic-CNT000002hGSpO.html
+  title: 'Ukraine : Partage de la dissuasion nucléaire française ? C''est non pour Marine Le Pen (Orange Actualités)
+    (nouvelle source)'
+  outcome: retained
+  source: marine-le-pen-ukraine-partage-de-la-dissuasion-nucleaire-francaise-c-est-n
+- url: https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir
+  title: 'Intelligence artificielle, fonction publique, modèle social, Europe : ce qu''il faut retenir (LCP) (nouvelle
+    source)'
+  outcome: retained
+  source: marine-le-pen-intelligence-artificielle-fonction-publique-modele-social-eu
+- url: https://mlafrance.fr/pdfs/22-mesures-pour-2022.pdf
+  title: 22 mesures pour 2022 (mlafrance.fr, PDF) (déjà au registre)
+  outcome: retained
+  source: marine-le-pen-22-mesures-2022
+- url: https://mlafrance.fr/pdfs/manifeste-m-la-france-programme-presidentiel.pdf
+  title: 'M la France : mon programme présidentiel (mlafrance.fr, campagne 2022, PDF) (déjà au registre)'
+  outcome: retained
+  source: marine-le-pen-programme-2022
+- url: https://www.lagazettefrance.fr/article/interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progressive
+  title: 'Interdiction du voile : Le Pen veut « le faire de manière progressive » (dépêche AFP, La Gazette France,
+    16 septembre 2026) (déjà au registre)'
+  outcome: retained
+  source: marine-le-pen-interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progre
+- url: https://europe1.fr/politique/en-direct-objectif-elysee-2027-blocus-des-lycees-marine-le-pen-veut-exclure-les-eleves-responsables-de-degradations-1151948
+  title: 'Objectif Élysée 2027 : Marine Le Pen veut exclure les élèves responsables de dégradations (direct Europe
+    1) (déjà au registre)'
+  outcome: retained
+  source: marine-le-pen-objectif-elysee-europe1-2026-10
+- url: https://lcp.fr/actualites/etat-de-palestine-les-principales-reactions-a-l-annonce-de-macron-391199
+  title: 'Etat de Palestine : les principales réactions à l''annonce de Macron (LCP, 25 juillet 2025 ; déjà au registre
+    sous jean-luc-melenchon, utilisée en corroboration)'
+  outcome: retained
+  source: jean-luc-melenchon-etat-de-palestine-les-principales-reactions-a-l-annonce-de-m
+- url: https://www.elyseescope.com/le-radar/marine-le-pen-referendum-immigration
+  title: 'ÉlyséeScope (agrégateur), pages Marine Le Pen : référendum immigration, SMIC (indexation), fonction publique
+    (223 000 postes)'
+  outcome: rejected
+  reason: 'Agrégateur : piste seulement ; affirmations sans source primaire (non-remplacement de 223 000 fonctionnaires,
+    indexation du SMIC) non retenues.'
+- url: https://votons-2027.fr/candidats/le-pen/programme/immigration
+  title: votons-2027.fr (agrégateur), programme Le Pen, immigration
+  outcome: rejected
+  reason: Agrégateur ; piste seulement.
+- url: https://kyivindependent.com/france-can-provide-defense-aid-to-ukraine-but-should-scale-back-financial-support-le-pen-says/
+  title: Kyiv Independent, 17 septembre 2026 (en anglais)
+  outcome: rejected
+  reason: Traduction anglaise d'un entretien ; non enregistré, les sources françaises (LCP, Orange/L'Express) disent
+    la même chose.
+- url: https://www.brusselstimes.com/politics/1040283/frances-marine-le-pen-rejects-any-sharing-of-nuclear-deterrence-with-the-eu/
+  title: Brussels Times (en anglais), refus de tout partage de la dissuasion
+  outcome: rejected
+  reason: Traduction anglaise ; non enregistré.
+- url: https://www.europe1.fr/node/666146
+  title: Europe 1, la France ne doit pas partager sa dissuasion (1er mars 2025)
+  outcome: inaccessible
+  reason: Protection Cloudflare (HTTP 403), non contournée ; la dépêche est lue dans la reprise d'Orange Actualités.
+- url: https://www.europe1.fr/node/75197
+  title: Europe 1, Le Pen et l'usage des missiles français contre la Russie (2024)
+  outcome: inaccessible
+  reason: Protection Cloudflare (HTTP 403), non contournée.
+- url: https://www.france24.com/fr/info-en-continu/20250301-la-france-ne-doit-pas-partager-sa-dissuasion-nucl%C3%A9aire-qui-doit-rester-fran%C3%A7aise-estime-le-pen
+  title: France 24, dépêche AFP du 1er mars 2025
+  outcome: inaccessible
+  reason: HTTP 403 (anti-robot), non contourné.
+- url: https://fr.euronews.com/2026/11/17/dose-de-capitalisation-depart-de-60-a-62-ans-marine-le-pen-devoile-sa-reforme-des-retraite
+  title: Euronews, dose de capitalisation (17 novembre 2026)
+  outcome: inaccessible
+  reason: HTTP 406 (anti-robot), non contourné ; LCP et Public Sénat couvrent la même conférence de presse.
+- url: https://www.publicsenat.fr/actualites/politique/marche-europeen-de-lelectricite-sortie-ou-reforme-les-paradoxes-de-la-normalisation-du-rn
+  title: Public Sénat, marché européen de l'électricité (23 avril 2026)
+  outcome: rejected
+  reason: Déjà enregistrée sous Bruno Retailleau (data:source refuse le doublon d'URL) ; lue dans le cache pour
+    le contexte (propos de Jordan Bardella), non utilisée comme source de preuve de Marine Le Pen.
+evidenceAdded:
+- marine-le-pen-democratie-001
+- marine-le-pen-economie-001
+- marine-le-pen-economie-002
+- marine-le-pen-economie-003
+- marine-le-pen-economie-004
+- marine-le-pen-economie-005
+- marine-le-pen-institutions-001
+- marine-le-pen-institutions-002
+- marine-le-pen-institutions-003
+- marine-le-pen-institutions-004
+- marine-le-pen-international-001
+- marine-le-pen-international-002
+- marine-le-pen-international-003
+- marine-le-pen-defense-001
+- marine-le-pen-defense-002
+- marine-le-pen-defense-003
+- marine-le-pen-travail-001
+- marine-le-pen-travail-002
+- marine-le-pen-numerique-001
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: marine-le-pen-societe-003
+  note: 'La dépêche AFP du 16 septembre 2026 (La Gazette France) est déjà utilisée pour le voile à l''université
+    ; elle sert ici de corroboration à democratie-001 (référendum sur l''immigration, autre passage) : usage distinct,
+    ni doublon ni nouvelle source.'
+verified:
+- marine-le-pen-democratie-001
+- marine-le-pen-economie-001
+- marine-le-pen-economie-002
+- marine-le-pen-economie-003
+- marine-le-pen-economie-004
+- marine-le-pen-economie-005
+- marine-le-pen-institutions-001
+- marine-le-pen-institutions-002
+- marine-le-pen-institutions-003
+- marine-le-pen-institutions-004
+- marine-le-pen-international-001
+- marine-le-pen-international-002
+- marine-le-pen-international-003
+- marine-le-pen-defense-001
+- marine-le-pen-defense-002
+- marine-le-pen-defense-003
+- marine-le-pen-travail-001
+- marine-le-pen-travail-002
+- marine-le-pen-numerique-001
+toVerify:
+- marine-le-pen-economie-001
+- marine-le-pen-economie-003
+- marine-le-pen-defense-003
+- marine-le-pen-international-002
+- marine-le-pen-institutions-001
+contradictions:
+- evidence:
+  - marine-le-pen-economie-001
+  - marine-le-pen-economie-003
+  note: 'Acteurs Publics (6 octobre 2026) rapporte une « diminution du nombre d''agents publics nécessaires » avec
+    non-remplacement de départs en retraite ; Clubic (5 décembre 2026) résume qu''elle « promet de garder tous les
+    fonctionnaires » (reformulation du média) ; LCP (4 décembre 2026) rapporte seulement qu''elle refuse de « licencier
+    obligatoirement ». Non résolue : voir la lacune CONTRADICTORY_SOURCES. Évolution documentée, sans contradiction
+    : 2017, « le nombre total de fonctionnaires n''augmentera pas » (rediff Acteurs Publics).'
+- evidence:
+  - marine-le-pen-international-003
+  note: 'Électricité : « Sortir du marché européen de l''électricité » (22 mesures, 2022) puis, en 2024-2026, remise
+    en cause des règles de fixation des prix sans sortie (programme RN 2024, livret entreprise 2024, Bardella en
+    avril 2026). Évolution assumée côté RN mais non formulée personnellement par Marine Le Pen en 2026 : information,
+    pas de signalement.'
+gaps:
+- kind: CONTRADICTORY_SOURCES
+  personality: marine-le-pen
+  theme: economie
+  question: economie-reduire-nombre-fonctionnaires
+  evidence:
+  - marine-le-pen-economie-001
+  - marine-le-pen-economie-002
+  - marine-le-pen-economie-003
+  note: 'Requêtes : « Marine Le Pen fonctionnaires supprimer postes réduire effectifs fonction publique non-remplacement
+    2027 programme » ; « Marine Le Pen "garder tous les fonctionnaires" OR "pas de suppression" fonctionnaires IA
+    Adopt AI Grand Palais décembre 2026 service public patients commissariats ». Trois preuves en tension : economie-001
+    (EXPLICIT_SUPPORT, Acteurs Publics du 6 octobre 2026, contre-budget : « une diminution du nombre d''agents publics
+    nécessaires », certains agents « ne seront pas remplacés lors de leur départ en retraite »), economie-002 (AMBIGUOUS,
+    LCP, débat BFMTV du 4 décembre 2026 : elle ne veut pas « en profiter pour licencier obligatoirement des fonctionnaires
+    ») et economie-003 (PARAPHRASE, Clubic, même débat : elle « promet au contraire de garder tous les fonctionnaires
+    »). La baisse par non-remplacement et le refus de licencier sont conciliables ; le résumé de Clubic ne l''est
+    qu''en partie. En 2017 (rediff Acteurs Publics du 28 mars 2017) : « le nombre total de fonctionnaires n''augmentera
+    pas ». Débat de décembre non écouté ; pas de transcription officielle. La paire reste ouverte (valeur provisoire
+    +1).'
+- kind: NO_PERSONAL_POSITION
+  personality: marine-le-pen
+  theme: economie
+  question: economie-nationaliser-arcelormittal
+  evidence:
+  - marine-le-pen-economie-005
+  note: 'Requêtes : « Marine Le Pen nationalisation ArcelorMittal RN vote proposition de loi nationalisation sidérurgie
+    » ; « Marine Le Pen ArcelorMittal "golden share" sidérurgie déclaration candidate visite Dunkerque OR Fos acier
+    ». Seule preuve : economie-005 (PARLIAMENTARY_GROUP_POSITION, QUALIFIED_OPPOSITION, LCP du 11 juin 2026) : le
+    groupe RN défend une golden share plutôt qu''une nationalisation intégrale et s''est abstenu sur la proposition
+    de loi de nationalisation d''ArcelorMittal France. Le nom de Marine Le Pen n''apparaît dans aucune liste nominative
+    des scrutins 7380 (ensemble, deuxième lecture) et 4356 à 4362 (première lecture). Le contre-budget 2026 du groupe
+    (déjà au registre) chiffre une golden share dans Atos, Arcelor et Opella : document collectif. Aucun propos
+    personnel retrouvé.'
+- kind: HISTORICAL_ONLY
+  personality: marine-le-pen
+  theme: institutions
+  question: institutions-supprimer-senat
+  evidence:
+  - marine-le-pen-institutions-003
+  note: 'Requêtes : « Marine Le Pen supprimer le Sénat OR "réforme du Sénat" Rassemblement national institutions
+    » ; « Marine Le Pen "révolution référendaire" Sénat supprimer OR fusion Assemblée Constitution détaille ». Seule
+    preuve : institutions-003 (QUALIFIED_OPPOSITION, HISTORICAL, Public Sénat du 3 janvier 2017) : elle veut conserver
+    le Sénat, réduit à 200 membres, comme « représentant des territoires », après avoir défendu la fin du Sénat
+    jusqu''en 2016. Programme et livrets de 2022 en cache : aucune réforme du Sénat. Aucune déclaration de 2026
+    trouvée. La paire reste ouverte.'
+- kind: HISTORICAL_ONLY
+  personality: marine-le-pen
+  theme: institutions
+  question: institutions-competences-retour-etat-v2
+  evidence:
+  - marine-le-pen-institutions-004
+  note: 'Requêtes : « Marine Le Pen collectivités locales autonomie financière dotations maires "millefeuille" décentralisation
+    2026 candidate propositions territoires » ; « Marine Le Pen recentraliser État compétences régions départements
+    RSA lycées formation professionnelle "rendre à l''État" projet RN 2027 » ; « Marine Le Pen 2026 "l''État" reprendre
+    compétences collectivités supprimer métropoles intercommunalités départements régions compétences clarifier
+    "Le Pen" Orléans OR contre-budget transfert à l''État ». Seule preuve : institutions-004 (EXPLICIT_SUPPORT,
+    HISTORICAL, interview Acteurs Publics du 28 mars 2017) : « Je propose au contraire que l''État reprenne certaines
+    compétences dans un but de clarification. » En 2022 (Maire-info), clause de compétence générale réservée aux
+    communes, eau, sécurité et urbanisme rendus aux communes ; en 2026 (contre-budget) « une simplification radicale
+    qui clarifiera définitivement les compétences », sans échelon précisé. Aucun écho récent explicite d''un transfert
+    à l''État ; la paire reste ouverte.'
+- kind: NO_PERSONAL_POSITION
+  personality: marine-le-pen
+  theme: international
+  question: international-utiliser-avoirs-russes-geles
+  evidence:
+  - marine-le-pen-international-002
+  note: 'Requêtes : « Marine Le Pen avoirs russes gelés Euroclear prêt de réparation Ukraine RN position » ; « Marine
+    Le Pen Public Sénat "avoirs russes" bilan intérêts gelés comprendre à quoi servent » ; « proposition de résolution
+    Liot saisie des avoirs russes Assemblée nationale vote 12 mars 2025 Rassemblement national scrutin résultat
+    ». Seule preuve : international-002 (AMBIGUOUS, DATED, Public Sénat du 10 mars 2025) : elle demande d''abord
+    un bilan « pour comprendre enfin à quoi servent les intérêts des avoirs russes gelés », sans circonstances ni
+    position sur l''usage du principal. En novembre 2026 elle dit tenir les engagements français, « notamment concernant
+    le prêt de 90 milliards d''euros » de l''UE (LCP du 17 novembre), sans lien établi avec les avoirs gelés. Selon
+    LCP (non enregistré), le groupe RN s''est opposé le 12 mars 2025 à l''amendement appelant à saisir les avoirs
+    : position de groupe seulement.'
+- kind: HISTORICAL_ONLY
+  personality: marine-le-pen
+  theme: international
+  question: international-sortir-marche-europeen-electricite
+  evidence:
+  - marine-le-pen-international-003
+  note: 'Requêtes : « Marine Le Pen sortir du marché européen de l''électricité 2026 prix électricité baisse 30
+    % EDF candidate » ; « Marine Le Pen droit européen électricité "marché" prix "Bruxelles" ARENH 2026 entretien
+    "sortir" Le Pen électricité baisser factures candidate déclaration » ; « Marine Le Pen Medef 27 août 2026 débat
+    électricité "coûts de production" prix marché européen intervention ». Seule preuve : international-003 (EXPLICIT_SUPPORT,
+    HISTORICAL, « 22 mesures pour 2022 », page 5) : « Sortir du marché européen de l''électricité pour retrouver
+    des prix décents ». Programme RN 2024 (parti) : « Sortie des règles européennes de fixation des prix de l''électricité
+    » ; livret entreprise 2024 : « reprendre le contrôle (…) y compris les règles de formation des prix » ; avril
+    2026, Jordan Bardella (autre personne) : la France « resterait bien entendu au sein du marché européen de l''électricité
+    ». Aucun propos personnel de 2026 retrouvé (débat du Medef du 27 août 2026 : un seul site secondaire cite «
+    fonder le prix sur les coûts de production »). La paire reste ouverte.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: marine-le-pen
+  theme: defense
+  question: defense-dissuasion-protection-europe-v2
+  evidence:
+  - marine-le-pen-defense-003
+  note: 'Requêtes : « Marine Le Pen dissuasion nucléaire européenne Macron "dissuasion" partage européenne Le Pen
+    refuse parapluie 2026 discours Île Longue » ; « Marine Le Pen "dissuasion" "doit rester française" OR "ne doit
+    pas être partagée" Macron dissuasion avancée communiqué RN 2 mars 2026 » ; « Marine Le Pen RTL mars 2026 dissuasion
+    nucléaire F-35 "acheter" matériel français alliés européens interview retranscription » ; « "Le Pen" dissuasion
+    nucléaire française "doit rester" française "partager" samedi Macron discussion dissuasion européenne Merz »
+    ; « Marine Le Pen Public Sénat OR LCP OR AFP dissuasion avancée réaction "prend acte" communiqué Le Pen Bardella
+    dispersion moyens nucléaires territoire européen ». La preuve defense-002 (QUALIFIED_OPPOSITION, citation vérifiée
+    : « On ne doit pas la partager, on doit encore moins la déléguer », 1er mars 2025, corroborée en septembre 2026)
+    est retenable ; la preuve defense-003 (CONDITIONAL_POSITION, PARAPHRASE, Business AM du 4 mars 2026) rapporte
+    une interview RTL non datée et non retrouvée (protection contre achat de matériel français) : nuance non vérifiable,
+    Europe 1 et France 24 bloqués (403, non contournés).'
+- kind: NO_PERSONAL_POSITION
+  personality: marine-le-pen
+  theme: numerique
+  question: numerique-assouplir-regles-ia
+  evidence:
+  - marine-le-pen-numerique-001
+  note: 'Requêtes : « Marine Le Pen intelligence artificielle règlement européen AI Act assouplir RN position »
+    ; « Marine Le Pen IA "AI Act" OR "règles européennes" intelligence artificielle "Objectif Élysée" innovation
+    Europe réglementation freiner » ; « Rassemblement national programme 2027 numérique intelligence artificielle
+    souveraineté réglementation "AI Act" Tanguy OR Bardella OR "Le Pen" simplification règles européennes IA » ;
+    « Marine Le Pen "garder tous les fonctionnaires" OR "pas de suppression" fonctionnaires IA Adopt AI Grand Palais
+    décembre 2026 service public patients commissariats ». Seule preuve : numerique-001 (NO_DIRECT_EVIDENCE, LCP
+    du 4 décembre 2026) : elle plaide pour un arrêt de « l''inflation normative » pour développer l''IA, sans viser
+    l''AI Act ni les règles européennes. Les « dérogations de deux ou trois ans sur l''IA Act, sur le RGPD » sont
+    demandées par Bruno Retailleau ; Clubic le dit « soutenu par Marine Le Pen », formule du média non attribuée
+    à elle. Aucun texte RN ni aucune déclaration personnelle sur l''AI Act trouvé.'
+signals: []

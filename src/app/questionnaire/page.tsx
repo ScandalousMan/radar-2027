@@ -5,6 +5,7 @@ import { useTranslations } from 'next-intl';
 import { useRouter } from 'next/navigation';
 import { useEffect } from 'react';
 import { MAX_PRIORITIES, MIN_PRIORITIES } from '@/core';
+import { track } from '@/lib/measure';
 import { isChoiceValid, ROUTES } from '@/lib/questionnaire/guards';
 import { takeHandoffPreselection } from '@/lib/questionnaire/handoff';
 import { useQuestionnaire } from '@/lib/questionnaire/store';
@@ -43,7 +44,13 @@ export default function ThemesStep() {
         legend={t('legend')}
       />
       <div>
-        <Button disabled={!valid} onClick={() => router.push(ROUTES.mode)}>
+        <Button
+          disabled={!valid}
+          onClick={() => {
+            track('sujets-valides', { version: load.bank.version });
+            router.push(ROUTES.mode);
+          }}
+        >
           {t('continue')}
         </Button>
       </div>

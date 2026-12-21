@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getFormatter, getTranslations } from 'next-intl/server';
-import { BANDS, COVERAGE_THRESHOLD, EXAMPLE_A, EXAMPLE_B, MIN_THEME_QUESTIONS, PRIORITY_WEIGHT, QUOTA_FLOOR } from '@/core';
+import { BANDS, COVERAGE_THRESHOLD, EXAMPLE_A, EXAMPLE_B, MIN_THEME_QUESTIONS, PRIORITY_WEIGHT, QUOTA_FLOOR, SHORT_PER_THEME } from '@/core';
 import { loadCurrentMain } from '@/lib/dataset';
 import { AGREEMENT_LEVELS } from '@/lib/results/types';
 import { parseDay } from '@/lib/published-date';
@@ -111,12 +111,12 @@ export default async function MethodologyPage() {
                 {t('selection.title')}
               </h2>
               <p>{t('selection.subject')}</p>
-              <p>{t('selection.coverage', { short: QUOTA_FLOOR.short, full: QUOTA_FLOOR.full })}</p>
-              <p>{main.selectionRules === 3 ? t('coverage.priorities') : t('selection.priorities')}</p>
+              <p>{main.selectionRules === 4 ? t('selection.common', { short: SHORT_PER_THEME, full: QUOTA_FLOOR.full }) : t('selection.coverage', { short: QUOTA_FLOOR.short, full: QUOTA_FLOOR.full })}</p>
+              <p>{main.selectionRules === 4 ? t('coverage.common') : main.selectionRules === 3 ? t('coverage.priorities') : t('selection.priorities')}</p>
             </section>
           )}
 
-          {main.selectionRules === 3 && main.minQuestionCoverage !== undefined && (
+          {main.selectionRules !== undefined && main.selectionRules >= 3 && main.minQuestionCoverage !== undefined && (
             <section aria-labelledby="couverture-titre" id="couverture" className={SECTION}>
               <h2 id="couverture-titre" className={H2}>
                 {t('coverage.title')}

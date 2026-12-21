@@ -61,7 +61,10 @@ test.describe('page Méthodologie (FR-042 à FR-045, SC-007)', () => {
     const section = page.locator('#choix-questions');
     await expect(section.getByRole('heading', { level: 2, name: 'Choix des questions' })).toBeVisible();
     await expect(section).toContainText('jamais deux questions du même enjeu');
-    await expect(section).toContainText('au moins 1 question en mode court et 3 questions en mode complet');
+    if (main?.selectionRules === 4) {
+      await expect(section).toContainText('En mode court, chaque thème reçoit 2 questions, et la liste est la même pour tout le monde');
+      await expect(section).toContainText('au moins 3 questions');
+    } else await expect(section).toContainText('au moins 1 question en mode court et 3 questions en mode complet');
   });
 
   test('accessible depuis le pied de page', async ({ page }) => {

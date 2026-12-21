@@ -1,0 +1,330 @@
+# Journal de mission (spec 008 ; banque cœur 010, T018) — mini-lot 5 b.
+id: 2026-12-13-coeur-lot-5-b
+mode: COMPARISON
+author: claude
+model: sonnet
+request: 'Mission COMPARISON, spec 010 banque cœur, mini-lot 5 (T018) : preuves nouvelles et plus directes, ou lacunes, sur
+  9 paires (Villepin : normes agricoles, libre-échange, compétences rendues à l''État ; Attal : normes agricoles, bénéfices
+  exceptionnels ; Dupont-Aignan : bénéfices exceptionnels ; Zemmour et Arthaud : salaires des enseignants ; Lisnard : armes
+  à l''Ukraine) ; aucune écriture dans positions/, personnalites.yaml ni signalements.yaml ; pas de commit.'
+startedAt: 2026-12-13
+completedAt: 2026-12-13
+state: completed
+scope:
+  personalities:
+  - dominique-de-villepin
+  - gabriel-attal
+  - nicolas-dupont-aignan
+  - eric-zemmour
+  - nathalie-arthaud
+  - david-lisnard
+  themes:
+  - agriculture
+  - economie
+  - institutions
+  - fiscalite
+  - education
+  - defense
+  questions:
+  - agriculture-alleger-normes-agricoles
+  - economie-accords-libre-echange
+  - institutions-competences-retour-etat-v2
+  - fiscalite-taxe-benefices-exceptionnels
+  - education-salaires-enseignants-15-pourcent
+  - defense-armes-ukraine
+queries:
+- at: 2026-12-13
+  query: Lecture des questions, preuves, journaux *coeur* des lots 1 à 4 et relectures banque cœur pour les 9 paires
+  category: EXISTING_CORPUS
+  tool: read
+- at: 2026-12-13
+  query: Recherche de mots dans les textes en cache des 6 personnalités (compétences, commerce, agriculture, profits, salaires
+    des enseignants, surtaxe)
+  category: EXISTING_CORPUS
+  tool: grep
+- at: 2026-12-13
+  query: '[villepin agriculture] Villepin agriculteurs colère janvier 2024 normes environnementales interview Pacte vert agriculture
+    pause'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-13
+  query: '[villepin agriculture] Villepin agriculteurs 2026 trop de normes déclaration candidat Salon de Rennes SPACE éleveurs'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: 2026-12-13
+  query: '[villepin agriculture, libre-échange] Villepin 2024 agriculteurs Mercosur normes interview BFMTV janvier 2024'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-13
+  query: '[villepin libre-échange] Villepin accord UE-Inde OR Mercosur janvier 2026 réaction signature'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-13
+  query: '[villepin libre-échange] Villepin janvier 2026 Mercosur France Inter OR BFMTV accord signé déclare'
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-13
+  query: '[villepin compétences] Villepin 2026 compétence à l''État protection de l''enfance santé collèges recentralisation'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-13
+  query: '[villepin compétences] Villepin entretien décentralisation 2026 l''État doit reprendre compétence régions départements
+    santé école'
+  category: REGIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-13
+  query: '[attal agriculture] Attal Premier ministre janvier 2024 agriculteurs normes surtransposition simplifier Montastruc
+    pause'
+  category: GOVERNMENT
+  tool: web_search
+- at: 2026-12-13
+  query: '[attal agriculture] Attal 2026 candidat programme agriculture normes surtransposition'
+  category: CAMPAIGN_SITE
+  tool: web_search
+- at: 2026-12-13
+  query: '[attal agriculture] compte rendu 30 janvier 2024 déclaration de politique générale surtransposition normes'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: 2026-12-13
+  query: '[attal agriculture] Attal 2026 Salon de l''agriculture agriculteurs normes moratoire ; Attal campagne 2026 surtransposer'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-13
+  query: '[attal bénéfices] Attal TotalEnergies bénéfices 2026 taxe superprofits carburants'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-13
+  query: '[attal bénéfices] Attal surtaxe impôt sur les sociétés grandes entreprises budget 2026 ; Attal programme 2027 surtaxe
+    rentes'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-13
+  query: '[attal bénéfices] Attal surtaxe programme 2027 année blanche Les Echos ; Attal juillet 2026 ; Attal MEDEF REF août
+    2026 supprimer la surtaxe'
+  category: PRESS_AGENCIES
+  tool: web_search
+- at: 2026-12-13
+  query: '[attal bénéfices] scrutins 17e législature 5041, 9123, 9759 et amendements 3609 n° 295, 624, 626, 691, 1239, 1248,
+    1656 : vote ou signature d''Attal'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: 2026-12-13
+  query: '[dupont-aignan] Dupont-Aignan 2026 TotalEnergies superprofits taxer Debout la France communiqué'
+  category: PARTY_SITE
+  tool: web_search
+- at: 2026-12-13
+  query: '[dupont-aignan] Dupont-Aignan superprofits 2022 entretien favorable OR contre'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-13
+  query: '[dupont-aignan] Dupont-Aignan 2020 contribution exceptionnelle assureurs Amazon amendement'
+  category: PARLIAMENTARY_ARCHIVES
+  tool: web_search
+- at: 2026-12-13
+  query: '[dupont-aignan] scrutins 16e législature 80 à 125 (PLFR juillet 2022) : vote de Dupont-Aignan sur les amendements
+    superprofits'
+  category: ASSEMBLEE_NATIONALE
+  tool: curl
+- at: 2026-12-13
+  query: '[dupont-aignan] programme 2027 Debout la France superprofits profits exceptionnels'
+  category: CAMPAIGN_SITE
+  tool: web_search
+- at: 2026-12-13
+  query: '[dupont-aignan] recherche interne (API WordPress) superprofit, superprofits, surprofits, TotalEnergies sur dupontaignan.fr
+    et debout-la-france.fr'
+  category: PARTY_SITE
+  tool: curl
+- at: 2026-12-13
+  query: '[zemmour enseignants] Zemmour enseignants 15 % augmentation générale salaires questionnaire syndicat 2022 SNALC
+    Café pédagogique'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: 2026-12-13
+  query: '[zemmour enseignants] Zemmour 2022 réponse au SNEP-FSU OR SNES OR SNALC ; SNEP-FSU réponses des candidats'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: 2026-12-13
+  query: '[zemmour enseignants] Zemmour salaires des enseignants entretien 2022 mieux payer augmenter France Inter BFMTV'
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-13
+  query: '[zemmour enseignants] Zemmour Hidalgo doubler le salaire des enseignants réaction 2021'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-13
+  query: '[zemmour enseignants] Zemmour 2026 enseignants salaire Reconquête programme 2027 annonce'
+  category: CAMPAIGN_SITE
+  tool: web_search
+- at: 2026-12-13
+  query: '[arthaud enseignants] Arthaud 2022 réponse syndicat enseignants salaires 400 euros SNUipp SNES ; réponse au SNES-FSU
+    OR SNUipp OR SNALC'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: 2026-12-13
+  query: '[arthaud enseignants] Arthaud interview 2022 enseignants salaires professeurs mal payés'
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: 2026-12-13
+  query: '[lisnard Ukraine] Lisnard 2026 Ukraine armes livrer soutien militaire entretien'
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: 2026-12-13
+  query: '[lisnard Ukraine] Lisnard tribune Ukraine aider militairement livraisons d''armes Nouvelle Énergie communiqué'
+  category: PARTY_SITE
+  tool: web_search
+- at: 2026-12-13
+  query: '[lisnard Ukraine] Lisnard France 2 10 décembre 2026 Ukraine armes (Les 4 vérités, L''Heure de vérité)'
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-13
+  query: '[lisnard Ukraine] API Dailymotion : Lisnard Ukraine, France 2, défense (aucune lecture)'
+  category: ORIGINAL_VIDEOS
+  tool: curl
+categoriesExplored:
+- ASSEMBLEE_NATIONALE
+- CAMPAIGN_SITE
+- EXISTING_CORPUS
+- FULL_INTERVIEWS
+- GOVERNMENT
+- NATIONAL_MEDIA
+- ORIGINAL_VIDEOS
+- PARLIAMENTARY_ARCHIVES
+- PARTY_SITE
+- PRESS_AGENCIES
+- REGIONAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+- TV_RADIO_DEBATES
+categoriesNotExplored:
+- category: SOCIAL_MEDIA
+  reason: Accès sous authentification non tenté
+- category: EUROPEAN_PARLIAMENT
+  reason: Aucune des 9 paires ne porte sur un mandat européen en cours
+- category: HISTORICAL_ARCHIVES
+  reason: Archives audiovisuelles payantes ou hors ligne non consultées
+exhaustive: false
+sourcesConsulted:
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html
+  title: Réussir à nouveau, chapitre 22 (texte en cache)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch22
+- url: https://www.publicsenat.fr/actualites/politique/accords-ceta-et-mercosur-si-le-macronisme-est-le-nouveau-monde-qu-il-donne-l
+  title: Public Sénat, Ceta et Mercosur (France Inter, 2019)
+  outcome: retained
+  source: dominique-de-villepin-accords-ceta-et-mercosur-entretien-de-dominique-de-villepin
+- url: https://attalpresident.fr/programme/mesures/prix-planchers-agricoles
+  title: Mesure prix planchers
+  outcome: retained
+  source: gabriel-attal-mesure-prix-planchers-agricoles
+- url: https://attalpresident.fr/programme/mesures/aucune-hausse-impots
+  title: Mesure aucune hausse d'impôts
+  outcome: retained
+  source: gabriel-attal-mesure-aucune-hausse-impots
+- url: https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-30-janvier-2024
+  title: Déclaration de politique générale
+  outcome: retained
+  source: gabriel-attal-an-dpg-2024-01-30
+- url: https://www.debout-la-france.fr/actualite/motion-de-censure-projet-de-discours-de-nicolas-dupont-aignan/
+  title: Projet de discours de censure (2024)
+  outcome: retained
+  source: nicolas-dupont-aignan-motion-de-censure-projet-de-discours-de-nicolas-dupont-aigna
+- url: https://www.franceinter.fr/politique/presidentielle-2022-voici-les-reponses-de-nathalie-arthaud-aux-questions-sur-la-jeunesse
+  title: France Inter, 100 questions
+  outcome: retained
+  source: nathalie-arthaud-presidentielle-2022-les-reponses-de-nathalie-arthaud-aux-100
+- url: https://ozp.fr/spip.php?article28262=
+  title: ToutEduc repris par OZP
+  outcome: retained
+  source: nathalie-arthaud-presidentielle-les-reponses-de-nathalie-arthaud-aux-question
+- url: https://www.franceinfo.fr/replay-magazine/france-2/l-heure-de-verite/video-david-lisnard-interroge-par-maryse-burgot-dans-l-heure-de-verite-quel-chef-d-armee_8323827.html
+  title: franceinfo, L'Heure de vérité
+  outcome: retained
+  source: david-lisnard-david-lisnard-interroge-par-maryse-burgot-dans-l-heure-de-ve
+- url: https://lesite.snepfsu.fr/wp-content/uploads/2022/03/20220318-reponse-n-arthaud.pdf
+  title: Lettre d'Arthaud au SNEP-FSU (mars 2022)
+  outcome: rejected
+  reason: 'Demande d''augmenter « les salaires de tous les personnels » : même sens que les deux preuves retenues, moins précise
+    sur les enseignants ; corroboration possible, non enregistrée'
+- url: https://www.unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/
+  title: FAQ Nouvelle Énergie
+  outcome: rejected
+  reason: Rien de plus direct que la phrase de 2024 déjà enregistrée
+- url: https://kyivindependent.com/le-pens-surging-challenger-reaffirms-frances-support-for-ukraine/
+  title: Kyiv Independent (dépêche AFP)
+  outcome: rejected
+  reason: Traduction anglaise de propos du même entretien ; l'original français est retenu
+- url: https://www.parlons-politique.fr/international/aider-lukraine-sans-envoyer-de-soldats-au-combat-le-choix-defendu-par-david-lisnard-et-ses-enjeux-pour-la-france_32968/
+  title: Parlons Politique
+  outcome: rejected
+  reason: Synthèse secondaire ; piste vers le 10 décembre
+- url: https://www.fsuemploi-hdf.fr/annee-blanche-100-000-fonctionnaires-en-moins-attal-presente-un-programme-de-guerre-sociale-pour-2027/
+  title: Reprise de Révolution permanente sur le plan Attal
+  outcome: rejected
+  reason: Paraphrase d'opposants (promesse de supprimer la surtaxe) sans citation ; piste vers Le Parisien
+- url: https://www.leparisien.fr/elections/presidentielle/annee-blanche-100-000-fonctionnaires-en-moins-big-bang-territorial-gabriel-attal-vise-le-zero-deficit-en-2037-02-07-2026-EEBPP4YEP5BIHGNF76YIPUXDPY.php
+  title: Le Parisien, plan Attal (2 juillet 2026)
+  outcome: inaccessible
+  reason: Article réservé aux abonnés ; partie libre sans mention de la surtaxe, non contourné
+- url: https://www.info.gouv.fr/discours/conference-de-presse-sur-la-situation-agricole
+  title: Conférence de presse agricole
+  outcome: inaccessible
+  reason: 403 ; non contourné
+- url: https://www.vie-publique.fr/discours/292879-gabriel-attal-01022024-conference-de-presse-sur-les-annonces-agricoles
+  title: Conférence de presse du 1er février 2024
+  outcome: inaccessible
+  reason: Défi JavaScript anti-robot ; non contourné
+- url: https://www.assemblee-nationale.fr/dyn/16/scrutins/103
+  title: Scrutin 103 (superprofits, 23 juillet 2022)
+  outcome: rejected
+  reason: Dupont-Aignan ne figure pas parmi les votants
+- url: https://www.assemblee-nationale.fr/dyn/17/scrutins/9123
+  title: Scrutin 9123 (suppression de la surtaxe, 27 octobre 2026)
+  outcome: rejected
+  reason: Attal ne figure pas parmi les votants
+- url: https://www.ifrap.org/comparateurs/presidentielle-2027
+  title: Comparateur iFRAP
+  outcome: rejected
+  reason: La ligne « taxe permanente sur les superprofits » y est celle de Mélenchon, pas de Dupont-Aignan
+evidenceAdded:
+- dominique-de-villepin-agriculture-007
+- dominique-de-villepin-economie-011
+- gabriel-attal-agriculture-003
+- gabriel-attal-agriculture-004
+- gabriel-attal-fiscalite-003
+- nicolas-dupont-aignan-fiscalite-005
+- nathalie-arthaud-education-004
+- nathalie-arthaud-education-005
+- david-lisnard-defense-005
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+- Chaque citation ajoutée a été retrouvée mot pour mot dans le texte en cache de sa source.
+toVerify:
+- Vidéo de L'Heure de vérité du 10 décembre 2026 non écoutée (retranscription partielle de franceinfo).
+- Entretien France Inter de Villepin de juillet 2019 non écouté.
+- Original ToutEduc de l'entretien d'Arthaud non ouvert (reprise OZP).
+- 'Promesse prêtée à Attal de supprimer la surtaxe d''impôt sur les sociétés : original (Le Parisien, 2 juillet 2026) non
+  lu.'
+contradictions:
+- evidence:
+  - dominique-de-villepin-agriculture-003
+  - dominique-de-villepin-agriculture-004
+  - dominique-de-villepin-agriculture-007
+  note: 'Opposition à la loi Duplomb (2025), puis allègement du « fardeau administratif » (février 2026) et obligations phytosanitaires
+    différenciées pour les exploitations exportatrices (novembre 2026) : portées différentes, pas de contradiction stricte,
+    sens d''ensemble non net.'
+gaps:
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: institutions
+  question: institutions-competences-retour-etat-v2
+  note: 'Deux requêtes ciblées nouvelles et recherche de mots dans le programme : aucun transfert de compétences des collectivités
+    vers l''État énoncé. La preuve institutions-001 (État plus présent aux côtés des collectivités) reste la plus proche.'
+- kind: NOT_FOUND
+  personality: eric-zemmour
+  theme: education
+  question: education-salaires-enseignants-15-pourcent
+  note: 'Cinq requêtes nouvelles (questionnaires syndicaux, entretiens, débat de 2021, programme 2027) : aucun propos sur
+    un seuil de 15 % ni sur une hausse générale chiffrée. La preuve education-001 (revalorisation sans chiffre, carrières
+    et primes au mérite, 2022) reste la seule.'
+signals: []

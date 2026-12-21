@@ -1,0 +1,680 @@
+# Journal de mission (spec 008, FR-029 ; mission cœur de la spec 010, lot 2).
+# Dominique de Villepin, 26 questions cœur ouvertes (economie, fiscalite, travail, numerique) : preuves de position ou lacunes par question.
+id: 2026-12-06-coeur-dominique-de-villepin-lot-2-b
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission déléguée par l''orchestrateur (spec 010, banque cœur, lot 2, tâche T018), mode PERSONALITY limité aux 26 questions cœur ouvertes de Dominique
+  de Villepin (economie, fiscalite, travail, numerique) : preuve POSITION qualifiée personnelle VERIFIED_QUOTE ou lacune avec question (NOT_FOUND ou NO_PERSONAL_POSITION)
+  pour chacune ; aucune écriture dans personnalites.yaml, signalements.yaml, positions, questions ni candidates.'
+startedAt: &id001 2026-12-06
+completedAt: *id001
+state: completed
+scope:
+  personalities:
+  - dominique-de-villepin
+  themes:
+  - economie
+  - fiscalite
+  - travail
+  - numerique
+  questions:
+  - economie-participations-etat-industrie
+  - economie-accords-libre-echange
+  - economie-baisse-depense-publique
+  - economie-controle-rachats-etrangers
+  - economie-prix-energie-reglementes
+  - economie-alleger-regles-entreprises
+  - economie-reduire-nombre-fonctionnaires
+  - economie-supprimer-agences-etat
+  - economie-nationaliser-arcelormittal
+  - economie-privatiser-audiovisuel-public
+  - fiscalite-reduire-droits-succession
+  - fiscalite-baisse-prelevements-obligatoires
+  - fiscalite-impot-fortune-retabli
+  - fiscalite-reduire-allegements-cotisations
+  - fiscalite-taxe-benefices-exceptionnels
+  - fiscalite-baisse-impot-societes
+  - fiscalite-supprimer-impots-production
+  - travail-durcir-indemnisation-chomage
+  - travail-retraite-au-dela-64-ans
+  - travail-retraite-capitalisation
+  - travail-smic-au-dela-inflation
+  - travail-duree-travail-accord-entreprise
+  - numerique-logiciels-libres-administration
+  - numerique-taxe-plateformes
+  - numerique-assouplir-regles-ia
+  - numerique-donnees-sante-hebergeurs-europeens
+queries:
+- at: *id001
+  query: 'Lecture du corpus : candidates.yaml, questions (economie, fiscalite, travail, numerique), registre de sources, preuves de dominique-de-villepin,
+    journaux 2026-12-05-ajout-dominique-de-villepin et 2026-12-06-coeur-dominique-de-villepin-lot-2-a'
+  category: EXISTING_CORPUS
+  tool: Bash/cat
+- at: *id001
+  query: 'lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-N.html (N = 3, 4, 5, 7, 9, 13 à 25) : 18 chapitres manquants enregistrés par pnpm data:source
+    fetch ; lecture proposition par proposition des chapitres 1, 3, 4, 5, 6, 12, 16, 17, 20, 22'
+  category: CAMPAIGN_SITE
+  tool: pnpm data:source fetch + Bash/python
+- at: *id001
+  query: 'lafrancehumaniste.fr/articles/ : 46 chroniques signées enregistrées (en plus des 7 de la mission -a) puis recherche de mots sur l''ensemble des
+    53 chroniques, du Grand Continent et de l''audition AN'
+  category: PERSONAL_SITE
+  tool: WebFetch + pnpm data:source fetch + Bash/python
+- at: *id001
+  query: '[economie-participations-etat-industrie] recherche de mots (« participations|coactionnaire|fonds souverain|fonds national de souveraineté|stratégiques
+    ») dans les 25 chapitres du programme, 53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[economie-accords-libre-echange] recherche de mots (« libre-échange|Mercosur|accord commercial|accords commerciaux|CETA ») dans les 25 chapitres
+    du programme, 53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[economie-baisse-depense-publique] recherche de mots (« dépense publique|dépenses publiques|déficit|niches ») dans les 25 chapitres du programme,
+    53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[economie-controle-rachats-etrangers] recherche de mots (« investissements étrangers|extra-européens|rachat|prise de contrôle ») dans les 25 chapitres
+    du programme, 53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[economie-prix-energie-reglementes] recherche de mots (« prix du carburant|prix du gaz|plafonné|contrats pour différence|prix de l''électricité|facture
+    ») dans les 25 chapitres du programme, 53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[economie-alleger-regles-entreprises] recherche de mots (« normes|simplifier|déréguler|surtransposition|création d''entreprise ») dans les 25
+    chapitres du programme, 53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[economie-reduire-nombre-fonctionnaires] recherche de mots (« fonctionnaires|effectifs|fonction publique ») dans les 25 chapitres du programme,
+    53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[economie-supprimer-agences-etat] recherche de mots (« agences|opérateurs de l''État|doublons|organismes ») dans les 25 chapitres du programme,
+    53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[economie-nationaliser-arcelormittal] recherche de mots (« Arcelor|sidérurgie|acier|nationalis ») dans les 25 chapitres du programme, 53 chroniques
+    signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[economie-privatiser-audiovisuel-public] recherche de mots (« audiovisuel public|privatis|France Télévisions|Radio France ») dans les 25 chapitres
+    du programme, 53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[fiscalite-reduire-droits-succession] recherche de mots (« succession|héritage|donations ») dans les 25 chapitres du programme, 53 chroniques
+    signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[fiscalite-baisse-prelevements-obligatoires] recherche de mots (« prélèvements obligatoires|baisser les impôts|hausse des impôts|augmentation
+    des impôts ») dans les 25 chapitres du programme, 53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[fiscalite-impot-fortune-retabli] recherche de mots (« Impôt sur la Fortune|impôt unique sur le patrimoine|ISF ») dans les 25 chapitres du programme,
+    53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[fiscalite-reduire-allegements-cotisations] recherche de mots (« exonérations|allègement|niches sociales|charges sociales patronales ») dans les
+    25 chapitres du programme, 53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[fiscalite-taxe-benefices-exceptionnels] recherche de mots (« superprofit|bénéfices exceptionnels|profits exceptionnels|dividendes ») dans les
+    25 chapitres du programme, 53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[fiscalite-baisse-impot-societes] recherche de mots (« impôt sur les sociétés|taux d''IS|taux de l''impôt ») dans les 25 chapitres du programme,
+    53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[fiscalite-supprimer-impots-production] recherche de mots (« impôts de production|CVAE|neuf impôts ») dans les 25 chapitres du programme, 53 chroniques
+    signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[travail-durcir-indemnisation-chomage] recherche de mots (« assurance chômage|assurance-chômage|indemnisation ») dans les 25 chapitres du programme,
+    53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[travail-retraite-au-dela-64-ans] recherche de mots (« 64 ans|âge légal|âge de départ|durée de cotisation ») dans les 25 chapitres du programme,
+    53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[travail-retraite-capitalisation] recherche de mots (« capitalisation|Fonds France|rendement garanti ») dans les 25 chapitres du programme, 53
+    chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[travail-smic-au-dela-inflation] recherche de mots (« SMIC|salaire minimum ») dans les 25 chapitres du programme, 53 chroniques signées, Le Grand
+    Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[travail-duree-travail-accord-entreprise] recherche de mots (« 35 heures|durée du travail|temps de travail|accord d''entreprise|branches ») dans
+    les 25 chapitres du programme, 53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[numerique-logiciels-libres-administration] recherche de mots (« logiciel libre|open source|cloud|souveraineté numérique|préférence européenne
+    ») dans les 25 chapitres du programme, 53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[numerique-taxe-plateformes] recherche de mots (« GAFAM|taxe sur|plateformes|chiffre d''affaires ») dans les 25 chapitres du programme, 53 chroniques
+    signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[numerique-assouplir-regles-ia] recherche de mots (« AI Act|régulation|dérégulation|omnibus|autorité de sûreté de l''IA ») dans les 25 chapitres
+    du programme, 53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: '[numerique-donnees-sante-hebergeurs-europeens] recherche de mots (« données de santé|hébergeur|Health Data|données personnelles|dossier médical
+    ») dans les 25 chapitres du programme, 53 chroniques signées, Le Grand Continent et l''audition AN, enregistrés au registre'
+  category: CAMPAIGN_SITE
+  tool: Bash/python
+- at: *id001
+  query: Dominique de Villepin ArcelorMittal nationalisation sidérurgie
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Villepin "ArcelorMittal" OR "sidérurgie" OR "acier" candidat présidentielle 2027 nationaliser
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Dominique de Villepin "agences de l'État" supprimer opérateurs candidat 2027
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Villepin fonctionnaires effectifs agences opérateurs réduire dépense publique programme "Réussir à nouveau"
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Dominique de Villepin taxe superprofits bénéfices exceptionnels grandes entreprises
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Dominique de Villepin données de santé hébergement européen Health Data Hub
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Dominique de Villepin logiciels libres administration souveraineté numérique
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Dominique de Villepin impôt sur les sociétés baisse taux entreprises programme 2027
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Dominique de Villepin entretien retraites âge légal 64 ans durée de cotisation 2026
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: *id001
+  query: Dominique de Villepin 35 heures accord d'entreprise durée du travail chômage assurance
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: *id001
+  query: Villepin entretien France Inter OR RTL OR BFMTV 2026 programme impôts retraites SMIC
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: *id001
+  query: 'econostrum.info « Sortir du traumatisme du 64 ans » (2025-06-24), compte rendu d''un entretien France Inter du 2025-06-23 : lu avec WebFetch (résumé),
+    piste secondaire non enregistrée'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: WebFetch
+- at: *id001
+  query: 'Audition de Dominique de Villepin du 2025-04-10 (compte rendu AN, déjà enregistré) : relecture des passages sur les nationalisations et le Mercosur'
+  category: ASSEMBLEE_NATIONALE
+  tool: Bash/python
+- at: *id001
+  query: 'Discours de la Sorbonne « Le moment français » (2026-03-27) et déclaration de campagne : relecture des passages sur les retraites et le numérique'
+  category: SPEECHES_PRESS_CONFERENCES
+  tool: Bash/python
+categoriesExplored:
+- EXISTING_CORPUS
+- CAMPAIGN_SITE
+- PERSONAL_SITE
+- NATIONAL_MEDIA
+- FULL_INTERVIEWS
+- ASSEMBLEE_NATIONALE
+- SPEECHES_PRESS_CONFERENCES
+- SPECIALIZED_PUBLICATIONS
+categoriesNotExplored:
+- category: TV_RADIO_DEBATES
+  reason: audio et vidéo non écoutés par l'agent ; aucune transcription officielle d'entretien de campagne trouvée
+- category: ORIGINAL_VIDEOS
+  reason: enregistrements (conférence de presse du 2026-11-20, meetings, France Inter 2025-06-23) non visionnés
+- category: SOCIAL_MEDIA
+  reason: comptes sociaux non explorés
+- category: SENAT
+  reason: hors périmètre de ses mandats (pas de parlementaire) ; non consulté
+- category: HISTORICAL_ARCHIVES
+  reason: 'propos de 2002 à 2012 volontairement non explorés (consigne : privilégier 2023-2026)'
+exhaustive: false
+sourcesConsulted:
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html
+  title: Réussir à nouveau, chapitre 3 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch03
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-4.html
+  title: Réussir à nouveau, chapitre 4 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch04
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html
+  title: Réussir à nouveau, chapitre 5 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch05
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html
+  title: Réussir à nouveau, chapitre 7 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch07
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-9.html
+  title: Réussir à nouveau, chapitre 9 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch09
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html
+  title: Réussir à nouveau, chapitre 13 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch13
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-14.html
+  title: Réussir à nouveau, chapitre 14 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch14
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-15.html
+  title: Réussir à nouveau, chapitre 15 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch15
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html
+  title: Réussir à nouveau, chapitre 16 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch16
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-17.html
+  title: Réussir à nouveau, chapitre 17 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch17
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-18.html
+  title: Réussir à nouveau, chapitre 18 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch18
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-19.html
+  title: Réussir à nouveau, chapitre 19 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch19
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html
+  title: Réussir à nouveau, chapitre 20 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch20
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-21.html
+  title: Réussir à nouveau, chapitre 21 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch21
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html
+  title: Réussir à nouveau, chapitre 22 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch22
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html
+  title: Réussir à nouveau, chapitre 23 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch23
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-24.html
+  title: Réussir à nouveau, chapitre 24 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch24
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-25.html
+  title: Réussir à nouveau, chapitre 25 (La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-programme-ch25
+- url: https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html
+  title: 'Big Bang : La règle républicaine (chronique signée, La France humaniste)'
+  outcome: retained
+  source: dominique-de-villepin-chronique-big-bang
+- url: https://lafrancehumaniste.fr/articles/la-dette-cest-la-defaite.html
+  title: 'La dette c''est la défaite : choisir le sursaut (chronique signée, La France humaniste)'
+  outcome: retained
+  source: dominique-de-villepin-chronique-dette-defaite
+- url: https://lafrancehumaniste.fr/articles/le-sursaut-budgetaire.html
+  title: Le sursaut budgétaire (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-sursaut-budgetaire
+- url: https://lafrancehumaniste.fr/articles/un-nouveau-monde-du-travail.html
+  title: Un nouveau monde du travail (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-nouveau-monde-travail
+- url: https://lafrancehumaniste.fr/articles/protection-sociale.html
+  title: Vers une protection sociale rénovée (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-protection-sociale
+- url: https://lafrancehumaniste.fr/articles/la-rupture-du-pacte-social.html
+  title: La rupture du pacte social (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-rupture-pacte-social
+- url: https://lafrancehumaniste.fr/articles/la-grande-transformation-du-monde.html
+  title: Le progrès social à l'heure de la grande transformation du monde (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-grande-transformation
+- url: https://lafrancehumaniste.fr/articles/ia-pouvoir-de-dire-non-monopole-americain.html
+  title: 'IA : Notre pouvoir de dire NON au monopole américain (chronique signée, La France humaniste)'
+  outcome: retained
+  source: dominique-de-villepin-chronique-ia-dire-non
+- url: https://lafrancehumaniste.fr/articles/humanisme-intelligence-artificielle.html
+  title: L'humanisme à l'ère de l'intelligence artificielle (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-humanisme-ia
+- url: https://lafrancehumaniste.fr/articles/sante-et-environnement.html
+  title: 'Santé et environnement : pour une exception sanitaire française (chronique signée, La France humaniste)'
+  outcome: retained
+  source: dominique-de-villepin-chronique-sante-environnement
+- url: https://lafrancehumaniste.fr/articles/rentrons-enfin-dans-le-xxieme-siecle.html
+  title: Rentrons enfin dans le XXIème siècle (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-xxieme-siecle
+- url: https://lafrancehumaniste.fr/articles/europe-dependance.html
+  title: l'Europe après le Jour de la dépendance (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-europe-dependance
+- url: https://lafrancehumaniste.fr/articles/souverainete-agricole-et-alimentaire.html
+  title: Souveraineté agricole et alimentaire (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-souverainete-agricole
+- url: https://lafrancehumaniste.fr/articles/pourquoi-je-suis-ecogaulliste.html
+  title: Pourquoi je suis écogaulliste ? (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-ecogaulliste
+- url: https://lafrancehumaniste.fr/articles/conference-de-la-paix.html
+  title: Conférence de la Paix (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-conference-de-la-paix
+- url: https://lafrancehumaniste.fr/articles/appel-paix-civile-sociale.html
+  title: Appel à la paix civile et sociale (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-appel-paix-civile-sociale
+- url: https://lafrancehumaniste.fr/articles/le-pouvoir-de-dire-non.html
+  title: Le pouvoir de dire non (chronique) (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-le-pouvoir-de-dire-non
+- url: https://lafrancehumaniste.fr/articles/nous-sommes-cernes-par-les-flammes.html
+  title: Nous sommes cernés par les flammes (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-nous-sommes-cernes-par-les-flammes
+- url: https://lafrancehumaniste.fr/articles/canicule-et-nos-villes.html
+  title: 'Canicule : Et nos villes continuent de brûler (chronique signée, La France humaniste)'
+  outcome: retained
+  source: dominique-de-villepin-chronique-canicule-et-nos-villes
+- url: https://lafrancehumaniste.fr/articles/pour-un-ordre-climatique-mondial.html
+  title: Pour un ordre climatique mondial (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-pour-un-ordre-climatique-mondial
+- url: https://lafrancehumaniste.fr/articles/la-grande-adaptation-du-territoire.html
+  title: 'Repenser l''espace et le temps : la grande adaptation du territoire (chronique signée, La France humaniste)'
+  outcome: retained
+  source: dominique-de-villepin-chronique-la-grande-adaptation-du-territoire
+- url: https://lafrancehumaniste.fr/articles/lecologie-nattend-plus.html
+  title: De la loi Duplomb au drame de l'Aude (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-lecologie-nattend-plus
+- url: https://lafrancehumaniste.fr/articles/sur-la-loi-duplomb.html
+  title: Sur la loi Duplomb (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-sur-la-loi-duplomb
+- url: https://lafrancehumaniste.fr/articles/pour-les-etats-generaux-de-la-republique.html
+  title: Pour les Etats Généraux de la République (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-pour-les-etats-generaux-de-la-republique
+- url: https://lafrancehumaniste.fr/articles/prenons-au-serieux-ce-que-dit-la-jeunesse-de-france.html
+  title: Prenons au sérieux ce que nous dit la jeunesse de France (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-prenons-au-serieux-ce-que-dit-la-jeuness
+- url: https://lafrancehumaniste.fr/articles/dieu-la-republique-et-nous.html
+  title: Dieu, la République, et Nous (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-dieu-la-republique-et-nous
+- url: https://lafrancehumaniste.fr/articles/refonder-lecole-pour-refaire-societe.html
+  title: Refonder l'école pour refaire société (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-refonder-lecole-pour-refaire-societe
+- url: https://lafrancehumaniste.fr/articles/la-republique-culturelle.html
+  title: La République Culturelle (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-la-republique-culturelle
+- url: https://lafrancehumaniste.fr/articles/coupe-du-monde-souvenir-joie.html
+  title: Coupe du monde 2026 (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-coupe-du-monde-souvenir-joie
+- url: https://lafrancehumaniste.fr/articles/la-france-au-rendez-vous-du-14-juillet.html
+  title: La France au rendez-vous du 14 juillet (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-la-france-au-rendez-vous-du-14-juillet
+- url: https://lafrancehumaniste.fr/articles/guerre-americaine-paix-mondiale.html
+  title: Faire d'une guerre américaine perdue une paix mondiale réussie (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-guerre-americaine-paix-mondiale
+- url: https://lafrancehumaniste.fr/articles/societe-en-guerre.html
+  title: Notre société est en guerre ? (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-societe-en-guerre
+- url: https://lafrancehumaniste.fr/articles/iran-chemin-espoir-tribune.html
+  title: L'Iran, en finir avec la tragédie (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-iran-chemin-espoir-tribune
+- url: https://lafrancehumaniste.fr/articles/la-republique-contre-la-violence.html
+  title: La République contre la violence (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-la-republique-contre-la-violence
+- url: https://lafrancehumaniste.fr/articles/recoudre-la-france.html
+  title: 'Banlieues : Recoudre la France (chronique signée, La France humaniste)'
+  outcome: retained
+  source: dominique-de-villepin-chronique-recoudre-la-france
+- url: https://lafrancehumaniste.fr/articles/la-france-face-au-piege-identitaire.html
+  title: La France face au piège identitaire (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-la-france-face-au-piege-identitaire
+- url: https://lafrancehumaniste.fr/articles/la-lutte-antiterroriste.html
+  title: Ne pas relâcher la lutte antiterroriste (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-la-lutte-antiterroriste
+- url: https://lafrancehumaniste.fr/articles/la-fin-de-l-innocence.html
+  title: Cop 30 à Belem (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-la-fin-de-l-innocence
+- url: https://lafrancehumaniste.fr/articles/le-scandale-de-la-pauvrete.html
+  title: Le scandale de la pauvreté (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-le-scandale-de-la-pauvrete
+- url: https://lafrancehumaniste.fr/articles/zyed-et-bouna.html
+  title: Zyed et Bouna, vingt ans après (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-zyed-et-bouna
+- url: https://lafrancehumaniste.fr/articles/fin-de-partie.html
+  title: Fin de partie ? (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-fin-de-partie
+- url: https://lafrancehumaniste.fr/articles/sortir-de-l-impasse.html
+  title: 'Rentrée politique : sortir de l''impasse (chronique signée, La France humaniste)'
+  outcome: retained
+  source: dominique-de-villepin-chronique-sortir-de-l-impasse
+- url: https://lafrancehumaniste.fr/articles/etat-urgence-republicaine.html
+  title: État d'urgence républicaine (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-etat-urgence-republicaine
+- url: https://lafrancehumaniste.fr/articles/pour-la-liberation-des-otages.html
+  title: Pour la libération des otages (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-pour-la-liberation-des-otages
+- url: https://lafrancehumaniste.fr/articles/un-genocide-a-gaza.html
+  title: Un génocide à Gaza (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-un-genocide-a-gaza
+- url: https://lafrancehumaniste.fr/articles/des-morts-a-gaza.html
+  title: La mort est désormais le seul maître de Gaza (chronique signée, La France humaniste)
+  outcome: retained
+  source: dominique-de-villepin-chronique-des-morts-a-gaza
+- url: https://lafrancehumaniste.fr/articles/iran-guerre-illegale-tribune.html
+  title: 'Iran : Cette guerre est illégale (chronique signée, La France humaniste)'
+  outcome: retained
+  source: dominique-de-villepin-chronique-iran-guerre-illegale-tribune
+- url: https://lafrancehumaniste.fr/articles/
+  title: La France humaniste, index des chroniques (53 articles)
+  outcome: rejected
+  reason: Page d'index lue avec WebFetch pour établir la liste des chroniques ; chaque chronique a été enregistrée puis lue dans le cache.
+- url: https://econostrum.info/traumatisme-64-ans-vision-de-villepin-retraite/
+  title: '« Sortir du traumatisme du 64 ans » : la vision de Villepin pour la retraite des Français (econostrum.info, 2025-06-24)'
+  outcome: rejected
+  reason: 'Source secondaire rapportant un entretien France Inter du 2025-06-23 ; lue par résumé (WebFetch), citation non retrouvée dans un texte brut :
+    piste seulement ; l''original (chronique de la Sorbonne) est enregistré.'
+- url: https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un
+  title: 'LCP, « Présidentielle 2027 : Dominique Villepin veut une nouvelle abolition des privilèges et un big bang fiscal »'
+  outcome: rejected
+  reason: Source secondaire de contexte repérée par la recherche web ; non ouverte, la chronique d'origine « Big Bang » est enregistrée.
+- url: https://www.mediaterranee.com/2272026-salaires-carburant-retraites-les-propositions-de-villepin.html
+  title: 'Mediaterranée, « Salaires, carburant, retraites : les propositions de Villepin »'
+  outcome: rejected
+  reason: 'Source secondaire repérée par la recherche web ; non ouverte (pistes : programme déjà lu).'
+- url: https://votons-2027.fr/candidats/villepin/programme/economie
+  title: 'votons-2027.fr, économie : programme de Villepin'
+  outcome: rejected
+  reason: Agrégateur (SRC-AGGREGATOR) repéré comme résultat de recherche ; non ouvert, jamais source.
+evidenceAdded:
+- dominique-de-villepin-economie-001
+- dominique-de-villepin-economie-002
+- dominique-de-villepin-economie-003
+- dominique-de-villepin-economie-004
+- dominique-de-villepin-economie-005
+- dominique-de-villepin-economie-006
+- dominique-de-villepin-economie-007
+- dominique-de-villepin-economie-008
+- dominique-de-villepin-economie-009
+- dominique-de-villepin-fiscalite-001
+- dominique-de-villepin-fiscalite-002
+- dominique-de-villepin-fiscalite-003
+- dominique-de-villepin-fiscalite-004
+- dominique-de-villepin-fiscalite-006
+- dominique-de-villepin-travail-001
+- dominique-de-villepin-travail-002
+- dominique-de-villepin-travail-003
+- dominique-de-villepin-travail-004
+- dominique-de-villepin-travail-005
+- dominique-de-villepin-numerique-001
+- dominique-de-villepin-numerique-002
+- dominique-de-villepin-numerique-003
+verified:
+- '22 citations retrouvées mot pour mot dans le texte en cache (apostrophes et guillemets normalisés par le cache) : 18 VERIFIED_QUOTE qualifiées (EXPLICIT_*
+  ou QUALIFIED_*) et 4 AMBIGUOUS ou NO_DIRECT_EVIDENCE.'
+- Les passages cités en verificationNotes (programme ch. 4, 12 ; chroniques du 2025-08-29, 2026-02-26, 2026-06-13, 2026-08-28 ; GC 2025-04-07 ; audition
+  AN) ont été retrouvés dans le texte en cache des sources enregistrées.
+toVerify:
+- 'Chapitres 19, 21 et 23 du programme : seuls les textes d''introduction sont dans le cache (sans propositions numérotées 231 à 241 attendues au chapitre
+  23) ; à relire sur la page si une version complète devient disponible.'
+- 'Entretiens radio et télévisés de campagne (France Inter, RTL, BFMTV, LCI) : non écoutés ; ils pourraient combler les 9 lacunes de ce lot (agences, ArcelorMittal,
+  superprofits, IS, données de santé, logiciels libres, chômage, durée du travail, règles des entreprises).'
+- 'Interview France Inter du 2025-06-23 sur la retraite (« il faut arrêter de parler d''un âge légal, 64 ans… ») : rapportée par econostrum.info, non retrouvée
+  dans une transcription officielle.'
+- 'Audition AN : folio imprimé non confirmé (passage entre les marqueurs de pagination 33 et 34 du texte).'
+contradictions:
+- evidence:
+  - dominique-de-villepin-economie-002
+  note: 'Nuance chronologique sur le Mercosur : la chronique du 2025-08-29 y voit un partenaire d''« alliances nouvelles » (coalitions climatiques), celles
+    du 2026-02-26 et du 2026-03-06 jugent le traité Mercosur dépassé ; non contradictoire (objet différent : coalitions contre accord commercial), à garder
+    en tête à l''arbitrage.'
+gaps:
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: economie
+  question: economie-supprimer-agences-etat
+  note: 'Recherches : programme (25 chapitres ; chapitres 19, 21 et 23 : seuls les textes d''introduction figurent dans le cache, sans propositions numérotées),
+    53 chroniques, Grand Continent, audition AN, 2 requêtes web ciblées (Villepin + agences de l''État ; Villepin + fonctionnaires, agences, opérateurs).
+    Passages voisins sans lien direct : la proposition 62 crée une inspection générale interministérielle indépendante ; la proposition 63 stabilise le
+    nombre de fonctionnaires (voir dominique-de-villepin-economie-007) ; la chronique du 2025-08-21 déplore des cadres collectifs « éparpillés en une flopée
+    d''acteurs, d''agences, de services » sans proposer de suppression. Les résultats web citent d''autres candidats. Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: fiscalite
+  question: fiscalite-taxe-benefices-exceptionnels
+  note: 'Recherches : programme (25 chapitres, mêmes limites que ci-dessus), 53 chroniques, Grand Continent, audition AN, 2 requêtes web ciblées (Villepin
+    + taxe superprofits / bénéfices exceptionnels ; Villepin + entretien impôts). Passages voisins : proposition 105 (participation salariale, deux euros
+    de dividendes pour un euro de participation), chronique « Le progrès social… » (« taxe sur les robots », « taxe sur les GAFAM »), chronique « Big Bang
+    » (impôt unique sur le patrimoine) ; aucune taxe sur des bénéfices exceptionnels. Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: fiscalite
+  question: fiscalite-baisse-impot-societes
+  note: 'Recherches : programme (25 chapitres), 53 chroniques, Grand Continent, audition AN, 2 requêtes web ciblées (Villepin + impôt sur les sociétés baisse
+    taux 2027 ; Villepin + entretien impôts). Passages voisins : proposition 48 (un impôt sur les sociétés « absorbant l''ensemble des impôts de production
+    inefficaces », voir dominique-de-villepin-fiscalite-006), chronique « Le moment européen » (harmonisation de l''assiette de l''IS franco-allemand, «
+    liberté du taux », taxation minimale de 15 %) ; aucune phrase sur le niveau du taux de l''IS. Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: numerique
+  question: numerique-donnees-sante-hebergeurs-europeens
+  note: 'Recherches : programme (25 chapitres dont ch. 4 sur l''IA et ch. 13 sur la santé), 53 chroniques, Grand Continent, audition AN, 2 requêtes web
+    ciblées (Villepin + données de santé hébergement européen Health Data Hub ; recherche de mots « données de santé », « hébergeur »). Passages voisins
+    : cloud souverain et de confiance (voir dominique-de-villepin-numerique-001), maîtrise des données personnelles (Grand Continent) ; aucune mention des
+    données de santé ni de leur hébergement. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: economie
+  question: economie-nationaliser-arcelormittal
+  evidence:
+  - dominique-de-villepin-economie-009
+  note: 'Seul propos NO_DIRECT_EVIDENCE : réponse du 2025-04-10 à l''Assemblée nationale sur les nationalisations dans les secteurs stratégiques (« Tous
+    les outils sont susceptibles d''être mis sur la table si nécessaire »), sans mention d''ArcelorMittal (voir economie-009). Recherches : programme, 53
+    chroniques, GC, audition AN, 2 requêtes web ciblées (Villepin + ArcelorMittal nationalisation sidérurgie ; Villepin + ArcelorMittal OR sidérurgie OR
+    acier 2027). Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: economie
+  question: economie-alleger-regles-entreprises
+  evidence:
+  - dominique-de-villepin-economie-006
+  note: 'Seul propos AMBIGUOUS : proposition 49 (simplifier le droit par la méthode « Code Napoléon », codes divisés par quatre) et chronique « Big Bang
+    » (« Il ne s''agit pas de déréguler, mais au contraire de réguler »), sans règle propre à la création et à la gestion des entreprises (voir economie-006).
+    Recherches : programme, 53 chroniques, GC, recherches de mots (normes, simplifier, déréguler, surtransposition, création d''entreprise), 1 requête web
+    large sur le programme économique. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: travail
+  question: travail-durcir-indemnisation-chomage
+  evidence:
+  - dominique-de-villepin-travail-001
+  note: 'Seul propos AMBIGUOUS : chronique du 2025-12-08 appelant à abandonner « le projet actuel de réforme de l''assurance-chômage » pour des raisons
+    de calendrier et de concertation, sans décrire le projet (voir travail-001). Proposition 158 (sécurité sociale professionnelle) sans règle d''indemnisation.
+    Recherches : programme (ch. 16), 53 chroniques, GC, 2 requêtes web (Villepin + 35 heures / chômage assurance ; Villepin + entretien programme). Ne vaut
+    ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: travail
+  question: travail-duree-travail-accord-entreprise
+  evidence:
+  - dominique-de-villepin-travail-005
+  note: 'Seul propos AMBIGUOUS : question rhétorique de la chronique du 2025-12-08 sur la liberté de négociation des branches en matière de temps de travail
+    (« 35 heures », heures supplémentaires, pénibilité) ; proposition 153 sur le périmètre réservé aux partenaires sociaux (durée du travail) ; aucun propos
+    sur l''accord d''entreprise ni sur un dépassement de 35 heures (voir travail-005). Recherches : programme (ch. 16), 53 chroniques, GC, 2 requêtes web
+    (Villepin + 35 heures accord d''entreprise ; Villepin + entretien programme). Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: numerique
+  question: numerique-logiciels-libres-administration
+  evidence:
+  - dominique-de-villepin-numerique-001
+  note: 'Seul propos NO_DIRECT_EVIDENCE : souhait d''un « cloud souverain et de confiance » (discours de la Sorbonne, 2026-03-27) et d''une « préférence
+    européenne » en matière de numérique (chronique du 2026-02-10), sans mention des logiciels libres ni des administrations (voir numerique-001). Recherches
+    : programme (ch. 4 et 5), 53 chroniques, GC, recherches de mots (logiciel libre, open source, cloud), 1 requête web ciblée (Villepin + logiciels libres
+    administration souveraineté numérique). Ne vaut ni neutralité ni opposition.'
+signals: []

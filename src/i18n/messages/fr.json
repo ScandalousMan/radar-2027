@@ -8,15 +8,19 @@
       "dark": "Apparence sombre"
     },
     "footer": {
+      "label": "Liens du site",
       "methodology": "Méthodologie",
-      "about": "À propos"
+      "journal": "Journal des changements",
+      "legal": "Mentions légales",
+      "privacy": "Confidentialité",
+      "contact": "Contact"
     }
   },
   "home": {
     "title": "Quels candidats sont proches de vous ?",
     "description": "Comparez vos réponses aux positions des candidats à la présidentielle 2027, en donnant plus de poids aux sujets qui comptent pour vous.",
     "lead": "radar-2027 compare vos réponses aux positions des candidats à la présidentielle 2027, en donnant plus de poids aux sujets qui comptent pour vous.",
-    "privacy": "Tout est calculé dans votre navigateur : aucune réponse n’est envoyée ni conservée.",
+    "privacy": "Tout est calculé dans votre navigateur : aucune réponse n’est envoyée à un serveur.",
     "cta": "Commencer",
     "ctaSoon": "Le questionnaire arrive bientôt.",
     "methodology": "Comment sont choisis les thèmes, les questions et les candidats",
@@ -73,7 +77,9 @@
       },
       "accessedOn": "consultée le {date}",
       "newTab": "(nouvel onglet)",
-      "report": "Signaler une erreur sur cette position"
+      "report": "Signaler une erreur sur cette position",
+      "reportEmail": "par e-mail",
+      "reportEmailLabel": "Signaler une erreur sur cette position par e-mail"
     },
     "coverageList": {
       "coverage": "{percent} %",
@@ -86,13 +92,13 @@
     "modeChoice": {
       "short": {
         "title": "Mode court",
-        "duration": "Environ 3 minutes",
-        "detail": "Seuls vos sujets clés sont détaillés ; les autres thèmes sont effleurés."
+        "duration": "Environ 4 minutes",
+        "detail": "Deux questions par thème, les mêmes pour tout le monde."
       },
       "full": {
         "title": "Mode complet",
         "duration": "Environ 10 minutes",
-        "detail": "Tous les thèmes sont détaillés, vos sujets clés davantage."
+        "detail": "Tous les thèmes sont détaillés."
       },
       "questions": "{count, plural, one {# question} other {# questions}}"
     },
@@ -136,6 +142,7 @@
     },
     "insufficientList": {
       "status": "données insuffisantes",
+      "coverage": "Couverture : {percent} % des questions",
       "unknown": "{unknown, plural, one {# position inconnue} other {# positions inconnues}} sur {answered, plural, one {# question répondue} other {# questions répondues}}"
     },
     "themeScoreList": {
@@ -157,7 +164,13 @@
       "source": "Source",
       "newTab": "(nouvel onglet)",
       "loading": "Chargement de la citation…",
-      "error": "Citation et source indisponibles."
+      "error": "Citation et source indisponibles.",
+      "report": "Signaler une erreur",
+      "reportEmail": "par e-mail",
+      "reportEmailLabel": "Signaler une erreur par e-mail"
+    },
+    "comparisonDetail": {
+      "count": "{count, plural, one {# question} other {# questions}}"
     },
     "comparisonTable": {
       "caption": "Comparaison des candidats",
@@ -166,6 +179,14 @@
       "insufficient": "données insuffisantes",
       "undefined": "non calculable",
       "remove": "Retirer {name}"
+    },
+    "fairnessPrompt": {
+      "question": "Le classement vous semble-t-il juste ?",
+      "yes": "Oui",
+      "partly": "En partie",
+      "no": "Non",
+      "thanks": "Merci",
+      "comment": "Ajouter un commentaire par e-mail"
     },
     "sharePanel": {
       "copy": "Copier le lien",
@@ -191,11 +212,13 @@
       "title": "Choix des questions",
       "subject": "Chaque question porte sur un enjeu précis, par exemple l’âge légal de départ à la retraite. Un questionnaire ne contient jamais deux questions du même enjeu, même quand elles relèvent de thèmes différents.",
       "coverage": "Chaque thème reçoit au moins {short, plural, one {# question} other {# questions}} en mode court et {full, plural, one {# question} other {# questions}} en mode complet, que vous l’ayez choisi comme sujet clé ou non, tant qu’il compte assez d’enjeux différents.",
+      "common": "En mode court, chaque thème reçoit {short, plural, one {# question} other {# questions}}, et la liste est la même pour tout le monde. En mode complet, chaque thème reçoit au moins {full, plural, one {# question} other {# questions}}, tant qu’il compte assez d’enjeux différents.",
       "priorities": "Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres thèmes leur part minimale. Dans un thème, les questions retenues sont celles qui départagent le mieux les candidats."
     },
     "coverage": {
       "title": "Questions renseignées en priorité",
       "priorities": "Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres thèmes leur part minimale. Dans un thème, les questions retenues sont d’abord celles pour lesquelles la position du plus grand nombre de candidats est connue, puis celles qui départagent le mieux les candidats.",
+      "common": "Les sujets clés que vous choisissez ne changent pas les questions du mode court : ils changent leur ordre et leur poids dans le score. Dans un thème, les questions retenues sont d’abord celles pour lesquelles la position du plus grand nombre de candidats est connue, puis celles qui départagent le mieux les candidats.",
       "why": "Un candidat n’est classé que si sa position est connue pour au moins {threshold} % des questions auxquelles vous répondez. Privilégier les questions renseignées permet de comparer vos réponses au plus grand nombre de candidats, avec la même règle pour tous.",
       "bank": "Cette version retient {count, plural, one {# question} other {# questions}} : celles dont la position est connue pour au moins {k, plural, one {# candidat} other {# candidats}}, complétées au besoin pour que chaque thème garde au moins {floor} enjeux différents. Les autres questions restent en réserve et reviendront dès que leurs positions seront documentées.",
       "aggregators": "Les sites qui rassemblent les programmes des candidats servent seulement de pistes de recherche : chaque position publiée cite une source primaire, jamais un tel site."
@@ -231,8 +254,7 @@
     },
     "noVersion": "Aucun jeu de données n’est encore publié. Les règles ci-dessus s’appliqueront dès la première version.",
     "report": {
-      "cta": "Signaler une erreur",
-      "positionTitle": "{candidate}/{question}"
+      "cta": "Signaler une erreur"
     },
     "license": "Les données publiées sont produites par le projet radar-2027 à partir des sources publiques citées.",
     "backToList": "Retour à la méthodologie",
@@ -293,7 +315,7 @@
     "confirm": {
       "change": {
         "title": "Modifier vos choix ?",
-        "description": "La liste des questions dépend de vos sujets clés et du mode : vos réponses en cours seront perdues.",
+        "description": "L’ordre des questions dépend de vos sujets clés, et leur liste du mode : vos réponses en cours seront perdues.",
         "confirm": "Modifier et recommencer"
       },
       "restart": {
@@ -354,9 +376,12 @@
     },
     "insufficient": {
       "title": "Données insuffisantes",
-      "intro": "Ces candidats n’ont pas assez de positions connues sur vos réponses pour recevoir un rang ni un score global."
+      "intro": "Ces candidats n’ont pas assez de positions publiques sourcées sur les questions auxquelles vous avez répondu pour recevoir un rang ni un score global. Ce n’est pas un jugement : la même règle s’applique à tous.",
+      "methodology": "Voir la règle dans la méthodologie"
     },
     "compare": {
+      "detailTitle": "Détail par question",
+      "detailIntro": "Ouvrez un thème pour voir la position de chaque candidat, sa source, et signaler une erreur.",
       "title": "Comparaison",
       "intro": "Sélectionnez de 2 à 3 candidats avec « Comparer », puis ouvrez la comparaison.",
       "selected": "{count, plural, =0 {Aucun candidat sélectionné} one {# candidat sélectionné} other {# candidats sélectionnés}} sur 3",
@@ -441,5 +466,116 @@
       "updatedAt": "Mis à jour le {date}"
     },
     "methodologyLink": "Consulter le glossaire des termes techniques"
+  },
+  "journal": {
+    "title": "Journal des changements",
+    "description": "Ce qui a changé dans les données et les règles de radar-2027, version après version.",
+    "intro": "Chaque version publiée du jeu de données, de la plus récente à la plus ancienne. Un lien de résultats se rejoue toujours sur la version qui l’a produit.",
+    "version": "Version {version}, publiée le {date}",
+    "kind": {
+      "candidat": "Candidats",
+      "position": "Positions",
+      "question": "Questions",
+      "methode": "Méthode",
+      "site": "Site"
+    },
+    "report": "signalement n° {number}",
+    "newTab": "(nouvel onglet)"
+  },
+  "legal": {
+    "title": "Mentions légales",
+    "description": "Éditeur, hébergeur et contact de radar-2027.",
+    "publisher": {
+      "title": "Éditeur",
+      "body": "radar-2027 est édité par Adrien Guémy, particulier, sans activité commerciale. Le site est gratuit et sans publicité."
+    },
+    "director": {
+      "title": "Directeur de la publication",
+      "body": "Adrien Guémy."
+    },
+    "host": {
+      "title": "Hébergeur",
+      "body": "Le site est hébergé par :",
+      "name": "Vercel Inc.",
+      "street": "440 N Barranca Avenue #4133",
+      "city": "Covina, CA 91723",
+      "country": "États-Unis"
+    },
+    "contact": {
+      "title": "Contact",
+      "body": "Pour toute question ou demande, écrivez à :"
+    }
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "description": "Ce que radar-2027 mesure, ce qu’il ne mesure jamais et vos droits.",
+    "intro": "Vos réponses restent dans votre navigateur. Le site mesure seulement, de façon agrégée, combien de visites franchissent chaque étape.",
+    "measured": {
+      "title": "Ce qui est mesuré",
+      "intro": "Un message est envoyé quand l’une de ces étapes est franchie :",
+      "steps": {
+        "home": "l’accueil est affiché ;",
+        "themes": "les sujets sont validés ;",
+        "start": "le questionnaire est commencé, puis terminé ;",
+        "results": "les résultats sont affichés, qu’ils viennent de votre parcours ou d’un lien partagé ;",
+        "share": "le partage est déclenché ;",
+        "verdict": "vous répondez « Oui », « En partie » ou « Non » à la question sur la justesse du classement."
+      },
+      "fieldsIntro": "Chaque message contient uniquement :",
+      "fields": {
+        "step": "le nom de l’étape ;",
+        "mode": "le mode, court ou complet ;",
+        "path": "le chemin de la page, sans ce qui suit « ? » ou « # » ;",
+        "version": "la version du jeu de données ;",
+        "screen": "une classe d’écran parmi trois (petit, moyen, grand), jamais la taille réelle ;",
+        "technical": "l’identifiant public du site et son nom de domaine."
+      }
+    },
+    "never": {
+      "title": "Ce qui n’est jamais envoyé",
+      "body": "Ni vos réponses, ni vos sujets, ni vos scores ou rangs, ni le lien de vos résultats, ni le titre de la page, ni la langue, ni la page d’où vous venez. Le calcul se fait entièrement dans votre navigateur."
+    },
+    "service": {
+      "title": "Service de mesure",
+      "body": "La mesure est confiée à Umami Cloud, avec un stockage des statistiques dans l’Union européenne. Certains traitements techniques du service (réseau de diffusion, sécurité, assistance) peuvent avoir lieu hors de l’Union européenne.",
+      "ip": "Comme pour toute requête, le service reçoit votre adresse IP et l’identification de votre navigateur. Il s’en sert pour déduire une localisation approximative (pays, région, ville) et pour calculer un identifiant anonyme dont la clé change chaque mois. L’adresse IP n’est pas enregistrée dans les statistiques ; elle peut figurer dans les journaux techniques et de sécurité du service.",
+      "retention": "Les statistiques sont conservées 6 mois.",
+      "cookies": "Aucun cookie n’est déposé et rien n’est enregistré sur votre appareil à des fins de mesure. Cette mesure d’audience est exemptée de consentement : aucun bandeau n’est affiché."
+    },
+    "optout": {
+      "title": "Vous opposer",
+      "body": "Activez « Ne pas me suivre » ou le signal « Global Privacy Control » dans votre navigateur, ou utilisez un bloqueur : aucun message n’est alors envoyé et le site fonctionne à l’identique."
+    },
+    "local": {
+      "title": "Ce qui reste sur votre appareil",
+      "body": "Pour reprendre un questionnaire interrompu et retenir l’apparence choisie, le site utilise le stockage local de votre navigateur. Vous pouvez effacer un questionnaire en cours depuis l’accueil.",
+      "host": "Pour afficher les pages, l’hébergeur Vercel traite des journaux techniques qui comprennent l’adresse IP."
+    },
+    "reports": {
+      "title": "Signalements et e-mails",
+      "github": "Un signalement déposé sur GitHub est public : n’y mettez aucune donnée personnelle. Les données personnelles repérées sont masquées.",
+      "email": "Un e-mail envoyé à l’adresse de contact sert uniquement à traiter votre demande. Il n’est pas publié."
+    },
+    "rights": {
+      "title": "Vos droits et contact",
+      "controller": "Responsable du traitement : Adrien Guémy. Base légale : intérêt légitime (mesurer la fréquentation du site).",
+      "body": "Vous pouvez demander l’accès, la rectification ou l’effacement des données qui vous concernent, ou vous opposer à leur traitement. Vous pouvez aussi saisir la CNIL (cnil.fr). Contact :"
+    }
+  },
+  "feedback": {
+    "verdict": {
+      "subject": "[radar-2027] Classement : {verdict} (mode {mode, select, short {court} other {complet}}, v{version})"
+    },
+    "report": {
+      "title": "[Signalement] {candidate} — {question}",
+      "question": "Question :",
+      "statement": "Énoncé :",
+      "candidate": "Candidat :",
+      "value": "Valeur affichée :",
+      "sources": "Sources affichées :",
+      "version": "Version des données :",
+      "correction": "Correction proposée :",
+      "support": "Source à l’appui :"
+    }
   }
 }

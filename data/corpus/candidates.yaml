@@ -20,15 +20,19 @@
 - id: marine-tondelier
   name: Marine Tondelier
   party: Les Écologistes
-  status: declared
-  statusChangedAt: 2025-10-22
-  statusSource: marine-tondelier-declaration-candidature
-  statusCriterion: declaration-publique-personnelle
+  status: withdrawn
+  statusChangedAt: 2026-12-13
+  statusSource: marine-tondelier-renoncement-candidature
+  statusCriterion: renoncement-public
   history:
     - status: declared
       at: 2025-10-22
       source: marine-tondelier-declaration-candidature
       criterion: declaration-publique-personnelle
+    - status: withdrawn
+      at: 2026-12-13
+      source: marine-tondelier-renoncement-candidature
+      criterion: renoncement-public
 - id: delphine-batho
   name: Delphine Batho
   party: Génération Écologie
@@ -224,4 +228,16 @@
     - status: declared
       at: 2026-09-17
       source: eric-zemmour-declaration-candidature
+      criterion: declaration-publique-personnelle
+- id: dominique-de-villepin
+  name: Dominique de Villepin
+  party: La France humaniste
+  status: declared
+  statusChangedAt: 2026-11-20
+  statusSource: dominique-de-villepin-declaration-candidature
+  statusCriterion: declaration-publique-personnelle
+  history:
+    - status: declared
+      at: 2026-11-20
+      source: dominique-de-villepin-declaration-candidature
       criterion: declaration-publique-personnelle

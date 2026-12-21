@@ -1,0 +1,789 @@
+# Journal de mission (spec 008, FR-029 ; mission cœur de la spec 010, lot 2, tâche T018).
+# Nathalie Arthaud, 34 questions cœur encore ouvertes : nouvelles sources du parti et de la presse, preuves ou lacunes par question.
+id: 2026-12-06-coeur-nathalie-arthaud-lot-2
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission déléguée par l''orchestrateur (spec 010, banque cœur, lot 2, tâche T018), mode PERSONALITY, personnalité nathalie-arthaud : 34 questions cœur encore
+  ouvertes (energie, international, agriculture, economie, education, fiscalite, justice, immigration, societe, defense, environnement, institutions, numerique, sante,
+  transport). Lire d''abord le journal du lot 1 et les journaux antérieurs ; explorer des sources non lues ; pour chaque question, soit une preuve POSITION personnelle
+  qualifiée VERIFIED_QUOTE, soit une lacune avec question (NOT_FOUND ou NO_PERSONAL_POSITION) après au moins deux nouvelles requêtes ciblées ; aucune écriture dans
+  personnalites.yaml, signalements.yaml, positions, questions ni candidates.'
+startedAt: '2026-12-06'
+completedAt: '2026-12-06'
+state: completed
+scope:
+  personalities:
+  - nathalie-arthaud
+  themes:
+  - energie
+  - international
+  - agriculture
+  - economie
+  - education
+  - fiscalite
+  - justice
+  - immigration
+  - societe
+  - defense
+  - environnement
+  - institutions
+  - numerique
+  - sante
+  - transport
+  questions:
+  - energie-reduire-part-nucleaire
+  - energie-nouveaux-reacteurs-au-dela-epr2
+  - energie-accelerer-eolien-terrestre
+  - energie-petits-reacteurs-modulaires
+  - energie-supprimer-aides-solaire-eolien
+  - international-renegocier-traites-competences
+  - international-quitter-commandement-otan
+  - international-reconnaissance-etat-palestine
+  - international-sortir-marche-europeen-electricite
+  - agriculture-alleger-normes-agricoles
+  - agriculture-pesticides-moitie-2030
+  - agriculture-prix-plancher-agricoles
+  - economie-accords-libre-echange
+  - economie-controle-rachats-etrangers
+  - economie-prix-energie-reglementes
+  - education-universite-sans-selection
+  - education-salaires-enseignants-15-pourcent
+  - education-groupes-de-niveau-college
+  - fiscalite-reduire-droits-succession
+  - fiscalite-impot-fortune-retabli
+  - fiscalite-supprimer-impots-production
+  - justice-arret-construction-prisons
+  - justice-peines-minimales-recidive
+  - justice-comparution-immediate-mineurs
+  - immigration-titre-sejour-longue-duree
+  - immigration-visas-professions-qualifiees-v2
+  - societe-signes-religieux-universite
+  - societe-signes-religieux-competitions-sportives
+  - defense-renoncer-modernisation-dissuasion
+  - environnement-calendrier-logements-mal-isoles
+  - institutions-autonomie-fiscale-collectivites
+  - numerique-taxe-plateformes
+  - sante-production-publique-medicaments
+  - transport-subventionner-fret-ferroviaire
+queries:
+- at: '2026-12-06'
+  query: relecture du journal et du compte rendu du lot 1 (2026-12-05-coeur-nathalie-arthaud-lot-1), des 53 preuves de nathalie-arthaud, des 55 positions de nathalie-arthaud
+    (aucune ne porte sur les 34 questions du périmètre), des énoncés des 34 questions et du registre de sources ; recherche plein texte (regex) dans le cache des
+    66 textes du registre nathalie-arthaud pour les 34 questions (éolien, EPR, OTAN, pesticides, prix plancher, succession, fortune, médicament, fret, Gafam, collectivités,
+    prison, comparution, libre-échange, rachat, dissuasion, voile…)
+  category: EXISTING_CORPUS
+  tool: Read/Bash
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud groupes de niveau collège réaction choc des savoirs enseignante (questions : education-groupes-de-niveau-college)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud voile université étudiantes interdiction laïcité interview (questions : societe-signes-religieux-universite)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud nucléaire EPR centrales entretien énergie candidate Lutte ouvrière (questions : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2,
+    energie-petits-reacteurs-modulaires)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud impôt sur la fortune ISF rétablir taxer les riches patrimoine éditorial Lutte ouvrière (domaine lutte-ouvriere.org ; questions : fiscalite-impot-fortune-retabli,
+    fiscalite-reduire-droits-succession)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud OTAN sortir de l''OTAN commandement intégré programme (domaine lutte-ouvriere.org ; questions : international-quitter-commandement-otan)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud prisons surpopulation carcérale construire des prisons places de prison éditorial (domaine lutte-ouvriere.org ; questions : justice-arret-construction-prisons)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud salaires des enseignants augmentation rattrapage éditorial professeurs (domaine lutte-ouvriere.org ; questions : education-salaires-enseignants-15-pourcent)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud réponse questionnaire présidentielle 2022 prisons Observatoire international des prisons construction de prisons (questions : justice-arret-construction-prisons)'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud réponses candidats présidentielle 2022 agriculture pesticides Générations futures Confédération paysanne Coordination rurale questionnaire
+    (questions : agriculture-pesticides-moitie-2030, agriculture-prix-plancher-agricoles, agriculture-alleger-normes-agricoles)'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Arthaud candidats présidentielle 2022 enseignement supérieur questionnaire SNESUP Ligue de l''enseignement FCPE Unef sélection université Parcoursup (questions
+    : education-universite-sans-selection)'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud questionnaire candidats 2022 énergie renouvelables éolien solaire nucléaire Greenpeace Négawatt France Nature Environnement Réseau Action
+    Climat (questions : energie-reduire-part-nucleaire, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-nouveaux-reacteurs-au-dela-epr2,
+    energie-petits-reacteurs-modulaires)'
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud Mercosur accord de libre-échange Union européenne traité position candidate (questions : economie-accords-libre-echange)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud médicaments pénuries nationaliser industrie pharmaceutique Sanofi production publique propos (questions : sante-production-publique-medicaments)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud fret ferroviaire SNCF Fret démantèlement service public ferroviaire trains de marchandises (questions : transport-subventionner-fret-ferroviaire)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud éoliennes énergies renouvelables panneaux solaires subventions candidate propos (questions : energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud DPE passoires thermiques interdiction de louer logements classés G propriétaires locataires (questions : environnement-calendrier-logements-mal-isoles)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud impôts de production CVAE baisse patronat cadeaux fiscaux entreprises supprimer (questions : fiscalite-supprimer-impots-production)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud Union européenne traités renégocier sortir de l''Union européenne souveraineté programme 2027 (questions : international-renegocier-traites-competences)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud marché européen de l''électricité EDF prix de l''électricité nationalisation sortir du marché (questions : international-sortir-marche-europeen-electricite)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud agriculteurs prix minimum garanti prix planchers loi Egalim revenu paysans (questions : agriculture-prix-plancher-agricoles)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud rachat d''entreprises françaises par des investisseurs étrangers contrôle des investissements étrangers souveraineté (questions : economie-controle-rachats-etrangers)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud bouclier tarifaire prix du gaz électricité carburants blocage des prix encadrement (questions : economie-prix-energie-reglementes)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud peines planchers récidivistes mineurs délinquants justice des mineurs comparution immédiate Attal (questions : justice-peines-minimales-recidive,
+    justice-comparution-immediate-mineurs)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Arthaud voile sportives compétitions fédérations interdiction foot basket Lutte ouvrière déclaration (questions : societe-signes-religieux-competitions-sportives)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud dissuasion nucléaire bombe atomique moderniser arsenal nucléaire loi de programmation militaire réaction (questions : defense-renoncer-modernisation-dissuasion)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud communes maires dotations de l''État impôts locaux autonomie financière collectivités locales (questions : institutions-autonomie-fiscale-collectivites)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud taxe Gafam multinationales du numérique taxer Google Amazon Facebook chiffre d''affaires (questions : numerique-taxe-plateformes)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud droits de succession héritage abattement transmission patrimoine familial taxe (questions : fiscalite-reduire-droits-succession)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud pesticides glyphosate interdiction réduire usage agriculture pollution entretien (questions : agriculture-pesticides-moitie-2030)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud OTAN non-alignement quitter l''OTAN meeting candidate présidentielle 2027 (questions : international-quitter-commandement-otan)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud Europe traités européens Maastricht Frexit États-Unis socialistes d''Europe renégociation (questions : international-renegocier-traites-competences)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud électricité libéralisation concurrence EDF Arenh tarifs réglementés service public de l''énergie (questions : international-sortir-marche-europeen-electricite)'
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud prix plancher agriculteurs annonce gouvernement revenu des paysans coopératives grande distribution (domaine lutte-ouvriere.org ; questions
+    : agriculture-prix-plancher-agricoles)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud rachat Stellantis fonds d''investissement étrangers souveraineté industrielle capitaux étrangers licenciements (domaine lutte-ouvriere.org
+    ; questions : economie-controle-rachats-etrangers)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud tarifs gaz électricité hausse des prix de l''énergie ménages réglementer prix carburants éditorial (domaine lutte-ouvriere.org ; questions
+    : economie-prix-energie-reglementes)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud Darmanin Retailleau mineurs justice des mineurs ordonnance 1945 jeunes délinquants enfermement éducatif (domaine lutte-ouvriere.org ; questions
+    : justice-comparution-immediate-mineurs)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud Retailleau voile sport interdiction toutes les fédérations laïcité islamophobie éditorial (domaine lutte-ouvriere.org ; questions : societe-signes-religieux-competitions-sportives,
+    societe-signes-religieux-universite)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud armement budget militaire armes nucléaires dissuasion France meeting 2026 Macron arsenal nucléaire (domaine lutte-ouvriere.org ; questions
+    : defense-renoncer-modernisation-dissuasion)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud régions départements décentralisation collectivités fiscalité locale taxe foncière taxe d''habitation suppression (domaine lutte-ouvriere.org
+    ; questions : institutions-autonomie-fiscale-collectivites)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud Gafam taxation Europe Irlande Allemagne multinationales Amazon Google impôt discours (domaine lutte-ouvriere.org ; questions : numerique-taxe-plateformes)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud héritiers héritage impôt successions Bernard Arnault pacte Dutreil transmission éditorial (domaine lutte-ouvriere.org ; questions : fiscalite-reduire-droits-succession)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud collège groupes de niveau élèves en difficulté classes moins chargées éditorial école enseignants (domaine lutte-ouvriere.org ; questions
+    : education-groupes-de-niveau-college)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud logement rénovation énergétique isolation locataires propriétaires bailleurs DPE interdiction location (domaine lutte-ouvriere.org ; questions
+    : environnement-calendrier-logements-mal-isoles)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud pénurie de médicaments laboratoires pharmaceutiques production publique éditorial Sanofi Doliprane (domaine lutte-ouvriere.org ; questions
+    : sante-production-publique-medicaments)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud SNCF ouverture à la concurrence fret train marchandises camions routes éditorial transports (domaine lutte-ouvriere.org ; questions : transport-subventionner-fret-ferroviaire)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'Nathalie Arthaud peines planchers Bayrou Darmanin éditorial récidive minimales prison (domaine lutte-ouvriere.org ; questions : justice-peines-minimales-recidive)'
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-06'
+  query: 'lecture du PDF de la lettre du 12 avril 2012 de Nathalie Arthaud au Collectif Mamans Toutes Égales (laicite.fr) sur la loi de 2004 sur le voile (questions
+    : societe-signes-religieux-universite, societe-signes-religieux-competitions-sportives)'
+  category: HISTORICAL_ARCHIVES
+  tool: Bash (pnpm data:source fetch)
+- at: '2026-12-06'
+  query: 'lecture des entretiens écrits de Nathalie Arthaud à L''Étudiant (5 avril 2017 et 23 mars 2022) sur l''enseignement supérieur et la sélection (questions
+    : education-universite-sans-selection, education-groupes-de-niveau-college)'
+  category: FULL_INTERVIEWS
+  tool: Bash (curl, lecture)
+- at: '2026-12-06'
+  query: 'lecture du questionnaire de l''AFIS (2022, PDF pseudo-sciences.org) : pesticides, OGM, ASN, EPR de Flamanville (questions : agriculture-pesticides-moitie-2030,
+    energie-reduire-part-nucleaire)'
+  category: FULL_INTERVIEWS
+  tool: Bash (curl, lecture)
+- at: '2026-12-06'
+  query: 'lecture des entretiens du Quotidien du médecin (4 mars 2022) et du Quotidien du pharmacien (2012, 2022) : expropriation des laboratoires, T2A (questions
+    : sante-production-publique-medicaments)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: Bash (curl, lecture)
+- at: '2026-12-06'
+  query: 'lecture de la lettre ouverte de Générations Futures aux listes européennes de 2024 reproduisant la réponse de Nathalie Arthaud et Jean-Pierre Mercier sur
+    les pesticides (questions : agriculture-pesticides-moitie-2030)'
+  category: FULL_INTERVIEWS
+  tool: Bash (curl, pdftotext)
+- at: '2026-12-06'
+  query: 'lecture du compte rendu de Maire info (24 mars 2022) de l''audition de Nathalie Arthaud devant Territoires unis : dotations, impôts de production (questions
+    : institutions-autonomie-fiscale-collectivites, fiscalite-supprimer-impots-production)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: Bash (curl, lecture)
+- at: '2026-12-06'
+  query: 'lecture de 14 pages de lutte-ouvriere.org trouvées par les recherches : éditoriaux des 11 et 18 novembre 2026 (salaires), du 21 septembre 2026 (carburants),
+    articles OTAN (16 mars 2022, 22 février 2022), salaires des enseignants (8 février 2023), brève du 22 juillet 2026 (ISF immobilier), journal n° 2988 (taxe Zucman),
+    articles du 6 mars 2024 (prix planchers) et du 8 janvier 2025 (voile à l''université), discours du 28 septembre 2024 et de la fête du 24 mai 2026'
+  category: PARTY_SITE
+  tool: Bash (curl, lecture)
+categoriesExplored:
+- EXISTING_CORPUS
+- FULL_INTERVIEWS
+- HISTORICAL_ARCHIVES
+- NATIONAL_MEDIA
+- PARTY_SITE
+- SPECIALIZED_PUBLICATIONS
+categoriesNotExplored:
+- category: TV_RADIO_DEBATES
+  reason: 'L''agent n''écoute pas l''audio : interviews BFMTV, ici, Le Média et Sud Radio de la campagne 2026 non transcrites ; une transcription automatique ne serait
+    jamais VERIFIED_QUOTE.'
+- category: ORIGINAL_VIDEOS
+  reason: Vidéos de meetings et d'interviews non écoutées.
+- category: ASSEMBLEE_NATIONALE
+  reason: 'Sans mandat parlementaire : aucune activité parlementaire à chercher.'
+- category: SENAT
+  reason: Sans mandat parlementaire.
+- category: SOCIAL_MEDIA
+  reason: Comptes sociaux non explorés (contenu hors texte ou sous authentification).
+- category: FACT_CHECKING
+  reason: Hors périmètre (preuves de position).
+exhaustive: false
+sourcesConsulted:
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/faisons-entendre-colere-defendons-interets-travailleurs-186993.html
+  title: 'Faisons entendre notre colère, défendons nos intérêts de travailleurs : éditorial signé Nathalie Arthaud (15 septembre 2025)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2025-09-15
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/les-agriculteurs-defendent-leurs-interets-les-travailleurs-doivent-en-faire-autant-728997.html
+  title: 'Les agriculteurs défendent leurs intérêts, les travailleurs doivent en faire autant ! : éditorial signé Nathalie Arthaud (29 janvier 2024)'
+  outcome: retained
+  source: nathalie-arthaud-les-agriculteurs-defendent-leurs-interets-les-travailleurs-d
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/carburants-prix-budget-stop-racket-197249.html
+  title: 'Carburants, prix, budget : stop au racket ! : éditorial signé Nathalie Arthaud (21 septembre 2026)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2026-09-21
+- url: https://www.lutte-ouvriere.org/journal/article/2024-03-06-agriculteurs-face-aux-industriels-de-lagro-alimentaire_729720.html
+  title: 'Agriculteurs : face aux industriels de l''agro-alimentaire (journal LO, Camille Paglieri, 6 mars 2024)'
+  outcome: retained
+  source: nathalie-arthaud-agriculteurs-face-aux-industriels-de-l-agro-alimentaire-arti
+- url: https://www.lutte-ouvriere.org/journal/article/retailleau-campagne-raciste-islamophobe-180960.html
+  title: 'Retailleau : campagne raciste et islamophobe (journal LO, Aline Retesse, 8 janvier 2025)'
+  outcome: retained
+  source: nathalie-arthaud-retailleau-campagne-raciste-et-islamophobe-article-d-aline-r
+- url: https://laicite.fr/wp-content/uploads/blog_02_09_2014/doc/Femmes/mte-signes-religieux-reponse-nathalie-arthaud412lo.pdf
+  title: Lettre de Nathalie Arthaud au Collectif Mamans Toutes Égales, 12 avril 2012 (copie laicite.fr)
+  outcome: retained
+  source: nathalie-arthaud-reponse-de-nathalie-arthaud-sur-les-signes-religieux-questio
+- url: https://www.maire-info.com/alection-pra©sidentielle/nathalie-arthaud-en-vous-otant-votre-pain-on-vous-prive-de-vos-libertes-article-26249
+  title: 'Nathalie Arthaud : « En vous ôtant votre pain, on vous prive de vos libertés » (Maire info, 24 mars 2022)'
+  outcome: retained
+  source: nathalie-arthaud-nathalie-arthaud-en-vous-otant-votre-pain-on-vous-prive-de-v
+- url: https://www.letudiant.fr/etudes/nathalie-arthaud-les-etudiants-doivent-reflechir-a-comment-sortir-l-humanite-du-capitalisme.html
+  title: L'Étudiant, entretien écrit du 5 avril 2017
+  outcome: rejected
+  reason: 'Lu en entier : hostile à la sélection en master 1 et à APB, mais ne traite ni de l''accès à l''université de tout bachelier en 2026 ni des groupes de niveau
+    ; antérieur à Parcoursup ; non enregistré (la paire education-universite-sans-selection a déjà une preuve de 2026).'
+- url: https://www.letudiant.fr/lifestyle/engagement-et-vie-associative/article/presidentielle-2022-nathalie-arthaud-il-faut-consacrer-de-l-argent-du-temps-des-enseignants-en-faveur-de-l-education.html
+  title: L'Étudiant, entretien du 23 mars 2022
+  outcome: rejected
+  reason: 'Lu en entier : critique les mécanismes de sélection et les coupes budgétaires du supérieur, sans propos sur l''énoncé retenu ; non enregistré.'
+- url: https://www.pseudo-sciences.org/IMG/pdf/arthaud_nathalie.pdf
+  title: Réponse de Nathalie Arthaud au questionnaire de l'AFIS (2022)
+  outcome: rejected
+  reason: 'Lu en entier (pdftotext) : pas d''objectif de réduction des pesticides, pas de position sur la part du nucléaire ni sur de nouveaux réacteurs (jugements
+    sur l''ASN et l''EPR de Flamanville) ; non enregistré.'
+- url: https://bordeaux.generations-futures.fr/wp-content/uploads/sites/3/2024/05/2024_06_06-communication-sur-les-resultats-de-la-lettre-ouverte-sur-les-pesticides.pdf
+  title: Générations Futures, lettre ouverte aux listes européennes 2024 (réponse Arthaud-Mercier)
+  outcome: rejected
+  reason: 'Réponse co-signée Arthaud et Mercier lue : principe de précaution et évaluation fiable jugés « de bon sens » mais aucune cible de réduction ; hébergée
+    par une association (qualité C) ; non enregistré.'
+- url: https://www.lequotidiendumedecin.fr/actus-medicales/politique-de-sante/nathalie-arthaud-lo-je-suis-pour-labolition-de-la-t2a
+  title: Le Quotidien du médecin, 4 mars 2022
+  outcome: rejected
+  reason: 'Lu : demande l''expropriation sans indemnité des groupes pharmaceutiques sous contrôle des salariés, dans une réponse sur l''influence des laboratoires
+    sur la prescription ; aucune phrase sur la production publique de médicaments essentiels en cas de défaillance de l''offre privée ; non enregistré.'
+- url: https://www.lequotidiendupharmacien.fr/archives/nathalie-arthaud-les-medicaments-doivent-etre-delivres-gratuitement
+  title: Le Quotidien du pharmacien, 10 avril 2012
+  outcome: inaccessible
+  reason: Suite de l'article réservée aux abonnés ; non contournée.
+- url: https://www.lequotidiendupharmacien.fr/exercice-pro/nathalie-arthaud-les-soins-et-la-sante-souffrent-de-restrictions-dramatiques
+  title: Le Quotidien du pharmacien, 4 mars 2022
+  outcome: inaccessible
+  reason: Suite de l'article réservée aux abonnés ; non contournée.
+- url: https://www.lutte-ouvriere.org/journal/article/2022-03-16-otan-ou-pas-la-france-imperialiste_238626.html
+  title: 'OTAN ou pas : la France impérialiste (journal LO, Arnaud Louvet, 16 mars 2022)'
+  outcome: rejected
+  reason: 'Article de parti non signé d''elle : juge que la sortie du commandement intégré ne change pas la nature de la politique étrangère ; hors périmètre personnel
+    ; non enregistré (cité dans la note de la lacune OTAN).'
+- url: https://www.lutte-ouvriere.org/journal/article/2023-02-08-salaires-des-enseignants-augmenter-sans-contrepartie_494149.html
+  title: 'Salaires des enseignants : à augmenter sans contrepartie ! (journal LO, David Mencas, 8 février 2023)'
+  outcome: rejected
+  reason: Article de parti non signé d'elle, sans chiffre de 15 % ; non enregistré.
+- url: https://www.lutte-ouvriere.org/medias/journalnumero/fichiers/2025/11/2988-web.pdf
+  title: 'Journal Lutte ouvrière n° 2988 (novembre 2025) : articles sur la taxe Zucman'
+  outcome: rejected
+  reason: 'Articles de parti : taxe Zucman jugée sans effet réel (« l''illusion d''un peu plus de justice sociale ») ; lus pour la rationale de fiscalite-004 ; non
+    enregistré.'
+- url: https://www.lutte-ouvriere.org/portail/breves/impots-nul-devoir-simpose-riches-195941.html
+  title: 'Impôts : nul devoir ne s''impose aux riches (brève, 22 juillet 2026)'
+  outcome: rejected
+  reason: 'Brève non signée sur l''IFI : aucune demande de rétablissement de l''ISF ; non enregistrée.'
+- url: https://www.lutte-ouvriere.org/portail/brochures/discours-nathalie-arthaud-178378.html
+  title: 'Meeting du 28 septembre 2024 : discours de Nathalie Arthaud'
+  outcome: rejected
+  reason: 'Lu par mots-clés sur les 34 questions : aucun passage utile ; non enregistré.'
+- url: https://www.lutte-ouvriere.org/portail/brochures/fete-lutte-ouvriere-2026-discours-nathalie-arthaud-dimanche-194655.html
+  title: 'Fête de Lutte ouvrière 2026 : discours de Nathalie Arthaud (dimanche)'
+  outcome: rejected
+  reason: 'Lu par mots-clés : aucun passage utile (le discours du lundi est déjà enregistré) ; non enregistré.'
+- url: https://www.elyseescope.com/questions/nathalie-arthaud-transition-energetique
+  title: ÉlyséeScope, transition énergétique
+  outcome: rejected
+  reason: 'Agrégateur (aggregatorDomains) : non ouvert comme preuve ; pistes (énergie : nationalisation, renouvelables ; Europe : sortie de l''UE) non retrouvées
+    dans un texte primaire.'
+- url: https://votons-2027.fr/candidats/arthaud/programme/europe
+  title: votons-2027.fr, programme Europe
+  outcome: rejected
+  reason: 'Agrégateur (aggregatorDomains) : piste seulement ; non ouvert.'
+evidenceAdded:
+- nathalie-arthaud-fiscalite-004
+- nathalie-arthaud-economie-006
+- nathalie-arthaud-economie-007
+- nathalie-arthaud-agriculture-004
+- nathalie-arthaud-societe-003
+- nathalie-arthaud-societe-004
+- nathalie-arthaud-fiscalite-005
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: nathalie-arthaud-fiscalite-004
+  note: 'La phrase sur le « minimum du minimum » fonde déjà la position relue fiscalite-impot-minimum-grandes-fortunes-v2 (+1) ; pas un doublon de preuve (aucune
+    preuve existante ne porte sur ce passage), mais même citation pour deux questions : signalé à l''arbitrage.'
+- evidence: nathalie-arthaud-fiscalite-005
+  note: 'Même événement que nathalie-arthaud-institutions-002 (audition devant les élus locaux de mars 2022), autre source (Maire info) et autre phrase : deux preuves
+    distinctes ; l''article de Public Sénat du 15 mars 2022 ne contient pas la phrase sur les impôts de production.'
+- evidence: nathalie-arthaud-agriculture-001
+  note: 'Prix plancher : l''éditorial signé « Renverser la dictature du capital ou la subir toujours plus » (déjà en preuve, AMBIGUOUS) n''a pas été re-saisi.'
+verified:
+- 'Les 7 citations ajoutées (6 VERIFIED_QUOTE, 1 UNVERIFIED_QUOTE) ont été comparées par script au texte brut du cache du registre (espaces normalisés) : retrouvées
+  mot pour mot (deux ajustements de ponctuation faits après contrôle : point au lieu de « ! » dans fiscalite-004, tirets simples du cache dans societe-003).'
+- Signature « Nathalie ARTHAUD » et dates constatées dans le HTML des éditoriaux du 15 septembre 2025 (publié le 15/09/2025) et du 29 janvier 2024 (publié le 29/01/2024)
+  ; signature présente dans le texte de la page du 21 septembre 2026.
+- 'Auteurs des articles de journal constatés dans les pages : Camille Paglieri (6 mars 2024), Aline Retesse (8 janvier 2025) ; ces textes ne sont pas de Nathalie
+  Arthaud (PARTY_POSITION).'
+toVerify:
+- 'Audition du 15 mars 2022 devant Territoires unis (Maire info, Public Sénat) : propos rapportés (fiscalite-005, institutions-002), enregistrement non écouté.'
+- 'education-salaires-enseignants-15-pourcent : le propos rapporté par Public Sénat (8 octobre 2021, « tout à fait légitime ») n''a pas d''original lisible ; transcription
+  officielle de l''émission à chercher.'
+- 'Interviews audio-vidéo de la campagne 2026 (BFMTV du 29 septembre 2026, ici, Le Média, Sud Radio) : transcriptions officielles non disponibles ; pourraient couvrir
+  les paires restées en lacune.'
+- 'Brochure « caravane » 2026 (brochure_caravane_2026-01_-_couleur.pdf) et journal du 22 juillet 2026 : repérés par les recherches, non lus.'
+contradictions: []
+gaps:
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: energie
+  question: energie-reduire-part-nucleaire
+  evidence:
+  - nathalie-arthaud-energie-001
+  note: 'Seul propos retrouvé : réponse de 2022 au Réseau Sortir du nucléaire, qui refuse de poser la question en termes de « sortir ou ne pas sortir » (preuve energie-001,
+    AMBIGUOUS) ; le questionnaire de l''AFIS (2022) parle de l''ASN et de l''EPR de Flamanville sans se prononcer sur la part du nucléaire. Recherche : au moins deux
+    requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes
+    en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni neutralité
+    ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: energie
+  question: energie-nouveaux-reacteurs-au-dela-epr2
+  evidence:
+  - nathalie-arthaud-energie-002
+  note: 'Seule preuve : réponse de 2022 à l''Académie des sciences (« Je ne me prononce pas entre les différentes formes d''énergie… », energie-002, AMBIGUOUS). Les
+    résumés d''agrégateurs (ÉlyséeScope : « relance du nucléaire » ; RCF/Reporterre : « pour » le nucléaire) n''ont pas été retrouvés dans un texte primaire et ne
+    sont pas retenus. Recherche : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus
+    des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier la position
+    n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: energie
+  question: energie-accelerer-eolien-terrestre
+  evidence:
+  - nathalie-arthaud-energie-005
+  note: 'Seul propos : éditorial du 11 novembre 2025 sur les subventions pour intéresser les capitalistes aux éoliennes et panneaux solaires, qui critique le rythme
+    des investissements (energie-005, AMBIGUOUS) ; aucune demande d''accélérer ou de freiner. Recherche : au moins deux requêtes ciblées sur la question dans ce journal
+    (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos
+    personnel de Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: energie
+  question: energie-petits-reacteurs-modulaires
+  evidence:
+  - nathalie-arthaud-energie-003
+  note: 'Seule preuve : réponse de 2022 à l''Académie des sciences, passage sur le risque des énergies « mal maîtrisées » (energie-003, AMBIGUOUS) ; aucun propos
+    sur les petits réacteurs modulaires. Recherche : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org)
+    en plus des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier
+    la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: energie
+  question: energie-supprimer-aides-solaire-eolien
+  evidence:
+  - nathalie-arthaud-energie-004
+  - nathalie-arthaud-energie-005
+  note: 'Deux propos 2022 et 2025 qualifient les aides de « prétexte à des subventions sans fin » (energie-004) et de moyen d''intéresser les capitalistes (energie-005),
+    tous deux AMBIGUOUS : critique du mode de financement, sans demande de suppression. Recherche : au moins deux requêtes ciblées sur la question dans ce journal
+    (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos
+    personnel de Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: international
+  question: international-renegocier-traites-competences
+  evidence:
+  - nathalie-arthaud-international-003
+  note: 'Seul propos : var-matin 2016 repris par LO, « Nous n''avons pas à attendre la renégociation de traités européens… » (international-003, AMBIGUOUS, UNVERIFIED_QUOTE).
+    Les pages d''agrégateurs (ÉlyséeScope : « retravailler les traités » ; votons-2027 : États-Unis socialistes d''Europe) ne sont pas retenues ; le programme de
+    LO présenté par le résumé ne contient pas de demande de renégociation. Recherche : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch,
+    presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos personnel
+    de Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: international
+  question: international-quitter-commandement-otan
+  evidence:
+  - nathalie-arthaud-international-002
+  note: 'Seul propos personnel : Public Sénat 2022 (« politique impérialiste des États-Unis, de l''OTAN… », international-002, AMBIGUOUS, UNVERIFIED_QUOTE, non-alignement).
+    Le journal LO du 16 mars 2022 (article d''Arnaud Louvet, non signé d''elle) juge que la sortie du commandement intégré ne changerait pas la politique impérialiste
+    : position de parti, non retenue comme preuve. Les agrégateurs parlent de « dissolution des alliances » sans texte primaire. Recherche : au moins deux requêtes
+    ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes en cache
+    et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: international
+  question: international-sortir-marche-europeen-electricite
+  evidence:
+  - nathalie-arthaud-international-004
+  note: 'Seule preuve : international-004 (AMBIGUOUS). Éditorial du 5 mai 2025 : « Il faut sortir du marché et de la course au profit les biens aussi vitaux que l''électricité…
+    » (principe général, aucune mention du marché européen) ; aucune phrase sur l''ARENH, la libéralisation ou l''Europe de l''énergie. Recherche : au moins deux
+    requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes
+    en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni neutralité
+    ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: agriculture
+  question: agriculture-pesticides-moitie-2030
+  evidence:
+  - nathalie-arthaud-agriculture-003
+  note: 'Preuve agriculture-003 (NO_DIRECT_EVIDENCE) ; la réponse co-signée Arthaud-Mercier à Générations Futures (2024) juge le principe de précaution et l''évaluation
+    fiable « de bon sens » sans objectif de réduction ; la réponse de 2022 à l''AFIS refuse de différencier les critères entre pesticides bio et de synthèse. Aucune
+    cible chiffrée. Recherche : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus
+    des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier la position
+    n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: agriculture
+  question: agriculture-prix-plancher-agricoles
+  evidence:
+  - nathalie-arthaud-agriculture-001
+  - nathalie-arthaud-agriculture-004
+  note: 'Deux preuves : l''éditorial signé de 2026 qui moque l''annonce d''un prix plancher sans le rejeter (agriculture-001, AMBIGUOUS) et l''article du journal
+    LO du 6 mars 2024 (agriculture-004, PARTY_POSITION, scepticisme sur le dispositif annoncé par Macron, signé de Camille Paglieri). Aucun propos personnel qualifié.
+    Recherche : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du
+    lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier la position n''a été trouvé.
+    Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: economie
+  question: economie-controle-rachats-etrangers
+  evidence:
+  - nathalie-arthaud-economie-004
+  note: 'Preuve economie-004 (NO_DIRECT_EVIDENCE : « s''il faut se protéger de quelqu''un, c''est de nos propres exploiteurs »). Aucune phrase sur le contrôle des
+    investissements étrangers ni sur les rachats par des fonds étrangers. Recherche : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch, presse
+    nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos personnel de
+    Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: economie
+  question: economie-prix-energie-reglementes
+  evidence:
+  - nathalie-arthaud-economie-005
+  - nathalie-arthaud-economie-007
+  note: 'Deux preuves AMBIGUOUS : Public Sénat 2021 (hausse des salaires face au bouclier tarifaire, economie-005) et éditorial signé du 21 septembre 2026 (baisse
+    des taxes « en trompe-l''œil », prélèvement sur les groupes pétroliers, rattrapage des salaires, economie-007). Elle ne propose ni ne refuse une réglementation
+    étatique des prix de l''énergie. Recherche : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org)
+    en plus des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier
+    la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: nathalie-arthaud
+  theme: education
+  question: education-salaires-enseignants-15-pourcent
+  evidence:
+  - nathalie-arthaud-education-002
+  note: 'Seule preuve qualifiée : education-002 (QUALIFIED_SUPPORT, « Je trouve que ça serait tout à fait légitime », à propos du doublement du salaire des enseignants
+    proposé par Anne Hidalgo), propos rapporté par Public Sénat le 8 octobre 2021, UNVERIFIED_QUOTE faute d''original lisible. L''article de LO du 8 février 2023
+    sur les salaires des enseignants (David Mencas, non signé d''elle) réclame l''augmentation et l''indexation sans chiffre. Aucun propos personnel vérifié sur un
+    seuil de 15 %. Recherche : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus
+    des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier la position
+    n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: education
+  question: education-groupes-de-niveau-college
+  evidence:
+  - nathalie-arthaud-education-003
+  note: 'Seule preuve : la brève de parti education-003 (EXPLICIT_OPPOSITION, PARTY_POSITION, « grave régression »). Les brèves de LO sur les grèves de collèges (Trélazé,
+    Dammarie-les-Lys) sont des textes de parti ; l''entretien de 2017 à L''Étudiant porte sur la réforme du collège de 2015 et non sur les groupes de niveau. Recherche
+    : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture
+    des textes en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni
+    neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: fiscalite
+  question: fiscalite-reduire-droits-succession
+  evidence:
+  - nathalie-arthaud-fiscalite-002
+  note: 'Seule preuve : fiscalite-002 (AMBIGUOUS, éditorial du 7 juillet 2025 sur le Pacte Dutreil et l''impôt sur la succession de Bernard Arnault). Aucune phrase
+    sur les droits de succession des transmissions familiales courantes. Recherche : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch, presse
+    nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos personnel de
+    Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: nathalie-arthaud
+  theme: fiscalite
+  question: fiscalite-supprimer-impots-production
+  evidence:
+  - nathalie-arthaud-fiscalite-005
+  - nathalie-arthaud-fiscalite-003
+  note: 'Deux preuves : fiscalite-005 (Maire info, mars 2022, QUALIFIED_OPPOSITION, propos rapporté UNVERIFIED_QUOTE : le patronat « prendra l''argent mais… continuera
+    de délocaliser ») et fiscalite-003 (brève de parti sur la CVAE de 2023, PARTY_POSITION). Aucune preuve personnelle VERIFIED_QUOTE. Recherche : au moins deux requêtes
+    ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes en cache
+    et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: justice
+  question: justice-arret-construction-prisons
+  evidence:
+  - nathalie-arthaud-justice-001
+  note: 'Seule preuve : justice-001 (AMBIGUOUS, éditorial du 8 juin 2026 : prisons de haute sécurité construites sans les moyens demandés par les magistrats). Les
+    articles de LO sur la surpopulation carcérale (non signés d''elle) ne demandent ni l''arrêt ni la poursuite des constructions. Recherche : au moins deux requêtes
+    ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes en cache
+    et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: justice
+  question: justice-peines-minimales-recidive
+  evidence:
+  - nathalie-arthaud-justice-002
+  note: 'Seule preuve : la brève de parti justice-002 (EXPLICIT_OPPOSITION, PARTY_POSITION, 5 juin 2025). Aucun propos personnel retrouvé. Recherche : au moins deux
+    requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes
+    en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni neutralité
+    ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: justice
+  question: justice-comparution-immediate-mineurs
+  evidence:
+  - nathalie-arthaud-justice-003
+  note: 'Seule preuve : justice-003 (NO_DIRECT_EVIDENCE, brève de parti). Les articles de LO sur Darmanin et la justice des mineurs ne traitent pas de la comparution
+    immédiate des mineurs de plus de 16 ans. Recherche : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org)
+    en plus des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier
+    la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: societe
+  question: societe-signes-religieux-universite
+  evidence:
+  - nathalie-arthaud-societe-003
+  - nathalie-arthaud-societe-004
+  note: 'Deux preuves : societe-003 (article du journal LO du 8 janvier 2025, PARTY_POSITION, opposition à la proposition Retailleau jugée raciste) et societe-004
+    (lettre personnelle de 2012 sur la loi de 2004 et les mères accompagnatrices, AMBIGUOUS, sans mention de l''université). Aucun propos personnel récent. Recherche
+    : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture
+    des textes en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni
+    neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: societe
+  question: societe-signes-religieux-competitions-sportives
+  evidence:
+  - nathalie-arthaud-societe-002
+  note: 'Seule preuve : societe-002 (article du journal LO du 26 mars 2025 d''Aline Urbain, PARTY_POSITION). Le discours personnel du 26 septembre 2026 ne cite que
+    l''interdiction du voile dans l''espace public (societe-001). Recherche : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale
+    et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud
+    permettant de qualifier la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: defense
+  question: defense-renoncer-modernisation-dissuasion
+  evidence:
+  - nathalie-arthaud-defense-001
+  note: 'Seule preuve : defense-001 (CONDITIONAL_POSITION : dans une économie collectivisée « on ne construirait plus d''avions rafales ou de missiles nucléaires
+    »). Les discours de 2025 et 2026 condamnent la course à l''armement et la hausse du budget de l''armée (« sous-marins nucléaires » cités dans une liste de dépenses
+    mondiales) sans parler de la modernisation de la dissuasion : critique générale, non retenue comme position sur l''instrument. Un résumé de recherche signale un comparatif de Reporterre
+    de 2017 jugeant sa position sur la bombe « pas claire » : piste non ouverte, non retenue. Recherche : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org)
+    en plus des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier
+    la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: environnement
+  question: environnement-calendrier-logements-mal-isoles
+  evidence:
+  - nathalie-arthaud-environnement-001
+  note: 'Seule preuve : environnement-001 (PARTY_POSITION, article du journal LO sur les étiquettes DPE) ; les discours de 2025-2026 évoquent le manque de rénovation
+    thermique sans prendre position sur le calendrier d''interdiction de louer. Recherche : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch,
+    presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos personnel
+    de Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: institutions
+  question: institutions-autonomie-fiscale-collectivites
+  evidence:
+  - nathalie-arthaud-institutions-002
+  note: 'Seule preuve : institutions-002 (AMBIGUOUS, Public Sénat 2022). Le compte rendu de Maire info (2022) montre qu''elle réclame le rétablissement des dotations
+    et s''oppose à l''aide des collectivités aux entreprises, sans propos sur l''autonomie fiscale. Recherche : au moins deux requêtes ciblées sur la question dans
+    ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti
+    ; aucun propos personnel de Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: numerique
+  question: numerique-taxe-plateformes
+  evidence:
+  - nathalie-arthaud-numerique-001
+  note: 'Seule preuve : numerique-001 (AMBIGUOUS, discours d''Argenteuil 2019 : la taxation des Gafam, « revendication qui semble évidente à la grande majorité »,
+    bloquée en Europe). Elle y constate un blocage sans demander une taxe sur le chiffre d''affaires ; sa solution déclarée est l''expropriation des grands groupes.
+    Recherche : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du
+    lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier la position n''a été trouvé.
+    Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: sante
+  question: sante-production-publique-medicaments
+  evidence:
+  - nathalie-arthaud-sante-003
+  note: 'Seule preuve : sante-003 (AMBIGUOUS, discours de fête de 2023 : « incapable d''assurer les médicaments de base »). Le Quotidien du médecin (2022) rapporte
+    sa demande d''expropriation sans indemnité des groupes pharmaceutiques (réponse sur l''influence des laboratoires sur la prescription) : hors énoncé (propriété
+    de toute l''industrie, sans condition de défaillance de l''offre privée, aucun établissement public), non retenu comme preuve. Recherche : au moins deux requêtes
+    ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes en cache
+    et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant de qualifier la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: transport
+  question: transport-subventionner-fret-ferroviaire
+  evidence:
+  - nathalie-arthaud-transport-001
+  note: 'Seule preuve : transport-001 (AMBIGUOUS, réponse TDIE 2022 : le fret ferroviaire est tombé de 40 % à 9 % des marchandises, recul accentué par l''ouverture
+    à la concurrence). La même réponse a fondé les positions transport-concurrence-ferroviaire (−2) et transport-doubler-investissement-ferroviaire (+1) ; aucune
+    phrase sur des subventions publiques au fret. Recherche : au moins deux requêtes ciblées sur la question dans ce journal (WebSearch, presse nationale et domaine
+    lutte-ouvriere.org) en plus des requêtes du lot 1, lecture des textes en cache et de pages non lues du parti ; aucun propos personnel de Nathalie Arthaud permettant
+    de qualifier la position n''a été trouvé. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: international
+  question: international-reconnaissance-etat-palestine
+  evidence: [nathalie-arthaud-international-001]
+  note: "Vérification indépendante du lot 1 (data/relectures/2026-12-06-banque-coeur-lot-1.md, section « Écartées par la vérification ») : seule preuve : éditorial de Lutte ouvrière du 22 septembre 2025 jugeant la reconnaissance « tardive et hypocrite » sans dire si la reconnaissance elle-même est juste ; sens indéterminé. Aucune nouvelle preuve personnelle dans ce lot ; paire close par l'agent principal le 2026-12-06. Ne vaut ni neutralité ni opposition."
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: agriculture
+  question: agriculture-alleger-normes-agricoles
+  evidence: [nathalie-arthaud-agriculture-002]
+  note: "Vérification indépendante du lot 1 (data/relectures/2026-12-06-banque-coeur-lot-1.md, section « Écartées par la vérification ») : seule preuve : propos sur les méga-bassines et la minorité de gros producteurs, sans lien direct avec un allègement des normes environnementales agricoles. Aucune nouvelle preuve personnelle dans ce lot ; paire close par l'agent principal le 2026-12-06. Ne vaut ni neutralité ni opposition."
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: immigration
+  question: immigration-titre-sejour-longue-duree
+  evidence: [nathalie-arthaud-immigration-002]
+  note: "Vérification indépendante du lot 1 (data/relectures/2026-12-06-banque-coeur-lot-1.md, section « Écartées par la vérification ») : seule preuve : critique de la baisse des renouvellements de titres de séjour, sans propos sur le titre de longue durée ; inférence trop lointaine. Aucune nouvelle preuve personnelle dans ce lot ; paire close par l'agent principal le 2026-12-06. Ne vaut ni neutralité ni opposition."
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: immigration
+  question: immigration-visas-professions-qualifiees-v2
+  evidence: [nathalie-arthaud-immigration-009]
+  note: "Vérification indépendante du lot 1 (data/relectures/2026-12-06-banque-coeur-lot-1.md, section « Écartées par la vérification ») : seule preuve : propos centré sur les visas des Algériens, sans lien avec les professions qualifiées. Aucune nouvelle preuve personnelle dans ce lot ; paire close par l'agent principal le 2026-12-06. Ne vaut ni neutralité ni opposition."
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: education
+  question: education-universite-sans-selection
+  evidence: [nathalie-arthaud-education-001]
+  note: "Vérification indépendante du lot 1 (data/relectures/2026-12-06-banque-coeur-lot-1.md, section « Écartées par la vérification ») : seule preuve : constat d'une colère étudiante, non une position sur la sélection à l'université. Aucune nouvelle preuve personnelle dans ce lot ; paire close par l'agent principal le 2026-12-06. Ne vaut ni neutralité ni opposition."
+signals: []

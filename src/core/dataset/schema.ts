@@ -36,7 +36,7 @@ export const MainDatasetSchema: z.ZodType<MainDataset> = z
   .strictObject({
     version: z.int().min(1).max(MAX_VERSIONS),
     publishedAt: Day,
-    selectionRules: z.union([z.literal(2), z.literal(3)]).optional(),
+    selectionRules: z.union([z.literal(2), z.literal(3), z.literal(4)]).optional(),
     minQuestionCoverage: z.int().min(1).optional(),
     themes: z
       .array(
@@ -83,7 +83,8 @@ export const MainDatasetSchema: z.ZodType<MainDataset> = z
       if (!(prev < cur)) ctx.addIssue({ code: 'custom', path: ['questions', i, 'id'], message: `questions non triées par id (${prev} ≥ ${cur})` });
     }
     const themeIds = new Set(ds.themes.map((t) => t.id));
-    const rules3 = ds.selectionRules === 3;
+    // Les règles 4 (013) gardent la forme des règles 3.
+    const rules3 = ds.selectionRules === 3 || ds.selectionRules === 4;
     // 009 : minimum de couverture et plafond de la banque active, seulement en règles 3.
     if (rules3 && ds.minQuestionCoverage === undefined) ctx.addIssue({ code: 'custom', path: ['minQuestionCoverage'], message: 'minQuestionCoverage absent (selectionRules 3)' });
     if (!rules3 && ds.minQuestionCoverage !== undefined) ctx.addIssue({ code: 'custom', path: ['minQuestionCoverage'], message: 'minQuestionCoverage sans selectionRules 3' });

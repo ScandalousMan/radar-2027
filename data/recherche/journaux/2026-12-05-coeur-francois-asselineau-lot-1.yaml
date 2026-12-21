@@ -1,0 +1,95 @@
+# Journal de mission (spec 008, FR-029 ; banque cœur spec 010, lot 1).
+id: 2026-12-05-coeur-francois-asselineau-lot-1
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: >-
+  Banque cœur, lot 1, François Asselineau : 49 paires (candidat × question) ouvertes ; chercher des
+  prises de position personnelles, en priorité dans les programmes 2017 et 2022 et les textes déjà
+  enregistrés, puis question par question ; aucune écriture hors data/recherche/ et sources.
+startedAt: 2026-12-05
+completedAt: 2026-12-05
+state: completed
+scope:
+  personalities: [francois-asselineau]
+  themes: [economie, fiscalite, international, agriculture, immigration, justice, education, institutions, societe, defense, energie, environnement, numerique, securite, democratie, sante, travail]
+  questions: [economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, institutions-supprimer-senat, democratie-referendum-politique-immigration, fiscalite-impot-fortune-retabli, agriculture-pesticides-moitie-2030, agriculture-prix-plancher-agricoles, defense-renoncer-modernisation-dissuasion, international-aide-developpement-0-7, education-universite-sans-selection, immigration-francais-prioritaires-logement-social, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires, societe-interdire-voile-mineures-espace-public, international-reconnaissance-etat-palestine, immigration-denoncer-accord-franco-algerien-1968, economie-nationaliser-arcelormittal, international-sortir-marche-europeen-electricite]
+queries:
+  - { at: 2026-12-05, query: "lecture préalable : corpus candidat, preuves francois-asselineau, journaux 2026-11-28 lot 5 et 2026-12-01 lot 7, positions relues, sources", category: EXISTING_CORPUS, tool: read }
+  - { at: 2026-12-05, query: "lecture du texte brut en cache des programmes 2017 et 2022 (économie, fiscalité, institutions, agriculture, justice, éducation, défense, immigration), discours de rentrée 2026, entretien Sud Radio 2026-10-30, réponse The Shift", category: PARTY_SITE, tool: read }
+  - { at: 2026-12-05, query: "Asselineau reconnaissance État de Palestine Macron septembre 2025 UPR (international-reconnaissance-etat-palestine)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau accord franco-algérien 1968 dénonciation UPR (immigration-denoncer-accord-franco-algerien-1968)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau ArcelorMittal nationalisation sidérurgie UPR (economie-nationaliser-arcelormittal)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau marché européen de l'électricité sortir UPR EDF (international-sortir-marche-europeen-electricite)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau marché européen de l'électricité sortir EDF UPR (international-sortir-marche-europeen-electricite)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "site:upr.fr Asselineau marché européen de l'électricité EDF sortie", category: PARTY_SITE, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau reconnaissance État de Palestine Macron (international-reconnaissance-etat-palestine)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "UPR Asselineau Macron reconnaissance de l'État de Palestine ONU septembre 2025", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "site:upr.fr Asselineau Palestine Israël Gaza UPR position", category: PARTY_SITE, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau accord franco-algérien 1968 dénoncer (immigration-denoncer-accord-franco-algerien-1968)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "site:upr.fr Asselineau Algérie accord 1968 immigration", category: PARTY_SITE, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau avoirs russes gelés Ukraine Euroclear (international-utiliser-avoirs-russes-geles)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau ArcelorMittal nationalisation (economie-nationaliser-arcelormittal)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "site:upr.fr Asselineau ArcelorMittal acier Dunkerque nationaliser", category: PARTY_SITE, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau fin de vie euthanasie loi aide à mourir (societe-aide-active-a-mourir)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau ZFE zones à faibles émissions supprimer (environnement-supprimer-zfe)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau audiovisuel public privatisation France Télévisions Radio France UPR (economie-privatiser-audiovisuel-public)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau 35 heures temps de travail durée légale UPR programme (travail-duree-travail-accord-entreprise)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau mineurs majorité pénale 16 ans justice des mineurs prison construction (justice-*)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "site:upr.fr Asselineau superprofits taxe bénéfices exceptionnels (fiscalite-taxe-benefices-exceptionnels)", category: PARTY_SITE, tool: web_search }
+  - { at: 2026-12-05, query: "site:upr.fr Asselineau retenues d'eau bassines agriculteurs normes environnementales (agriculture-retenues-eau-irrigation, agriculture-alleger-normes-agricoles)", category: PARTY_SITE, tool: web_search }
+  - { at: 2026-12-05, query: "site:upr.fr Asselineau délinquance des mineurs justice peines parents responsabilité (justice-sanction-financiere-parents)", category: PARTY_SITE, tool: web_search }
+  - { at: 2026-12-05, query: "site:upr.fr Asselineau intelligence artificielle règlement européen AI Act (numerique-assouplir-regles-ia)", category: PARTY_SITE, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau sportifs voile compétitions signes religieux laïcité sport (societe-signes-religieux-competitions-sportives)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau petits réacteurs modulaires SMR nucléaire UPR (energie-petits-reacteurs-modulaires)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "site:upr.fr Asselineau éoliennes solaire subventions suppression aides énergies renouvelables (energie-supprimer-aides-solaire-eolien)", category: PARTY_SITE, tool: web_search }
+  - { at: 2026-12-05, query: "Asselineau voile interdiction mineures espace public laïcité UPR (societe-interdire-voile-mineures-espace-public)", category: NATIONAL_MEDIA, tool: web_search }
+  - { at: 2026-12-05, query: "site:upr.fr Asselineau logements sociaux priorité Français préférence nationale (immigration-francais-prioritaires-logement-social)", category: PARTY_SITE, tool: web_search }
+  - { at: 2026-12-05, query: "lecture des textes en cache : programmes 2017 et 2022, discours de rentrée 2026, Radio Courtoisie (Ligne droite), TV Finance 2026-07-07, Thinkerview 2026-11-30, TV Finance 2026-11-30 ; recherche par mots-clés des 31 questions restantes", category: PARTY_SITE, tool: read }
+  - { at: 2026-12-05, query: "pnpm data:source fetch : UPR Direct n°89, Direct n°85, communiqué Israël/Gaza (2014), TV Finance 2026-11-30, Thinkerview 2026-11-30", category: FULL_INTERVIEWS, tool: pnpm data:source fetch }
+  - { at: 2026-12-05, query: "pnpm data:source fetch : UPR, Safran, Airbus et ArcelorMittal en difficultés (404 ; non enregistrée)", category: PARTY_SITE, tool: pnpm data:source fetch }
+categoriesExplored: [EXISTING_CORPUS, PARTY_SITE, NATIONAL_MEDIA, FULL_INTERVIEWS]
+categoriesNotExplored:
+  - { category: ORIGINAL_VIDEOS, reason: "l'agent n'écoute pas l'audio ; les vidéos UPR (Direct, TV Finance, Thinkerview) ne sont connues que par leurs comptes rendus écrits" }
+  - { category: ASSEMBLEE_NATIONALE, reason: "sans mandat parlementaire ; non consultée faute de budget" }
+exhaustive: false
+sourcesConsulted:
+  - { url: "https://upr.fr/notre-programme/programme-2022", title: "Programme 2022 (UPR)", outcome: retained, source: francois-asselineau-programme-2022 }
+  - { url: "https://upr.fr/notre-programme/programme-2017", title: "Programme 2017 (UPR)", outcome: retained, source: francois-asselineau-programme-2017-programme-presidentiel-de-francois-asselineau }
+  - { url: "https://www.sudradio.fr/sud-radio/francois-asselineau-je-suis-plus-courageux-que-melenchon-et-le-pen-qui-sont-des-laches", title: "Sud Radio, entretien Bercoff", outcome: retained, source: francois-asselineau-sud-radio-bercoff-2026-10-30 }
+  - { url: "https://theshiftproject.org/app/uploads/2025/02/Reponse-de-Francois-ASSELINEAU-a-The-Shift-Project.pdf", title: "Réponse au questionnaire The Shift Project", outcome: retained, source: francois-asselineau-reponse-de-francois-asselineau-au-questionnaire-de-the-shift }
+  - { url: "https://upr.fr/actualites/direct-n89-francois-asselineau-repond-a-vos-questions/", title: "UPR, Direct n°89", outcome: retained, source: francois-asselineau-upr-direct-n-89-francois-asselineau-repond-a-vos-questions }
+  - { url: "https://www.upr.fr/actualites/direct-n85-francois-asselineau-repond-a-vos-questions/", title: "UPR, Direct n°85", outcome: retained, source: francois-asselineau-upr-direct-n-85-francois-asselineau-repond-a-vos-questions }
+  - { url: "https://www.upr.fr/communiques-de-presse/communique-presse-les-evenements-en-cours-en-israel-gaza/", title: "UPR, communiqué sur Israël et Gaza (texte de juillet 2014 ; date de publication 2023 saisie à tort à l'enregistrement)", outcome: retained, source: francois-asselineau-upr-communique-de-presse-sur-les-evenements-en-israel-et-a-g }
+  - { url: "https://upr.fr/actualites/francois-asselineau-invite-de-f-lissak-j-delamorte-sur-tv-finance-30-11-2026", title: "UPR, TV Finance 2026-11-30", outcome: retained, source: francois-asselineau-upr-francois-asselineau-invite-de-f-lissak-et-j-delamorte-su }
+  - { url: "https://upr.fr/actualites/francois-asselineau-invite-de-sky-sur-thinkerview-30-11-2026", title: "UPR, Thinkerview 2026-11-30", outcome: retained, source: francois-asselineau-upr-francois-asselineau-invite-de-sky-sur-thinkerview }
+  - { url: "https://www.upr.fr/actualites/safran-airbus-et-arcelormittal-en-difficultes-pour-lupr-hors-de-question-de-laisser-ces-entreprises-passer-sous-controle-etranger/", title: "UPR, Safran, Airbus et ArcelorMittal (2020)", outcome: inaccessible, reason: "404 au téléchargement ; connue seulement par un extrait de moteur de recherche, non utilisée" }
+evidenceAdded: [francois-asselineau-institutions-001, francois-asselineau-democratie-001, francois-asselineau-fiscalite-001, francois-asselineau-agriculture-001, francois-asselineau-agriculture-002, francois-asselineau-defense-001, francois-asselineau-international-001, francois-asselineau-education-001, francois-asselineau-immigration-009, francois-asselineau-economie-001, francois-asselineau-economie-002, francois-asselineau-energie-001, francois-asselineau-energie-002, francois-asselineau-societe-002, francois-asselineau-fiscalite-002, francois-asselineau-fiscalite-003, francois-asselineau-economie-003, francois-asselineau-economie-004, francois-asselineau-institutions-002, francois-asselineau-institutions-003, francois-asselineau-justice-001, francois-asselineau-education-002, francois-asselineau-numerique-001, francois-asselineau-environnement-001, francois-asselineau-international-002, francois-asselineau-international-003, francois-asselineau-defense-002, francois-asselineau-agriculture-003, francois-asselineau-international-004, francois-asselineau-economie-005, francois-asselineau-economie-006, francois-asselineau-justice-002]
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified: ["Citations VERIFIED_QUOTE des 28 preuves de citation relues mot pour mot dans le texte brut en cache (14 au premier passage, 14 au second) ; 4 preuves PARAPHRASE (TV Finance 2026-11-30) relues dans le compte rendu en cache, non écoutées."]
+toVerify:
+  - "Aucune paire ouverte sans preuve ni lacune. À confirmer à l'écoute : preuves international-004, economie-005, economie-006 et justice-002 (paraphrases du compte rendu UPR de TV Finance du 2026-11-30, vidéo https://www.youtube.com/watch?v=FY8lYF4zHE4). Pistes vidéo non écoutées : UPR Direct n°85 (question 8, accord de 1968) et Direct n°89 (question 4, ArcelorMittal), dont seules les questions des téléspectateurs sont dans le texte ; UPR « Court-circuit » et « ARENH » (marché de l'électricité), non ouverts ; Thinkerview 2026-11-30 (IA), non écouté."
+contradictions: []
+gaps:
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: fiscalite, question: fiscalite-taxe-benefices-exceptionnels, note: "Programmes 2017 et 2022, discours de rentrée, entretiens en cache lus ; recherche site:upr.fr sur les superprofits : aucun propos personnel sur une taxe des bénéfices exceptionnels (seule la « taxation des bénéfices réalisés en France », programme 2017 mesure 77, sans lien direct)." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: fiscalite, question: fiscalite-supprimer-impots-production, note: "Aucune occurrence de CVAE, CFE ou impôts de production dans les programmes et entretiens en cache ; recherches site:upr.fr sur la fiscalité des entreprises sans résultat sur ce sujet." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: international, question: international-sortir-marche-europeen-electricite, note: "Recherches web et site:upr.fr : articles UPR anciens sur la libéralisation d'EDF et l'ARENH (position de parti, non ouverts) ; rien de personnel sur la sortie du marché européen de l'électricité. Le programme 2017 prévoit le retour à la nation d'EDF et Enedis." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: agriculture, question: agriculture-retenues-eau-irrigation, note: "Programmes 2017 et 2022 sans mention des retenues d'eau ; recherche site:upr.fr : seule une question de téléspectateur (Direct) sur les bassines, sans réponse écrite." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: immigration, question: immigration-denoncer-accord-franco-algerien-1968, note: "Programmes sans mention de l'accord de 1968 ; le Direct n°85 (question 8) est une question de téléspectateur, la réponse n'existe qu'en vidéo non écoutée ; recherches web et site:upr.fr sans propos écrit." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: justice, question: justice-comparution-immediate-mineurs, note: "Programmes 2017 et 2022 sans mesure sur la justice des mineurs ; recherches web et site:upr.fr sans propos personnel." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: justice, question: justice-majorite-penale-16-ans, note: "Même constat : aucune mention de la majorité pénale dans les textes lus ni dans les recherches." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: justice, question: justice-sanction-financiere-parents, note: "Même constat : aucune mention d'une sanction financière des parents dans les textes lus ni dans les recherches." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: education, question: education-groupes-de-niveau-college, note: "Programme 2022 : « Le rôle du collège sera repensé… » sans groupes de niveau ; programme 2017 sans mention ; recherches sans résultat." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: societe, question: societe-signes-religieux-competitions-sportives, note: "Aucune mention des signes religieux dans le sport ; le texte de l'UPR sur la neutralité du parti face aux sujets sociétaux est une position de parti sans rapport direct." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: environnement, question: environnement-supprimer-zfe, note: "Aucune mention des ZFE dans les programmes, entretiens en cache ni dans les recherches web." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: numerique, question: numerique-assouplir-regles-ia, note: "Aucune position sur le règlement européen sur l'IA ; seules des remarques générales sur l'IA (Thinkerview 2026-11-30, compte rendu) sans lien avec l'assouplissement des règles." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: securite, question: securite-recepisse-controles-identite, note: "Aucune mention du récépissé ni des contrôles d'identité dans les textes en cache ; non retrouvé par les recherches." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: sante, question: sante-centres-sante-publics, note: "Programme 2022 : hôpital public (+30 000 lits) et pôle public de recherche, sans centres de santé départementaux ni médecins salariés ; programme 2017 sans mention." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: travail, question: travail-duree-travail-accord-entreprise, note: "Aucune mention des 35 heures ni de la durée légale dans les programmes en cache ; recherches web sans résultat." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: energie, question: energie-supprimer-aides-solaire-eolien, note: "Recherche ciblée site:upr.fr : rien de plus que le moratoire éolien 2022 (preuve energie-001, aucun propos sur les aides)." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: energie, question: energie-petits-reacteurs-modulaires, note: "Recherche web ciblée : aucun propos de l'UPR ou d'Asselineau sur les SMR (preuve energie-002 : nucléaire en général)." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: societe, question: societe-interdire-voile-mineures-espace-public, note: "Recherche web ciblée : aucun propos sur le voilement des mineures (preuve societe-002 : vêtements neutres à l'école)." }
+  - { kind: NOT_FOUND, personality: francois-asselineau, theme: immigration, question: immigration-francais-prioritaires-logement-social, note: "Recherche site:upr.fr ciblée : pas de priorité aux Français pour le logement social (preuve immigration-009 : favoritisme local, sans critère de nationalité)." }
+signals: []

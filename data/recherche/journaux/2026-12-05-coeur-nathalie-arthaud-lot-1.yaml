@@ -1,0 +1,936 @@
+# Journal de mission (spec 008, FR-029 ; mission cœur de la spec 010, lot 1).
+# Nathalie Arthaud, 78 paires ouvertes : contrôle des 29 preuves du premier passage (interrompu, journal perdu) puis reprise.
+id: 2026-12-05-coeur-nathalie-arthaud-lot-1
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission déléguée par l''orchestrateur (spec 010, banque cœur, lot 1), mode PERSONALITY, personnalité nathalie-arthaud : reprise d''une
+  mission interrompue. Un premier chercheur a ajouté 29 preuves et une vingtaine de sources puis s''est arrêté (limite d''usage de l''API) sans
+  écrire son journal ; son journal de requêtes est perdu et n''est pas reconstitué. Cette reprise (1) contrôle les 29 preuves contre le texte
+  en cache, (2) écrit le journal, (3) poursuit sur les 78 paires ouvertes (fichier scratchpad lot1/nathalie-arthaud.md) en preuves de position
+  personnelle ou en lacunes NOT_FOUND / NO_PERSONAL_POSITION portant personality et question ; aucune écriture dans personnalites.yaml, signalements.yaml,
+  positions, questions ni candidates.'
+startedAt: 2026-12-05
+completedAt: 2026-12-05
+state: interrupted
+interruption: "Dernier passage (15 paires restantes) interrompu par l'épuisement du budget de recherches web de la session (200 appels partagés), après 6 paires closes (3 par lacune écrite, plus 1 couverte par preuve ambiguë) et 9 preuves ajoutées. Paires closes par une preuve ou une lacune documentée : economie-alleger-regles-entreprises, economie-supprimer-agences-etat, economie-privatiser-audiovisuel-public (lacunes NOT_FOUND), international-sortir-marche-europeen-electricite (preuve AMBIGUOUS), numerique-logiciels-libres-administration, numerique-donnees-sante-hebergeurs-europeens (NOT_FOUND), numerique-assouplir-regles-ia (preuve NO_DIRECT_EVIDENCE, lacune NO_PERSONAL_POSITION). Paires avec une preuve mais sans lacune écrite, faute des 3 requêtes ciblées par question exigées : agriculture-alleger-normes-agricoles, agriculture-pesticides-moitie-2030, agriculture-prix-plancher-agricoles, education-groupes-de-niveau-college (preuve de parti seule), fiscalite-supprimer-impots-production (preuve de parti seule), sante-production-publique-medicaments (AMBIGUOUS), societe-signes-religieux-competitions-sportives (preuve de parti seule). Pair sans aucune preuve ni lacune : societe-signes-religieux-universite (une seule requête ciblée)."
+scope:
+  personalities:
+  - nathalie-arthaud
+  themes:
+  - immigration
+  - economie
+  - international
+  - justice
+  - energie
+  - democratie
+  - environnement
+  - institutions
+  - numerique
+  - securite
+  - agriculture
+  - education
+  - fiscalite
+  - sante
+  - societe
+  - defense
+  - travail
+  - transport
+  questions:
+  - immigration-supprimer-droit-du-sol
+  - immigration-regroupement-familial-ressources
+  - immigration-ame-soins-urgents
+  - immigration-asile-examen-hors-europe-v2
+  - immigration-condamnes-perte-titre-sejour
+  - immigration-amende-sejour-irregulier
+  - immigration-titre-sejour-longue-duree
+  - immigration-visas-professions-qualifiees-v2
+  - immigration-vote-local-etrangers-v2
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - economie-accords-libre-echange
+  - economie-participations-etat-industrie
+  - economie-prix-energie-reglementes
+  - economie-alleger-regles-entreprises
+  - economie-supprimer-agences-etat
+  - economie-controle-rachats-etrangers
+  - economie-nationaliser-arcelormittal
+  - economie-privatiser-audiovisuel-public
+  - international-primaute-loi-nationale-v2
+  - international-renegocier-traites-competences
+  - international-aide-developpement-0-7
+  - international-quitter-commandement-otan
+  - international-reconnaissance-etat-palestine
+  - international-sortir-marche-europeen-electricite
+  - international-utiliser-avoirs-russes-geles
+  - justice-arret-construction-prisons
+  - justice-courtes-peines-alternatives
+  - justice-supprimer-reductions-automatiques
+  - justice-comparution-immediate-mineurs
+  - justice-peines-minimales-recidive
+  - justice-majorite-penale-16-ans
+  - justice-sanction-financiere-parents
+  - energie-reduire-part-nucleaire
+  - energie-accelerer-eolien-terrestre
+  - energie-nouveaux-reacteurs-au-dela-epr2
+  - energie-petits-reacteurs-modulaires
+  - energie-supprimer-aides-solaire-eolien
+  - democratie-referendum-exceptionnel
+  - democratie-referendum-initiative-citoyenne
+  - democratie-champ-referendum-inchange
+  - democratie-referendum-politique-immigration
+  - environnement-supprimer-zfe
+  - environnement-assouplir-artificialisation
+  - environnement-taxe-carbone-importations
+  - environnement-calendrier-logements-mal-isoles
+  - institutions-competences-retour-etat-v2
+  - institutions-proportionnelle-legislatives
+  - institutions-supprimer-senat
+  - institutions-autonomie-fiscale-collectivites
+  - numerique-logiciels-libres-administration
+  - numerique-taxe-plateformes
+  - numerique-assouplir-regles-ia
+  - numerique-donnees-sante-hebergeurs-europeens
+  - securite-hausse-effectifs-police
+  - securite-pouvoirs-polices-municipales
+  - securite-reconnaissance-faciale-police
+  - securite-recepisse-controles-identite
+  - agriculture-alleger-normes-agricoles
+  - agriculture-pesticides-moitie-2030
+  - agriculture-prix-plancher-agricoles
+  - education-salaires-enseignants-15-pourcent
+  - education-universite-sans-selection
+  - education-groupes-de-niveau-college
+  - fiscalite-reduire-droits-succession
+  - fiscalite-impot-fortune-retabli
+  - fiscalite-supprimer-impots-production
+  - sante-production-publique-medicaments
+  - sante-regulation-installation-medecins
+  - sante-centres-sante-publics
+  - societe-signes-religieux-universite
+  - societe-interdire-voile-mineures-espace-public
+  - societe-signes-religieux-competitions-sportives
+  - defense-renoncer-modernisation-dissuasion
+  - defense-dissuasion-protection-europe-v2
+  - travail-retraite-capitalisation
+  - travail-duree-travail-accord-entreprise
+  - transport-subventionner-fret-ferroviaire
+queries:
+- at: '2026-12-05'
+  query: 'relecture du corpus : preuves nathalie-arthaud (29 preuves du premier passage), sources du registre et leur cache .cache/sources/, positions
+    de nathalie-arthaud (aucune sur les questions du lot), énoncés des 78 questions ouvertes (fichier lot1/nathalie-arthaud.md) ; le premier passage
+    a été interrompu par la limite d''usage de l''API et son journal de requêtes est perdu : aucune requête de ce passage n''est reconstituée
+    ici'
+  category: EXISTING_CORPUS
+  tool: Read/Bash
+- at: '2026-12-05'
+  query: contrôle des 29 preuves du premier passage contre le texte en cache (script de comparaison mot pour mot, espaces et apostrophes normalisés)
+    ; vérification du HTML des éditoriaux lutte-ouvriere.org (bloc Content-author) et de la page nathalie-arthaud.info
+  category: EXISTING_CORPUS
+  tool: Bash
+- at: '2026-12-05'
+  query: Nathalie Arthaud zones à faibles émissions ZFE Lutte ouvrière environnement-supprimer-zfe
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud supprimer le Sénat institutions-supprimer-senat
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud police nationale effectifs polices municipales reconnaissance faciale contrôles d'identité récépissé securite-hausse-effectifs-police
+    securite-pouvoirs-polices-municipales securite-reconnaissance-faciale-police securite-recepisse-controles-identite (domaines lutte-ouvriere.org,
+    nathalie-arthaud.info)
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud majorité pénale 16 ans peines de prison courtes alternatives remises de peine sanction parents mineurs délinquants justice-majorite-penale-16-ans
+    justice-courtes-peines-alternatives justice-supprimer-reductions-automatiques justice-sanction-financiere-parents (domaines lutte-ouvriere.org,
+    nathalie-arthaud.info)
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud éoliennes ZFE artificialisation taxe carbone aux frontières passoires thermiques environnement-supprimer-zfe environnement-assouplir-artificialisation
+    environnement-taxe-carbone-importations energie-accelerer-eolien-terrestre (domaines lutte-ouvriere.org, nathalie-arthaud.info)
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud écologie climat réponse questionnaire candidats présidentielle éolien taxe carbone zones à faibles émissions environnement-supprimer-zfe
+    environnement-calendrier-logements-mal-isoles energie-accelerer-eolien-terrestre
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud interview sécurité "polices municipales" "reconnaissance faciale" Lutte ouvrière programme securite-pouvoirs-polices-municipales
+    securite-reconnaissance-faciale-police
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud "majorité pénale" Fillon 2017 abaisser à 16 ans réaction justice-majorite-penale-16-ans
+  category: HISTORICAL_ARCHIVES
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud police effectifs polices municipales reconnaissance faciale récépissé contrôles d'identité securite-hausse-effectifs-police
+    securite-pouvoirs-polices-municipales securite-reconnaissance-faciale-police securite-recepisse-controles-identite (domaine publicsenat.fr)
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud mineurs délinquants majorité pénale prison réductions de peine parents justice-majorite-penale-16-ans justice-sanction-financiere-parents
+    justice-courtes-peines-alternatives justice-supprimer-reductions-automatiques (domaine publicsenat.fr)
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud ZFE éoliennes taxe carbone artificialisation logements passoires environnement-supprimer-zfe environnement-assouplir-artificialisation
+    environnement-taxe-carbone-importations environnement-calendrier-logements-mal-isoles energie-accelerer-eolien-terrestre (domaine publicsenat.fr)
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud référendum Sénat régions collectivités autonomie fiscale institutions-supprimer-senat democratie-referendum-exceptionnel
+    democratie-champ-referendum-inchange democratie-referendum-politique-immigration institutions-competences-retour-etat-v2 institutions-autonomie-fiscale-collectivites
+    (domaines lutte-ouvriere.org, nathalie-arthaud.info)
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud référendum sur l'immigration Sénat supprimer régions collectivités interview institutions-supprimer-senat democratie-referendum-politique-immigration
+    democratie-referendum-exceptionnel (domaine publicsenat.fr)
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud dissuasion nucléaire force de frappe OTAN aide au développement avoirs russes primauté droit européen defense-renoncer-modernisation-dissuasion
+    defense-dissuasion-protection-europe-v2 international-utiliser-avoirs-russes-geles international-aide-developpement-0-7 (domaines lutte-ouvriere.org,
+    nathalie-arthaud.info)
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud dissuasion nucléaire française bombe atomique candidate présidentielle defense-renoncer-modernisation-dissuasion defense-dissuasion-protection-europe-v2
+    (domaine publicsenat.fr)
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud avoirs russes gelés Ukraine aide publique au développement 0,7 % renégocier traités européens primauté droit national
+    international-utiliser-avoirs-russes-geles international-aide-developpement-0-7 international-renegocier-traites-competences international-primaute-loi-nationale-v2
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud aide médicale d'État asile centres hors Europe étrangers condamnés titre de séjour amende séjour irrégulier immigration-ame-soins-urgents
+    immigration-asile-examen-hors-europe-v2 immigration-condamnes-perte-titre-sejour immigration-amende-sejour-irregulier (domaines lutte-ouvriere.org,
+    nathalie-arthaud.info)
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud AME aide médicale d'État sans-papiers régularisation expulsions asile entretien immigration-ame-soins-urgents immigration-condamnes-perte-titre-sejour
+    immigration-asile-examen-hors-europe-v2 (domaine publicsenat.fr)
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud artificialisation des sols taxe carbone aux frontières logements passoires thermiques interdiction de location environnement-assouplir-artificialisation
+    environnement-taxe-carbone-importations environnement-calendrier-logements-mal-isoles
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud effectifs police gendarmerie hausse 10 % contrôles d'identité récépissé contrôles au faciès securite-hausse-effectifs-police
+    securite-recepisse-controles-identite
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud peines de prison courtes alternatives à l'incarcération remises de peine automatiques amende parents mineurs justice-courtes-peines-alternatives
+    justice-supprimer-reductions-automatiques justice-sanction-financiere-parents
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud référendum d'initiative citoyenne exceptionnel champ du référendum immigration democratie-referendum-exceptionnel democratie-champ-referendum-inchange
+    democratie-referendum-politique-immigration
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud collectivités territoriales communes régions État compétences dotations autonomie fiscale institutions-competences-retour-etat-v2
+    institutions-autonomie-fiscale-collectivites (domaines lutte-ouvriere.org, nathalie-arthaud.info)
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud collectivités locales État transfert de compétences autonomie fiscale entretien institutions-competences-retour-etat-v2
+    institutions-autonomie-fiscale-collectivites (domaine publicsenat.fr)
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud dissuasion nucléaire protection des partenaires européens parapluie nucléaire Macron réaction defense-dissuasion-protection-europe-v2
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud traités européens renégocier primauté du droit européen loi nationale Union européenne souveraineté international-renegocier-traites-competences
+    international-primaute-loi-nationale-v2 (domaines lutte-ouvriere.org, nathalie-arthaud.info)
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud traités européens renégocier primauté du droit européen entretien présidentielle international-renegocier-traites-competences
+    international-primaute-loi-nationale-v2 (domaine publicsenat.fr)
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud droit d'asile centres hors Europe étrangers condamnés perte du titre de séjour double peine immigration-asile-examen-hors-europe-v2
+    immigration-condamnes-perte-titre-sejour
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud logements mal isolés passoires thermiques interdiction de louer rénovation énergétique propriétaires environnement-calendrier-logements-mal-isoles
+    (domaines lutte-ouvriere.org, nathalie-arthaud.info)
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud référendum champ élargi lois sujets limités Constitution article 11 democratie-champ-referendum-inchange (domaine publicsenat.fr)
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: Nathalie Arthaud avoirs russes gelés financer l'Ukraine aide publique au développement 0,7 % revenu national brut international-utiliser-avoirs-russes-geles
+    international-aide-developpement-0-7 (domaine publicsenat.fr)
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: enregistrement des sources retenues par pnpm data:source fetch (éditorial du 25 décembre 2023, meeting du 12 février 2022, éditorial
+    du 11 novembre 2025, Public Sénat du 8 octobre 2021, Public Sénat du 15 mars 2022, var-matin 2016 repris par LO, journal LO du 7 janvier 2026)
+  category: PARTY_SITE
+  tool: pnpm data:source fetch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud allègement règles entreprises agences de l'État audiovisuel public privatisation economie-alleger-regles-entreprises economie-supprimer-agences-etat economie-privatiser-audiovisuel-public (domaines lutte-ouvriere.org, nathalie-arthaud.info)"
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud audiovisuel public France Télévisions privatiser Radio France entretien economie-privatiser-audiovisuel-public"
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud supprimer agences de l'État opérateurs ARS simplification normes entreprises economie-supprimer-agences-etat economie-alleger-regles-entreprises"
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud marché européen de l'électricité sortir EDF prix international-sortir-marche-europeen-electricite"
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud logiciels libres intelligence artificielle règlement européen données de santé hébergeurs numerique-logiciels-libres-administration numerique-assouplir-regles-ia numerique-donnees-sante-hebergeurs-europeens (domaines lutte-ouvriere.org, nathalie-arthaud.info)"
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud électricité EDF nationalisation marché européen libéralisation Lutte ouvrière international-sortir-marche-europeen-electricite (domaines lutte-ouvriere.org, nathalie-arthaud.info)"
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud logiciels libres administration Microsoft Health Data Hub hébergement données de santé souveraineté numerique-logiciels-libres-administration numerique-donnees-sante-hebergeurs-europeens"
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud règlement européen intelligence artificielle AI Act régulation numerique-assouplir-regles-ia candidate présidentielle"
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud agriculteurs prix plancher prix garantis revenu paysans éditorial agriculture-prix-plancher-agricoles (domaines lutte-ouvriere.org, nathalie-arthaud.info)"
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud pesticides glyphosate néonicotinoïdes loi Duplomb normes agricoles agriculture-pesticides-moitie-2030 agriculture-alleger-normes-agricoles (domaines lutte-ouvriere.org, nathalie-arthaud.info)"
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud réponse questionnaire présidentielle 2022 pesticides agriculture paysannerie Confédération paysanne Générations futures (requête sans identifiant de question ; domaines lutte-ouvriere.org, nathalie-arthaud.info)"
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud collège groupes de niveau choc des savoirs école éditorial education-groupes-de-niveau-college (domaines lutte-ouvriere.org, nathalie-arthaud.info)"
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud impôts de production CVAE cotisations patronales suppression impôts entreprises fiscalite-supprimer-impots-production (domaines lutte-ouvriere.org, nathalie-arthaud.info)"
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud médicaments pénurie production publique laboratoires pharmaceutiques expropriation Sanofi sante-production-publique-medicaments (domaines lutte-ouvriere.org, nathalie-arthaud.info)"
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud voile université étudiantes signes religieux sport compétitions interdiction laïcité societe-signes-religieux-universite societe-signes-religieux-competitions-sportives (domaines lutte-ouvriere.org, nathalie-arthaud.info)"
+  category: PARTY_SITE
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud laïcité voile interdiction hijab sportives Fédération française de football étudiantes proposition de loi Les Républicains (requête sans identifiant de question)"
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud discours meeting entreprises réglementation agences de l'État service public audiovisuel economie-alleger-regles-entreprises economie-supprimer-agences-etat economie-privatiser-audiovisuel-public (domaine lutte-ouvriere.org)"
+  category: SPEECHES_PRESS_CONFERENCES
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud entretien intégral candidate présidentielle 2027 programme entreprises agences audiovisuel public economie-alleger-regles-entreprises economie-supprimer-agences-etat economie-privatiser-audiovisuel-public (domaines publicsenat.fr, ouest-france.fr, france24.com, lejdd.fr)"
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud marché de l'électricité européen sortie nationalisation EDF entretien international-sortir-marche-europeen-electricite (domaines publicsenat.fr, ouest-france.fr, france24.com, lejdd.fr)"
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "Nathalie Arthaud discours meeting fête numérique logiciels libres hébergement données de santé Europe IA numerique-logiciels-libres-administration numerique-donnees-sante-hebergeurs-europeens numerique-assouplir-regles-ia (domaines lutte-ouvriere.org, nathalie-arthaud.info)"
+  category: SPEECHES_PRESS_CONFERENCES
+  tool: WebSearch
+- at: '2026-12-05'
+  query: "recherche plein texte dans le cache (.cache/sources) des 59 textes du registre nathalie-arthaud.yaml : agences, audiovisuel, logiciels libres, intelligence artificielle, pesticides, prix plancher, groupes de niveau, impôts de production, signes religieux, marché de l'électricité, médicaments (15 questions du périmètre) ; pour agences : le passage sur la suppression des ARS dans publicsenat-grand-oral-elus-2022 est une déclaration de Marine Le Pen, non de Nathalie Arthaud"
+  category: EXISTING_CORPUS
+  tool: Bash (grep)
+- at: '2026-12-05'
+  query: "ouverture et lecture du HTML de 12 pages lutte-ouvriere.org trouvées par les recherches (éditoriaux du 29 janvier, 26 février et 18 novembre 2024 ; brèves ; articles de journal ; fête 2023 ; fête 2026 lundi) : signature (bloc Content-author), date, texte intégral ; contrôle des éditoriaux du 20 juillet 2026 et du 5 mai 2025 (signés Nathalie ARTHAUD)"
+  category: PARTY_SITE
+  tool: Bash (curl)
+- at: '2026-12-05'
+  query: "enregistrement des sources retenues par pnpm data:source fetch (éditoriaux du 26 février 2024, 29 janvier 2024 et 18 novembre 2024, brève groupes de niveau du 6 février 2024, article impôts de production du 11 janvier 2023, article laïcité dans le sport du 26 mars 2025, discours de la fête du 28 mai 2023)"
+  category: PARTY_SITE
+  tool: pnpm data:source fetch
+categoriesExplored:
+- EXISTING_CORPUS
+- HISTORICAL_ARCHIVES
+- NATIONAL_MEDIA
+- PARTY_SITE
+- SPEECHES_PRESS_CONFERENCES
+categoriesNotExplored:
+- category: TV_RADIO_DEBATES
+  reason: 'L''agent n''écoute pas l''audio : interviews BFMTV, ici et Le Média listées sur nathalie-arthaud.info non transcrites.'
+- category: ORIGINAL_VIDEOS
+  reason: Vidéos de meetings et d'interviews non écoutées ; transcriptions automatiques jamais VERIFIED_QUOTE.
+- category: ASSEMBLEE_NATIONALE
+  reason: 'Sans mandat parlementaire : aucune activité parlementaire à chercher.'
+- category: SENAT
+  reason: Sans mandat parlementaire.
+- category: SOCIAL_MEDIA
+  reason: Comptes X, Instagram, TikTok non explorés (contenu hors texte ou sous authentification).
+- category: FACT_CHECKING
+  reason: Hors périmètre du lot (preuves de position).
+exhaustive: false
+sourcesConsulted:
+- url: https://audio.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Deserts-medicaux.pdf
+  title: Réponse de Nathalie Arthaud à l'Association contre les déserts médicaux, présidentielle 2022 (Lutte ouvrière, PDF)
+  outcome: retained
+  source: nathalie-arthaud-reponse-deserts-medicaux-2022
+- url: https://theshiftproject.org/app/uploads/2025/02/The-Shift-Project-Reponse-N.-Arthaud-2022.pdf
+  title: Réponse de Nathalie Arthaud à The Shift Project sur la décarbonation, présidentielle 2022 (The Shift Project, PDF)
+  outcome: retained
+  source: nathalie-arthaud-reponse-shift-project-2022
+- url: https://www.afc-france.org/wp-content/uploads/2022/02/Lettre-N-Arthaud.pdf
+  title: Lettre de Nathalie Arthaud aux Associations familiales catholiques, présidentielle 2022 (AFC, PDF)
+  outcome: retained
+  source: nathalie-arthaud-lettre-afc-2022
+- url: https://www.lutte-ouvriere.org/portail/communiques/loi-immigration-une-attaque-contre-tous-les-travailleurs-728294.html
+  title: 'Loi immigration : une attaque contre tous les travailleurs (communiqué de Nathalie Arthaud, Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-communique-loi-immigration-2023
+- url: https://www.lutte-ouvriere.org/portail/journal/droit-vote-travailleurs-189349.html
+  title: Droit de vote pour tous les travailleurs ! (Lutte ouvrière, journal)
+  outcome: retained
+  source: nathalie-arthaud-journal-droit-vote-travailleurs
+- url: https://www.revuepolitique.fr/?p=8091
+  title: Entretien avec Nathalie Arthaud (Revue Politique)
+  outcome: retained
+  source: nathalie-arthaud-revue-politique
+- url: https://www.lutte-ouvriere.org/medias/evenement/fichiers/2025/09/Edito-22-09-avec-annonce-meeting-BIS.pdf
+  title: Éditorial du 22 septembre 2025 (Lutte ouvrière, PDF)
+  outcome: retained
+  source: nathalie-arthaud-editorial-2025-09-22
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/travailleurs-francais-algeriens-originaires-quatre-coins-monde-patrons-combat-182357.html
+  title: 'Travailleurs français, algériens ou originaires des quatre coins du monde : mêmes patrons, même combat : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2025-03-03
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/alliance-atlantique-europeenne-brigandage-182196.html
+  title: 'Alliance atlantique ou européenne : même brigandage : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2025-02-24
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/mayotte-partout-mepris-classe-politique-division-180636.html
+  title: 'À Mayotte comme partout : mépris de classe et politique de division : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2024-12-23
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/lyhanna-meurtre-revoltant-demagogie-politicienne-insupportable-194864.html
+  title: 'Lyhanna : un meurtre révoltant et une démagogie politicienne insupportable : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2026-06-08
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/menace-vient-immigres-ceuta-propres-dirigeants-196142.html
+  title: 'La menace ne vient pas des immigrés de Ceuta, mais de nos propres dirigeants : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2026-08-03
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/non-guerre-entre-travailleurs-197063.html
+  title: 'Non à la guerre entre travailleurs : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2026-09-14
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/campagne-infecte-faveur-lextreme-droite-191871.html
+  title: 'Une campagne infecte en faveur de l''extrême droite : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2026-02-23
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/trump-poutine-prets-partager-lukraine-182008.html
+  title: 'Trump et Poutine prêts à se partager l''Ukraine : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2025-02-17
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/apres-trois-ans-guerre-brigands-dirigent-monde-prets-partager-lukraine-186386.html
+  title: 'Après trois ans de guerre, les brigands qui dirigent le monde prêts à se partager l''Ukraine : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2025-08-18
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/refusons-detre-esclaves-guerre-commerciale-181816.html
+  title: 'Refusons d''être les esclaves de leur guerre commerciale : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2025-02-10
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/derriere-guerre-commerciale-guerre-sociale-186141.html
+  title: 'Derrière la guerre commerciale, la guerre sociale : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2025-08-04
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/seule-protection-lexpropriation-capitalistes-183474.html
+  title: 'Notre seule protection : l''expropriation des capitalistes : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2025-04-14
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/euro-larmee-homme-guerre-182538.html
+  title: 'Pas un euro de plus pour l''armée ! Pas un homme pour la guerre : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2025-03-10
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/faut-mettre-leconomie-sous-controle-travailleurs-189196.html
+  title: 'Il faut mettre l''économie sous le contrôle des travailleurs : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2025-12-15
+- url: https://journal.lutte-ouvriere.org/portail/brochures/publications-brochures-fete-dargenteuil-discours-de-nathalie-arthaud-116834.html
+  title: 'Fête d''Argenteuil : discours de Nathalie Arthaud (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-discours-fete-argenteuil-2019
+- url: https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html
+  title: 'Meeting du 26 septembre 2026 : discours de Nathalie Arthaud (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-discours-meeting-2026-09-26
+- url: https://www.lutte-ouvriere.org/portail/brochures/meeting-27-septembre-2025-discours-nathalie-arthaud-187347.html
+  title: 'Meeting du 27 septembre 2025 : discours de Nathalie Arthaud (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-discours-meeting-2025-09-27
+- url: https://www.snesup.fr/sites/default/files/article/documents/entretien_avec_nathalie_artaud.pdf
+  title: Entretien avec Nathalie Arthaud (SNESUP-FSU, présidentielle 2022)
+  outcome: retained
+  source: nathalie-arthaud-entretien-snesup-2022
+- url: https://www.academie-sciences.fr/pdf/communique/QPR2022/reponse_Nathalie_Arthaud.pdf
+  title: Réponses de Nathalie Arthaud au questionnaire de l'Académie des sciences, présidentielle 2022 (PDF)
+  outcome: retained
+  source: nathalie-arthaud-reponse-academie-sciences-2022
+- url: https://www.publicsenat.fr/actualites/politique/otan-les-propositions-des-candidats-a-la-presidentielle-200136
+  title: 'Otan : les propositions des candidats à la présidentielle (Public Sénat)'
+  outcome: retained
+  source: nathalie-arthaud-publicsenat-otan-2022
+- url: https://lutte-ouvriere.org/portail/breves/bas-plancher-184928.html
+  title: 'Bayrou-Darmanin : Bas de plancher (brève non signée, Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-breve-peines-planchers-2025
+- url: https://journal.lutte-ouvriere.org/portail/brochures/publications-brochures-meeting-du-12-fevrier-paris-discours-de-nathalie-arthaud-207337.html
+  title: 'Meeting du 12 février 2022 à Paris : discours de Nathalie Arthaud (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-discours-meeting-2022-02-12
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/loi-immigration-nous-sommes-tous-vises-728375.html
+  title: 'Loi immigration : nous sommes tous visés ! : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2023-12-25
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/climat-capitalistes-poussent-fournaise-188385.html
+  title: 'Climat : les capitalistes nous poussent dans la fournaise : éditorial (Lutte ouvrière)'
+  outcome: retained
+  source: nathalie-arthaud-editorial-2025-11-11
+- url: https://www.lutte-ouvriere.org/journal/article/passoires-thermiques-etiquettes-valsent-facture-reste-190293.html
+  title: 'Passoires thermiques : les étiquettes valsent, la facture reste (Lutte ouvrière, journal)'
+  outcome: retained
+  source: nathalie-arthaud-journal-passoires-thermiques
+- url: https://publicsenat.fr/article/politique/presidentielle-les-candidats-face-aux-elus-locaux-197996
+  title: 'Présidentielle : les temps forts du grand oral des candidats face aux élus locaux (Public Sénat)'
+  outcome: retained
+  source: nathalie-arthaud-publicsenat-grand-oral-elus-2022
+- url: https://www.publicsenat.fr/actualites/politique/prix-de-l-energie-jean-castex-nous-explique-qu-il-a-un-bouclier-mais-toutes-les
+  title: 'Prix de l''énergie : « Jean Castex nous explique qu''il a un bouclier, mais toutes les balles ont déjà été tirées », tacle Nathalie
+    Arthaud (Public Sénat)'
+  outcome: retained
+  source: nathalie-arthaud-publicsenat-prix-energie-2021
+- url: https://www.lutte-ouvriere.org/portail/revue-de-presse/en-regions-paca-corse-presse-arthaud-porte-voix-des-travailleurs-en-2017-72723.html
+  title: 'Arthaud, porte-voix des travailleurs en 2017 : interview var-matin reprise par Lutte ouvrière'
+  outcome: retained
+  source: nathalie-arthaud-varmatin-2016
+- url: https://nathalie-arthaud.info/
+  title: 'Le site de Nathalie Arthaud (page d''accueil : dépliant, brochure, vidéos)'
+  outcome: rejected
+  reason: Page de navigation ; le dépliant et la brochure sont déjà enregistrés, les vidéos ne sont pas transcrites.
+- url: https://www.lutte-ouvriere.org/journal/article/aide-medicale-detat-torrents-mensonges-178452.html
+  title: 'Aide médicale d''État : des torrents de mensonges (journal LO, 2 octobre 2024)'
+  outcome: rejected
+  reason: Article de journal non signé de la personnalité ; la question AME est couverte par l'éditorial signé du 25 décembre 2023.
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/non-la-campagne-raciste-contre-les-immigres-727841.html
+  title: Non à la campagne raciste contre les immigrés ! (éditorial, 27 novembre 2023)
+  outcome: rejected
+  reason: Signature non constatée sur la page ; doublon de l'éditorial du 25 décembre 2023.
+- url: https://votons-2027.fr/candidats/arthaud/programme/climat
+  title: Écologie · présidentielle 2027 (votons-2027.fr)
+  outcome: rejected
+  reason: 'Agrégateur : piste seulement, contenu non reconnu comme source ; non ouvert.'
+- url: https://www.elyseescope.com/questions/nathalie-arthaud-ecologie-climat-2027
+  title: 'Nathalie Arthaud et l''écologie : une perspective ouvrière (ÉlyséeScope)'
+  outcome: rejected
+  reason: 'Agrégateur : piste seulement, non ouvert.'
+- url: https://www.nathalie-arthaud.info/2017/03/03/fillon-droit-dans-ses-bottes-sur-le-titanic_79976.html
+  title: Fillon droit dans ses bottes sur le Titanic
+  outcome: inaccessible
+  reason: Page introuvable (404) ; extrait non lu.
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/renverser-la-dictature-du-capital-ou-la-subir-toujours-plus-729542.html
+  title: "Renverser la dictature du capital ou la subir toujours plus : éditorial signé Nathalie Arthaud, 26 février 2024"
+  outcome: retained
+  source: nathalie-arthaud-renverser-la-dictature-du-capital-ou-la-subir-toujours-plus
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/les-agriculteurs-defendent-leurs-interets-les-travailleurs-doivent-en-faire-autant-728997.html
+  title: "Les agriculteurs défendent leurs intérêts, les travailleurs doivent en faire autant ! : éditorial signé Nathalie Arthaud, 29 janvier 2024 (lu, aucune preuve retenue : pas de prix plancher ni de norme)"
+  outcome: retained
+  source: nathalie-arthaud-les-agriculteurs-defendent-leurs-interets-les-travailleurs-d
+- url: https://www.lutte-ouvriere.org/portail/editoriaux/producteurs-sauvons-nous-nous-memes-179691.html
+  title: "Producteurs, sauvons-nous nous-mêmes ! : éditorial signé Nathalie Arthaud, 18 novembre 2024 (lu, aucune preuve retenue)"
+  outcome: retained
+  source: nathalie-arthaud-producteurs-sauvons-nous-nous-memes-editorial-signe-nathalie
+- url: https://www.lutte-ouvriere.org/portail/breves/groupes-de-niveau-au-college-apprentissage-de-la-discrimination-729170.html
+  title: "Groupes de niveau au collège : apprentissage de la discrimination (brève non signée, 6 février 2024)"
+  outcome: retained
+  source: nathalie-arthaud-groupes-de-niveau-au-college-apprentissage-de-la-discriminat
+- url: https://www.lutte-ouvriere.org/journal/article/2023-01-11-impots-de-production-nouveau-cadeau_467542.html
+  title: "Impôts de production : nouveau cadeau (article de Thomas Baumer, 11 janvier 2023)"
+  outcome: retained
+  source: nathalie-arthaud-impots-de-production-nouveau-cadeau-article-de-thomas-baumer
+- url: https://www.lutte-ouvriere.org/journal/article/laicite-sport-voile-abus-182969.html
+  title: "Laïcité dans le sport : un voile sur les abus (article d'Aline Urbain, 26 mars 2025)"
+  outcome: retained
+  source: nathalie-arthaud-laicite-dans-le-sport-un-voile-sur-les-abus-article-d-aline
+- url: https://www.lutte-ouvriere.org/portail/brochures/publications-brochures-fete-de-lutte-ouvriere-discours-de-nathalie-arthaud-dimanche-28-mai-692397.html
+  title: "Fête de Lutte ouvrière : discours de Nathalie Arthaud, dimanche 28 mai 2023"
+  outcome: retained
+  source: nathalie-arthaud-fete-de-lutte-ouvriere-discours-de-nathalie-arthaud-dimanche
+- url: https://www.lutte-ouvriere.org/portail/brochures/fete-lutte-ouvriere-2026-discours-nathalie-arthaud-lundi-194656.html
+  title: "Fête de Lutte ouvrière 2026 : discours de Nathalie Arthaud, lundi (lu : aucun passage sur les questions du périmètre ; non enregistré)"
+  outcome: rejected
+  reason: "Lu : ne traite pas de la question du périmètre (sujet voisin) ; piste non retenue comme preuve."
+- url: https://www.lutte-ouvriere.org/journal/article/2022-07-27-redevance-audiovisuel-vraie-arnaque-et-faux-debat_384557.html
+  title: "Redevance audiovisuelle : vraie arnaque et faux débat (article de Claire Dunois, 27 juillet 2022) : sur la suppression de la redevance, pas sur la privatisation ; non enregistré"
+  outcome: rejected
+  reason: "Lu : ne traite pas de la question du périmètre (sujet voisin) ; piste non retenue comme preuve."
+- url: https://www.lutte-ouvriere.org/portail/multimedia/nathalie-arthaud-bfmtv-mouvement-lyceen-doit-servir-delectrochoc-travailleurs-197631.html
+  title: "Nathalie Arthaud sur BFMTV : Le mouvement lycéen doit servir d'électrochoc (page multimédia du 2 octobre 2026, vidéo de 12 min 43)"
+  outcome: inaccessible
+  reason: "Page sans transcription ; l'agent n'écoute pas l'audio (transcription déjà couverte par la source nathalie-arthaud-bfmtv-mouvement-lyceen-2026-10 pour le passage enregistré)."
+evidenceAdded:
+- nathalie-arthaud-immigration-001
+- nathalie-arthaud-immigration-002
+- nathalie-arthaud-immigration-003
+- nathalie-arthaud-immigration-004
+- nathalie-arthaud-immigration-005
+- nathalie-arthaud-immigration-006
+- nathalie-arthaud-institutions-001
+- nathalie-arthaud-economie-001
+- nathalie-arthaud-economie-002
+- nathalie-arthaud-sante-001
+- nathalie-arthaud-sante-002
+- nathalie-arthaud-travail-001
+- nathalie-arthaud-travail-002
+- nathalie-arthaud-international-001
+- nathalie-arthaud-democratie-001
+- nathalie-arthaud-societe-001
+- nathalie-arthaud-education-001
+- nathalie-arthaud-fiscalite-001
+- nathalie-arthaud-fiscalite-002
+- nathalie-arthaud-numerique-001
+- nathalie-arthaud-energie-001
+- nathalie-arthaud-energie-002
+- nathalie-arthaud-energie-003
+- nathalie-arthaud-energie-004
+- nathalie-arthaud-transport-001
+- nathalie-arthaud-justice-001
+- nathalie-arthaud-international-002
+- nathalie-arthaud-justice-002
+- nathalie-arthaud-justice-003
+- nathalie-arthaud-immigration-007
+- nathalie-arthaud-immigration-008
+- nathalie-arthaud-immigration-009
+- nathalie-arthaud-immigration-010
+- nathalie-arthaud-economie-003
+- nathalie-arthaud-economie-004
+- nathalie-arthaud-economie-005
+- nathalie-arthaud-defense-001
+- nathalie-arthaud-education-002
+- nathalie-arthaud-energie-005
+- nathalie-arthaud-immigration-011
+- nathalie-arthaud-institutions-002
+- nathalie-arthaud-international-003
+- nathalie-arthaud-environnement-001
+- nathalie-arthaud-agriculture-001
+- nathalie-arthaud-agriculture-002
+- nathalie-arthaud-agriculture-003
+- nathalie-arthaud-international-004
+- nathalie-arthaud-numerique-002
+- nathalie-arthaud-education-003
+- nathalie-arthaud-fiscalite-003
+- nathalie-arthaud-sante-003
+- nathalie-arthaud-societe-002
+evidenceCorroborated: []
+evidenceCorrected:
+- nathalie-arthaud-travail-001
+- nathalie-arthaud-travail-002
+- nathalie-arthaud-immigration-002
+- nathalie-arthaud-fiscalite-001
+- nathalie-arthaud-fiscalite-002
+- nathalie-arthaud-justice-003
+- nathalie-arthaud-justice-001
+- nathalie-arthaud-energie-003
+duplicatesAvoided:
+- evidence: nathalie-arthaud-immigration-011
+  note: 'immigration-006 (propos personnel de 2019) et immigration-011 (article LO de janvier 2026) portent sur la même question avec des sources
+    et des citations différentes, une personnelle, l''autre de parti : deux preuves, pas une corroboration ; à ne pas compter comme deux positions
+    personnelles.'
+- evidence: nathalie-arthaud-energie-003
+  note: 'La validation (RECH-EVIDENCE 14) interdisait la même citation de la même source pour deux questions (energie-002 / energie-003) : citation
+    distincte dans la même réponse, avec entrée d''historique.'
+verified:
+- 'Les 29 citations du premier passage ont été comparées par script au texte brut en cache (espaces et apostrophes normalisés) : 29 retrouvées
+  mot pour mot, 0 écart. Les 14 preuves ajoutées par cette reprise : 14 retrouvées mot pour mot.'
+- Signature « Nathalie ARTHAUD » constatée dans le HTML (bloc Content-author, absent du texte en cache) des éditoriaux du 14 octobre 2024, 3 mars
+  2025, 5 mai 2025, 7 juillet 2025, 8 juin 2026 et 11 novembre 2025, 25 décembre 2023 ; les brèves et articles de journal ne sont pas signés d'elle
+  (brève du 5 juin 2025 sans signature ; article du 7 janvier 2026 signé d'une autre personne).
+- 'Brochure de fête de mai 2026 : seule la lettre d''ouverture est signée à la première personne ; le corps parle d''elle à la troisième personne
+  : attributionConfidence ramenée à MEDIUM sur les trois preuves qui en sont tirées.'
+- 'Palestine (international-001) : relecture de l''éditorial complet du 22 septembre 2025 ; QUALIFIED_OPPOSITION maintenue (elle juge la perspective
+  d''un État national palestinien « une impasse »).'
+toVerify:
+- 'Propos rapportés par Public Sénat (economie-005, education-002, institutions-002, international-002) et par var-matin (international-003) :
+  émissions et article papier d''origine non consultés.'
+- 'Date exacte du discours d''Argenteuil (2019) : statedAt à l''année.'
+- 'Entretiens vidéo de la campagne 2026 (BFMTV, ici, Le Média, Saint-Quentin) : transcriptions officielles à chercher pour les paires encore sans
+  preuve.'
+- Les 15 paires non traitées (liste dans l'interruption).
+contradictions: []
+gaps:
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: environnement
+  question: environnement-supprimer-zfe
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition. Seuls des
+    résultats parlementaires ou de presse sur les ZFE sans mention d''Arthaud ni de LO.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: environnement
+  question: environnement-assouplir-artificialisation
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: environnement
+  question: environnement-taxe-carbone-importations
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition. Un article
+    de LO de 2022 critique des réductions de taxe carbone accordées aux entreprises : sujet voisin, hors énoncé (taxe sur les importations).'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: securite
+  question: securite-hausse-effectifs-police
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition. Seules des
+    critiques générales de la police et de la répression (éditoriaux, meeting).'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: securite
+  question: securite-pouvoirs-polices-municipales
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: securite
+  question: securite-recepisse-controles-identite
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition. Le seul rapprochement
+    est la dénonciation de « rafles » de sans-papiers dans les transports (brochure 2026), qui ne traite pas du récépissé.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: justice
+  question: justice-majorite-penale-16-ans
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition. Le journal
+    LO de février 2017 mentionne la proposition de Fillon sans extrait de propos personnel retrouvé.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: justice
+  question: justice-sanction-financiere-parents
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: justice
+  question: justice-courtes-peines-alternatives
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: justice
+  question: justice-supprimer-reductions-automatiques
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: institutions
+  question: institutions-supprimer-senat
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition. Seule la
+    phrase du discours d''Argenteuil 2019 sur les « institutions rafraîchies » (RIC), hors énoncé.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: institutions
+  question: institutions-competences-retour-etat-v2
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition. Des articles
+    du journal LO de février 2026 décrivent la baisse des dotations aux collectivités sans position sur un transfert de compétences.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: democratie
+  question: democratie-referendum-exceptionnel
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: democratie
+  question: democratie-referendum-politique-immigration
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition. Aucune demande
+    de référendum sur l''immigration par Arthaud ; les résultats parlent des propositions de LR.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: democratie
+  question: democratie-champ-referendum-inchange
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: defense
+  question: defense-dissuasion-protection-europe-v2
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition. Aucune réaction
+    d''Arthaud à l''extension de la dissuasion annoncée en mars 2026 retrouvée.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: international
+  question: international-primaute-loi-nationale-v2
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition. Le meeting
+    de février 2026 tient pour des mots creux le droit international et la souveraineté des nations, sans traiter la primauté du droit européen.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: international
+  question: international-utiliser-avoirs-russes-geles
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: international
+  question: international-aide-developpement-0-7
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: immigration
+  question: immigration-asile-examen-hors-europe-v2
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition. Seul le mot
+    d''ordre « garantir le droit d''asile » dans une réponse de 2022 à Amnesty, rédigée par le secrétariat de LO (non retenue comme position personnelle)
+    ; rien sur l''examen hors Union européenne.'
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: immigration
+  question: immigration-condamnes-perte-titre-sejour
+  note: 'Recherche ciblée sans résultat sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, Public
+    Sénat, presse nationale) ; aucune phrase de Nathalie Arthaud ni de Lutte ouvrière sur le sujet n''a été retrouvée dans les sources lues (brochure
+    de campagne 2026, dépliant du 3 novembre 2026, discours de meeting et de fête, éditoriaux). Ne vaut ni neutralité ni opposition. Seul le slogan
+    général « À bas … les expulsions » (brochure 2026), qui ne traite pas des étrangers condamnés.'
+- kind: PARTY_POSITION_ONLY
+  personality: nathalie-arthaud
+  theme: environnement
+  question: environnement-calendrier-logements-mal-isoles
+  note: Seul un article du journal Lutte ouvrière du 7 janvier 2026, signé d'une journaliste du journal (position de parti, QUALIFIED_SUPPORT)
+    ; rien de personnel retrouvé après les requêtes citant l'identifiant.
+  evidence:
+  - nathalie-arthaud-environnement-001
+- kind: PARTY_POSITION_ONLY
+  personality: nathalie-arthaud
+  theme: justice
+  question: justice-peines-minimales-recidive
+  note: Seule la brève non signée de LO du 5 juin 2025 sur les peines planchers ; aucun texte signé de Nathalie Arthaud retrouvé pendant ce passage
+    (pas de recherche dédiée supplémentaire).
+  evidence:
+  - nathalie-arthaud-justice-002
+- kind: PARTY_POSITION_ONLY
+  personality: nathalie-arthaud
+  theme: justice
+  question: justice-comparution-immediate-mineurs
+  note: Seule la brève non signée de LO du 5 juin 2025, sans lien direct avec les mineurs de plus de 16 ans ; pas de recherche dédiée supplémentaire.
+  evidence:
+  - nathalie-arthaud-justice-003
+- kind: HISTORICAL_ONLY
+  personality: nathalie-arthaud
+  theme: international
+  question: international-quitter-commandement-otan
+  note: Seule la mention de Public Sénat du 25 mars 2022 (propos rapporté, non daté), qui note l'absence de proposition claire ; les éditoriaux
+    2025-2026 critiquent l'OTAN sans demander la sortie du commandement intégré.
+  evidence:
+  - nathalie-arthaud-international-002
+- kind: HISTORICAL_ONLY
+  personality: nathalie-arthaud
+  theme: democratie
+  question: democratie-referendum-initiative-citoyenne
+  note: Seul le discours d'Argenteuil de 2019 ; aucune corroboration récente retrouvée.
+  evidence:
+  - nathalie-arthaud-democratie-001
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: economie
+  question: economie-alleger-regles-entreprises
+  note: "Recherche ciblée sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, discours de meeting, presse nationale et agences) et recherche plein texte dans les 59 textes en cache du registre : aucune phrase de Nathalie Arthaud sur l'allègement des règles de création et de gestion des entreprises. Les textes lus réclament au contraire la levée du secret des affaires et du secret commercial (brochure 2022), ce qui ne répond pas à l'énoncé. Ne vaut ni neutralité ni opposition."
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: economie
+  question: economie-supprimer-agences-etat
+  note: "Recherche ciblée sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, discours de meeting, presse nationale et agences) et recherche plein texte dans les 59 textes en cache du registre : aucune phrase de Nathalie Arthaud sur la suppression d'agences ou d'opérateurs de l'État. Attention : le passage de Public Sénat (grand oral des candidats devant les élus locaux, 2022) sur la suppression des Agences régionales de santé est une déclaration de Marine Le Pen, non d'Arthaud (qui y est citée sur d'autres sujets). Ne vaut ni neutralité ni opposition."
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: economie
+  question: economie-privatiser-audiovisuel-public
+  note: "Recherche ciblée sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, discours de meeting, presse nationale et agences) et recherche plein texte dans les 59 textes en cache du registre : aucune phrase de Nathalie Arthaud sur la privatisation de l'audiovisuel public. Seul texte voisin : un article du journal LO (Claire Dunois, 27 juillet 2022) sur la suppression de la redevance, qui ne se prononce pas sur la privatisation. Ne vaut ni neutralité ni opposition."
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: numerique
+  question: numerique-logiciels-libres-administration
+  note: "Recherche ciblée sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, discours de meeting, presse nationale et agences) et recherche plein texte dans les 59 textes en cache du registre : aucune phrase de Nathalie Arthaud sur les logiciels libres ou l'hébergement européen dans les administrations. Ne vaut ni neutralité ni opposition."
+- kind: NOT_FOUND
+  personality: nathalie-arthaud
+  theme: numerique
+  question: numerique-donnees-sante-hebergeurs-europeens
+  note: "Recherche ciblée sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, discours de meeting, presse nationale et agences) et recherche plein texte dans les 59 textes en cache du registre : aucune phrase de Nathalie Arthaud sur l'hébergement des données de santé (Health Data Hub, hébergeurs européens). Ne vaut ni neutralité ni opposition."
+- kind: NO_PERSONAL_POSITION
+  personality: nathalie-arthaud
+  theme: numerique
+  question: numerique-assouplir-regles-ia
+  note: "Recherche ciblée sur la question (requêtes du journal citant son identifiant : site du parti et de la campagne, discours de meeting, presse nationale et agences) et recherche plein texte dans les 59 textes en cache du registre : aucune phrase de Nathalie Arthaud sur les règles européennes encadrant l'IA ni sur leur assouplissement ; seul le discours du 26 septembre 2026 parle de l'IA sous l'angle capitaliste et de l'emploi (preuve NO_DIRECT_EVIDENCE). Ne vaut ni neutralité ni opposition."
+  evidence:
+  - nathalie-arthaud-numerique-002
+signals: []

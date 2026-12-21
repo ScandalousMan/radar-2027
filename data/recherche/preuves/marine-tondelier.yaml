@@ -301,3 +301,1122 @@
   journal: 2026-12-01-campagne-marine-tondelier-lot-7
   createdAt: 2026-12-01
   updatedAt: 2026-12-01
+
+- id: marine-tondelier-international-001
+  personality: marine-tondelier
+  kind: POSITION
+  theme: international
+  question: international-primaute-loi-nationale-v2
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Nous voulons une France libre dans une Europe fédérale car désormais, les deux vont de pair.
+  speaker: Marine Tondelier
+  context: Tribune signée « L’Europe qu’il nous faut », série « Doctrines françaises » du Grand Continent (9 novembre
+    2026), reprise sur le site de campagne (page Carnets de doctrine, « un entretien de Marine au Grand Continent
+    »).
+  verificationNotes: Citation retrouvée mot pour mot dans le texte en cache de la source enregistrée.
+  source: marine-tondelier-grand-continent-europe-2026-11
+  publisher: Le Grand Continent
+  locator:
+    kind: passage
+    value: partie « Pour un saut fédéral », après la réforme de l’unanimité
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: 'L’énoncé porte sur l’application de la loi nationale en cas de conflit avec une règle de l’Union.
+      Elle demande de « fédéraliser notre Union européenne », d’étendre la majorité qualifiée et dit qu’il faut
+      « sortir du cadre étroit de la démocratie nationale » : opposition de principe, déduite d’un engagement contraire,
+      sans mention de la primauté du droit ni d’une dérogation. Valeur suggérée : −1. À confronter aux preuves international-002
+      et international-003.'
+  statedAt:
+    date: 2026-11-09
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-international-002
+  personality: marine-tondelier
+  kind: POSITION
+  theme: international
+  question: international-primaute-loi-nationale-v2
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Moi présidente, nous désobéirons à ce traité.
+  speaker: Marine Tondelier
+  context: 'Publication réagissant aux propos d’Annie Genevard sur le Mercosur : « Il est cocasse d’entendre Annie
+    Genevard appeler à se préparer à « une guerre agricole » alors qu’en acceptant le Mercosur, elle va nous la
+    faire perdre. »'
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique de Bluesky
+    (sans connexion).
+  source: marine-tondelier-bsky-3m7xjlwexo22h
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3m7xjlwexo22h
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: précampagne présidentielle 2027
+  rationale:
+    interpretation: 'Le traité visé est l’accord UE–Mercosur : elle annonce qu’elle ne l’appliquerait pas. Refus
+      d’appliquer un engagement de l’Union, sur ce seul traité, sans mention de loi nationale : soutien partiel
+      et plus étroit que l’énoncé. Valeur suggérée : +1. Contredit en partie international-001.'
+  statedAt:
+    date: 2025-12-14
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-international-003
+  personality: marine-tondelier
+  kind: POSITION
+  theme: international
+  question: international-primaute-loi-nationale-v2
+  qualification: QUALIFIED_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Quand nécessaire, nous prendrons des décisions temporairement dérogatoires aux règles européennes
+  speaker: Les Écologistes et La France insoumise
+  context: Projet de protocole d’accord LFI–Les Écologistes présenté le 30 novembre 2026, publié sur le site de
+    la candidate, soumis au vote des adhérents écologistes du 10 au 13 décembre 2026. Texte collectif, qu’elle dit
+    soutenir.
+  verificationNotes: Citation retrouvée mot pour mot dans le texte en cache de la source enregistrée.
+  source: marine-tondelier-protocole-lfi-2026-11
+  publisher: Les Écologistes et La France insoumise
+  locator:
+    kind: passage
+    value: chapitre 9 « Engager la bifurcation en Europe », dernier paragraphe
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: COALITION_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: accord de coalition, novembre 2026
+  rationale:
+    interpretation: 'Le protocole prévoit des décisions « temporairement dérogatoires aux règles européennes » quand
+      elles empêchent de tenir les engagements écologiques et sociaux, « dans le respect de l’État de droit » :
+      soutien limité et conditionné. Position de coalition, non transcriptible comme position personnelle.'
+  statedAt:
+    date: 2026-11-30
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-international-004
+  personality: marine-tondelier
+  kind: POSITION
+  theme: international
+  question: international-quitter-commandement-otan
+  qualification: CONDITIONAL_POSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Quand elle sera opérationnelle, on pourra sortir graduellement de l'OTAN.
+  speaker: Marine Tondelier
+  context: 'Publication : « Pour les Écologistes, l’OTAN n’est ni un totem ni un tabou. C’est d’ailleurs parce qu’on
+    sait que l’OTAN ne fonctionne pas qu’on milite pour une défense européenne. […] Eh oui, c’est dans l’accord
+    avec LFI ! » (« elle » : la défense européenne).'
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique de Bluesky
+    (sans connexion).
+  source: marine-tondelier-bsky-3n3pchmjpik2t
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3n3pchmjpik2t
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: accord de coalition LFI–Les Écologistes, décembre 2026
+  rationale:
+    interpretation: 'Sortie graduelle de l’OTAN subordonnée à une défense européenne opérationnelle ; le commandement
+      intégré n’est pas nommé (le protocole auquel elle renvoie le place en premier). Position conditionnelle :
+      pas de valeur suggérée, paire laissée ouverte.'
+  statedAt:
+    date: 2026-12-02
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-international-005
+  personality: marine-tondelier
+  kind: POSITION
+  theme: international
+  question: international-quitter-commandement-otan
+  qualification: AMBIGUOUS
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: il faudrait déjà dans un premier temps développer le pilier européen de l’OTAN afin d’être capables d’opérer
+    sans le concours des États-Unis
+  speaker: Marine Tondelier
+  context: Tribune signée « L’Europe qu’il nous faut », série « Doctrines françaises » du Grand Continent (9 novembre
+    2026), reprise sur le site de campagne (page Carnets de doctrine, « un entretien de Marine au Grand Continent
+    »).
+  verificationNotes: Citation retrouvée mot pour mot dans le texte en cache de la source enregistrée.
+  source: marine-tondelier-grand-continent-europe-2026-11
+  publisher: Le Grand Continent
+  locator:
+    kind: passage
+    value: partie « L’Europe comme puissance de paix »
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: Développer le pilier européen de l’OTAN et créer un commandement intégré européen ne dit pas
+      si la France doit quitter le commandement intégré de l’OTAN. Pas de valeur suggérée.
+  statedAt:
+    date: 2026-11-09
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-international-006
+  personality: marine-tondelier
+  kind: POSITION
+  theme: international
+  question: international-quitter-commandement-otan
+  qualification: CONDITIONAL_POSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: la France organisera une sortie graduelle de l’OTAN.
+  speaker: Les Écologistes et La France insoumise
+  context: Projet de protocole d’accord LFI–Les Écologistes présenté le 30 novembre 2026, publié sur le site de
+    la candidate, soumis au vote des adhérents écologistes du 10 au 13 décembre 2026. Texte collectif, qu’elle dit
+    soutenir.
+  verificationNotes: Citation retrouvée mot pour mot dans le texte en cache de la source enregistrée.
+  source: marine-tondelier-protocole-lfi-2026-11
+  publisher: Les Écologistes et La France insoumise
+  locator:
+    kind: passage
+    value: chapitre 10 « Assurer notre sécurité globale sur le continent »
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: COALITION_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: accord de coalition, novembre 2026
+  rationale:
+    interpretation: 'Sortie graduelle conditionnée à la construction de capacités européennes (« À mesure qu’elle
+      bâtit […] ») et soumise à l’Assemblée ; la phrase suivante place en premier la sortie du commandement intégré.
+      Position de coalition, conditionnelle : non transcriptible.'
+  statedAt:
+    date: 2026-11-30
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-international-007
+  personality: marine-tondelier
+  kind: POSITION
+  theme: international
+  question: international-reconnaissance-etat-palestine
+  qualification: EXPLICIT_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Je me réjouis que la France reconnaisse enfin la Palestine.
+  speaker: Marine Tondelier
+  context: 'Publication de la veille de l’annonce à l’ONU ; le même jour : « Je suis profondément émue par la reconnaissance
+    de l’État palestinien. Il était temps. »'
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique de Bluesky
+    (sans connexion).
+  source: marine-tondelier-bsky-3lzemvcfqh227
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3lzemvcfqh227
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: septembre 2025, reconnaissance de la Palestine
+  rationale:
+    interpretation: 'Approbation explicite de la reconnaissance de septembre 2025, jugée seulement trop tardive
+      (« cette décision d’Emmanuel Macron arrive bien tard »). Valeur suggérée : +2.'
+  statedAt:
+    date: 2025-09-21
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-international-008
+  personality: marine-tondelier
+  kind: POSITION
+  theme: international
+  question: international-utiliser-avoirs-russes-geles
+  qualification: AMBIGUOUS
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Je suis choquée que des personnes sortent de cette réunion en expliquant qu’il ne faut pas geler les avoirs
+    russes
+  speaker: Marine Tondelier
+  context: Entretien à la matinale de Public Sénat du 14 mars 2025 sur le financement de l’effort de défense.
+  verificationNotes: Phrase retrouvée mot pour mot (deux fois) dans le texte en cache de l’article ; l’enregistrement
+    de l’émission n’a pas été consulté.
+  source: marine-tondelier-publicsenat-defense-2025-03
+  publisher: Public Sénat
+  locator:
+    kind: passage
+    value: intertitre « Je suis choquée… » et paragraphe suivant
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: mars 2025, financement de la défense
+  rationale:
+    interpretation: 'La phrase porte sur le gel des avoirs, pas sur leur utilisation. L’article ajoute en paraphrase
+      que « la mobilisation des avoirs russes est une piste privilégiée » pour elle et qu’elle déplore le vote contre
+      la résolution du 12 mars 2025 : indice de soutien non citable comme propos. Pas de valeur suggérée ; paire
+      à laisser ouverte.'
+  statedAt:
+    date: 2025-03-14
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-international-009
+  personality: marine-tondelier
+  kind: POSITION
+  theme: international
+  question: international-utiliser-avoirs-russes-geles
+  qualification: EXPLICIT_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: les avoirs russes doivent être saisis afin de soutenir l’Ukraine
+  speaker: Les Écologistes
+  context: Carnet de doctrine international, « Ce carnet vise à détailler la doctrine des Écologistes » ; publié
+    sur le site de campagne de la candidate. Le protocole LFI du 30 novembre 2026 ne parle plus que de la saisie
+    des avoirs des oligarques.
+  verificationNotes: Phrase retrouvée dans le texte en cache du PDF ; date du 6 février 2026 tirée des métadonnées
+    de création du PDF.
+  source: marine-tondelier-carnet-international-2026
+  publisher: Les Écologistes (site de campagne de Marine Tondelier)
+  locator:
+    kind: passage
+    value: chapitre 3 « L’Europe face à la menace russe », « La sécurité européenne »
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARTY_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: carnet de doctrine, février 2026
+  rationale:
+    interpretation: 'Saisir les avoirs russes pour soutenir l’Ukraine couvre l’énoncé, sans préciser la banque centrale.
+      Texte présenté comme la « doctrine des Écologistes » : position de parti, non transcriptible comme position
+      personnelle (le relecteur peut juger que sa publication sous « campagne de Marine Tondelier » en fait un document
+      de campagne : arbitrage humain).'
+  statedAt:
+    date: 2026-02-06
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-defense-001
+  personality: marine-tondelier
+  kind: POSITION
+  theme: defense
+  question: defense-renoncer-modernisation-dissuasion
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: 'ça ne veut pas dire que la France doit désarmer seule : nous sommes des pacifistes, pas des naïfs.'
+  speaker: Marine Tondelier
+  context: 'Publication : « Je ne souhaite pas que l’Iran se dote de la bombe nucléaire car nous sommes pour la
+    non-prolifération des armes atomiques. C’est une position historique des Ecologistes, mais […] »'
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique de Bluesky
+    (sans connexion).
+  source: marine-tondelier-bsky-3lsgai2gpj22g
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3lsgai2gpj22g
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: juin 2025
+  rationale:
+    interpretation: 'Elle refuse un désarmement nucléaire unilatéral de la France : opposée à y renoncer, sans rien
+      dire de la modernisation de la dissuasion. Opposition déduite, plus étroite que l’énoncé. Valeur suggérée
+      : −1.'
+  statedAt:
+    date: 2025-06-25
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-democratie-001
+  personality: marine-tondelier
+  kind: POSITION
+  theme: democratie
+  question: democratie-referendum-politique-immigration
+  qualification: EXPLICIT_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: 'je suis soulagée : on a échappé à un référendum sur l''immigration.'
+  speaker: Marine Tondelier
+  context: 'Réaction à l’entretien télévisé d’Emmanuel Macron (#Macron20h10) : « Cette interview vendue à grand
+    renfort de com est un pétard mouillé. Je n’ai rien appris mais […] »'
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique de Bluesky
+    (sans connexion).
+  source: marine-tondelier-bsky-3lp3hhazer22l
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3lp3hhazer22l
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: mai 2025, entretien télévisé d’Emmanuel Macron
+  rationale:
+    interpretation: 'Elle se dit soulagée qu’aucun référendum sur l’immigration n’ait été annoncé : rejet explicite
+      de l’objet même de l’énoncé. Valeur suggérée : −2 (−1 si le relecteur tient ce soulagement pour une réaction
+      de circonstance).'
+  statedAt:
+    date: 2025-05-13
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-economie-001
+  personality: marine-tondelier
+  kind: POSITION
+  theme: economie
+  question: economie-reduire-nombre-fonctionnaires
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: contrairement aux politiques de droite, nous n'avons jamais demandé moins de fonctionnaires.
+  speaker: Marine Tondelier
+  context: Suite de publications du 18 octobre 2026 après un échange avec Sonia Mabrouk sur les 13 000 postes supprimés
+    dans les forces de l’ordre. Le 12 novembre 2026, elle critique aussi ceux qui « misent sur l’IA pour réduire
+    le nombre de fonctionnaires ».
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique de Bluesky
+    (sans connexion).
+  source: marine-tondelier-bsky-3my6e5epfy22y
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3my6e5epfy22y
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: 'Elle oppose sa ligne (« nous ») à la droite en disant n’avoir jamais demandé moins de fonctionnaires
+      : opposition à leur diminution, formulée comme un constat et non comme une mesure du prochain quinquennat.
+      Valeur suggérée : −1.'
+  statedAt:
+    date: 2026-10-18
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-economie-002
+  personality: marine-tondelier
+  kind: POSITION
+  theme: economie
+  question: economie-supprimer-agences-etat
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Tribune collective pour défendre ces 3 agences indispensables
+  speaker: Marine Tondelier
+  context: 'Publication : « La droite et l’extrême droite peuvent s’en prendre autant qu’elles veulent à l’ADEME,
+    à l’OFB et à l’Agence bio, ça ne sauvera ni l’agriculture française ni les comptes publics. » Le 25 novembre
+    2025, elle s’est dite « alarmé[e] » par les attaques contre les agences de l’État en charge de l’environnement.'
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique de Bluesky
+    (sans connexion).
+  source: marine-tondelier-bsky-3lgxtprfx7s2q
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3lgxtprfx7s2q
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: janvier 2025, offensive contre l’ADEME, l’OFB et l’Agence bio
+  rationale:
+    interpretation: 'Elle défend comme « indispensables » trois agences visées par des suppressions (ADEME, OFB,
+      Agence bio) : opposition limitée à ces agences environnementales, sans position sur les agences et opérateurs
+      en général. Valeur suggérée : −1.'
+  statedAt:
+    date: 2025-01-30
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-economie-003
+  personality: marine-tondelier
+  kind: POSITION
+  theme: economie
+  question: economie-privatiser-audiovisuel-public
+  qualification: EXPLICIT_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: veut supprimer le CNC et privatiser l'audiovisuel public, c'est l'ensemble du cinéma français qui affronte
+    une menace existentielle.
+  speaker: Marine Tondelier
+  context: 'Billet « Retour de Cannes » : « Et face à l’extrême droite, qui dans la lignée du rapport Alloncle,
+    veut supprimer le CNC et privatiser l’audiovisuel public… »'
+  verificationNotes: Citation retrouvée mot pour mot dans le texte en cache de la source enregistrée.
+  source: marine-tondelier-blog-cannes-2026-05
+  publisher: Blog de Marine Tondelier
+  locator:
+    kind: passage
+    value: paragraphe « De retour de Cannes… »
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: 'La privatisation de l’audiovisuel public, attribuée à l’extrême droite, est présentée comme
+      une menace existentielle : opposition explicite. Confortée par sa publication du 27 avril 2026 (« L’audiovisuel
+      public est un trésor de diversité à préserver »). Valeur suggérée : −2.'
+  statedAt:
+    date: 2026-05-17
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-economie-004
+  personality: marine-tondelier
+  kind: POSITION
+  theme: economie
+  question: economie-nationaliser-arcelormittal
+  qualification: EXPLICIT_SUPPORT
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Il ne peut plus y avoir d’aide sans conditions. Et je suis pour la renationalisation.
+  speaker: Marine Tondelier
+  context: 'Publication : « Entre 2013 et 2023, ArcelorMittal a reçu 392 millions d’euros de subventions. Aujourd’hui,
+    636 personnes sont licenciées et des territoires entiers sont dévastés. […] »'
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique de Bluesky
+    (sans connexion).
+  source: marine-tondelier-bsky-3lnt53uqtwk2m
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3lnt53uqtwk2m
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: avril–mai 2025, plan de suppressions de postes d’ArcelorMittal
+  rationale:
+    interpretation: 'Publication consacrée à ArcelorMittal : « je suis pour la renationalisation » couvre l’énoncé.
+      Le 13 mai 2025 elle la conditionne à une délocalisation (« Si l’entreprise délocalise […] l’Etat doit renationaliser
+      ») et le 1er mai elle cosigne une « entrée de l’Etat au capital ». Aucun recul trouvé ensuite. Valeur suggérée
+      : +2 (+1 si le relecteur tient compte de la version conditionnelle).'
+  statedAt:
+    date: 2025-04-27
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-fiscalite-001
+  personality: marine-tondelier
+  kind: POSITION
+  theme: fiscalite
+  question: fiscalite-supprimer-impots-production
+  qualification: QUALIFIED_OPPOSITION
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Rétablir la CVAE (Cotisation sur la Valeur Ajoutée des Entreprises) pour un financement autonome des collectivités
+    locales.
+  speaker: Les Écologistes
+  context: Programme « Pour une prospérité écologique » des Écologistes (juillet 2026).
+  verificationNotes: Citation retrouvée mot pour mot dans le texte en cache de la source enregistrée.
+  source: marine-tondelier-programme-ecologistes-2026
+  publisher: Les Écologistes
+  locator:
+    kind: passage
+    value: proposition sur le financement des régions, point 3/
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARTY_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: programme des Écologistes, juillet 2026
+  rationale:
+    interpretation: 'Le parti veut rétablir un impôt de production supprimé : contraire à l’énoncé, pour la seule
+      CVAE. Position de parti, aucune reprise personnelle trouvée : non transcriptible.'
+  statedAt:
+    date: 2026-07
+    precision: month
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-candidature-002
+  personality: marine-tondelier
+  kind: CANDIDACY
+  candidacyStatus: DECLARED
+  quoteStatus: VERIFIED_QUOTE
+  quote: Nos discussions avec la France insoumise ont abouti à un accord de coalition autour de la candidature de
+    Jean-Luc Mélenchon.  C'est l'option que je soutiendrai lors du vote des militant·es de notre mouvement en décembre.
+  speaker: Marine Tondelier
+  context: 'Annonce du protocole avec LFI. La candidature propre de Marine Tondelier est suspendue au vote des adhérents
+    (10–13 décembre 2026), non clos à la date de vérification : le statut reste DECLARED tant que le vote n’a pas
+    eu lieu.'
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique de Bluesky
+    (sans connexion).
+  source: marine-tondelier-bsky-3n3klxg34o22b
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3n3klxg34o22b
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: vote interne des Écologistes, 10–13 décembre 2026
+  rationale:
+    temporalRelevance: Propos de moins de deux semaines.
+  statedAt:
+    date: 2026-11-30
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-a
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: marine-tondelier-immigration-003
+  personality: marine-tondelier
+  kind: POSITION
+  theme: immigration
+  question: immigration-denoncer-accord-franco-algerien-1968
+  qualification: EXPLICIT_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Le RN vient de faire voter une résolution d'un racisme totalement décomplexé.
+  speaker: Marine Tondelier
+  context: 'Publication du jour du vote : elle cite le message de la députée Sabrina Sebaihi annonçant
+    que le RN a fait adopter, à 185 voix contre 184, la dénonciation de l’accord de 1968 entre la France
+    et l’Algérie.'
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique
+    de Bluesky (sans connexion).
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-vote-de-la-resol
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3m4fzwddsjc2w
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: mandat de secrétaire nationale des Écologistes et précampagne 2027
+  rationale:
+    interpretation: 'La résolution visée, identifiée par la publication citée, est celle qui demande de
+      dénoncer l’accord de 1968 : elle la qualifie de racisme décomplexé, ce qui rejette la mesure de
+      l’énoncé dans son ensemble. Valeur suggérée : -2 (-1 défendable si le relecteur exige que l’accord
+      soit nommé dans ses propres mots).'
+    quote: L’objet de la résolution n’est pas nommé dans sa propre phrase mais dans la publication qu’elle
+      cite ; contexte recoupé avec le compte rendu de LCP sur le vote du 30 octobre 2025.
+  statedAt:
+    date: 2025-10-30
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: marine-tondelier-immigration-004
+  personality: marine-tondelier
+  kind: POSITION
+  theme: immigration
+  question: immigration-amende-sejour-irregulier
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Bravo @leabalage.bsky.social de dire toute l'indignité du RN, qui voulait rétablir le délit de
+    séjour irrégulier et criminaliser les étrangers. Elle a donné la plus belle image de notre groupe
+    parlementaire. Et grâce à la gauche et aux écologistes, nous avons fait échec à cet énième texte raciste.
+  speaker: Marine Tondelier
+  context: Publication saluant l’échec, à l’Assemblée nationale le 30 octobre 2025, de la proposition
+    de loi du RN rétablissant le délit de séjour irrégulier. D’après les comptes rendus de presse, ce
+    délit était puni d’une amende de 3 750 euros.
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique
+    de Bluesky (sans connexion).
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-echec-du-retabli
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3m4idmbtixc2t
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: mandat de secrétaire nationale des Écologistes et précampagne 2027
+  rationale:
+    interpretation: 'Elle approuve le rejet d’un texte qui sanctionnait le séjour irrégulier par une amende
+      délictuelle et le juge raciste. Opposition à la pénalisation ; sa phrase ne mentionne pas l’amende
+      elle-même et ne se prononce pas sur une sanction administrative. Valeur suggérée : -1.'
+  statedAt:
+    date: 2025-10-31
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: marine-tondelier-immigration-005
+  personality: marine-tondelier
+  kind: POSITION
+  theme: immigration
+  question: immigration-prestations-duree-residence
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Je ne suis pas étonnée que ce budget aille au RN, puisqu'il contient la préférence nationale.
+  speaker: Marine Tondelier
+  context: Publication sur le budget 2027. Le projet de financement de la sécurité sociale présenté le
+    1er octobre 2026 instaure un délai de carence d’un an avant l’accès de certains étrangers aux allocations
+    familiales et aux APL (LCP).
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique
+    de Bluesky (sans connexion).
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-preference-natio
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3n4bdqn36qc2n
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: mandat de secrétaire nationale des Écologistes et précampagne 2027
+  rationale:
+    interpretation: 'Elle rejette la « préférence nationale » contenue dans le budget et en fait un motif
+      de censure. Le lien avec le délai de résidence exigé pour des prestations non contributives est
+      établi par le contexte, pas par sa phrase, et le délai du budget (un an) est plus court que celui
+      de l’énoncé (cinq ans), d’où QUALIFIED_OPPOSITION. Valeur suggérée : -1.'
+    quote: La mesure visée par « préférence nationale » est déduite du contexte budgétaire ; à contrôler
+      par le relecteur.
+  statedAt:
+    date: 2026-12-09
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: marine-tondelier-immigration-006
+  personality: marine-tondelier
+  kind: POSITION
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: En instillant le poison xénophobe de la préférence nationale, en remettant en cause le droit
+    du sol, il bafoue les principes d'égalité et de non-discrimination, socle de notre démocratie fraternelle.
+  speaker: Marine Tondelier
+  context: Appel publié par L’Humanité contre la loi immigration de décembre 2023, signé entre autres
+    par « Marine Tondelier Secrétaire nationale des Écologistes-EELV » ; elle annonce sa signature sur
+    Bluesky le 21 décembre 2023.
+  verificationNotes: Phrase et signature retrouvées dans le texte en cache de la page, librement consultable.
+  source: marine-tondelier-appel-monsieur-le-president-ne-promulguez-pas-la-loi-immigra
+  publisher: L’Humanité (appel à l’initiative du journal)
+  locator:
+    kind: passage
+    value: texte de l’appel, deuxième paragraphe ; signature dans la liste des 150 premiers signataires
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: MEDIUM
+  temporalRelevance: DATED
+  period: mandat de secrétaire nationale des Écologistes et précampagne 2027
+  rationale:
+    interpretation: 'L’appel signé rejette le principe de préférence nationale au nom de l’égalité et
+      de la non-discrimination ; la priorité aux Français pour le logement social est une application
+      de ce principe, mais le texte ne nomme pas le logement social : opposition déduite d’un engagement
+      contraire. Valeur suggérée : -1.'
+    attribution: Texte collectif qu’elle a personnellement signé et relayé ; elle n’en est pas l’autrice,
+      d’où la confiance MEDIUM.
+  statedAt:
+    date: 2023-12-20
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: marine-tondelier-justice-001
+  personality: marine-tondelier
+  kind: POSITION
+  theme: justice
+  question: justice-sanction-financiere-parents
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: J'ai toujours détesté les leçons de morale de Gabriel Attal sur les parents qui s'occuperaient
+    mal de leurs enfants. C'est facile quand on a grandi dans les beaux quartiers parisiens de dire qu'il
+    faut couper les allocations familiales aux parents dont la vie est plus difficile.
+  speaker: Marine Tondelier
+  context: Publication répondant à Gabriel Attal pendant le mouvement lycéen et les violences d’octobre
+    2026.
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique
+    de Bluesky (sans connexion).
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-allocations-fami
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3mxufjaml5225
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: mandat de secrétaire nationale des Écologistes et précampagne 2027
+  rationale:
+    interpretation: 'Elle rejette la suppression des allocations familiales aux parents visés, forme de
+      sanction financière : opposition nette mais limitée à cet instrument et formulée en réaction à un
+      adversaire. Valeur suggérée : -1.'
+  statedAt:
+    date: 2026-10-14
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: marine-tondelier-justice-002
+  personality: marine-tondelier
+  kind: POSITION
+  theme: justice
+  question: justice-sanction-financiere-parents
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Je pense que c'est une très mauvaise manière d'amener le débat
+  speaker: Marine Tondelier
+  context: 'Émission « Audition publique » (Public Sénat, LCP, Le Figaro Live) pendant les émeutes de
+    2023 : le gouvernement rappelle que la responsabilité des parents de mineurs peut être engagée. L’article
+    rapporte aussi qu’elle juge que des peines prononcées contre des parents en difficulté seraient «
+    une double peine ».'
+  verificationNotes: Citation retrouvée mot pour mot dans le texte en cache de l’article ; émission non
+    écoutée.
+  source: marine-tondelier-responsabilite-des-parents-marine-tondelier-eelv-se-dit-inqu
+  publisher: Public Sénat
+  locator:
+    kind: paragraph
+    value: 2, réponse à l’émission Audition publique du 3 juillet 2023
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: émeutes de juillet 2023
+  rationale:
+    interpretation: 'Elle récuse la mise en cause des parents et les peines contre des parents en difficulté
+      ; les sanctions financières ne sont pas nommées dans les citations. Valeur suggérée : -1.'
+  statedAt:
+    date: 2023-07-03
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: marine-tondelier-societe-001
+  personality: marine-tondelier
+  kind: POSITION
+  theme: societe
+  question: societe-signes-religieux-competitions-sportives
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Certains ministres sont obsédés par la laïcité, mais toujours pour cibler une seule religion
+    (l'islam) et un seul genre (les femmes). Ils mettent les drapeaux en berne pour le pape, mais ils
+    interdisent aux femmes voilées les compétitions sportives. Deux poids, deux mesures.
+  speaker: Marine Tondelier
+  context: Publication visant les ministres favorables à l’interdiction du voile dans les compétitions
+    sportives.
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique
+    de Bluesky (sans connexion).
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-interdiction-des
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3lnskuaf5cc2w
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: mandat de secrétaire nationale des Écologistes et précampagne 2027
+  rationale:
+    interpretation: 'Elle dénonce l’interdiction des compétitions aux femmes voilées comme un deux poids
+      deux mesures : opposition explicite à l’interdiction visant le voile, signe religieux au cœur du
+      débat, mais sa phrase ne traite pas les autres signes, donc la portée est plus étroite que l’énoncé.
+      Valeur suggérée : -1 (-2 défendable au vu de societe-002 et de sa conception de la laïcité).'
+  statedAt:
+    date: 2025-04-27
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: marine-tondelier-societe-002
+  personality: marine-tondelier
+  kind: POSITION
+  theme: societe
+  question: societe-signes-religieux-competitions-sportives
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: Bruno Retailleau et Gérald Darmanin ne comprennent rien à la laïcité, mais ils ont décidé que
+    dans le contexte actuel, exclure des femmes du sport était une priorité. Je plains les ministres qui
+    doivent se coucher devant cette ligne islamophobe.
+  speaker: Marine Tondelier
+  context: 'Publication citant l’article de Libération « Voile dans le sport : François Bayrou recadre
+    les ministres opposés à l’interdiction ».'
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique
+    de Bluesky (sans connexion).
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-voile-dans-le-sp
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3lkppiuco6c2w
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: mandat de secrétaire nationale des Écologistes et précampagne 2027
+  rationale:
+    interpretation: 'Elle assimile l’interdiction du voile dans le sport à une exclusion des femmes, inspirée
+      par une ligne islamophobe ; le voile seul est visé. Valeur suggérée : -1.'
+  statedAt:
+    date: 2025-03-19
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: marine-tondelier-societe-003
+  personality: marine-tondelier
+  kind: POSITION
+  theme: societe
+  question: societe-uniforme-ecole-publique
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: 'Rabotage du Pass culture, Parcoursup, Service national universel, uniforme à l''école : les
+    16-17 ans sont victimes d''un tas de politiques car ils ne peuvent pas voter.'
+  speaker: Marine Tondelier
+  context: Fil en faveur du droit de vote à 16 ans ; la phrase complète commence par « Je suis pour le
+    droit de vote à 16 ans à toutes les élections ! ».
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique
+    de Bluesky (sans connexion).
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-droit-de-vote-a
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3lnf7mtskec27
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: mandat de secrétaire nationale des Écologistes et précampagne 2027
+  rationale:
+    interpretation: 'Elle range l’uniforme à l’école parmi les politiques dont les jeunes sont « victimes
+      » : opposition claire mais incidente, sans argumentation propre ni mention de l’obligation. Valeur
+      suggérée : -1.'
+  statedAt:
+    date: 2025-04-22
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: marine-tondelier-societe-004
+  personality: marine-tondelier
+  kind: POSITION
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: 'Vous pensez être bien plus vertueux que Bruno Retailleau, mais la vérité, c''est que ce qui
+    vous différencie est aussi épais que le bilan écologique d''Emmanuel Macron : soit même pas l''épaisseur
+    du voile que vous voulez commencer à interdire dans l''espace public.'
+  speaker: Marine Tondelier
+  context: Fil adressé à Gabriel Attal, dont le parti Renaissance avait proposé en mai 2025 d’interdire
+    le voile dans l’espace public aux mineures de moins de 15 ans (Public Sénat, 21 mai 2025).
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique
+    de Bluesky (sans connexion).
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-voile-dans-l-esp
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3ltjk6qcp4k26
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: mandat de secrétaire nationale des Écologistes et précampagne 2027
+  rationale:
+    interpretation: 'Elle reproche à Attal de vouloir « commencer à interdire » le voile dans l’espace
+      public et le rapproche de Bruno Retailleau : rejet de la mesure proposée pour les mineures de moins
+      de 15 ans, mais en incise d’un propos sur l’écologie et sans nommer les mineures. Valeur suggérée
+      : -1.'
+    quote: La mesure visée est identifiée par le contexte (proposition Renaissance sur les moins de 15
+      ans).
+  statedAt:
+    date: 2025-07-09
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+- id: marine-tondelier-transport-001
+  personality: marine-tondelier
+  kind: POSITION
+  theme: transport
+  question: transport-subventionner-fret-ferroviaire
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: À l'ère de la transition énergétique, le développement du fret ferroviaire devrait être une priorité
+    absolue.
+  speaker: Marine Tondelier
+  context: Publication de soutien à l’appel des cheminots contre le démantèlement de Fret SNCF (tribune
+    de Marianne citée, réservée aux abonnés et non lue). Elle avait déjà signé pour EELV, en mai 2023,
+    un appel contre la liquidation de Fret SNCF demandant un pôle public de transport.
+  verificationNotes: Texte retrouvé mot pour mot dans le texte en cache, lui-même copié de l’API publique
+    de Bluesky (sans connexion).
+  source: marine-tondelier-publication-de-marine-tondelier-sur-bluesky-developpement-du
+  publisher: Compte Bluesky de Marine Tondelier (identifiant marinetondelier.fr, vérifié par nom de domaine)
+  locator:
+    kind: paragraph
+    value: publication 3lclafmvhok2j
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: mandat de secrétaire nationale des Écologistes et précampagne 2027
+  rationale:
+    interpretation: 'Elle veut que le développement du fret ferroviaire soit une priorité absolue, ce
+      qui va dans le sens d’un soutien public, sans nommer de subvention ni la concurrence avec la route.
+      Valeur suggérée : +1.'
+  statedAt:
+    date: 2024-12-05
+    precision: day
+  researchedAt: 2026-12-12
+  verifiedAt: 2026-12-12
+  journal: 2026-12-12-coeur-marine-tondelier-lot-4-b
+  createdAt: 2026-12-12
+  updatedAt: 2026-12-12
+
+- id: marine-tondelier-defense-002
+  personality: marine-tondelier
+  kind: POSITION
+  theme: defense
+  question: defense-renoncer-modernisation-dissuasion
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: en tant que membre observateur, sans s'engager à un désarmement unilatéral.
+  speaker: Marine Tondelier
+  context: 'Programme des Écologistes (2026), volet défense : initiative de désarmement multilatéral avec
+    le Royaume-Uni, participation au TIAN comme observateur, extension envisagée de la garantie nucléaire
+    française, décision d''emploi conservée et nombre d''ogives limité au strict nécessaire.'
+  verificationNotes: Fragment retrouvé dans le texte en cache de la source déjà enregistrée. Aucune mention
+    de la modernisation de l'arsenal.
+  source: marine-tondelier-programme-ecologistes-2026
+  publisher: Les Écologistes
+  locator:
+    kind: passage
+    value: chapitre 61, mesure 4
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PARTY_POSITION
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: 'Maintien d''une dissuasion (ogives strictement nécessaires) et refus du désarmement
+      unilatéral ; la modernisation n''est pas abordée. Programme de parti. Valeur suggérée : aucune (parti)
+      ; -1 si traité comme programme de candidate, comme pour defense-armes-ukraine.'
+  statedAt:
+    date: 2026-07
+    precision: month
+  researchedAt: 2026-12-13
+  verifiedAt: 2026-12-13
+  journal: 2026-12-13-coeur-lot-5-c
+  createdAt: 2026-12-13
+  updatedAt: 2026-12-13
+
+- id: marine-tondelier-candidature-003
+  personality: marine-tondelier
+  kind: CANDIDACY
+  candidacyStatus: WITHDRAWN
+  journal: 2026-12-13-tondelier-statut-candidature
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Je quitte la course à l'Élysée, pas le débat présidentiel."
+  speaker: Marine Tondelier
+  context: >-
+    Publication Bluesky du 13 décembre 2026 (10 h 34 UTC), après le vote des militants écologistes. La
+    publication commence par : « Aujourd'hui, les Ecologistes ont décidé de rejoindre la coalition
+    autour de la candidature de Jean-Luc Mélenchon. » Désistement au profit de cette candidature.
+  verificationNotes: >-
+    Texte relevé le 2026-12-13 sur l'interface publique de Bluesky (compte marinetondelier.fr) et
+    enregistré avec --from-file. Résultat du vote rapporté par le direct de franceinfo du même jour
+    (accord approuvé à 67 %, participation de 75 % selon le parti).
+  source: marine-tondelier-renoncement-candidature
+  publisher: "Bluesky (compte de Marine Tondelier)"
+  locator: { kind: passage, value: "publication 3n4k7w2feb22h" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: "Publication du compte de l'intéressée."
+    attribution: "Première personne."
+    temporalRelevance: "Jour du résultat du vote."
+  statedAt: { date: 2026-12-13, precision: day }
+  researchedAt: 2026-12-13
+  verifiedAt: 2026-12-13
+  createdAt: 2026-12-13
+  updatedAt: 2026-12-13

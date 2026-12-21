@@ -1,0 +1,399 @@
+# Journal de mission (spec 008 ; banque cœur 010, T018) — Dominique de Villepin, lot 4.
+id: 2026-12-12-coeur-dominique-de-villepin-lot-4
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, lot 4 (T018), personnalité dominique-de-villepin : chercher des preuves nouvelles et plus directes
+  sur 11 paires cœur ouvertes, deux sens de polarité, sans rejouer les requêtes des journaux antérieurs ; aucune écriture dans positions/, questions/, candidates.yaml,
+  personnalites.yaml ni signalements.yaml ; pas de commit.'
+startedAt: 2026-12-12
+completedAt: 2026-12-12
+state: completed
+scope:
+  personalities:
+  - dominique-de-villepin
+  themes:
+  - agriculture
+  - economie
+  - energie
+  - fiscalite
+  - institutions
+  - international
+  - securite
+  - societe
+  - transport
+  - travail
+  questions:
+  - agriculture-alleger-normes-agricoles
+  - agriculture-prix-plancher-agricoles
+  - economie-accords-libre-echange
+  - energie-nouveaux-reacteurs-au-dela-epr2
+  - fiscalite-reduire-droits-succession
+  - institutions-competences-retour-etat-v2
+  - international-renegocier-traites-competences
+  - securite-hausse-effectifs-police
+  - societe-interdire-voile-mineures-espace-public
+  - transport-subventionner-fret-ferroviaire
+  - travail-retraite-au-dela-64-ans
+queries:
+- at: 2026-12-12
+  query: 'Lecture du corpus : questions (10 thèmes), registre de sources, preuves de dominique-de-villepin, journaux 2026-12-05-ajout et 2026-12-06 lot-2-a
+    à -d'
+  category: EXISTING_CORPUS
+  tool: read
+- at: 2026-12-12
+  query: 'Recherche de mots dans les 82 textes en cache des sources Villepin : recentralis|transfert à l''État ; 64 ans|abrog|âge légal ; Mercosur|libre-échange|accords
+    commerciaux ; ferroviaire|fret ; réacteur|EPR ; surtransposition|prix planchers ; gendarm|policiers|douaniers|10 000 ; traités|subsidiarité ; compétences'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: 2026-12-12
+  query: Villepin "retraite à 65 ans" OR "au-delà de 64 ans" refuse entretien candidat décembre 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin invité matinale décembre 2026 candidat retraites âge légal policiers agriculteurs Mercosur
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin Mercosur "accords de libre-échange" opposé UE nouveaux accords Inde Australie 2026 Villepin déclare
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: lafrancehumaniste.fr chronique décembre 2026 Dominique de Villepin agriculture retraites police nucléaire
+  category: PERSONAL_SITE
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin 2023 réforme des retraites "64 ans" "injuste" entretien Villepin déclare âge légal
+  category: HISTORICAL_ARCHIVES
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin grand entretien LCI Rochebin 10 décembre 2026 déclarations voile retraites police nucléaire
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin BFMTV décembre 2026 candidat Lisnard fonctionnaires policiers héritage successions
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin "policiers" "recruter" OR "effectifs" sécurité candidat présidentielle 2027 gendarmes supplémentaires annonce
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin nucléaire "EPR2" "au-delà" nouveaux réacteurs relance candidat 2026 entretien mix électrique
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin héritage "droits de succession" entretien radio 2026 "transmettre" alléger ou taxer les gros héritages
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin Salon de l'agriculture 2026 agriculteurs normes "prix plancher" déclaration Villepin
+  category: SPEECHES_PRESS_CONFERENCES
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin voile "mineures" LCI septembre 2026 Le Figaro OR franceinfo OR HuffPost Villepin "voile dans l'espace public"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin RMC "Grandes Gueules" juin 2025 voile fillettes interdiction "je suis contre" abaya Villepin
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin Le Pen interdiction du voile septembre 2026 "Villepin" "amende" voile rue TF1info OR BFMTV citation
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin interdiction du voile aux moins de 15 ans Attal Villepin réaction "espace public" enfants 2025 opposé
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin janvier 2023 retraite à 64 ans "réforme injuste" France Inter Villepin opposé au report de l'âge
+  category: HISTORICAL_ARCHIVES
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin "travailler plus longtemps" OR "65 ans" refus entretien 2025 2026 retraites Villepin "pas reculer l'âge"
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin France Inter 24 juin 2025 "abroger" 64 ans "Je crois qu'il faut" matinale Villepin retraite citation Le Parisien franceinfo
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin agriculture discours 2026 agriculteurs "normes" "surtransposition" Villepin candidat entretien La France agricole OR Terre-net
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin "Terre-net" OR "La France Agricole" OR "Réussir" Villepin entretien agriculture prix garantis revenu 2027
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin traités européens "renégocier" 2026 entretien "révision des traités" Villepin Europe compétences nations
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin fret ferroviaire entretien 2026 "fret" camions "aide" rail Villepin Ville Rail Transports
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin décentralisation entretien 2026 "compétence" "revenir à l'État" école santé logement Villepin recentraliser
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin "libre-échange" interview 2026 "Europe" "accords commerciaux" protection préférence européenne Villepin France Inter Mercosur
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin "abrogation" réforme des retraites "je souhaite" OR "il faut abroger" Villepin citation 2025 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin mars 2023 réforme des retraites 49.3 entretien "report de l'âge" Villepin critique 64 ans BFMTV franceinfo
+  category: HISTORICAL_ARCHIVES
+  tool: web_search
+- at: 2026-12-12
+  query: '"Villepin" France Inter juin 2025 retraites "abroger" "cette réforme" Villepin "je l''abrogerais" OR "il faudra revenir" radiofrance'
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin LCI septembre 2026 "droits de succession" "augmenter" Zucman ISF Villepin propos héritage
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin RTL "Journal inattendu" 5 décembre 2026 Villepin déclare police gendarmerie nucléaire agriculteurs
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin réaction annonce Macron huit réacteurs EPR2 8 décembre 2026 Villepin nucléaire
+  category: PRESS_AGENCIES
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin décembre 2025 retraites abrogation 64 ans déclaration "Villepin" "je suis pour l'abrogation"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin campagne décembre 2026 déplacement agriculteurs Villepin "les agriculteurs" "normes" annonce candidat ferme
+  category: REGIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin audition OR tribune "Union européenne" "moins de compétences" OR "subsidiarité" Villepin 2026 rendre aux États
+  category: SPEECHES_PRESS_CONFERENCES
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin police de proximité "plus de policiers sur le terrain" interview 2026 recrutement magistrats enquêteurs Villepin
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin "nouveaux réacteurs" OR "petits réacteurs" Villepin 2025 interview industrie électricité nucléaire "nous devons construire"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Dominique de Villepin entretien décembre 2026 candidat agriculture nucléaire retraites police (domaines ouest-france, lcp, publicsenat, franceinfo,
+    europe1)
+  category: REGIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin lafrancehumaniste "France 2027" agriculture "prix garantis" OR "prix planchers" communiqué salon Villepin revenu paysans 2026 annonce
+    (presse agricole)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: 2026-12-12
+  query: Villepin "Conversation française" LCP Désérable héritage "beaucoup plus progressif" territoire école "Villepin"
+  category: TV_RADIO_DEBATES
+  tool: web_search
+- at: 2026-12-12
+  query: franceinfo "8h30" Villepin 2026 entretien intégral "Dominique de Villepin" Europe Mercosur "les traités" police nucléaire verbatim (domaines franceinfo,
+    publicsenat, lcp, europe1, vie-publique)
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: 2026-12-12
+  query: villepin.fr (accueil de campagne, texte brut) ; lafrancehumaniste.fr/chroniques.html et rss.xml (403, non relancés)
+  category: CAMPAIGN_SITE
+  tool: curl
+categoriesExplored:
+- CAMPAIGN_SITE
+- EXISTING_CORPUS
+- FULL_INTERVIEWS
+- HISTORICAL_ARCHIVES
+- NATIONAL_MEDIA
+- PERSONAL_SITE
+- PRESS_AGENCIES
+- REGIONAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+- SPEECHES_PRESS_CONFERENCES
+- TV_RADIO_DEBATES
+categoriesNotExplored:
+- category: SOCIAL_MEDIA
+  reason: Accès sous authentification (X, TikTok, Facebook) non tenté
+- category: ORIGINAL_VIDEOS
+  reason: Aucune lecture audible ; enregistrements non écoutés
+- category: ASSEMBLEE_NATIONALE
+  reason: Pas de mandat parlementaire en cours ; audition de 2025 déjà au corpus et relue
+exhaustive: false
+sourcesConsulted:
+- url: https://econostrum.info/traumatisme-64-ans-vision-de-villepin-retraite/
+  title: '« Sortir du traumatisme » du 64 ans : la vision de Villepin pour la retraite des Français (Econostrum, compte rendu de France Inter)'
+  outcome: retained
+  source: dominique-de-villepin-sortir-du-traumatisme-du-64-ans-la-vision-de-villepin-pour-l
+- url: https://www.lejdd.fr/politique/je-ne-suis-pas-couturier-dominique-de-villepin-ne-voit-pas-de-probleme-au-voile-des-fillettes-159576
+  title: '« Je ne suis pas couturier » : Dominique de Villepin trouve normal que des fillettes portent le voile (JDD, échange BFMTV retranscrit)'
+  outcome: retained
+  source: dominique-de-villepin-je-ne-suis-pas-couturier-dominique-de-villepin-trouve-normal
+- url: https://www.franceinfo.fr/elections/retraites-droits-de-succession-niches-fiscales-dominique-de-villepin-presente-les-premieres-mesures-de-son-programme-pour-la-presidentielle_8296785.html
+  title: 'Retraites, droits de succession, niches fiscales : Dominique de Villepin présente les premières mesures de son programme (franceinfo)'
+  outcome: retained
+  source: dominique-de-villepin-retraites-droits-de-succession-niches-fiscales-dominique-de
+- url: https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver
+  title: 'Présidentielle 2027 : pour Dominique de Villepin, David Lisnard n''a « aucune chance d''arriver au pouvoir » (LCP, Conversation française)'
+  outcome: retained
+  source: dominique-de-villepin-presidentielle-2027-pour-dominique-de-villepin-david-lisnard
+- url: https://lafrancehumaniste.fr/chroniques.html
+  title: Index des chroniques
+  outcome: inaccessible
+  reason: 403 ; non contourné, aucune autre tentative sur ce domaine
+- url: https://lafrancehumaniste.fr/rss.xml
+  title: Flux RSS
+  outcome: inaccessible
+  reason: 403 ; non contourné
+- url: https://villepin.fr/
+  title: Site de campagne
+  outcome: rejected
+  reason: Aucune mesure nouvelle sur les 11 énoncés
+- url: https://atlantico.fr/article/pepite/dominique-de-villepin-se-positionne-pour-2027-en-proposant-d-abroger-l-age-de-64-ans-pour-le-depart-en-retraite
+  title: Atlantico
+  outcome: rejected
+  reason: Paraphrase ; sert seulement à confirmer la date du 24 juin 2025
+- url: https://www.revolutionpermanente.fr/Casse-des-retraites-De-Villepin-veut-le-retour-du-systeme-a-point-de-Macron
+  title: Révolution permanente
+  outcome: rejected
+  reason: Article d'opinion, paraphrase
+- url: https://www.senioractu.com/Le-gel-de-votre-depart-en-retraite-s-arrete-en-2028-Villepin-veut-supprimer-l-age-pivot-et-faire-contribuer-votre_a27989.html
+  title: Senioractu
+  outcome: rejected
+  reason: Paraphrase de l'entretien BFMTV du 2026-08-30
+- url: https://renseignementeconomique.fr/dominique-de-villepin-propose-de-supprimer-l-age-pivot-et-de-compter-par-trimestres
+  title: Renseignement Économique
+  outcome: rejected
+  reason: Paraphrase
+- url: https://labanque.org/actualites/villepin-sortir-age-pivot-retraite
+  title: LaBanque.org
+  outcome: rejected
+  reason: Paraphrase
+- url: https://www.lejdd.fr/politique/pour-dominique-de-villepin-le-port-du-voile-islamique-par-des-mineures-nest-pas-forcement-le-signe-dune-radicalisation-158475
+  title: JDD 2025-05-26
+  outcome: rejected
+  reason: Même échange que la source retenue ; sert à dater (25 mai) et à établir le lien avec la proposition Attal
+- url: https://www.lejdd.fr/politique/ni-couturier-ni-barbier-dominique-de-villepin-se-justifie-apres-la-polemique-sur-les-fillettes-voilees-159856
+  title: JDD 2025-07-05
+  outcome: rejected
+  reason: Confirmation ultérieure (RMC), rien de plus précis sur l'interdiction
+- url: https://www.franceinfo.fr/politique/je-ne-veux-pas-rentrer-dans-une-case-affirme-dominique-de-villepin-candidat-a-l-election-presidentielle_8296812.html
+  title: franceinfo, 20 Heures 2026-11-23
+  outcome: rejected
+  reason: Aucun des 11 énoncés abordé
+- url: https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/jordan-bardella-accuse-d-ecrits-antisemites-greve-dans-la-fonction-publique-budget-presidentielle-le-8h30-franceinfo-de-dominique-de-villepin_8192720.html
+  title: franceinfo 8h30 2026-09-29
+  outcome: rejected
+  reason: Page sans transcription
+- url: https://www.politiquematin.fr/dominique-de-villepin-lci-lisnard-fonction-publique-10-decembre-2026
+  title: PolitiqueMatin, LCI 2026-12-10
+  outcome: rejected
+  reason: Paraphrase sans citation sur les énoncés (simplification évoquée, hors champ agricole précis)
+- url: https://www.politiquematin.fr/interviews-politiques-5-decembre-2026
+  title: PolitiqueMatin, RTL 2026-12-05
+  outcome: rejected
+  reason: Paraphrase, hors énoncés
+- url: https://www.mediaterranee.com/2272026-salaires-carburant-retraites-les-propositions-de-villepin.html
+  title: Mediaterranee
+  outcome: rejected
+  reason: Reprise du programme
+- url: https://legrandcontinent.eu/fr/2026/03/06/villepin-eurogaullisme/
+  title: Piste commerce / traités
+  outcome: rejected
+  reason: Rien de nouveau par rapport aux sources déjà enregistrées
+- url: https://lhemicycle.com/en/2026/06/29/dominique-de-villepin-la-preference-nationale-ce-nest-pas-la-france/
+  title: Piste commerce / traités
+  outcome: rejected
+  reason: Rien de nouveau par rapport aux sources déjà enregistrées
+- url: https://managers.tn/2025/12/12/a-sousse-dominique-de-villepin-decrypte-un-monde-en-bascule-et-appelle-a-un-nouveau-pacte-euro-mediterraneen/
+  title: Piste commerce / traités
+  outcome: rejected
+  reason: Rien de nouveau par rapport aux sources déjà enregistrées
+- url: https://lanouvelletribune.info/2026/11/pour-dominique-de-villepin-les-divisions-des-europeens-expliquent-leur-faible-influence/
+  title: Piste commerce / traités
+  outcome: rejected
+  reason: Rien de nouveau par rapport aux sources déjà enregistrées
+- url: https://votons-2027.fr/candidats/villepin/programme/securite
+  title: Agrégateur (piste)
+  outcome: rejected
+  reason: 'Piste seulement : aucun chiffre d''effectifs couvrant l''énoncé'
+- url: https://www.civiqo.fr/presidentielle-2027/programmes/securite
+  title: Agrégateur (piste)
+  outcome: inaccessible
+  reason: '429'
+- url: https://fr.finance.yahoo.com/actualites/h%C3%A9ritage-z%C3%A9ro-imp%C3%B4t-jusqu%C3%A0-1-225911601.html
+  title: Page non consultée
+  outcome: inaccessible
+  reason: 429 ; non contourné
+- url: https://fr.finance.yahoo.com/actualites/dominique-villepin-entre-campagne-d%C3%A9fend-070523910.html
+  title: Page non consultée
+  outcome: inaccessible
+  reason: 429 ; non contourné
+- url: https://www.linfo.re/france/politique/dominique-de-villepin-favorable-a-l-abrogation-de-la-retraite-a-64-ans-en-vue-de-2027
+  title: Page non consultée
+  outcome: inaccessible
+  reason: 403 ; non contourné
+- url: https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-huit-candidats-defilent-face-a-la-presse-lfi-accuse-raphael-glucksmann-d-avoir-commis-une-faute-morale-a4aada23-bd57-4c58-be0a-09a7d4de7f2a
+  title: Page non consultée
+  outcome: inaccessible
+  reason: 403 ; non contourné
+- url: https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-pour-emerger-dominique-de-villepin-vise-la-jeunesse-4c5970a8-eeeb-11f1-abac-4b71c6510ef6
+  title: Page non consultée
+  outcome: inaccessible
+  reason: 403 ; non contourné
+- url: https://freelanceinfos.fr/dominique-de-villepin-sur-le-voile-ce-nest-pas-a-moi-dapprecier-si-le-voile-est-trop-long/
+  title: Page non consultée
+  outcome: inaccessible
+  reason: 404 ; non contourné
+evidenceAdded:
+- dominique-de-villepin-travail-006
+- dominique-de-villepin-travail-007
+- dominique-de-villepin-societe-003
+- dominique-de-villepin-agriculture-006
+- dominique-de-villepin-economie-010
+- dominique-de-villepin-international-006
+- dominique-de-villepin-fiscalite-007
+- dominique-de-villepin-fiscalite-008
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+- 'dominique-de-villepin-travail-006 : citation retrouvée dans le texte en cache'
+- 'dominique-de-villepin-travail-007 : citation retrouvée dans le texte en cache'
+- 'dominique-de-villepin-societe-003 : citation retrouvée dans le texte en cache'
+- 'dominique-de-villepin-agriculture-006 : citation retrouvée dans le texte en cache'
+- 'dominique-de-villepin-economie-010 : citation retrouvée dans le texte en cache'
+- 'dominique-de-villepin-international-006 : citation retrouvée dans le texte en cache'
+- 'dominique-de-villepin-fiscalite-007 : citation retrouvée dans le texte en cache'
+- 'dominique-de-villepin-fiscalite-008 : citation retrouvée dans le texte en cache'
+toVerify:
+- 'travail-007 : audio de France Inter du 2025-06-24 non écouté ; l''article date l''entretien du 23'
+- 'societe-003 : vidéo BFMTV du 2025-05-25 non écoutée'
+- 'Position sur l''annonce du 2026-12-08 (huit EPR2 supplémentaires) : aucune réaction trouvée ; entretien LCI du 2026-12-10 sans transcription consultée'
+contradictions:
+- evidence:
+  - dominique-de-villepin-economie-010
+  - dominique-de-villepin-economie-002
+  note: 'Mercosur : avril 2025, partenariat à défendre « pied à pied » ; mars 2026, modèle d''accord qui « ne fait plus le poids ».'
+- evidence:
+  - dominique-de-villepin-agriculture-006
+  - dominique-de-villepin-agriculture-002
+  note: 'Prix planchers : condition « nécessaire » (août 2025, filières locales), puis simple ouverture de la question (février 2026).'
+- evidence:
+  - dominique-de-villepin-fiscalite-007
+  - dominique-de-villepin-fiscalite-008
+  note: 'Successions : exonération pour les familles et, au-delà, redistribution accrue (réforme mixte).'
+gaps:
+- kind: PRIMARY_INACCESSIBLE
+  personality: dominique-de-villepin
+  note: 'lafrancehumaniste.fr a répondu 403 le 2026-12-12 : chroniques postérieures au 2026-11-12 et mises à jour du programme non consultées.'
+signals: []

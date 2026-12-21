@@ -1,0 +1,45 @@
+# Journal de mission (spec 008, FR-029). Statut de candidature de Marine Tondelier après le vote des
+# militants Écologistes du 10 au 13 décembre 2026.
+id: 2026-12-13-tondelier-statut-candidature
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: >-
+  Vérifier le résultat du vote des militants Écologistes sur l'accord avec La France insoumise et, s'il
+  est confirmé, traiter le statut de candidature de Marine Tondelier (demande d'adrien, 2026-12-13).
+startedAt: 2026-12-13
+completedAt: 2026-12-13
+state: completed
+scope:
+  personalities: [marine-tondelier]
+  themes: []
+  questions: []
+queries:
+  - at: 2026-12-13
+    query: "résultat vote adhérents Les Écologistes accord LFI Mélenchon 13 décembre 2026"
+    category: NATIONAL_MEDIA
+    tool: web_search
+  - at: 2026-12-13
+    query: "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=marinetondelier.fr"
+    category: SOCIAL_MEDIA
+    tool: curl
+sourcesConsulted:
+  - url: https://bsky.app/profile/marinetondelier.fr/post/3n4k7w2feb22h
+    title: Publication de Marine Tondelier annonçant son retrait
+    outcome: retained
+    source: marine-tondelier-renoncement-candidature
+  - url: https://franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html
+    title: Direct franceinfo sur le vote des militants écologistes
+    outcome: rejected
+    reason: Secondaire ; confirme le résultat (67 %) et la participation, la publication de l'intéressée suffit au statut.
+evidenceAdded: [marine-tondelier-candidature-003]
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified: [marine-tondelier-candidature-003]
+toVerify: []
+contradictions: []
+gaps: []
+signals: []
+categoriesExplored: [NATIONAL_MEDIA, SOCIAL_MEDIA]
+exhaustive: false

@@ -1,0 +1,425 @@
+# Journal de mission (spec 008, FR-029 ; banque cœur 010, T018).
+# David Lisnard, lot 3-b de la banque cœur : 22 questions cœur ouvertes (thèmes immigration, transport, societe, agriculture, education, environnement, securite, justice, sante). Mission interrompue le 2026-12-08 (limite de recherches web), reprise et terminée le 2026-12-12.
+id: 2026-12-07-coeur-david-lisnard-lot-3-b
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, campagne lot 3 (tâche T018), personnalité david-lisnard, moitié « b » (thèmes immigration, transport, societe, agriculture, education, environnement, securite, justice, sante) : chercher une position personnelle qualifiée (propos, écrit signé, programme, vote ou amendement cosigné) ou documenter l''absence sur 22 questions cœur ouvertes ; deux sens de polarité ; au moins deux requêtes ciblées nouvelles par question ; ne pas relancer les requêtes des journaux antérieurs ; aucune écriture dans positions/, questions/, candidates, personnalites.yaml ni signalements.yaml ; pas de commit. Reprise du 2026-12-12 : traitement des 14 paires restées ouvertes et requêtes de confirmation des preuves societe-001, agriculture-001, environnement-001 et justice-001.'
+startedAt: '2026-12-08'
+completedAt: '2026-12-12'
+state: completed
+scope:
+  personalities:
+  - david-lisnard
+  themes:
+  - immigration
+  - transport
+  - societe
+  - agriculture
+  - education
+  - environnement
+  - securite
+  - justice
+  - sante
+  questions:
+  - immigration-visas-professions-qualifiees-v2
+  - immigration-voies-legales-travail-ue
+  - immigration-vote-local-etrangers-v2
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - transport-petites-lignes-maintenues
+  - transport-autoroutes-concedees-v2
+  - transport-subventionner-fret-ferroviaire
+  - transport-concurrence-ferroviaire
+  - societe-uniforme-ecole-publique
+  - societe-interdire-voile-mineures-espace-public
+  - societe-signes-religieux-competitions-sportives
+  - agriculture-pesticides-moitie-2030
+  - agriculture-prix-plancher-agricoles
+  - education-postes-baisse-demographique
+  - education-groupes-de-niveau-college
+  - environnement-taxe-carbone-importations
+  - environnement-assouplir-artificialisation
+  - securite-reconnaissance-faciale-police
+  - securite-recepisse-controles-identite
+  - justice-courtes-peines-alternatives
+  - sante-centres-sante-publics
+queries:
+- at: '2026-12-08'
+  query: 'lecture préalable : questions/{immigration,transport,societe,agriculture,education,environnement,securite,justice,sante}.yaml (énoncés des 22 questions), positions/david-lisnard.yaml (aucune position sur ces questions), sources/david-lisnard.yaml (43 sources), preuves/david-lisnard.yaml (32 preuves avant mission), journaux 2026-12-07-coeur-david-lisnard-lot-3-a, 2026-11-22-amorcage-registre, 2026-11-22-campagne-lisnard-economie et 2026-11-28-campagne-david-lisnard-lot-5'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-08'
+  query: 'recherche plein texte hors dépôt, dans les 43 textes en cache du registre de David Lisnard et dans les 114 pages FAQ et 522 articles de unenouvelleenergie.fr téléchargés par la mission -a : visa, quotas, immigration légale, droit de vote, 1968, logement social, priorité nationale, petites lignes, autoroutes, fret, ferroviaire, uniforme, voile, signes religieux, pesticides, phytosanitaires, prix plancher, groupes de niveau, taxe carbone, artificialisation, ZAN, reconnaissance faciale, récépissé, courtes peines, centres de santé'
+  category: PARTY_SITE
+  tool: python
+- at: '2026-12-08'
+  query: Lisnard visas travail professions qualifiées assouplir quotas main-d'œuvre qualifiée immigration
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Lisnard "talents" visa immigration choisie travailleurs qualifiés métiers en tension régularisation
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Lisnard Europe immigration légale travail Pacte migratoire Union européenne voies légales
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Lisnard "droit de vote" étrangers élections municipales non-Européens
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Lisnard "étrangers" "voter" "citoyenneté" naturalisation "droit de vote aux étrangers" Cannes maire réaction
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Lisnard accord franco-algérien 1968 "dénoncer" Algérie Sansal visas
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: algerie360 David Lisnard programme algériens accord 1968 visas Figaro Magazine
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Lisnard accord de 1968 Algérie "Lisnard" renégocier OR dénonciation OR "revenir sur" immigration algérienne entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Lisnard "logements sociaux" priorité Français "préférence nationale" attribution Cannes loi SRU
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Lisnard attribution logement social "priorité nationale" OR "priorité aux Français" OR "critère de nationalité" maires AMF
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: 'ouverture de https://edito.seloger.com/actualites/presidentielles/presidentielles-focus-propositions-de-david-lisnard-logement-article (19 novembre 2026, propositions logement : seule mesure d''attribution, l''exclusion des familles de délinquants ; aucune priorité de nationalité)'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: '2026-12-08'
+  query: Lisnard "petites lignes" ferroviaires TER fermeture lignes régions SNCF
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Lisnard fret ferroviaire subvention aide État SNCF Fret camions report modal
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: Lisnard ouverture à la concurrence ferroviaire SNCF privatiser trains grèves service minimum
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-08'
+  query: ouverture et enregistrement de la tribune « Quand la ministre des Sports fait du déni de prosélytisme islamiste » (7 mars 2025, unenouvelleenergie.fr) pour societe-signes-religieux-competitions-sportives
+  category: PARTY_SITE
+  tool: 'pnpm data:source fetch'
+- at: '2026-12-08'
+  query: ouverture et enregistrement de l'entretien avec Arnaud Benedetti pour La Nouvelle Revue Politique (16 avril 2026, unenouvelleenergie.fr) pour justice-courtes-peines-alternatives
+  category: PARTY_SITE
+  tool: 'pnpm data:source fetch'
+- at: '2026-12-08'
+  query: 'relecture ciblée des textes en cache déjà enregistrés : programme immigration (quotas, accord de 1968, prestations non contributives), programme volet 2 (quotas d''immigration légale), programme agriculture et carnet thématique (phytosanitaires), fac-similé de La Lettre du Made in France (loi ZAN)'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-12'
+  query: Lisnard "voies légales" OR "immigration légale" Europe travailleurs Union européenne politique migratoire européenne position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard "petites lignes" train ruralité désenclavement gares SNCF entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard autoroutes péages concessions Vinci Eiffage Sanef fin des concessions 2032 nationalisation
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard SNCF monopole concurrence privé opérateurs ferroviaires statut cheminots réforme
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard "autoroutes" concession privée OR "service public" OR "péages" entretien candidat Nouvelle Énergie transports
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard "fret" ferroviaire OR "ferroutage" OR "transport routier" camionneurs écotaxe candidat 2027
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard "uniforme" école élèves tenue obligatoire OR "tenue unique" OR "blouse" collège lycée
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard voile mineures espace public interdire fillettes OR "jeunes filles" OR "moins de 18 ans" loi
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard abaya burkini voile interdiction "espace public" position candidat islamisme proposition de loi voile
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard "prix plancher" OR "prix minimum" OR "prix garantis" agriculteurs Egalim rémunération agricole
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard agriculteurs "revenu" "prix" loi Egalim échec "clauses miroirs" Mercosur Salon de l'agriculture 2026 déclaration
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard uniforme à l'école "uniforme" Cannes écoles élèves expérimentation maire
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard enseignants nombre de postes baisse démographique effectifs élèves suppression de postes Éducation nationale
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard fonctionnaires enseignants "non-remplacement" OR "suppression de postes" OR "réduire le nombre de fonctionnaires" école
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard "groupes de niveau" OR "classes de niveau" collège français mathématiques Attal choc des savoirs
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard collège unique "collège" orientation niveau élèves filières apprentissage dès la 5e réforme école programme éducation Nouvelle Énergie
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard "ajustement carbone aux frontières" OR "taxe carbone aux frontières" OR "MACF" importations Europe industrie
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard "écologie" "carbone" importations "distorsions de concurrence" taxe entreprises émissions Grand entretien de l'écologie
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard "reconnaissance faciale" police vidéoprotection Cannes intelligence artificielle sécurité
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard "vidéoprotection" "intelligence artificielle" caméras algorithmiques JO identification biométrique espace public police municipale
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard "récépissé" contrôles d'identité police discriminations contrôle au faciès
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard contrôles d'identité police "traçabilité" OR "attestation" OR "caméras-piétons" confiance police population
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard "centres de santé" médecins salariés déserts médicaux collectivités maires salariat médecins Cannes
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard médecine libérale "centre de santé" OR "maisons de santé" déserts médicaux département hôpital public médecins salariés position candidat
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard voile sport sportives interdiction proposition de loi Savin compétitions signes religieux Sénat Lisnard soutient
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard pesticides "Duplomb" OR "acétamipride" OR "Ecophyto" réduction usage phytosanitaires agriculteurs position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard ZAN "zéro artificialisation nette" assouplir OR supprimer OR abroger loi Climat maires AMF
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-12'
+  query: Lisnard "courtes peines" OR "peines de prison" "travaux d'intérêt général" OR "peines alternatives" OR "bracelet" délinquance candidat sanction
+  category: NATIONAL_MEDIA
+  tool: web_search
+categoriesExplored:
+- EXISTING_CORPUS
+- PARTY_SITE
+- NATIONAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+categoriesNotExplored:
+- category: ASSEMBLEE_NATIONALE
+  reason: 'David Lisnard n''est ni député ni sénateur : aucun vote nominatif, amendement ni proposition de loi cosignés à chercher.'
+- category: SENAT
+  reason: 'Même raison : pas de mandat parlementaire.'
+- category: TV_RADIO_DEBATES
+  reason: L'agent n'écoute pas l'audio ; aucune transcription officielle consultée.
+- category: ORIGINAL_VIDEOS
+  reason: 'Meetings en vidéo : transcription automatique seulement, non retenable (VERIFIED_QUOTE exclu).'
+exhaustive: false
+sourcesConsulted:
+- url: 'https://www.unenouvelleenergie.fr/notre-programme/immigration/'
+  title: 'Programme 2027 : immigration (Nouvelle Énergie)'
+  outcome: retained
+  source: david-lisnard-programme-immigration
+- url: 'https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/'
+  title: 'Programme 2027, axe 2 : « Réussir une nouvelle ambition française » (Nouvelle Énergie)'
+  outcome: retained
+  source: david-lisnard-programme-nouvelle-ambition
+- url: 'https://www.unenouvelleenergie.fr/notre-programme/agriculture/'
+  title: 'Programme 2027 : agriculture (Nouvelle Énergie)'
+  outcome: retained
+  source: david-lisnard-programme-2027-agriculture-nouvelle-energie
+- url: 'https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/AGRICULTURE.pdf'
+  title: Carnet thématique Agriculture (Nouvelle Énergie, PDF)
+  outcome: retained
+  source: david-lisnard-carnet-thematique-agriculture-nouvelle-energie-pdf
+- url: 'https://www.institutmolinari.org/wp-content/uploads/2026/05/2026-05-07-LA-LETTRE-DU-MADE-IN-FRANCE.pdf'
+  title: 'David Lisnard : « la réindustrialisation est une priorité nationale » (La Lettre du Made in France, 7 mai 2026, fac-similé Institut Molinari)'
+  outcome: retained
+  source: david-lisnard-entretien-lettre-made-in-france-2026-05
+- url: 'https://www.unenouvelleenergie.fr/david-lisnard-quand-la-ministre-des-sports-fait-du-deni-de-proselytisme-islamiste/'
+  title: 'David Lisnard : « Quand la ministre des Sports fait du déni de prosélytisme islamiste », tribune (Nouvelle Énergie)'
+  outcome: retained
+  source: david-lisnard-david-lisnard-quand-la-ministre-des-sports-fait-du-deni-de-p
+- url: 'https://www.unenouvelleenergie.fr/ce-que-je-veux-construire-cest-une-alternative-et-non-pas-une-simple-alternance/'
+  title: « Ce que je veux construire c'est une alternative et non pas une simple alternance », entretien avec Arnaud Benedetti pour La Nouvelle Revue Politique (Nouvelle Énergie)
+  outcome: retained
+  source: david-lisnard-ce-que-je-veux-construire-c-est-une-alternative-et-non-pas-u
+- url: 'https://edito.seloger.com/actualites/presidentielles/presidentielles-focus-propositions-de-david-lisnard-logement-article'
+  title: 'Présidentielles : focus sur les propositions de David Lisnard pour le logement (SeLoger)'
+  outcome: rejected
+  reason: Article secondaire lu par WebFetch (résumé, pas de texte brut en cache) ; ne mentionne aucune priorité de nationalité pour le logement social, seulement l'exclusion des familles de délinquants ; non enregistré.
+- url: 'https://www.elyseescope.com/questions/david-lisnard-priorite-nationale-logement'
+  title: 'David Lisnard et la priorité nationale pour le logement : une analyse des implications (ÉlyséeScope)'
+  outcome: rejected
+  reason: Agrégateur ou comparateur de campagne apparu dans les résultats de recherche ; non ouvert, aucune preuve tirée (piste seulement, sources annoncées comme « à vérifier » par le résumé de recherche).
+- url: 'https://www.elyseescope.com/questions/immigration-les-propositions-de-david-lisnard-pour-2027'
+  title: 'Immigration : les propositions de David Lisnard pour 2027 (ÉlyséeScope)'
+  outcome: rejected
+  reason: 'Agrégateur : piste seulement, non ouvert.'
+- url: 'https://www.algerie360.com/david-lisnard-programme-algeriens-accord-1968-visas/'
+  title: 'Algérie360, programme de David Lisnard : Algériens, accord de 1968, visas'
+  outcome: rejected
+  reason: 'Article secondaire apparu dans les résultats de recherche (extrait seulement) ; non ouvert ; il sert de piste : le programme dit « revenir sur » l''accord sans préciser dénonciation ou renégociation.'
+- url: 'https://observalgerie.com/2026/11/29/immigration/titres-de-sejour-visas-algerie-le-plan-de-david-lisnard-pour-2027/'
+  title: 'Titres de séjour, visas, Algérie : le plan de David Lisnard pour 2027 (Observalgérie)'
+  outcome: rejected
+  reason: Article secondaire apparu dans les résultats de recherche (extrait seulement) ; non ouvert ; piste vers un entretien du Figaro Magazine daté du 26 novembre 2026, non retrouvé dans le site du parti.
+- url: 'https://en.wikipedia.org/wiki/David_Lisnard'
+  title: David Lisnard (Wikipédia)
+  outcome: rejected
+  reason: 'Agrégateur : piste seulement, non ouvert.'
+- url: 'https://www.banquedesterritoires.fr/le-festival-de-cannes-sous-loeil-des-cameras-de-videoprotection-utilisant-lia'
+  title: Le Festival de Cannes sous l'œil des caméras de vidéoprotection utilisant l'IA (Banque des Territoires)
+  outcome: rejected
+  reason: Extrait de résultat de recherche seulement, non ouvert ; porte sur la vidéoprotection algorithmique de 2024, non sur la reconnaissance faciale ; non enregistré.
+evidenceAdded:
+- david-lisnard-immigration-001
+- david-lisnard-immigration-002
+- david-lisnard-immigration-003
+- david-lisnard-societe-001
+- david-lisnard-agriculture-001
+- david-lisnard-environnement-001
+- david-lisnard-justice-001
+- david-lisnard-securite-001
+- david-lisnard-sante-003
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: david-lisnard-economie-001
+  note: 'environnement-assouplir-artificialisation : le fac-similé de La Lettre du Made in France (source de economie-001 et fiscalite-004) contient le passage sur la loi ZAN, sur un autre passage et une autre question : preuve distincte (environnement-001).'
+verified:
+- david-lisnard-immigration-001
+- david-lisnard-immigration-002
+- david-lisnard-immigration-003
+- david-lisnard-societe-001
+- david-lisnard-agriculture-001
+- david-lisnard-environnement-001
+- david-lisnard-justice-001
+- david-lisnard-securite-001
+- david-lisnard-sante-003
+toVerify:
+- 'Entretien du Figaro Magazine du 26 novembre 2026 (piste Observalgérie), qui pourrait préciser immigration-denoncer-accord-franco-algerien-1968 : non retrouvé, à chercher sur le site du Figaro.'
+- Original de la tribune du 7 mars 2025 (média d'origine non indiqué sur la page du parti) et de l'entretien de La Nouvelle Revue Politique du 16 avril 2026.
+- 'Article du Quotidien du Médecin du 19 février 2025 (Cazeneuve contre Lisnard sur la régulation de l''installation), non ouvert : sans lien direct avec sante-centres-sante-publics.'
+contradictions: []
+gaps:
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: immigration
+  question: immigration-vote-local-etrangers-v2
+  note: 'Requêtes : « Lisnard "droit de vote" étrangers élections municipales non-Européens » ; « Lisnard "étrangers" "voter" "citoyenneté" naturalisation "droit de vote aux étrangers" Cannes maire réaction ». Aucun propos, écrit, vote ni signature de David Lisnard sur le droit de vote des étrangers non européens aux élections locales : les résultats ne traitent que du débat parlementaire (propositions de loi, rapports, amendements) et de ses réactions ; la recherche plein texte des 114 pages FAQ, des 522 articles du site de Nouvelle Énergie et des 43 textes en cache n''a trouvé aucune occurrence de « droit de vote » ni de « voter aux élections » à propos d''étrangers. Le programme immigration (« conditionner les prestations sociales non contributives… ») et la tribune du 7 mars 2025 ne traitent pas de ce sujet. Aucune position n''est supposée.'
+- kind: NO_PERSONAL_POSITION
+  personality: david-lisnard
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  evidence:
+  - david-lisnard-immigration-003
+  note: 'Requêtes : « Lisnard "logements sociaux" priorité Français "préférence nationale" attribution Cannes loi SRU » ; « Lisnard attribution logement social "priorité nationale" OR "priorité aux Français" OR "critère de nationalité" maires AMF ». Aucun propos de David Lisnard fixant une priorité des Français dans l''attribution des logements sociaux : les résultats sont des amendements du Rassemblement national, des textes sur la place du maire dans les commissions d''attribution et des pages d''agrégateur (ÉlyséeScope, non ouvertes, sources annoncées « à vérifier »). L''article SeLoger du 19 novembre 2026 (ouvert, secondaire) ne prête à Lisnard comme mesure d''attribution que l''exclusion des familles de délinquants. Seule la preuve david-lisnard-immigration-003 (conditionner les prestations sociales non contributives aux étrangers à cinq ans de résidence régulière) touche à une différence de traitement selon la nationalité, sans viser le logement social : NO_DIRECT_EVIDENCE. Aucune position n''est supposée.'
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: immigration
+  question: immigration-voies-legales-travail-ue
+  note: 'Requêtes : « Lisnard Europe immigration légale travail Pacte migratoire Union européenne voies légales » ; « Lisnard "voies légales" OR "immigration légale" Europe travailleurs Union européenne politique migratoire européenne position ». Aucun propos de David Lisnard sur l''ouverture de voies d''immigration légale de travail au niveau de l''Union européenne : les résultats décrivent la politique européenne (Conseil, Commission, Parlement européen) et ne le citent pas ; seule une page d''agrégateur (ÉlyséeScope, non ouverte) résume ses quotas nationaux. Les lectures du programme (quotas d''immigration légale limités aux secteurs « sous tension », preuve david-lisnard-immigration-001) concernent la France et ne traitent pas du niveau européen ; il veut lever le « verrou » du droit de l''Union (FAQ de Nouvelle Énergie, hors registre) en matière migratoire. Aucune position n''est supposée.'
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: transport
+  question: transport-petites-lignes-maintenues
+  note: 'Requêtes : « Lisnard "petites lignes" ferroviaires TER fermeture lignes régions SNCF » ; « Lisnard "petites lignes" train ruralité désenclavement gares SNCF entretien ». Aucun propos de David Lisnard sur le maintien des petites lignes ferroviaires : les résultats sont des documents publics (préfectures, questions parlementaires, Banque des Territoires) sans le citer ; aucune occurrence dans les 636 pages du site de Nouvelle Énergie ni dans les 45 textes en cache. Aucune position n''est supposée.'
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: transport
+  question: transport-autoroutes-concedees-v2
+  note: 'Requêtes : « Lisnard autoroutes péages concessions Vinci Eiffage Sanef fin des concessions 2032 nationalisation » ; « Lisnard "autoroutes" concession privée OR "service public" OR "péages" entretien candidat Nouvelle Énergie transports ». Aucun propos de David Lisnard sur l''exploitation des autoroutes par des concessionnaires privés : les résultats décrivent le régime des concessions, leur échéance (2031-2036) et le débat sur la nationalisation sans le citer ; aucune occurrence pertinente dans le site de Nouvelle Énergie (seules des adresses d''arrêts de bus de meeting). Aucune position n''est supposée.'
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: transport
+  question: transport-subventionner-fret-ferroviaire
+  note: 'Requêtes : « Lisnard fret ferroviaire subvention aide État SNCF Fret camions report modal » ; « Lisnard "fret" ferroviaire OR "ferroutage" OR "transport routier" camionneurs écotaxe candidat 2027 ». Aucun propos de David Lisnard sur une aide de l''État au fret ferroviaire : les résultats sont des rapports et questions parlementaires, des documents de la SNCF et du Shift Project, sans le citer ; aucune occurrence de « fret » dans le site de Nouvelle Énergie. Aucune position n''est supposée.'
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: transport
+  question: transport-concurrence-ferroviaire
+  note: 'Requêtes : « Lisnard ouverture à la concurrence ferroviaire SNCF privatiser trains grèves service minimum » ; « Lisnard SNCF monopole concurrence privé opérateurs ferroviaires statut cheminots réforme ». Aucun propos de David Lisnard sur l''ouverture du transport ferroviaire de voyageurs à la concurrence : les résultats portent sur la réforme ferroviaire de 2018, les directives européennes et le statut des cheminots sans le citer ; aucune occurrence dans le site de Nouvelle Énergie. Aucune position n''est supposée.'
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: societe
+  question: societe-uniforme-ecole-publique
+  note: 'Requêtes : « Lisnard "uniforme" école élèves tenue obligatoire OR "tenue unique" OR "blouse" collège lycée » ; « Lisnard uniforme à l''école "uniforme" Cannes écoles élèves expérimentation maire ». Aucun propos de David Lisnard sur l''uniforme obligatoire à l''école publique : les résultats décrivent l''expérimentation nationale de 2024-2026 et le débat sans le citer ; le communiqué de la rentrée scolaire de Cannes (2023) ne parle pas d''uniforme. Le texte du site de Nouvelle Énergie sur l''autorité à l''école (FAQ, hors registre) cite seulement le mépris de « l''uniforme » (policier ou institutionnel), sans proposer de tenue scolaire. Aucune position n''est supposée.'
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: societe
+  question: societe-interdire-voile-mineures-espace-public
+  note: 'Requêtes : « Lisnard voile mineures espace public interdire fillettes OR "jeunes filles" OR "moins de 18 ans" loi » ; « Lisnard abaya burkini voile interdiction "espace public" position candidat islamisme proposition de loi voile ». Aucun propos de David Lisnard sur l''interdiction du voile aux mineures dans l''espace public : les résultats traitent de la proposition de loi n° 2167 (Wauquiez), supprimée en commission, sans le citer, et de l''arrêté anti-burkini de Cannes de 2016 (ancien, sans lien avec les mineures). Textes voisins non rattachés : le programme sécurité (« interdiction du voile à l''université », étudiantes majeures) et la tribune du 7 mars 2025 sur les compétitions sportives (david-lisnard-societe-001). Aucune position n''est supposée.'
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: agriculture
+  question: agriculture-prix-plancher-agricoles
+  note: 'Requêtes : « Lisnard "prix plancher" OR "prix minimum" OR "prix garantis" agriculteurs Egalim rémunération agricole » ; « Lisnard agriculteurs "revenu" "prix" loi Egalim échec "clauses miroirs" Mercosur Salon de l''agriculture 2026 déclaration ». Aucun propos de David Lisnard sur des prix plancher garantis aux agriculteurs : les résultats couvrent la proposition de loi sur les prix planchers, les lois Egalim et le Salon de l''agriculture 2026 sans le citer. Le programme agriculture (lu) juge que la loi Egalim « a ajouté des contraintes sans améliorer les marges » et propose un transfert de charges vers la valeur ajoutée et une « juste rémunération », sans prix plancher ni prix garanti. Aucune position n''est supposée.'
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: education
+  question: education-postes-baisse-demographique
+  note: 'Requêtes : « Lisnard enseignants nombre de postes baisse démographique effectifs élèves suppression de postes Éducation nationale » ; « Lisnard fonctionnaires enseignants "non-remplacement" OR "suppression de postes" OR "réduire le nombre de fonctionnaires" école ». Aucun propos de David Lisnard sur le maintien du nombre de postes d''enseignants malgré la baisse démographique : les résultats portent sur les 4 000 suppressions prévues pour la rentrée 2026 et sur un courrier de Lisnard (18 décembre 2025, président de l''AMF) qui concerne le protocole du 8 avril 2025 et la loi Vial, non les postes. Le programme éducation (lu) prévoit +20 % de rémunération en cinq ans et un corps unique de contractuels, sans position sur le nombre de postes. Aucune position n''est supposée.'
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: education
+  question: education-groupes-de-niveau-college
+  note: 'Requêtes : « Lisnard "groupes de niveau" OR "classes de niveau" collège français mathématiques Attal choc des savoirs » ; « Lisnard collège unique "collège" orientation niveau élèves filières apprentissage dès la 5e réforme école programme éducation Nouvelle Énergie ». Aucun propos de David Lisnard sur des groupes de niveau en français et en mathématiques au collège : les résultats décrivent les groupes de besoins du « choc des savoirs » (SNES, ministère) sans le citer ; le programme éducation lu (certificat de fin de primaire, autonomie des établissements, classes d''excellence en mathématiques et sciences dans chaque académie) ne prévoit pas de répartition par niveau au collège. Aucune position n''est supposée.'
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: environnement
+  question: environnement-taxe-carbone-importations
+  note: 'Requêtes : « Lisnard "ajustement carbone aux frontières" OR "taxe carbone aux frontières" OR "MACF" importations Europe industrie » ; « Lisnard "écologie" "carbone" importations "distorsions de concurrence" taxe entreprises émissions Grand entretien de l''écologie ». Aucun propos de David Lisnard sur une taxe carbone appliquée aux importations (mécanisme d''ajustement carbone aux frontières) : les résultats sont des documents publics sur le MACF en vigueur depuis 2026, sans le citer ; la fiche de Nouvelle Énergie sur le « Grand entretien de l''écologie » (27 octobre 2026, résumé du parti, hors registre) évoque « le droit international pour éviter les distorsions de concurrence » sans parler de carbone aux frontières ; ses « clauses miroirs » concernent les normes agricoles. Aucune position n''est supposée.'
+- kind: NO_PERSONAL_POSITION
+  personality: david-lisnard
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  evidence:
+  - david-lisnard-securite-001
+  note: 'Requêtes : « Lisnard "reconnaissance faciale" police vidéoprotection Cannes intelligence artificielle sécurité » ; « Lisnard "vidéoprotection" "intelligence artificielle" caméras algorithmiques JO identification biométrique espace public police municipale ». Preuve david-lisnard-securite-001 : le programme sécurité veut « moderniser les outils (vidéoprotection, radios numériques, IA de prévention », sans citer la reconnaissance faciale (NO_DIRECT_EVIDENCE). Les résultats de recherche rapportent seulement l''expérimentation de caméras à analyse algorithmique pendant le Festival de Cannes 2024, que le maire disait demander depuis 2019 (extraits Next et Banque des Territoires, non ouverts) : analyse de situations, non identification biométrique. Aucune position n''est supposée.'
+- kind: NOT_FOUND
+  personality: david-lisnard
+  theme: securite
+  question: securite-recepisse-controles-identite
+  note: 'Requêtes : « Lisnard "récépissé" contrôles d''identité police discriminations contrôle au faciès » ; « Lisnard contrôles d''identité police "traçabilité" OR "attestation" OR "caméras-piétons" confiance police population ». Aucun propos de David Lisnard sur un récépissé de contrôle d''identité : les résultats sont la proposition de loi sénatoriale sur le lien police-population (non adoptée en commission), les fiches du Défenseur des droits et des questions parlementaires, sans le citer ; aucune occurrence de « récépissé » dans le site de Nouvelle Énergie. Aucune position n''est supposée.'
+- kind: NO_PERSONAL_POSITION
+  personality: david-lisnard
+  theme: sante
+  question: sante-centres-sante-publics
+  evidence:
+  - david-lisnard-sante-003
+  note: 'Requêtes : « Lisnard "centres de santé" médecins salariés déserts médicaux collectivités maires salariat médecins Cannes » ; « Lisnard médecine libérale "centre de santé" OR "maisons de santé" déserts médicaux département hôpital public médecins salariés position candidat ». Preuve david-lisnard-sante-003 : le programme santé promeut des « maisons de santé pluridisciplinaires » par canton et refuse « la contrainte » (NO_DIRECT_EVIDENCE), sans parler de centres de santé publics ni de médecins salariés. Les résultats ne contiennent aucune déclaration de Lisnard sur ce modèle ; un titre du Quotidien du Médecin (19 février 2025) l''oppose à Cazeneuve sur la régulation de l''installation des médecins (article non ouvert). Aucune position n''est supposée.'
+signals: []

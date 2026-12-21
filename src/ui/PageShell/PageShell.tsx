@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import type { ReactNode } from 'react';
+import { site } from '@/lib/site';
 import { AppearanceToggle } from './AppearanceToggle';
 import { SkipLink } from './SkipLink';
 
@@ -12,9 +13,12 @@ export type PageShellProps = {
 
 export const MAIN_CONTENT_ID = 'contenu';
 
+const FOOTER_LINK = 'inline-flex min-h-touch items-center rounded-sm underline-offset-4 hover:underline';
+
 /**
  * Gabarit de page : lien « aller au contenu » en premier élément focalisable, en-tête (nom du
- * site, bascule d'apparence), contenu principal, pied (méthodologie, à propos).
+ * site, bascule d'apparence), contenu principal, pied (méthodologie, journal, mentions légales,
+ * confidentialité, contact).
  */
 export function PageShell({ children, className = '' }: PageShellProps) {
   const t = useTranslations('common');
@@ -33,13 +37,22 @@ export function PageShell({ children, className = '' }: PageShellProps) {
         {children}
       </main>
       <footer className="border-t border-border">
-        <nav aria-label={t('siteName')} className="mx-auto flex w-full max-w-content flex-wrap gap-x-6 gap-y-2 px-4 py-4 text-sm text-fg-muted">
-          <Link href="/methodologie" className="rounded-sm underline-offset-4 hover:underline">
+        <nav aria-label={t('footer.label')} className="mx-auto flex w-full max-w-content flex-wrap gap-x-6 px-4 py-2 text-sm text-fg-muted">
+          <Link href="/methodologie" className={FOOTER_LINK}>
             {t('footer.methodology')}
           </Link>
-          <Link href="/a-propos" className="rounded-sm underline-offset-4 hover:underline">
-            {t('footer.about')}
+          <Link href="/journal" className={FOOTER_LINK}>
+            {t('footer.journal')}
           </Link>
+          <Link href="/mentions-legales" className={FOOTER_LINK}>
+            {t('footer.legal')}
+          </Link>
+          <Link href="/confidentialite" className={FOOTER_LINK}>
+            {t('footer.privacy')}
+          </Link>
+          <a href={`mailto:${site.contactEmail}`} className={FOOTER_LINK}>
+            {t('footer.contact')}
+          </a>
         </nav>
       </footer>
     </div>

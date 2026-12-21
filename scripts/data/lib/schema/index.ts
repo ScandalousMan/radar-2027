@@ -10,11 +10,15 @@ export * from './affirmations';
 export * from './runs';
 export * from './costs';
 export * from './glossary';
+export * from './core-bank';
+export * from './journal';
 
 import type { Candidate } from './candidates';
 import type { Contributor } from './contributors';
+import type { CoreBankEntry } from './core-bank';
 import type { GlossaryEntry } from './glossary';
 import type { GovernanceFile } from './governance';
+import type { JournalEntry } from './journal';
 import type { Position } from './positions';
 import type { Question } from './questions';
 import type { Source } from './sources';
@@ -35,5 +39,9 @@ export type Corpus = {
   positions: Map<string, Position[]>;
   /** Termes de `glossaire.yaml` (spec 009) ; absent si le fichier n'existe pas (aucune vérification GLOSS). */
   glossary?: GlossaryEntry[];
+  /** Entrées de `banque-coeur.yaml` (spec 010) ; absent si le fichier n'existe pas (aucune vérification CORE). */
+  coreBank?: CoreBankEntry[];
+  /** Entrées de `journal.yaml` (spec 012) ; absent si le fichier n'existe pas (aucune vérification JOURNAL). */
+  journal?: JournalEntry[];
 };
 export * from './research';

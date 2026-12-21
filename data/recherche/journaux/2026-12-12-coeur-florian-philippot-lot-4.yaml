@@ -1,0 +1,483 @@
+# Journal de mission (spec 008 ; spec 009 § 13 bis ; banque cœur 010, T018) : Florian Philippot, lot 4 de la banque cœur.
+id: 2026-12-12-coeur-florian-philippot-lot-4
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, lot 4 (T018) : florian-philippot, 17 paires cœur ouvertes ; position personnelle qualifiée ou absence documentée, deux sens de polarité, sans rejouer les requêtes des journaux antérieurs ; aucune écriture dans positions/, questions/, candidates.yaml, personnalites.yaml ni signalements.yaml ; pas de commit.'
+startedAt: 2026-12-12
+completedAt: 2026-12-12
+state: completed
+scope:
+  personalities:
+  - florian-philippot
+  themes:
+  - international
+  - economie
+  - environnement
+  - fiscalite
+  - immigration
+  - societe
+  - democratie
+  - institutions
+  - securite
+  - travail
+  questions:
+  - international-sortir-marche-europeen-electricite
+  - international-reconnaissance-etat-palestine
+  - international-utiliser-avoirs-russes-geles
+  - economie-privatiser-audiovisuel-public
+  - economie-nationaliser-arcelormittal
+  - environnement-supprimer-zfe
+  - environnement-calendrier-logements-mal-isoles
+  - fiscalite-baisse-prelevements-obligatoires
+  - fiscalite-reduire-allegements-cotisations
+  - immigration-denoncer-accord-franco-algerien-1968
+  - immigration-francais-prioritaires-logement-social
+  - societe-signes-religieux-competitions-sportives
+  - societe-interdire-voile-mineures-espace-public
+  - democratie-referendum-politique-immigration
+  - institutions-autonomie-fiscale-collectivites
+  - securite-recepisse-controles-identite
+  - travail-duree-travail-accord-entreprise
+queries:
+- at: 2026-12-12
+  query: 'lecture préalable : preuves, positions, sources, signalements et personnalites de Florian Philippot, journaux 2026-11-22-amorcage-registre, 2026-11-27-campagne-philippot-banque-active, 2026-11-28-campagne-florian-philippot-lot-4 et -lot-5, data/reports/banque-coeur.md, relecture du lot 3, énoncés des 17 questions'
+  category: EXISTING_CORPUS
+  tool: read
+- at: 2026-12-12
+  query: relecture par mots-clés des caches des 17 sources déjà enregistrées (projet 2026, programme 2022, charte, plan énergie, Entrevue, franceinfo, Sud Radio) sur les 17 énoncés
+  category: EXISTING_CORPUS
+  tool: grep
+- at: 2026-12-12
+  query: 'les-patriotes.fr API publique wp-json, recherches : marché européen de l''électricité, Palestine, Gaza, avoirs russes, audiovisuel public, ArcelorMittal, Ukraine, ZFE, Algérie, voile, logements sociaux, cotisations, 35 heures, redevance, privatisation, avoirs, passoires, 1968, HLM'
+  category: PARTY_SITE
+  tool: curl
+- at: 2026-12-12
+  query: Florian Philippot reconnaissance État de Palestine septembre 2025 Macron Philippot déclare
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Philippot "avoirs russes" gelés Ukraine 2025 vol Euroclear Philippot
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot privatiser France Télévisions Radio France redevance audiovisuel public commission d'enquête 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot ArcelorMittal nationalisation Florange Dunkerque 2025 Philippot nationaliser
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Philippot avoirs russes confiscation "vol" Ukraine interview français
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Philippot "privatiser" "France 2" OR "France Télévisions" FN 2017 "nous ne voulons pas privatiser" audiovisuel Philippot France Inter
+  category: HISTORICAL_ARCHIVES
+  tool: web_search
+- at: 2026-12-12
+  query: Philippot communiqué Gaza reconnaissance Palestine "Les Patriotes" septembre 2025 Macron ONU Philippot "diversion"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Philippot "nationalisation" sidérurgie Florange 2012 2013 2017 "nationaliser Florange" Philippot FN
+  category: HISTORICAL_ARCHIVES
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot voile islamique mineures "petites filles" interdire espace public 2025 Attal jeûne Philippot voile rue
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot Sud Radio 2025 2026 "Philippot" Palestine reconnaissance Gaza invité Sud Radio déclaration
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot accord franco-algérien 1968 dénoncer Algérie Philippot Sansal visas
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot logement social "priorité nationale" Français HLM attribution Philippot 2017 déclaration "préférence nationale"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Philippot référendum immigration Patriotes 2025 2026 "référendum sur l'immigration" Philippot Retailleau Macron
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot loi El Khomri accord d'entreprise 35 heures 2016 Philippot "inversion de la hiérarchie des normes"
+  category: HISTORICAL_ARCHIVES
+  tool: web_search
+- at: 2026-12-12
+  query: Philippot "pacte de responsabilité" baisse des charges patronales CICE "cadeaux au Medef" Philippot FN 2014
+  category: HISTORICAL_ARCHIVES
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot "marché européen de l'électricité" 2025 2026 Philippot facture EDF "sortir" interview
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot passoires thermiques DPE interdiction de louer 2025 2026 propriétaires Philippot crise du logement
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot récépissé contrôle d'identité contrôle au faciès Philippot police 2012 2017
+  category: HISTORICAL_ARCHIVES
+  tool: web_search
+- at: 2026-12-12
+  query: Interview de M. Florian Philippot vice-président du Front national déclaration vie-publique logement immigration référendum
+  category: HISTORICAL_ARCHIVES
+  tool: web_search
+- at: 2026-12-12
+  query: Interview Florian Philippot à LCI OR "France Inter" OR RMC impôts 35 heures "accords d'entreprise" vie-publique Philippot 2016
+  category: HISTORICAL_ARCHIVES
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot question écrite Parlement européen ArcelorMittal Florange sidérurgie E-00 Philippot
+  category: EUROPEAN_PARLIAMENT
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot explication de vote Parlement européen marché de l'électricité 2019 OR Palestine 2014 OR logement OR services publics audiovisuels
+  category: EUROPEAN_PARLIAMENT
+  tool: web_search
+- at: 2026-12-12
+  query: Philippot "Crit'Air" Philippot président des Patriotes déclaration vignette voitures interdites ZFE abrogation 2025 Assemblée vote
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot Gaza "cessez-le-feu" Netanyahou 2024 2025 Philippot sur RMC OR CNews Palestine deux États
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Philippot FN "accord de 1968" Algérie "dénoncer" 2013 2014 2015 2017 Philippot interview algériens
+  category: HISTORICAL_ARCHIVES
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot "autonomie fiscale" OR "fiscalité locale" communes régions dotations Philippot taxe foncière 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: '"Philippot" reconnaît la Palestine Macron tweet 22 septembre 2025 réaction souverainistes Asselineau Dupont-Aignan Philippot'
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot privatisation audiovisuel public rapport Alloncle 2026 réaction Philippot "France Télévisions" propagande "on privatise"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot interview 2026 présidentielle programme impôts "baisser" prélèvements charges salaires Philippot candidat entretien
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot entretien breizh-info OR francesoir 2025 2026 immigration Algérie logement social Français d'abord Philippot voile
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: 2026-12-12
+  query: Philippot "Il faut interdire tous les signes religieux ostensibles dans l'espace public" Atlantico 2016
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot X f_philippot reconnaissance de la Palestine Macron ONU tweet
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot f_philippot "avoirs russes" tweet vol Von der Leyen confiscation
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot f_philippot voile interdire filles rue tweet ; signes religieux sport hijab compétitions
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot f_philippot privatiser France Télévisions France Inter redevance tweet
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot f_philippot ArcelorMittal nationaliser Dunkerque tweet
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot f_philippot accord 1968 Algérie tweet dénoncer
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot f_philippot référendum immigration tweet 2025 Villiers pétition
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot f_philippot impôts charges cotisations patronales baisser tweet 2026
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot X DPE passoires thermiques interdiction de louer "scandale" tweet Philippot locataires propriétaires
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot X logements sociaux "aux Français" HLM priorité nationale tweet f_philippot
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot X 35 heures durée du travail "accord d'entreprise" loi El Khomri tweet 2016 f_philippot
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot X Palestine "reconnaissance" "deux États" paix Gaza tweet 2025 gaulliste Villepin
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot X contrôle d'identité récépissé police faciès tweet f_philippot
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot X communes autonomie dotations "décentralisation" régions fiscalité locale tweet f_philippot maire
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: '"Philippot" "classés G ne sont plus louables" loi Climat DPE Frexit logement tweet'
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot X DPE "à supprimer" logement directive européenne performance énergétique Philippot "supprimer le DPE"
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot X "signes religieux" sport interdiction compétitions Jeux olympiques hijab athlètes tweet 2024
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot X "voile" "moins de 15 ans" Attal Philippot fillettes interdiction tweet 2025
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot X accord Algérie 2025 "Algérie" visas Retailleau "bla bla" 1968 Frexit Philippot "accords avec l'Algérie"
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot X ArcelorMittal Florange "nationaliser" tweet 2012 2016 f_philippot sidérurgie
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot X impôts "baisser les impôts" classes moyennes PME "moins de taxes" 2026 Frexit permettra de baisser
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot X privatisation "France Télévisions" "service public" audiovisuel "nous ne privatiserons pas" OR "privatiser France 2" Philippot 2024 2025
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot X "prélèvements obligatoires" OR "pression fiscale" record Philippot tweet "trop d'impôts"
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Florian Philippot twitter "priorité nationale" logement social 2013 2014 2015 Forbach Philippot "les Français d'abord" HLM
+  category: SOCIAL_MEDIA
+  tool: web_search
+- at: 2026-12-12
+  query: Atlantico 2016 Florian Philippot entretien "signes religieux ostensibles dans l'espace public" burkini laïcité
+  category: FULL_INTERVIEWS
+  tool: web_search
+- at: 2026-12-12
+  query: Philippot "loi travail" 2016 "35 heures" Territoires d'Infos Philippot El Khomri "accord d'entreprise"
+  category: HISTORICAL_ARCHIVES
+  tool: web_search
+- at: 2026-12-12
+  query: https://www.europarl.europa.eu/meps/fr/110977/FLORIAN_PHILIPPOT/all-activities/motions-indiv/8 (20 propositions de résolution individuelles listées)
+  category: EUROPEAN_PARLIAMENT
+  tool: web_fetch
+- at: 2026-12-12
+  query: https://www.europarl.europa.eu/meps/fr/110977/FLORIAN_PHILIPPOT/all-activities/written-questions/8 (20 questions écrites listées)
+  category: EUROPEAN_PARLIAMENT
+  tool: web_fetch
+- at: 2026-12-12
+  query: 'publish.twitter.com/oembed : texte des publications @f_philippot repérées (1848686850736787467, 1981249185648202233, 1967608705782067567, 1927968086759461079, 1969772435948830832, 2094472077814182015, 2041068823638364165 et autres écartées), et redirection du lien t.co/m54SjupPAK'
+  category: SOCIAL_MEDIA
+  tool: curl
+categoriesExplored:
+- EUROPEAN_PARLIAMENT
+- EXISTING_CORPUS
+- FULL_INTERVIEWS
+- HISTORICAL_ARCHIVES
+- NATIONAL_MEDIA
+- PARTY_SITE
+- SOCIAL_MEDIA
+- SPECIALIZED_PUBLICATIONS
+categoriesNotExplored:
+- category: ORIGINAL_VIDEOS
+  reason: 'Vidéos (YouTube, X) non écoutées : seules des transcriptions automatiques seraient disponibles.'
+- category: PERSONAL_SITE
+  reason: florian-philippot.com et .fr sans réponse.
+- category: ASSEMBLEE_NATIONALE
+  reason: 'Florian Philippot n''a jamais été député : aucun acte à relever.'
+- category: SENAT
+  reason: Aucun mandat.
+exhaustive: false
+sourcesConsulted:
+- url: https://x.com/f_philippot/status/2041068823638364165
+  title: 'Florian Philippot sur X : ni Pass carburant ni confinement énergétique, sortie du marché européen de l''électricité'
+  outcome: retained
+  source: florian-philippot-florian-philippot-sur-x-ni-pass-carburant-ni-confinement-ene
+- url: https://x.com/f_philippot/status/1981249185648202233
+  title: 'Florian Philippot sur X : avoirs russes gelés et utilisation illégale au regard du droit international'
+  outcome: retained
+  source: florian-philippot-florian-philippot-sur-x-avoirs-russes-geles-et-utilisation-i
+- url: https://x.com/f_philippot/status/1848686850736787467
+  title: 'Florian Philippot sur X : prêt de 35 milliards à l''Ukraine pris en partie sur les avoirs russes gelés'
+  outcome: retained
+  source: florian-philippot-florian-philippot-sur-x-pret-de-35-milliards-a-l-ukraine-pri
+- url: https://x.com/f_philippot/status/1967608705782067567
+  title: 'Florian Philippot sur X : signature de la pétition pour un référendum sur l''immigration'
+  outcome: retained
+  source: florian-philippot-florian-philippot-sur-x-signature-de-la-petition-pour-un-ref
+- url: https://x.com/f_philippot/status/1927968086759461079
+  title: 'Florian Philippot sur X : le combat contre les ZFE et le DPE doit continuer'
+  outcome: retained
+  source: florian-philippot-florian-philippot-sur-x-le-combat-contre-les-zfe-et-le-dpe-d
+- url: https://x.com/f_philippot/status/1969772435948830832
+  title: 'Florian Philippot sur X : reconnaissance de la Palestine par le Royaume-Uni, le Canada et l''Australie avant Macron'
+  outcome: retained
+  source: florian-philippot-florian-philippot-sur-x-reconnaissance-de-la-palestine-par-l
+- url: https://www.sudradio.fr/politique/f-philippot-hollande-na-rien-fait-pour-la-siderurgie-francaise
+  title: 'F. Philippot : « Hollande n''a rien fait pour la sidérurgie française » (Sud Radio, Territoires d''Infos)'
+  outcome: retained
+  source: florian-philippot-f-philippot-hollande-n-a-rien-fait-pour-la-siderurgie-franca
+- url: https://www.lyoncapitale.fr/?p=90874
+  title: 'Philippot (FN) : la photo prise par Morano, « vulgaire » (Lyon Capitale, propos sur Sud Radio)'
+  outcome: retained
+  source: florian-philippot-philippot-fn-la-photo-prise-par-morano-vulgaire-lyon-capital
+- url: https://www.publicsenat.fr/actualites/politique/philippot-fn-enonce-des-propositions-pour-l-audiovisuel-public-56269
+  title: Philippot (FN) énonce des propositions pour l'audiovisuel public (Public Sénat)
+  outcome: retained
+  source: florian-philippot-philippot-fn-enonce-des-propositions-pour-l-audiovisuel-publ
+- url: https://x.com/f_philippot/status/2094472077814182015
+  title: 'Florian Philippot sur X : la Belgique ferme la porte à l''utilisation des actifs russes au profit de l''Ukraine'
+  outcome: retained
+  source: florian-philippot-florian-philippot-sur-x-la-belgique-ferme-la-porte-a-l-utili
+- url: https://florian-philippot.com/
+  title: Site personnel (florian-philippot.com et .fr)
+  outcome: inaccessible
+  reason: Aucune réponse (échec de connexion).
+- url: https://www.vie-publique.fr/auteur/14506-florian-philippot
+  title: Vie publique, page auteur
+  outcome: inaccessible
+  reason: Protection exigeant JavaScript et cookies, non contournée.
+- url: https://atlantico.fr/article/decryptage/florian-philippot-on-parle-du-burkini-mais-on-ne-pourra-pas-laisser-les-maires-seuls-il-faut-interdire-tous-les-signes-religieux-ostensibles-dans-l-espace-public
+  title: Atlantico, entretien du 26 août 2016
+  outcome: inaccessible
+  reason: 'Article d''accès réservé : corps non exploité, titre non retenu comme preuve (voir compte rendu).'
+- url: https://www.elyseescope.com/le-radar/florian-philippot-immigration-2027
+  title: ÉlyséeScope
+  outcome: rejected
+  reason: 'Agrégateur ou synthèse sans source primaire : piste seulement.'
+- url: https://votons-2027.fr/candidats/philippot/programme
+  title: votons-2027
+  outcome: rejected
+  reason: 'Agrégateur : ne reprend que le projet 2026.'
+- url: https://monvote2027.fr/candidat/philippot
+  title: MonVote2027
+  outcome: rejected
+  reason: 'Agrégateur (domaine refusé) : piste vers des publications X et un entretien Atlantico.'
+- url: https://www.france-vote.fr/candidats/florian-philippot
+  title: France-Vote
+  outcome: rejected
+  reason: 'Agrégateur : piste seulement.'
+- url: https://www.objectif2027.fr/candidats/florian-philippot/
+  title: Objectif 2027
+  outcome: rejected
+  reason: Agrégateur ; ses citations viennent de vidéos non transcrites officiellement.
+- url: https://www.publicsenat.fr/actualites/politique/stx-france-peut-etre-un-arbre-qui-cache-la-foret-de-privatisations-selon-philippot
+  title: Public Sénat, STX France (2017)
+  outcome: rejected
+  reason: Nationalisation des chantiers STX, hors énoncé.
+- url: https://www.publicsenat.fr/actualites/politique/philippot-presente-la-charte-des-patriotes-en-reclamant-un-frexit-79488
+  title: Public Sénat, charte des Patriotes (2017)
+  outcome: rejected
+  reason: Position de parti (abrogation des lois Travail), hors énoncé précis.
+- url: https://www.cnews.fr/france/2026-12-11/il-faut-quitter-schengen-la-cedh-et-lue-pour-retrouver-une-politique-migratoire
+  title: CNews, 11 décembre 2026
+  outcome: rejected
+  reason: Page réduite au titre ; aucun des 17 énoncés visés.
+evidenceAdded:
+- florian-philippot-international-001
+- florian-philippot-international-002
+- florian-philippot-international-003
+- florian-philippot-international-004
+- florian-philippot-international-005
+- florian-philippot-economie-003
+- florian-philippot-economie-004
+- florian-philippot-environnement-002
+- florian-philippot-environnement-003
+- florian-philippot-fiscalite-004
+- florian-philippot-societe-002
+- florian-philippot-democratie-001
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided:
+- evidence: florian-philippot-environnement-001
+  note: Pétition « Stop aux ZFE » du parti déjà enregistrée ; non reprise.
+- evidence: florian-philippot-societe-001
+  note: Propos Sud Radio de 2019 sur le voile à l'université déjà enregistré ; non repris.
+verified:
+- Citations VERIFIED_QUOTE retrouvées mot pour mot dans les textes en cache du registre (contrôle par script).
+- Lien t.co/m54SjupPAK redirigeant vers referendum-immigration.com.
+toVerify:
+- Vidéos jointes aux publications X (non écoutées).
+- Original audio des entretiens Sud Radio de 2014 et 2016.
+contradictions: []
+gaps:
+- kind: NOT_FOUND
+  personality: florian-philippot
+  theme: international
+  question: international-reconnaissance-etat-palestine
+  evidence:
+  - florian-philippot-international-003
+  note: 'Requêtes : « Florian Philippot reconnaissance État de Palestine septembre 2025 Macron Philippot déclare » ; « Florian Philippot X f_philippot reconnaissance de la Palestine Macron ONU tweet » ; « Florian Philippot X Palestine "reconnaissance" "deux États" paix Gaza tweet 2025 gaulliste Villepin » ; « Florian Philippot Sud Radio 2025 2026 "Philippot" Palestine reconnaissance Gaza invité Sud Radio déclaration ». Aucun propos disant si la France a eu raison de reconnaître l''État de Palestine : le message du 21 septembre 2025 raille le calendrier de M. Macron ; l''entretien Entrevue de 2024 (solution à deux États, approbation de la position de M. de Villepin) précède la décision. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: florian-philippot
+  theme: economie
+  question: economie-privatiser-audiovisuel-public
+  evidence:
+  - florian-philippot-economie-004
+  note: 'Requêtes : « Florian Philippot privatiser France Télévisions Radio France redevance audiovisuel public commission d''enquête 2026 » ; « Florian Philippot privatisation audiovisuel public rapport Alloncle 2026 réaction Philippot "France Télévisions" propagande "on privatise" » ; « Florian Philippot X privatisation "France Télévisions" "service public" audiovisuel "nous ne privatiserons pas" OR "privatiser France 2" Philippot 2024 2025 ». Seule une paraphrase de 2017 (maintien et indépendance des chaînes publiques, programme du FN) ; aucune déclaration personnelle directe ni récente sur une privatisation. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: florian-philippot
+  theme: fiscalite
+  question: fiscalite-baisse-prelevements-obligatoires
+  evidence:
+  - florian-philippot-fiscalite-004
+  note: 'Requêtes : « Florian Philippot interview 2026 présidentielle programme impôts "baisser" prélèvements charges salaires Philippot candidat entretien » ; « Florian Philippot X impôts "baisser les impôts" classes moyennes PME "moins de taxes" 2026 Frexit permettra de baisser » ; « Florian Philippot X "prélèvements obligatoires" OR "pression fiscale" record Philippot tweet "trop d''impôts" ». Aucun engagement personnel sur le niveau total des prélèvements obligatoires ; seulement des baisses ciblées (énergie, petites entreprises, classes moyennes) à côté de hausses pour d''autres. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: florian-philippot
+  theme: fiscalite
+  question: fiscalite-reduire-allegements-cotisations
+  note: 'Requêtes : « Philippot "pacte de responsabilité" baisse des charges patronales CICE "cadeaux au Medef" Philippot FN 2014 » ; « Florian Philippot f_philippot impôts charges cotisations patronales baisser tweet 2026 ». Aucun propos personnel sur les allègements de cotisations patronales. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: florian-philippot
+  theme: immigration
+  question: immigration-denoncer-accord-franco-algerien-1968
+  note: 'Requêtes : « Florian Philippot accord franco-algérien 1968 dénoncer Algérie Philippot Sansal visas » ; « Philippot FN "accord de 1968" Algérie "dénoncer" 2013 2014 2015 2017 Philippot interview algériens » ; « Florian Philippot f_philippot accord 1968 Algérie tweet dénoncer » ; « Florian Philippot X accord Algérie 2025 "Algérie" visas Retailleau "bla bla" 1968 Frexit Philippot "accords avec l''Algérie" ». Aucun propos personnel sur l''accord de 1968 ; la sortie de l''UE et des traités européens ne le concerne pas. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: florian-philippot
+  theme: immigration
+  question: immigration-francais-prioritaires-logement-social
+  note: 'Requêtes : « Florian Philippot logement social "priorité nationale" Français HLM attribution Philippot 2017 déclaration "préférence nationale" » ; « Florian Philippot X logements sociaux "aux Français" HLM priorité nationale tweet f_philippot » ; « Florian Philippot twitter "priorité nationale" logement social 2013 2014 2015 Forbach Philippot "les Français d''abord" HLM ». Aucun propos personnel retrouvé sur une priorité aux Français dans l''attribution des logements sociaux. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: florian-philippot
+  theme: societe
+  question: societe-signes-religieux-competitions-sportives
+  note: 'Requêtes : « Florian Philippot f_philippot voile interdire filles rue tweet ; signes religieux sport hijab compétitions » ; « Florian Philippot X "signes religieux" sport interdiction compétitions Jeux olympiques hijab athlètes tweet 2024 ». Aucun propos sur les signes religieux des sportifs en compétition ; la demande de 2014 d''interdiction dans l''espace public vise une mesure voisine et n''est pas étendue au sport. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: florian-philippot
+  theme: institutions
+  question: institutions-autonomie-fiscale-collectivites
+  note: 'Requêtes : « Florian Philippot "autonomie fiscale" OR "fiscalité locale" communes régions dotations Philippot taxe foncière 2026 » ; « Florian Philippot X communes autonomie dotations "décentralisation" régions fiscalité locale tweet f_philippot maire ». Aucun propos personnel sur l''autonomie fiscale des collectivités. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: florian-philippot
+  theme: securite
+  question: securite-recepisse-controles-identite
+  note: 'Requêtes : « Florian Philippot récépissé contrôle d''identité contrôle au faciès Philippot police 2012 2017 » ; « Florian Philippot X contrôle d''identité récépissé police faciès tweet f_philippot ». Aucun propos sur un récépissé de contrôle d''identité. Aucune position supposée.'
+- kind: NOT_FOUND
+  personality: florian-philippot
+  theme: travail
+  question: travail-duree-travail-accord-entreprise
+  note: 'Requêtes : « Florian Philippot loi El Khomri accord d''entreprise 35 heures 2016 Philippot "inversion de la hiérarchie des normes" » ; « Florian Philippot X 35 heures durée du travail "accord d''entreprise" loi El Khomri tweet 2016 f_philippot » ; « Philippot "loi travail" 2016 "35 heures" Territoires d''Infos Philippot El Khomri "accord d''entreprise" ». Aucun propos personnel sur la fixation de la durée légale du travail par accord d''entreprise ; l''abrogation des lois Travail figure dans la charte du parti et ne permet aucune déduction. Aucune position supposée.'
+signals: []

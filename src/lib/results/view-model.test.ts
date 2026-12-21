@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { EXAMPLE_A, EXAMPLE_B, type ScoreExample } from '@/core';
 import { fakeBoard, readyFrom, SYNTH_PRIORITIES, syntheticReady } from './fixtures';
 import { OTHERS_KEY } from './types';
-import { candidateSheet, comparisonView, orderedThemeKeys, resultsView } from './view-model';
+import { candidateSheet, comparisonDetail, comparisonView, orderedThemeKeys, resultsView } from './view-model';
 
 const fromExample = (ex: ScoreExample) => readyFrom(ex.bank, ex.selection, ex.state);
 
@@ -164,6 +164,21 @@ describe('comparaison', () => {
     const view = comparisonView(few, ['c00', 'c01', 'c02']);
     expect(view.columns.map((c) => c.slot)).toEqual([1, 2, 3]);
     expect(view.columns.every((c) => c.global === null)).toBe(true);
+  });
+});
+
+describe('détail par question de la comparaison', () => {
+  const data = syntheticReady('short', () => 1);
+
+  it('mêmes questions que la fiche, une fois chacune, une cellule par candidat dans l’ordre d’ajout', () => {
+    const detail = comparisonDetail(data, ['c05', 'c01']);
+    const sheet = candidateSheet(data, 'c01')!;
+    const ids = detail.flatMap((g) => g.questions.map((q) => q.questionId));
+    expect(ids).toEqual(sheet.groups.flatMap((g) => g.questions.map((q) => q.questionId)));
+    expect(new Set(ids).size).toBe(ids.length);
+    const first = detail[0]!.questions[0]!;
+    expect(first.cells.map((c) => [c.candidateId, c.slot])).toEqual([['c05', 1], ['c01', 2]]);
+    expect(first.cells[1]!.position).toBe(sheet.groups[0]!.questions[0]!.position);
   });
 });
 

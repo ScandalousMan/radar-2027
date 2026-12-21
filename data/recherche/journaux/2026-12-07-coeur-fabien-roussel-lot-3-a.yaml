@@ -1,0 +1,522 @@
+# Journal de mission (spec 008, FR-029 ; mission issue de data:gaps, spec 009 §13 bis ; banque cœur 010, T018).
+# Fabien Roussel, lot 3-a de la banque cœur : 23 questions cœur ouvertes (economie, fiscalite, institutions, international, defense, democratie, energie, numerique, travail).
+id: 2026-12-07-coeur-fabien-roussel-lot-3-a
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission PERSONALITY, spec 010 banque cœur, campagne lot 3 (tâche T018), personnalité fabien-roussel, première moitié des thèmes (economie, fiscalite, institutions, international, defense, democratie, energie, numerique, travail) : chercher une position personnelle qualifiée (propos, écrit signé, programme, vote nominatif, amendement ou proposition de loi cosignés) ou documenter l''absence sur 23 questions cœur ouvertes ; deux sens de polarité ; ne pas relancer les requêtes des journaux 2026-11-22-amorcage-registre, 2026-11-22-campagne-roussel-immigration, 2026-11-28-campagne-fabien-roussel-lot-5 et 2026-11-29-campagne-fabien-roussel-lot-6 ; aucune écriture dans positions/, questions/, candidates.yaml, personnalites.yaml ni signalements.yaml ; pas de commit.'
+startedAt: 2026-12-07
+completedAt: 2026-12-07
+state: completed
+scope:
+  personalities:
+  - fabien-roussel
+  themes:
+  - economie
+  - fiscalite
+  - institutions
+  - international
+  - defense
+  - democratie
+  - energie
+  - numerique
+  - travail
+  questions:
+  - economie-baisse-depense-publique
+  - economie-controle-rachats-etrangers
+  - economie-alleger-regles-entreprises
+  - economie-supprimer-agences-etat
+  - economie-privatiser-audiovisuel-public
+  - economie-nationaliser-arcelormittal
+  - fiscalite-reduire-droits-succession
+  - fiscalite-baisse-prelevements-obligatoires
+  - fiscalite-supprimer-impots-production
+  - fiscalite-baisse-impot-societes
+  - institutions-competences-retour-etat-v2
+  - institutions-autonomie-fiscale-collectivites
+  - institutions-supprimer-senat
+  - international-utiliser-avoirs-russes-geles
+  - international-reconnaissance-etat-palestine
+  - international-sortir-marche-europeen-electricite
+  - defense-renoncer-modernisation-dissuasion
+  - defense-armes-ukraine
+  - democratie-champ-referendum-inchange
+  - democratie-referendum-politique-immigration
+  - energie-supprimer-aides-solaire-eolien
+  - numerique-donnees-sante-hebergeurs-europeens
+  - travail-duree-travail-accord-entreprise
+queries:
+- at: '2026-12-07'
+  query: 'lecture préalable : preuves/fabien-roussel.yaml (20 preuves), sources/fabien-roussel.yaml (35 sources), questions/economie, fiscalite, institutions, international, defense, democratie, energie, numerique, travail (énoncés des 23 questions), journaux 2026-11-22-amorcage-registre, 2026-11-22-campagne-roussel-immigration, 2026-11-28-campagne-fabien-roussel-lot-5, 2026-11-29-campagne-fabien-roussel-lot-6, journal et compte rendu de 2026-12-06-coeur-gabriel-attal-lot-2, data/relectures/2026-12-06-banque-coeur-lot-2.md'
+  category: EXISTING_CORPUS
+  tool: read
+- at: '2026-12-07'
+  query: 'recherche par mots-clés dans les textes en cache des 35 sources Roussel : dépense publique, rachat, OPA, agences, opérateurs, audiovisuel, ArcelorMittal, succession, prélèvements obligatoires, impôts de production, impôt sur les sociétés, Sénat, collectivités, autonomie fiscale, avoirs, Palestine, marché européen, dissuasion, Ukraine, référendum, solaire, éolien, hébergeur, temps de travail, simplification'
+  category: EXISTING_CORPUS
+  tool: grep
+- at: '2026-12-07'
+  query: 'téléchargement hors dépôt de Scrutins.json.zip des 15e et 16e législatures et recherche, dans les 8 523 scrutins, des votes nominatifs de Fabien Roussel (PA720692, mandats 2017-2022 et 2022-2024, retrouvé dans le fichier AMO des acteurs) : 888 votes relevés, titres filtrés sur nationalis, Arcelor, audiovisuel, succession, sociétés, production, Sénat, référendum, Palestine, Ukraine, avoirs, électricité, nucléaire, dissuasion, programmation militaire, solaire, éolien, données, durée, collectivités, prélèvements, rachat, simplification, numérique'
+  category: ASSEMBLEE_NATIONALE
+  tool: data
+- at: '2026-12-07'
+  query: 'vérification du mandat : fichier AMO10 de la 17e législature (acteurs actifs) sans Fabien Roussel ; fiche acteur PA720692 (fichier AMO30) : mandats ASSEMBLEE 15e (2017-06-18 à 2022-06-21) et 16e (2022-06-19 à 2024-06-09), donc aucun vote nominatif de 2025-2026 (scrutins du 27 novembre 2025 sur la nationalisation d''ArcelorMittal, avoirs russes, etc.)'
+  category: ASSEMBLEE_NATIONALE
+  tool: data
+- at: '2026-12-07'
+  query: Fabien Roussel "dépenses publiques" baisse "réduire la dépense" 2027 candidat PCF austérité
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel rachat entreprises françaises investisseurs étrangers contrôle État "souveraineté" OPA
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel "audiovisuel public" privatisation Rachida Dati holding France Télévisions Radio France
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel ArcelorMittal nationalisation pétition PCF "nationaliser" Dunkerque Roussel déclaration
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel "impôt sur les sociétés" baisse OR hausse PME TPE entretien 2026 programme présidentielle fiscalité
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel supprimer le Sénat OR "réforme du Sénat" OR "transformation démocratique du Sénat" Roussel déclaration
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel État de Palestine reconnaissance France 22 septembre 2025 Roussel réaction Macron reconnaître
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel avoirs russes gelés Ukraine reconstruction utiliser actifs gelés Euroclear
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel marché européen de l'électricité sortir "marché de l'électricité" EDF service public nationalisé
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel dissuasion nucléaire force de frappe moderniser OR désarmement nucléaire communistes position
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel livraisons d'armes Ukraine "armes" Roussel Kiev soutien militaire OR cessez-le-feu
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel référendum sur l'immigration Roussel "référendum" immigration Retailleau Bardella réponse PCF
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel Health Data Hub Microsoft hébergement données de santé souveraineté cloud européen
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel 35 heures accord d'entreprise durée du travail dérogation "32 heures" Roussel semaine
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel éolien photovoltaïque subventions OR "tarifs d'achat" OR "aides" renouvelables intermittentes Roussel contre l'éolien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel collectivités locales dotations autonomie financière communes maire Saint-Amand Roussel "autonomie fiscale" OR "taxe d'habitation" compensation
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel "droits de succession" OR "héritage" OR "transmission" taxer patrimoine petits héritages exonération Roussel
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel CVAE rétablir impôts de production suppression cadeau entreprises amendement OR entretien
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel ARENH prix de l'électricité marché européen Bruxelles "énergie n'est pas une marchandise" EDF sortir libéralisation
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel simplification administrative entreprises "paperasse" OR "normes" OR "charges administratives" PME artisans Roussel allègement
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel "prélèvements obligatoires" OR "baisser les impôts" OR "baisse des impôts" TVA énergie 2026 "pouvoir d'achat" propose
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel opérateurs de l'État agences supprimer "agences" Roussel fonctionnaires suppression postes services publics 2026
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Fabien Roussel France Télévisions Radio France "service public" audiovisuel redevance entretien soutien privatiser CNews Bolloré
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Roussel PCF "dépense publique" OR "dépenses publiques" "nécessaires" investissement 100 milliards "dette" Roussel refuse économies budget 2027 entretien
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Roussel PCF avoirs russes "immobilisés" OR "gelés" proposition résolution Ukraine reconstruction communistes Assemblée
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Roussel PCF "pôle public de l'énergie" prix électricité "découpler" OR "déconnecter" marché européen gaz nucléaire entretien Roussel électricité règles européennes
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Roussel PCF Sénat "VIe République" suppression Sénat chambre unique OR "assemblée unique" communistes sénateurs PCF position bicamérisme
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Roussel PCF Mittal "nationalisation" ArcelorMittal vote Assemblée proposition de loi 27 novembre 2025 communistes GDR Roussel
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Roussel PCF travail "semaine de 32 heures" négociation branches entreprise loi "durée légale" salariés employeurs accord majoritaire PCF proposition de loi 32 heures
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Roussel Alstom General Electric commission d'enquête rachat étranger "Roussel" entreprises stratégiques protéger nationaliser veto État décret Montebourg
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Roussel candidat PCF TPE PME "cotisations" "charges" "paperasse" OR "formalités" création d'entreprise simplifier artisans commerçants proposition
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Roussel AMF "Territoires unis" Rencontre des libertés locales 15 mars 2022 candidats "autonomie fiscale" OR "autonomie financière" communes Roussel discours
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_search
+- at: '2026-12-07'
+  query: Roussel PCF "proposition de résolution" reconnaissance État de Palestine députés communistes GDR Assemblée nationale Roussel cosigne reconnaissance immédiate
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Roussel "immigration" "référendum" 2025 OR 2026 candidat PCF refuse OR favorable consultation du peuple immigration quotas "pas de référendum"
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Roussel éolien "moratoire" OR "éoliennes" OR "énergies renouvelables" PCF subventions publiques renouvelables Roussel "intermittentes" nucléaire priorité Public Sénat
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Roussel PCF "données de santé" souveraineté numérique cloud souverain hébergement Doctolib Microsoft communistes proposition de loi hébergement données santé
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: Roussel "baisser les impôts" OR "trop d'impôts" OR "impôt sur le revenu" OR "TVA" candidat 2027 fiscalité programme "pression fiscale" PCF Roussel entretien 2026 impôts
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: amendement Faucillon CVAE "Roussel" projet de loi de finances pour 2021 supprimer baisse impôts de production article 3 assemblee-nationale.fr 3360
+  category: ASSEMBLEE_NATIONALE
+  tool: web_search
+- at: '2026-12-07'
+  query: Roussel PCF "agences" "opérateurs de l'État" coupes fonctionnaires "Montchalin" fusion suppression agences réaction communistes services publics Roussel défend agences
+  category: NATIONAL_MEDIA
+  tool: web_search
+- at: '2026-12-07'
+  query: https://www.sudradio.fr/linvite-politique/arcelormittal-fabien-roussel-reclame-une-nationalisation-totale-ou-partielle
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: '2026-12-07'
+  query: https://www.publicsenat.fr/actualites/politique/roussel-pcf-dit-oui-a-des-referendums-d-initiative-citoyenne-sur-tous-les-sujets
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-07'
+  query: https://lcp.fr/actualites/la-france-va-reconnaitre-l-etat-de-palestine-ce-lundi-une-decision-contestee-par
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-07'
+  query: https://www.sudradio.fr/linvite-politique/ukraine-je-ne-veux-pas-que-la-france-entre-en-guerre-contre-la-russie-declare-fabien-roussel
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-07'
+  query: https://www.connaissancedesenergies.org/afp/defense-la-dissuasion-nucleaire-fait-debat-lassemblee-nationale-230524
+  category: PRESS_AGENCIES
+  tool: web_fetch
+- at: '2026-12-07'
+  query: 'https://www.assemblee-nationale.fr/dyn/16/amendements/1234/AN/517.pdf (et 518, 169 : amendements Roussel au projet de loi de programmation militaire n° 1234, article 2)'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+- at: '2026-12-07'
+  query: 'https://www.assemblee-nationale.fr/dyn/15/amendements/4629/AN/107.pdf (et 4482A/CION_FIN/CF199, 3360A/AN/2066, 2119, 722, 2888 : amendements CVAE)'
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+- at: '2026-12-07'
+  query: https://www.assemblee-nationale.fr/dyn/16/amendements/1680A/AN/1615.pdf
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+- at: '2026-12-07'
+  query: https://www.maire-info.com/election-presidentielle/fabien-roussel-veut-retablir-la-clause-de-competence-generale-pour-toutes-les-collectivites-art26-26219
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: '2026-12-07'
+  query: https://www.ozap.com/actu/-elysee-2022-vive-la-television-publique-et-la-redevance-tele-lance-fabien-roussel-sur-france-2/615213
+  category: SPECIALIZED_PUBLICATIONS
+  tool: web_fetch
+- at: '2026-12-07'
+  query: https://www.publicsenat.fr/actualites/politique/fabien-roussel-demande-a-emmanuel-macron-de-bloquer-les-prix-de-l-electricite-et
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-07'
+  query: https://www.publicsenat.fr/actualites/politique/sortie-du-nucleaire-melenchon-et-jadot-ne-vivent-pas-dans-le-meme-monde-que
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-07'
+  query: https://www.assemblee-nationale.fr/dyn/16/amendements/0808/AN/8.pdf (amendement 8 à la proposition de loi EDF n° 808, signé notamment M. Roussel)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+- at: '2026-12-07'
+  query: https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QG3243.pdf (question au Gouvernement n° 3243, impôts de production, 15 octobre 2020)
+  category: ASSEMBLEE_NATIONALE
+  tool: web_fetch
+- at: '2026-12-07'
+  query: https://www.europe1.fr/politique/soutien-a-lukraine-nous-navons-pas-besoin-dun-george-bush-a-la-francaise-lance-fabien-roussel-4235081
+  category: NATIONAL_MEDIA
+  tool: web_fetch
+- at: '2026-12-07'
+  query: https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf (discours de clôture de Fabien Roussel, p. 3-15)
+  category: PARTY_SITE
+  tool: web_fetch
+- at: '2026-12-07'
+  query: https://assets.nationbuilder.com/pcf/pages/30221/attachments/original/1747822112/Intro_FR_nouvelleind_170525.pdf et https://www.pcf.fr/meeting_marseille_231125_discours_fr (relecture du passage ArcelorMittal)
+  category: PARTY_SITE
+  tool: web_fetch
+categoriesExplored:
+- EXISTING_CORPUS
+- ASSEMBLEE_NATIONALE
+- PARTY_SITE
+- NATIONAL_MEDIA
+- PRESS_AGENCIES
+- SPECIALIZED_PUBLICATIONS
+categoriesNotExplored:
+- category: FULL_INTERVIEWS
+  reason: Les entretiens audio ou vidéo (BFMTV, France 2, franceinfo) n'ont pas pu être écoutés ; seuls les comptes rendus écrits ont été lus.
+- category: ORIGINAL_VIDEOS
+  reason: Aucune vidéo originale visionnée (l'agent n'écoute pas l'audio).
+- category: SOCIAL_MEDIA
+  reason: Les réseaux sociaux n'ont pas été explorés ; seuls des extraits de tweets cités par des articles sont lus.
+- category: SENAT
+  reason: Le Sénat n'a pas été exploré ; Fabien Roussel est député (2017-2024) et non sénateur.
+- category: EUROPEAN_PARLIAMENT
+  reason: Hors périmètre de la personnalité (aucun mandat européen).
+- category: HISTORICAL_ARCHIVES
+  reason: Aucune archive historique consultée en dehors du programme 2022 et des amendements de 2019 à 2023.
+exhaustive: false
+sourcesConsulted:
+- url: https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf
+  title: 'CommunisteS n° 1095, 40e congrès du PCF : discours de clôture et base commune'
+  outcome: retained
+  source: fabien-roussel-congres-2026-base-commune
+- url: https://assets.nationbuilder.com/pcf/pages/30221/attachments/original/1747822112/Intro_FR_nouvelleind_170525.pdf
+  title: 'Introduction de Fabien Roussel : « Une nouvelle industrialisation pour la France »'
+  outcome: retained
+  source: fabien-roussel-nouvelle-industrialisation-2025
+- url: https://www.pcf.fr/meeting_marseille_231125_discours_fr
+  title: Meeting de Marseille, discours de Fabien Roussel (23 novembre 2025)
+  outcome: retained
+  source: fabien-roussel-meeting-de-marseille-discours-de-fabien-roussel-23-novembre
+- url: https://xn--ambitionsant2022-mqb.fhf.fr/medias/exe-la-france-des-jours-heureux-livre-stc-compressed-6232177c5af32228446743.pdf
+  title: Programme présidentielle 2022 « La France des Jours heureux »
+  outcome: retained
+  source: fabien-roussel-programme-presidentielle-2022-la-france-des-jours-heureux-fa
+- url: https://www.sudradio.fr/linvite-politique/arcelormittal-fabien-roussel-reclame-une-nationalisation-totale-ou-partielle
+  title: 'ArcelorMittal : Fabien Roussel réclame une nationalisation totale ou partielle (Sud Radio)'
+  outcome: retained
+  source: fabien-roussel-arcelormittal-fabien-roussel-reclame-une-nationalisation-tot
+- url: https://www.publicsenat.fr/actualites/politique/roussel-pcf-dit-oui-a-des-referendums-d-initiative-citoyenne-sur-tous-les-sujets
+  title: Roussel (PCF) dit oui à des « référendums d'initiative citoyenne sur tous les sujets » (Public Sénat)
+  outcome: retained
+  source: fabien-roussel-roussel-pcf-dit-oui-a-des-referendums-d-initiative-citoyenne
+- url: https://lcp.fr/actualites/la-france-va-reconnaitre-l-etat-de-palestine-ce-lundi-une-decision-contestee-par
+  title: La France va reconnaître l'État de Palestine ce lundi (LCP)
+  outcome: retained
+  source: fabien-roussel-la-france-va-reconnaitre-l-etat-de-palestine-ce-lundi-une-de
+- url: https://www.sudradio.fr/linvite-politique/ukraine-je-ne-veux-pas-que-la-france-entre-en-guerre-contre-la-russie-declare-fabien-roussel
+  title: 'Ukraine : « Je ne veux pas que la France entre en guerre contre la Russie » (Sud Radio)'
+  outcome: retained
+  source: fabien-roussel-ukraine-je-ne-veux-pas-que-la-france-entre-en-guerre-contre
+- url: https://www.connaissancedesenergies.org/afp/defense-la-dissuasion-nucleaire-fait-debat-lassemblee-nationale-230524
+  title: 'Défense : la dissuasion nucléaire fait débat à l''Assemblée nationale (AFP)'
+  outcome: retained
+  source: fabien-roussel-defense-la-dissuasion-nucleaire-fait-debat-a-l-assemblee-nat
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/1234/AN/517.pdf
+  title: Amendement n° 517 au projet de loi de programmation militaire 2024-2030
+  outcome: retained
+  source: fabien-roussel-amendement-n-517-au-projet-de-loi-de-programmation-militaire
+- url: https://www.assemblee-nationale.fr/dyn/15/amendements/4629/AN/107.pdf
+  title: Amendement n° 107 au PLFR pour 2021 (2), CVAE
+  outcome: retained
+  source: fabien-roussel-amendement-n-107-au-plfr-pour-2021-2-n-4629-avant-l-article
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/1680A/AN/1615.pdf
+  title: Amendement n° I-1615 au PLF 2024, droits de succession
+  outcome: retained
+  source: fabien-roussel-amendement-n-i-1615-au-plf-2024-n-1680-apres-l-article-3-dro
+- url: https://www.maire-info.com/election-presidentielle/fabien-roussel-veut-retablir-la-clause-de-competence-generale-pour-toutes-les-collectivites-art26-26219
+  title: Fabien Roussel veut rétablir la clause de compétence générale « pour toutes les collectivités » (Maire-info)
+  outcome: retained
+  source: fabien-roussel-fabien-roussel-veut-retablir-la-clause-de-competence-general
+- url: https://www.ozap.com/actu/-elysee-2022-vive-la-television-publique-et-la-redevance-tele-lance-fabien-roussel-sur-france-2/615213
+  title: '« Elysée 2022 » : « Vive la télévision publique et la redevance télé ! » (Puremédias)'
+  outcome: retained
+  source: fabien-roussel-elysee-2022-vive-la-television-publique-et-la-redevance-tele
+- url: https://www.publicsenat.fr/actualites/politique/fabien-roussel-demande-a-emmanuel-macron-de-bloquer-les-prix-de-l-electricite-et
+  title: Fabien Roussel demande à Emmanuel Macron de « bloquer les prix de l'électricité et du gaz » (Public Sénat)
+  outcome: retained
+  source: fabien-roussel-fabien-roussel-demande-a-emmanuel-macron-de-bloquer-les-prix
+- url: https://www.publicsenat.fr/actualites/politique/sortie-du-nucleaire-melenchon-et-jadot-ne-vivent-pas-dans-le-meme-monde-que
+  title: 'Sortie du nucléaire : Mélenchon et Jadot « ne vivent pas dans le même monde que nous » (Public Sénat)'
+  outcome: retained
+  source: fabien-roussel-sortie-du-nucleaire-melenchon-et-jadot-ne-vivent-pas-dans-le
+- url: https://www.assemblee-nationale.fr/dyn/16/amendements/0808/AN/8.pdf
+  title: Amendement n° 8 à la proposition de loi visant à protéger EDF d'un démembrement (n° 808), signé notamment par M. Roussel
+  outcome: rejected
+  reason: Lu ; amendement de statut d'EDF (établissement public) signé du groupe GDR, sans rapport direct avec une sortie du marché européen de l'électricité ; non retenu comme preuve.
+- url: https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QG3243.pdf
+  title: Question au Gouvernement n° 3243, impôts de production
+  outcome: rejected
+  reason: Lu ; Roussel n'y fait qu'une interruption (« Qui va compenser cette baisse ? »), non retenue comme position.
+- url: https://www.europe1.fr/politique/soutien-a-lukraine-nous-navons-pas-besoin-dun-george-bush-a-la-francaise-lance-fabien-roussel-4235081
+  title: 'Soutien à l''Ukraine : « Nous n''avons pas besoin d''un George Bush à la française » (Europe 1)'
+  outcome: inaccessible
+  reason: Page protégée par un contrôle anti-robot (Cloudflare) ; contrôle d'accès non contourné.
+- url: https://www.elyseescope.com/le-radar/fabien-roussel-approche-budget-2027
+  title: 'ÉlyséeScope 2027 : articles sur Fabien Roussel (budget, fiscalité, immigration, travail)'
+  outcome: rejected
+  reason: Agrégateur de synthèses sans citation attribuable ni source primaire ; non retenu, aucune piste utilisée.
+- url: https://votons-2027.fr/candidats/roussel/programme/economie
+  title: 'votons-2027.fr : programme économie de Roussel'
+  outcome: rejected
+  reason: Site de synthèse de programmes (agrégateur) ; non consulté au-delà de l'extrait de résultat de recherche.
+- url: https://www.parlons-politique.fr/analyses-opinions/depenses-militaires-ou-services-publics-le-choix-budgetaire-qui-pese-sur-le-pouvoir-dachat-des-francais_27160/
+  title: 'Parlons-Politique : dépenses militaires ou services publics'
+  outcome: rejected
+  reason: Analyse d'opinion non attribuable à Roussel, signalée dans l'extrait comme générée automatiquement.
+evidenceAdded:
+- fabien-roussel-economie-001
+- fabien-roussel-economie-002
+- fabien-roussel-economie-003
+- fabien-roussel-economie-004
+- fabien-roussel-economie-005
+- fabien-roussel-fiscalite-001
+- fabien-roussel-fiscalite-002
+- fabien-roussel-fiscalite-003
+- fabien-roussel-fiscalite-004
+- fabien-roussel-fiscalite-005
+- fabien-roussel-institutions-001
+- fabien-roussel-institutions-002
+- fabien-roussel-institutions-003
+- fabien-roussel-institutions-004
+- fabien-roussel-international-001
+- fabien-roussel-international-002
+- fabien-roussel-defense-001
+- fabien-roussel-defense-002
+- fabien-roussel-defense-003
+- fabien-roussel-democratie-001
+- fabien-roussel-energie-001
+- fabien-roussel-travail-001
+evidenceCorroborated: []
+evidenceCorrected: []
+duplicatesAvoided: []
+verified:
+- fabien-roussel-economie-001
+- fabien-roussel-economie-002
+- fabien-roussel-economie-003
+- fabien-roussel-economie-004
+- fabien-roussel-economie-005
+- fabien-roussel-fiscalite-001
+- fabien-roussel-fiscalite-002
+- fabien-roussel-fiscalite-003
+- fabien-roussel-fiscalite-004
+- fabien-roussel-fiscalite-005
+- fabien-roussel-institutions-001
+- fabien-roussel-institutions-002
+- fabien-roussel-institutions-004
+- fabien-roussel-international-001
+- fabien-roussel-international-002
+- fabien-roussel-defense-001
+- fabien-roussel-defense-002
+- fabien-roussel-defense-003
+- fabien-roussel-democratie-001
+- fabien-roussel-energie-001
+- fabien-roussel-travail-001
+toVerify:
+- fabien-roussel-economie-002
+- fabien-roussel-institutions-003
+- fabien-roussel-international-001
+- fabien-roussel-defense-003
+- fabien-roussel-democratie-001
+contradictions:
+- evidence:
+  - fabien-roussel-energie-001
+  note: 'Dans la même émission du 2 février 2022, Roussel veut « investir massivement dans la production d''énergies renouvelables » et « arrêter d''investir dans des éoliennes offshores » : deux propos de nuance différente, non contradictoires au sens strict (renouvelables en général / éolien offshore), conservés dans une seule preuve AMBIGUOUS.'
+gaps:
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: economie
+  question: economie-controle-rachats-etrangers
+  note: 'Requêtes : « Fabien Roussel rachat entreprises françaises investisseurs étrangers contrôle État "souveraineté" OPA » ; « Roussel Alstom General Electric commission d''enquête rachat étranger "Roussel" entreprises stratégiques protéger nationaliser veto État décret Montebourg ». Les résultats portent sur le cadre général (seuil de contrôle des investissements étrangers abaissé à 10 %) et sur la commission d''enquête de 2018 sur Alstom, dont Roussel était secrétaire, sans propos de lui sur le contrôle des rachats ; lecture des textes en cache (programme 2022, congrès 2026, discours de Marseille) : le programme parle de « nationalisations » et de « prises de participation » pour des entreprises (ArcelorMittal), pas d''un contrôle des rachats étrangers. Aucun propos ni vote retrouvé (Roussel n''est plus député depuis juin 2024).'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: economie
+  question: economie-alleger-regles-entreprises
+  note: 'Requêtes : « Fabien Roussel simplification administrative entreprises "paperasse" OR "normes" OR "charges administratives" PME artisans Roussel allègement » ; « Roussel candidat PCF TPE PME "cotisations" "charges" "paperasse" OR "formalités" création d''entreprise simplifier artisans commerçants proposition ». Aucun propos de Roussel sur l''allègement des règles de création ou de gestion des entreprises ; résultats : projet de loi de simplification, question écrite d''artisans, prêt à taux négatif pour TPE-PME (Public Sénat, mesure d''investissement sans rapport) ; le programme 2022 ne parle de « simplification » que pour les procédures judiciaires.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: economie
+  question: economie-supprimer-agences-etat
+  note: 'Requêtes : « Fabien Roussel opérateurs de l''État agences supprimer "agences" Roussel fonctionnaires suppression postes services publics 2026 » ; « Roussel PCF "agences" "opérateurs de l''État" coupes fonctionnaires "Montchalin" fusion suppression agences réaction communistes services publics Roussel défend agences ». Les résultats concernent le plan Montchalin (fusion ou suppression d''un tiers des agences), la commission d''enquête du Sénat présidée par Pierre Barros (PCF) et des communiqués syndicaux ; aucun propos de Fabien Roussel sur les agences et opérateurs. Les textes en cache (programme 2022, congrès 2026) ne parlent que des agences de notation et des agences de l''ONU.'
+- kind: NO_PERSONAL_POSITION
+  personality: fabien-roussel
+  theme: fiscalite
+  question: fiscalite-reduire-droits-succession
+  evidence:
+  - fabien-roussel-fiscalite-001
+  - fabien-roussel-fiscalite-002
+  note: 'Requêtes : « Fabien Roussel "droits de succession" OR "héritage" OR "transmission" taxer patrimoine petits héritages exonération Roussel » ; « https://www.assemblee-nationale.fr/dyn/16/amendements/1680A/AN/1615.pdf ». Deux preuves AMBIGUOUS : l''amendement I-1615 (PLF 2024, cosigné par Roussel et le groupe GDR) relève l''abattement (170 000 euros, 15 000 euros par enfant) mais durcit le barème (5 % à 60 %) et le cumul sur la vie ; le programme 2022 (proposition 128) prévoit une réforme plus progressive avec franchise de 170 000 euros. Mélange de baisse (petites transmissions) et de hausse (grosses transmissions) : aucune position claire sur l''énoncé. Aucun propos récent trouvé.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: fiscalite
+  question: fiscalite-baisse-prelevements-obligatoires
+  note: 'Requêtes : « Fabien Roussel "prélèvements obligatoires" OR "baisser les impôts" OR "baisse des impôts" TVA énergie 2026 "pouvoir d''achat" propose » ; « Roussel "baisser les impôts" OR "trop d''impôts" OR "impôt sur le revenu" OR "TVA" candidat 2027 fiscalité programme "pression fiscale" PCF Roussel entretien 2026 impôts ». Résultats : synthèses d''agrégateurs (non retenues) et amendements d''autres députés ; Roussel veut baisser la TVA sur l''énergie (discours de Marseille : « baisse de la TVA sur l''énergie »), rétablir l''ISF et accroître l''impôt des grandes sociétés, mais aucun propos sur le niveau global des prélèvements obligatoires. Aucune position retrouvée sur l''énoncé.'
+- kind: REPORTED_UNVERIFIABLE
+  personality: fabien-roussel
+  theme: institutions
+  question: institutions-autonomie-fiscale-collectivites
+  evidence:
+  - fabien-roussel-institutions-003
+  note: 'Requêtes : « Fabien Roussel collectivités locales dotations autonomie financière communes maire Saint-Amand Roussel "autonomie fiscale" OR "taxe d''habitation" compensation » ; « Roussel AMF "Territoires unis" Rencontre des libertés locales 15 mars 2022 candidats "autonomie fiscale" OR "autonomie financière" communes Roussel discours ». Seule piste : Maire-info (16 mars 2022) rapporte l''« autonomie financière et fiscale » parmi les mesures du programme présenté devant les élus locaux ; reformulation du journaliste, non retrouvée dans le texte du programme 2022 en cache ni dans une source de l''intéressé (discours du 15 mars 2022 non retrouvé). Le texte du congrès 2026 (position collective du parti) demande que les collectivités disposent de moyens financiers suffisants, sans parler d''autonomie fiscale.'
+- kind: NO_PERSONAL_POSITION
+  personality: fabien-roussel
+  theme: institutions
+  question: institutions-supprimer-senat
+  evidence:
+  - fabien-roussel-institutions-004
+  note: 'Requêtes : « Fabien Roussel supprimer le Sénat OR "réforme du Sénat" OR "transformation démocratique du Sénat" Roussel déclaration » ; « Roussel PCF Sénat "VIe République" suppression Sénat chambre unique OR "assemblée unique" communistes sénateurs PCF position bicamérisme ». Seule preuve : le programme 2022 (proposition 132) prévoit une « réflexion » sur la transformation démocratique du Sénat, sans suppression annoncée ni exclue ; aucun propos de Roussel pour ou contre la suppression ; un média rapporte que le PCF souhaite une réflexion sur sa transformation (position collective, 2024).'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: international
+  question: international-utiliser-avoirs-russes-geles
+  note: 'Requêtes : « Fabien Roussel avoirs russes gelés Ukraine reconstruction utiliser actifs gelés Euroclear » ; « Roussel PCF avoirs russes "immobilisés" OR "gelés" proposition résolution Ukraine reconstruction communistes Assemblée ». Aucune déclaration, proposition de résolution ni vote de Roussel sur l''usage des avoirs de la banque centrale russe (la résolution européenne de mars 2025 et la résolution 2225 de 2024 relèvent d''autres auteurs ; Roussel n''était plus député ; le cahier « Paix et défense nationale » du PCF parle de geler les avoirs de dirigeants israéliens, sans rapport). Aucune position retrouvée.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: democratie
+  question: democratie-referendum-politique-immigration
+  note: 'Requêtes : « Fabien Roussel référendum sur l''immigration Roussel "référendum" immigration Retailleau Bardella réponse PCF » ; « Roussel "immigration" "référendum" 2025 OR 2026 candidat PCF refuse OR favorable consultation du peuple immigration quotas "pas de référendum" ». Aucun propos de Roussel pour ou contre un référendum sur l''immigration : les articles trouvés rapportent la réaction d''Ian Brossat (PCF) au référendum voulu par la droite, un appel de Roussel à un « consensus républicain » sur l''immigration (Europe 1, page inaccessible et déjà traitée dans un journal précédent) et une synthèse d''agrégateur non retenue. Deux sens cherchés, rien de vérifiable.'
+- kind: NO_PERSONAL_POSITION
+  personality: fabien-roussel
+  theme: energie
+  question: energie-supprimer-aides-solaire-eolien
+  evidence:
+  - fabien-roussel-energie-001
+  note: 'Requêtes : « Fabien Roussel éolien photovoltaïque subventions OR "tarifs d''achat" OR "aides" renouvelables intermittentes Roussel contre l''éolien » ; « Roussel éolien "moratoire" OR "éoliennes" OR "énergies renouvelables" PCF subventions publiques renouvelables Roussel "intermittentes" nucléaire priorité Public Sénat ». Une preuve AMBIGUOUS (Public Sénat, 2 février 2022) : investissement massif dans les renouvelables mais arrêt de l''investissement dans l''éolien offshore ; le programme 2022 prévoit d''investir dans « les énergies renouvelables (solaire, éolien et surtout hydraulique) » dans un mix 100 % public. Aucun propos sur la suppression des aides publiques au solaire et à l''éolien.'
+- kind: NOT_FOUND
+  personality: fabien-roussel
+  theme: numerique
+  question: numerique-donnees-sante-hebergeurs-europeens
+  note: 'Requêtes : « Fabien Roussel Health Data Hub Microsoft hébergement données de santé souveraineté cloud européen » ; « Roussel PCF "données de santé" souveraineté numérique cloud souverain hébergement Doctolib Microsoft communistes proposition de loi hébergement données santé ». Les résultats portent sur le Health Data Hub, le choix de Scaleway (avril 2026) et des questions écrites d''autres députés ; ni Fabien Roussel ni le PCF n''y apparaissent. Les textes en cache (cahier « Paix et défense nationale », congrès 2026) parlent de souveraineté numérique et de lois extraterritoriales américaines, sans traiter de l''hébergement des données de santé.'
+signals: []

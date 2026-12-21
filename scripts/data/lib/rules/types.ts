@@ -48,6 +48,8 @@ export type RuleContext = {
   research?: Research;
   /** Texte de `public/data/glossary.json` s'il existe (spec 009) : la règle GLOSS vérifie qu'il suit le corpus. */
   publishedGlossary?: string;
+  /** Texte de `data/reports/banque-coeur.json` s'il existe (spec 010) : la règle CORE vérifie qu'il suit le corpus. */
+  coreReport?: string;
 };
 
 export type Rule = { code: string; run: (ctx: RuleContext) => Violation[] };

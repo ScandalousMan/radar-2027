@@ -1,0 +1,386 @@
+# Journal de mission (spec 008, FR-029 ; mission cœur de la spec 010, lot 2).
+# Dominique de Villepin, 24 questions cœur ouvertes (international, defense, democratie, institutions, energie) : preuves de position ou lacunes par question.
+id: 2026-12-06-coeur-dominique-de-villepin-lot-2-a
+mode: PERSONALITY
+author: claude
+model: sonnet
+request: 'Mission déléguée par l''orchestrateur (spec 010, banque cœur, lot 2, tâche T018), mode PERSONALITY limité aux 24 questions cœur ouvertes
+  de Dominique de Villepin (international, defense, democratie, institutions, energie) : preuve POSITION qualifiée personnelle VERIFIED_QUOTE
+  ou lacune avec question (NOT_FOUND ou NO_PERSONAL_POSITION) pour chacune ; aucune écriture dans personnalites.yaml, signalements.yaml, positions,
+  questions ni candidates.'
+startedAt: 2026-12-06
+completedAt: 2026-12-06
+state: completed
+scope:
+  personalities:
+  - dominique-de-villepin
+  themes:
+  - international
+  - defense
+  - democratie
+  - institutions
+  - energie
+  questions:
+  - international-primaute-loi-nationale-v2
+  - international-aide-developpement-0-7
+  - international-renegocier-traites-competences
+  - international-quitter-commandement-otan
+  - international-utiliser-avoirs-russes-geles
+  - international-reconnaissance-etat-palestine
+  - international-sortir-marche-europeen-electricite
+  - defense-reduire-budget-armees
+  - defense-armes-ukraine
+  - defense-renoncer-modernisation-dissuasion
+  - defense-dissuasion-protection-europe-v2
+  - democratie-referendum-initiative-citoyenne
+  - democratie-referendum-exceptionnel
+  - democratie-champ-referendum-inchange
+  - democratie-referendum-politique-immigration
+  - institutions-proportionnelle-legislatives
+  - institutions-competences-retour-etat-v2
+  - institutions-supprimer-senat
+  - institutions-autonomie-fiscale-collectivites
+  - energie-reduire-part-nucleaire
+  - energie-nouveaux-reacteurs-au-dela-epr2
+  - energie-accelerer-eolien-terrestre
+  - energie-petits-reacteurs-modulaires
+  - energie-supprimer-aides-solaire-eolien
+queries:
+- at: 2026-12-06
+  query: 'Lecture du corpus : candidates.yaml, questions (international, defense, democratie, institutions, energie), registre de sources et preuves
+    de dominique-de-villepin, journal 2026-12-05-ajout-dominique-de-villepin'
+  category: EXISTING_CORPUS
+  tool: Bash/cat
+- at: 2026-12-06
+  query: Dominique de Villepin programme présidentielle 2027 La France humaniste propositions
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Dominique de Villepin entretien Ukraine avoirs russes OTAN nucléaire dissuasion européenne
+  category: FULL_INTERVIEWS
+  tool: WebSearch
+- at: 2026-12-06
+  query: Dominique de Villepin référendum proportionnelle Sénat nucléaire éolien entretien 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: LCP « que retenir des 258 propositions du programme de Dominique de Villepin » (page ouverte en texte brut)
+  category: NATIONAL_MEDIA
+  tool: Bash/curl
+- at: 2026-12-06
+  query: lafrancehumaniste.fr (accueil), programme/reussir-a-nouveau (sommaire), état des lieux et chapitres 1 à 25 (texte brut)
+  category: CAMPAIGN_SITE
+  tool: Bash/curl
+- at: 2026-12-06
+  query: 'grep sur les 25 chapitres du programme : proportionnel|Sénat|référendum|collectivités|autonomie fiscale|nucléaire|éolien|solaire|réacteur|EPR|SMR|marché
+    européen|OTAN|dissuasion|Ukraine|avoirs|Palestine|aide au développement|0,7|armées|traités|loi nationale|primauté'
+  category: CAMPAIGN_SITE
+  tool: Bash/grep
+- at: 2026-12-06
+  query: 'lafrancehumaniste.fr/chroniques.html + rss.xml : 53 chroniques signées téléchargées et fouillées (grep avoirs russes|proportionnelle|Sénat|éolien|solaire|SMR|petits
+    réacteurs|primauté|référendum|OTAN)'
+  category: PERSONAL_SITE
+  tool: Bash/curl+grep
+- at: 2026-12-06
+  query: lafrancehumaniste.fr/articles/chemin-gaulliste, le-moment-francais-sorbonne, la-bifurcation-ecologique, moment-europeen-europe-souveraine,
+    risque-identitaire-territoires, le-devoir-dagir-et-proteger (lecture intégrale)
+  category: SPEECHES_PRESS_CONFERENCES
+  tool: Bash/curl
+- at: 2026-12-06
+  query: Audition de Dominique de Villepin, commission des affaires étrangères de l'Assemblée nationale, 2025-04-10 (compte rendu PDF, recherche
+    de Palestine|OTAN|dissuasion|Ukraine|avoirs|nucléaire)
+  category: ASSEMBLEE_NATIONALE
+  tool: Bash/curl+pdftotext
+- at: 2026-12-06
+  query: Le Grand Continent « Le pouvoir de dire Non » doctrine Villepin (texte intégral signé)
+  category: SPECIALIZED_PUBLICATIONS
+  tool: Bash/curl
+- at: 2026-12-06
+  query: Villepin « avoirs russes » gelés Ukraine confisquer
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Villepin « avoirs russes » Euroclear prêt de réparations Ukraine candidat présidentielle
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Villepin reconnaissance État de Palestine France septembre 2025 Macron Villepin a salué
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: 'LCP « État de Palestine : les principales réactions à l''annonce de Macron » (2025-07-25), réaction de Dominique de Villepin'
+  category: NATIONAL_MEDIA
+  tool: Bash/curl
+- at: 2026-12-06
+  query: Villepin proportionnelle élections législatives scrutin proportionnel Sénat supprimer
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Villepin « dose de proportionnelle » OR « scrutin proportionnel » législatives candidat 2027 institutions
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Villepin « supprimer le Sénat » OR « réforme du Sénat » OR « avenir du Sénat » 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Villepin commandement intégré de l'OTAN sortir retour 2009 erreur
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Villepin référendum sur l'immigration quotas
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Villepin éoliennes nucléaire EPR petits réacteurs interview énergie 2026 candidat
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Villepin « petits réacteurs » OR « SMR » OR « Nuward » nucléaire programme énergie
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Villepin éolien terrestre OR « éoliennes » moratoire OR accélérer renouvelables candidat
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Villepin traités européens renégocier primauté droit européen loi nationale Conseil constitutionnel Villepin 2026
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Villepin « droit européen » « loi nationale » OR « primauté » souveraineté candidat 2027 conflit règle européenne
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: Villepin dissuasion nucléaire modernisation extension européenne 2026 Macron discours dissuasion
+  category: NATIONAL_MEDIA
+  tool: WebSearch
+- at: 2026-12-06
+  query: 'ÉlyséeScope (institutions) et votons-2027.fr (programme) : fiches d''agrégateurs ouvertes comme pistes, non utilisées comme sources'
+  category: SPECIALIZED_PUBLICATIONS
+  tool: Bash/curl
+categoriesExplored:
+- EXISTING_CORPUS
+- NATIONAL_MEDIA
+- FULL_INTERVIEWS
+- CAMPAIGN_SITE
+- PERSONAL_SITE
+- SPEECHES_PRESS_CONFERENCES
+- ASSEMBLEE_NATIONALE
+- SPECIALIZED_PUBLICATIONS
+categoriesNotExplored:
+- category: TV_RADIO_DEBATES
+  reason: audio et vidéo non écoutés par l'agent ; aucune transcription officielle trouvée pour les entretiens de campagne
+- category: ORIGINAL_VIDEOS
+  reason: enregistrements (conférence de presse du 2026-11-20, meetings) non visionnés
+- category: SOCIAL_MEDIA
+  reason: comptes sociaux non explorés ; seul un message relayé par la presse a été vu (chronique d'origine retrouvée)
+- category: SENAT
+  reason: hors périmètre de ses mandats (pas de parlementaire) ; non consulté
+- category: HISTORICAL_ARCHIVES
+  reason: 'propos de 2002 à 2012 volontairement non explorés (consigne : privilégier 2023-2026)'
+exhaustive: false
+sourcesConsulted:
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html
+  title: 'Réussir à nouveau, chapitre 1 : Et si on se disait tout ?'
+  outcome: retained
+  source: dominique-de-villepin-programme-ch01
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html
+  title: 'Réussir à nouveau, chapitre 2 : Un peu de sérieux !'
+  outcome: retained
+  source: dominique-de-villepin-programme-ch02
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html
+  title: 'Réussir à nouveau, chapitre 6 : La République courageuse'
+  outcome: retained
+  source: dominique-de-villepin-programme-ch06
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html
+  title: 'Réussir à nouveau, chapitre 8 : La démocratie de consentement'
+  outcome: retained
+  source: dominique-de-villepin-reussir-a-nouveau-chapitre-8-la-democratie-de-consentement-l
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html
+  title: 'Réussir à nouveau, chapitre 10 : Retrouvons notre levier d''Archimède européen !'
+  outcome: retained
+  source: dominique-de-villepin-programme-ch10
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html
+  title: 'Réussir à nouveau, chapitre 11 : Protégeons les Français, portons la voix de la France'
+  outcome: retained
+  source: dominique-de-villepin-programme-ch11
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html
+  title: 'Réussir à nouveau, chapitre 12 : Rendre aux Français le pouvoir de vivre'
+  outcome: retained
+  source: dominique-de-villepin-programme-ch12
+- url: https://lafrancehumaniste.fr/articles/le-devoir-dagir-et-proteger.html
+  title: Après la nécessité de reconnaissance de l'Etat palestinien, maintenant le devoir d'agir et de protéger
+  outcome: retained
+  source: dominique-de-villepin-chronique-palestine-devoir-agir
+- url: https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html
+  title: Le moment français (Sorbonne)
+  outcome: retained
+  source: dominique-de-villepin-chronique-moment-francais
+- url: https://lafrancehumaniste.fr/articles/chemin-gaulliste.html
+  title: Le chemin gaulliste
+  outcome: retained
+  source: dominique-de-villepin-chronique-chemin-gaulliste
+- url: https://lafrancehumaniste.fr/articles/la-bifurcation-ecologique.html
+  title: La bifurcation écologique
+  outcome: retained
+  source: dominique-de-villepin-chronique-bifurcation-ecologique
+- url: https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html
+  title: 'Le moment européen : manifeste pour une Europe souveraine'
+  outcome: retained
+  source: dominique-de-villepin-chronique-moment-europeen
+- url: https://lafrancehumaniste.fr/articles/risque-identitaire-territoires.html
+  title: Le risque identitaire à l'échelle des territoires
+  outcome: retained
+  source: dominique-de-villepin-chronique-risque-identitaire-territoires
+- url: https://legrandcontinent.eu/fr/2025/04/07/doctrine-villepin-le-pouvoir-de-dire-non/
+  title: Le pouvoir de dire Non (doctrine signée Dominique de Villepin, Le Grand Continent)
+  outcome: retained
+  source: dominique-de-villepin-gc-pouvoir-de-dire-non
+- url: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_afetr/l17cion_afetr2425051_compte-rendu.pdf
+  title: Audition de Dominique de Villepin, commission des affaires étrangères de l'Assemblée nationale (2025-04-10)
+  outcome: retained
+  source: dominique-de-villepin-an-audition-affaires-etrangeres
+- url: https://lafrancehumaniste.fr/programme/reussir-a-nouveau/
+  title: 'Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (sommaire, 258 propositions)'
+  outcome: rejected
+  reason: Page de sommaire lue pour repérer les chapitres ; les citations viennent des chapitres enregistrés.
+- url: https://lafrancehumaniste.fr/articles/iran-guerre-illegale-tribune.html
+  title: 'Iran : Cette guerre est illégale, illégitime, inefficace et dangereuse (2026-03-03)'
+  outcome: rejected
+  reason: 'Texte lu : mentionne « dix-neuf ans de renoncements depuis la réintégration de l''OTAN voulue par Nicolas Sarkozy » ; non enregistré,
+    cité seulement en contexte (international-003).'
+- url: https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de
+  title: 'Présidentielle 2027 : que retenir des 258 propositions du programme de Dominique de Villepin ? (LCP, 2026-11-20)'
+  outcome: rejected
+  reason: Source secondaire de contexte (qualité B) lue pour guider la lecture du programme ; les citations viennent du programme officiel.
+- url: https://lcp.fr/actualites/etat-de-palestine-les-principales-reactions-a-l-annonce-de-macron-391199
+  title: 'État de Palestine : les principales réactions à l''annonce de Macron (LCP, 2025-07-25)'
+  outcome: rejected
+  reason: Relais d'un message de Villepin ; la chronique d'origine (source primaire) est enregistrée à la place.
+- url: https://www.elyseescope.com/candidat/dominique-de-villepin/institutions
+  title: ÉlyséeScope, fiche institutions de Dominique de Villepin
+  outcome: rejected
+  reason: 'Agrégateur : piste vers la chronique « Le chemin gaulliste », jamais source ; la page primaire a été retrouvée et enregistrée.'
+- url: https://votons-2027.fr/candidats/villepin/programme
+  title: votons-2027.fr, programme de Dominique de Villepin
+  outcome: rejected
+  reason: Agrégateur ouvert comme piste ; non exploité (règle SRC-AGGREGATOR).
+evidenceAdded:
+- dominique-de-villepin-international-001
+- dominique-de-villepin-international-002
+- dominique-de-villepin-international-003
+- dominique-de-villepin-international-004
+- dominique-de-villepin-international-005
+- dominique-de-villepin-defense-001
+- dominique-de-villepin-defense-002
+- dominique-de-villepin-defense-003
+- dominique-de-villepin-defense-004
+- dominique-de-villepin-democratie-001
+- dominique-de-villepin-democratie-002
+- dominique-de-villepin-democratie-003
+- dominique-de-villepin-democratie-004
+- dominique-de-villepin-institutions-001
+- dominique-de-villepin-institutions-002
+- dominique-de-villepin-energie-001
+- dominique-de-villepin-energie-002
+- dominique-de-villepin-energie-003
+verified:
+- 14 citations VERIFIED_QUOTE retrouvées mot pour mot dans le texte en cache, après normalisation des apostrophes par le cache (4 autres preuves
+  AMBIGUOUS ou NO_DIRECT_EVIDENCE aussi vérifiées).
+- Les passages mentionnés en verificationNotes (audition AN pages 5, 7 et 8 du PDF ; chronique de mars 2026 ; chronique de mai 2026) ont été retrouvés
+  dans le texte en cache des sources enregistrées.
+toVerify:
+- 'Entretiens radio et télévisés de campagne (France Inter, RTL, BFMTV, LCI, C à vous, Public Sénat) : non écoutés ; pourraient couvrir les 10
+  lacunes de ce lot (avoirs russes, proportionnelle, Sénat, SMR, aides aux renouvelables, primauté du droit national).'
+- 'Palestine : aucun propos retrouvé après la reconnaissance du 2025-09-22 ; la preuve repose sur la réaction du 2025-07-24.'
+- Folio imprimé de l'audition AN (pages du PDF 5, 7, 8) non confirmé.
+gaps:
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: institutions
+  question: institutions-proportionnelle-legislatives
+  note: 'Recherches : programme (25 chapitres lus et fouillés), 53 chroniques signées, audition de l''Assemblée nationale, GC, 3 requêtes web
+    ciblées (Villepin + proportionnelle / dose de proportionnelle / scrutin proportionnel). Seul passage voisin : chapitre 2 du programme, constat
+    que « notre système de scrutin majoritaire » permet à des charnières entre blocs de provoquer des « séismes » en déplaçant peu de voix ; description,
+    sans proposition de changement de mode de scrutin. Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: institutions
+  question: institutions-supprimer-senat
+  note: 'Recherches : programme (25 chapitres), 53 chroniques, audition AN, 2 requêtes web ciblées (Villepin + « supprimer le Sénat » / « réforme
+    du Sénat », et la requête large sur les institutions). Seules mentions : la chronique « Le risque identitaire à l''échelle des territoires
+    » cite le Sénat parmi les institutions de l''échelle nationale ; le programme (ch. 2) note que le RN n''aurait pas le Sénat de son côté. Aucune
+    proposition sur le Sénat. Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: energie
+  question: energie-petits-reacteurs-modulaires
+  note: 'Recherches : programme (grep SMR, réacteur, modulaire sur 25 chapitres), 53 chroniques, 2 requêtes web ciblées (Villepin + petits réacteurs
+    / SMR / Nuward ; Villepin + éoliennes nucléaire EPR petits réacteurs). Passages voisins : « inventer le nucléaire de demain » et recherche
+    nucléaire (chronique de 2025-08-24), proposition 6 du programme sur les six EPR2 ; aucune mention de petits réacteurs modulaires ni de financement
+    public de SMR. Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: energie
+  question: energie-supprimer-aides-solaire-eolien
+  note: 'Recherches : programme (grep solaire, éolien, subvention, aides, appels d''offres sur 25 chapitres), 53 chroniques, 2 requêtes web ciblées
+    (Villepin + éolien terrestre / moratoire / renouvelables ; Villepin + éoliennes nucléaire EPR). La proposition 117 évoque des « appels d''offres
+    » technologie par technologie selon le prix de production, sans parler des aides publiques ; la chronique du 2025-08-24 prône un « déploiement
+    massif des renouvelables électriques » sans traiter des aides (voir energie-003, rattachée à une autre question). Ne vaut ni neutralité ni
+    opposition.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: international
+  question: international-primaute-loi-nationale-v2
+  note: 'Recherches : programme (chapitres 5, 10 et 11 lus), 53 chroniques, audition AN, 2 requêtes web ciblées (Villepin + primauté droit européen
+    / loi nationale / traités). Passages voisins sans lien direct : « Il n''y a pas de souveraineté nationale possible sans une souveraineté européenne
+    commune » (chapitre 10) ; chronique de mars 2026 sur le pacte de souveraineté ; la chronique « Le chemin gaulliste » critique la sortie de
+    la CEDH au nom d''un « souverainisme juridique simpliste » (propos rapporté sur le RN, non sur l''énoncé). Aucune phrase sur l''application
+    d''une loi nationale en cas de conflit avec une règle de l''Union. Ne vaut ni neutralité ni opposition.'
+- kind: NOT_FOUND
+  personality: dominique-de-villepin
+  theme: international
+  question: international-utiliser-avoirs-russes-geles
+  note: 'Recherches : programme (grep avoirs, gelés, banque centrale russe sur 25 chapitres), 53 chroniques, audition AN du 2025-04-10, GC « Le
+    pouvoir de dire Non », 3 requêtes web ciblées (Villepin + avoirs russes gelés ; Villepin + avoirs russes Euroclear prêt de réparations ; entretien
+    Ukraine avoirs russes). Aucune occurrence des avoirs russes dans ses textes ; les résultats web ne mentionnent pas Villepin. Ne vaut ni neutralité
+    ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: international
+  question: international-quitter-commandement-otan
+  evidence:
+  - dominique-de-villepin-international-003
+  note: 'Seuls propos AMBIGUOUS : le programme et la chronique de mars 2026 critiquent la réintégration de 2009 mais proposent de réformer l''OTAN
+    de l''intérieur (pilier européen) ; aucun appel à quitter le commandement intégré (voir international-003). Recherches : programme (ch. 10
+    et 11), chroniques, GC, AN, 1 requête web ciblée (Villepin + commandement intégré OTAN). Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: international
+  question: international-sortir-marche-europeen-electricite
+  evidence:
+  - dominique-de-villepin-international-005
+  note: 'Seuls propos AMBIGUOUS : la proposition 116 (contrats pour différence) et la chronique du 2025-08-24 visent à ne plus dépendre des prix
+    du marché européen sans proposer d''en sortir (voir international-005). Recherches : programme (ch. 12), chroniques, 2 requêtes web larges
+    sur l''énergie. Ne vaut ni neutralité ni opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: democratie
+  question: democratie-referendum-politique-immigration
+  evidence:
+  - dominique-de-villepin-democratie-004
+  note: 'Seul propos NO_DIRECT_EVIDENCE : la proposition 56 prévoit un livre blanc, une convention citoyenne et une loi de programmation, sans
+    référendum ; la chronique « Le chemin gaulliste » refuse un référendum sur la préférence nationale par l''article 11 (voir democratie-004).
+    Recherches : programme (ch. 6, 2, 8), chroniques, 1 requête web ciblée (Villepin + référendum sur l''immigration). Ne vaut ni neutralité ni
+    opposition.'
+- kind: NO_PERSONAL_POSITION
+  personality: dominique-de-villepin
+  theme: energie
+  question: energie-reduire-part-nucleaire
+  evidence:
+  - dominique-de-villepin-energie-002
+  note: 'Seul propos AMBIGUOUS : « nucléaire et renouvelable contre les énergies fossiles » (proposition 6), sans parler de la part relative du
+    nucléaire (voir energie-002). Recherches : programme (ch. 1, 12), chroniques (bifurcation écologique, moment européen), 2 requêtes web ciblées
+    (Villepin + nucléaire EPR petits réacteurs 2026). Ne vaut ni neutralité ni opposition.'
+signals: []

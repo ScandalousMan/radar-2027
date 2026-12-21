@@ -1,5 +1,6 @@
 // Liste ordonnée des règles (ordre du tableau de contracts/corpus-files.md).
 import { AXIS_DIM } from './AXIS-DIM';
+import { CORE } from './CORE';
 import { FR_003 } from './FR-003';
 import { FR_004 } from './FR-004';
 import { FR_005 } from './FR-005';
@@ -18,6 +19,7 @@ import { FR_019 } from './FR-019';
 import { FR_020 } from './FR-020';
 import { GLOSS } from './GLOSS';
 import { ID_UNIQUE } from './ID-UNIQUE';
+import { JOURNAL } from './JOURNAL';
 import { PUB_BUDGET } from './PUB-BUDGET';
 import { PUB_IMMUTABLE } from './PUB-IMMUTABLE';
 import { RECH_EVIDENCE } from './RECH-EVIDENCE';
@@ -55,6 +57,8 @@ export const RULES: Rule[] = [
   FR_019,
   FR_020,
   SCALE,
+  // Banque cœur (spec 010) : muette si data/corpus/banque-coeur.yaml est absent.
+  CORE,
   // Corpus de preuves de la recherche (spec 008) : muettes si data/recherche/ est absent.
   RECH_ID,
   RECH_REF,
@@ -69,6 +73,8 @@ export const RULES: Rule[] = [
   GLOSS,
   PUB_IMMUTABLE,
   PUB_BUDGET,
+  // Journal des changements (spec 012) : muette si data/corpus/journal.yaml est absent.
+  JOURNAL,
 ];
 
 /** Règles portant sur les sources et les positions (relecture d'une position, data:review). */

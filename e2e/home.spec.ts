@@ -1,6 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
+import { expectNoHorizontalScroll } from './fixtures/layout';
+import { isCleanMeasureRequest } from './fixtures/measure';
 
 type Messages = { common: { siteName: string; skipToContent: string; appearance: { toggle: string } }; home: { title: string } };
 
@@ -8,12 +10,12 @@ const fr = JSON.parse(readFileSync(join(__dirname, '../src/i18n/messages/fr.json
 
 const LOCAL_HOSTS = new Set(['localhost', '127.0.0.1', '[::1]']);
 
-test.describe('page d’accueil (export statique)', () => {
-  test('s’affiche en français, titre issu de fr.json, sans requête tierce ni cookie', async ({ page, context }) => {
+test.describe('page d’accueil (export statique)', { tag: '@parcours' }, () => {
+  test('s’affiche en français, titre issu de fr.json, sans cookie ni requête tierce hors mesure', async ({ page, context }) => {
     const external: string[] = [];
     page.on('request', (request) => {
       const { hostname } = new URL(request.url());
-      if (!LOCAL_HOSTS.has(hostname)) external.push(request.url());
+      if (!LOCAL_HOSTS.has(hostname) && !isCleanMeasureRequest(request)) external.push(request.url());
     });
 
     const response = await page.goto('/');
@@ -22,6 +24,7 @@ test.describe('page d’accueil (export statique)', () => {
     await expect(page.locator('html')).toHaveAttribute('lang', 'fr');
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(fr.home.title);
     await expect(page).toHaveTitle(fr.common.siteName);
+    await expectNoHorizontalScroll(page);
 
     expect(external, 'aucune requête hors localhost').toEqual([]);
     expect(await context.cookies(), 'aucun cookie').toEqual([]);

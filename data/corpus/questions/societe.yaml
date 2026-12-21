@@ -312,3 +312,39 @@
     single-claim: true
     both-ends-defensible: true
   introducedIn: 1
+
+# Spec 010 (2026-12-05) : sujet largement débattu absent de la banque, dossier data/relectures/2026-12-05-sujets-debattus.md
+- id: societe-interdire-voile-mineures-espace-public
+  text: "Le port du voile dans l'espace public doit être interdit aux mineures."
+  themes:
+    - societe
+  subject: societe-interdire-voile-mineures-espace-public
+  polarity: "-"
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-05
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+  introducedIn: 6
+- id: societe-signes-religieux-competitions-sportives
+  text: "Le port de signes religieux ostensibles doit être interdit aux sportifs participant à des compétitions."
+  themes:
+    - societe
+  subject: societe-signes-religieux-competitions-sportives
+  polarity: "-"
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-05
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+  introducedIn: 6

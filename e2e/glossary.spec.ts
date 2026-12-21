@@ -142,7 +142,7 @@ test.describe('US4 — résultats', () => {
     const rankingIds = async () => page.getByRole('list', { name: msg('ui.rankingList.label') }).locator(':scope > li').evaluateAll((lis) => lis.map((li) => li.getAttribute('data-candidate')));
 
     await page.goto(linkFor(state));
-    await expect(page.getByRole('heading', { level: 2, name: msg('results.ranking.title') })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 2, name: msg('results.ranking.title'), exact: true })).toBeVisible();
     const withGlossary = await rankingIds();
     expect(withGlossary).toEqual(board.ranked.map((s) => s.candidate.id));
     const first = board.ranked[0]!.candidate.id;
@@ -157,7 +157,7 @@ test.describe('US4 — résultats', () => {
     await serveGlossary(page, null);
     await page.goto('about:blank');
     await page.goto(linkFor(state));
-    await expect(page.getByRole('heading', { level: 2, name: msg('results.ranking.title') })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 2, name: msg('results.ranking.title'), exact: true })).toBeVisible();
     expect(await rankingIds()).toEqual(withGlossary);
   });
 });

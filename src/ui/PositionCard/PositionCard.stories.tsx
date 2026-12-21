@@ -18,6 +18,7 @@ const meta = {
     justification: 'Hausse chiffrée mais ponctuelle, sans indexation au-delà de l’inflation : plutôt d’accord.',
     sources: [sources[0]!],
     reportHref: 'https://github.com/ScandalousMan/radar-2027/issues/new?title=dupont%2Ftravail-smic',
+    reportEmailHref: 'mailto:contact@exemple.fr?subject=%5BSignalement%5D',
   },
   argTypes: {
     value: { control: 'inline-radio', options: [-2, -1, 0, 1, 2] },
