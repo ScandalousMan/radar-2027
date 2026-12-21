@@ -2,7 +2,9 @@
 
 import { useFormatter, useTranslations } from 'next-intl';
 
-export type ComparisonColumnView = { id: string; name: string; slot: 1 | 2 | 3; global: number | null };
+/** Emplacement de série : ordre d'ajout à la comparaison, jamais lié à un candidat ni à un parti. */
+export type SeriesSlot = 1 | 2 | 3 | 4;
+export type ComparisonColumnView = { id: string; name: string; slot: SeriesSlot; global: number | null };
 export type ComparisonRowView = { key: string; label: string; priority: boolean; values: readonly (number | null)[] };
 
 export type ComparisonTableProps = {
@@ -12,19 +14,19 @@ export type ComparisonTableProps = {
   className?: string;
 };
 
-const SERIES_TEXT = { 1: 'text-series-1', 2: 'text-series-2', 3: 'text-series-3' } as const;
+const SERIES_TEXT = { 1: 'text-series-1', 2: 'text-series-2', 3: 'text-series-3', 4: 'text-series-4' } as const;
 
-/** Repère de série : forme (rond, triangle, carré) dans la couleur de l'emplacement (FR-021, FR-039). */
-export function SeriesMark({ slot }: { slot: 1 | 2 | 3 }) {
+/** Repère de série : forme (rond, triangle, carré, losange) dans la couleur de l'emplacement (FR-021, FR-039). */
+export function SeriesMark({ slot }: { slot: SeriesSlot }) {
   return (
     <svg aria-hidden="true" data-series={slot} viewBox="0 0 12 12" className={['size-3 shrink-0', SERIES_TEXT[slot]].join(' ')} fill="currentColor">
-      {slot === 1 ? <circle cx="6" cy="6" r="5" /> : slot === 2 ? <path d="M6 1l5 10H1z" /> : <rect x="1.5" y="1.5" width="9" height="9" />}
+      {slot === 1 ? <circle cx="6" cy="6" r="5" /> : slot === 2 ? <path d="M6 1l5 10H1z" /> : slot === 3 ? <rect x="1.5" y="1.5" width="9" height="9" /> : <path d="M6 0l6 6-6 6-6-6z" />}
     </svg>
   );
 }
 
 /**
- * Comparaison de deux ou trois candidats (FR-019 à FR-021, R10) : blocs par thème sous 640 px,
+ * Comparaison de deux à quatre candidats (FR-019 à FR-021, R10) : blocs par thème sous 640 px,
  * tableau à en-têtes de ligne et de colonne au-delà. Couleurs par emplacement, doublées d'une forme.
  */
 export function ComparisonTable({ columns, rows, onRemove, className = '' }: ComparisonTableProps) {

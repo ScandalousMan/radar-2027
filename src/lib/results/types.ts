@@ -129,7 +129,10 @@ export type CandidateSheet = {
   readonly unansweredCount: number;
 };
 
-export type ComparisonColumn = { readonly candidateId: string; readonly name: string; readonly slot: 1 | 2 | 3; readonly global: number | null };
+/** Emplacement de série, dans l'ordre d'ajout. */
+export type SeriesSlot = 1 | 2 | 3 | 4;
+
+export type ComparisonColumn = { readonly candidateId: string; readonly name: string; readonly slot: SeriesSlot; readonly global: number | null };
 
 export type ComparisonRow = { readonly key: ThemeKey; readonly label: string; readonly priority: boolean; readonly values: readonly (number | null)[] };
 
@@ -152,5 +155,16 @@ export type ViewState =
   | { readonly view: 'candidate'; readonly candidateId: string }
   | { readonly view: 'compare'; readonly candidateIds: readonly string[] };
 
-export const MAX_COMPARED = 3;
+export const MAX_COMPARED = 4;
+
+/** Radar (011) : valeurs `ThemeScore.percent` telles quelles, une par axe. */
+export type RadarView = {
+  readonly axes: readonly { readonly key: ThemeKey; readonly label: string; readonly priority: boolean }[];
+  readonly series: readonly { readonly slot: SeriesSlot; readonly name: string; readonly values: readonly (number | null)[] }[];
+};
+
+/** Sous ce nombre d'axes calculables, les barres remplacent le radar (FR-020). */
+export const MIN_RADAR_AXES = 3;
+/** Candidats classés montrés par le radar de la page de classement (FR-017a). */
+export const RANKING_RADAR_COUNT = 3;
 export const MIN_COMPARED = 2;

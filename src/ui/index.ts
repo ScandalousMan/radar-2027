@@ -19,6 +19,7 @@ export * from './PositionEvidence';
 export * from './ProgressBar';
 export * from './QuestionCard';
 export * from './QuestionDetail';
+export * from './RadarChart';
 export * from './RankingList';
 export * from './ResultsHeader';
 export * from './ResumeCard';

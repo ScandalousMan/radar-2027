@@ -5,6 +5,8 @@
 import { evidenceLevelFromCode, type CandidateScore, type PositionCell, type QuestionScore, type ThemeScore } from '@/core';
 import { agreementOf } from './agreement';
 import {
+  MAX_COMPARED,
+  MIN_RADAR_AXES,
   OTHERS_KEY,
   type CandidateSheet,
   type ComparisonDetailView,
@@ -12,9 +14,11 @@ import {
   type InsufficientRow,
   type QuestionGroup,
   type QuestionRow,
+  type RadarView,
   type RankingRow,
   type ReadyData,
   type ResultsView,
+  type SeriesSlot,
   type SkippedRow,
   type ThemeKey,
   type ThemeRow,
@@ -168,13 +172,32 @@ export function candidateSheet(data: ReadyData, candidateId: string): CandidateS
   };
 }
 
-/** Comparaison de 2 à 3 candidats ; l'emplacement de série suit l'ordre d'ajout (FR-019, FR-039). */
+/** Comparaison de 2 à 4 candidats ; l'emplacement de série suit l'ordre d'ajout (FR-019, FR-039). */
 export function comparisonView(data: ReadyData, ids: readonly string[]): ComparisonView {
-  const sheets = ids.map((id) => candidateSheet(data, id)).filter((s): s is CandidateSheet => s !== null).slice(0, 3);
-  const columns = sheets.map((s, i) => ({ candidateId: s.candidateId, name: s.name, slot: (i + 1) as 1 | 2 | 3, global: s.percent }));
+  const sheets = ids.map((id) => candidateSheet(data, id)).filter((s): s is CandidateSheet => s !== null).slice(0, MAX_COMPARED);
+  const columns = sheets.map((s, i) => ({ candidateId: s.candidateId, name: s.name, slot: (i + 1) as SeriesSlot, global: s.percent }));
   const template = sheets[0]?.themes ?? [];
   const rows = template.map((t, r) => ({ key: t.key, label: t.label, priority: t.priority, values: sheets.map((s) => s.themes[r]!.percent) }));
   return { columns, rows };
+}
+
+/**
+ * Radar de 1 à 4 candidats (011, FR-017 à FR-021). Axes en ordre canonique des thèmes en mode complet
+ * (la forme reste comparable d'un répondant à l'autre), sujets clés puis « autres » en mode court.
+ * `null` si aucun candidat n'a au moins 3 thèmes calculables : la vue garde alors ses barres.
+ */
+export function radarView(data: ReadyData, ids: readonly string[]): RadarView | null {
+  const sheets = ids.map((id) => candidateSheet(data, id)).filter((s): s is CandidateSheet => s !== null).slice(0, MAX_COMPARED);
+  if (!sheets.some((s) => s.themes.filter((t) => t.percent !== null).length >= MIN_RADAR_AXES)) return null;
+  const rank = (key: ThemeKey) => data.bank.themeIndexById.get(key) ?? data.bank.themes.length;
+  const order = sheets[0]!.themes.map((_, i) => i).sort((a, b) => rank(sheets[0]!.themes[a]!.key) - rank(sheets[0]!.themes[b]!.key));
+  return {
+    axes: order.map((i) => {
+      const { key, label, priority } = sheets[0]!.themes[i]!;
+      return { key, label, priority };
+    }),
+    series: sheets.map((s, i) => ({ slot: (i + 1) as SeriesSlot, name: s.name, values: order.map((j) => s.themes[j]!.percent) })),
+  };
 }
 
 /**
@@ -182,7 +205,7 @@ export function comparisonView(data: ReadyData, ids: readonly string[]): Compari
  * une seule fois, sous son thème principal), une cellule par candidat dans l'ordre des colonnes.
  */
 export function comparisonDetail(data: ReadyData, ids: readonly string[]): ComparisonDetailView {
-  const sheets = ids.map((id) => candidateSheet(data, id)).filter((s): s is CandidateSheet => s !== null).slice(0, 3);
+  const sheets = ids.map((id) => candidateSheet(data, id)).filter((s): s is CandidateSheet => s !== null).slice(0, MAX_COMPARED);
   const byId = sheets.map((s) => new Map(s.groups.flatMap((g) => g.questions).map((q) => [q.questionId, q])));
   return (sheets[0]?.groups ?? []).map((group) => ({
     key: group.key,
@@ -193,7 +216,7 @@ export function comparisonDetail(data: ReadyData, ids: readonly string[]): Compa
       answer: q.answer,
       cells: sheets.map((s, i) => {
         const own = byId[i]!.get(q.questionId)!;
-        return { candidateId: s.candidateId, name: s.name, slot: (i + 1) as 1 | 2 | 3, position: own.position, agreement: own.agreement, evidence: own.evidence };
+        return { candidateId: s.candidateId, name: s.name, slot: (i + 1) as SeriesSlot, position: own.position, agreement: own.agreement, evidence: own.evidence };
       }),
     })),
   }));

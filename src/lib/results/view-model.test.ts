@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { EXAMPLE_A, EXAMPLE_B, type ScoreExample } from '@/core';
 import { fakeBoard, readyFrom, SYNTH_PRIORITIES, syntheticReady } from './fixtures';
 import { OTHERS_KEY } from './types';
-import { candidateSheet, comparisonDetail, comparisonView, orderedThemeKeys, resultsView } from './view-model';
+import { candidateSheet, comparisonDetail, comparisonView, orderedThemeKeys, radarView, resultsView } from './view-model';
 
 const fromExample = (ex: ScoreExample) => readyFrom(ex.bank, ex.selection, ex.state);
 
@@ -164,6 +164,33 @@ describe('comparaison', () => {
     const view = comparisonView(few, ['c00', 'c01', 'c02']);
     expect(view.columns.map((c) => c.slot)).toEqual([1, 2, 3]);
     expect(view.columns.every((c) => c.global === null)).toBe(true);
+  });
+});
+
+describe('radar (011)', () => {
+  it('mode court : sujets clés puis « autres », valeurs de la fiche inchangées', () => {
+    const data = syntheticReady('short', (i) => ((i % 5) - 2) as -2 | -1 | 0 | 1 | 2);
+    const view = radarView(data, ['c05', 'c01'])!;
+    expect(view.axes.map((a) => a.key)).toEqual([...SYNTH_PRIORITIES, OTHERS_KEY]);
+    expect(view.series.map((s) => [s.slot, s.name])).toEqual([
+      [1, 'c05'],
+      [2, 'c01'],
+    ]);
+    expect(view.series[0]!.values).toEqual(candidateSheet(data, 'c05')!.themes.map((t) => t.percent));
+  });
+
+  it('mode complet : tous les thèmes en ordre canonique, chaque valeur sur son axe', () => {
+    const data = syntheticReady('full', (i) => ((i % 5) - 2) as -2 | -1 | 0 | 1 | 2);
+    const view = radarView(data, ['c05'])!;
+    expect(view.axes.map((a) => a.key)).toEqual(data.bank.themes.map((t) => t.id));
+    expect(view.axes.filter((a) => a.priority).map((a) => a.key)).toEqual(SYNTH_PRIORITIES);
+    const byKey = new Map(candidateSheet(data, 'c05')!.themes.map((t) => [t.key, t.percent]));
+    expect(view.series[0]!.values).toEqual(view.axes.map((a) => byKey.get(a.key)));
+  });
+
+  it('moins de 3 axes calculables ou aucun candidat ⇒ pas de radar (FR-020)', () => {
+    expect(radarView(syntheticReady('full', (i) => (i < 2 ? 1 : 'unanswered')), ['c05'])).toBeNull();
+    expect(radarView(syntheticReady('short', () => 1), [])).toBeNull();
   });
 });
 

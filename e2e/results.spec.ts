@@ -529,12 +529,12 @@ test.describe('012 US3 — micro-feedback', { tag: '@parcours' }, () => {
   });
 });
 
-test.describe('US5 — comparer deux ou trois candidats', () => {
+test.describe('US5 — comparer de deux à quatre candidats', () => {
   async function toggle(page: Page, id: string) {
     await main(page).locator(`[data-compare-candidate="${id}"]`).click();
   }
 
-  test('2 (dont un insuffisant) puis 3, 4e refusé et annoncé, retrait, retour arrière, lien inchangé', async ({ page }) => {
+  test('2 (dont un insuffisant) puis 4, 5e refusé et annoncé, retrait, retour arrière, lien inchangé', async ({ page }) => {
     await page.unrouteAll();
     await servePublished(page, { current: 2 });
     const state = stateFor('short', FOUR, cycle, 2);
@@ -552,19 +552,21 @@ test.describe('US5 — comparer deux ou trois candidats', () => {
     await expect(globalRow).toContainText(msg('ui.comparisonTable.insufficient'));
     await expect(table.getByRole('rowheader').nth(1)).toContainText(`Sujet clé : ${FOUR[0]}`);
     expect(page.url()).toBe(url);
-    // Retour, 3e ajouté, 4e refusé.
+    // Retour, 3e et 4e ajoutés, 5e refusé (011, FR-018).
     await page.goBack();
     await expect(resultsHeading(page)).toBeVisible();
     await toggle(page, ranked[1]!);
-    const fourth = main(page).locator(`[data-compare-candidate="${ranked[2]}"]`);
-    await expect(fourth).toHaveAttribute('aria-disabled', 'true');
+    await toggle(page, ranked[2]!);
+    const fifth = main(page).locator(`[data-compare-candidate="${ranked[3]}"]`);
+    await expect(fifth).toHaveAttribute('aria-disabled', 'true');
     // aria-disabled : focalisable mais inactif ; le clic forcé ne change rien et la limite est écrite.
-    await fourth.click({ force: true });
-    await expect(fourth).toHaveAttribute('aria-pressed', 'false');
+    await fifth.click({ force: true });
+    await expect(fifth).toHaveAttribute('aria-pressed', 'false');
     await expect(main(page).getByText(msg('results.compare.limit')).first()).toBeVisible();
-    await page.getByRole('button', { name: msg('results.compare.action', { count: 3 }) }).click();
-    await expect(page.getByRole('table').getByRole('columnheader')).toHaveCount(4);
+    await page.getByRole('button', { name: msg('results.compare.action', { count: 4 }) }).click();
+    await expect(page.getByRole('table').getByRole('columnheader')).toHaveCount(5);
     // Retrait : reste ouverte à 2, retour au classement à 1.
+    await page.getByRole('button', { name: msg('ui.comparisonTable.remove', { name: ranked[2]! }) }).click();
     await page.getByRole('button', { name: msg('ui.comparisonTable.remove', { name: ADDED_IN_V2 }) }).click();
     await expect(page.getByRole('table').getByRole('columnheader')).toHaveCount(3);
     await page.getByRole('button', { name: msg('ui.comparisonTable.remove', { name: ranked[1]! }) }).click();
