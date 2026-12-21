@@ -11,7 +11,7 @@ import type { AgreementLevel, ScaleValue } from '../QuestionDetail';
 export type ComparisonDetailCell = Omit<PositionEvidenceProps, 'subject' | 'evidence' | 'detailState'> & {
   candidateId: string;
   name: string;
-  slot: 1 | 2 | 3;
+  slot: 1 | 2 | 3 | 4;
   position: ScaleValue | null;
   agreement: AgreementLevel | null;
   evidence: EvidenceLevel | null;

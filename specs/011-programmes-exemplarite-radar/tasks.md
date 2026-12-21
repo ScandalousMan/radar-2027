@@ -204,20 +204,20 @@ description: "Liste des tâches — 011 Programmes publiés, thème Exemplarité
 
 ### Tests for User Story 4
 
-- [ ] T072 [P] [US4] Test `src/ui/RadarChart/RadarChart.test.tsx` : les valeurs tracées (rayon inverse des points) égalent les valeurs reçues et celles du tableau équivalent (SC-006) ; axe `null` sans point, segments adjacents en pointillé, libellé « données insuffisantes » ; 4 séries avec motifs et formes distincts ; axe prioritaire en gras avec repère ; `role="img"`, `aria-labelledby`, `aria-describedby` ; numéros d'axe et légende numérotée au-delà de 8 axes en étroit.
-- [ ] T073 [P] [US4] Tests `src/lib/results/view-model.test.ts` : `radarView` — axes en mode complet (thèmes politiques en ordre canonique) et court (priorités puis « Autres thèmes »), valeurs = `ThemeScore.percent` ou `null`, repli (`fallback: true`) quand moins de 3 axes ont une valeur non nulle pour au moins une série, résumé textuel (thème le plus proche, le plus éloigné, axes sans données) ; le thème Exemplarité n'est jamais un axe.
-- [ ] T074 [P] [US4] Tests `src/ui/ComparisonTable/ComparisonTable.test.tsx` et `src/ui/tokens.test.ts` : 4e série (losange, `--color-series-4` en clair et sombre, contraste suffisant, aucune couleur de parti).
+- [X] T072 [P] [US4] Test `src/ui/RadarChart/RadarChart.test.tsx` : les valeurs tracées (rayon inverse des points) égalent les valeurs reçues et celles du tableau équivalent (SC-006) ; axe `null` sans point, segments adjacents en pointillé, libellé « données insuffisantes » ; 4 séries avec motifs et formes distincts ; axe prioritaire en gras avec repère ; `role="img"`, `aria-labelledby`, `aria-describedby` ; numéros d'axe et légende numérotée au-delà de 8 axes en étroit.
+- [X] T073 [P] [US4] Tests `src/lib/results/view-model.test.ts` : `radarView` — axes en mode complet (thèmes politiques en ordre canonique) et court (priorités puis « Autres thèmes »), valeurs = `ThemeScore.percent` ou `null`, repli (`fallback: true`) quand moins de 3 axes ont une valeur non nulle pour au moins une série, résumé textuel (thème le plus proche, le plus éloigné, axes sans données) ; le thème Exemplarité n'est jamais un axe.
+- [X] T074 [P] [US4] Tests `src/ui/ComparisonTable/ComparisonTable.test.tsx` et `src/ui/tokens.test.ts` : 4e série (losange, `--color-series-4` en clair et sombre, contraste suffisant, aucune couleur de parti).
 
 ### Implementation for User Story 4
 
-- [ ] T075 [P] [US4] Token `--color-series-4` (clair et sombre) dans `src/ui/tokens.css` ; `slot: 1 | 2 | 3 | 4 | 5` et losange dans `SeriesMark` (`src/ui/ComparisonTable/ComparisonTable.tsx`) ; story à 4 colonnes. Dépend de T074.
-- [ ] T076 [US4] `MAX_COMPARED` = 4 dans `src/lib/results/types.ts` ; le refus d'un 5e candidat garde l'annonce `compare.limit`. Dépend de T075.
-- [ ] T077 [US4] Composant `src/ui/RadarChart/` (`RadarChart.tsx`, `index.ts`) selon `contracts/ui-components.md` : `viewBox` fixe, cercles 25/50/75/100 %, aucun calcul de proximité, tokens seulement ; export depuis `src/ui/index.ts`. Dépend de T072, T075.
-- [ ] T078 [US4] Stories `src/ui/RadarChart/RadarChart.stories.tsx` : 1 série 18 axes, 4 séries, axes nuls, mode court (5 axes dont « Autres thèmes »), 320 px, sombre ; addon a11y sans violation critique. Dépend de T077.
-- [ ] T079 [US4] `radarView` dans `src/lib/results/view-model.ts` et chaînes du résumé et de la légende dans `src/i18n/messages/fr.json`. Dépend de T073.
-- [ ] T080 [US4] Intégration dans `src/app/resultats/ResultsApp.tsx` : fiche d'un candidat → radar puis `ThemeScoreList` (tableau équivalent, id relié) ; comparaison → radar superposé (2 à 4) puis `ComparisonTable` ; repli en barres seules sous 3 axes. Dépend de T076, T077, T079.
-- [ ] T081 [US4] Méthodologie `src/app/methodologie/page.tsx` : « Lire un radar » (échelle, axes prioritaires, données insuffisantes, repli, Exemplarité hors radar) (FR-022). Dépend de T079.
-- [ ] T082 [US4] e2e `e2e/radar.spec.ts` : radar d'un candidat, 4 superposés, 5e refusé avec annonce, 320 px sans défilement horizontal, résumé présent dans l'arbre d'accessibilité, thème sombre ; lien de partage d'avant 011 → même résultat. Dépend de T080, T081.
+- [X] T075 [P] [US4] Token `--color-series-4` (clair et sombre) dans `src/ui/tokens.css` ; `slot: 1 | 2 | 3 | 4 | 5` et losange dans `SeriesMark` (`src/ui/ComparisonTable/ComparisonTable.tsx`) ; story à 4 colonnes. Dépend de T074.
+- [X] T076 [US4] `MAX_COMPARED` = 4 dans `src/lib/results/types.ts` ; le refus d'un 5e candidat garde l'annonce `compare.limit`. Dépend de T075.
+- [X] T077 [US4] Composant `src/ui/RadarChart/` (`RadarChart.tsx`, `index.ts`) selon `contracts/ui-components.md` : `viewBox` fixe, cercles 25/50/75/100 %, aucun calcul de proximité, tokens seulement ; export depuis `src/ui/index.ts`. Dépend de T072, T075.
+- [X] T078 [US4] Stories `src/ui/RadarChart/RadarChart.stories.tsx` : 1 série 18 axes, 4 séries, axes nuls, mode court (5 axes dont « Autres thèmes »), 320 px, sombre ; addon a11y sans violation critique. Dépend de T077.
+- [X] T079 [US4] `radarView` dans `src/lib/results/view-model.ts` et chaînes du résumé et de la légende dans `src/i18n/messages/fr.json`. Dépend de T073.
+- [X] T080 [US4] Intégration dans `src/app/resultats/ResultsApp.tsx` : fiche d'un candidat → radar puis `ThemeScoreList` (tableau équivalent, id relié) ; comparaison → radar superposé (2 à 4) puis `ComparisonTable` ; repli en barres seules sous 3 axes. Dépend de T076, T077, T079.
+- [X] T081 [US4] Méthodologie `src/app/methodologie/page.tsx` : « Lire un radar » (échelle, axes prioritaires, données insuffisantes, repli, Exemplarité hors radar) (FR-022). Dépend de T079.
+- [X] T082 [US4] e2e `e2e/radar.spec.ts` : radar d'un candidat, 4 superposés, 5e refusé avec annonce, 320 px sans défilement horizontal, résumé présent dans l'arbre d'accessibilité, thème sombre ; lien de partage d'avant 011 → même résultat. Dépend de T080, T081.
 - [ ] T083 [US4] SC-005 : test utilisateur sur 5 personnes (propriétaire), protocole et résultats consignés dans `data/relectures/<date>-test-radar.md` ; attendu 4 réussites sur 5. Dépend de T080.
 
 **Checkpoint**: incrément 2 complet, publiable avec n'importe quelle version.
@@ -354,3 +354,13 @@ Après la phase 2, trois fils indépendants : US1→US2 (scripts, fiche), US3 c�
 
 - `src/lib/questionnaire/` (`reducer.ts`, `store.tsx`, `from-result.ts`) et `src/lib/results/fixtures.ts` dimensionnent les réponses sur `selection.items.length` : utiliser `selectionSize(selection)`. Sans cela, un brouillon créé en règles 5 ne s'encode pas.
 - `src/app/methodologie/page.tsx` teste `selectionRules === 4` : les règles 5 doivent suivre la même branche.
+
+## Écarts US4 (radar, 2026-12-21)
+
+- **Résumé et tableau** : `RadarChart` écrit lui-même son résumé (`figcaption`, nom accessible du dessin) et, avec `withTable`, un tableau repliable. `summaryId` et `tableId` du contrat ne sont pas exposés : décrire l'image par un tableau entier la rendrait très longue au lecteur d'écran.
+- **Étroit** : numéros d'axe et légende numérotée sous 640 px quel que soit le nombre d'axes, au lieu de « sous 480 px et au-delà de 8 axes ».
+- **Liaison d'un thème sans données** : trait fin pointillé, mais **omis** quand il enjamberait la moitié du tour ou plus : il passerait par le centre et se lirait 0 %.
+- **FR-017a** : radar des trois premiers sur la page de classement, avec tableau repliable.
+- **Quatrième série** : pervenche (`#6a78d8` / `#6f8fe0`), choisie avec un validateur de palette (écart en vision normale ≥ 15 et en daltonisme ≥ 8 en clair ; en sombre, le couple existant sarcelle–prune reste à 6,1, compensé par formes et motifs).
+- **Corrigé au passage** : à 320 px, la comparaison passait d'un titre de niveau 1 à un niveau 3 ; elle a maintenant un titre de niveau 2.
+- T083 (test auprès de 5 personnes) reste à faire par le propriétaire.

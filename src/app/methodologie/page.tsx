@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { getFormatter, getTranslations } from 'next-intl/server';
 import { BANDS, COVERAGE_THRESHOLD, EXAMPLE_A, EXAMPLE_B, MIN_THEME_QUESTIONS, PRIORITY_WEIGHT, QUOTA_FLOOR, SHORT_PER_THEME } from '@/core';
 import { loadCurrentMain } from '@/lib/dataset';
-import { AGREEMENT_LEVELS } from '@/lib/results/types';
+import { AGREEMENT_LEVELS, MIN_RADAR_AXES } from '@/lib/results/types';
 import { parseDay } from '@/lib/published-date';
 import { Button } from '@/ui/Button';
 import { Card } from '@/ui/Card';
@@ -80,6 +80,9 @@ export default async function MethodologyPage() {
             return <li key={b.band}>{upper === null ? t('scoring.bandFrom', { label, min: b.min }) : b.min === 0 ? t('scoring.bandBelow', { label, max: upper }) : t('scoring.bandRange', { label, min: b.min, max: upper - 1 })}</li>;
           })}
         </ul>
+        <h3 className="text-lg font-semibold">{t('scoring.radarTitle')}</h3>
+        <p>{t('scoring.radar')}</p>
+        <p>{t('scoring.radarLimits', { min: MIN_RADAR_AXES })}</p>
         <h3 className="text-lg font-semibold">{t('scoring.examplesTitle')}</h3>
         <ul className="flex flex-col gap-2">
           <li>

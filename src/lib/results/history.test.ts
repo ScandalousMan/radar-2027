@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { pushView, readView, replaceView } from './history';
 
 describe('readView (R1)', () => {
-  it.each([null, undefined, 42, 'x', {}, { radarResults: null }, { radarResults: { view: 'inconnue' } }, { radarResults: { view: 'candidate' } }, { radarResults: { view: 'candidate', candidateId: '' } }, { radarResults: { view: 'compare', candidateIds: ['a'] } }, { radarResults: { view: 'compare', candidateIds: ['a', 'b', 'c', 'd'] } }, { radarResults: { view: 'compare', candidateIds: ['a', 'a'] } }, { radarResults: { view: 'compare', candidateIds: 'ab' } }])('%o ⇒ classement', (state) => {
+  it.each([null, undefined, 42, 'x', {}, { radarResults: null }, { radarResults: { view: 'inconnue' } }, { radarResults: { view: 'candidate' } }, { radarResults: { view: 'candidate', candidateId: '' } }, { radarResults: { view: 'compare', candidateIds: ['a'] } }, { radarResults: { view: 'compare', candidateIds: ['a', 'b', 'c', 'd', 'e'] } }, { radarResults: { view: 'compare', candidateIds: ['a', 'a'] } }, { radarResults: { view: 'compare', candidateIds: 'ab' } }])('%o ⇒ classement', (state) => {
     expect(readView(state)).toEqual({ view: 'ranking' });
   });
 

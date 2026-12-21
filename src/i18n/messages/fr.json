@@ -138,7 +138,7 @@
       "openLabel": "Voir le détail de {name}",
       "compare": "Comparer",
       "compareLabel": "Comparer {name}",
-      "compareDisabled": "Trois candidats au plus : retirez-en un pour en ajouter un autre."
+      "compareDisabled": "Quatre candidats au plus : retirez-en un pour en ajouter un autre."
     },
     "insufficientList": {
       "status": "données insuffisantes",
@@ -195,6 +195,21 @@
       "manualLabel": "Lien de vos résultats",
       "native": "Partager…",
       "previewTitle": "Aperçu dans les messageries"
+    },
+    "radarChart": {
+      "legend": "Candidats du radar",
+      "axes": "Thèmes du radar",
+      "point": "{name} — {theme} : {percent}",
+      "missingAxis": "données insuffisantes",
+      "summary": "{name} : le plus proche de vous sur {closest} ({max}), le plus éloigné sur {farthest} ({min}).",
+      "summaryFlat": "{name} : même proximité sur tous les thèmes calculables ({percent}).",
+      "summaryNone": "{name} : données insuffisantes sur tous les thèmes.",
+      "missing": "Données insuffisantes : {themes}.",
+      "reading": "Plus un point est loin du centre, plus vous êtes proches sur ce thème. ★ : sujet clé.",
+      "gap": "Un trait fin pointillé enjambe un thème sans données suffisantes : il n’indique aucune valeur.",
+      "showTable": "Voir les valeurs en tableau",
+      "tableCaption": "Proximité par thème",
+      "theme": "Thème"
     }
   },
   "methodology": {
@@ -281,7 +296,10 @@
       "bandBelow": "{label} : moins de {max} %",
       "examplesTitle": "Exemples chiffrés",
       "exampleA": "Exemple A — un sujet clé (économie, deux questions) et un autre thème (santé). Accords 1/2 et 0 sur l’économie, 1 sur la santé ; la quatrième question, à position inconnue, est exclue. Économie {economie} %, santé non calculable (une seule question exploitable), score global {global} %, couverture {coverage} %, bande « {band} ».",
-      "exampleB": "Exemple B — un sujet clé à accord nul, deux autres thèmes à accord parfait. Score pondéré {weighted} %, score sur les sujets clés {priority} %, score global {global} % : le plafond s’applique, bande « {band} »."
+      "exampleB": "Exemple B — un sujet clé à accord nul, deux autres thèmes à accord parfait. Score pondéré {weighted} %, score sur les sujets clés {priority} %, score global {global} % : le plafond s’applique, bande « {band} ».",
+      "radarTitle": "Lire un radar",
+      "radar": "Le radar dessine les scores de thème déjà calculés, sans rien y ajouter. Chaque axe est un thème : 0 % au centre, 100 % au bord. Les sujets clés sont marqués d’une étoile. En mode court, les axes sont vos sujets clés et une ligne « autres thèmes ».",
+      "radarLimits": "Un thème non calculable porte la mention « données insuffisantes » : il n’a pas de point et n’est jamais dessiné à 0 %. L’aire du dessin dépend de l’ordre des thèmes : seules les valeurs sur les axes se comparent. Avec moins de {min} thèmes calculables, seules les barres sont affichées."
     }
   },
   "questionnaire": {
@@ -383,10 +401,10 @@
       "detailTitle": "Détail par question",
       "detailIntro": "Ouvrez un thème pour voir la position de chaque candidat, sa source, et signaler une erreur.",
       "title": "Comparaison",
-      "intro": "Sélectionnez de 2 à 3 candidats avec « Comparer », puis ouvrez la comparaison.",
-      "selected": "{count, plural, =0 {Aucun candidat sélectionné} one {# candidat sélectionné} other {# candidats sélectionnés}} sur 3",
+      "intro": "Sélectionnez de 2 à 4 candidats avec « Comparer », puis ouvrez la comparaison.",
+      "selected": "{count, plural, =0 {Aucun candidat sélectionné} one {# candidat sélectionné} other {# candidats sélectionnés}} sur 4",
       "action": "Comparer ({count})",
-      "limit": "Trois candidats au plus : retirez-en un pour en ajouter un autre.",
+      "limit": "Quatre candidats au plus : retirez-en un pour en ajouter un autre.",
       "added": "{name} ajouté à la comparaison.",
       "removed": "{name} retiré de la comparaison.",
       "back": "Retour au classement"
@@ -448,6 +466,10 @@
       "title": "Les données n’ont pas pu être chargées",
       "body": "Vérifiez votre connexion puis réessayez. Aucun résultat n’est affiché tant que les données ne sont pas disponibles.",
       "retry": "Réessayer"
+    },
+    "radar": {
+      "rankingTitle": "{count, plural, one {Votre proximité avec le premier candidat} other {Votre proximité avec les # premiers candidats}}",
+      "rankingIntro": "Pour voir d’autres candidats, ouvrez leur fiche ou comparez-en jusqu’à quatre."
     }
   },
   "glossary": {
