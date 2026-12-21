@@ -13,8 +13,8 @@ type BankExemplarityQuestion = {
 
 type BankVersion = {
   // … existant …
-  readonly selectionRules: 1 | 2 | 3 | 4;
-  /** Vide si `selectionRules` < 4. */
+  readonly selectionRules: 1 | 2 | 3 | 4 | 5;
+  /** Vide si `selectionRules` < 5. */
   readonly exemplarity: {
     readonly questions: readonly BankExemplarityQuestion[];
     readonly elements: ReadonlyMap<string, readonly PublishedExElement[]>;
@@ -27,7 +27,7 @@ type BankVersion = {
 ```ts
 type Selection = {
   // … existant (items = sélection politique, inchangée) …
-  /** Bloc d'Exemplarité : toutes les questions de `bank.exemplarity.questions`, ordre canonique ; vide avant les règles 4. */
+  /** Bloc d'Exemplarité : toutes les questions de `bank.exemplarity.questions`, ordre canonique ; vide avant les règles 5. */
   readonly exemplarity: readonly BankExemplarityQuestion[];
 };
 
@@ -37,15 +37,15 @@ function selectionSize(selection: Selection): number;
 
 Propriétés testées :
 
-- `selectQuestions(bank4, m, p).items` = `selectQuestions(bank3, m, p).items` pour une banque
+- `selectQuestions(bank5, m, p).items` = `selectQuestions(bank4, m, p).items` pour une banque
   identique hors bloc ;
 - `exemplarity` ne dépend ni du mode ni des priorités ;
-- déterminisme ; snapshot des règles 1 à 3 inchangé.
+- déterminisme ; snapshot des règles 1 à 4 inchangé.
 
 ## `codec`
 
 Aucun changement d'interface. `ResultState.answers.length` = `selectionSize(selection)` ; le codec
-vérifie la longueur avec cette taille. Propriétés : bijection en règles 4 ; rejeu des fixtures v1 à v5
+vérifie la longueur avec cette taille. Propriétés : bijection en règles 5 ; rejeu des fixtures v1 à v7
 identique octet pour octet.
 
 ## `score`

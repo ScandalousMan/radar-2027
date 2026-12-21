@@ -221,7 +221,7 @@ invisible).
   et d'équilibre des polarités que les autres thèmes (`governance.neutralityChecklist`,
   `thresholds.polarityMin`), plus un champ `criterion` (R12). Relecture neutralité par le
   propriétaire (≤ 10 éléments : validation interactive).
-- **Règles de sélection 4** : la sélection politique est celle des règles 3, inchangée ; le bloc
+- **Règles de sélection 5** : la sélection politique est celle des règles 4, inchangée ; le bloc
   d'Exemplarité (toutes les questions publiées dans `exemplarity.questions`, ordre canonique) est
   ajouté **après** elle. `ResultState.answers` couvre l'ensemble dans l'ordre de présentation.
 - Le questionnaire, à la fin des questions politiques, propose « Répondre aux questions
@@ -229,7 +229,7 @@ invisible).
 - **Le format du lien ne change pas** : la charge reste `[version][drapeaux][masque][réponses
   3 bits][CRC]`, sa longueur attendue suit la taille de la sélection (`5 + ⌈3n/8⌉ + 1`) avec
   `n = sélection politique + bloc`. La bijection est préservée car la sélection est une fonction
-  déterministe de la version, du mode et des priorités. Les versions 1 à 5 gardent leurs règles et
+  déterministe de la version, du mode et des priorités. Les versions 1 à 7 gardent leurs règles et
   leurs liens (fixtures de rejeu).
 - Le score ne lit que la partie politique de la sélection (`selection.items`) ; le bloc est dans
   `selection.exemplarity`, que `scoreboard` ne reçoit pas.

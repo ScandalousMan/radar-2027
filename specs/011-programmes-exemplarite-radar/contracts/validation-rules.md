@@ -37,8 +37,8 @@ d'amnistie ou de réhabilitation, le caractère neutre de la formulation d'un `p
 | `EXEM-JOURNAL` | FR-013, SC-003 | candidat déclaré sans journal `completed` de `scope.themes: [exemplarite]` daté au plus tôt de `period.from` de la dernière revue arbitrée |
 | `EXEM-LEGAL` | R16 | première publication d'un bloc `exemplarity` sans fichier `data/relectures/*-exemplarite-juridique.md` |
 
-`data:publish` publie `selectionRules: 4` et le bloc `exemplarity` dès qu'un thème `exemplarite` actif
-avec au moins 6 questions actives existe ; sinon il publie en règles 3 sans bloc (incréments 1 et 2
+`data:publish` publie `selectionRules: 5` et le bloc `exemplarity` dès qu'un thème `exemplarite` actif
+avec au moins 6 questions actives existe ; sinon il publie en règles 4 sans bloc (incréments 1 et 2
 publiables seuls).
 
 ## Commande `pnpm data:perimetre`

@@ -1,16 +1,16 @@
 # Contrat — jeu publié (011)
 
 Extension de `public/data/versions/<n>/main.json` et des fichiers détail
-(`src/core/dataset/types.ts`). Les versions 1 à 5 sont immuables et restent lues avec leurs règles.
+(`src/core/dataset/types.ts`). Les versions 1 à 7 sont immuables et restent lues avec leurs règles.
 
 ## `main.json`
 
 ```ts
 type MainDataset = {
   // … champs existants …
-  /** `4` = règles 3 + bloc d'Exemplarité en fin de sélection (011). */
-  selectionRules?: 2 | 3 | 4;
-  /** Présent si et seulement si `selectionRules` vaut 4 (règles 4 ⇒ `minQuestionCoverage` et `coverage` comme en règles 3). */
+  /** `5` = règles 4 + bloc d'Exemplarité en fin de sélection (011). */
+  selectionRules?: 2 | 3 | 4 | 5;
+  /** Présent si et seulement si `selectionRules` vaut 5 (règles 5 ⇒ `minQuestionCoverage` et `coverage` comme en règles 4). */
   exemplarity?: PublishedExemplarity;
   /** Date de la dernière revue de périmètre arbitrée (Méthodologie, FR-022). Présente à partir de la première publication 011. */
   perimeterReviewedAt?: string;
@@ -60,7 +60,7 @@ Absents de la publication : la force (dérivée par le cœur), les éléments `d
 `outcome`, l'historique, les champs de relecture.
 
 Contrôles de `bankFromDataset` (nouveaux codes `BankErrorCode`) :
-`exemplarity-mismatch` (bloc présent sans règles 4 ou l'inverse), `exemplarity-unknown-candidate`
+`exemplarity-mismatch` (bloc présent sans règles 5 ou l'inverse), `exemplarity-unknown-candidate`
 (clé de `elements` absente de `candidates`), `exemplarity-bad-criterion`.
 
 ## Fichiers détail `candidates/<id>.json`
@@ -77,7 +77,7 @@ Les sources de `divergence.previous.sources` sont ajoutées à `sources` du fich
 ## Lien de partage
 
 Format inchangé ([003 contracts/link-format.md](../../003-domaine-score-selection-codec/contracts/link-format.md)).
-En règles 4, `n` = taille de la sélection politique + nombre de questions d'Exemplarité ; les réponses
+En règles 5, `n` = taille de la sélection politique + nombre de questions d'Exemplarité ; les réponses
 du bloc suivent celles de la sélection politique, dans l'ordre de `exemplarity.questions`. Un bloc
 ignoré est encodé en `unanswered`.
 

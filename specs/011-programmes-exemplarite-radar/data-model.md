@@ -138,7 +138,7 @@ périmètre a `mode: GLOBAL_ENRICHMENT` et `scope.personalities` = déclarés + 
 
 ## 10. Entités dérivées (cœur, jamais stockées)
 
-- **Sélection (règles 4)** : `{ items: SelectedQuestion[] (règles 3), exemplarity: ExemplarityQuestion[] }` ;
+- **Sélection (règles 5)** : `{ items: SelectedQuestion[] (règles 4), exemplarity: ExemplarityQuestion[] }` ;
   ordre de présentation = `items` puis `exemplarity`.
 - **Rapport d'exemplarité** : par candidat, `elements` (publiés) et `matches` (par exigence exprimée :
   question, intensité, éléments correspondants). Aucun total, aucun rang

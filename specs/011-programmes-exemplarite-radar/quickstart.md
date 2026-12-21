@@ -53,7 +53,7 @@ pnpm lint && pnpm typecheck && pnpm data:validate && pnpm test </dev/null
 ## Incrément 3 — Exemplarité (US3)
 
 1. Cœur : `pnpm test </dev/null src/core/selection src/core/codec src/core/score src/core/exemplarity`.
-   Attendu : propriétés des règles 4, bijection avec bloc, score indépendant du bloc, rejeu v1 à v5
+   Attendu : propriétés des règles 5, bijection avec bloc, score indépendant du bloc, rejeu v1 à v7
    identique, `exemplarityReport` sans champ agrégé et en ordre alphabétique.
 2. Règles : fixtures `EXEM-SCHEMA`, `EXEM-STAGE`, `EXEM-ACT`, `EXEM-QUESTION`. Cas obligatoires
    d'`EXEM-ACT` (US3 4) : enquête rapportée par une seule source de presse sans communiqué → refus ;

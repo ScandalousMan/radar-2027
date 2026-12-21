@@ -9,7 +9,7 @@ description: "Liste des tâches — 011 Programmes publiés, thème Exemplarité
 
 **Prerequisites**: plan.md, spec.md, research.md (R1–R16), data-model.md, contracts/ (corpus-files, published-dataset, validation-rules, core-api, ui-components), quickstart.md
 
-**Tests**: requis. La constitution (V) impose une règle = un fichier = un test = une fixture de violation, et le plan liste les tests attendus : propriétés des règles 4, bijection du codec avec bloc, score indépendant du bloc, `exemplarityReport`, rejeu v1 à v5, règles `PERIM`, `PROG`, `EXEM-*`, contrôles de publication, `data:perimetre`, `RadarChart`, `ExemplarityPanel`, e2e. Vitest se lance avec `</dev/null`.
+**Tests**: requis. La constitution (V) impose une règle = un fichier = un test = une fixture de violation, et le plan liste les tests attendus : propriétés des règles 5, bijection du codec avec bloc, score indépendant du bloc, `exemplarityReport`, rejeu v1 à v7, règles `PERIM`, `PROG`, `EXEM-*`, contrôles de publication, `data:perimetre`, `RadarChart`, `ExemplarityPanel`, e2e. Vitest se lance avec `</dev/null`.
 
 **Organization**: trois incréments publiables séparément (R15). Incrément 1 : US1 (périmètre) puis US2 (priorité du programme). Incrément 3 : US3 (Exemplarité), code et fixtures fictives d'abord, données réelles seulement après la porte juridique R16. Incrément 2 : US4 (radar), vue seule, indépendante de tout le reste ; elle peut être menée en parallèle dès la fin de la phase 1.
 
@@ -36,12 +36,12 @@ description: "Liste des tâches — 011 Programmes publiés, thème Exemplarité
 
 **Purpose**: partir de `main` après les PR #42 (010, banque cœur) et #43 (Villepin), et figer les résultats de la v5 avant de toucher au cœur.
 
-- [ ] T001 Attendre la fusion des PR #42 et #43 (`gh pr view 42 --json state`, idem 43), puis rebaser `011-programmes-exemplarite-radar` sur `main` (`git fetch origin && git rebase origin/main`), lancer `pnpm install`, `pnpm lint`, `pnpm typecheck`, `pnpm data:validate` et `pnpm vitest run </dev/null`. Vérifier que `data/corpus/banque-coeur.yaml` et la règle `CORE` sont présents et que `candidates.yaml` compte 19 candidats `declared`. Noter le nombre de tests et d'avertissements dans le message de fin de phase.
-- [ ] T002 Produire `src/lib/results/replay-v5.fixture.json` avec `pnpm tsx scripts/results/replay-fixture.ts --version 5` et le committer seul, avant toute autre tâche du cœur. Dépend de T001.
-- [ ] T003 Ajouter la version 5 à la liste `VERSIONS` de `src/lib/results/replay.test.ts` (lecture de `replay-v5.fixture.json` et de `public/data/versions/5/main.json`) ; lancer `pnpm vitest run src/lib/results </dev/null` : 5 rejeux verts. Dépend de T002.
+- [X] T001 `main` (PR #42, #43 et suivantes, jusqu'à #63) fusionné dans la branche le 2026-12-21 ; 17 candidats `declared` (Ruffin et Tondelier retirés).
+- [ ] T002 Produire `src/lib/results/replay-v7.fixture.json` avec `pnpm tsx scripts/results/replay-fixture.ts --version 7` (v7 est la version courante ; v5 et v6 avec `--allow-older` si la garde du script le permet) et committer ces fixtures seules, avant toute autre tâche du cœur.
+- [ ] T003 Ajouter les versions figées en T002 à la liste `VERSIONS` de `src/lib/results/replay.test.ts` ; `pnpm vitest run src/lib/results </dev/null` vert. Dépend de T002.
 - [ ] T004 [P] Épingler sur `public/data/versions/5/main.json` les audits qui lisent « la version courante » (`src/core/selection/balanced.audit.test.ts`, `src/core/selection/coverage-audit.test.ts`), sans changer leurs assertions, pour qu'ils restent valides après les publications 011. Dépend de T001.
 
-**Checkpoint**: base verte, rejeux v1 à v5 figés et testés.
+**Checkpoint**: base verte, rejeux v1 à v7 figés et testés.
 
 ---
 
@@ -82,7 +82,7 @@ description: "Liste des tâches — 011 Programmes publiés, thème Exemplarité
 - [ ] T017 [US1] Créer `scripts/data/lib/rules/PERIM.ts` et `scripts/data/lib/rules/PROG.ts` (partie candidats ; la partie matrice est T030) selon `contracts/validation-rules.md`, sans horloge, et les inscrire dans `scripts/data/lib/rules/index.ts`. Dépend de T010, T012, T013.
 - [ ] T018 [US1] Créer `scripts/data/perimetre.ts` (`propose [--date]`, `report`, aide, codes de sortie) avec `scripts/data/lib/cli.ts`, et ajouter `"data:perimetre": "tsx scripts/data/perimetre.ts"` à `package.json`. Dépend de T010, T014.
 - [ ] T019 [US1] Contrôle `PERIM-FRESH` dans `scripts/data/lib/publish/checks.ts`, branché dans `scripts/data/publish.ts`. Dépend de T011, T015.
-- [ ] T020 [US1] Étendre `src/core/dataset/types.ts` (`PublishedCandidate.programme?`, `programmeCheckedAt?`, `MainDataset.perimeterReviewedAt?`) et `src/core/dataset/schema.ts` (champs facultatifs, `programme` `null` ou objet `{ publishedAt, url, title, scope }`) ; cas conformes et refusés dans `src/core/dataset/schema.test.ts` ; versions 1 à 5 toujours acceptées.
+- [ ] T020 [US1] Étendre `src/core/dataset/types.ts` (`PublishedCandidate.programme?`, `programmeCheckedAt?`, `MainDataset.perimeterReviewedAt?`) et `src/core/dataset/schema.ts` (champs facultatifs, `programme` `null` ou objet `{ publishedAt, url, title, scope }`) ; cas conformes et refusés dans `src/core/dataset/schema.test.ts` ; versions 1 à 7 toujours acceptées.
 - [ ] T021 [US1] Publier `candidates[].programme` (URL et titre lus dans le registre des sources), `programmeCheckedAt` et `perimeterReviewedAt` dans `scripts/data/lib/publish/build.ts`. Dépend de T019, T020.
 - [ ] T022 [US1] Ajouter `evidenceMix` à `src/lib/results/view-model.ts` (aucune donnée nouvelle publiée, R4). Dépend de T016, T020.
 - [ ] T023 [US1] Chaînes dans `src/i18n/messages/fr.json` : « Programme publié le {date} », « Programme non publié (vérifié le {date}) », « programme partiel », libellés de répartition (programme, livre ou plateforme, déclaration ou vote), section Méthodologie « Périmètre des candidats » et « Statut des programmes ».
@@ -125,31 +125,31 @@ description: "Liste des tâches — 011 Programmes publiés, thème Exemplarité
 
 - [ ] T039 [US2] Pour chaque candidat dont la revue T027/T028 a constaté un programme publié : journal `<date>-<candidat>-programme`, matrice `data/recherche/programmes/<candidat>.yaml` complète, positions `programme` écrites `draft` dans `data/corpus/positions/<candidat>.yaml` (avec `divergence` et signalement `POSITION_REVIEW` si elles contredisent une position relue), relecture par `pnpm data:review` (adrien). Sans programme publié à la date de reprise : consigner « aucune mission » dans le journal de revue et passer. Dépend de T028, T033, T035.
 
-**Checkpoint**: incrément 1 complet (US1 + US2), publiable en règles 3 (T086).
+**Checkpoint**: incrément 1 complet (US1 + US2), publiable en règles 4 (T086).
 
 ---
 
 ## Phase 5: User Story 3 - Le thème Exemplarité, sourcé et présenté à part (Priority: P1)
 
-**Goal**: thème `exemplarite` hors score, éléments de parcours attestés et relus, au moins 6 questions neutres en bloc final facultatif (règles 4), rubrique qui confronte exigences et faits par critère, sans total ni classement.
+**Goal**: thème `exemplarite` hors score, éléments de parcours attestés et relus, au moins 6 questions neutres en bloc final facultatif (règles 5), rubrique qui confronte exigences et faits par critère, sans total ni classement.
 
-**Independent Test**: quickstart, incrément 3 : tests du cœur (règles 4, codec, score indépendant du bloc, `exemplarityReport`), fixtures `EXEM-*` (dont les trois cas obligatoires d'`EXEM-ACT`), publication sur fixtures fictives (éléments clos absents, `EXEM-JOURNAL`, `EXEM-LEGAL`), e2e `exemplarite` (bloc ignoré puis répondu, présomption d'innocence, « aucun fait judiciaire relevé à la date du … », lien partagé identique).
+**Independent Test**: quickstart, incrément 3 : tests du cœur (règles 5, codec, score indépendant du bloc, `exemplarityReport`), fixtures `EXEM-*` (dont les trois cas obligatoires d'`EXEM-ACT`), publication sur fixtures fictives (éléments clos absents, `EXEM-JOURNAL`, `EXEM-LEGAL`), e2e `exemplarite` (bloc ignoré puis répondu, présomption d'innocence, « aucun fait judiciaire relevé à la date du … », lien partagé identique).
 
 **Porte R16** : T040 à T067 n'utilisent que des données fictives et peuvent avancer sans la relecture juridique ; T069 (questions, qui ne nomment personne) et T070 (méthode) aussi ; seule T071 (données réelles) attend T068.
 
 ### Tests for User Story 3 — cœur
 
-- [ ] T040 [P] [US3] Tests `src/core/bank/bank.test.ts` : `selectionRules` 4 accepté, `BankVersion.exemplarity` (questions avec `index`, éléments par candidat) ; erreurs `exemplarity-mismatch`, `exemplarity-unknown-candidate`, `exemplarity-bad-criterion` ; bloc vide avant les règles 4. Fixture fictive en règles 4 dans `src/core/bank/fixtures.ts` et `src/core/dataset/fixture.ts`.
-- [ ] T041 [P] [US3] Propriétés fast-check dans `src/core/selection/select.test.ts` : `selectQuestions(bank4, m, p).items` = `selectQuestions(bank3, m, p).items` pour une banque identique hors bloc ; `exemplarity` ne dépend ni du mode ni des priorités ; ordre canonique ; déterminisme ; `selectionSize` = `items.length + exemplarity.length` ; snapshot des règles 1 à 3 inchangé.
-- [ ] T042 [P] [US3] Propriétés dans `src/core/codec/codec.test.ts` : bijection `decode(encode(s)) = s` en règles 4 avec bloc répondu, partiel et ignoré (`unanswered`) ; longueur `5 + ⌈3n/8⌉ + 1` avec `n = selectionSize` ; rejeu v1 à v5 inchangé octet pour octet.
-- [ ] T043 [P] [US3] Propriété dans `src/core/score/properties.test.ts` : pour tout état en règles 4, remplacer n'importe quelle réponse du bloc ne change aucun champ du `Scoreboard`.
+- [ ] T040 [P] [US3] Tests `src/core/bank/bank.test.ts` : `selectionRules` 5 accepté, `BankVersion.exemplarity` (questions avec `index`, éléments par candidat) ; erreurs `exemplarity-mismatch`, `exemplarity-unknown-candidate`, `exemplarity-bad-criterion` ; bloc vide avant les règles 5. Fixture fictive en règles 5 dans `src/core/bank/fixtures.ts` et `src/core/dataset/fixture.ts`.
+- [ ] T041 [P] [US3] Propriétés fast-check dans `src/core/selection/select.test.ts` : `selectQuestions(bank5, m, p).items` = `selectQuestions(bank4, m, p).items` pour une banque identique hors bloc ; `exemplarity` ne dépend ni du mode ni des priorités ; ordre canonique ; déterminisme ; `selectionSize` = `items.length + exemplarity.length` ; snapshot des règles 1 à 4 inchangé.
+- [ ] T042 [P] [US3] Propriétés dans `src/core/codec/codec.test.ts` : bijection `decode(encode(s)) = s` en règles 5 avec bloc répondu, partiel et ignoré (`unanswered`) ; longueur `5 + ⌈3n/8⌉ + 1` avec `n = selectionSize` ; rejeu v1 à v7 inchangé octet pour octet.
+- [ ] T043 [P] [US3] Propriété dans `src/core/score/properties.test.ts` : pour tout état en règles 5, remplacer n'importe quelle réponse du bloc ne change aucun champ du `Scoreboard`.
 - [ ] T044 [P] [US3] Tests `src/core/exemplarity/exemplarity.test.ts` : `strengthOf` (définitive → forte, sinon faible) ; `requirementOf` selon la polarité (`+` : 1 ou 2 ; `−` : −1 ou −2 ; neutre, désaccord, passée, non répondue → `null`) ; inverser polarité et réponse donne la même exigence ; `matchesCriterion` (`all` et listes) ; `exemplarityReport` : ordre alphabétique (collation `fr`) indépendant des réponses politiques, `matches[i].elementIds` ⊆ éléments qui satisfont le critère, `blockUnanswered`, **aucun champ numérique agrégé** (test de forme sur l'objet) ; exemples chiffrés de `src/core/exemplarity/examples.ts` ; perf < 1 ms pour 25 × 20 × 12.
 
 ### Implementation for User Story 3 — cœur
 
-- [ ] T045 [US3] Listes fermées `EX_CATEGORIES`, `EX_STAGES`, `EX_DOMAINS`, `EX_SOURCE_NATURES`, `EX_OUTCOMES` et types `PublishedExemplarity`, `PublishedExElement`, `selectionRules?: 2 | 3 | 4` dans `src/core/dataset/types.ts` ; schéma dans `src/core/dataset/schema.ts` (bloc présent si et seulement si règles 4, clés de `elements` ⊆ `candidates`, aucun thème `exemplarite` dans `themes`) ; cas dans `src/core/dataset/schema.test.ts` ; export depuis `src/core/index.ts`. Dépend de T040.
-- [ ] T046 [US3] `src/core/bank/bank.ts` : règles 4, `BankExemplarityQuestion`, `BankVersion.exemplarity`, nouveaux `BankErrorCode`. Dépend de T045.
-- [ ] T047 [US3] `src/core/selection/select.ts` et `types.ts` : `Selection.exemplarity`, `selectionSize` ; la sélection politique reste exactement celle des règles 3. Dépend de T041, T046.
+- [ ] T045 [US3] Listes fermées `EX_CATEGORIES`, `EX_STAGES`, `EX_DOMAINS`, `EX_SOURCE_NATURES`, `EX_OUTCOMES` et types `PublishedExemplarity`, `PublishedExElement`, `selectionRules?: 2 | 3 | 4 | 5` dans `src/core/dataset/types.ts` ; schéma dans `src/core/dataset/schema.ts` (bloc présent si et seulement si règles 5, clés de `elements` ⊆ `candidates`, aucun thème `exemplarite` dans `themes`) ; cas dans `src/core/dataset/schema.test.ts` ; export depuis `src/core/index.ts`. Dépend de T040.
+- [ ] T046 [US3] `src/core/bank/bank.ts` : règles 5, `BankExemplarityQuestion`, `BankVersion.exemplarity`, nouveaux `BankErrorCode`. Dépend de T045.
+- [ ] T047 [US3] `src/core/selection/select.ts` et `types.ts` : `Selection.exemplarity`, `selectionSize` ; la sélection politique reste exactement celle des règles 4. Dépend de T041, T046.
 - [ ] T048 [US3] `src/core/codec/` (`encode.ts`, `decode.ts`, `payload.ts`) : longueur attendue tirée de `selectionSize` ; format inchangé. `src/core/score/score.ts` : ne lit que les `items.length` premières réponses. Dépend de T042, T043, T047.
 - [ ] T049 [US3] Créer `src/core/exemplarity/` (`index.ts`, `exemplarity.ts`, `examples.ts`) selon `contracts/core-api.md`, pur, sans horloge ; exporter depuis `src/core/index.ts` ; mettre à jour `src/core/README.md`. Dépend de T044, T046, T047.
 
@@ -159,7 +159,7 @@ description: "Liste des tâches — 011 Programmes publiés, thème Exemplarité
 - [ ] T051 [P] [US3] Fixtures et test `EXEM-STAGE` : `condamnation_definitive` avec un autre stade, `procedure_en_cours` au stade `condamnation_definitive`, `soutien_condamne` avec `stage` ou sans `support`, `outcome` sur une condamnation définitive.
 - [ ] T052 [P] [US3] Fixtures et test `EXEM-ACT`, dont les trois cas obligatoires (US3 4) : enquête rapportée par une seule source de presse sans communiqué → refus ; enquête avec `officialAnnouncement` appuyé d'un communiqué du parquet → acceptée ; deux articles de presse du même domaine enregistrable → refus ; plus : annonce appuyée sur la presse sans `quote`, `supported.source` qui n'est pas une `decision`, source d'un autre `kind` que `fait_judiciaire`, source `fait_judiciaire` citée par une position, domaine agrégateur.
 - [ ] T053 [P] [US3] Fixtures et test `EXEM-QUESTION` : moins de 6 questions actives, question à deux thèmes, `criterion` vide, `principle` absent, polarités déséquilibrées sous `thresholds.polarityMin`, check-list de neutralité incomplète.
-- [ ] T054 [P] [US3] Tests de publication dans `scripts/data/publish.test.ts` (corpus fictif `data/fixtures/minimal/` étendu) : règles 4 et bloc publiés seulement si le thème `exemplarite` est actif avec ≥ 6 questions actives, sinon règles 3 sans bloc ; thème absent de `main.json.themes` ; éléments `draft` et avec `outcome` absents ; force, historique et champs de relecture absents ; `EXEM-FRESH`, `EXEM-JOURNAL` et `EXEM-LEGAL` refusent comme le contrat ; `PUB-BUDGET` respecté.
+- [ ] T054 [P] [US3] Tests de publication dans `scripts/data/publish.test.ts` (corpus fictif `data/fixtures/minimal/` étendu) : règles 5 et bloc publiés seulement si le thème `exemplarite` est actif avec ≥ 6 questions actives, sinon règles 4 sans bloc ; thème absent de `main.json.themes` ; éléments `draft` et avec `outcome` absents ; force, historique et champs de relecture absents ; `EXEM-FRESH`, `EXEM-JOURNAL` et `EXEM-LEGAL` refusent comme le contrat ; `PUB-BUDGET` respecté.
 
 ### Implementation for User Story 3 — données et publication
 
@@ -178,7 +178,7 @@ description: "Liste des tâches — 011 Programmes publiés, thème Exemplarité
 - [ ] T061 [US3] Chaînes `src/i18n/messages/fr.json` : rubrique, phrase hors score, présomption d'innocence, libellés de catégories, stades, domaines, natures de source, forces, intensités, écran « Questions d'Exemplarité (facultatif) », boutons « Répondre » / « Voir mes résultats », progression du bloc.
 - [ ] T062 [US3] Composant `src/ui/ExemplarityPanel/` (`ExemplarityPanel.tsx`, `index.ts`, stories : sans fait, condamnation définitive, procédure en cours, soutien, exigences avec et sans correspondance, bloc non répondu, 320 px, sombre) ; tokens neutres, `<details>` en mode `results` ; export depuis `src/ui/index.ts`. Dépend de T059, T061.
 - [ ] T063 [US3] `exemplarityView` dans `src/lib/results/view-model.ts`. Dépend de T049, T060.
-- [ ] T064 [US3] Questionnaire : après la dernière question politique d'une banque en règles 4, écran facultatif (dans `src/app/questionnaire/fin/page.tsx` ou une étape de `src/app/questionnaire/questions/page.tsx`, selon le parcours existant) ; questions du bloc avec `QuestionCard` ; `ProgressBar` indique le bloc séparément ; « Voir mes résultats » laisse le bloc en `unanswered` ; reprise sur le bloc depuis les résultats (`onAnswerBlock`). Dépend de T047, T061.
+- [ ] T064 [US3] Questionnaire : après la dernière question politique d'une banque en règles 5, écran facultatif (dans `src/app/questionnaire/fin/page.tsx` ou une étape de `src/app/questionnaire/questions/page.tsx`, selon le parcours existant) ; questions du bloc avec `QuestionCard` ; `ProgressBar` indique le bloc séparément ; « Voir mes résultats » laisse le bloc en `unanswered` ; reprise sur le bloc depuis les résultats (`onAnswerBlock`). Dépend de T047, T061.
 - [ ] T065 [US3] Résultats (`src/app/resultats/ResultsApp.tsx`) : section `ExemplarityPanel` mode `results` après le classement (titre de niveau 2), mode `sheet` sur la fiche ; aucun indicateur dans le classement. Dépend de T062, T063, T064.
 - [ ] T066 [US3] Méthodologie `src/app/methodologie/page.tsx` : règles de l'Exemplarité (catégories, sources admises, actes refusés, retrait des éléments clos, présomption d'innocence, confrontation par critère avec les exemples de `src/core/exemplarity/examples.ts`) (FR-022). Dépend de T049, T061.
 - [ ] T067 [US3] e2e `e2e/exemplarite.spec.ts` sur jeu fictif (`e2e/fixtures/`) : mode court, écran facultatif, « Voir mes résultats » → faits seuls et bouton, lien encodant le bloc en `unanswered` ; mode complet, bloc répondu → exigences et correspondances ; « Présumé innocent » ; « Aucun fait judiciaire relevé à la date du … » ; lien partagé ouvert dans un nouvel onglet → même rubrique et même classement politique ; 320 px. Dépend de T065, T066.
@@ -186,7 +186,7 @@ description: "Liste des tâches — 011 Programmes publiés, thème Exemplarité
 ### Data for User Story 3 (PR de données séparées)
 
 - [ ] T068 [US3] **Porte R16 (propriétaire, relecture externe)** : relecture juridique de la méthode (catégories, sources admises, formulations, retrait, historique git d'un dépôt public), consignée dans `data/relectures/<date>-exemplarite-juridique.md`. Sans elle, l'incrément 3 s'arrête au code et aux fixtures fictives.
-- [ ] T069 [US3] Thème `exemplarite` (`kind: exemplarite`, `status: draft` tant que T071 n'est pas fusionnée, pour que `data:publish` reste en règles 3) dans `data/corpus/themes.yaml` ; au moins 6 questions dans `data/corpus/questions/exemplarite.yaml` (principes de FR-015, polarités équilibrées, `criterion`, `principle`, check-list de neutralité) ; relecture de neutralité par adrien (validation interactive, ≤ 10 éléments). Les questions ne nomment personne et peuvent précéder T068.
+- [ ] T069 [US3] Thème `exemplarite` (`kind: exemplarite`, `status: draft` tant que T071 n'est pas fusionnée, pour que `data:publish` reste en règles 4) dans `data/corpus/themes.yaml` ; au moins 6 questions dans `data/corpus/questions/exemplarite.yaml` (principes de FR-015, polarités équilibrées, `criterion`, `principle`, check-list de neutralité) ; relecture de neutralité par adrien (validation interactive, ≤ 10 éléments). Les questions ne nomment personne et peuvent précéder T068.
 - [ ] T070 [P] [US3] Rubrique « Exemplarité » dans `.claude/skills/french-political-source-research/` (sources à explorer, actes admis et refusés selon FR-011 et FR-016, jamais de rumeur, d'opinion ou d'enquête de presse seule, homonymie, journal obligatoire même vide, aucune condamnation amnistiée ou réhabilitée).
 - [ ] T071 [US3] Après T068 : campagne d'Exemplarité pour **chacun** des déclarés (un journal `scope.themes: [exemplarite]` par candidat, `NOT_FOUND` si rien), sources `fait_judiciaire` enregistrées, éléments `draft` dans `data/corpus/exemplarite/<candidat>.yaml`, relecture par `pnpm data:review` (adrien), thème passé `active` ; `pnpm data:validate` vert ; PR de données. Dépend de T056, T058, T068, T069, T070.
 
@@ -210,7 +210,7 @@ description: "Liste des tâches — 011 Programmes publiés, thème Exemplarité
 
 ### Implementation for User Story 4
 
-- [ ] T075 [P] [US4] Token `--color-series-4` (clair et sombre) dans `src/ui/tokens.css` ; `slot: 1 | 2 | 3 | 4` et losange dans `SeriesMark` (`src/ui/ComparisonTable/ComparisonTable.tsx`) ; story à 4 colonnes. Dépend de T074.
+- [ ] T075 [P] [US4] Token `--color-series-4` (clair et sombre) dans `src/ui/tokens.css` ; `slot: 1 | 2 | 3 | 4 | 5` et losange dans `SeriesMark` (`src/ui/ComparisonTable/ComparisonTable.tsx`) ; story à 4 colonnes. Dépend de T074.
 - [ ] T076 [US4] `MAX_COMPARED` = 4 dans `src/lib/results/types.ts` ; le refus d'un 5e candidat garde l'annonce `compare.limit`. Dépend de T075.
 - [ ] T077 [US4] Composant `src/ui/RadarChart/` (`RadarChart.tsx`, `index.ts`) selon `contracts/ui-components.md` : `viewBox` fixe, cercles 25/50/75/100 %, aucun calcul de proximité, tokens seulement ; export depuis `src/ui/index.ts`. Dépend de T072, T075.
 - [ ] T078 [US4] Stories `src/ui/RadarChart/RadarChart.stories.tsx` : 1 série 18 axes, 4 séries, axes nuls, mode court (5 axes dont « Autres thèmes »), 320 px, sombre ; addon a11y sans violation critique. Dépend de T077.
@@ -230,8 +230,8 @@ description: "Liste des tâches — 011 Programmes publiés, thème Exemplarité
 
 - [ ] T084 [P] Relire `src/app/methodologie/page.tsx` contre FR-022 point par point (périmètre et date de revue, programmes, niveaux de preuve, Exemplarité, radars) et compléter ce qui manque.
 - [ ] T085 `pnpm verify` (lint, typecheck, `data:validate`, Vitest `</dev/null`, build, e2e, `storybook:build`) vert ; vérification au navigateur (preview) de la fiche, de la comparaison à 4 et, sur jeu fictif, de la rubrique Exemplarité, à 320 px et en sombre.
-- [ ] T086 Publication de l'incrément 1 + radar : `pnpm data:publish --next` (règles 3, `PERIM-FRESH` et `PROG-PRIORITY` passés, thème `exemplarite` encore `draft`) → v6 ; `src/lib/results/replay-v6.fixture.json` et ajout à `replay.test.ts` ; `PUB-BUDGET` vérifié ; PR. Dépend de T028, T039, T082.
-- [ ] T087 Publication de l'Exemplarité (après T068 et T071) : `pnpm data:publish --next` en règles 4 (`EXEM-FRESH`, `EXEM-JOURNAL`, `EXEM-LEGAL` passés) → v7 ; fixture de rejeu v7 ; e2e `exemplarite` rejoué sur le jeu réel ; PR.
+- [ ] T086 Publication de l'incrément 1 + radar : `pnpm data:publish --next` (règles 4, `PERIM-FRESH` et `PROG-PRIORITY` passés, thème `exemplarite` encore `draft`) → version suivante, avec sa fixture de rejeu et ajout à `replay.test.ts` ; `PUB-BUDGET` vérifié ; PR. Dépend de T028, T039, T082.
+- [ ] T087 Publication de l'Exemplarité (après T068 et T071) : `pnpm data:publish --next` en règles 5 (`EXEM-FRESH`, `EXEM-JOURNAL`, `EXEM-LEGAL` passés) → v7 ; fixture de rejeu v7 ; e2e `exemplarite` rejoué sur le jeu réel ; PR.
 - [ ] T088 [P] Consigner en fin de ce fichier les écarts entre spec, plan et réalisation, et cocher les tâches faites.
 
 ---
@@ -304,9 +304,9 @@ Après la phase 2, trois fils indépendants : US1→US2 (scripts, fiche), US3 c�
 
 ### Incremental Delivery
 
-1. Incrément 1 : US1 + US2 → v6 possible.
-2. Incrément 2 : US4 (radar), joint à v6 (T086) ou publié avec la version suivante.
-3. Incrément 3 : US3 → code et fixtures fusionnables tôt (thème `draft`, règles 3 maintenues) ; v7 seulement après la porte R16 et la campagne T071.
+1. Incrément 1 : US1 + US2 → publication possible.
+2. Incrément 2 : US4 (radar), livré seul : aucune publication de données nécessaire.
+3. Incrément 3 : US3 → code et fixtures fusionnables tôt (thème `draft`, règles 4 maintenues) ; v7 seulement après la porte R16 et la campagne T071.
 
 ### Parallel Team Strategy
 

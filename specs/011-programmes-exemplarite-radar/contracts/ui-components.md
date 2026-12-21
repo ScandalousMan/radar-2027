@@ -7,7 +7,7 @@ violation critique, clair et sombre, 320 px (principe IV). Toutes les chaînes p
 
 ```ts
 type RadarAxis = { key: string; label: string; priority: boolean };
-type RadarSeries = { slot: 1 | 2 | 3 | 4; name: string; values: (number | null)[] };  // 0 … 100, alignées sur axes
+type RadarSeries = { slot: 1 | 2 | 3 | 4 | 5; name: string; values: (number | null)[] };  // 0 … 100, alignées sur axes
 
 type RadarChartProps = {
   axes: RadarAxis[];          // 3 à 24
@@ -35,7 +35,7 @@ pour au moins une série ; elle affiche `ThemeScoreList` (un candidat) ou `Compa
 
 ## `ComparisonTable` / `SeriesMark` (étendus)
 
-`slot: 1 | 2 | 3 | 4` ; 4e marque (losange) ; `MAX_COMPARED` = 4. L'ajout d'un 5e candidat est refusé
+`slot: 1 | 2 | 3 | 4 | 5` ; 4e marque (losange) ; `MAX_COMPARED` = 4. L'ajout d'un 5e candidat est refusé
 avec annonce (`compare.limit`, message existant).
 
 ## `ExemplarityPanel` (nouveau)
@@ -72,7 +72,7 @@ Si `divergence` : encadré « Position antérieure divergente » avec valeur, ni
 
 ## Vues
 
-- **Questionnaire** : après la dernière question politique, si la banque est en règles 4, écran
+- **Questionnaire** : après la dernière question politique, si la banque est en règles 5, écran
   « Questions d'Exemplarité (facultatif) » : explication (hors score), boutons « Répondre » et « Voir
   mes résultats ». Les questions du bloc utilisent `QuestionCard` ; la barre de progression indique le
   bloc séparément.
