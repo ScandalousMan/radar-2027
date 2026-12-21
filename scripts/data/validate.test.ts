@@ -55,6 +55,15 @@ describe('data:validate (SC-001)', () => {
     expect(report.stats.coverageByCandidate?.find((c) => c.id === 'dupont')?.known).toBe(2);
   });
 
+  // Le dépôt est public : un élément réel, même en brouillon, y serait déjà publié (011 R16 a).
+  it('aucun élément ni journal d’Exemplarité dans le dépôt sans relecture juridique consignée', async () => {
+    const { ctx } = await validate(resolvePaths({}, {}), { noCache: true });
+    if (ctx.legalReviews!.length > 0) return;
+    expect([...ctx.corpus.exemplarity.elements.keys()]).toEqual([]);
+    expect([...ctx.research!.journals.values()].filter((j) => j.scope.themes.includes('exemplarite')).map((j) => j.id)).toEqual([]);
+    expect([...ctx.corpus.sources.values()].flat().filter((s) => s.kind === 'fait_judiciaire').map((s) => s.id)).toEqual([]);
+  });
+
   it('le corpus du dépôt est conforme', async () => {
     const report = await validate(resolvePaths({}, {}), { noCache: true });
     expect(report.violations).toEqual([]);
