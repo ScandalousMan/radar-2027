@@ -187,7 +187,7 @@ description: "Liste des tâches — 011 Programmes publiés, thème Exemplarité
 
 - [ ] T068 [US3] **Porte R16 (propriétaire, relecture externe)** : relecture juridique de la méthode (catégories, sources admises, formulations, retrait, historique git d'un dépôt public), consignée dans `data/relectures/<date>-exemplarite-juridique.md`. Sans elle, l'incrément 3 s'arrête au code et aux fixtures fictives.
 - [ ] T069 [US3] Thème `exemplarite` (`kind: exemplarite`, `status: draft` tant que T071 n'est pas fusionnée, pour que `data:publish` reste en règles 4) dans `data/corpus/themes.yaml` ; au moins 6 questions dans `data/corpus/questions/exemplarite.yaml` (principes de FR-015, polarités équilibrées, `criterion`, `principle`, check-list de neutralité) ; relecture de neutralité par adrien (validation interactive, ≤ 10 éléments). Les questions ne nomment personne et peuvent précéder T068.
-- [ ] T070 [P] [US3] Rubrique « Exemplarité » dans `.claude/skills/french-political-source-research/` (sources à explorer, actes admis et refusés selon FR-011 et FR-016, jamais de rumeur, d'opinion ou d'enquête de presse seule, homonymie, journal obligatoire même vide, aucune condamnation amnistiée ou réhabilitée).
+- [X] T070 [P] [US3] Rubrique « Exemplarité » dans `.claude/skills/french-political-source-research/` (sources à explorer, actes admis et refusés selon FR-011 et FR-016, jamais de rumeur, d'opinion ou d'enquête de presse seule, homonymie, journal obligatoire même vide, aucune condamnation amnistiée ou réhabilitée).
 - [ ] T071 [US3] Après T068 : campagne d'Exemplarité pour **chacun** des déclarés (un journal `scope.themes: [exemplarite]` par candidat, `NOT_FOUND` si rien), sources `fait_judiciaire` enregistrées, éléments `draft` dans `data/corpus/exemplarite/<candidat>.yaml`, relecture par `pnpm data:review` (adrien), thème passé `active` ; `pnpm data:validate` vert ; PR de données. Dépend de T056, T058, T068, T069, T070.
 
 **Checkpoint**: US3 complète sur fixtures ; publiable avec des données réelles seulement après T068 et T071.
@@ -322,3 +322,35 @@ Après la phase 2, trois fils indépendants : US1→US2 (scripts, fiche), US3 c�
 - Chaque nouvelle règle = un fichier, un test, une fixture de violation (constitution V).
 - Commit après chaque tâche ou groupe logique ; PR de code et PR de données séparées.
 - Tâches du propriétaire non déléguables : T068 (relecture juridique externe), T083 (test utilisateur) ; les arbitrages (T028, T069) suivent la règle de validation automatisée (≤ 10 éléments interactifs).
+
+---
+
+## Écarts US3 (cœur, données et publication, 2026-12-21)
+
+**Tâches partielles, laissées non cochées**
+
+- T008, T009 : faits pour `revues-perimetre.yaml` seulement ; matrices de programme et champ `programme` restent à faire (US1, US2).
+- T058 : `data:review` relit les éléments ; `perimetre.ts report` reste à faire avec T018.
+- T069 : thème et 8 questions rédigés en `draft` ; la relecture de neutralité par adrien reste à faire.
+- T059 à T067 (interface), T068, T071, T087 : non commencés.
+
+**Écarts et précisions par rapport aux contrats**
+
+- T002 : v5 et v6 produites avec `--allow-older` ; leurs 20 cas sont identiques à ceux que produit le code des commits de publication (`3b4617f`, `4781c93`).
+- T004 : déjà satisfait, les audits étaient épinglés sur la v4 et la v5, et celui des règles 4 sur la v7.
+- Corpus : le thème et les questions d'Exemplarité quittent `corpus.themes` et `corpus.questions` dès le chargement (`corpus.exemplarity`). Un thème `draft` n'existe que pour `kind: exemplarite`. Aucune règle politique n'a été assouplie ; FR-009, FR-010 et FR-011 couvrent aussi ces questions.
+- `BankVersion.exemplarity` contient aussi `checkedAt` et `sources`, nécessaires au rapport et à l'interface.
+- Bloc publié : `elements` et `checkedAt` doivent exister pour **chaque** candidat (le contrat disait « clés ⊆ candidats ») ; un oubli ne peut pas passer pour « aucun fait relevé ». Avant les règles 5, `exemplarityReport` ne liste aucun candidat.
+- `Scoreboard.answeredCount` ne compte que les réponses politiques.
+- `EXEM-ACT` exige que toute source citée figure dans `sources` avec sa nature. Le domaine enregistrable est calculé sans dépendance : un suffixe public inconnu fait confondre deux domaines, donc refuser.
+- `EXEM-QUESTION` contrôle aussi l'équilibre des brouillons tant qu'aucune question n'est active.
+- `RECH-JOURNAL` (8) : un journal d'Exemplarité porte sur ce seul thème et un seul candidat ; `EXEM-JOURNAL` n'en accepte pas d'autre.
+- `EXEM-FRESH` et `EXEM-JOURNAL` refusent s'il n'existe aucune revue arbitrée. `EXEM-LEGAL` s'applique à toute publication du bloc, pas seulement à la première ; un fichier vide ne compte pas.
+- `reviewedHash` d'un élément couvre tous les faits affirmés, sauf `verifiedAt` et `history` : revérifier sans changement ne redemande pas de relecture.
+- `data:source` accepte `--kind fait_judiciaire` ; ces sources ne sont jamais envoyées à `data:extract`.
+- Fixture complète `data/fixtures/exemplarite/`, au lieu d'étendre `minimal/`, dont les candidats portent des noms vraisemblables.
+
+**À reprendre avec l'interface (T064 à T066), avant toute publication en règles 5**
+
+- `src/lib/questionnaire/` (`reducer.ts`, `store.tsx`, `from-result.ts`) et `src/lib/results/fixtures.ts` dimensionnent les réponses sur `selection.items.length` : utiliser `selectionSize(selection)`. Sans cela, un brouillon créé en règles 5 ne s'encode pas.
+- `src/app/methodologie/page.tsx` teste `selectionRules === 4` : les règles 5 doivent suivre la même branche.
