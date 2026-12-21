@@ -42,7 +42,7 @@ describe('bankFromDataset', () => {
 
   it('refuse des règles inconnues et un enjeu manquant en règles 2', () => {
     const unknown = minimalMainDatasetV2();
-    (unknown as { selectionRules: number }).selectionRules = 4;
+    (unknown as { selectionRules: number }).selectionRules = 5;
     expect(codeOf(() => bankFromDataset(unknown))).toBe('unknown-selection-rules');
     const missing = minimalMainDatasetV2();
     delete missing.questions[2]!.subject;
@@ -110,7 +110,7 @@ describe('bankFromDataset, couverture (009 R3)', () => {
   it('propriété : couverture = cases non null de la colonne, neutre 0 compris, quelles que soient les règles', () => {
     const cell = fc.oneof(fc.constant(null), fc.tuple(fc.constantFrom(-2, -1, 0, 1, 2), fc.constantFrom('p', 'l', 'd')));
     fc.assert(
-      fc.property(fc.integer({ min: 1, max: 6 }), fc.integer({ min: 0, max: 5 }), fc.constantFrom(1, 2, 3), fc.array(cell, { minLength: 36, maxLength: 36 }), (nq, nc, rules, cells) => {
+      fc.property(fc.integer({ min: 1, max: 6 }), fc.integer({ min: 0, max: 5 }), fc.constantFrom(1, 2, 3, 4), fc.array(cell, { minLength: 36, maxLength: 36 }), (nq, nc, rules, cells) => {
         const base = minimalMainDataset();
         const questions = Array.from({ length: nq }, (_, i) => ({ id: `q${i}`, text: 'É.', themes: ['economie'], polarity: '+' as const, discriminant: 0, subject: rules === 1 ? undefined : `s${i}` }));
         const candidates = Array.from({ length: nc }, (_, k) => ({ id: `c${k}`, name: 'N', party: 'P', status: 'declared' as const, coverage: 0 }));
@@ -118,9 +118,9 @@ describe('bankFromDataset, couverture (009 R3)', () => {
         const expected = questions.map((_, i) => candidates.filter((c) => positions[c.id]![i] !== null).length);
         const ds: MainDataset = {
           ...base,
-          ...(rules === 1 ? {} : { selectionRules: rules as 2 | 3 }),
-          ...(rules === 3 ? { minQuestionCoverage: 1 } : {}),
-          questions: questions.map((q, i) => ({ ...q, ...(rules === 3 ? { coverage: expected[i]! } : {}) })),
+          ...(rules === 1 ? {} : { selectionRules: rules as 2 | 3 | 4 }),
+          ...(rules >= 3 ? { minQuestionCoverage: 1 } : {}),
+          questions: questions.map((q, i) => ({ ...q, ...(rules >= 3 ? { coverage: expected[i]! } : {}) })),
           candidates,
           positions,
         };

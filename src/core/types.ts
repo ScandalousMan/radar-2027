@@ -2,7 +2,7 @@
 // FR-008, FR-014, FR-018, FR-019, FR-021, FR-028, FR-030, FR-034, FR-036.
 import type { ScaleValue } from './dataset';
 
-/** Mode du questionnaire : complet (100 questions) ou court (25). */
+/** Mode du questionnaire : complet (100 questions au plus) ou court (25 ; 2 par thème en règles 4). */
 export type Mode = 'full' | 'short';
 
 export const MODES: readonly Mode[] = ['full', 'short'];
@@ -56,6 +56,9 @@ export const TARGET_COUNT: Readonly<Record<Mode, number>> = { full: 100, short: 
 
 /** Plancher de quota par thème (FR-021). */
 export const QUOTA_FLOOR: Readonly<Record<Mode, number>> = { full: 3, short: 1 };
+
+/** Questions par thème en mode court, règles 4 (013) : même liste pour tous, minimum pour un score de thème. */
+export const SHORT_PER_THEME = 2;
 
 /** Plafond de la banque active publiée en règles 3 (009 FR-005). */
 export const MAX_ACTIVE_QUESTIONS = 120;

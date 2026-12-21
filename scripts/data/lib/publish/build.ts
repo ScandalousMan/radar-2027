@@ -1,6 +1,6 @@
 // Construction des jeux publiés (FR-036 à FR-038, R10) : seules les positions connues
 // (relues, sourcées, citation retrouvée) y entrent ; aucun contributeur, aucune citation dans main.
-// 009 : seule la banque active (R4) est publiée, en règles de sélection 3, avec sa couverture.
+// 009 : seule la banque active (R4) est publiée, en règles de sélection 4 (013), avec sa couverture.
 import {
   CandidateDetailSchema,
   MainDatasetSchema,
@@ -67,7 +67,7 @@ export function buildMain(corpus: Corpus, options: BuildOptions): MainDataset {
   const main: MainDataset = {
     version: options.version,
     publishedAt: options.publishedAt,
-    selectionRules: 3,
+    selectionRules: 4,
     minQuestionCoverage: bank.k,
     themes: [...corpus.themes]
       .filter((t) => t.status === 'active')

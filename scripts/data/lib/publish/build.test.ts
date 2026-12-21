@@ -33,7 +33,7 @@ describe('buildMain (US3 scénario 1, FR-036 à FR-038)', () => {
   it('009 : forme règles 3, enjeu et couverture sur chaque question', () => {
     const ctx = minimalContext();
     const main = buildMain(ctx.corpus, opts(ctx));
-    expect(main.selectionRules).toBe(3);
+    expect(main.selectionRules).toBe(4);
     expect(main.minQuestionCoverage).toBe(1);
     expect(main.questions.find((q) => q.id === 'economie-q01')!.coverage).toBe(1);
     expect(main.questions.every((q) => Number.isInteger(q.coverage))).toBe(true);
@@ -76,7 +76,7 @@ describe('buildMain, banque active (009 US2)', () => {
     const main = buildMain(ctx.corpus, opts(ctx));
     expect(MainDatasetSchema.safeParse(main).error).toBeUndefined();
     const bank = bankFromDataset(main);
-    expect(bank.selectionRules).toBe(3);
+    expect(bank.selectionRules).toBe(4);
     expect(bank.questions.map((q) => q.coverage)).toEqual(main.questions.map((q) => q.coverage));
   });
 

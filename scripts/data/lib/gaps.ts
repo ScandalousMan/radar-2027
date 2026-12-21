@@ -34,7 +34,7 @@ type Ctx = Pick<RuleContext, 'corpus' | 'cache' | 'thresholds'>;
 const MODES: readonly Mode[] = ['short', 'full'];
 const cmpId = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0);
 
-/** Banque simulée en règles 3 sur les questions données (sans contrôle du plafond). */
+/** Banque simulée en règles 4 sur les questions données (sans contrôle du plafond). */
 function simulatedBank(ctx: Ctx, bank: ActiveBank, ids: readonly string[]): BankVersion {
   const { declared, known } = knownMatrix(ctx as RuleContext);
   const byId = new Map([...bank.activeQuestions, ...bank.reserveQuestions].map((q) => [q.id, q]));
@@ -45,7 +45,7 @@ function simulatedBank(ctx: Ctx, bank: ActiveBank, ids: readonly string[]): Bank
   const ds: MainDataset = {
     version: 0,
     publishedAt: '1970-01-01',
-    selectionRules: 3,
+    selectionRules: 4,
     minQuestionCoverage: bank.k,
     themes: themes.map((t, i) => ({ id: t.id, label: t.label, description: '', axis: { negative: t.axis.negative, positive: t.axis.positive }, order: i })),
     candidates: declared.map((id) => ({ id, name: id, party: '-', status: 'declared' as const, coverage: 0 })),
