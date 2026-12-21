@@ -2,23 +2,23 @@
 
 100 questions cœur × 17 candidats déclarés = 1700 paires. Objectif : au moins 14 candidats renseignés par question.
 
-- Questions à l’objectif : **11** / 100 ; saturées sous l’objectif (le reste épuisé) : 38.
-- Paires : 998 renseignées, 0 en relecture, 627 épuisées, 75 ouvertes.
+- Questions à l’objectif : **13** / 100 ; saturées sous l’objectif (le reste épuisé) : 37.
+- Paires : 1012 renseignées, 0 en relecture, 616 épuisées, 72 ouvertes.
 
 ## Distribution de la couverture
 
 | Candidats renseignés | Questions |
 |---|---|
 | 16 | 1 |
-| 15 | 1 |
+| 15 | 3 |
 | 14 | 9 |
-| 13 | 12 |
-| 12 | 8 |
-| 11 | 12 |
-| 10 | 16 |
-| 9 | 8 |
-| 8 | 9 |
-| 7 | 16 |
+| 13 | 11 |
+| 12 | 10 |
+| 11 | 10 |
+| 10 | 17 |
+| 9 | 7 |
+| 8 | 10 |
+| 7 | 14 |
 | 6 | 3 |
 | 5 | 3 |
 | 4 | 2 |
@@ -32,10 +32,10 @@
 | Nathalie Arthaud | 41 | 0 | 58 | 1 |
 | Dominique de Villepin | 42 | 0 | 52 | 6 |
 | François Asselineau | 50 | 0 | 50 | 0 |
-| Gabriel Attal | 50 | 0 | 45 | 5 |
-| Raphaël Glucksmann | 51 | 0 | 43 | 6 |
 | Édouard Philippe | 52 | 0 | 42 | 6 |
+| Raphaël Glucksmann | 56 | 0 | 38 | 6 |
 | Juan Branco | 58 | 0 | 37 | 5 |
+| Gabriel Attal | 59 | 0 | 39 | 2 |
 | Bruno Retailleau | 65 | 0 | 29 | 6 |
 | Florian Philippot | 65 | 0 | 34 | 1 |
 | David Lisnard | 69 | 0 | 24 | 7 |
@@ -61,54 +61,52 @@
 12. **Dominique de Villepin × International** (1) : international-renegocier-traites-competences
 13. **Dominique de Villepin × Sécurité** (1) : securite-hausse-effectifs-police
 14. **Dominique de Villepin × Transport** (1) : transport-subventionner-fret-ferroviaire
-15. **Gabriel Attal × Fiscalité** (2) : fiscalite-impot-fortune-retabli, fiscalite-taxe-benefices-exceptionnels
-16. **Gabriel Attal × Agriculture** (1) : agriculture-retenues-eau-irrigation
-17. **Gabriel Attal × Immigration** (1) : immigration-ame-soins-urgents
-18. **Gabriel Attal × International** (1) : international-renegocier-traites-competences
+15. **Édouard Philippe × Immigration** (2) : immigration-regularisation-metiers-tension, immigration-titre-sejour-longue-duree
+16. **Édouard Philippe × International** (2) : international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+17. **Édouard Philippe × Institutions** (1) : institutions-competences-retour-etat-v2
+18. **Édouard Philippe × Société** (1) : societe-aide-active-a-mourir
 19. **Raphaël Glucksmann × Défense** (1) : defense-reduire-budget-armees
 20. **Raphaël Glucksmann × Économie** (1) : economie-participations-etat-industrie
 21. **Raphaël Glucksmann × Institutions** (1) : institutions-competences-retour-etat-v2
 22. **Raphaël Glucksmann × International** (1) : international-reconnaissance-etat-palestine
 23. **Raphaël Glucksmann × Justice** (1) : justice-courtes-peines-alternatives
 24. **Raphaël Glucksmann × Santé** (1) : sante-centres-sante-publics
-25. **Édouard Philippe × Immigration** (2) : immigration-regularisation-metiers-tension, immigration-titre-sejour-longue-duree
-26. **Édouard Philippe × International** (2) : international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
-27. **Édouard Philippe × Institutions** (1) : institutions-competences-retour-etat-v2
-28. **Édouard Philippe × Société** (1) : societe-aide-active-a-mourir
-29. **Juan Branco × Économie** (2) : economie-reduire-nombre-fonctionnaires, economie-privatiser-audiovisuel-public
-30. **Juan Branco × Éducation** (1) : education-postes-baisse-demographique
-31. **Juan Branco × Énergie** (1) : energie-accelerer-eolien-terrestre
-32. **Juan Branco × International** (1) : international-reconnaissance-etat-palestine
-33. **Bruno Retailleau × Économie** (2) : economie-participations-etat-industrie, economie-controle-rachats-etrangers
-34. **Bruno Retailleau × Agriculture** (1) : agriculture-prix-plancher-agricoles
-35. **Bruno Retailleau × International** (1) : international-reconnaissance-etat-palestine
-36. **Bruno Retailleau × Transport** (1) : transport-concurrence-ferroviaire
-37. **Bruno Retailleau × Travail** (1) : travail-smic-au-dela-inflation
-38. **Florian Philippot × Environnement** (1) : environnement-calendrier-logements-mal-isoles
-39. **David Lisnard × Agriculture** (1) : agriculture-pesticides-moitie-2030
-40. **David Lisnard × Défense** (1) : defense-armes-ukraine
-41. **David Lisnard × Économie** (1) : economie-privatiser-audiovisuel-public
-42. **David Lisnard × Immigration** (1) : immigration-visas-professions-qualifiees-v2
-43. **David Lisnard × Institutions** (1) : institutions-proportionnelle-legislatives
-44. **David Lisnard × International** (1) : international-quitter-commandement-otan
-45. **David Lisnard × Numérique** (1) : numerique-assouplir-regles-ia
-46. **Fabien Roussel × Défense** (2) : defense-armes-ukraine, defense-renoncer-modernisation-dissuasion
-47. **Fabien Roussel × Justice** (2) : justice-peines-minimales-recidive, justice-sanction-financiere-parents
-48. **Fabien Roussel × Agriculture** (1) : agriculture-retenues-eau-irrigation
-49. **Fabien Roussel × Environnement** (1) : environnement-calendrier-logements-mal-isoles
-50. **Fabien Roussel × Immigration** (1) : immigration-francais-prioritaires-logement-social
-51. **Fabien Roussel × Institutions** (1) : institutions-autonomie-fiscale-collectivites
-52. **Éric Zemmour × Démocratie** (1) : democratie-champ-referendum-inchange
-53. **Éric Zemmour × Éducation** (1) : education-postes-baisse-demographique
-54. **Éric Zemmour × Santé** (1) : sante-regulation-installation-medecins
-55. **Éric Zemmour × Travail** (1) : travail-durcir-indemnisation-chomage
-56. **Jean-Luc Mélenchon × Immigration** (3) : immigration-regroupement-familial-ressources, immigration-asile-examen-hors-europe-v2, immigration-denoncer-accord-franco-algerien-1968
-57. **Jean-Luc Mélenchon × Société** (2) : societe-signes-religieux-competitions-sportives, societe-interdire-voile-mineures-espace-public
-58. **Jean-Luc Mélenchon × Défense** (1) : defense-renoncer-modernisation-dissuasion
-59. **Jean-Luc Mélenchon × Fiscalité** (1) : fiscalite-baisse-impot-societes
-60. **Jean-Luc Mélenchon × International** (1) : international-reconnaissance-etat-palestine
-61. **Jean-Luc Mélenchon × Sécurité** (1) : securite-pouvoirs-polices-municipales
-62. **Nicolas Dupont-Aignan × Environnement** (1) : environnement-taxe-carbone-importations
-63. **Nicolas Dupont-Aignan × Fiscalité** (1) : fiscalite-reduire-allegements-cotisations
-64. **Nicolas Dupont-Aignan × Transport** (1) : transport-subventionner-fret-ferroviaire
-65. **Marine Le Pen × Économie** (1) : economie-reduire-nombre-fonctionnaires
+25. **Juan Branco × Économie** (2) : economie-reduire-nombre-fonctionnaires, economie-privatiser-audiovisuel-public
+26. **Juan Branco × Éducation** (1) : education-postes-baisse-demographique
+27. **Juan Branco × Énergie** (1) : energie-accelerer-eolien-terrestre
+28. **Juan Branco × International** (1) : international-reconnaissance-etat-palestine
+29. **Gabriel Attal × Fiscalité** (1) : fiscalite-taxe-benefices-exceptionnels
+30. **Gabriel Attal × Immigration** (1) : immigration-ame-soins-urgents
+31. **Bruno Retailleau × Économie** (2) : economie-participations-etat-industrie, economie-controle-rachats-etrangers
+32. **Bruno Retailleau × Agriculture** (1) : agriculture-prix-plancher-agricoles
+33. **Bruno Retailleau × International** (1) : international-reconnaissance-etat-palestine
+34. **Bruno Retailleau × Transport** (1) : transport-concurrence-ferroviaire
+35. **Bruno Retailleau × Travail** (1) : travail-smic-au-dela-inflation
+36. **Florian Philippot × Environnement** (1) : environnement-calendrier-logements-mal-isoles
+37. **David Lisnard × Agriculture** (1) : agriculture-pesticides-moitie-2030
+38. **David Lisnard × Défense** (1) : defense-armes-ukraine
+39. **David Lisnard × Économie** (1) : economie-privatiser-audiovisuel-public
+40. **David Lisnard × Immigration** (1) : immigration-visas-professions-qualifiees-v2
+41. **David Lisnard × Institutions** (1) : institutions-proportionnelle-legislatives
+42. **David Lisnard × International** (1) : international-quitter-commandement-otan
+43. **David Lisnard × Numérique** (1) : numerique-assouplir-regles-ia
+44. **Fabien Roussel × Défense** (2) : defense-armes-ukraine, defense-renoncer-modernisation-dissuasion
+45. **Fabien Roussel × Justice** (2) : justice-peines-minimales-recidive, justice-sanction-financiere-parents
+46. **Fabien Roussel × Agriculture** (1) : agriculture-retenues-eau-irrigation
+47. **Fabien Roussel × Environnement** (1) : environnement-calendrier-logements-mal-isoles
+48. **Fabien Roussel × Immigration** (1) : immigration-francais-prioritaires-logement-social
+49. **Fabien Roussel × Institutions** (1) : institutions-autonomie-fiscale-collectivites
+50. **Éric Zemmour × Démocratie** (1) : democratie-champ-referendum-inchange
+51. **Éric Zemmour × Éducation** (1) : education-postes-baisse-demographique
+52. **Éric Zemmour × Santé** (1) : sante-regulation-installation-medecins
+53. **Éric Zemmour × Travail** (1) : travail-durcir-indemnisation-chomage
+54. **Jean-Luc Mélenchon × Immigration** (3) : immigration-regroupement-familial-ressources, immigration-asile-examen-hors-europe-v2, immigration-denoncer-accord-franco-algerien-1968
+55. **Jean-Luc Mélenchon × Société** (2) : societe-signes-religieux-competitions-sportives, societe-interdire-voile-mineures-espace-public
+56. **Jean-Luc Mélenchon × Défense** (1) : defense-renoncer-modernisation-dissuasion
+57. **Jean-Luc Mélenchon × Fiscalité** (1) : fiscalite-baisse-impot-societes
+58. **Jean-Luc Mélenchon × International** (1) : international-reconnaissance-etat-palestine
+59. **Jean-Luc Mélenchon × Sécurité** (1) : securite-pouvoirs-polices-municipales
+60. **Nicolas Dupont-Aignan × Environnement** (1) : environnement-taxe-carbone-importations
+61. **Nicolas Dupont-Aignan × Fiscalité** (1) : fiscalite-reduire-allegements-cotisations
+62. **Nicolas Dupont-Aignan × Transport** (1) : transport-subventionner-fret-ferroviaire
+63. **Marine Le Pen × Économie** (1) : economie-reduire-nombre-fonctionnaires

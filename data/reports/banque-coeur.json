@@ -2,21 +2,21 @@
   "declared": 17,
   "target": 14,
   "size": 100,
-  "atTarget": 11,
-  "saturated": 38,
+  "atTarget": 13,
+  "saturated": 37,
   "distribution": {
     "4": 2,
     "5": 3,
     "6": 3,
-    "7": 16,
-    "8": 9,
-    "9": 8,
-    "10": 16,
-    "11": 12,
-    "12": 8,
-    "13": 12,
+    "7": 14,
+    "8": 10,
+    "9": 7,
+    "10": 17,
+    "11": 10,
+    "12": 10,
+    "13": 11,
     "14": 9,
-    "15": 1,
+    "15": 3,
     "16": 1
   },
   "candidates": [
@@ -56,24 +56,17 @@
       "open": 0
     },
     {
-      "id": "gabriel-attal",
-      "known": 50,
-      "review": 0,
-      "exhausted": 45,
-      "open": 5
-    },
-    {
-      "id": "raphael-glucksmann",
-      "known": 51,
-      "review": 0,
-      "exhausted": 43,
-      "open": 6
-    },
-    {
       "id": "edouard-philippe",
       "known": 52,
       "review": 0,
       "exhausted": 42,
+      "open": 6
+    },
+    {
+      "id": "raphael-glucksmann",
+      "known": 56,
+      "review": 0,
+      "exhausted": 38,
       "open": 6
     },
     {
@@ -82,6 +75,13 @@
       "review": 0,
       "exhausted": 37,
       "open": 5
+    },
+    {
+      "id": "gabriel-attal",
+      "known": 59,
+      "review": 0,
+      "exhausted": 39,
+      "open": 2
     },
     {
       "id": "bruno-retailleau",
@@ -168,10 +168,10 @@
     {
       "id": "agriculture-retenues-eau-irrigation",
       "theme": "agriculture",
-      "coverage": 9,
+      "coverage": 10,
       "review": 0,
       "exhausted": 6,
-      "open": 2
+      "open": 1
     },
     {
       "id": "defense-armes-ukraine",
@@ -208,9 +208,9 @@
     {
       "id": "democratie-champ-referendum-inchange",
       "theme": "democratie",
-      "coverage": 10,
+      "coverage": 11,
       "review": 0,
-      "exhausted": 6,
+      "exhausted": 5,
       "open": 1
     },
     {
@@ -248,9 +248,9 @@
     {
       "id": "economie-alleger-regles-entreprises",
       "theme": "economie",
-      "coverage": 11,
+      "coverage": 12,
       "review": 0,
-      "exhausted": 6,
+      "exhausted": 5,
       "open": 0
     },
     {
@@ -304,9 +304,9 @@
     {
       "id": "economie-reduire-nombre-fonctionnaires",
       "theme": "economie",
-      "coverage": 13,
+      "coverage": 14,
       "review": 0,
-      "exhausted": 2,
+      "exhausted": 1,
       "open": 2
     },
     {
@@ -376,9 +376,9 @@
     {
       "id": "energie-reduire-part-nucleaire",
       "theme": "energie",
-      "coverage": 14,
+      "coverage": 15,
       "review": 0,
-      "exhausted": 3,
+      "exhausted": 2,
       "open": 0
     },
     {
@@ -440,17 +440,17 @@
     {
       "id": "fiscalite-impot-fortune-retabli",
       "theme": "fiscalite",
-      "coverage": 14,
+      "coverage": 15,
       "review": 0,
       "exhausted": 2,
-      "open": 1
+      "open": 0
     },
     {
       "id": "fiscalite-reduire-allegements-cotisations",
       "theme": "fiscalite",
-      "coverage": 12,
+      "coverage": 13,
       "review": 0,
-      "exhausted": 4,
+      "exhausted": 3,
       "open": 1
     },
     {
@@ -464,9 +464,9 @@
     {
       "id": "fiscalite-supprimer-impots-production",
       "theme": "fiscalite",
-      "coverage": 11,
+      "coverage": 12,
       "review": 0,
-      "exhausted": 5,
+      "exhausted": 4,
       "open": 1
     },
     {
@@ -616,9 +616,9 @@
     {
       "id": "institutions-supprimer-senat",
       "theme": "institutions",
-      "coverage": 7,
+      "coverage": 8,
       "review": 0,
-      "exhausted": 10,
+      "exhausted": 9,
       "open": 0
     },
     {
@@ -640,9 +640,9 @@
     {
       "id": "international-quitter-commandement-otan",
       "theme": "international",
-      "coverage": 8,
+      "coverage": 9,
       "review": 0,
-      "exhausted": 7,
+      "exhausted": 6,
       "open": 2
     },
     {
@@ -656,17 +656,17 @@
     {
       "id": "international-renegocier-traites-competences",
       "theme": "international",
-      "coverage": 11,
+      "coverage": 12,
       "review": 0,
       "exhausted": 4,
-      "open": 2
+      "open": 1
     },
     {
       "id": "international-sortir-marche-europeen-electricite",
       "theme": "international",
-      "coverage": 9,
+      "coverage": 10,
       "review": 0,
-      "exhausted": 7,
+      "exhausted": 6,
       "open": 1
     },
     {
@@ -776,9 +776,9 @@
     {
       "id": "sante-hausse-franchises-medicales",
       "theme": "sante",
-      "coverage": 7,
+      "coverage": 8,
       "review": 0,
-      "exhausted": 10,
+      "exhausted": 9,
       "open": 0
     },
     {
@@ -928,9 +928,9 @@
     {
       "id": "travail-retraite-capitalisation",
       "theme": "travail",
-      "coverage": 13,
+      "coverage": 14,
       "review": 0,
-      "exhausted": 4,
+      "exhausted": 3,
       "open": 0
     },
     {
@@ -1269,7 +1269,7 @@
     {
       "question": "agriculture-retenues-eau-irrigation",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "agriculture-retenues-eau-irrigation",
@@ -1712,8 +1712,7 @@
     {
       "question": "democratie-champ-referendum-inchange",
       "candidate": "gabriel-attal",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
+      "state": "known"
     },
     {
       "question": "democratie-champ-referendum-inchange",
@@ -2195,8 +2194,7 @@
     {
       "question": "economie-alleger-regles-entreprises",
       "candidate": "raphael-glucksmann",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
+      "state": "known"
     },
     {
       "question": "economie-baisse-depense-publique",
@@ -2826,8 +2824,7 @@
     {
       "question": "economie-reduire-nombre-fonctionnaires",
       "candidate": "raphael-glucksmann",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
+      "state": "known"
     },
     {
       "question": "economie-supprimer-agences-etat",
@@ -3605,8 +3602,7 @@
     {
       "question": "energie-reduire-part-nucleaire",
       "candidate": "gabriel-attal",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
+      "state": "known"
     },
     {
       "question": "energie-reduire-part-nucleaire",
@@ -4332,7 +4328,7 @@
     {
       "question": "fiscalite-impot-fortune-retabli",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "fiscalite-impot-fortune-retabli",
@@ -4419,8 +4415,7 @@
     {
       "question": "fiscalite-reduire-allegements-cotisations",
       "candidate": "gabriel-attal",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
+      "state": "known"
     },
     {
       "question": "fiscalite-reduire-allegements-cotisations",
@@ -4629,8 +4624,7 @@
     {
       "question": "fiscalite-supprimer-impots-production",
       "candidate": "raphael-glucksmann",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
+      "state": "known"
     },
     {
       "question": "fiscalite-taxe-benefices-exceptionnels",
@@ -6342,8 +6336,7 @@
     {
       "question": "institutions-supprimer-senat",
       "candidate": "gabriel-attal",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
+      "state": "known"
     },
     {
       "question": "institutions-supprimer-senat",
@@ -6650,8 +6643,7 @@
     {
       "question": "international-quitter-commandement-otan",
       "candidate": "raphael-glucksmann",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
+      "state": "known"
     },
     {
       "question": "international-reconnaissance-etat-palestine",
@@ -6801,7 +6793,7 @@
     {
       "question": "international-renegocier-traites-competences",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "international-renegocier-traites-competences",
@@ -6893,8 +6885,7 @@
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "gabriel-attal",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-gabriel-attal-lot-2"
+      "state": "known"
     },
     {
       "question": "international-sortir-marche-europeen-electricite",
@@ -8195,8 +8186,7 @@
     {
       "question": "sante-hausse-franchises-medicales",
       "candidate": "gabriel-attal",
-      "state": "exhausted",
-      "journal": "2026-11-28-campagne-gabriel-attal-lot-5"
+      "state": "known"
     },
     {
       "question": "sante-hausse-franchises-medicales",
@@ -9978,8 +9968,7 @@
     {
       "question": "travail-retraite-capitalisation",
       "candidate": "raphael-glucksmann",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
+      "state": "known"
     },
     {
       "question": "travail-smic-au-dela-inflation",
@@ -10171,32 +10160,33 @@
       ]
     },
     {
-      "candidate": "gabriel-attal",
-      "theme": "fiscalite",
-      "questions": [
-        "fiscalite-impot-fortune-retabli",
-        "fiscalite-taxe-benefices-exceptionnels"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "agriculture",
-      "questions": [
-        "agriculture-retenues-eau-irrigation"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
+      "candidate": "edouard-philippe",
       "theme": "immigration",
       "questions": [
-        "immigration-ame-soins-urgents"
+        "immigration-regularisation-metiers-tension",
+        "immigration-titre-sejour-longue-duree"
       ]
     },
     {
-      "candidate": "gabriel-attal",
+      "candidate": "edouard-philippe",
       "theme": "international",
       "questions": [
-        "international-renegocier-traites-competences"
+        "international-reconnaissance-etat-palestine",
+        "international-utiliser-avoirs-russes-geles"
+      ]
+    },
+    {
+      "candidate": "edouard-philippe",
+      "theme": "institutions",
+      "questions": [
+        "institutions-competences-retour-etat-v2"
+      ]
+    },
+    {
+      "candidate": "edouard-philippe",
+      "theme": "societe",
+      "questions": [
+        "societe-aide-active-a-mourir"
       ]
     },
     {
@@ -10242,36 +10232,6 @@
       ]
     },
     {
-      "candidate": "edouard-philippe",
-      "theme": "immigration",
-      "questions": [
-        "immigration-regularisation-metiers-tension",
-        "immigration-titre-sejour-longue-duree"
-      ]
-    },
-    {
-      "candidate": "edouard-philippe",
-      "theme": "international",
-      "questions": [
-        "international-reconnaissance-etat-palestine",
-        "international-utiliser-avoirs-russes-geles"
-      ]
-    },
-    {
-      "candidate": "edouard-philippe",
-      "theme": "institutions",
-      "questions": [
-        "institutions-competences-retour-etat-v2"
-      ]
-    },
-    {
-      "candidate": "edouard-philippe",
-      "theme": "societe",
-      "questions": [
-        "societe-aide-active-a-mourir"
-      ]
-    },
-    {
       "candidate": "juan-branco",
       "theme": "economie",
       "questions": [
@@ -10298,6 +10258,20 @@
       "theme": "international",
       "questions": [
         "international-reconnaissance-etat-palestine"
+      ]
+    },
+    {
+      "candidate": "gabriel-attal",
+      "theme": "fiscalite",
+      "questions": [
+        "fiscalite-taxe-benefices-exceptionnels"
+      ]
+    },
+    {
+      "candidate": "gabriel-attal",
+      "theme": "immigration",
+      "questions": [
+        "immigration-ame-soins-urgents"
       ]
     },
     {

@@ -1321,3 +1321,156 @@
   reviewer: adrien
   reviewedAt: 2026-12-13
   reviewedHash: sha256:97b42628c23df99428cb1957e762cb2e8f3d3119b3ea8e95a550a288bc8edd68
+
+- question: international-sortir-marche-europeen-electricite
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-qag-1784-marche-electricite
+  quote: "Fallait-il en sortir de manière fracassante comme vous l'avez proposé ? Non, car ce serait courir le risque du blackout à certaines périodes"
+  quoteSource: gabriel-attal-qag-1784-marche-electricite
+  justification: "Premier ministre, il rejette explicitement la sortie du marché européen de l'électricité (10 avril 2024), d'où -2."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  reviewedHash: sha256:bc91feabfb84a4dfa8a3dd6f811936ba4ba2e285b88b569f01ecf12120f382e4
+
+- question: fiscalite-impot-fortune-retabli
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-an-seance-2023-02-15
+  quote: "La politique que nous avons engagée, avec la suppression de l'ISF et sa transformation en IFI, le PFU ou encore la baisse de l'impôt sur les sociétés, est cohérente."
+  quoteSource: gabriel-attal-an-seance-2023-02-15
+  justification: "Ministre, il combat les amendements qui rétablissent l'ISF et défend sa suppression (15 février 2023), d'où -2."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  reviewedHash: sha256:dbc648e6cf6aba780e102eccbe6a1a083b88a929b585506426c50ff224694a48
+
+- question: fiscalite-reduire-allegements-cotisations
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-an-seance-2023-02-16
+  quote: "retirez-les également, car ils s'attaquent aussi aux plus petits, ce que nous refusons de faire."
+  quoteSource: gabriel-attal-an-seance-2023-02-16
+  justification: "Ministre, il refuse de réviser les allègements de charges sur les bas salaires et combat la suppression des allégements généraux (16 février 2023), d'où -2."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  reviewedHash: sha256:60a434c43b14e0eb1714f564f02bf92032cb898b054e72ace1569fa62f523e85
+
+- question: sante-hausse-franchises-medicales
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-an-commission-finances-2025-02-04
+  quote: "Cette décision impopulaire était elle aussi nécessaire, notamment parce que ces franchises n'avaient pas évolué depuis vingt ans, malgré l'inflation."
+  quoteSource: gabriel-attal-an-commission-finances-2025-02-04
+  justification: "Il défend devant la commission des finances le doublement des franchises décidé par son gouvernement en 2024 (4 février 2025), sans annoncer de nouvelle hausse, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  reviewedHash: sha256:0fab74ce5a15631e8ef47fb68fbba0cd2d8291cd24d98f944e6c84e69a93b454
+
+- question: energie-reduire-part-nucleaire
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-manche-libre-2026-12-10
+  quote: "Moi, je veux aller très vite et très loin : un réacteur par an, les construire en série"
+  quoteSource: gabriel-attal-manche-libre-2026-12-10
+  justification: "Il veut construire un réacteur par an, à l'inverse d'une réduction du nucléaire, sans fixer de part dans la production, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  reviewedHash: sha256:0417e6ad1a0558fd37f9c0a98b50a511507985c8e45f746209b5e34e5c1c65b0
+
+- question: agriculture-retenues-eau-irrigation
+  value: 1
+  evidence: programme
+  sources:
+    - gabriel-attal-mesure-retenues-d-eau-agricoles
+  quote: "Gabriel Attal veut planifier et accélérer les petites retenues d'eau multi-usages, créer des stockages d'eau partagés et sécuriser l'accès à l'eau."
+  quoteSource: gabriel-attal-mesure-retenues-d-eau-agricoles
+  justification: "Le programme veut accélérer les retenues d'eau, mais seulement les petits ouvrages intégrés au paysage, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  reviewedHash: sha256:3280d5a00268e2d608db42ed89fa0c22369d3ac26da8c855a305333f69538dc4
+
+- question: institutions-supprimer-senat
+  value: -1
+  evidence: programme
+  sources:
+    - gabriel-attal-mesure-trois-cent-cinquante-deputes
+  quote: "Un Parlement resserré : 350 députés au lieu de 577, 200 sénateurs au lieu de 348."
+  quoteSource: gabriel-attal-mesure-trois-cent-cinquante-deputes
+  justification: "Le programme conserve un Sénat ramené à 200 membres, sans se prononcer explicitement sur sa suppression, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  reviewedHash: sha256:94f787e9bce8cb346e22280d928f0f4c7fbcd79908d798bf5aaabc0e65040f5b
+
+- question: international-renegocier-traites-competences
+  value: -1
+  evidence: programme
+  sources:
+    - gabriel-attal-mesure-etats-unis-d-europe
+  quote: "Les pays volontaires feront converger leurs principaux impôts, se doteront d'un droit du travail commun et d'un droit des affaires unique"
+  quoteSource: gabriel-attal-mesure-etats-unis-d-europe
+  justification: "Le programme propose une intégration économique renforcée entre pays volontaires et non un retour de compétences aux États, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  reviewedHash: sha256:95b871dfc0140c04797ace877293f976d58067b4f575849a1d804f142ef6d99d
+
+- question: democratie-champ-referendum-inchange
+  value: -1
+  evidence: programme
+  sources:
+    - gabriel-attal-mesure-referendum-justice
+  quote: "Il se dit prêt à recourir au référendum pour transformer la justice en profondeur si ces blocages persistent."
+  quoteSource: gabriel-attal-mesure-referendum-justice
+  justification: "Le programme envisage le référendum sur la justice, hors des sujets actuels, sans formuler de règle générale, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  reviewedHash: sha256:40788de371d40ebafa2fe5dd72ffd95c14b413fd625f329c02aca14b04cc900f
