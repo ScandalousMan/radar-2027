@@ -49,7 +49,7 @@ export function matchesCriterion(element: Pick<PublishedExElement, 'category' | 
 }
 
 /** `answers` : toutes les réponses de l'état, sélection politique puis bloc. */
-export function exemplarityReport(bank: BankVersion, selection: Selection, answers: readonly Answer[]): ExemplarityReport {
+export function exemplarityReport(bank: BankVersion, selection: Pick<Selection, 'items' | 'exemplarity'>, answers: readonly Answer[]): ExemplarityReport {
   const size = selectionSize(selection);
   if (answers.length !== size) throw new StateError('bad-answer-count', `${answers.length} réponses pour ${size} questions`);
   const block = answers.slice(selection.items.length);

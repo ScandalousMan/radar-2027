@@ -1,9 +1,11 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
 import { EXAMPLE_A, EXAMPLE_B, type ScoreExample } from '@/core';
-import { fakeBoard, readyFrom, SYNTH_PRIORITIES, syntheticReady } from './fixtures';
+import { syntheticDatasetRules45 } from '@/core/bank/fixtures';
+import { questionnaireBankFrom } from '@/lib/questionnaire/bank-view';
+import { exemplarityReady, fakeBoard, readyFrom, SYNTH_PRIORITIES, syntheticReady } from './fixtures';
 import { OTHERS_KEY } from './types';
-import { candidateSheet, comparisonDetail, comparisonView, orderedThemeKeys, radarView, resultsView } from './view-model';
+import { candidateSheet, comparisonDetail, comparisonView, exemplarityView, orderedThemeKeys, radarView, resultsView, shortDate } from './view-model';
 
 const fromExample = (ex: ScoreExample) => readyFrom(ex.bank, ex.selection, ex.state);
 
@@ -218,5 +220,50 @@ describe('ancienne version', () => {
     expect(all.filter((r) => r.withdrawn).map((r) => r.candidateId)).toEqual(['c21']);
     expect(view.prior).toEqual({ publishedAt: '2026-11-08', withdrawnCount: 1 });
     expect(candidateSheet(data, 'c21')!.withdrawn).toBe(true);
+  });
+});
+
+describe('exemplarityView (011 T060)', () => {
+  it('`null` sans bloc ; radar, classement et compte de questions inchangés avec bloc', () => {
+    expect(exemplarityView(syntheticReady('short', () => 1))).toBeNull();
+    const dataset4 = syntheticDatasetRules45(4, { perTheme: 7, candidates: 6 });
+    for (const mode of ['short', 'full'] as const) {
+      const without = exemplarityReady(mode, () => 1, dataset4);
+      const withBlock = exemplarityReady(mode, () => 2);
+      expect(resultsView(withBlock)).toEqual(resultsView(without));
+      const ids = resultsView(withBlock).ranking.map((r) => r.candidateId);
+      expect(radarView(withBlock, ids)).toEqual(radarView(without, ids));
+      expect(radarView(withBlock, ids)!.axes.map((a) => a.key)).not.toContain('exemplarite');
+      expect(candidateSheet(withBlock, ids[0]!)).toEqual(candidateSheet(without, ids[0]!));
+    }
+  });
+
+  it('éléments prêts à afficher : dates JJ/MM/AAAA, liens des sources, force ; ordre alphabétique', () => {
+    const view = exemplarityView(exemplarityReady('short', () => 2))!;
+    expect(view.candidates.map((c) => c.name)).toEqual([...view.candidates.map((c) => c.name)].sort());
+    const [first, second, third] = view.candidates;
+    expect(first!.elements[0]).toMatchObject({ category: 'condamnation_definitive', stage: 'condamnation_definitive', strength: 'forte', date: '14/05/2026', verifiedAt: '12/01/2027', sources: [{ title: 'Communiqué fictif', url: 'https://exemple.fr/communique-fictif', date: '14/05/2026', nature: 'communique_officiel' }] });
+    expect(first!.elements[1]).toMatchObject({ stage: null, strength: 'faible', support: { quote: 'Citation fictive.', date: '14/05/2026', source: { url: 'https://exemple.fr/communique-fictif' }, supported: { name: 'Personne fictive' } } });
+    expect(second!.elements).toHaveLength(1);
+    expect(third).toMatchObject({ checkedAt: '12/01/2027', elements: [], matches: [[], [], [], []] });
+    expect(view.requirements.map((r) => r.intensity)).toEqual([2, 2, 2, 2]);
+    expect(first!.matches[0]).toEqual(['c00-exe-001']);
+    expect(view).toMatchObject({ blockUnanswered: false, currentFacts: false });
+    expect(['2026-05-14', '2026-05', '2026'].map(shortDate)).toEqual(['14/05/2026', '05/2026', '2026']);
+  });
+
+  it('ancien lien : faits de la version courante, jamais ceux de sa version ; réponses reprises par question', () => {
+    const old = exemplarityReady('short', () => 2);
+    const next = syntheticDatasetRules45(5, { perTheme: 7, candidates: 5, version: 2, exemplarityQuestions: 8 });
+    next.exemplarity!.elements['c00'] = []; // procédure ou condamnation retirée depuis
+    const view = exemplarityView({ ...old, currentBank: questionnaireBankFrom(next) })!;
+    expect(view.currentFacts).toBe(true);
+    expect(view.candidates.map((c) => c.candidateId)).toEqual(['c00', 'c01', 'c02', 'c03', 'c04']);
+    expect(view.candidates[0]!.elements).toEqual([]);
+    expect(view.requirements).toHaveLength(4);
+    // Lien d'avant les règles 5 : faits seuls. Version courante sans bloc : aucune rubrique.
+    const before = exemplarityReady('short', () => 1, syntheticDatasetRules45(4, { perTheme: 7, candidates: 6 }));
+    expect(exemplarityView({ ...before, currentBank: questionnaireBankFrom(next) })).toMatchObject({ blockUnanswered: true, requirements: [], currentFacts: true });
+    expect(exemplarityView({ ...old, currentBank: before.currentBank })).toBeNull();
   });
 });

@@ -10,6 +10,7 @@ import type { VersionRegistry } from '@/core';
 import { loadMain, loadRegistry } from '@/lib/dataset-client';
 import { questionnaireBankFrom } from '@/lib/questionnaire/bank-view';
 import { ROUTES } from '@/lib/questionnaire/guards';
+import { politicalCount } from '@/lib/questionnaire/reducer';
 import { resumeInfoFrom } from '@/lib/questionnaire/resume-info';
 import { clearDraft } from '@/lib/questionnaire/storage';
 import { resultHref } from '@/lib/questionnaire/summary';
@@ -30,7 +31,7 @@ export function ResumePrompt({ fetcher }: { fetcher?: typeof fetch }) {
   // Lien de résultats d'un brouillon complet : `null` = pas encore calculé, `false` = impossible.
   const [results, setResults] = useState<{ draft: Draft; href: string | false } | null>(null);
   const hasDraft = draft !== null;
-  const complete = draft !== null && !draft.answers.includes('unanswered');
+  const complete = draft !== null && !draft.answers.slice(0, politicalCount(draft)).includes('unanswered');
 
   useEffect(() => {
     if (!hasDraft) return;

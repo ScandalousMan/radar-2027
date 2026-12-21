@@ -22,7 +22,9 @@ export function parseDraft(value: unknown): Draft | null {
   if (typeof value !== 'object' || value === null || Array.isArray(value)) return null;
   const v = value as Record<string, unknown>;
   const keys = ['format', 'bankVersion', 'mode', 'priorities', 'answers', 'position', 'updatedAt'];
-  if (Object.keys(v).length !== keys.length || !keys.every((k) => k in v)) return null;
+  // `exemplarity` (011) : seule clé facultative, présente en règles 5 seulement.
+  const optional = 'exemplarity' in v ? 1 : 0;
+  if (Object.keys(v).length !== keys.length + optional || !keys.every((k) => k in v)) return null;
   if (v.format !== DRAFT_FORMAT) return null;
   if (!Number.isInteger(v.bankVersion) || (v.bankVersion as number) < 1) return null;
   if (!MODES.includes(v.mode as Draft['mode'])) return null;
@@ -32,6 +34,7 @@ export function parseDraft(value: unknown): Draft | null {
   const a = v.answers;
   if (!Array.isArray(a) || a.length === 0 || !a.every(isAnswer)) return null;
   if (!Number.isInteger(v.position) || (v.position as number) < 0 || (v.position as number) >= a.length) return null;
+  if (optional && (!Number.isInteger(v.exemplarity) || (v.exemplarity as number) < 1 || (v.exemplarity as number) >= a.length)) return null;
   if (typeof v.updatedAt !== 'string' || !ISO_DATETIME.test(v.updatedAt) || Number.isNaN(Date.parse(v.updatedAt))) return null;
   return value as Draft;
 }

@@ -170,18 +170,18 @@ description: "Liste des tâches — 011 Programmes publiés, thème Exemplarité
 
 ### Tests for User Story 3 — interface
 
-- [ ] T059 [P] [US3] Test `src/ui/ExemplarityPanel/ExemplarityPanel.test.tsx` : phrase permanente « n'entre pas dans le calcul de proximité » ; toute `procedure_en_cours` porte « Présumé innocent : aucune condamnation définitive. » (SC-004) ; sans élément « Aucun fait judiciaire relevé à la date du JJ/MM/AAAA. » ; exigences « Vous avez jugé important / très important : … » avec éléments ou « aucun fait relevé pour ce critère » ; bloc non répondu : faits seuls et bouton ; mode `results` en ordre alphabétique ; aucun lexique laudatif ou dépréciatif dans les chaînes (liste de mots interdits).
-- [ ] T060 [P] [US3] Tests `src/lib/results/view-model.test.ts` : `exemplarityView` transforme `ExemplarityReport` en `CandidateExemplarityView[]` (dates au format JJ/MM/AAAA, liens des sources, libellés de stade et de domaine).
+- [X] T059 [P] [US3] Test `src/ui/ExemplarityPanel/ExemplarityPanel.test.tsx` : phrase permanente « n'entre pas dans le calcul de proximité » ; toute `procedure_en_cours` porte « Présumé innocent : aucune condamnation définitive. » (SC-004) ; sans élément « Aucun fait judiciaire relevé à la date du JJ/MM/AAAA. » ; exigences « Vous avez jugé important / très important : … » avec éléments ou « aucun fait relevé pour ce critère » ; bloc non répondu : faits seuls et bouton ; mode `results` en ordre alphabétique ; aucun lexique laudatif ou dépréciatif dans les chaînes (liste de mots interdits).
+- [X] T060 [P] [US3] Tests `src/lib/results/view-model.test.ts` : `exemplarityView` transforme `ExemplarityReport` en `CandidateExemplarityView[]` (dates au format JJ/MM/AAAA, liens des sources, libellés de stade et de domaine).
 
 ### Implementation for User Story 3 — interface
 
-- [ ] T061 [US3] Chaînes `src/i18n/messages/fr.json` : rubrique, phrase hors score, présomption d'innocence, libellés de catégories, stades, domaines, natures de source, forces, intensités, écran « Questions d'Exemplarité (facultatif) », boutons « Répondre » / « Voir mes résultats », progression du bloc.
-- [ ] T062 [US3] Composant `src/ui/ExemplarityPanel/` (`ExemplarityPanel.tsx`, `index.ts`, stories : sans fait, condamnation définitive, procédure en cours, soutien, exigences avec et sans correspondance, bloc non répondu, 320 px, sombre) ; tokens neutres, `<details>` en mode `results` ; export depuis `src/ui/index.ts`. Dépend de T059, T061.
-- [ ] T063 [US3] `exemplarityView` dans `src/lib/results/view-model.ts`. Dépend de T049, T060.
-- [ ] T064 [US3] Questionnaire : après la dernière question politique d'une banque en règles 5, écran facultatif (dans `src/app/questionnaire/fin/page.tsx` ou une étape de `src/app/questionnaire/questions/page.tsx`, selon le parcours existant) ; questions du bloc avec `QuestionCard` ; `ProgressBar` indique le bloc séparément ; « Voir mes résultats » laisse le bloc en `unanswered` ; reprise sur le bloc depuis les résultats (`onAnswerBlock`). Dépend de T047, T061.
-- [ ] T065 [US3] Résultats (`src/app/resultats/ResultsApp.tsx`) : section `ExemplarityPanel` mode `results` après le classement (titre de niveau 2), mode `sheet` sur la fiche ; aucun indicateur dans le classement. Dépend de T062, T063, T064.
-- [ ] T066 [US3] Méthodologie `src/app/methodologie/page.tsx` : règles de l'Exemplarité (catégories, sources admises, actes refusés, retrait des éléments clos, présomption d'innocence, confrontation par critère avec les exemples de `src/core/exemplarity/examples.ts`) (FR-022). Dépend de T049, T061.
-- [ ] T067 [US3] e2e `e2e/exemplarite.spec.ts` sur jeu fictif (`e2e/fixtures/`) : mode court, écran facultatif, « Voir mes résultats » → faits seuls et bouton, lien encodant le bloc en `unanswered` ; mode complet, bloc répondu → exigences et correspondances ; « Présumé innocent » ; « Aucun fait judiciaire relevé à la date du … » ; lien partagé ouvert dans un nouvel onglet → même rubrique et même classement politique ; 320 px. Dépend de T065, T066.
+- [X] T061 [US3] Chaînes `src/i18n/messages/fr.json` : rubrique, phrase hors score, présomption d'innocence, libellés de catégories, stades, domaines, natures de source, forces, intensités, écran « Questions d'Exemplarité (facultatif) », boutons « Répondre » / « Voir mes résultats », progression du bloc.
+- [X] T062 [US3] Composant `src/ui/ExemplarityPanel/` (`ExemplarityPanel.tsx`, `index.ts`, stories : sans fait, condamnation définitive, procédure en cours, soutien, exigences avec et sans correspondance, bloc non répondu, 320 px, sombre) ; tokens neutres, `<details>` en mode `results` ; export depuis `src/ui/index.ts`. Dépend de T059, T061.
+- [X] T063 [US3] `exemplarityView` dans `src/lib/results/view-model.ts`. Dépend de T049, T060.
+- [X] T064 [US3] Questionnaire : après la dernière question politique d'une banque en règles 5, écran facultatif (dans `src/app/questionnaire/fin/page.tsx` ou une étape de `src/app/questionnaire/questions/page.tsx`, selon le parcours existant) ; questions du bloc avec `QuestionCard` ; `ProgressBar` indique le bloc séparément ; « Voir mes résultats » laisse le bloc en `unanswered` ; reprise sur le bloc depuis les résultats (`onAnswerBlock`). Dépend de T047, T061.
+- [X] T065 [US3] Résultats (`src/app/resultats/ResultsApp.tsx`) : section `ExemplarityPanel` mode `results` après le classement (titre de niveau 2), mode `sheet` sur la fiche ; aucun indicateur dans le classement. Dépend de T062, T063, T064.
+- [X] T066 [US3] Méthodologie `src/app/methodologie/page.tsx` : règles de l'Exemplarité (catégories, sources admises, actes refusés, retrait des éléments clos, présomption d'innocence, confrontation par critère avec les exemples de `src/core/exemplarity/examples.ts`) (FR-022). Dépend de T049, T061.
+- [X] T067 [US3] e2e `e2e/exemplarite.spec.ts` sur jeu fictif (`e2e/fixtures/`) : mode court, écran facultatif, « Voir mes résultats » → faits seuls et bouton, lien encodant le bloc en `unanswered` ; mode complet, bloc répondu → exigences et correspondances ; « Présumé innocent » ; « Aucun fait judiciaire relevé à la date du … » ; lien partagé ouvert dans un nouvel onglet → même rubrique et même classement politique ; 320 px. Dépend de T065, T066.
 
 ### Data for User Story 3 (PR de données séparées)
 
@@ -332,7 +332,7 @@ Après la phase 2, trois fils indépendants : US1→US2 (scripts, fiche), US3 c�
 - T008, T009 : faits pour `revues-perimetre.yaml` seulement ; matrices de programme et champ `programme` restent à faire (US1, US2).
 - T058 : `data:review` relit les éléments ; `perimetre.ts report` reste à faire avec T018.
 - T069 : thème et 8 questions rédigés en `draft` ; la relecture de neutralité par adrien reste à faire.
-- T059 à T067 (interface), T068, T071, T087 : non commencés.
+- T068, T071, T087 : non commencés.
 
 **Écarts et précisions par rapport aux contrats**
 
@@ -350,10 +350,16 @@ Après la phase 2, trois fils indépendants : US1→US2 (scripts, fiche), US3 c�
 - `data:source` accepte `--kind fait_judiciaire` ; ces sources ne sont jamais envoyées à `data:extract`.
 - Fixture complète `data/fixtures/exemplarite/`, au lieu d'étendre `minimal/`, dont les candidats portent des noms vraisemblables.
 
-**À reprendre avec l'interface (T064 à T066), avant toute publication en règles 5**
+**Interface (T059 à T067)**
 
-- `src/lib/questionnaire/` (`reducer.ts`, `store.tsx`, `from-result.ts`) et `src/lib/results/fixtures.ts` dimensionnent les réponses sur `selection.items.length` : utiliser `selectionSize(selection)`. Sans cela, un brouillon créé en règles 5 ne s'encode pas.
-- `src/app/methodologie/page.tsx` teste `selectionRules === 4` : les règles 5 doivent suivre la même branche.
+- **Écran facultatif** : c'est l'écran de fin existant, qui gagne un encart « Questions d'Exemplarité (facultatif) » avec « Répondre », au-dessus de « Voir mes résultats ». La dernière question du bloc mène droit aux résultats, et le bloc peut être quitté à chaque question : repasser par l'écran de fin aurait envoyé un second événement `questionnaire-termine`.
+- **Brouillon** : clé facultative `exemplarity` (taille du bloc), absente avant les règles 5. Elle permet à l'accueil de compter les seules questions politiques sans charger la banque.
+- **Ancien lien** : la rubrique montre toujours les faits de la version **courante**, avec une phrase qui le dit, et rapproche les réponses par identifiant de question. Rejouer les faits figés afficherait une procédure close depuis (contraire à FR-012). Le score, lui, reste celui de la version du lien. Les questions du bloc ne s'y ouvrent pas : « Refaire le questionnaire » les propose.
+- **Reste à trancher avec la relecture juridique (T068)** : `public/data/versions/<n>/main.json` est immuable et public. Un fait retiré de l'affichage reste lisible dans l'ancien fichier et dans l'historique git.
+- **Rubrique** : un candidat sans fait n'est pas replié et porte la seule phrase datée ; aucun compte n'est affiché. La présomption d'innocence est répétée sous chaque exigence qui cite une procédure.
+- **View-model** : dates déjà écrites (JJ/MM/AAAA) ; les listes fermées (stade, domaine, nature) sont traduites par le composant, comme ailleurs.
+- **Méthodologie** : section `ExemplarityRules`, rendue seulement si la version courante porte le bloc. La page étant statique, elle est vérifiée par un test de composant et, en e2e, par son absence sur la version publiée. La page `/methodologie/candidats/<id>` n'a pas de rubrique (hors T065).
+- Les chaînes de l'interface sont dans les messages communs, donc présentes dans le code source des pages dès maintenant, sans être affichées.
 
 ## Écarts US4 (radar, 2026-12-21)
 

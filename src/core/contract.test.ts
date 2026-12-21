@@ -15,7 +15,7 @@ describe('API publique de src/core', () => {
     expectTypeOf(core.expectedPayloadLength).toEqualTypeOf<(selectionSize: number) => number>();
     expectTypeOf(core.normalizePriorities).toEqualTypeOf<(bank: BankVersion, ids: readonly string[]) => readonly string[]>();
 
-    expectTypeOf(core.exemplarityReport).toEqualTypeOf<(bank: BankVersion, selection: Selection, answers: readonly Answer[]) => ExemplarityReport>();
+    expectTypeOf(core.exemplarityReport).toEqualTypeOf<(bank: BankVersion, selection: Pick<Selection, 'items' | 'exemplarity'>, answers: readonly Answer[]) => ExemplarityReport>();
 
     for (const fn of [core.exemplarityReport, core.selectionSize, core.selectQuestions, core.computeQuotas, core.scoreCandidates, core.encodeFragment, core.decodeHeader, core.decodeFragment, core.bankFromDataset, core.normalizePriorities])
       expect(typeof fn).toBe('function');

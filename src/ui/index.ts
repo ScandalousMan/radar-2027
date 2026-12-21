@@ -8,6 +8,7 @@ export * from './ConfirmDialog';
 export * from './CoverageList';
 export * from './DefinedTerm';
 export * from './EvidenceBadge';
+export * from './ExemplarityPanel';
 export * from './FairnessPrompt';
 export * from './InsufficientList';
 export * from './LikertChoice';
