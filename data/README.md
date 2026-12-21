@@ -18,6 +18,9 @@ data/
 │   ├── sources/<candidate-id>.yaml      # sources propres à un candidat
 │   ├── sources/commun.yaml              # sources partagées par plusieurs candidats
 │   ├── positions/<candidate-id>.yaml    # positions d'un candidat, une par question au plus
+│   ├── questions/exemplarite.yaml       # questions d'Exemplarité (spec 011), hors score et hors banque politique
+│   ├── exemplarite/<candidate-id>.yaml  # éléments de parcours judiciaire attestés (spec 011), absents avant la relecture juridique
+│   ├── revues-perimetre.yaml            # revues de périmètre datées et arbitrées (spec 011), facultatif
 │   ├── journal.yaml                     # journal des changements public (spec 012), une entrée par version
 │   └── glossaire.yaml                   # termes définis des énoncés (spec 009), relus avant publication
 ├── campagnes/<theme-id>/                # journaux de campagne : sources.md (recherche), enonces.md (rédaction)
@@ -28,6 +31,7 @@ data/
 │   └── costs.json                       # cumul des coûts par modèle et par candidat
 ├── fixtures/
 │   ├── minimal/                         # corpus conforme de test (corpus/, cache/, published/, recherche/)
+│   ├── exemplarite/                     # corpus conforme avec Exemplarité active, entièrement fictif (« Candidat A »)
 │   └── violations/<code>/               # un corpus fautif par règle de validation (SC-001)
 └── reports/                             # rapports de validation locaux, ignorés par git
 ```
@@ -65,6 +69,26 @@ partir de la version 3, avec `selectionRules: 2`, mais jamais affiché. La règl
 signale en erreur une question active sans enjeu et, en avertissement, chaque enjeu partagé et
 chaque thème dont les enjeux distincts sont sous le quota maximal d'un thème prioritaire. Les
 regroupements sont relus par adrien dans `data/relectures/2026-11-21-enjeux.md`.
+
+## Exemplarité (spec 011)
+
+Le thème `exemplarite` (`kind: exemplarite`) est tenu à part dès le chargement du corpus : il n'entre ni
+dans la banque active, ni dans la couverture, ni dans le score. Il est publié dans un bloc séparé
+(`main.json.exemplarity`, règles de sélection 5) seulement s'il est `active` avec au moins 6 questions
+actives ; sinon la publication reste en règles 4, sans bloc.
+
+- **Questions** (`corpus/questions/exemplarite.yaml`) : une exigence de principe chacune, avec un
+  `criterion` fermé (catégories et domaines) et un `principle` ; aucun `subject`. Règle `EXEM-QUESTION`,
+  plus `FR-009` à `FR-011` comme toute question.
+- **Éléments** (`corpus/exemplarite/<candidat>.yaml`) : règles `EXEM-SCHEMA`, `EXEM-STAGE` et `EXEM-ACT`.
+  Le dépôt est public : **aucun élément réel, même en brouillon, avant la relecture juridique**
+  (`relectures/<date>-exemplarite-juridique.md`). Une condamnation amnistiée, réhabilitée ou effacée n'est
+  jamais écrite. La force (forte ou faible) n'est jamais saisie : le cœur la dérive.
+- **Sources** : `kind: fait_judiciaire`, jamais citées par une position.
+- **Relecture** : `pnpm data:review <candidat> <candidat>-exe-NNN --by <contributeur>`.
+- **Publication** : `EXEM-FRESH` (élément revérifié depuis la dernière revue de périmètre), `EXEM-JOURNAL`
+  (une recherche documentée par candidat déclaré, même sans résultat) et `EXEM-LEGAL` refusent avant
+  toute écriture.
 
 ## Corpus de recherche (spec 008)
 

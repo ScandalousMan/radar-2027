@@ -1,9 +1,17 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
 import { REF_EXISTS } from './REF-EXISTS';
-import { ids, minimalContext, questionsOf, researchContext } from './testing';
+import { elementOf, exemplarityContext, ids, minimalContext, questionsOf, researchContext } from './testing';
 
 describe('REF-EXISTS', () => {
+  it('Exemplarité (011) : sources, auteur et relecteur des éléments ; une position ne vise jamais une question du bloc', () => {
+    const ctx = exemplarityContext();
+    expect(ids(REF_EXISTS, ctx)).toEqual([]);
+    elementOf(ctx, 3).support!.supported.source = 'absente';
+    elementOf(ctx, 1).reviewer = 'fantome';
+    ctx.corpus.positions.get('candidat-b')![0]!.question = 'exemplarite-q01';
+    expect(ids(REF_EXISTS, ctx).sort()).toEqual(['candidat-a-exe-001', 'candidat-a-exe-003', 'candidat-b/exemplarite-q01']);
+  });
   it('fixture minimale conforme', () => expect(ids(REF_EXISTS, minimalContext())).toEqual([]));
   it('thème inconnu sur une question', () => {
     const ctx = minimalContext();

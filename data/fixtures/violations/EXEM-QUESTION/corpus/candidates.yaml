@@ -1,0 +1,24 @@
+- id: candidat-a
+  name: Candidat A
+  party: Parti fictif
+  status: declared
+  statusChangedAt: 2026-09-12
+  statusSource: candidat-a-declaration-candidature
+  statusCriterion: declaration-publique-personnelle
+  history:
+    - status: declared
+      at: 2026-09-12
+      source: candidat-a-declaration-candidature
+      criterion: declaration-publique-personnelle
+- id: candidat-b
+  name: Candidat B
+  party: Sans étiquette
+  status: declared
+  statusChangedAt: 2026-10-03
+  statusSource: candidat-b-declaration-candidature
+  statusCriterion: declaration-publique-personnelle
+  history:
+    - status: declared
+      at: 2026-10-03
+      source: candidat-b-declaration-candidature
+      criterion: declaration-publique-personnelle

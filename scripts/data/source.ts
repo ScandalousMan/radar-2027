@@ -5,11 +5,11 @@ import { readCached, writeCached } from './lib/cache';
 import { fail, info, parseCli, resolvePaths, runCli, today, usage, warn, type DataPaths } from './lib/cli';
 import { allSources, appendYamlListItem, editYamlListItems, loadCorpus, readYamlRaw, setYamlKeys } from './lib/corpus';
 import { textFromBuffer } from './lib/extract-text';
-import { EvidenceKindSchema, ID_PATTERN, type EvidenceKind } from './lib/schema';
+import { ID_PATTERN, SourceKindSchema, type SourceKind } from './lib/schema';
 import { normalize, sha256 } from './lib/text';
 
 const HELP = `Usage :
-  pnpm data:source fetch <url> --candidate <id> [--candidate <id> …] --kind <programme|livre_plateforme|declaration_vote>
+  pnpm data:source fetch <url> --candidate <id> [--candidate <id> …] --kind <programme|livre_plateforme|declaration_vote|fait_judiciaire>
                          --title <titre> --published <YYYY|YYYY-MM|YYYY-MM-DD> [--from-file <fichier.txt>] [--id <id>] [--corpus <dir>]
   pnpm data:source check [--online] [--corpus <dir>]`;
 
@@ -23,7 +23,7 @@ export type FetchLike = (url: string, init?: { method?: string; signal?: AbortSi
 export type AddSourceOptions = {
   url: string;
   candidates: string[];
-  kind: EvidenceKind;
+  kind: SourceKind;
   title: string;
   published: string;
   fromFile?: string;
@@ -177,7 +177,7 @@ async function main(argv: string[]): Promise<number> {
     const url = positionals[0];
     if (!url || !values.kind || !values.title || !values.published) usage(HELP);
     if (!URL.canParse(url)) usage(`Adresse invalide : ${url}`);
-    const kind = EvidenceKindSchema.safeParse(values.kind);
+    const kind = SourceKindSchema.safeParse(values.kind);
     if (!kind.success) usage(`Type de source inconnu « ${values.kind} ».\n\n${HELP}`);
     const added = await addSource(resolvePaths({ corpus: values.corpus }), {
       url,

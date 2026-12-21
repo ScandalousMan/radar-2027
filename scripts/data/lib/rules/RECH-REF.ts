@@ -1,6 +1,7 @@
 // RECH-REF (spec 008) : tout renvoi du corpus de preuves vise un élément existant — personnalité,
 // thème, question, source du registre, journal, preuve, contributeur, position, signalement.
-import { allPositions, allQuestions, allSources, positionId } from '../corpus';
+import { allPositions, allSources, everyQuestion, positionId } from '../corpus';
+import { allThemeIds } from '../exemplarity';
 import { allEvidence } from '../research';
 import { violation, type EntityKind, type Rule, type Violation } from './types';
 
@@ -10,8 +11,8 @@ export const RECH_REF: Rule = {
     if (!research) return [];
     const out: Violation[] = [];
     const personalities = new Set(research.personalities.map((p) => p.id));
-    const themes = new Set(corpus.themes.map((t) => t.id));
-    const questionThemes = new Map(allQuestions(corpus).map(({ question }) => [question.id, question.themes]));
+    const themes = allThemeIds(corpus);
+    const questionThemes = new Map(everyQuestion(corpus).map(({ question }) => [question.id, question.themes]));
     const sources = new Set(allSources(corpus).map(({ source }) => source.id));
     const journals = new Set([...research.journals.values()].map((j) => j.id));
     const evidence = new Set(allEvidence(research).map(({ evidence: e }) => e.id));

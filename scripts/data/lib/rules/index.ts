@@ -1,6 +1,10 @@
 // Liste ordonnée des règles (ordre du tableau de contracts/corpus-files.md).
 import { AXIS_DIM } from './AXIS-DIM';
 import { CORE } from './CORE';
+import { EXEM_ACT } from './EXEM-ACT';
+import { EXEM_QUESTION } from './EXEM-QUESTION';
+import { EXEM_SCHEMA } from './EXEM-SCHEMA';
+import { EXEM_STAGE } from './EXEM-STAGE';
 import { FR_003 } from './FR-003';
 import { FR_004 } from './FR-004';
 import { FR_005 } from './FR-005';
@@ -69,6 +73,11 @@ export const RULES: Rule[] = [
   RECH_SIGNAL,
   // Spec 009 : agrégateurs jamais cités comme source.
   SRC_AGGREGATOR,
+  // Exemplarité (spec 011) : muettes sans thème, question ni élément d'Exemplarité (sauf le type de source des positions).
+  EXEM_SCHEMA,
+  EXEM_STAGE,
+  EXEM_ACT,
+  EXEM_QUESTION,
   // Glossaire (spec 009) : muette si data/corpus/glossaire.yaml est absent.
   GLOSS,
   PUB_IMMUTABLE,
@@ -79,6 +88,9 @@ export const RULES: Rule[] = [
 
 /** Règles portant sur les sources et les positions (relecture d'une position, data:review). */
 export const POSITION_RULES: Rule[] = [FR_013, FR_014, FR_015, FR_016, FR_017, FR_018, FR_019, FR_020, SCALE];
+
+/** Règles portant sur les éléments d'Exemplarité et leurs sources (relecture d'un élément, data:review). */
+export const ELEMENT_RULES: Rule[] = [ID_UNIQUE, REF_EXISTS, FR_013, FR_014, SRC_AGGREGATOR, EXEM_SCHEMA, EXEM_STAGE, EXEM_ACT];
 
 /** Exécute toutes les règles et sépare violations (bloquantes) et avertissements. */
 export function runRules(ctx: RuleContext, rules: Rule[] = RULES): { violations: Violation[]; warnings: Warning[] } {

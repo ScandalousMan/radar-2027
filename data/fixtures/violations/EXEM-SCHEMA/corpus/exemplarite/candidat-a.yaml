@@ -1,0 +1,141 @@
+# Violation EXEM-SCHEMA : 001 modifié depuis sa relecture (empreinte périmée). Éléments entièrement fictifs.
+- id: candidat-a-exe-001
+  candidate: candidat-a
+  category: condamnation_definitive
+  stage: condamnation_definitive
+  domain: probite
+  qualification: qualification fictive un
+  court: Juridiction fictive
+  date:
+    date: 2025-06-11
+    precision: day
+  sentence: peine fictive modifiée
+  sources:
+    - source: candidat-a-decision-fictive
+      nature: decision
+  status: reviewed
+  author: adrien
+  authoredAt: 2027-01-12
+  reviewer: relecteur-1
+  reviewedAt: 2027-01-13
+  reviewedHash: sha256:b6886f89ab7441e1b4098683eec079cced163ae88d5a6622f3553e9d3de9c34f
+  verifiedAt: 2027-01-12
+  history:
+    - at: 2027-01-12
+      change: created
+      note: Élément fictif de la fixture.
+- id: candidat-a-exe-002
+  candidate: candidat-a
+  category: procedure_en_cours
+  stage: enquete_annoncee
+  domain: financement_politique
+  qualification: qualification fictive deux
+  court: Parquet fictif
+  date:
+    date: 2026-05-14
+    precision: day
+  officialAnnouncement:
+    by: parquet
+    at: 2026-05-14
+    source: candidat-a-communique-fictif
+  sources:
+    - source: candidat-a-communique-fictif
+      nature: communique_officiel
+  status: reviewed
+  author: adrien
+  authoredAt: 2027-01-12
+  reviewer: relecteur-1
+  reviewedAt: 2027-01-13
+  reviewedHash: sha256:b2c92be51766a4eb8b2ea6babcec7b76fb435f0024566d936f91520f3e38089e
+  verifiedAt: 2027-01-12
+  history:
+    - at: 2027-01-12
+      change: created
+      note: Élément fictif de la fixture.
+- id: candidat-a-exe-003
+  candidate: candidat-a
+  category: soutien_condamne
+  domain: probite
+  qualification: qualification fictive trois
+  court: Juridiction fictive
+  date:
+    date: 2026-09-02
+    precision: day
+  support:
+    quote: Je garde ma confiance à Personne fictive.
+    quoteSource: candidat-a-message-fictif
+    at: 2026-09-02
+    supported:
+      name: Personne fictive
+      qualification: qualification fictive trois
+      court: Juridiction fictive
+      date:
+        date: 2025-03-04
+        precision: day
+      source: personne-fictive-decision
+  sources:
+    - source: candidat-a-message-fictif
+      nature: presse
+    - source: personne-fictive-decision
+      nature: decision
+  status: reviewed
+  author: adrien
+  authoredAt: 2027-01-12
+  reviewer: relecteur-1
+  reviewedAt: 2027-01-13
+  reviewedHash: sha256:226e1457174d24ab4f7e17ebb91453314d2e0cf770933f331145e1e4e1b714de
+  verifiedAt: 2027-01-12
+  history:
+    - at: 2027-01-12
+      change: created
+      note: Élément fictif de la fixture.
+- id: candidat-a-exe-004
+  candidate: candidat-a
+  category: procedure_en_cours
+  stage: mise_en_examen
+  outcome: non_lieu
+  domain: fiscal
+  qualification: qualification fictive quatre
+  court: Juridiction fictive
+  date:
+    date: 2026-06-02
+    precision: day
+  sources:
+    - source: candidat-a-presse-un
+      nature: presse
+    - source: candidat-a-presse-deux
+      nature: presse
+  status: reviewed
+  author: adrien
+  authoredAt: 2027-01-12
+  reviewer: relecteur-1
+  reviewedAt: 2027-01-13
+  reviewedHash: sha256:9e0c317f35461ccbbc5f6cec17aebad5998c49602cf034a0ebd24584ae1824c4
+  verifiedAt: 2027-01-12
+  history:
+    - at: 2027-01-12
+      change: created
+      note: Élément fictif de la fixture.
+- id: candidat-a-exe-005
+  candidate: candidat-a
+  status: draft
+  category: procedure_en_cours
+  stage: renvoi
+  domain: autre
+  qualification: qualification fictive cinq
+  court: Juridiction fictive
+  date:
+    date: 2026-06-02
+    precision: day
+  sources:
+    - source: candidat-a-presse-un
+      nature: presse
+    - source: candidat-a-presse-deux
+      nature: presse
+  author: adrien
+  authoredAt: 2027-01-12
+  verifiedAt: 2027-01-12
+  history:
+    - at: 2027-01-12
+      change: created
+      note: Élément fictif de la fixture.

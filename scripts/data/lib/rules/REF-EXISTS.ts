@@ -2,23 +2,25 @@
 // (Les critères de gouvernance sont vérifiés par FR-005.)
 // Spec 008 (R4) : le champ `candidates` d'une source accepte aussi une personnalité du registre de
 // recherche (`data/recherche/personnalites.yaml`) ; les positions restent limitées à `candidates.yaml`.
-import { allPositions, allQuestions, allSources, positionId } from '../corpus';
+import { allPositions, allQuestions, allSources, everyQuestion, positionId } from '../corpus';
+import { allElements, allThemeIds, elementSourceRefs } from '../exemplarity';
 import { violation, type Rule, type Violation } from './types';
 
 export const REF_EXISTS: Rule = {
   code: 'REF-EXISTS',
   run({ corpus, research }) {
     const out: Violation[] = [];
-    const themes = new Set(corpus.themes.map((t) => t.id));
+    const themes = allThemeIds(corpus);
     const contributors = new Set(corpus.contributors.map((c) => c.id));
     const candidates = new Set(corpus.candidates.map((c) => c.id));
     const sourceSubjects = new Set([...candidates, ...(research?.personalities.map((p) => p.id) ?? [])]);
+    // Une position ne vise qu'une question politique : l'Exemplarité n'entre jamais dans le score.
     const questions = new Set(allQuestions(corpus).map(({ question }) => question.id));
     const sources = new Set(allSources(corpus).map(({ source }) => source.id));
     const missing = (kind: Parameters<typeof violation>[1], id: string, what: string, ref: string) =>
       out.push(violation('REF-EXISTS', kind, id, `${what} inconnu : ${ref}`));
 
-    for (const { question: q } of allQuestions(corpus)) {
+    for (const { question: q } of everyQuestion(corpus)) {
       for (const t of q.themes) if (!themes.has(t)) missing('question', q.id, 'thème', t);
       if (!contributors.has(q.author)) missing('question', q.id, 'auteur', q.author);
       if (q.reviewer && !contributors.has(q.reviewer)) missing('question', q.id, 'relecteur', q.reviewer);
@@ -40,6 +42,11 @@ export const REF_EXISTS: Rule = {
       if (p.quoteSource && !sources.has(p.quoteSource)) missing('position', id, 'source de citation', p.quoteSource);
       if (!contributors.has(p.author)) missing('position', id, 'auteur', p.author);
       if (p.reviewer && !contributors.has(p.reviewer)) missing('position', id, 'relecteur', p.reviewer);
+    }
+    for (const { element: e } of allElements(corpus)) {
+      for (const { where, source } of elementSourceRefs(e)) if (!sources.has(source)) missing('element', e.id, `source (${where})`, source);
+      if (!contributors.has(e.author)) missing('element', e.id, 'auteur', e.author);
+      if (e.reviewer && !contributors.has(e.reviewer)) missing('element', e.id, 'relecteur', e.reviewer);
     }
     return out;
   },

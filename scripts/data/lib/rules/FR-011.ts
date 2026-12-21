@@ -1,5 +1,5 @@
 // FR-011 : le texte d'une question publiée ne change plus, hors correction typographique.
-import { allQuestions } from '../corpus';
+import { everyQuestion } from '../corpus';
 import { levenshtein, normalize, sameWords } from '../text';
 import { violation, type Rule, type Violation } from './types';
 
@@ -11,8 +11,8 @@ export const FR_011: Rule = {
     const current = published?.current;
     if (!current) return [];
     const out: Violation[] = [];
-    const byId = new Map(allQuestions(corpus).map(({ question }) => [question.id, question]));
-    for (const pq of current.questions) {
+    const byId = new Map(everyQuestion(corpus).map(({ question }) => [question.id, question]));
+    for (const pq of [...current.questions, ...(current.exemplarity?.questions ?? [])]) {
       const q = byId.get(pq.id);
       if (!q) {
         out.push(violation('FR-011', 'question', pq.id, `question publiée en version ${current.version} absente du corpus (la passer en retired)`));

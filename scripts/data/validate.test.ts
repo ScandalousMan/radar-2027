@@ -39,6 +39,12 @@ describe('data:validate (SC-001)', () => {
     expect(report.violations).toEqual([]);
   });
 
+  it('la fixture Exemplarité (011) est conforme et ne met en scène que des candidats fictifs', async () => {
+    const report = await validate(resolvePaths({ corpus: join(process.cwd(), 'data', 'fixtures', 'exemplarite') }));
+    expect(report.violations).toEqual([]);
+    for (const c of report.ctx.corpus.candidates) expect(c.name).toMatch(/^Candidat [A-Z]$/);
+  });
+
   it('inconnue explicite et position contestée acceptées, traitées comme inconnues (US2 scénarios 5 et 7)', async () => {
     const report = await validate(resolvePaths({ corpus: join(process.cwd(), 'data', 'fixtures', 'minimal') }));
     const dupont = report.ctx.corpus.positions.get('dupont')!;

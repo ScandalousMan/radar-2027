@@ -5,19 +5,28 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { basename, join, relative } from 'node:path';
 import { isMap, isScalar, isSeq, parse, parseDocument, stringify, type Document, type YAMLMap } from 'yaml';
 import type { z } from 'zod';
+import { EXEMPLARITY_THEME_ID } from '@/core/dataset';
 import {
   CandidateSchema,
   ContributorSchema,
   CoreBankEntrySchema,
+  ExElementSchema,
+  ExemplarityQuestionSchema,
+  ExemplarityThemeSchema,
   GlossaryEntrySchema,
   GovernanceFileSchema,
   JournalEntrySchema,
+  PerimeterReviewSchema,
   PositionSchema,
   QuestionSchema,
   SourceSchema,
   ThemeSchema,
   type Corpus,
+  type ExemplarityQuestion,
+  type ExemplarityTheme,
   type Position,
+  type Question,
+  type Theme,
 } from './schema';
 import { violation, type Violation } from './rules/types';
 
@@ -45,7 +54,7 @@ export function pushIssues(error: z.ZodError, label: string, prefix: string, vio
   }
 }
 
-export function loadList<T>(file: string, label: string, schema: z.ZodType<T>, violations: Violation[], onInvalid?: (raw: unknown, error: z.ZodError) => T | null): T[] {
+export function loadList<T>(file: string, label: string, schema: z.ZodType<T> | ((raw: unknown) => z.ZodType<T>), violations: Violation[], onInvalid?: (raw: unknown, error: z.ZodError) => T | null): T[] {
   const raw = readYaml(file, label, violations);
   if (raw === undefined || raw === null) return [];
   if (!Array.isArray(raw)) {
@@ -54,7 +63,7 @@ export function loadList<T>(file: string, label: string, schema: z.ZodType<T>, v
   }
   const items: T[] = [];
   raw.forEach((item, i) => {
-    const parsed = schema.safeParse(item);
+    const parsed = (typeof schema === 'function' ? schema(item) : schema).safeParse(item);
     if (parsed.success) {
       items.push(parsed.data);
       return;
@@ -104,7 +113,10 @@ export function loadCorpus(corpusDir: string): LoadedCorpus {
   const candidatesFile = required('candidates.yaml');
   const governanceFile = required('governance.yaml');
 
-  const themes = existsSync(themesFile) ? loadList(themesFile, 'themes.yaml', ThemeSchema, violations) : [];
+  // 011 R6 : le thème Exemplarité quitte la liste des thèmes politiques dès le chargement.
+  const isExemplarity = (raw: unknown) => (raw as { kind?: unknown } | null)?.kind === 'exemplarite';
+  const allThemes = existsSync(themesFile) ? loadList<Theme | ExemplarityTheme>(themesFile, 'themes.yaml', (raw) => (isExemplarity(raw) ? ExemplarityThemeSchema : ThemeSchema), violations) : [];
+  const themes = allThemes.filter((t): t is Theme => t.kind !== 'exemplarite');
   const contributors = existsSync(contributorsFile) ? loadList(contributorsFile, 'contributors.yaml', ContributorSchema, violations) : [];
   const candidates = existsSync(candidatesFile) ? loadList(candidatesFile, 'candidates.yaml', CandidateSchema, violations) : [];
 
@@ -118,24 +130,39 @@ export function loadCorpus(corpusDir: string): LoadedCorpus {
     }
   }
 
-  const group = <T>(sub: string, schema: z.ZodType<T>, onInvalid?: (raw: unknown, e: z.ZodError) => T | null) => {
+  const group = <T>(sub: string, schema: z.ZodType<T>, onInvalid?: (raw: unknown, e: z.ZodError) => T | null, options: { except?: string; into?: Violation[] } = {}) => {
     const map = new Map<string, T[]>();
     const dir = join(corpusDir, sub);
     for (const f of yamlFiles(dir)) {
+      if (f === options.except) continue;
       const file = join(dir, f);
-      map.set(f.replace(/\.yaml$/, ''), loadList(file, label(file), schema, violations, onInvalid));
+      map.set(f.replace(/\.yaml$/, ''), loadList(file, label(file), schema, options.into ?? violations, onInvalid));
     }
     return map;
   };
+
+  // Fichiers d'Exemplarité (011) : une faute de forme d'un élément porte le code EXEM-SCHEMA.
+  const exemplarityQuestions = `${EXEMPLARITY_THEME_ID}.yaml`;
+  const exemplarityQuestionsFile = join(corpusDir, 'questions', exemplarityQuestions);
+  const elementFaults: Violation[] = [];
+  const elements = group('exemplarite', ExElementSchema, undefined, { into: elementFaults });
+  violations.push(...elementFaults.map((v) => ({ ...v, rule: 'EXEM-SCHEMA' })));
+  const reviewsFile = join(corpusDir, 'revues-perimetre.yaml');
 
   const corpus: Corpus = {
     themes,
     contributors,
     candidates,
     governance,
-    questions: group('questions', QuestionSchema),
+    questions: group('questions', QuestionSchema, undefined, { except: exemplarityQuestions }),
     sources: group('sources', SourceSchema),
     positions: group('positions', PositionSchema, keepOutOfScalePosition),
+    exemplarity: {
+      themes: allThemes.filter((t): t is ExemplarityTheme => t.kind === 'exemplarite'),
+      questions: existsSync(exemplarityQuestionsFile) ? loadList(exemplarityQuestionsFile, label(exemplarityQuestionsFile), ExemplarityQuestionSchema, violations) : [],
+      elements,
+    },
+    perimeterReviews: existsSync(reviewsFile) ? loadList(reviewsFile, 'revues-perimetre.yaml', PerimeterReviewSchema, violations) : [],
   };
   // Glossaire (spec 009) : facultatif ; chaque terme est validé séparément (violations SCHEMA).
   const glossaryFile = join(corpusDir, 'glossaire.yaml');
@@ -211,9 +238,14 @@ export function setYamlKeys(item: YAMLMap<unknown, unknown>, values: Record<stri
   }
 }
 
-/** Toutes les questions du corpus, tous fichiers confondus, avec leur fichier. */
+/** Toutes les questions politiques du corpus, tous fichiers confondus, avec leur fichier. */
 export function allQuestions(corpus: Corpus) {
   return [...corpus.questions].flatMap(([file, qs]) => qs.map((q) => ({ file, question: q })));
+}
+
+/** Questions politiques et d'Exemplarité : pour les règles communes de rédaction, de relecture et d'identité. */
+export function everyQuestion(corpus: Corpus): { file: string; question: Question | ExemplarityQuestion }[] {
+  return [...allQuestions(corpus), ...corpus.exemplarity.questions.map((question) => ({ file: EXEMPLARITY_THEME_ID, question }))];
 }
 
 export function allSources(corpus: Corpus) {

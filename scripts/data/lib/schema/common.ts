@@ -29,9 +29,13 @@ export const Sha256Schema = z.string().regex(/^sha256:[0-9a-f]{64}$/, { message:
 
 export const EvidenceKindSchema = z.enum(['programme', 'livre_plateforme', 'declaration_vote']);
 
+/** Type d'une source du registre : un niveau de preuve, ou un fait judiciaire (011), interdit aux positions. */
+export const SourceKindSchema = z.enum([...EvidenceKindSchema.options, 'fait_judiciaire']);
+
 export const ScaleSchema = z.union([z.literal(-2), z.literal(-1), z.literal(0), z.literal(1), z.literal(2)]);
 
 export const PolaritySchema = z.enum(['+', '-']);
 
 export type DateWithPrecision = z.infer<typeof DateWithPrecisionSchema>;
 export type EvidenceKind = z.infer<typeof EvidenceKindSchema>;
+export type SourceKind = z.infer<typeof SourceKindSchema>;
