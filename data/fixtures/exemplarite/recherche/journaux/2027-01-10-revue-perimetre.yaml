@@ -1,0 +1,21 @@
+# Journal fictif (011).
+id: 2027-01-10-revue-perimetre
+mode: GLOBAL_ENRICHMENT
+author: adrien
+request: Mission fictive de la fixture Exemplarité.
+startedAt: 2027-01-10
+completedAt: 2027-01-10
+state: completed
+scope:
+  personalities: [candidat-a, candidat-b]
+  themes: []
+  questions: []
+queries:
+  - { at: 2027-01-10, query: requête fictive 1, category: GOVERNMENT }
+  - { at: 2027-01-10, query: requête fictive 2, category: NATIONAL_MEDIA }
+  - { at: 2027-01-10, query: requête fictive 3, category: PRESS_AGENCIES }
+  - { at: 2027-01-10, query: requête fictive 4, category: GOVERNMENT }
+  - { at: 2027-01-10, query: requête fictive 5, category: NATIONAL_MEDIA }
+categoriesExplored: [GOVERNMENT, NATIONAL_MEDIA, PRESS_AGENCIES]
+exhaustive: false
+sourcesConsulted: []

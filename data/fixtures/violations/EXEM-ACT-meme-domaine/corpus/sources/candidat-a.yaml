@@ -1,0 +1,70 @@
+- id: candidat-a-programme-2027
+  url: https://exemple.fr/candidat-a/programme-2027
+  title: Programme présidentiel 2027
+  kind: programme
+  publishedAt:
+    date: 2026-10
+    precision: month
+  accessedAt: 2026-11-07
+  candidates:
+    - candidat-a
+  contentHash: sha256:e7b60efd322103d49ec2cc0fca9fb189337a2667aa3f20d6c35fca43f8bad10b
+- id: candidat-a-declaration-candidature
+  url: https://exemple.fr/candidat-a/declaration
+  title: Déclaration de candidature
+  kind: declaration_vote
+  publishedAt:
+    date: 2026-09-12
+    precision: day
+  accessedAt: 2026-11-07
+  candidates:
+    - candidat-a
+  contentHash: sha256:47826f50fef82973128cd0b475c7a756f5cce702b034ef4d92be92abe4615cc2
+- id: candidat-a-decision-fictive
+  url: https://juridiction.exemple.fr/decision-fictive
+  title: Décision fictive
+  kind: fait_judiciaire
+  publishedAt: { date: 2025-06-11, precision: day }
+  accessedAt: 2027-01-12
+  candidates: [candidat-a]
+  contentHash: sha256:fe9aa7867af2a943e306fb060e0f37674b7bfbb8b4db98ba5c4f0daafefdf869
+- id: candidat-a-communique-fictif
+  url: https://parquet.exemple.fr/communique-fictif
+  title: Communiqué fictif du parquet
+  kind: fait_judiciaire
+  publishedAt: { date: 2026-05-14, precision: day }
+  accessedAt: 2027-01-12
+  candidates: [candidat-a]
+  contentHash: sha256:a3ef417af290a33cdf5aea2b1eb12af35b0c6ad1e733c09210bfc0a32a1d39f6
+- id: candidat-a-presse-un
+  url: https://www.journal-un.example/article-fictif
+  title: Article fictif du journal un
+  kind: fait_judiciaire
+  publishedAt: { date: 2026-06-02, precision: day }
+  accessedAt: 2027-01-12
+  candidates: [candidat-a]
+  contentHash: sha256:f3487363f762ba4047cfdc050c5f4cfc81ff176a36c80d040ffb773db5689821
+- id: candidat-a-presse-deux
+  url: https://video.journal-un.example/article-fictif
+  title: Article fictif du journal deux
+  kind: fait_judiciaire
+  publishedAt: { date: 2026-06-03, precision: day }
+  accessedAt: 2027-01-12
+  candidates: [candidat-a]
+  contentHash: sha256:3436ce5cab96621e86e3f30e956949e1a3f696b2e1ce14648597b34b60d055af
+- id: candidat-a-message-fictif
+  url: https://exemple.fr/candidat-a/message-fictif
+  title: Message fictif de Candidat A
+  kind: fait_judiciaire
+  publishedAt: { date: 2026-09-02, precision: day }
+  accessedAt: 2027-01-12
+  candidates: [candidat-a]
+  contentHash: sha256:e4d11f3c7aafd57459454433e243cd15dad5a4c3eba0afdbc4b66cb2035838b7
+- id: personne-fictive-decision
+  url: https://juridiction.exemple.fr/decision-personne-fictive
+  title: Décision fictive visant une personne fictive
+  kind: fait_judiciaire
+  publishedAt: { date: 2025-03-04, precision: day }
+  accessedAt: 2027-01-12
+  candidates: [candidat-a]
+  contentHash: sha256:e5d7ae8d2c0b954daa854fc57f06609c94a1265ea058c9dafaa4b5d5d3f0cbee

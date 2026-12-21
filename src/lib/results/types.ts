@@ -1,7 +1,7 @@
 // Types de la page de résultats (data-model.md § 1 à § 7, contracts/results-model.md de la 005).
 // FR-001 à FR-022, FR-031 à FR-035 : états de la page, modèle d'affichage, vues historisées.
 // Les entités métier (ResultState, Scoreboard, Band, …) viennent de `@/core`.
-import type { Band, BankVersion, EvidenceLevel, Mode, RejectionReason, ResultState, ScaleValue, Scoreboard } from '@/core';
+import type { Band, BankVersion, EvidenceLevel, ExCategory, ExDomain, ExSourceNature, ExStage, Mode, RejectionReason, ResultState, ScaleValue, Scoreboard, Strength } from '@/core';
 import type { QuestionnaireBank } from '@/lib/questionnaire/types';
 
 /** Palier d'accord : lecture directe de la concordance exacte (R3). */
@@ -129,7 +129,10 @@ export type CandidateSheet = {
   readonly unansweredCount: number;
 };
 
-export type ComparisonColumn = { readonly candidateId: string; readonly name: string; readonly slot: 1 | 2 | 3; readonly global: number | null };
+/** Emplacement de série, dans l'ordre d'ajout. */
+export type SeriesSlot = 1 | 2 | 3 | 4;
+
+export type ComparisonColumn = { readonly candidateId: string; readonly name: string; readonly slot: SeriesSlot; readonly global: number | null };
 
 export type ComparisonRow = { readonly key: ThemeKey; readonly label: string; readonly priority: boolean; readonly values: readonly (number | null)[] };
 
@@ -152,5 +155,60 @@ export type ViewState =
   | { readonly view: 'candidate'; readonly candidateId: string }
   | { readonly view: 'compare'; readonly candidateIds: readonly string[] };
 
-export const MAX_COMPARED = 3;
+export const MAX_COMPARED = 4;
+
+/** Radar (011) : valeurs `ThemeScore.percent` telles quelles, une par axe. */
+export type RadarView = {
+  readonly axes: readonly { readonly key: ThemeKey; readonly label: string; readonly priority: boolean }[];
+  readonly series: readonly { readonly slot: SeriesSlot; readonly name: string; readonly values: readonly (number | null)[] }[];
+};
+
+/** Sous ce nombre d'axes calculables, les barres remplacent le radar (FR-020). */
+export const MIN_RADAR_AXES = 3;
+/** Candidats classés montrés par le radar de la page de classement (FR-017a). */
+export const RANKING_RADAR_COUNT = 3;
 export const MIN_COMPARED = 2;
+
+// ── Exemplarité (011, FR-014) : faits et exigences, sans total, note ni rang.
+
+export type ExSourceView = { readonly title: string; readonly url: string; readonly date: string };
+
+/** Fait publié ; dates déjà écrites (JJ/MM/AAAA), listes fermées traduites par l'interface. */
+export type ExElementView = {
+  readonly id: string;
+  readonly category: ExCategory;
+  readonly stage: ExStage | null;
+  readonly domain: ExDomain;
+  readonly strength: Strength;
+  readonly qualification: string;
+  readonly court: string;
+  readonly date: string;
+  readonly sentence: string | null;
+  readonly announcement: null | { readonly by: 'parquet' | 'juridiction'; readonly date: string };
+  readonly support: null | {
+    readonly quote: string;
+    readonly date: string;
+    readonly source: ExSourceView;
+    readonly supported: { readonly name: string; readonly qualification: string; readonly court: string; readonly date: string };
+  };
+  readonly sources: readonly (ExSourceView & { readonly nature: ExSourceNature })[];
+  readonly verifiedAt: string;
+};
+
+export type CandidateExemplarityView = {
+  readonly candidateId: string;
+  readonly name: string;
+  readonly checkedAt: string;
+  readonly elements: readonly ExElementView[];
+  /** Pour chaque exigence, dans le même ordre, les identifiants des éléments qui en relèvent. */
+  readonly matches: readonly (readonly string[])[];
+};
+
+export type ExemplarityView = {
+  /** Ordre alphabétique, jamais celui du classement. */
+  readonly candidates: readonly CandidateExemplarityView[];
+  readonly requirements: readonly { readonly principle: string; readonly intensity: 1 | 2 }[];
+  readonly blockUnanswered: boolean;
+  /** Lien d'une version antérieure : les faits montrés sont ceux de la version courante. */
+  readonly currentFacts: boolean;
+};

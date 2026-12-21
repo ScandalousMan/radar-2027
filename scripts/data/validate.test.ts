@@ -21,6 +21,11 @@ function codeOf(dir: string): string | undefined {
     .sort((a, b) => b.length - a.length)[0];
 }
 
+/** Corpus réel du dépôt, chargé une seule fois : ~1,5 s seul, plus de 5 s sous la charge parallèle de la suite complète. */
+const REPO_TIMEOUT = { timeout: 60_000 };
+let repo: ReturnType<typeof validate> | undefined;
+const repoReport = () => (repo ??= validate(resolvePaths({}, {}), { noCache: true }));
+
 describe('data:validate (SC-001)', () => {
   it('au moins dix fixtures de violation, chacune nommée d’après une règle', () => {
     expect(fixtures.length).toBeGreaterThanOrEqual(10);
@@ -39,6 +44,12 @@ describe('data:validate (SC-001)', () => {
     expect(report.violations).toEqual([]);
   });
 
+  it('la fixture Exemplarité (011) est conforme et ne met en scène que des candidats fictifs', async () => {
+    const report = await validate(resolvePaths({ corpus: join(process.cwd(), 'data', 'fixtures', 'exemplarite') }));
+    expect(report.violations).toEqual([]);
+    for (const c of report.ctx.corpus.candidates) expect(c.name).toMatch(/^Candidat [A-Z]$/);
+  });
+
   it('inconnue explicite et position contestée acceptées, traitées comme inconnues (US2 scénarios 5 et 7)', async () => {
     const report = await validate(resolvePaths({ corpus: join(process.cwd(), 'data', 'fixtures', 'minimal') }));
     const dupont = report.ctx.corpus.positions.get('dupont')!;
@@ -49,8 +60,17 @@ describe('data:validate (SC-001)', () => {
     expect(report.stats.coverageByCandidate?.find((c) => c.id === 'dupont')?.known).toBe(2);
   });
 
-  it('le corpus du dépôt est conforme', async () => {
-    const report = await validate(resolvePaths({}, {}), { noCache: true });
+  // Le dépôt est public : un élément réel, même en brouillon, y serait déjà publié (011 R16 a).
+  it('aucun élément ni journal d’Exemplarité dans le dépôt sans relecture juridique consignée', REPO_TIMEOUT, async () => {
+    const { ctx } = await repoReport();
+    if (ctx.legalReviews!.length > 0) return;
+    expect([...ctx.corpus.exemplarity.elements.keys()]).toEqual([]);
+    expect([...ctx.research!.journals.values()].filter((j) => j.scope.themes.includes('exemplarite')).map((j) => j.id)).toEqual([]);
+    expect([...ctx.corpus.sources.values()].flat().filter((s) => s.kind === 'fait_judiciaire').map((s) => s.id)).toEqual([]);
+  });
+
+  it('le corpus du dépôt est conforme', REPO_TIMEOUT, async () => {
+    const report = await repoReport();
     expect(report.violations).toEqual([]);
   });
 });

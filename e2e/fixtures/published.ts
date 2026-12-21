@@ -3,18 +3,24 @@
 // 20 questions). Version 2 (005) : le candidat c21 ne se présente plus, c22 est ajouté et la
 // position de c05 sur t04-q02 change ; fichiers de détail par candidat générés. Version 3 (009) :
 // mêmes données que la version 2, en règles de sélection 3 (enjeu = identifiant, couverture publiée).
+// Version 4 (011) : règles 5 avec un bloc d'Exemplarité entièrement fictif ; c00 a une condamnation et un
+// soutien, c01 une procédure en cours, les autres candidats aucun fait.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Page } from '@playwright/test';
 import { bankFromDataset } from '../../src/core/bank/bank';
-import { syntheticDataset } from '../../src/core/bank/fixtures';
+import { syntheticDataset, syntheticDatasetRules45 } from '../../src/core/bank/fixtures';
 import { encodeFragment } from '../../src/core/codec/encode';
 import type { CandidateDetail, MainDataset, PositionCell } from '../../src/core/dataset/types';
 import { scoreCandidates } from '../../src/core/score/score';
 import { selectQuestions } from '../../src/core/selection/select';
+import { selectionSize } from '../../src/core/selection/types';
 import type { Mode, ResultState } from '../../src/core/types';
 
-export const PUBLISHED_AT: Record<number, string> = { 1: '2026-11-08', 2: '2026-11-15', 3: '2026-11-22' };
+export const PUBLISHED_AT: Record<number, string> = { 1: '2026-11-08', 2: '2026-11-15', 3: '2026-11-22', 4: '2027-01-15' };
+
+/** Version fictive en règles 5 (011). */
+export const EXEMPLARITY_VERSION = 4;
 
 /** Minimum de couverture déclaré par la version fictive en règles 3. */
 export const MIN_COVERAGE_V3 = 15;
@@ -23,6 +29,7 @@ export const WITHDRAWN_IN_V2 = 'c21';
 export const ADDED_IN_V2 = 'c22';
 
 export function dataset(version = 1): MainDataset {
+  if (version === EXEMPLARITY_VERSION) return syntheticDatasetRules45(5, { themes: 16, perTheme: 7, version, publishedAt: PUBLISHED_AT[version] });
   const base = syntheticDataset({ themes: 16, perTheme: 20, version, publishedAt: PUBLISHED_AT[version] ?? '2026-11-08' });
   if (version < 2) return base;
   // Versions ≥ 2 : c21 retiré, c22 ajouté (positions de c20 décalées), une position changée.
@@ -139,7 +146,7 @@ export function linkFor(state: ResultState): string {
 
 /** État de résultat sur la banque fictive : réponses données par une fonction de l'indice. */
 export function stateFor(mode: Mode, priorities: readonly string[], answerAt: (i: number) => ResultState['answers'][number], version = 1): ResultState {
-  const n = selectQuestions(bankOf(version), mode, priorities).items.length;
+  const n = selectionSize(selectQuestions(bankOf(version), mode, priorities));
   return { bankVersion: version, mode, priorities: [...priorities], answers: Array.from({ length: n }, (_, i) => answerAt(i)) };
 }
 

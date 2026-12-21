@@ -13,9 +13,10 @@ est réexportée par [`index.ts`](index.ts) (`@/core`) et décrite dans
 | [`bank/`](bank) | vue « version de banque » d'un `main.json` (`bankFromDataset`), sujets prioritaires | 003 |
 | [`selection/`](selection) | quotas, remplissage glouton (règles 1) ou par enjeu et par ancrage (règles 2), tourniquet : `selectQuestions` | 003, 007 |
 | [`score/`](score) | concordance, scores de thème, `P`, `W`, couverture, plafond `G = min(W, P)`, bandes, classement : `scoreCandidates` ; exemples A et B | 003 |
+| [`exemplarity/`](exemplarity) | confrontation des exigences du répondant aux faits publiés, par critère, sans total ni rang : `exemplarityReport` ; exemples fictifs de la Méthodologie | 011 |
 | [`codec/`](codec) | fragment `#1.<charge>` ↔ état : base64url, 3 bits par réponse, CRC-8, motifs de rejet ; fragments de référence | 003 |
 
-Graphe de dépendances : `dataset ← bank ← selection ← score, codec`. `zod` est la seule
+Graphe de dépendances : `dataset ← bank ← selection ← score, codec, exemplarity`. `zod` est la seule
 dépendance tierce autorisée dans `src/core` (validation pure, sans I/O).
 
 ## Règles
@@ -72,3 +73,15 @@ de la version : absent ou `1` (versions 1 et 2) = règles de 003, inchangées bi
 `2` (à partir de la version 3) = `fillQuotasBySubject` : une seule question par enjeu
 (`subject`), les quotas s'appliquent au seul thème d'ancrage, le reliquat se répartit par tours
 d'une question par thème. Toute autre valeur est refusée (`unknown-selection-rules`).
+
+`3` = couverture comme premier critère (009) ; `4` = `3` avec une liste commune en mode court (013) ;
+`5` = `4`, inchangées dans les deux modes, plus le bloc d'Exemplarité (011).
+
+## Exemplarité (011)
+
+En règles 5, `main.json` porte un bloc `exemplarity` à part : ni thème, ni question politique, ni
+position. `selectQuestions` le rend dans `selection.exemplarity`, après `selection.items`, quels que
+soient le mode et les sujets. Un état contient donc `selectionSize(selection)` réponses : les
+`items.length` premières sont politiques, les suivantes sont celles du bloc (`unanswered` s'il est
+ignoré). Le format du lien ne change pas. `scoreCandidates` ne lit que les réponses politiques ;
+`exemplarityReport` ne lit que le bloc et range les candidats par ordre alphabétique.

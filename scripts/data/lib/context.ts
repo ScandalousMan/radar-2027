@@ -79,6 +79,14 @@ export function readExtractions(extractionsDir: string, out: Violation[]): Extra
   return { runs, affirmations };
 }
 
+/** Relectures juridiques de l'Exemplarité (011 R16) : fichiers datés et non vides. */
+export function readLegalReviews(relecturesDir: string): string[] {
+  if (!existsSync(relecturesDir)) return [];
+  return readdirSync(relecturesDir)
+    .filter((f) => /^\d{4}-\d{2}-\d{2}-exemplarite-juridique\.md$/.test(f) && readFileSync(join(relecturesDir, f), 'utf8').trim() !== '')
+    .sort();
+}
+
 export type ContextOptions = { noCache?: boolean };
 
 /** Contexte complet et violations de chargement (`SCHEMA`) ; avertissement `CACHE-MISSING` sans cache. */
@@ -103,6 +111,7 @@ export function buildContext(paths: DataPaths, options: ContextOptions = {}): { 
     extractions,
     thresholds: corpus.governance?.thresholds ?? DEFAULT_THRESHOLDS,
     research,
+    legalReviews: readLegalReviews(paths.relecturesDir),
   };
   const glossaryFile = join(paths.publishedDir, GLOSSARY_FILE_NAME);
   if (existsSync(glossaryFile)) ctx.publishedGlossary = readFileSync(glossaryFile, 'utf8');

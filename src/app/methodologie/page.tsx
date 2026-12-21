@@ -3,12 +3,13 @@ import Link from 'next/link';
 import { getFormatter, getTranslations } from 'next-intl/server';
 import { BANDS, COVERAGE_THRESHOLD, EXAMPLE_A, EXAMPLE_B, MIN_THEME_QUESTIONS, PRIORITY_WEIGHT, QUOTA_FLOOR, SHORT_PER_THEME } from '@/core';
 import { loadCurrentMain } from '@/lib/dataset';
-import { AGREEMENT_LEVELS } from '@/lib/results/types';
+import { AGREEMENT_LEVELS, MIN_RADAR_AXES } from '@/lib/results/types';
 import { parseDay } from '@/lib/published-date';
 import { Button } from '@/ui/Button';
 import { Card } from '@/ui/Card';
 import { CoverageList } from '@/ui/CoverageList';
 import { EvidenceBadge } from '@/ui/EvidenceBadge';
+import { ExemplarityRules } from './ExemplarityRules';
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations('methodology');
@@ -80,6 +81,9 @@ export default async function MethodologyPage() {
             return <li key={b.band}>{upper === null ? t('scoring.bandFrom', { label, min: b.min }) : b.min === 0 ? t('scoring.bandBelow', { label, max: upper }) : t('scoring.bandRange', { label, min: b.min, max: upper - 1 })}</li>;
           })}
         </ul>
+        <h3 className="text-lg font-semibold">{t('scoring.radarTitle')}</h3>
+        <p>{t('scoring.radar')}</p>
+        <p>{t('scoring.radarLimits', { min: MIN_RADAR_AXES })}</p>
         <h3 className="text-lg font-semibold">{t('scoring.examplesTitle')}</h3>
         <ul className="flex flex-col gap-2">
           <li>
@@ -111,8 +115,8 @@ export default async function MethodologyPage() {
                 {t('selection.title')}
               </h2>
               <p>{t('selection.subject')}</p>
-              <p>{main.selectionRules === 4 ? t('selection.common', { short: SHORT_PER_THEME, full: QUOTA_FLOOR.full }) : t('selection.coverage', { short: QUOTA_FLOOR.short, full: QUOTA_FLOOR.full })}</p>
-              <p>{main.selectionRules === 4 ? t('coverage.common') : main.selectionRules === 3 ? t('coverage.priorities') : t('selection.priorities')}</p>
+              <p>{main.selectionRules >= 4 ? t('selection.common', { short: SHORT_PER_THEME, full: QUOTA_FLOOR.full }) : t('selection.coverage', { short: QUOTA_FLOOR.short, full: QUOTA_FLOOR.full })}</p>
+              <p>{main.selectionRules >= 4 ? t('coverage.common') : main.selectionRules === 3 ? t('coverage.priorities') : t('selection.priorities')}</p>
             </section>
           )}
 
@@ -140,6 +144,8 @@ export default async function MethodologyPage() {
               ))}
             </ul>
           </section>
+
+          {main.exemplarity ? <ExemplarityRules /> : null}
 
           <section aria-labelledby="themes" className={SECTION}>
             <h2 id="themes" className={H2}>

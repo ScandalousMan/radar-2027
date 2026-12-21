@@ -1,12 +1,12 @@
 import { z } from 'zod';
-import { DateWithPrecisionSchema, DaySchema, EvidenceKindSchema, IdSchema, Sha256Schema } from './common';
+import { DateWithPrecisionSchema, DaySchema, IdSchema, Sha256Schema, SourceKindSchema } from './common';
 
 /** Source ; unicité de l'URL (FR-013) et présence de l'empreinte (FR-014) sont des règles. */
 export const SourceSchema = z.strictObject({
   id: IdSchema,
   url: z.url(),
   title: z.string().min(1),
-  kind: EvidenceKindSchema,
+  kind: SourceKindSchema,
   publishedAt: DateWithPrecisionSchema,
   accessedAt: DaySchema,
   candidates: z.array(IdSchema),

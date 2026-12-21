@@ -2,9 +2,9 @@
 // US3 : fragments de référence (SC-007), bijection (SC-002), mutations (SC-003), motifs de rejet.
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { bankPair, syntheticBank } from '../bank/fixtures';
-import type { BankVersion } from '../bank';
-import { selectQuestions } from '../selection';
+import { bankPair, syntheticBank, syntheticDatasetRules45 } from '../bank/fixtures';
+import { bankFromDataset, type BankVersion } from '../bank';
+import { selectQuestions, selectionSize } from '../selection';
 import { StateError, type Answer, type Mode, type RejectionReason, type ResultState } from '../types';
 import { decodeBase64Url, encodeBase64Url } from './base64url';
 import { crc8 } from './crc8';
@@ -27,7 +27,7 @@ function arbState(b: BankVersion) {
     )
     .map(([mode, priorities, stream]): ResultState => {
       const canonical = [...priorities].sort((x, y) => b.themeIndexById.get(x)! - b.themeIndexById.get(y)!);
-      const n = selectQuestions(b, mode, canonical).items.length;
+      const n = selectionSize(selectQuestions(b, mode, canonical));
       return { bankVersion: b.version, mode, priorities: canonical, answers: [...stream.take(n)] };
     });
 }
@@ -85,6 +85,35 @@ describe('bijection (SC-002, FR-035)', () => {
       }),
       { numRuns: 10_000 },
     );
+  });
+});
+
+describe('règles 5, bloc d’Exemplarité (011 T042)', () => {
+  const bank5 = bankFromDataset(syntheticDatasetRules45(5, { themes: 18, perTheme: 5 }));
+
+  it('bijection et longueur 5 + ⌈3n/8⌉ + 1, bloc répondu, partiel ou ignoré', () => {
+    fc.assert(
+      fc.property(arbState(bank5), fc.constantFrom('tel quel', 'ignoré'), (s, block) => {
+        const selection = selectQuestions(bank5, s.mode, s.priorities);
+        const political = selection.items.length;
+        const state = block === 'ignoré' ? { ...s, answers: s.answers.map((a, i) => (i < political ? a : 'unanswered')) } : s;
+        const n = selectionSize(selection);
+        expect(n).toBe(political + bank5.exemplarity.questions.length);
+        const c = encodeFragment(state, bank5);
+        expect(decodeBase64Url(c.slice(3))).toHaveLength(5 + Math.ceil((3 * n) / 8) + 1);
+        expect(decodeFragment(c, bank5)).toEqual({ ok: true, value: state });
+      }),
+      { numRuns: 1000 },
+    );
+  });
+
+  it('un état sans les réponses du bloc est refusé, comme un lien de cette longueur', () => {
+    const bank4 = bankFromDataset(syntheticDatasetRules45(4, { themes: 18, perTheme: 5 }));
+    const priorities = ['t00', 't01', 't02'];
+    const n = selectQuestions(bank4, 'short', priorities).items.length;
+    const state: ResultState = { bankVersion: 1, mode: 'short', priorities, answers: Array<Answer>(n).fill(1) };
+    expect(() => encodeFragment(state, bank5)).toThrow(StateError);
+    expect(decodeFragment(encodeFragment(state, bank4), bank5)).toEqual({ ok: false, reason: 'invalid-length' });
   });
 });
 

@@ -1,7 +1,7 @@
 // Données de test de la page de résultats : `ReadyData` construites avec le cœur (jamais à la main
 // pour les scores, sauf `fakeBoard` qui fabrique des classements aux rangs voulus).
-import { scoreCandidates, selectQuestions, type Answer, type BankVersion, type CandidateScore, type Mode, type ResultState, type Scoreboard, type Selection } from '@/core';
-import { syntheticDataset } from '@/core/bank/fixtures';
+import { scoreCandidates, selectionSize, selectQuestions, type Answer, type BankVersion, type CandidateScore, type Mode, type ResultState, type Scoreboard, type Selection } from '@/core';
+import { syntheticDataset, syntheticDatasetRules45 } from '@/core/bank/fixtures';
 import { questionnaireBankFrom } from '@/lib/questionnaire/bank-view';
 import type { QuestionnaireBank } from '@/lib/questionnaire/types';
 import type { ReadyData } from './types';
@@ -38,7 +38,15 @@ export function syntheticQuestionnaireBank(version = 1): QuestionnaireBank {
 export function syntheticReady(mode: Mode, answerAt: (i: number) => Answer, priorities = SYNTH_PRIORITIES, version = 1): ReadyData {
   const qb = syntheticQuestionnaireBank(version);
   const selection = selectQuestions(qb.bank, mode, priorities);
-  const state: ResultState = { bankVersion: version, mode, priorities, answers: selection.items.map((_, i) => answerAt(i)) };
+  const state: ResultState = { bankVersion: version, mode, priorities, answers: Array.from({ length: selectionSize(selection) }, (_, i) => answerAt(i)) };
+  return { ...readyFrom(qb.bank, selection, state), currentBank: qb };
+}
+
+/** Résultat en règles 5 (011), faits fictifs : le bloc répond par `blockAt`, les autres questions par « d'accord ». */
+export function exemplarityReady(mode: Mode, blockAt: (i: number) => Answer, dataset = syntheticDatasetRules45(5, { perTheme: 7, candidates: 6 })): ReadyData {
+  const qb = questionnaireBankFrom(dataset);
+  const selection = selectQuestions(qb.bank, mode, SYNTH_PRIORITIES);
+  const state: ResultState = { bankVersion: dataset.version, mode, priorities: SYNTH_PRIORITIES, answers: [...selection.items.map(() => 1 as const), ...selection.exemplarity.map((_, i) => blockAt(i))] };
   return { ...readyFrom(qb.bank, selection, state), currentBank: qb };
 }
 

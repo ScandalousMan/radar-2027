@@ -1,12 +1,13 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
+import fc from 'fast-check';
 import { bankFromDataset } from '../bank';
-import { syntheticBank, syntheticDataset } from '../bank/fixtures';
+import { syntheticBank, syntheticDataset, syntheticDatasetRules45 } from '../bank/fixtures';
 import type { MainDataset } from '../dataset';
-import { StateError } from '../types';
+import { StateError, type Mode } from '../types';
 import { fillQuotas } from './fill';
 import { selectQuestions } from './select';
-import type { Selection } from './types';
+import { selectionSize, type Selection } from './types';
 
 const bank = syntheticBank();
 
@@ -107,6 +108,51 @@ describe('selectQuestions (US2)', () => {
 
   it('StateError pour un mode inconnu', () => {
     expect(() => selectQuestions(bank, 'moyen' as never, ['t00', 't01', 't02'])).toThrow(StateError);
+  });
+});
+
+describe('règles 5 = règles 4 + bloc d’Exemplarité (011 T041)', () => {
+  const arb = fc.record({
+    themes: fc.integer({ min: 3, max: 18 }),
+    perTheme: fc.integer({ min: 1, max: 6 }),
+    block: fc.integer({ min: 6, max: 12 }),
+    mode: fc.constantFrom<Mode>('full', 'short'),
+    seed: fc.array(fc.nat(), { minLength: 5, maxLength: 5 }),
+    count: fc.integer({ min: 3, max: 5 }),
+  });
+
+  it('propriété : sélection politique identique, bloc complet en ordre canonique, taille totale, déterminisme', () => {
+    fc.assert(
+      fc.property(arb, ({ themes, perTheme, block, mode, seed, count }) => {
+        const options = { themes, perTheme, candidates: 3 };
+        const bank4 = bankFromDataset(syntheticDatasetRules45(4, options));
+        const bank5 = bankFromDataset(syntheticDatasetRules45(5, { ...options, exemplarityQuestions: block }));
+        const pool = bank4.themes.map((t) => t.id);
+        const prio = seed.slice(0, Math.min(count, themes)).map((s) => pool.splice(s % pool.length, 1)[0]!);
+        const s4 = selectQuestions(bank4, mode, prio);
+        const s5 = selectQuestions(bank5, mode, prio);
+        expect({ ...s5, exemplarity: [] }).toEqual(s4);
+        expect(s4.exemplarity).toEqual([]);
+        expect(s5.exemplarity).toBe(bank5.exemplarity.questions);
+        expect(s5.exemplarity.map((q) => q.index)).toEqual(Array.from({ length: block }, (_, i) => i));
+        expect(selectionSize(s5)).toBe(s5.items.length + block);
+        expect(selectionSize(s4)).toBe(s4.items.length);
+        expect(selectQuestions(bank5, mode, [...prio].reverse())).toEqual(s5);
+      }),
+      { numRuns: 200 },
+    );
+  });
+
+  it('v7 réelle passée en règles 5 : mêmes questions politiques qu’en règles 4, dans le même ordre', async () => {
+    const { readFileSync } = await import('node:fs');
+    const v7 = JSON.parse(readFileSync('public/data/versions/7/main.json', 'utf8')) as MainDataset;
+    const candidates = v7.candidates.map((c) => c.id);
+    const { syntheticExemplarity } = await import('../bank/fixtures');
+    const bank5 = bankFromDataset({ ...v7, selectionRules: 5, exemplarity: syntheticExemplarity(candidates) });
+    const bank4 = bankFromDataset(v7);
+    const T = bank4.themes.map((t) => t.id);
+    for (const mode of ['full', 'short'] as const)
+      for (let i = 0; i + 4 < T.length; i++) expect(selectQuestions(bank5, mode, T.slice(i, i + 3 + (i % 3))).items).toEqual(selectQuestions(bank4, mode, T.slice(i, i + 3 + (i % 3))).items);
   });
 });
 

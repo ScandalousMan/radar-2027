@@ -60,7 +60,8 @@ export async function runExtraction(opts: RunOptions): Promise<DryRunResult | Ru
 
   const candidateSources = allSources(corpus)
     .map(({ source }) => source)
-    .filter((s) => s.candidates.includes(candidateId));
+    // Une source d'Exemplarité (011) n'alimente jamais une position : jamais envoyée à l'extraction.
+    .filter((s) => s.candidates.includes(candidateId) && s.kind !== 'fait_judiciaire');
   const selected = opts.sourceIds ? opts.sourceIds.map((id) => candidateSources.find((s) => s.id === id) ?? fail(`Source inconnue pour ${candidateId} : ${id}.`)) : candidateSources;
   if (selected.length === 0) fail(`Aucune source enregistrée pour ${candidateId}.`);
   const texts = new Map<string, string>();

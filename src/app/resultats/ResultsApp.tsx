@@ -12,7 +12,7 @@ import { buildReportUrl } from '@/lib/feedback/report';
 import { verdictMailto, verdictStep, type Verdict } from '@/lib/feedback/verdict';
 import { track, trackResults } from '@/lib/measure';
 import { formatPublishedAt, parseDay, type DateParts } from '@/lib/published-date';
-import { carryOver, draftFromResultState, needsConfirmation, type CarryResult } from '@/lib/questionnaire/from-result';
+import { carryOver, draftFromResultState, draftOnBlock, needsConfirmation, type CarryResult } from '@/lib/questionnaire/from-result';
 import { ROUTES } from '@/lib/questionnaire/guards';
 import { setHandoff } from '@/lib/questionnaire/handoff';
 import { readDraft, writeDraft } from '@/lib/questionnaire/storage';
@@ -20,16 +20,18 @@ import type { Draft } from '@/lib/questionnaire/types';
 import { pushView, readView, replaceView } from '@/lib/results/history';
 import { loadResults } from '@/lib/results/load';
 import { canShareNatively, copyLink, shareNatively } from '@/lib/results/share';
-import { MAX_COMPARED, MIN_COMPARED, OTHERS_KEY, type PageState, type ReadyData, type ViewState } from '@/lib/results/types';
-import { candidateSheet, comparisonDetail, comparisonView, resultsView } from '@/lib/results/view-model';
+import { MAX_COMPARED, MIN_COMPARED, OTHERS_KEY, RANKING_RADAR_COUNT, type PageState, type ReadyData, type ViewState } from '@/lib/results/types';
+import { candidateSheet, comparisonDetail, comparisonView, exemplarityView, radarView, resultsView } from '@/lib/results/view-model';
 import { Button, buttonClassName } from '@/ui/Button';
 import { ComparisonDetail } from '@/ui/ComparisonDetail';
 import { ComparisonTable } from '@/ui/ComparisonTable';
 import { ConfirmDialog } from '@/ui/ConfirmDialog';
+import { ExemplarityPanel } from '@/ui/ExemplarityPanel';
 import { FairnessPrompt } from '@/ui/FairnessPrompt';
 import { InsufficientList } from '@/ui/InsufficientList';
 import { Notice } from '@/ui/Notice';
 import { QuestionDetail } from '@/ui/QuestionDetail';
+import { RadarChart } from '@/ui/RadarChart';
 import { RankingList } from '@/ui/RankingList';
 import { ResultsHeader } from '@/ui/ResultsHeader';
 import { SharePanel } from '@/ui/SharePanel';
@@ -239,6 +241,15 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
     [router],
   );
 
+  /** Écrit le brouillon et ouvre le questionnaire, après confirmation s'il en remplace un autre. */
+  const openDraft = useCallback(
+    (draft: Draft) => {
+      if (needsConfirmation(readDraft(), draft)) setPendingDraft(draft);
+      else goToQuestionnaire(draft);
+    },
+    [goToQuestionnaire],
+  );
+
   const modify = useCallback(() => {
     if (!data) return;
     const now = new Date().toISOString();
@@ -249,12 +260,13 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
       router.push(ROUTES.themes);
       return;
     }
-    if (needsConfirmation(readDraft(), result.draft)) {
-      setPendingDraft(result.draft);
-      return;
-    }
-    goToQuestionnaire(result.draft);
-  }, [data, goToQuestionnaire, router]);
+    openDraft(result.draft);
+  }, [data, openDraft, router]);
+
+  // 011 : la rubrique, `null` tant que la version courante n'a pas de bloc. Les questions du bloc ne
+  // s'ouvrent que pour un lien de la version courante ; sinon, « Refaire le questionnaire ».
+  const exemplarity = useMemo(() => (data ? exemplarityView(data) : null), [data]);
+  const answerBlock = data && data.state.bankVersion === data.currentBank.version ? () => openDraft(draftOnBlock(data.state, data.currentBank, new Date().toISOString())) : undefined;
 
   const dateFormat = useCallback((date: Date, options: DateParts) => format.dateTime(date, options), [format]);
   const preview = useMemo(() => ({ title: t('meta.title'), description: t('meta.description') }), [t]);
@@ -421,6 +433,9 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   if (view.view === 'candidate') {
     const sheet = candidateSheet(ready, view.candidateId);
     if (sheet) {
+      // Candidat absent de la version courante : aucun fait à jour, donc aucune rubrique.
+      const facts = exemplarity?.candidates.filter((c) => c.candidateId === sheet.candidateId) ?? [];
+      const radar = radarView(ready, [sheet.candidateId]);
       const detailForSheet = detail?.key === detailKey ? detail : null;
       const detailState = detailForSheet?.status ?? 'loading';
       const extrasOf = (q: { questionId: string; text: string; position: ScaleValue | null }) =>
@@ -472,8 +487,11 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
             <h2 id="themes-title" className="text-xl font-semibold">
               {t('candidate.themes')}
             </h2>
+            {radar ? <RadarChart axes={radar.axes} series={radar.series} /> : null}
             <ThemeScoreList label={t('candidate.themes')} rows={sheet.themes} />
           </section>
+          {confirm}
+          {exemplarity && facts.length > 0 ? <ExemplarityPanel {...exemplarity} mode="sheet" candidates={facts} onAnswerBlock={answerBlock} /> : null}
           <section aria-labelledby="questions-title" className="flex flex-col gap-4">
             <h2 id="questions-title" className="text-xl font-semibold">
               {t('candidate.questions')}
@@ -531,6 +549,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
 
   if (view.view === 'compare') {
     const comparison = comparisonView(ready, view.candidateIds);
+    const radar = radarView(ready, view.candidateIds);
     const groups = comparisonDetail(ready, view.candidateIds).map((group) => ({
       ...group,
       questions: group.questions.map((q) => ({
@@ -553,22 +572,28 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
           {t('compare.title')}
         </h1>
         {announcer}
-        <ComparisonTable
-          columns={comparison.columns.map((c) => ({ id: c.candidateId, name: c.name, slot: c.slot, global: c.global }))}
-          rows={comparison.rows}
-          onRemove={(id) => {
-            const remaining = view.candidateIds.filter((x) => x !== id);
-            setSelected(remaining);
-            setAnnouncement(t('compare.removed', { name: nameOf(id) }));
-            if (remaining.length >= MIN_COMPARED) {
-              const next: ViewState = { view: 'compare', candidateIds: remaining };
-              replaceView(next);
-              setView(next);
-            } else {
-              backToRanking();
-            }
-          }}
-        />
+        <section aria-labelledby="compare-themes-title" className="flex flex-col gap-4">
+          <h2 id="compare-themes-title" className="text-xl font-semibold">
+            {t('candidate.themes')}
+          </h2>
+          {radar ? <RadarChart axes={radar.axes} series={radar.series} /> : null}
+          <ComparisonTable
+            columns={comparison.columns.map((c) => ({ id: c.candidateId, name: c.name, slot: c.slot, global: c.global }))}
+            rows={comparison.rows}
+            onRemove={(id) => {
+              const remaining = view.candidateIds.filter((x) => x !== id);
+              setSelected(remaining);
+              setAnnouncement(t('compare.removed', { name: nameOf(id) }));
+              if (remaining.length >= MIN_COMPARED) {
+                const next: ViewState = { view: 'compare', candidateIds: remaining };
+                replaceView(next);
+                setView(next);
+              } else {
+                backToRanking();
+              }
+            }}
+          />
+        </section>
         {groups.length > 0 ? (
           <section aria-labelledby="compare-detail-title" className="flex flex-col gap-3">
             <h2 id="compare-detail-title" className="text-xl font-semibold">
@@ -595,6 +620,8 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
 
   // Vue « classement ».
   const results = resultsView(ready);
+  const topIds = results.ranking.slice(0, RANKING_RADAR_COUNT).map((r) => r.candidateId);
+  const radar = topIds.length > 0 ? radarView(ready, topIds) : null;
   return (
     <div className="flex flex-col gap-8">
       <ResultsHeader headingRef={headingRef} priorities={results.header.priorities} mode={results.header.mode} answered={results.header.answeredCount} total={results.header.totalCount} methodologyHref={METHODOLOGY} />
@@ -638,6 +665,16 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
           />
         )}
       </section>
+      {radar ? (
+        <section aria-labelledby="radar-title" className="flex flex-col gap-3">
+          <h2 id="radar-title" className="text-xl font-semibold">
+            {t('radar.rankingTitle', { count: radar.series.length })}
+          </h2>
+          <p className="text-sm text-fg-muted">{t('radar.rankingIntro')}</p>
+          <RadarChart axes={radar.axes} series={radar.series} withTable />
+        </section>
+      ) : null}
+      {exemplarity ? <ExemplarityPanel {...exemplarity} mode="results" onAnswerBlock={answerBlock} /> : null}
       <InsufficientList
         rows={results.insufficient.map((r) => ({ id: r.candidateId, name: r.name, unknown: r.unknown, answered: r.answered, coverage: r.coverage, withdrawn: r.withdrawn }))}
         selected={selected}

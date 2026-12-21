@@ -22,9 +22,11 @@ const PAIRS: Array<[string, string, number]> = [
   ['--color-series-1', '--color-surface', 3],
   ['--color-series-2', '--color-surface', 3],
   ['--color-series-3', '--color-surface', 3],
+  ['--color-series-4', '--color-surface', 3],
   ['--color-series-1', '--color-bg', 3],
   ['--color-series-2', '--color-bg', 3],
   ['--color-series-3', '--color-bg', 3],
+  ['--color-series-4', '--color-bg', 3],
 ];
 
 const SEMANTIC_COLORS = [
@@ -41,6 +43,7 @@ const SEMANTIC_COLORS = [
   '--color-series-1',
   '--color-series-2',
   '--color-series-3',
+  '--color-series-4',
 ];
 
 function resolve(theme: 'light' | 'dark', name: string): string {

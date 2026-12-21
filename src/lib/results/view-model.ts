@@ -2,19 +2,26 @@
 // FR-001, FR-002, FR-004, FR-007, FR-008, FR-011 à FR-019, FR-033 : le rang, l'ordre, la bande
 // et les pourcentages viennent tels quels du `Scoreboard` du cœur ; ce module trie pour
 // l'affichage, compte et traduit des identifiants, sans recalculer aucun score (principe III).
-import { evidenceLevelFromCode, type CandidateScore, type PositionCell, type QuestionScore, type ThemeScore } from '@/core';
+import { evidenceLevelFromCode, exemplarityReport, type Answer, type BankExemplarity, type CandidateExemplarity, type CandidateScore, type DateWithPrecision, type PositionCell, type QuestionScore, type ThemeScore } from '@/core';
 import { agreementOf } from './agreement';
 import {
+  MAX_COMPARED,
+  MIN_RADAR_AXES,
   OTHERS_KEY,
   type CandidateSheet,
   type ComparisonDetailView,
   type ComparisonView,
+  type ExElementView,
+  type ExemplarityView,
+  type ExSourceView,
   type InsufficientRow,
   type QuestionGroup,
   type QuestionRow,
+  type RadarView,
   type RankingRow,
   type ReadyData,
   type ResultsView,
+  type SeriesSlot,
   type SkippedRow,
   type ThemeKey,
   type ThemeRow,
@@ -74,7 +81,8 @@ export function resultsView(data: ReadyData): ResultsView {
       priorities: priorityIndices(data).map((i) => themeLabel(data, i)),
       mode: state.mode,
       answeredCount: board.answeredCount,
-      totalCount: state.answers.length,
+      // Le bloc d'Exemplarité, facultatif, n'est pas compté (011).
+      totalCount: state.answers.length - data.bank.exemplarity.questions.length,
     },
     ranking,
     insufficient,
@@ -168,13 +176,32 @@ export function candidateSheet(data: ReadyData, candidateId: string): CandidateS
   };
 }
 
-/** Comparaison de 2 à 3 candidats ; l'emplacement de série suit l'ordre d'ajout (FR-019, FR-039). */
+/** Comparaison de 2 à 4 candidats ; l'emplacement de série suit l'ordre d'ajout (FR-019, FR-039). */
 export function comparisonView(data: ReadyData, ids: readonly string[]): ComparisonView {
-  const sheets = ids.map((id) => candidateSheet(data, id)).filter((s): s is CandidateSheet => s !== null).slice(0, 3);
-  const columns = sheets.map((s, i) => ({ candidateId: s.candidateId, name: s.name, slot: (i + 1) as 1 | 2 | 3, global: s.percent }));
+  const sheets = ids.map((id) => candidateSheet(data, id)).filter((s): s is CandidateSheet => s !== null).slice(0, MAX_COMPARED);
+  const columns = sheets.map((s, i) => ({ candidateId: s.candidateId, name: s.name, slot: (i + 1) as SeriesSlot, global: s.percent }));
   const template = sheets[0]?.themes ?? [];
   const rows = template.map((t, r) => ({ key: t.key, label: t.label, priority: t.priority, values: sheets.map((s) => s.themes[r]!.percent) }));
   return { columns, rows };
+}
+
+/**
+ * Radar de 1 à 4 candidats (011, FR-017 à FR-021). Axes en ordre canonique des thèmes en mode complet
+ * (la forme reste comparable d'un répondant à l'autre), sujets clés puis « autres » en mode court.
+ * `null` si aucun candidat n'a au moins 3 thèmes calculables : la vue garde alors ses barres.
+ */
+export function radarView(data: ReadyData, ids: readonly string[]): RadarView | null {
+  const sheets = ids.map((id) => candidateSheet(data, id)).filter((s): s is CandidateSheet => s !== null).slice(0, MAX_COMPARED);
+  if (!sheets.some((s) => s.themes.filter((t) => t.percent !== null).length >= MIN_RADAR_AXES)) return null;
+  const rank = (key: ThemeKey) => data.bank.themeIndexById.get(key) ?? data.bank.themes.length;
+  const order = sheets[0]!.themes.map((_, i) => i).sort((a, b) => rank(sheets[0]!.themes[a]!.key) - rank(sheets[0]!.themes[b]!.key));
+  return {
+    axes: order.map((i) => {
+      const { key, label, priority } = sheets[0]!.themes[i]!;
+      return { key, label, priority };
+    }),
+    series: sheets.map((s, i) => ({ slot: (i + 1) as SeriesSlot, name: s.name, values: order.map((j) => s.themes[j]!.percent) })),
+  };
 }
 
 /**
@@ -182,7 +209,7 @@ export function comparisonView(data: ReadyData, ids: readonly string[]): Compari
  * une seule fois, sous son thème principal), une cellule par candidat dans l'ordre des colonnes.
  */
 export function comparisonDetail(data: ReadyData, ids: readonly string[]): ComparisonDetailView {
-  const sheets = ids.map((id) => candidateSheet(data, id)).filter((s): s is CandidateSheet => s !== null).slice(0, 3);
+  const sheets = ids.map((id) => candidateSheet(data, id)).filter((s): s is CandidateSheet => s !== null).slice(0, MAX_COMPARED);
   const byId = sheets.map((s) => new Map(s.groups.flatMap((g) => g.questions).map((q) => [q.questionId, q])));
   return (sheets[0]?.groups ?? []).map((group) => ({
     key: group.key,
@@ -193,8 +220,74 @@ export function comparisonDetail(data: ReadyData, ids: readonly string[]): Compa
       answer: q.answer,
       cells: sheets.map((s, i) => {
         const own = byId[i]!.get(q.questionId)!;
-        return { candidateId: s.candidateId, name: s.name, slot: (i + 1) as 1 | 2 | 3, position: own.position, agreement: own.agreement, evidence: own.evidence };
+        return { candidateId: s.candidateId, name: s.name, slot: (i + 1) as SeriesSlot, position: own.position, agreement: own.agreement, evidence: own.evidence };
       }),
     })),
   }));
+}
+
+/** `2026-05-14` → `14/05/2026`, `2026-05` → `05/2026`, `2026` → `2026`. */
+export function shortDate(date: string): string {
+  return date.split('-').reverse().join('/');
+}
+
+function elementView(element: CandidateExemplarity['elements'][number], sources: BankExemplarity['sources']): ExElementView {
+  const source = (id: string): ExSourceView => {
+    const s = sources.get(id)!;
+    return { title: s.title, url: s.url, date: shortDate(s.publishedAt.date) };
+  };
+  const on = (d: DateWithPrecision) => shortDate(d.date);
+  const { support, officialAnnouncement } = element;
+  return {
+    id: element.id,
+    category: element.category,
+    stage: element.stage ?? null,
+    domain: element.domain,
+    strength: element.strength,
+    qualification: element.qualification,
+    court: element.court,
+    date: on(element.date),
+    sentence: element.sentence ?? null,
+    announcement: officialAnnouncement ? { by: officialAnnouncement.by, date: shortDate(officialAnnouncement.at) } : null,
+    support: support
+      ? {
+          quote: support.quote,
+          date: shortDate(support.at),
+          source: source(support.quoteSource),
+          supported: { name: support.supported.name, qualification: support.supported.qualification, court: support.supported.court, date: on(support.supported.date) },
+        }
+      : null,
+    sources: element.sources.map((s) => ({ ...source(s.source), nature: s.nature })),
+    verifiedAt: shortDate(element.verifiedAt),
+  };
+}
+
+/**
+ * Rubrique Exemplarité (011, FR-014) ; `null` si la version courante n'a pas de bloc. Les faits sont
+ * toujours ceux de la version **courante**, même pour un ancien lien : une procédure close depuis ne
+ * doit plus être affichée (FR-012). Les réponses d'un ancien lien sont rapprochées par identifiant de
+ * question. Le score, lui, reste celui de la version du lien.
+ */
+export function exemplarityView(data: ReadyData): ExemplarityView | null {
+  const { bank } = data.currentBank;
+  const { questions, sources } = bank.exemplarity;
+  if (questions.length === 0) return null;
+  const linked = data.bank.exemplarity.questions;
+  const political = data.state.answers.length - linked.length;
+  const byId = new Map(linked.map((q, i) => [q.id, data.state.answers[political + i]!]));
+  const answers = questions.map((q): Answer => byId.get(q.id) ?? 'unanswered');
+  const report = exemplarityReport(bank, { items: [], exemplarity: questions }, answers);
+  const names = new Map(bank.candidates.map((c) => [c.id, c.name]));
+  return {
+    candidates: report.candidates.map((c) => ({
+      candidateId: c.candidateId,
+      name: names.get(c.candidateId)!,
+      checkedAt: shortDate(c.checkedAt),
+      elements: c.elements.map((e) => elementView(e, sources)),
+      matches: c.matches.map((m) => m.elementIds),
+    })),
+    requirements: report.requirements.map((r) => ({ principle: r.question.principle, intensity: r.intensity })),
+    blockUnanswered: report.blockUnanswered,
+    currentFacts: data.bank.version !== bank.version,
+  };
 }

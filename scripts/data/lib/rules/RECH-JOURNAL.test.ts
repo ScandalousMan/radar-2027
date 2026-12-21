@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
 import { RECH_JOURNAL } from './RECH-JOURNAL';
-import { evidenceOf, journalOf, minimalContext, researchContext } from './testing';
+import { evidenceOf, exemplarityContext, journalOf, minimalContext, researchContext } from './testing';
 
 const codes = (ctx: ReturnType<typeof researchContext>) =>
   RECH_JOURNAL.run(ctx)
@@ -69,6 +69,16 @@ describe('RECH-JOURNAL', () => {
     expect(RECH_JOURNAL.run(ctx).map((v) => v.message)).toEqual(['(6) compte rendu sans rubrique « ## 13. »']);
     ctx.research.reports.delete('2026-11-22-fixture-minimale');
     expect(codes(ctx)).toEqual(['(6)']);
+  });
+
+  it('journal d’Exemplarité (011) : un seul candidat, ce seul thème (8)', () => {
+    const ctx = exemplarityContext();
+    expect(codes(ctx)).toEqual([]);
+    const j = journalOf(ctx, '2027-01-12-candidat-a-exemplarite');
+    j.scope.personalities.push('candidat-b');
+    expect(codes(ctx)).toEqual(['(8)']);
+    j.scope = { ...j.scope, personalities: ['candidat-a'], themes: ['exemplarite', 'sante'] };
+    expect(codes(ctx)).toEqual(['(8)']);
   });
 
   it('preuve ajoutée rattachée à un autre journal (7)', () => {

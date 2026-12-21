@@ -1,0 +1,154 @@
+# Questions d'Exemplarité (spec 011, FR-015) : bloc final facultatif, hors score.
+# Rédigées par `claude`, relues et validées par adrien le 2026-12-21, grille de neutralité cochée.
+# Le thème reste `draft` : rien n'est publié avant la relecture juridique (T068) et la campagne (T071). Aucune personne, aucun parti, aucune affaire n'est nommé.
+#
+# Polarité : `+`, l'accord exprime l'exigence ; `-`, le désaccord l'exprime. Une exigence exprimée fait
+# apparaître les faits publiés qui relèvent du `criterion` (catégorie et domaine), sans total ni rang.
+# Chaque énoncé couvre exactement son critère : « procédure en cours » va de l'enquête officiellement
+# annoncée à la condamnation non définitive, d'où l'absence d'énoncé limité à la mise en examen.
+# L'ordre du fichier est l'ordre de présentation.
+
+- id: exemplarite-ineligibilite-vie-probite
+  text: Une personne condamnée définitivement pour une atteinte à la probité, comme la corruption ou le détournement de fonds publics, doit être inéligible à vie.
+  principle: l'inéligibilité à vie des personnes condamnées définitivement pour une atteinte à la probité
+  themes: [exemplarite]
+  polarity: "+"
+  criterion:
+    categories: [condamnation_definitive]
+    domains: [probite]
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+- id: exemplarite-candidature-procedure-en-cours
+  text: Une personne visée par une procédure judiciaire en cours doit pouvoir se présenter à l'élection présidentielle.
+  principle: l'absence de procédure judiciaire en cours pour se présenter à l'élection présidentielle
+  themes: [exemplarite]
+  polarity: "-"
+  criterion:
+    categories: [procedure_en_cours]
+    domains: all
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+- id: exemplarite-casier-judiciaire-vierge
+  text: Un casier judiciaire vierge doit être exigé pour se présenter à une élection nationale.
+  principle: un casier judiciaire vierge pour se présenter à une élection nationale
+  themes: [exemplarite]
+  polarity: "+"
+  criterion:
+    categories: [condamnation_definitive]
+    domains: all
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+- id: exemplarite-soutien-personne-condamnee
+  text: Un responsable politique doit pouvoir exprimer publiquement son soutien à une personne condamnée définitivement par la justice.
+  principle: l'absence de soutien public d'un responsable politique à une personne condamnée définitivement
+  themes: [exemplarite]
+  polarity: "-"
+  criterion:
+    categories: [soutien_condamne]
+    domains: all
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+- id: exemplarite-retrait-elu-procedure-probite
+  text: Un élu visé par une procédure judiciaire pour une atteinte à la probité doit quitter ses fonctions jusqu'à la décision de justice.
+  principle: le retrait d'un élu visé par une procédure pour une atteinte à la probité, jusqu'à la décision de justice
+  themes: [exemplarite]
+  polarity: "+"
+  criterion:
+    categories: [procedure_en_cours]
+    domains: [probite]
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+- id: exemplarite-candidature-condamnation-propos
+  text: Une personne condamnée définitivement pour ses propos (diffamation, injure, provocation à la haine) doit pouvoir se présenter à une élection.
+  principle: l'absence de condamnation définitive pour diffamation, injure ou provocation à la haine pour se présenter à une élection
+  themes: [exemplarite]
+  polarity: "-"
+  criterion:
+    categories: [condamnation_definitive]
+    domains: [expression]
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+- id: exemplarite-interdiction-mandat-financement
+  text: Une condamnation définitive pour financement illégal d'une campagne ou d'un parti doit entraîner l'interdiction à vie d'exercer un mandat électif.
+  principle: l'interdiction à vie d'exercer un mandat électif après une condamnation définitive pour financement illégal d'une campagne ou d'un parti
+  themes: [exemplarite]
+  polarity: "+"
+  criterion:
+    categories: [condamnation_definitive]
+    domains: [financement_politique]
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
+- id: exemplarite-candidature-fraude-fiscale
+  text: Une personne condamnée définitivement pour fraude fiscale doit pouvoir se présenter à une élection une fois sa peine exécutée.
+  principle: l'exclusion des élections des personnes condamnées définitivement pour fraude fiscale, même après l'exécution de leur peine
+  themes: [exemplarite]
+  polarity: "-"
+  criterion:
+    categories: [condamnation_definitive]
+    domains: [fiscal]
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-21
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true

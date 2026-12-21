@@ -49,7 +49,7 @@ data/recherche/
 `data/corpus/sources/<id>.yaml` et le cache local `.cache/sources/` (FR-039).
 
 **Jamais modifié** (FR-046, FR-049) : `data/corpus/candidates.yaml`, `themes.yaml`,
-`governance.yaml`, `questions/`, `positions/`, `contributors.yaml`, `public/data/`, `src/`,
+`governance.yaml`, `questions/`, `positions/`, `exemplarite/`, `contributors.yaml`, `public/data/`, `src/`,
 `scripts/`, `.claude/`, la configuration globale (`~/.claude/`). Pas de `pnpm data:extract`
 (payant), `data:review` ni `data:publish`.
 
@@ -445,6 +445,48 @@ mission :
    collective (`PARTY_POSITION_ONLY` au besoin). Aucune position n'est écrite par la mission :
    `data/corpus/positions/` reste intouché (contrat 008) ; l'agent principal transcrit ensuite les
    preuves `VERIFIED_QUOTE` de qualité primaire en positions `draft`, relues par le propriétaire.
+
+## 13 ter. Mission d'Exemplarité (spec 011)
+
+Relever les **faits judiciaires attestés** visant personnellement un candidat déclaré, et ses soutiens
+publics à des personnes condamnées. Ces faits n'entrent jamais dans le score.
+
+**Porte juridique, à vérifier avant toute chose.** Le dépôt est public : un brouillon ou un journal y
+est déjà une publication. Sans fichier `data/relectures/<date>-exemplarite-juridique.md`, **aucune
+mission d'Exemplarité** : ne rien chercher ni écrire, et le signaler.
+
+1. **Un journal par candidat, le même pour tous** (FR-013) : `scope.themes: [exemplarite]` et
+   `scope.personalities: [<candidat>]`, rien d'autre (règle `RECH-JOURNAL`). Mêmes requêtes et mêmes
+   catégories pour chaque déclaré. Le journal est **obligatoire même vide** : lacune `NOT_FOUND` après au
+   moins 5 requêtes sur 3 catégories (§13), sans jamais en tirer un éloge.
+2. **Sources à explorer**, dans cet ordre : décisions publiées (Légifrance, Cour de cassation, Conseil
+   constitutionnel, sites des juridictions) ; communiqués des parquets et des juridictions (`GOVERNMENT`) ;
+   agences et presse nationale (`PRESS_AGENCIES`, `NATIONAL_MEDIA`), pour retrouver l'acte.
+3. **Actes admis** :
+
+| Catégorie | Admis | Attestation |
+|---|---|---|
+| `condamnation_definitive` | condamnation pénale personnelle, voies de recours épuisées | décision, communiqué officiel, ou deux médias nationaux de domaines distincts |
+| `procedure_en_cours` | mise en examen, renvoi devant une juridiction de jugement, condamnation en première instance ou en appel non définitive | idem |
+| `procedure_en_cours` (`enquete_annoncee`, `information_judiciaire`) | ouverture **annoncée officiellement** par le parquet ou la juridiction, visant nommément le candidat | communiqué, ou presse **citant** la communication officielle (`quote`) |
+| `soutien_condamne` | soutien public, personnel et daté, portant sur les faits de la condamnation, à une personne condamnée définitivement | citation du candidat **et** décision visant la personne soutenue |
+
+4. **Refusés, sans exception** : rumeur, opinion, tribune ; enquête de presse seule, même recoupée ; plainte
+   ou signalement sans acte officiel ; procédure visant un parti ou un proche sans condamnation personnelle
+   du candidat ; agrégateur ou Wikipédia (piste seulement).
+5. **Jamais écrits nulle part**, ni élément, ni journal, ni compte rendu : une condamnation **amnistiée,
+   réhabilitée ou effacée**, et l'issue d'une affaire close (relaxe, acquittement, non-lieu, classement)
+   qui n'était pas déjà enregistrée. Un élément enregistré puis clos reçoit son `outcome` ; un élément
+   amnistié ou réhabilité est supprimé, avec la seule mention « élément retiré pour motif légal ».
+6. **Homonymie** : l'identité doit être établie par la source elle-même (fonction, date de naissance,
+   mandat). Au moindre doute, ne pas enregistrer ; décrire la requête, pas le fait.
+7. **Rédaction** : `qualification` recopie la décision ou l'acte, sans reformulation ni adjectif ; stade
+   exact à la date de vérification ; jamais « affaire », « soupçonné », « mis en cause ». Une procédure en
+   cours reste couverte par la présomption d'innocence.
+8. **Remise** : le chercheur enregistre ses sources (`pnpm data:source fetch … --kind fait_judiciaire`) et
+   son journal, puis propose les éléments dans son compte rendu (rubrique 13). Il n'écrit jamais dans
+   `data/corpus/exemplarite/` : l'agent principal y transcrit des éléments `draft`, que le propriétaire
+   relit avec `pnpm data:review` (identité, stade actuel, absence d'amnistie).
 
 ## 14. Enregistrement pas à pas (FR-039 à FR-045)
 

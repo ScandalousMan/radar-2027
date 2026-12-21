@@ -138,7 +138,7 @@
       "openLabel": "Voir le détail de {name}",
       "compare": "Comparer",
       "compareLabel": "Comparer {name}",
-      "compareDisabled": "Trois candidats au plus : retirez-en un pour en ajouter un autre."
+      "compareDisabled": "Quatre candidats au plus : retirez-en un pour en ajouter un autre."
     },
     "insufficientList": {
       "status": "données insuffisantes",
@@ -195,6 +195,88 @@
       "manualLabel": "Lien de vos résultats",
       "native": "Partager…",
       "previewTitle": "Aperçu dans les messageries"
+    },
+    "radarChart": {
+      "legend": "Candidats du radar",
+      "axes": "Thèmes du radar",
+      "point": "{name} — {theme} : {percent}",
+      "missingAxis": "données insuffisantes",
+      "summary": "{name} : le plus proche de vous sur {closest} ({max}), le plus éloigné sur {farthest} ({min}).",
+      "summaryFlat": "{name} : même proximité sur tous les thèmes calculables ({percent}).",
+      "summaryNone": "{name} : données insuffisantes sur tous les thèmes.",
+      "missing": "Données insuffisantes : {themes}.",
+      "reading": "Plus un point est loin du centre, plus vous êtes proches sur ce thème. ★ : sujet clé.",
+      "gap": "Un trait fin pointillé enjambe un thème sans données suffisantes : il n’indique aucune valeur.",
+      "showTable": "Voir les valeurs en tableau",
+      "tableCaption": "Proximité par thème",
+      "theme": "Thème"
+    },
+    "exemplarityPanel": {
+      "title": "Exemplarité",
+      "outsideScore": "Cette rubrique n’entre pas dans le calcul de proximité.",
+      "order": "Candidats par ordre alphabétique. La même recherche est faite pour chacun.",
+      "currentFacts": "Les faits affichés sont ceux de la version actuelle des données, et non ceux de la version de ce lien.",
+      "answer": "Répondre aux questions d’Exemplarité",
+      "edit": "Modifier mes réponses d’Exemplarité",
+      "invite": "Vos réponses à ces questions, facultatives, font apparaître les faits qui se rapportent à vos exigences.",
+      "noRequirement": "Vos réponses n’expriment aucune exigence : seuls les faits sont affichés.",
+      "requirementsTitle": "Vos exigences",
+      "requirement": "Vous avez jugé {intensity, select, 2 {très important} other {important}} : {principle}.",
+      "noMatch": "Aucun fait relevé pour ce critère.",
+      "factsTitle": "Faits relevés",
+      "none": "Aucun fait judiciaire relevé à la date du {date}.",
+      "checkedAt": "Dernière recherche : {date}.",
+      "withdrawn": "ne se présente plus",
+      "presumption": "Présumé innocent : aucune condamnation définitive.",
+      "strength": {
+        "forte": "évidence forte",
+        "faible": "évidence faible"
+      },
+      "category": {
+        "condamnation_definitive": "Condamnation définitive",
+        "procedure_en_cours": "Procédure en cours",
+        "soutien_condamne": "Soutien public à une personne condamnée"
+      },
+      "stage": {
+        "enquete_annoncee": "Enquête annoncée officiellement",
+        "information_judiciaire": "Information judiciaire ouverte",
+        "mise_en_examen": "Mise en examen",
+        "renvoi": "Renvoi devant une juridiction de jugement",
+        "condamnation_premiere_instance": "Condamnation en première instance, non définitive",
+        "condamnation_appel": "Condamnation en appel, non définitive",
+        "condamnation_definitive": "Condamnation définitive"
+      },
+      "domain": {
+        "probite": "probité",
+        "financement_politique": "financement politique",
+        "fiscal": "fiscalité",
+        "atteinte_personnes": "atteinte aux personnes",
+        "expression": "expression publique",
+        "autre": "autre domaine"
+      },
+      "nature": {
+        "decision": "décision de justice",
+        "communique_officiel": "communiqué officiel",
+        "presse": "presse"
+      },
+      "field": {
+        "stage": "Stade",
+        "court": "Juridiction",
+        "date": "Date",
+        "domain": "Domaine",
+        "sentence": "Peine",
+        "announcement": "Annonce officielle",
+        "supported": "Personne soutenue",
+        "conviction": "Condamnation de cette personne",
+        "sources": "Sources",
+        "verifiedAt": "Vérifié le"
+      },
+      "announcement": {
+        "parquet": "par le parquet, le {date}",
+        "juridiction": "par la juridiction, le {date}"
+      },
+      "quote": "Propos du candidat, le {date}",
+      "newTab": "(nouvel onglet)"
     }
   },
   "methodology": {
@@ -281,7 +363,34 @@
       "bandBelow": "{label} : moins de {max} %",
       "examplesTitle": "Exemples chiffrés",
       "exampleA": "Exemple A — un sujet clé (économie, deux questions) et un autre thème (santé). Accords 1/2 et 0 sur l’économie, 1 sur la santé ; la quatrième question, à position inconnue, est exclue. Économie {economie} %, santé non calculable (une seule question exploitable), score global {global} %, couverture {coverage} %, bande « {band} ».",
-      "exampleB": "Exemple B — un sujet clé à accord nul, deux autres thèmes à accord parfait. Score pondéré {weighted} %, score sur les sujets clés {priority} %, score global {global} % : le plafond s’applique, bande « {band} »."
+      "exampleB": "Exemple B — un sujet clé à accord nul, deux autres thèmes à accord parfait. Score pondéré {weighted} %, score sur les sujets clés {priority} %, score global {global} % : le plafond s’applique, bande « {band} ».",
+      "radarTitle": "Lire un radar",
+      "radar": "Le radar dessine les scores de thème déjà calculés, sans rien y ajouter. Chaque axe est un thème : 0 % au centre, 100 % au bord. Les sujets clés sont marqués d’une étoile. En mode court, les axes sont vos sujets clés et une ligne « autres thèmes ».",
+      "radarLimits": "Un thème non calculable porte la mention « données insuffisantes » : il n’a pas de point et n’est jamais dessiné à 0 %. L’aire du dessin dépend de l’ordre des thèmes : seules les valeurs sur les axes se comparent. Avec moins de {min} thèmes calculables, seules les barres sont affichées."
+    },
+    "exemplarity": {
+      "title": "Exemplarité",
+      "intro": "Cette rubrique présente le parcours judiciaire des candidats et leurs soutiens publics à des personnes condamnées. Elle est séparée de la proximité politique : elle n’entre ni dans les scores, ni dans le classement, ni dans les radars, et n’affiche aucun total.",
+      "categoriesTitle": "Faits retenus",
+      "categories": {
+        "condamnation_definitive": "{label} ({strength}) : condamnation pénale personnelle du candidat, sans recours possible.",
+        "procedure_en_cours": "{label} ({strength}) : enquête ou information judiciaire annoncée officiellement et visant le candidat, mise en examen, renvoi devant une juridiction de jugement, condamnation non définitive.",
+        "soutien_condamne": "{label} ({strength}) : soutien public, personnel et daté du candidat à une personne condamnée définitivement, sur les faits de la condamnation."
+      },
+      "presumption": "Toute personne visée par une procédure en cours est présumée innocente : la mention figure à côté de chaque procédure, avec son stade exact.",
+      "sourcesTitle": "Sources admises et refusées",
+      "sources": "Un fait repose sur une décision de justice, sur un communiqué du parquet ou de la juridiction, ou sur au moins deux médias différents qui rapportent l’acte. Une enquête doit avoir été annoncée officiellement.",
+      "refused": "Sont refusés : une rumeur, une opinion, une enquête de presse sans acte judiciaire, une procédure visant un parti ou un proche sans condamnation personnelle du candidat.",
+      "removalTitle": "Retrait",
+      "removal": "Une procédure close par une relaxe, un acquittement, un non-lieu, un classement ou une prescription n’est plus affichée à partir de la version suivante. Une condamnation amnistiée, réhabilitée ou effacée n’est jamais enregistrée. Un ancien lien affiche toujours les faits de la version actuelle.",
+      "sameRule": "La même recherche est menée et datée pour chaque candidat, y compris quand elle ne trouve rien.",
+      "criteriaTitle": "Rapprochement avec vos exigences",
+      "criteria": "Chaque question d’Exemplarité vise des catégories et des domaines de faits précis. Si votre réponse exprime une exigence, les faits qui en relèvent apparaissent sous cette exigence, candidat par candidat, sans note ni classement.",
+      "examplesTitle": "Exemples fictifs",
+      "example": "Question {polarity, select, plus {favorable} other {contraire}} à l’exigence « {principle} », réponse « {answer} » : {outcome}",
+      "exampleRequirement": "exigence jugée {intensity, select, 2 {très importante} other {importante}}. {matches}",
+      "exampleNone": "aucune exigence exprimée ; seuls les faits sont affichés.",
+      "exampleMatch": "{name} : {count, plural, =0 {aucun fait relevé pour ce critère} one {# fait relève du critère} other {# faits relèvent du critère}}."
     }
   },
   "questionnaire": {
@@ -340,6 +449,19 @@
       },
       "back": "Revenir aux questions",
       "results": "Voir mes résultats"
+    },
+    "exemplarity": {
+      "title": "Questions d’Exemplarité (facultatif)",
+      "intro": "{count, plural, one {# question} other {# questions}} sur vos exigences envers les responsables politiques condamnés, visés par une procédure judiciaire ou soutenant une personne condamnée.",
+      "outsideScore": "Vos réponses ne changent ni le classement ni les scores. Elles figurent, comme les autres, dans le lien de vos résultats.",
+      "answer": "Répondre",
+      "resume": "Continuer",
+      "review": "Revoir mes réponses",
+      "done": "{count, plural, one {# réponse donnée} other {# réponses données}} sur {total}.",
+      "theme": "Exemplarité",
+      "progress": "Exemplarité, facultatif : question {n} sur {total}",
+      "hint": "Ces questions n’entrent pas dans le calcul de proximité. « Passer » n’exprime aucune exigence.",
+      "results": "Voir mes résultats"
     }
   },
   "results": {
@@ -383,10 +505,10 @@
       "detailTitle": "Détail par question",
       "detailIntro": "Ouvrez un thème pour voir la position de chaque candidat, sa source, et signaler une erreur.",
       "title": "Comparaison",
-      "intro": "Sélectionnez de 2 à 3 candidats avec « Comparer », puis ouvrez la comparaison.",
-      "selected": "{count, plural, =0 {Aucun candidat sélectionné} one {# candidat sélectionné} other {# candidats sélectionnés}} sur 3",
+      "intro": "Sélectionnez de 2 à 4 candidats avec « Comparer », puis ouvrez la comparaison.",
+      "selected": "{count, plural, =0 {Aucun candidat sélectionné} one {# candidat sélectionné} other {# candidats sélectionnés}} sur 4",
       "action": "Comparer ({count})",
-      "limit": "Trois candidats au plus : retirez-en un pour en ajouter un autre.",
+      "limit": "Quatre candidats au plus : retirez-en un pour en ajouter un autre.",
       "added": "{name} ajouté à la comparaison.",
       "removed": "{name} retiré de la comparaison.",
       "back": "Retour au classement"
@@ -448,6 +570,10 @@
       "title": "Les données n’ont pas pu être chargées",
       "body": "Vérifiez votre connexion puis réessayez. Aucun résultat n’est affiché tant que les données ne sont pas disponibles.",
       "retry": "Réessayer"
+    },
+    "radar": {
+      "rankingTitle": "{count, plural, one {Votre proximité avec le premier candidat} other {Votre proximité avec les # premiers candidats}}",
+      "rankingIntro": "Pour voir d’autres candidats, ouvrez leur fiche ou comparez-en jusqu’à quatre."
     }
   },
   "glossary": {

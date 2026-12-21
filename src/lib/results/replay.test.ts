@@ -1,8 +1,9 @@
 // @vitest-environment node
-// SC-006, FR-013 (006), R8 ; SC-003 (009) : les liens de partage v1 à v4, figés avant la publication de la
-// version suivante, sont rejoués par le chemin réel (`loadResults` : version choisie par
+// SC-006, FR-013 (006), R8 ; SC-003 (009) ; 011 T003 : les liens de partage v1 à v7, figés avant la
+// publication de la version suivante (v5 et v6 : produits après coup, identiques à ceux du code de
+// leur commit de publication), sont rejoués par le chemin réel (`loadResults` : version choisie par
 // l'en-tête du fragment, jeu lu dans `public/data/versions/` sur le disque) et donnent le même
-// résultat. Les règles de sélection de 007 et 009 ne doivent jamais les modifier.
+// résultat. Les règles de sélection de 007, 009, 013 et 011 ne doivent jamais les modifier.
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { afterEach, describe, expect, it } from 'vitest';
@@ -21,6 +22,9 @@ const VERSIONS = [
   { version: 2, themes: 18 },
   { version: 3, themes: 18 },
   { version: 4, themes: 18 },
+  { version: 5, themes: 18 },
+  { version: 6, themes: 18 },
+  { version: 7, themes: 18 },
 ] as const;
 
 afterEach(() => clearDatasetCache());

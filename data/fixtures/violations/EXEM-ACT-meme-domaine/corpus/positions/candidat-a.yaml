@@ -1,0 +1,73 @@
+- question: economie-q01
+  value: 1
+  evidence: programme
+  sources:
+    - candidat-a-programme-2027
+  quote: Nous revaloriserons le SMIC de 10 % dès l'été 2027.
+  quoteSource: candidat-a-programme-2027
+  justification: Hausse chiffrée et ponctuelle.
+  status: reviewed
+  provenance:
+    kind: manual
+  author: adrien
+  authoredAt: 2026-11-08
+  reviewer: relecteur-1
+  reviewedAt: 2026-11-09
+  reviewedHash: sha256:edc9e42aa747b44f9e69bb993da1411e098626483b56030ed7913bc22f6f4f86
+- question: economie-q02
+  value: -1
+  evidence: programme
+  sources:
+    - candidat-a-programme-2027
+  quote: Nous réduirons les impôts de production des entreprises industrielles.
+  quoteSource: candidat-a-programme-2027
+  justification: Baisse ciblée d'impôts.
+  status: reviewed
+  provenance:
+    kind: manual
+  author: adrien
+  authoredAt: 2026-11-08
+  reviewer: relecteur-1
+  reviewedAt: 2026-11-09
+  reviewedHash: sha256:f96f535dfecfed9cabffbb66cc0394206ca66310b3ba51739973b28fa2d29cdd
+- question: economie-q03
+  value: 2
+  evidence: programme
+  sources:
+    - candidat-a-programme-2027
+  quote: Programme 2027.
+  quoteSource: candidat-a-programme-2027
+  justification: Brouillon non relu.
+  status: draft
+  provenance:
+    kind: manual
+  author: adrien
+  authoredAt: 2026-11-08
+- question: sante-q01
+  value: 1
+  evidence: programme
+  sources:
+    - candidat-a-programme-2027
+    - candidat-a-declaration-candidature
+  quote: L'hôpital public recevra cinq milliards d'euros supplémentaires par an.
+  quoteSource: candidat-a-programme-2027
+  justification: "Le programme renforce le public, la déclaration ouvre au privé : sources contradictoires."
+  status: contested
+  provenance:
+    kind: manual
+  author: adrien
+  authoredAt: 2026-11-08
+- question: sante-q02
+  value: unknown
+  sources:
+    - candidat-a-programme-2027
+    - candidat-a-declaration-candidature
+  justification: Aucune prise de position trouvée dans les sources consultées.
+  status: reviewed
+  provenance:
+    kind: manual
+  author: adrien
+  authoredAt: 2026-11-08
+  reviewer: relecteur-1
+  reviewedAt: 2026-11-09
+  reviewedHash: sha256:00c1b9107c6d9f6ac9faf09e6c1bcb3c0574d36fa3113e6d63066b6f9850b241

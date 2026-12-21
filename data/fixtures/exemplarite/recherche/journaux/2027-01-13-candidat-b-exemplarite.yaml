@@ -1,0 +1,23 @@
+# Journal fictif (011).
+id: 2027-01-13-candidat-b-exemplarite
+mode: PERSONALITY
+author: adrien
+request: Mission fictive de la fixture Exemplarité.
+startedAt: 2027-01-13
+completedAt: 2027-01-13
+state: completed
+scope:
+  personalities: [candidat-b]
+  themes: [exemplarite]
+  questions: []
+queries:
+  - { at: 2027-01-13, query: requête fictive 1, category: GOVERNMENT }
+  - { at: 2027-01-13, query: requête fictive 2, category: NATIONAL_MEDIA }
+  - { at: 2027-01-13, query: requête fictive 3, category: PRESS_AGENCIES }
+  - { at: 2027-01-13, query: requête fictive 4, category: GOVERNMENT }
+  - { at: 2027-01-13, query: requête fictive 5, category: NATIONAL_MEDIA }
+categoriesExplored: [GOVERNMENT, NATIONAL_MEDIA, PRESS_AGENCIES]
+exhaustive: false
+sourcesConsulted: []
+gaps:
+  - { kind: NOT_FOUND, personality: candidat-b, theme: exemplarite, note: Aucun acte fictif relevé. }

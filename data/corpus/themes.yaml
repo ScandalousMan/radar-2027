@@ -165,3 +165,11 @@
       positive: Autonomie de l'élève et diversité des pédagogies
   order: 17
   status: active
+# Exemplarité (spec 011) : publié à part, jamais dans le score, les quotas ni le radar. Reste `draft`
+# jusqu'à la relecture juridique externe et à la campagne de recherche (T068, T071).
+- id: exemplarite
+  kind: exemplarite
+  label: Exemplarité
+  description: Parcours judiciaire des candidats et soutiens publics à des personnes condamnées ; jamais pris en compte dans le score.
+  order: 18
+  status: draft

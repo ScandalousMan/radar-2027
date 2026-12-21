@@ -57,8 +57,8 @@ export function acceptAffirmation(paths: DataPaths, opts: AcceptOptions): { posi
   if (!isScaleValue(value)) usage(`Valeur hors échelle : ${value}.`);
   const source = sourceIndex(corpus).get(a.source);
   if (!source) fail(`Source inconnue : ${a.source}.`);
-  const evidence = opts.evidence ? EvidenceKindSchema.safeParse(opts.evidence) : { success: true as const, data: source.kind };
-  if (!evidence.success) usage(`Niveau de preuve inconnu : ${opts.evidence}.`);
+  const evidence = EvidenceKindSchema.safeParse(opts.evidence ?? source.kind);
+  if (!evidence.success) usage(`Niveau de preuve inconnu : ${opts.evidence ?? source.kind}.`);
   const posFile = join(paths.corpusDir, 'positions', `${found.candidate}.yaml`);
   const positions = existsSync(posFile) ? ((readYamlRaw(posFile) as Record<string, unknown>[] | null) ?? []) : [];
   const id = positionId(found.candidate, question);

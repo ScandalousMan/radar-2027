@@ -1,5 +1,6 @@
 // Construction des jeux publiés (FR-036 à FR-038, R10) : seules les positions connues
 // (relues, sourcées, citation retrouvée) y entrent ; aucun contributeur, aucune citation dans main.
+// 011 : règles 5 et bloc d'Exemplarité si le thème est actif avec assez de questions, règles 4 sinon.
 // 009 : seule la banque active (R4) est publiée, en règles de sélection 4 (013), avec sa couverture.
 import {
   CandidateDetailSchema,
@@ -14,10 +15,11 @@ import {
 } from '@/core/dataset';
 import { allPositions, allQuestions } from '../corpus';
 import { isKnown, isScaleValue, sourceIndex } from '../positions';
-import type { Corpus, Position } from '../schema';
+import { EvidenceKindSchema, type Corpus, type Position, type Research } from '../schema';
 import type { SourceCache } from '../rules/types';
 import { DEFAULT_THRESHOLDS } from '../schema';
 import { computeActiveBank, type ActiveBank } from './active-bank';
+import { buildExemplarity } from './exemplarity';
 
 export type BuildOptions = {
   version: number;
@@ -26,6 +28,8 @@ export type BuildOptions = {
   /** Banque active déjà calculée (sinon calculée ici, avec `minCoverage`). */
   activeBank?: ActiveBank;
   minCoverage?: number;
+  /** Journaux de recherche : dates de vérification du bloc d'Exemplarité (011). */
+  research?: Research;
 };
 
 function activeBankOf(corpus: Corpus, options: BuildOptions): ActiveBank {
@@ -64,10 +68,11 @@ export function buildMain(corpus: Corpus, options: BuildOptions): MainDataset {
     });
   }
 
+  const exemplarity = buildExemplarity(corpus, options.research);
   const main: MainDataset = {
     version: options.version,
     publishedAt: options.publishedAt,
-    selectionRules: 4,
+    selectionRules: exemplarity ? 5 : 4,
     minQuestionCoverage: bank.k,
     themes: [...corpus.themes]
       .filter((t) => t.status === 'active')
@@ -101,6 +106,7 @@ export function buildMain(corpus: Corpus, options: BuildOptions): MainDataset {
       evidenceLevels: governance.evidenceLevels.map((c) => ({ ...c })),
       reportIssueUrl: governance.reportIssueUrl,
     },
+    ...(exemplarity ? { exemplarity } : {}),
   };
   return MainDatasetSchema.parse(main);
 }
@@ -130,7 +136,7 @@ export function buildDetail(corpus: Corpus, candidateId: string, options: BuildO
       sources[id] = {
         url: s.url,
         title: s.title,
-        kind: s.kind,
+        kind: EvidenceKindSchema.parse(s.kind),
         publishedAt: { date: s.publishedAt.date, precision: s.publishedAt.precision },
         accessedAt: s.accessedAt,
         ...(s.archiveUrl ? { archiveUrl: s.archiveUrl } : {}),

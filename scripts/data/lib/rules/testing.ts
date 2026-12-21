@@ -19,6 +19,24 @@ export function minimalContext(options: { cache?: boolean } = {}): RuleContext {
   };
 }
 
+export const EXEMPLARITY_DIR = join(process.cwd(), 'data', 'fixtures', 'exemplarite');
+
+/** Fixture fictive de l'Exemplarité (011) : thème actif, 6 questions, éléments de « Candidat A », revue et journaux. */
+export function exemplarityContext(): RuleContext & { research: NonNullable<RuleContext['research']> } {
+  const { corpus, violations } = loadCorpus(join(EXEMPLARITY_DIR, 'corpus'));
+  const loaded = loadResearch(join(EXEMPLARITY_DIR, 'recherche'));
+  const faults = [...violations, ...loaded.violations];
+  if (faults.length > 0) throw new Error(`fixture Exemplarité invalide : ${JSON.stringify(faults)}`);
+  return { corpus, cache: openCache(join(EXEMPLARITY_DIR, 'cache')), thresholds: corpus.governance?.thresholds ?? DEFAULT_THRESHOLDS, research: loaded.research };
+}
+
+/** Élément de la fixture Exemplarité par numéro (mutable par le test). */
+export function elementOf(ctx: RuleContext, n: number) {
+  const found = ctx.corpus.exemplarity.elements.get('candidat-a')?.find((e) => e.id === `candidat-a-exe-${String(n).padStart(3, '0')}`);
+  if (!found) throw new Error(`élément ${n} absent`);
+  return found;
+}
+
 /** Identifiants des éléments désignés par une règle (violations et avertissements). */
 export function ids(rule: Rule, ctx: RuleContext, severity: 'error' | 'warning' = 'error'): string[] {
   return rule

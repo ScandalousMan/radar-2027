@@ -9,7 +9,7 @@
 // La neutralité d'une définition relève de la relecture du propriétaire, pas de cette règle.
 import { MAX_DEFINITION_LENGTH } from '@/core/dataset';
 import { annotate, compileGlossary, normalizeForm } from '@/lib/glossary/annotate';
-import { allQuestions } from '../corpus';
+import { everyQuestion } from '../corpus';
 import { buildPublishedGlossary, parsePublishedGlossary, sameGlossaryContent } from '../glossary';
 import { violation, warning, type Rule, type Violation } from './types';
 
@@ -94,7 +94,7 @@ export const GLOSS: Rule = {
     // Terme relu absent des énoncés des questions actives du corpus (repérage R10).
     const index = compileGlossary(entries);
     const found = new Set<string>();
-    for (const { question } of allQuestions(corpus)) {
+    for (const { question } of everyQuestion(corpus)) {
       if (question.status !== 'active') continue;
       for (const segment of annotate(question.text, index)) if (segment.kind === 'term') found.add(segment.termId);
     }

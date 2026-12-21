@@ -1,6 +1,6 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
-import { minimalMainDataset, minimalMainDatasetV2, minimalMainDatasetV3 } from './fixture';
+import { minimalMainDataset, minimalMainDatasetV2, minimalMainDatasetV3, minimalMainDatasetV5 } from './fixture';
 import { CandidateDetailSchema, MainDatasetSchema, VersionRegistrySchema } from './schema';
 import type { MainDataset } from './types';
 
@@ -91,6 +91,46 @@ describe('MainDatasetSchema, règles de sélection 3 (009)', () => {
     const ds = minimalMainDatasetV3();
     mutate(ds);
     expect(ok(ds)).toBe(false);
+  });
+});
+
+describe('MainDatasetSchema, règles 5 et Exemplarité (011 T045)', () => {
+  it('accepte les règles 5 avec bloc, y compris un candidat sans fait relevé', () => {
+    expect(MainDatasetSchema.safeParse(minimalMainDatasetV5()).error).toBeUndefined();
+  });
+
+  it.each<[string, (ds: MainDataset) => void]>([
+    ['règles 5 sans bloc', (ds) => delete ds.exemplarity],
+    ['bloc en règles 4', (ds) => (ds.selectionRules = 4)],
+    ['règles 5 sans minQuestionCoverage', (ds) => delete ds.minQuestionCoverage],
+    ['moins de 6 questions', (ds) => ds.exemplarity!.questions.pop()],
+    ['question en double', (ds) => (ds.exemplarity!.questions[1]!.id = ds.exemplarity!.questions[0]!.id)],
+    ['question aussi politique', (ds) => (ds.exemplarity!.questions[0]!.id = ds.questions[0]!.id)],
+    ['critère sans catégorie', (ds) => (ds.exemplarity!.questions[0]!.criterion.categories = [])],
+    ['critère sans domaine', (ds) => (ds.exemplarity!.questions[0]!.criterion.domains = [])],
+    ['candidat non inclus', (ds) => (ds.exemplarity!.elements['candidat-c'] = [])],
+    ['candidat sans éléments déclarés', (ds) => delete ds.exemplarity!.elements['candidat-b']],
+    ['candidat sans date de vérification', (ds) => delete ds.exemplarity!.checkedAt['candidat-b']],
+    ['source absente du bloc', (ds) => (ds.exemplarity!.sources = {})],
+    ['procédure au stade d’une condamnation définitive', (ds) => (ds.exemplarity!.elements['candidat-a']![0]!.stage = 'condamnation_definitive')],
+    ['procédure sans stade', (ds) => delete ds.exemplarity!.elements['candidat-a']![0]!.stage],
+    ['soutien sans support', (ds) => Object.assign(ds.exemplarity!.elements['candidat-a']![0]!, { category: 'soutien_condamne', stage: undefined })],
+    ['élément clos (outcome)', (ds) => Object.assign(ds.exemplarity!.elements['candidat-a']![0]!, { outcome: 'relaxe' })],
+    ['force publiée', (ds) => Object.assign(ds.exemplarity!.elements['candidat-a']![0]!, { strength: 'faible' })],
+    ['thème exemplarite parmi les thèmes politiques', (ds) => ds.themes.push({ ...ds.themes[0]!, id: 'exemplarite', order: 2 })],
+  ])('rejette : %s', (_, mutate) => {
+    const ds = minimalMainDatasetV5();
+    mutate(ds);
+    expect(ok(ds)).toBe(false);
+  });
+
+  it('les versions 1 à 7 publiées restent acceptées, sans bloc', async () => {
+    const { readFileSync } = await import('node:fs');
+    for (let v = 1; v <= 7; v++) {
+      const parsed = MainDatasetSchema.safeParse(JSON.parse(readFileSync(`public/data/versions/${v}/main.json`, 'utf8')));
+      expect(parsed.error, `v${v}`).toBeUndefined();
+      expect(parsed.data!.exemplarity).toBeUndefined();
+    }
   });
 });
 

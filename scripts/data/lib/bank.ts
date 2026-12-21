@@ -1,6 +1,6 @@
 // Version de banque construite depuis le corpus (thèmes et questions actifs), sans positions.
 // Sert aux règles qui ont besoin du domaine (AXIS-DIM : quotas de 003 FR-021).
-import type { BankQuestion, BankTheme, BankVersion } from '@/core/bank';
+import { NO_EXEMPLARITY, type BankQuestion, type BankTheme, type BankVersion } from '@/core/bank';
 import type { Corpus } from './schema';
 
 /** Thèmes actifs triés par `order`, questions actives dont le thème principal est actif. */
@@ -22,5 +22,5 @@ export function bankFromCorpus(corpus: Corpus): BankVersion {
     questions.push(question);
     questionById.set(q.id, question);
   }
-  return { version: 0, publishedAt: '', selectionRules: 2, minQuestionCoverage: null, themes, themeIndexById, questions, questionById, candidates: [], positions: new Map() };
+  return { version: 0, publishedAt: '', selectionRules: 2, minQuestionCoverage: null, themes, themeIndexById, questions, questionById, candidates: [], positions: new Map(), exemplarity: NO_EXEMPLARITY };
 }

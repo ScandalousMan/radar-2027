@@ -8,7 +8,7 @@
 // sélection est celui qui a servi à publier la version n.
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { bankFromDataset, encodeFragment, selectQuestions, type Answer, type MainDataset, type Mode, type ResultState } from '@/core';
+import { bankFromDataset, encodeFragment, selectionSize, selectQuestions, type Answer, type MainDataset, type Mode, type ResultState } from '@/core';
 import { loadResults } from '@/lib/results/load';
 import { diskFetcher, snapshotBoard } from '@/lib/results/replay-snapshot';
 
@@ -68,7 +68,7 @@ async function main() {
     while (priorities.length < count) priorities.push(pool.splice(Math.floor(next() * pool.length), 1)[0]!);
     priorities.sort();
     const palette = PALETTES[i % PALETTES.length]!;
-    const n = selectQuestions(bank, mode, priorities).items.length;
+    const n = selectionSize(selectQuestions(bank, mode, priorities));
     const answers = Array.from({ length: n }, () => palette[Math.floor(next() * palette.length)]!);
     // Cas 19 : uniquement « sans avis » (aucune réponse numérique).
     const state: ResultState = { bankVersion: version, mode, priorities, answers: i === 19 ? answers.map(() => 'skipped' as const) : answers };

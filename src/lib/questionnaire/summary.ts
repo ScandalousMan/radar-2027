@@ -2,6 +2,7 @@
 // FR-027 à FR-030 : comptes par sujet clé, seuil de fiabilité du cœur, état complet transmis
 // dans le fragment par le codec de la 003. Aucun calcul de score ici.
 import { encodeFragment, MIN_THEME_QUESTIONS, normalizePriorities, type ResultState, type Selection } from '@/core';
+import { politicalCount } from './reducer';
 import type { Draft, EndSummary, QuestionnaireBank, ThemeSummary } from './types';
 
 export function summarize(draft: Draft, bank: QuestionnaireBank, selection: Selection): EndSummary {
@@ -20,11 +21,14 @@ export function summarize(draft: Draft, bank: QuestionnaireBank, selection: Sele
     });
     return { themeId: id, label: bank.themes[index]!.label, answered, skipped, unanswered, reliable: answered >= MIN_THEME_QUESTIONS };
   });
+  const political = draft.answers.slice(0, politicalCount(draft));
+  const block = draft.answers.slice(political.length);
   return {
     themes,
     warning: themes.some((t) => !t.reliable),
-    totalAnswered: draft.answers.filter((a) => typeof a === 'number').length,
-    totalSkipped: draft.answers.filter((a) => a === 'skipped').length,
+    totalAnswered: political.filter((a) => typeof a === 'number').length,
+    totalSkipped: political.filter((a) => a === 'skipped').length,
+    exemplarity: block.length > 0 ? { total: block.length, given: block.filter((a) => a !== 'unanswered').length } : null,
   };
 }
 
