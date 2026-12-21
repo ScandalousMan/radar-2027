@@ -278,6 +278,8 @@ Règles :
   nominatif de la personnalité donne `PERSONAL_ACTION` avec `actionScope`. **Ni l'un ni l'autre ne
   prouve que la personnalité partage l'argumentaire associé** : n'en déduire aucune motivation
   individuelle.
+- **Trouver un vote nominatif** : `pnpm data:votes search --candidate <id> --term <texte>` (spec 014) ; c'est une
+  piste, la page officielle du scrutin reste à ouvrir. Vote seul : position plafonnée à ±1.
 - Une décision **gouvernementale** ne démontre pas que chaque ministre l'a personnellement défendue.
 - Une signature, un vote ou un amendement peuvent être des preuves, mais leur **signification est
   décrite précisément** (texte, article, lecture, résultat), après lecture du texte et du contexte

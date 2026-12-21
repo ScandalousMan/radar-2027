@@ -29,6 +29,7 @@
     "data:publish": "tsx scripts/data/publish.ts",
     "data:costs": "tsx scripts/data/costs.ts",
     "data:gaps": "tsx scripts/data/gaps.ts",
+    "data:votes": "tsx scripts/data/votes.ts",
     "data:core": "tsx scripts/data/core.ts",
     "data:glossary": "tsx scripts/data/glossary.ts",
     "build:e2e": "NEXT_PUBLIC_MEASURE_HOSTS=localhost NEXT_PUBLIC_MEASURE_WEBSITE_ID=00000000-0000-0000-0000-000000000000 next build",

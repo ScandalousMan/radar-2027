@@ -160,6 +160,13 @@ renseignées.
   `draft` transcrites en session par l'agent depuis les preuves primaires (jamais `data:extract`)
   → relecture par le propriétaire (`pnpm data:review`) → publication. PR de données distincte.
 
+## Votes à l'Assemblée nationale (spec 014)
+
+- **`pnpm data:votes fetch`** télécharge les archives officielles des scrutins (15e à 17e législatures, 52 Mo) dans `.cache/scrutins/`, jamais versionné.
+- **`pnpm data:votes search --candidate <id> --term <texte>`** (répétable, `--whole` pour les seuls textes entiers) liste les votes nominatifs d'un candidat qui porte un `assembleeId` dans `candidates.yaml`.
+- Le résultat est une **liste de pistes**. Ouvrir la page du scrutin et le texte visé avant toute position ; le vote doit porter sur la mesure même de la question.
+- Une position fondée sur des votes seuls est plafonnée à **±1** ; une abstention seule n'en donne aucune ; le vote du groupe n'en donne jamais.
+
 ## Glossaire (spec 009)
 
 `corpus/glossaire.yaml` définit les termes techniques des énoncés (sigles, dispositifs, procédures,
