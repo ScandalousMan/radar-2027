@@ -1,5 +1,5 @@
 // Jeu publié minimal pour les tests (non importé par l'application).
-import type { MainDataset } from './types';
+import type { MainDataset, PublishedExemplarity } from './types';
 
 export function minimalMainDataset(): MainDataset {
   return {
@@ -51,5 +51,54 @@ export function minimalMainDatasetV3(): MainDataset {
     selectionRules: 3,
     minQuestionCoverage: 1,
     questions: base.questions.map((q, i) => ({ ...q, coverage: Object.values(base.positions).filter((row) => row[i] != null).length })),
+  };
+}
+
+/** Bloc d'Exemplarité fictif (011) : aucune personne réelle, un candidat en procédure, un sans fait relevé. */
+export function minimalExemplarity(): PublishedExemplarity {
+  const question = (n: number, polarity: '+' | '-') => ({
+    id: `exemplarite-q${n}`,
+    text: `Énoncé d’exemplarité ${n}.`,
+    principle: `le principe fictif ${n}`,
+    polarity,
+    criterion: { categories: ['procedure_en_cours' as const], domains: 'all' as const },
+  });
+  return {
+    label: 'Exemplarité',
+    description: 'Bloc fictif.',
+    questions: [question(1, '+'), question(2, '-'), question(3, '+'), question(4, '-'), question(5, '+'), question(6, '-')],
+    elements: {
+      'candidat-a': [
+        {
+          id: 'candidat-a-exe-001',
+          category: 'procedure_en_cours',
+          stage: 'mise_en_examen',
+          domain: 'probite',
+          qualification: 'qualification fictive',
+          court: 'Juridiction fictive',
+          date: { date: '2026-05-14', precision: 'day' },
+          sources: [{ source: 'communique-fictif', nature: 'communique_officiel' }],
+          verifiedAt: '2027-01-12',
+        },
+      ],
+      'candidat-b': [],
+    },
+    checkedAt: { 'candidat-a': '2027-01-12', 'candidat-b': '2027-01-12' },
+    sources: { 'communique-fictif': { url: 'https://exemple.fr/communique-fictif', title: 'Communiqué fictif', publishedAt: { date: '2026-05-14', precision: 'day' }, accessedAt: '2027-01-12' } },
+  };
+}
+
+/** Jeu minimal en règles 5 (011) : règles 4 avec deux candidats fictifs et le bloc d'Exemplarité. */
+export function minimalMainDatasetV5(): MainDataset {
+  const base = minimalMainDatasetV3();
+  return {
+    ...base,
+    selectionRules: 5,
+    candidates: [
+      { id: 'candidat-a', name: 'Candidat A', party: 'Parti fictif', status: 'declared', coverage: 0.5 },
+      { id: 'candidat-b', name: 'Candidat B', party: 'Parti fictif', status: 'declared', coverage: 0 },
+    ],
+    positions: { 'candidat-a': base.positions['dupont']!, 'candidat-b': base.positions['martin']! },
+    exemplarity: minimalExemplarity(),
   };
 }

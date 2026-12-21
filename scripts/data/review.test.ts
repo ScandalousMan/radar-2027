@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { parse } from 'yaml';
 import { resolvePaths } from './lib/cli';
-import { reviewPosition } from './review';
+import { ELEMENT_REMINDER, reviewElement, reviewPosition } from './review';
 import { validate } from './validate';
 
 async function tempFixture() {
@@ -86,5 +86,54 @@ describe('data:review', () => {
     expect(() => reviewPosition(paths, { candidate: 'dupont', question: 'sante-q01', by: 'relecteur-1', contest: true })).toThrow(/déjà contestée/);
     const r = reviewPosition(paths, { candidate: 'dupont', question: 'sante-q01', by: 'relecteur-1' });
     expect(r.status).toBe('reviewed');
+  });
+});
+
+describe('data:review, éléments d’Exemplarité (011 T058)', () => {
+  const ID = 'candidat-a-exe-005';
+  async function exemplarityFixture() {
+    const dir = await mkdtemp(join(tmpdir(), 'radar-review-exem-'));
+    await cp(join(process.cwd(), 'data', 'fixtures', 'exemplarite'), dir, { recursive: true });
+    return resolvePaths({ corpus: dir });
+  }
+  const quiet = () => {};
+
+  it('affiche l’élément, ses sources et le rappel avant de relire ; brouillon → reviewed, corpus conforme', async () => {
+    const paths = await exemplarityFixture();
+    const file = join(paths.corpusDir, 'exemplarite', 'candidat-a.yaml');
+    const before = await readFile(file, 'utf8');
+    const lines: string[] = [];
+    expect(reviewElement(paths, { candidate: 'candidat-a', element: ID, by: 'relecteur-1', date: '2027-01-14' }, (l) => lines.push(l)).status).toBe('reviewed');
+    expect(lines[0]).toContain(`${ID} : procedure_en_cours, renvoi`);
+    expect(lines).toHaveLength(4);
+    expect(lines.at(-1)).toContain(ELEMENT_REMINDER);
+    expect(ELEMENT_REMINDER).toMatch(/identité, stade actuel, absence d’amnistie/);
+    const after = await readFile(file, 'utf8');
+    const entry = (parse(after) as Record<string, unknown>[]).find((e) => e.id === ID)!;
+    expect(entry).toMatchObject({ status: 'reviewed', reviewer: 'relecteur-1', reviewedAt: '2027-01-14' });
+    // Commentaires conservés, aucun autre élément touché.
+    expect(after.split(`- id: ${ID}`)[0]).toBe(before.split(`- id: ${ID}`)[0]);
+    expect((await validate(paths)).violations).toEqual([]);
+  });
+
+  it('le rappel est affiché même si la relecture est ensuite refusée', async () => {
+    const paths = await exemplarityFixture();
+    const lines: string[] = [];
+    expect(() => reviewElement(paths, { candidate: 'candidat-a', element: ID, by: 'adrien' }, (l) => lines.push(l))).toThrow(/ne peut pas être l'auteur/);
+    expect(lines.join()).toContain(ELEMENT_REMINDER);
+  });
+
+  it('refuse : déjà relu, introuvable, contributeur inconnu, acte non attesté', async () => {
+    const paths = await exemplarityFixture();
+    const run = (element: string, by = 'relecteur-1') => () => reviewElement(paths, { candidate: 'candidat-a', element, by }, quiet);
+    expect(run('candidat-a-exe-001')).toThrow(/déjà relu/);
+    expect(run('candidat-a-exe-999')).toThrow(/introuvable/);
+    expect(run(ID, 'inconnu')).toThrow(/Contributeur inconnu/);
+    const file = join(paths.corpusDir, 'exemplarite', 'candidat-a.yaml');
+    const list = parse(await readFile(file, 'utf8')) as { sources: unknown[] }[];
+    list[4]!.sources.pop();
+    const { stringify } = await import('yaml');
+    await writeFile(file, stringify(list));
+    expect(run(ID)).toThrow(/EXEM-ACT/);
   });
 });

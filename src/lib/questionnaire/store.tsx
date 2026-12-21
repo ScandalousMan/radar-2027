@@ -4,7 +4,7 @@
 // l'exécution, présélection non persistée, brouillon persisté dès la première question,
 // synchronisation entre onglets, lien vers les résultats. Seul module où `Date` est lu.
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { BankError, normalizePriorities, selectQuestions, type Mode, type Selection } from '@/core';
+import { BankError, normalizePriorities, selectionSize, selectQuestions, type Mode, type Selection } from '@/core';
 import { isDatasetClientError, loadMain, loadRegistry } from '@/lib/dataset-client';
 import { questionnaireBankFrom, selectionsFor } from './bank-view';
 import { isChoiceValid } from './guards';
@@ -54,7 +54,8 @@ function fitsBank(draft: Draft, bank: QuestionnaireBank): boolean {
   try {
     const normalized = normalizePriorities(bank.bank, draft.priorities);
     if (normalized.some((id, i) => id !== draft.priorities[i])) return false;
-    return selectQuestions(bank.bank, draft.mode, draft.priorities).items.length === draft.answers.length;
+    const selection = selectQuestions(bank.bank, draft.mode, draft.priorities);
+    return selectionSize(selection) === draft.answers.length && selection.exemplarity.length === (draft.exemplarity ?? 0);
   } catch {
     return false;
   }

@@ -40,5 +40,16 @@ export function diffAgainstCurrent(candidate: MainDataset, current: MainDataset 
   if (!same(current.themes, candidate.themes)) out.push('thèmes modifiés');
   if (!same(current.withdrawn, candidate.withdrawn)) out.push('candidats retirés (liste) modifiée');
   if (!same(current.governance, candidate.governance)) out.push('gouvernance modifiée');
+  // Exemplarité (011) : bloc publié à part, comparé à part.
+  const ea = current.exemplarity;
+  const eb = candidate.exemplarity;
+  if (!ea !== !eb) out.push(eb ? `bloc d'Exemplarité ajouté (${eb.questions.length} questions, règles 5)` : 'bloc d\'Exemplarité retiré');
+  else if (ea && eb) {
+    if (!same([ea.label, ea.description], [eb.label, eb.description])) out.push('présentation de l\'Exemplarité modifiée');
+    if (!same(ea.questions, eb.questions)) out.push('questions d\'Exemplarité modifiées');
+    for (const { id } of candidate.candidates) if (ca.has(id) && !same(ea.elements[id], eb.elements[id])) out.push(`éléments d'Exemplarité changés pour ${id}`);
+    if (!same(ea.sources, eb.sources)) out.push('sources de l\'Exemplarité modifiées');
+    if (!same(ea.checkedAt, eb.checkedAt)) out.push('dates de vérification de l\'Exemplarité modifiées');
+  }
   return out.length ? out : null;
 }

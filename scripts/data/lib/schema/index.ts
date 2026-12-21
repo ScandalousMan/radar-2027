@@ -12,13 +12,17 @@ export * from './costs';
 export * from './glossary';
 export * from './core-bank';
 export * from './journal';
+export * from './perimetre';
+export * from './exemplarity';
 
 import type { Candidate } from './candidates';
 import type { Contributor } from './contributors';
 import type { CoreBankEntry } from './core-bank';
+import type { ExemplarityCorpus } from './exemplarity';
 import type { GlossaryEntry } from './glossary';
 import type { GovernanceFile } from './governance';
 import type { JournalEntry } from './journal';
+import type { PerimeterReview } from './perimetre';
 import type { Position } from './positions';
 import type { Question } from './questions';
 import type { Source } from './sources';
@@ -26,6 +30,7 @@ import type { Theme } from './themes';
 
 /** Corpus chargé : fichiers simples et listes regroupées par fichier (nom sans extension). */
 export type Corpus = {
+  /** Thèmes politiques ; le thème Exemplarité est dans `exemplarity` (011 R6). */
   themes: Theme[];
   contributors: Contributor[];
   candidates: Candidate[];
@@ -37,6 +42,10 @@ export type Corpus = {
   sources: Map<string, Source[]>;
   /** Fichier `positions/<candidat>.yaml` → positions. */
   positions: Map<string, Position[]>;
+  /** Thème, questions et éléments d'Exemplarité (011), hors de tout calcul politique. */
+  exemplarity: ExemplarityCorpus;
+  /** Entrées de `revues-perimetre.yaml` (011) ; vide si le fichier n'existe pas. */
+  perimeterReviews: PerimeterReview[];
   /** Termes de `glossaire.yaml` (spec 009) ; absent si le fichier n'existe pas (aucune vérification GLOSS). */
   glossary?: GlossaryEntry[];
   /** Entrées de `banque-coeur.yaml` (spec 010) ; absent si le fichier n'existe pas (aucune vérification CORE). */

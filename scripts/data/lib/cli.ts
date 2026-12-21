@@ -62,6 +62,8 @@ export type DataPaths = {
   reportsDir: string;
   /** Corpus de preuves de la recherche (spec 008) : `data/recherche` ou `<fixture>/recherche`. */
   researchDir: string;
+  /** Relectures consignées : `data/relectures` ou `<fixture>/relectures`. */
+  relecturesDir: string;
   /** `true` si les chemins désignent un dossier de fixture (`corpus/`, `published/`, `cache/`). */
   fixture: boolean;
 };
@@ -71,7 +73,7 @@ export type DataPaths = {
  * - sans `corpus` : dossiers du dépôt (`data/corpus`, `public/data`, `RADAR_SOURCE_CACHE_DIR`
  *   ou `.cache/sources`, `data/extractions`, `data/reports`) ;
  * - `corpus` désignant un dossier de fixture (qui contient `corpus/`) : `corpus/`,
- *   `published/`, `cache/`, `extractions/`, `recherche/` de ce dossier (rapports dans `data/reports`) ;
+ *   `published/`, `cache/`, `extractions/`, `recherche/`, `relectures/` de ce dossier (rapports dans `data/reports`) ;
  * - `corpus` désignant directement un dossier de corpus : ce dossier, le reste par défaut
  *   (`data/recherche` du dépôt compris).
  */
@@ -89,6 +91,7 @@ export function resolvePaths(
     extractionsDir: join(cwd, 'data', 'extractions'),
     reportsDir: join(cwd, 'data', 'reports'),
     researchDir: join(cwd, 'data', 'recherche'),
+    relecturesDir: join(cwd, 'data', 'relectures'),
     fixture: false,
   };
   if (!options.corpus) return repo;
@@ -105,6 +108,7 @@ export function resolvePaths(
       // Les rapports restent dans le dépôt (ignorés par git), jamais dans la fixture.
       reportsDir: repo.reportsDir,
       researchDir: join(dir, 'recherche'),
+      relecturesDir: join(dir, 'relectures'),
       fixture: true,
     };
   }

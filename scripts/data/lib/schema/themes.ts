@@ -13,6 +13,8 @@ export type Dimension = z.infer<typeof DimensionSchema>;
 
 export const ThemeSchema = z.strictObject({
   id: IdSchema,
+  /** Absent = `politique` ; le thème `exemplarite` (011) a son propre schéma. */
+  kind: z.literal('politique').optional(),
   label: z.string().min(1),
   description: z.string().max(300),
   axis: z.strictObject({ negative: z.string().min(1), positive: z.string().min(1) }),

@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { parse } from 'yaml';
 import { describe, expect, it } from 'vitest';
-import { GlossaryEntrySchema, GovernanceFileSchema, PositionSchema, QuestionSchema, SourceSchema, ThemeSchema } from './index';
+import { ExElementSchema, ExemplarityQuestionSchema, ExemplarityThemeSchema, GlossaryEntrySchema, GovernanceFileSchema, PerimeterReviewSchema, PerimeterReviewsFileSchema, PositionSchema, QuestionSchema, SourceSchema, ThemeSchema } from './index';
 
 const H = `sha256:${'3f1a'.repeat(16)}`;
 
@@ -407,5 +407,78 @@ describe('glossaire (spec 009)', () => {
   it('clé inconnue ou statut inconnu refusés', () => {
     expect(GlossaryEntrySchema.safeParse({ ...entry, extra: 1 }).success).toBe(false);
     expect(GlossaryEntrySchema.safeParse({ ...entry, status: 'contested' }).success).toBe(false);
+  });
+});
+
+// Spec 011 : revue de périmètre (T005, T009) et Exemplarité (T055). Exemples fictifs.
+describe('revue de périmètre (spec 011)', () => {
+  const review = {
+    id: '2027-01-10',
+    period: { from: '2026-12-06', to: '2027-01-10' },
+    author: 'claude',
+    journal: '2027-01-10-revue-perimetre',
+    items: [{ person: 'candidat-a', kind: 'uncertain', at: '2026-12-20', source: 'source-fictive', decision: { by: 'adrien', at: '2027-01-11', outcome: 'deferred', note: 'Candidature conditionnelle.' } }],
+    programmes: [{ candidate: 'candidat-a', result: 'unchanged', checkedAt: '2027-01-10' }],
+    arbitratedAt: '2027-01-11',
+    arbitratedBy: 'adrien',
+  };
+
+  it('revue arbitrée, ou proposée sans décision ni arbitrage, acceptée ; fichier = liste', () => {
+    expect(PerimeterReviewsFileSchema.safeParse([review]).error).toBeUndefined();
+    expect(PerimeterReviewSchema.safeParse({ ...review, arbitratedAt: undefined, arbitratedBy: undefined, items: [{ ...review.items[0], decision: undefined }] }).success).toBe(true);
+  });
+
+  it.each<[string, object]>([
+    ['sans period', { period: undefined }],
+    ['période inversée', { period: { from: '2027-01-10', to: '2026-12-06' } }],
+    ['décision inconnue', { items: [{ ...review.items[0], decision: { ...review.items[0]!.decision, outcome: 'peut-etre' } }] }],
+    ['élément de type inconnu', { items: [{ ...review.items[0], kind: 'rumeur' }] }],
+    ['résultat de programme inconnu', { programmes: [{ ...review.programmes[0], result: 'publie' }] }],
+    ['arbitrage sans auteur', { arbitratedBy: undefined }],
+    ['clé inconnue', { extra: 1 }],
+  ])('refuse : %s', (_, patch) => expect(PerimeterReviewSchema.safeParse({ ...review, ...patch }).success).toBe(false));
+});
+
+describe('Exemplarité (spec 011)', () => {
+  const theme = { id: 'exemplarite', kind: 'exemplarite', label: 'Exemplarité', description: 'D.', order: 18, status: 'draft' };
+
+  it('thème Exemplarité : brouillon admis, sans axe ; un thème politique garde ses états et son axe', () => {
+    expect(ExemplarityThemeSchema.safeParse(theme).success).toBe(true);
+    expect(ExemplarityThemeSchema.safeParse({ ...theme, axis: { negative: 'a', positive: 'b' } }).success).toBe(false);
+    expect(ThemeSchema.safeParse({ ...themes[0], kind: 'politique' }).success).toBe(true);
+    expect(ThemeSchema.safeParse({ ...themes[0], status: 'draft' }).success).toBe(false);
+    expect(ThemeSchema.safeParse({ ...themes[0], kind: 'exemplarite' }).success).toBe(false);
+  });
+
+  it('question : critère fermé, ni enjeu ni dimension', () => {
+    const q = { ...questions[0], themes: ['exemplarite'], principle: 'p', criterion: { categories: ['procedure_en_cours'], domains: 'all' } };
+    expect(ExemplarityQuestionSchema.safeParse(q).error).toBeUndefined();
+    expect(ExemplarityQuestionSchema.safeParse({ ...q, criterion: { categories: ['rumeur'], domains: 'all' } }).success).toBe(false);
+    expect(ExemplarityQuestionSchema.safeParse({ ...q, criterion: { categories: ['procedure_en_cours'], domains: ['inconnu'] } }).success).toBe(false);
+    expect(ExemplarityQuestionSchema.safeParse({ ...q, subject: 'x' }).success).toBe(false);
+    expect(QuestionSchema.safeParse(q).success).toBe(false);
+  });
+
+  it('élément : listes fermées, force jamais saisie ; source fait_judiciaire admise au registre', () => {
+    const e = {
+      id: 'candidat-a-exe-001',
+      candidate: 'candidat-a',
+      category: 'procedure_en_cours',
+      stage: 'renvoi',
+      domain: 'probite',
+      qualification: 'qualification fictive',
+      court: 'Juridiction fictive',
+      date: { date: '2026-05-14', precision: 'day' },
+      sources: [{ source: 'source-fictive', nature: 'decision' }],
+      status: 'draft',
+      author: 'claude',
+      authoredAt: '2027-01-12',
+      verifiedAt: '2027-01-12',
+    };
+    expect(ExElementSchema.safeParse(e).error).toBeUndefined();
+    for (const patch of [{ category: 'rumeur' }, { stage: 'soupcon' }, { outcome: 'amnistie' }, { domain: 'moral' }, { strength: 'forte' }, { verifiedAt: undefined }, { sources: [{ source: 's', nature: 'blog' }] }])
+      expect(ExElementSchema.safeParse({ ...e, ...patch }).success, JSON.stringify(patch)).toBe(false);
+    expect(SourceSchema.safeParse({ ...sources[0], kind: 'fait_judiciaire' }).success).toBe(true);
+    expect(PositionSchema.safeParse({ question: 'q', value: 1, evidence: 'fait_judiciaire', status: 'draft', provenance: { kind: 'manual' }, author: 'claude', authoredAt: '2027-01-12' }).success).toBe(false);
   });
 });

@@ -2,6 +2,7 @@
 // preuve est exactement le plus fort des sources.
 import { EVIDENCE_LEVELS } from '@/core/dataset';
 import { allPositions, positionId } from '../corpus';
+import { EvidenceKindSchema } from '../schema';
 import { quoteFound, sourceIndex, strongestEvidence } from '../positions';
 import { violation, warning, type Rule, type Violation } from './types';
 
@@ -20,7 +21,8 @@ export const FR_017: Rule = {
       if (!p.quoteSource) v('source de la citation (quoteSource) absente');
       else if (!p.sources.includes(p.quoteSource)) v(`quoteSource ${p.quoteSource} absente de sources`);
       if (!p.justification?.trim()) v('justification absente');
-      const kinds = p.sources.map((s) => index.get(s)?.kind).filter((k) => k !== undefined);
+      // Une source `fait_judiciaire` n'a pas de niveau de preuve ; sa citation par une position relève d'EXEM-ACT.
+      const kinds = p.sources.map((s) => EvidenceKindSchema.safeParse(index.get(s)?.kind).data).filter((k) => k !== undefined);
       const strongest = strongestEvidence(kinds);
       if (!p.evidence) v('niveau de preuve (evidence) absent');
       else if (strongest && p.evidence !== strongest) {

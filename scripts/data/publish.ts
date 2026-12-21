@@ -2,12 +2,13 @@
 // US3 scénario 2). 009 : banque active (R4), règles de sélection 3, rapport de couverture (R5).
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { MAX_VERSIONS } from '@/core/dataset';
+import { EXEMPLARITY_THEME_ID, MAX_VERSIONS } from '@/core/dataset';
 import { fail, info, parseCli, resolvePaths, runCli, today, usage, versionedReportsDir, warn, type DataPaths } from './lib/cli';
 import { allPositions, editYamlListItems, setYamlKeys } from './lib/corpus';
 import { isScaleValue, sourceIndex } from './lib/positions';
 import { ActiveBankError, computeActiveBank, type ActiveBank } from './lib/publish/active-bank';
 import { buildDetail, buildMain, serialize } from './lib/publish/build';
+import { refusal, runPublishChecks, type PublishCheck } from './lib/publish/checks';
 import { buildCoverageReport, writeCoverageReport, type CoverageReport } from './lib/publish/coverage-report';
 import { diffAgainstCurrent } from './lib/publish/diff';
 import { appendVersion, readRegistry } from './lib/publish/registry';
@@ -17,7 +18,14 @@ import { validate } from './validate';
 
 const HELP = 'Usage : pnpm data:publish [--next] [--dry-run] [--date <YYYY-MM-DD>] [--corpus <dossier>] [--min-coverage <k>]';
 
-export type PublishOptions = { next?: boolean; dryRun?: boolean; date?: string; minCoverage?: number };
+export type PublishOptions = {
+  next?: boolean;
+  dryRun?: boolean;
+  date?: string;
+  minCoverage?: number;
+  /** Contrôles de publication (011) ; remplaçables par les tests seulement. */
+  checks?: readonly PublishCheck[];
+};
 
 /** Résumé de la banque active et du rapport de couverture, commun aux deux issues. */
 export type CoverageSummary = { activeBank: ActiveBank; report: CoverageReport; reportFiles: string[] };
@@ -35,6 +43,10 @@ export async function publish(paths: DataPaths, opts: PublishOptions = {}): Prom
     fail(`Publication refusée : ${report.violations.length} violation(s). Lancer pnpm data:validate pour le détail.`);
   const { ctx } = report;
   const corpus = ctx.corpus;
+
+  // 011 : contrôles datés, tous exécutés avant toute écriture, y compris en simulation.
+  const refused = runPublishChecks(ctx, publishedAt, opts.checks);
+  if (refused.length > 0) fail(refusal(refused));
 
   // « Connue » exige la citation vérifiée (FR-022) : le cache doit couvrir toutes les citations relues.
   if (!ctx.cache) fail(`Publication refusée : cache des sources absent (${paths.cacheDir}).`);
@@ -60,7 +72,7 @@ export async function publish(paths: DataPaths, opts: PublishOptions = {}): Prom
     if (e instanceof ActiveBankError) fail(`Publication refusée : ${e.message}`);
     throw e;
   }
-  const build = { version, publishedAt, cache: ctx.cache, activeBank };
+  const build = { version, publishedAt, cache: ctx.cache, activeBank, research: ctx.research };
   const main = buildMain(corpus, build);
   const differences = diffAgainstCurrent(main, ctx.published?.current ?? null);
   if (!differences) fail('Rien à publier : le contenu est identique à la version courante.');
@@ -125,10 +137,12 @@ export async function publish(paths: DataPaths, opts: PublishOptions = {}): Prom
   // introducedIn (questions publiées pour la première fois) et retiredIn (questions sorties depuis la
   // version précédente parce qu'elles ne sont plus `active` au corpus). Une question mise en réserve
   // reste `active` au corpus et ne reçoit pas de retiredIn (009 FR-007).
-  const previous = new Set(ctx.published?.current?.questions.map((q) => q.id) ?? []);
-  const nowActive = new Set(main.questions.map((q) => q.id));
-  const corpusActive = new Set(activeBank.coverage.keys());
-  for (const [theme] of corpus.questions) {
+  // 011 : même suivi pour les questions du bloc d'Exemplarité.
+  const current = ctx.published?.current;
+  const previous = new Set([...(current?.questions ?? []), ...(current?.exemplarity?.questions ?? [])].map((q) => q.id));
+  const nowActive = new Set([...main.questions, ...(main.exemplarity?.questions ?? [])].map((q) => q.id));
+  const corpusActive = new Set([...activeBank.coverage.keys(), ...corpus.exemplarity.questions.filter((q) => q.status === 'active').map((q) => q.id)]);
+  for (const theme of [...corpus.questions.keys(), ...(corpus.exemplarity.questions.length > 0 ? [EXEMPLARITY_THEME_ID] : [])]) {
     const file = join(paths.corpusDir, 'questions', `${theme}.yaml`);
     // Édition sur le document YAML : commentaires de relecture et mise en forme conservés.
     editYamlListItems(file, (q) => {

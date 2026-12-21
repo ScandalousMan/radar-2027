@@ -1,12 +1,12 @@
 // FR-010 : une question active a été relue par une personne distincte de son auteur.
-import { allQuestions } from '../corpus';
+import { everyQuestion } from '../corpus';
 import { violation, type Rule, type Violation } from './types';
 
 export const FR_010: Rule = {
   code: 'FR-010',
   run({ corpus }) {
     const out: Violation[] = [];
-    for (const { question: q } of allQuestions(corpus)) {
+    for (const { question: q } of everyQuestion(corpus)) {
       if (q.status !== 'active') continue;
       const v = (message: string) => out.push(violation('FR-010', 'question', q.id, message));
       if (!q.reviewer) v('question active sans relecteur');

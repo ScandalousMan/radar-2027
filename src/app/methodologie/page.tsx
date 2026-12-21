@@ -9,6 +9,7 @@ import { Button } from '@/ui/Button';
 import { Card } from '@/ui/Card';
 import { CoverageList } from '@/ui/CoverageList';
 import { EvidenceBadge } from '@/ui/EvidenceBadge';
+import { ExemplarityRules } from './ExemplarityRules';
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations('methodology');
@@ -114,8 +115,8 @@ export default async function MethodologyPage() {
                 {t('selection.title')}
               </h2>
               <p>{t('selection.subject')}</p>
-              <p>{main.selectionRules === 4 ? t('selection.common', { short: SHORT_PER_THEME, full: QUOTA_FLOOR.full }) : t('selection.coverage', { short: QUOTA_FLOOR.short, full: QUOTA_FLOOR.full })}</p>
-              <p>{main.selectionRules === 4 ? t('coverage.common') : main.selectionRules === 3 ? t('coverage.priorities') : t('selection.priorities')}</p>
+              <p>{main.selectionRules >= 4 ? t('selection.common', { short: SHORT_PER_THEME, full: QUOTA_FLOOR.full }) : t('selection.coverage', { short: QUOTA_FLOOR.short, full: QUOTA_FLOOR.full })}</p>
+              <p>{main.selectionRules >= 4 ? t('coverage.common') : main.selectionRules === 3 ? t('coverage.priorities') : t('selection.priorities')}</p>
             </section>
           )}
 
@@ -143,6 +144,8 @@ export default async function MethodologyPage() {
               ))}
             </ul>
           </section>
+
+          {main.exemplarity ? <ExemplarityRules /> : null}
 
           <section aria-labelledby="themes" className={SECTION}>
             <h2 id="themes" className={H2}>

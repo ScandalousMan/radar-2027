@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
 import fc from 'fast-check';
-import { minimalMainDataset, minimalMainDatasetV2, minimalMainDatasetV3 } from '../dataset/fixture';
+import { minimalExemplarity, minimalMainDataset, minimalMainDatasetV2, minimalMainDatasetV3, minimalMainDatasetV5 } from '../dataset/fixture';
 import type { MainDataset } from '../dataset';
 import { StateError } from '../types';
 import { BankError, bankFromDataset, normalizePriorities } from './bank';
@@ -42,7 +42,7 @@ describe('bankFromDataset', () => {
 
   it('refuse des règles inconnues et un enjeu manquant en règles 2', () => {
     const unknown = minimalMainDatasetV2();
-    (unknown as { selectionRules: number }).selectionRules = 5;
+    (unknown as { selectionRules: number }).selectionRules = 6;
     expect(codeOf(() => bankFromDataset(unknown))).toBe('unknown-selection-rules');
     const missing = minimalMainDatasetV2();
     delete missing.questions[2]!.subject;
@@ -128,6 +128,51 @@ describe('bankFromDataset, couverture (009 R3)', () => {
       }),
       { numRuns: 200 },
     );
+  });
+});
+
+describe('bankFromDataset, Exemplarité (011, règles 5)', () => {
+  it('expose questions indexées, éléments, dates et sources ; le reste de la vue est celui des règles 4', () => {
+    const ds = minimalMainDatasetV5();
+    const bank = bankFromDataset(ds);
+    expect(bank.selectionRules).toBe(5);
+    expect(bank.exemplarity.questions.map((q) => [q.id, q.index, q.polarity])).toEqual([1, 2, 3, 4, 5, 6].map((n, i) => [`exemplarite-q${n}`, i, i % 2 === 0 ? '+' : '-']));
+    expect(bank.exemplarity.elements.get('candidat-a')!.map((e) => e.id)).toEqual(['candidat-a-exe-001']);
+    expect(bank.exemplarity.elements.get('candidat-b')).toEqual([]);
+    expect(bank.exemplarity.checkedAt.get('candidat-b')).toBe('2027-01-12');
+    expect(bank.exemplarity.sources.has('communique-fictif')).toBe(true);
+    const rules4: MainDataset = { ...ds, selectionRules: 4 };
+    delete rules4.exemplarity;
+    const before = bankFromDataset(rules4);
+    expect({ ...bank, selectionRules: 4, exemplarity: null }).toEqual({ ...before, exemplarity: null });
+    // Le bloc ne touche ni les thèmes ni les questions politiques.
+    expect(bank.themes.some((t) => t.id === 'exemplarite')).toBe(false);
+    expect(bank.questions.some((q) => q.id.startsWith('exemplarite'))).toBe(false);
+  });
+
+  it('bloc vide avant les règles 5', () => {
+    for (const ds of [minimalMainDataset(), minimalMainDatasetV2(), minimalMainDatasetV3()]) expect(bankFromDataset(ds).exemplarity.questions).toEqual([]);
+  });
+
+  it('exemplarity-mismatch : bloc sans règles 5, règles 5 sans bloc, candidat oublié', () => {
+    expect(codeOf(() => bankFromDataset({ ...minimalMainDatasetV3(), exemplarity: minimalExemplarity() }))).toBe('exemplarity-mismatch');
+    const absent = minimalMainDatasetV5();
+    delete absent.exemplarity;
+    expect(codeOf(() => bankFromDataset(absent))).toBe('exemplarity-mismatch');
+    const forgotten = minimalMainDatasetV5();
+    delete forgotten.exemplarity!.elements['candidat-b'];
+    expect(codeOf(() => bankFromDataset(forgotten))).toBe('exemplarity-mismatch');
+  });
+
+  it('exemplarity-unknown-candidate et exemplarity-bad-criterion', () => {
+    const unknown = minimalMainDatasetV5();
+    unknown.exemplarity!.elements['candidat-c'] = [];
+    expect(codeOf(() => bankFromDataset(unknown))).toBe('exemplarity-unknown-candidate');
+    for (const criterion of [{ categories: [], domains: 'all' as const }, { categories: ['procedure_en_cours' as const], domains: [] }, { categories: ['rumeur' as never], domains: 'all' as const }]) {
+      const bad = minimalMainDatasetV5();
+      bad.exemplarity!.questions[0]!.criterion = criterion;
+      expect(codeOf(() => bankFromDataset(bad))).toBe('exemplarity-bad-criterion');
+    }
   });
 });
 

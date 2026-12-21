@@ -2,7 +2,7 @@
 // Contrat d'export de `@/core` (contracts/core-api.md), consommé par les fonctionnalités 004 et 005.
 import { describe, expect, expectTypeOf, it } from 'vitest';
 import * as core from '@/core';
-import type { BankVersion, DecodeResult, DecodedHeader, Mode, ResultState, Scoreboard, Selection } from '@/core';
+import type { Answer, BankVersion, DecodeResult, DecodedHeader, ExemplarityReport, Mode, ResultState, Scoreboard, Selection } from '@/core';
 
 describe('API publique de src/core', () => {
   it('fonctions et constantes exportées', () => {
@@ -15,7 +15,9 @@ describe('API publique de src/core', () => {
     expectTypeOf(core.expectedPayloadLength).toEqualTypeOf<(selectionSize: number) => number>();
     expectTypeOf(core.normalizePriorities).toEqualTypeOf<(bank: BankVersion, ids: readonly string[]) => readonly string[]>();
 
-    for (const fn of [core.selectQuestions, core.computeQuotas, core.scoreCandidates, core.encodeFragment, core.decodeHeader, core.decodeFragment, core.bankFromDataset, core.normalizePriorities])
+    expectTypeOf(core.exemplarityReport).toEqualTypeOf<(bank: BankVersion, selection: Pick<Selection, 'items' | 'exemplarity'>, answers: readonly Answer[]) => ExemplarityReport>();
+
+    for (const fn of [core.exemplarityReport, core.selectionSize, core.selectQuestions, core.computeQuotas, core.scoreCandidates, core.encodeFragment, core.decodeHeader, core.decodeFragment, core.bankFromDataset, core.normalizePriorities])
       expect(typeof fn).toBe('function');
     expect(core.TARGET_COUNT).toEqual({ full: 100, short: 25 });
     expect([core.MIN_PRIORITIES, core.MAX_PRIORITIES]).toEqual([3, 5]);
@@ -31,5 +33,6 @@ describe('API publique de src/core', () => {
     expect('syntheticBank' in core).toBe(false);
     expect('bankPair' in core).toBe(false);
     expect('selectionOf' in core).toBe(false);
+    expect('syntheticExemplarity' in core).toBe(false);
   });
 });

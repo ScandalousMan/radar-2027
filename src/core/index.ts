@@ -6,3 +6,4 @@ export * from './bank';
 export * from './selection';
 export * from './score';
 export * from './codec';
+export * from './exemplarity';

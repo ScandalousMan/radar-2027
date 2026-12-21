@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
 import type { BankQuestion, BankVersion } from '../bank';
-import { bankFromDataset } from '../bank';
+import { bankFromDataset, NO_EXEMPLARITY } from '../bank';
 import type { MainDataset } from '../dataset';
 import { QUOTA_FLOOR, TARGET_COUNT, type Mode } from '../types';
 import { byCoverage } from './fill';
@@ -31,6 +31,7 @@ function bankOf(themeCount: number, questions: Spec, selectionRules: 2 | 3 = 2):
     questionById: new Map(qs.map((q) => [q.id, q])),
     candidates: [],
     positions: new Map(),
+    exemplarity: NO_EXEMPLARITY,
   };
 }
 

@@ -2,8 +2,8 @@
 // garantissent à la 003 les invariants du contrat : thèmes en ordre canonique, questions triées,
 // positions alignées, candidats déclarés seulement, versions contiguës.
 import { z } from 'zod';
-import type { CandidateDetail, MainDataset, VersionRegistry } from './types';
-import { MAX_THEMES, MAX_VERSIONS } from './types';
+import type { CandidateDetail, MainDataset, PublishedExemplarity, VersionRegistry } from './types';
+import { EX_CATEGORIES, EX_DOMAINS, EX_SOURCE_NATURES, EX_STAGES, EXEMPLARITY_THEME_ID, MAX_THEMES, MAX_VERSIONS, MIN_EXEMPLARITY_QUESTIONS } from './types';
 import { MAX_ACTIVE_QUESTIONS } from '../types';
 
 const Id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
@@ -32,11 +32,69 @@ export const GovernanceSchema = z.strictObject({
 
 const PositionCell = z.union([z.null(), z.tuple([Scale, Code]).readonly()]);
 
+const ExElement = z
+  .strictObject({
+    id: Id,
+    category: z.enum(EX_CATEGORIES),
+    stage: z.enum(EX_STAGES).optional(),
+    domain: z.enum(EX_DOMAINS),
+    qualification: z.string().min(1),
+    court: z.string().min(1),
+    date: DateWithPrecision,
+    sentence: z.string().min(1).optional(),
+    officialAnnouncement: z.strictObject({ by: z.enum(['parquet', 'juridiction']), at: Day }).optional(),
+    support: z
+      .strictObject({
+        quote: z.string().min(1),
+        quoteSource: Id,
+        at: Day,
+        supported: z.strictObject({ name: z.string().min(1), qualification: z.string().min(1), court: z.string().min(1), date: DateWithPrecision, source: Id }),
+      })
+      .optional(),
+    sources: z.array(z.strictObject({ source: Id, nature: z.enum(EX_SOURCE_NATURES) })).min(1),
+    verifiedAt: Day,
+  })
+  // Une procédure ne peut pas être publiée au stade d'une condamnation définitive, ni l'inverse (SC-004).
+  .refine((e) => (e.category === 'soutien_condamne' ? e.stage === undefined : e.stage !== undefined && (e.category === 'condamnation_definitive') === (e.stage === 'condamnation_definitive')), {
+    message: 'stade incohérent avec la catégorie',
+  })
+  .refine((e) => (e.category === 'soutien_condamne') === (e.support !== undefined), { message: 'support attendu pour soutien_condamne, et seulement pour lui' });
+
+/** Bloc d'Exemplarité (011) ; les renvois vers `candidates` sont vérifiés par `MainDatasetSchema`. */
+export const ExemplaritySchema: z.ZodType<PublishedExemplarity> = z
+  .strictObject({
+    label: z.string().min(1),
+    description: z.string(),
+    questions: z
+      .array(
+        z.strictObject({
+          id: Id,
+          text: z.string().min(1),
+          principle: z.string().min(1),
+          polarity: z.enum(['+', '-']),
+          criterion: z.strictObject({ categories: z.array(z.enum(EX_CATEGORIES)).min(1), domains: z.union([z.literal('all'), z.array(z.enum(EX_DOMAINS)).min(1)]) }),
+        }),
+      )
+      .min(MIN_EXEMPLARITY_QUESTIONS),
+    elements: z.record(Id, z.array(ExElement)),
+    checkedAt: z.record(Id, Day),
+    sources: z.record(Id, z.strictObject({ url: z.url(), title: z.string().min(1), publishedAt: DateWithPrecision, accessedAt: Day, archiveUrl: z.url().optional() })),
+  })
+  .superRefine((ex, ctx) => {
+    if (new Set(ex.questions.map((q) => q.id)).size !== ex.questions.length) ctx.addIssue({ code: 'custom', path: ['questions'], message: 'question en double' });
+    for (const [candidate, elements] of Object.entries(ex.elements)) {
+      elements.forEach((e, i) => {
+        const cited = [...e.sources.map((s) => s.source), ...(e.support ? [e.support.quoteSource, e.support.supported.source] : [])];
+        for (const s of cited) if (!Object.hasOwn(ex.sources, s)) ctx.addIssue({ code: 'custom', path: ['elements', candidate, i, 'sources'], message: `source absente du bloc : ${s}` });
+      });
+    }
+  });
+
 export const MainDatasetSchema: z.ZodType<MainDataset> = z
   .strictObject({
     version: z.int().min(1).max(MAX_VERSIONS),
     publishedAt: Day,
-    selectionRules: z.union([z.literal(2), z.literal(3), z.literal(4)]).optional(),
+    selectionRules: z.union([z.literal(2), z.literal(3), z.literal(4), z.literal(5)]).optional(),
     minQuestionCoverage: z.int().min(1).optional(),
     themes: z
       .array(
@@ -72,6 +130,7 @@ export const MainDatasetSchema: z.ZodType<MainDataset> = z
     ),
     positions: z.record(Id, z.array(PositionCell)),
     governance: GovernanceSchema,
+    exemplarity: ExemplaritySchema.optional(),
   })
   .superRefine((ds, ctx) => {
     ds.themes.forEach((t, i) => {
@@ -83,8 +142,8 @@ export const MainDatasetSchema: z.ZodType<MainDataset> = z
       if (!(prev < cur)) ctx.addIssue({ code: 'custom', path: ['questions', i, 'id'], message: `questions non triées par id (${prev} ≥ ${cur})` });
     }
     const themeIds = new Set(ds.themes.map((t) => t.id));
-    // Les règles 4 (013) gardent la forme des règles 3.
-    const rules3 = ds.selectionRules === 3 || ds.selectionRules === 4;
+    // Les règles 4 (013) et 5 (011) gardent la forme des règles 3.
+    const rules3 = ds.selectionRules !== undefined && ds.selectionRules >= 3;
     // 009 : minimum de couverture et plafond de la banque active, seulement en règles 3.
     if (rules3 && ds.minQuestionCoverage === undefined) ctx.addIssue({ code: 'custom', path: ['minQuestionCoverage'], message: 'minQuestionCoverage absent (selectionRules 3)' });
     if (!rules3 && ds.minQuestionCoverage !== undefined) ctx.addIssue({ code: 'custom', path: ['minQuestionCoverage'], message: 'minQuestionCoverage sans selectionRules 3' });
@@ -113,6 +172,21 @@ export const MainDatasetSchema: z.ZodType<MainDataset> = z
     }
     for (const id of Object.keys(ds.positions)) {
       if (!candidateIds.has(id)) ctx.addIssue({ code: 'custom', path: ['positions', id], message: `positions d’un candidat non inclus : ${id}` });
+    }
+    // 011 : l'Exemplarité est publiée à part, jamais comme un thème politique (FR-014).
+    if (themeIds.has(EXEMPLARITY_THEME_ID)) ctx.addIssue({ code: 'custom', path: ['themes'], message: `thème ${EXEMPLARITY_THEME_ID} interdit parmi les thèmes politiques` });
+    if ((ds.selectionRules === 5) !== (ds.exemplarity !== undefined))
+      ctx.addIssue({ code: 'custom', path: ['exemplarity'], message: ds.exemplarity ? 'bloc exemplarity sans selectionRules 5' : 'bloc exemplarity absent (selectionRules 5)' });
+    if (ds.exemplarity) {
+      const political = new Set(ds.questions.map((q) => q.id));
+      ds.exemplarity.questions.forEach((q, i) => {
+        if (political.has(q.id)) ctx.addIssue({ code: 'custom', path: ['exemplarity', 'questions', i, 'id'], message: `${q.id} est aussi une question politique` });
+      });
+      // Même traitement pour tous (FR-013) : éléments et date de vérification pour chaque candidat, et eux seuls.
+      for (const key of ['elements', 'checkedAt'] as const) {
+        for (const id of Object.keys(ds.exemplarity[key])) if (!candidateIds.has(id)) ctx.addIssue({ code: 'custom', path: ['exemplarity', key, id], message: `candidat non inclus : ${id}` });
+        for (const id of candidateIds) if (!Object.hasOwn(ds.exemplarity[key], id)) ctx.addIssue({ code: 'custom', path: ['exemplarity', key, id], message: `${key} absent pour ${id}` });
+      }
     }
   });
 

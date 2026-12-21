@@ -1,5 +1,6 @@
 // FR-009 : énoncé court, sans double négation simple, grille de neutralité complète avant `active`.
-import { allQuestions } from '../corpus';
+import { everyQuestion } from '../corpus';
+import { EXEMPLARITY_THEME_ID } from '@/core/dataset';
 import { violation, type Rule, type Violation } from './types';
 
 /**
@@ -23,11 +24,12 @@ export const FR_009: Rule = {
   run({ corpus, thresholds }) {
     const out: Violation[] = [];
     const keys = (corpus.governance?.neutralityChecklist ?? []).map((c) => c.id);
-    for (const { question: q } of allQuestions(corpus)) {
+    for (const { file, question: q } of everyQuestion(corpus)) {
       const v = (message: string) => out.push(violation('FR-009', 'question', q.id, message));
       if (q.text.length > thresholds.maxStatementLength) v(`énoncé de ${q.text.length} caractères (maximum ${thresholds.maxStatementLength})`);
       if (hasDoubleNegation(q.text)) v('double négation probable (heuristique) : reformuler en une affirmation simple');
-      if (q.status === 'active') {
+      // La grille d'une question d'Exemplarité active est contrôlée par EXEM-QUESTION.
+      if (q.status === 'active' && file !== EXEMPLARITY_THEME_ID) {
         const unchecked = keys.filter((k) => q.neutralityChecklist[k] !== true);
         if (unchecked.length > 0) v(`grille de neutralité incomplète : ${unchecked.join(', ')}`);
       }

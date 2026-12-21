@@ -21,12 +21,17 @@ export type Draft = {
   readonly mode: Mode;
   /** 3 à 5 identifiants distincts, en ordre canonique. */
   readonly priorities: readonly string[];
-  /** Une réponse par question de la sélection, dans l'ordre de présentation. */
+  /** Une réponse par question de la sélection, dans l'ordre de présentation, bloc d'Exemplarité compris. */
   readonly answers: readonly Answer[];
   /** Question affichée : `0 ≤ position < answers.length`. */
   readonly position: number;
   /** ISO 8601, fourni par l'action (jamais lu dans le réducteur). */
   readonly updatedAt: string;
+  /**
+   * Nombre de réponses du bloc d'Exemplarité (011), placées en fin de `answers`. Absent avant les
+   * règles 5 ; permet de compter les questions politiques sans charger la banque (accueil).
+   */
+  readonly exemplarity?: number;
 };
 
 /** Présélection en cours, non persistée, avant la première question. */
@@ -93,4 +98,6 @@ export type EndSummary = {
   readonly warning: boolean;
   readonly totalAnswered: number;
   readonly totalSkipped: number;
+  /** Bloc d'Exemplarité (011), compté à part ; `null` avant les règles 5. */
+  readonly exemplarity: null | { readonly total: number; readonly given: number };
 };

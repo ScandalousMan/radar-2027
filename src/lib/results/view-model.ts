@@ -2,7 +2,7 @@
 // FR-001, FR-002, FR-004, FR-007, FR-008, FR-011 à FR-019, FR-033 : le rang, l'ordre, la bande
 // et les pourcentages viennent tels quels du `Scoreboard` du cœur ; ce module trie pour
 // l'affichage, compte et traduit des identifiants, sans recalculer aucun score (principe III).
-import { evidenceLevelFromCode, type CandidateScore, type PositionCell, type QuestionScore, type ThemeScore } from '@/core';
+import { evidenceLevelFromCode, exemplarityReport, type Answer, type BankExemplarity, type CandidateExemplarity, type CandidateScore, type DateWithPrecision, type PositionCell, type QuestionScore, type ThemeScore } from '@/core';
 import { agreementOf } from './agreement';
 import {
   MAX_COMPARED,
@@ -11,6 +11,9 @@ import {
   type CandidateSheet,
   type ComparisonDetailView,
   type ComparisonView,
+  type ExElementView,
+  type ExemplarityView,
+  type ExSourceView,
   type InsufficientRow,
   type QuestionGroup,
   type QuestionRow,
@@ -78,7 +81,8 @@ export function resultsView(data: ReadyData): ResultsView {
       priorities: priorityIndices(data).map((i) => themeLabel(data, i)),
       mode: state.mode,
       answeredCount: board.answeredCount,
-      totalCount: state.answers.length,
+      // Le bloc d'Exemplarité, facultatif, n'est pas compté (011).
+      totalCount: state.answers.length - data.bank.exemplarity.questions.length,
     },
     ranking,
     insufficient,
@@ -220,4 +224,70 @@ export function comparisonDetail(data: ReadyData, ids: readonly string[]): Compa
       }),
     })),
   }));
+}
+
+/** `2026-05-14` → `14/05/2026`, `2026-05` → `05/2026`, `2026` → `2026`. */
+export function shortDate(date: string): string {
+  return date.split('-').reverse().join('/');
+}
+
+function elementView(element: CandidateExemplarity['elements'][number], sources: BankExemplarity['sources']): ExElementView {
+  const source = (id: string): ExSourceView => {
+    const s = sources.get(id)!;
+    return { title: s.title, url: s.url, date: shortDate(s.publishedAt.date) };
+  };
+  const on = (d: DateWithPrecision) => shortDate(d.date);
+  const { support, officialAnnouncement } = element;
+  return {
+    id: element.id,
+    category: element.category,
+    stage: element.stage ?? null,
+    domain: element.domain,
+    strength: element.strength,
+    qualification: element.qualification,
+    court: element.court,
+    date: on(element.date),
+    sentence: element.sentence ?? null,
+    announcement: officialAnnouncement ? { by: officialAnnouncement.by, date: shortDate(officialAnnouncement.at) } : null,
+    support: support
+      ? {
+          quote: support.quote,
+          date: shortDate(support.at),
+          source: source(support.quoteSource),
+          supported: { name: support.supported.name, qualification: support.supported.qualification, court: support.supported.court, date: on(support.supported.date) },
+        }
+      : null,
+    sources: element.sources.map((s) => ({ ...source(s.source), nature: s.nature })),
+    verifiedAt: shortDate(element.verifiedAt),
+  };
+}
+
+/**
+ * Rubrique Exemplarité (011, FR-014) ; `null` si la version courante n'a pas de bloc. Les faits sont
+ * toujours ceux de la version **courante**, même pour un ancien lien : une procédure close depuis ne
+ * doit plus être affichée (FR-012). Les réponses d'un ancien lien sont rapprochées par identifiant de
+ * question. Le score, lui, reste celui de la version du lien.
+ */
+export function exemplarityView(data: ReadyData): ExemplarityView | null {
+  const { bank } = data.currentBank;
+  const { questions, sources } = bank.exemplarity;
+  if (questions.length === 0) return null;
+  const linked = data.bank.exemplarity.questions;
+  const political = data.state.answers.length - linked.length;
+  const byId = new Map(linked.map((q, i) => [q.id, data.state.answers[political + i]!]));
+  const answers = questions.map((q): Answer => byId.get(q.id) ?? 'unanswered');
+  const report = exemplarityReport(bank, { items: [], exemplarity: questions }, answers);
+  const names = new Map(bank.candidates.map((c) => [c.id, c.name]));
+  return {
+    candidates: report.candidates.map((c) => ({
+      candidateId: c.candidateId,
+      name: names.get(c.candidateId)!,
+      checkedAt: shortDate(c.checkedAt),
+      elements: c.elements.map((e) => elementView(e, sources)),
+      matches: c.matches.map((m) => m.elementIds),
+    })),
+    requirements: report.requirements.map((r) => ({ principle: r.question.principle, intensity: r.intensity })),
+    blockUnanswered: report.blockUnanswered,
+    currentFacts: data.bank.version !== bank.version,
+  };
 }

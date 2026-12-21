@@ -1,6 +1,7 @@
 // RECH-JOURNAL (spec 008, FR-029, FR-030, FR-038, FR-048) : journaux de mission complets, aucune
 // exhaustivité prétendue à tort, NOT_FOUND seulement après une recherche significative (R11),
-// compte rendu en 13 rubriques.
+// compte rendu en 13 rubriques. 011 R10 : un journal d'Exemplarité par candidat.
+import { EXEMPLARITY_THEME_ID } from '@/core/dataset';
 import { evidenceIndex } from '../research';
 import { violation, type Rule, type Violation } from './types';
 
@@ -45,6 +46,9 @@ export const RECH_JOURNAL: Rule = {
         const missing = Array.from({ length: REPORT_SECTIONS }, (_, i) => i + 1).filter((n) => !headings.some((h) => new RegExp(`^${n}\\.(\\s|$)`).test(h)));
         if (missing.length > 0) v(6, `compte rendu sans rubrique ${missing.map((n) => `« ## ${n}. »`).join(', ')}`);
       }
+      // 8. Journal d'Exemplarité (011 R10) : un seul candidat et ce seul thème, pour que chaque déclaré ait sa propre recherche.
+      if (j.scope.themes.includes(EXEMPLARITY_THEME_ID) && (j.scope.themes.length > 1 || j.scope.personalities.length !== 1))
+        v(8, `journal d'Exemplarité portant sur ${j.scope.themes.length} thème(s) et ${j.scope.personalities.length} personnalité(s) : un seul de chaque attendu`);
       // 7. Preuves ajoutées par ce journal.
       for (const id of j.evidenceAdded ?? []) {
         const e = evidence.get(id);
