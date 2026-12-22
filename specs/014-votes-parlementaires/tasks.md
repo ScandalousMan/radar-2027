@@ -35,8 +35,8 @@ T010 à T012 sont confiées à trois agents : journaux et preuves dans des fichi
 
 ## Lot D — banque (US3)
 
-- [ ] T030 Questions de réserve de Santé, Sécurité, Numérique et Société documentables par des votes.
-- [ ] T031 Nouvelles questions, seulement si 8 candidats sont documentables, dont 2 sans vote à l'Assemblée.
+- [x] T030 Questions de réserve de Santé, Sécurité, Numérique et Société documentables par des votes. Deux atteignent 8 candidats : réseaux sociaux avant 15 ans, instruction en famille (`data/relectures/2026-12-22-votes-lot-d.md`).
+- [x] T031 Nouvelles questions, seulement si 8 candidats sont documentables, dont 2 sans vote à l'Assemblée. Aucune ne remplit la condition.
 
 ## Lot E — publication
 

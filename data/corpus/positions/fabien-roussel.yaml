@@ -2398,3 +2398,22 @@
   reviewer: adrien
   reviewedAt: 2026-12-22
   reviewedHash: sha256:ffda6fc83b37051a472d22be28f1f26a77ce50ad37374245490d8e9482b06512
+
+- question: societe-instruction-famille-autorisation
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - fabien-roussel-scrutin-n-3865-15e-legislature-liste-nominative-suppression
+    - fabien-roussel-scrutin-n-3399-15e-legislature-liste-nominative-article-21-s
+  quote: "Pour : 4 M. Alain Bruneel M. André Chassaigne M. Pierre Dharréville M. Fabien Roussel"
+  quoteSource: fabien-roussel-scrutin-n-3865-15e-legislature-liste-nominative-suppression
+  justification: "Vote pour la suppression de l'article 21 qui soumettait l'instruction en famille à autorisation (scrutin 15/3865, 30 juin 2021), après un vote contre cet article en première lecture (15/3399). Deux lectures d'un même texte valent un seul vote, d'où -1."
+  old: true
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:34b85998a6f3530533ac3fc3f54667e8e216210c1fe466c18197eae18b1a9f26
