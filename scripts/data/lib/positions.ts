@@ -21,9 +21,15 @@ export function isScaleValue(value: unknown): value is ScaleValue {
   return typeof value === 'number' && (SCALE_VALUES as readonly number[]).includes(value);
 }
 
-/** Empreinte de ce que la relecture valide : valeur, sources (triées) et citation (FR-019). */
-export function positionHash(position: Pick<Position, 'value' | 'sources' | 'quote'>): string {
-  return sha256(JSON.stringify({ value: position.value, sources: [...position.sources].sort(), quote: position.quote ?? null }));
+/**
+ * Empreinte de ce que la relecture valide : valeur, sources (triées) et citation (FR-019), plus
+ * l'exception au plafond des votes (014 VOTE-CAP) quand elle existe. Absente, l'exception ne change
+ * pas l'empreinte : les relectures antérieures restent valides.
+ */
+export function positionHash(position: Pick<Position, 'value' | 'sources' | 'quote' | 'voteCapException'>): string {
+  const base = { value: position.value, sources: [...position.sources].sort(), quote: position.quote ?? null };
+  const e = position.voteCapException;
+  return sha256(JSON.stringify(e ? { ...base, voteCapException: { by: e.by, at: e.at, reason: e.reason } } : base));
 }
 
 /** Niveau de preuve le plus fort parmi des types de source (programme > livre_plateforme > declaration_vote). */

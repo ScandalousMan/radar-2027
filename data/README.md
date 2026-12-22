@@ -166,6 +166,16 @@ renseignées.
 - **`pnpm data:votes search --candidate <id> --term <texte>`** (répétable, `--whole` pour les seuls textes entiers) liste les votes nominatifs d'un candidat qui porte un `assembleeId` dans `candidates.yaml`.
 - Le résultat est une **liste de pistes**. Ouvrir la page du scrutin et le texte visé avant toute position ; le vote doit porter sur la mesure même de la question.
 - Une position fondée sur des votes seuls est plafonnée à **±1** ; une abstention seule n'en donne aucune ; le vote du groupe n'en donne jamais.
+- La règle `VOTE-CAP` refuse une position relue à ±2 dont toutes les sources sont des pages de scrutin (adresse `assemblee-nationale.fr/dyn/<n>/scrutins/`, `senat.fr/scrutin-public/`, ou votes par appel nominal du Parlement européen `PV-…-RCV`). Seule issue sans seconde preuve : une exception motivée du relecteur, jamais publiée, comprise dans l'empreinte de relecture :
+
+  ```yaml
+  voteCapException:
+    by: adrien          # le relecteur de la position, jamais son auteur
+    at: 2026-12-22
+    reason: "Vote personnel contre son groupe : prise de position nette."
+  ```
+
+  Une exception sans objet (valeur ±1, ou source autre qu'un scrutin) est refusée : la retirer avec la correction.
 
 ## Glossaire (spec 009)
 

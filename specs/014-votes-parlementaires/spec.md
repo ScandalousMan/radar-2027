@@ -152,3 +152,12 @@ Sept positions `reviewed` valent ±2 et ne citent que des votes. Aucune n'est mo
 | Raphaël Glucksmann | `securite-reconnaissance-faciale-police` | −2 gardé, lettre ouverte cosignée (décembre 2023) ajoutée |
 | Bruno Retailleau | `justice-imprescriptibilite-crimes-sexuels-mineurs` | +2 gardé par exception |
 | Bruno Retailleau | `economie-nationaliser-arcelormittal` | −1 |
+
+**Tranché le 2026-12-22 (T015, règle `VOTE-CAP`)** :
+
+- L'exception motivée s'inscrit dans un champ dédié de la position, `voteCapException` (`by`, `at`, `reason`), et non dans le texte de la justification ni dans un fichier de gouvernance.
+- Elle revient au relecteur de la position (`by` = `reviewer`, jamais l'auteur) et entre dans l'empreinte de relecture : la modifier oblige à relire la position. Son absence ne change pas l'empreinte des positions déjà relues.
+- Une exception sans objet (valeur ±1, ou une source autre qu'une page de scrutin) est refusée, pour qu'aucune ne survive à la correction de la position.
+- Elle reste une donnée interne, jamais publiée : la justification publique dit déjà pourquoi ±2 est gardé.
+- Une page de scrutin se reconnaît à son adresse (Assemblée : `/dyn/<législature>/scrutins/`, y compris `questions.` ; Sénat : `/scrutin-public/` ; Parlement européen : résultats des votes par appel nominal, `PV-…-RCV`), car le type `declaration_vote` couvre aussi les comptes rendus de séance.
+- La règle ne contrôle que les positions relues ; un brouillon à ±2 est refusé à sa relecture (`data:review` l'exécute).

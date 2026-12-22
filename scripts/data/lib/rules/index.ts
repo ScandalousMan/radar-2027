@@ -37,6 +37,7 @@ import { REF_EXISTS } from './REF-EXISTS';
 import { SCALE } from './SCALE';
 import { SRC_AGGREGATOR } from './SRC-AGGREGATOR';
 import { SUBJECT } from './SUBJECT';
+import { VOTE_CAP } from './VOTE-CAP';
 import type { Rule, RuleContext, Violation, Warning } from './types';
 
 export const RULES: Rule[] = [
@@ -61,6 +62,8 @@ export const RULES: Rule[] = [
   FR_019,
   FR_020,
   SCALE,
+  // Votes parlementaires (spec 014) : plafond ±1 d'une position fondée sur des votes seuls.
+  VOTE_CAP,
   // Banque cœur (spec 010) : muette si data/corpus/banque-coeur.yaml est absent.
   CORE,
   // Corpus de preuves de la recherche (spec 008) : muettes si data/recherche/ est absent.
@@ -87,7 +90,7 @@ export const RULES: Rule[] = [
 ];
 
 /** Règles portant sur les sources et les positions (relecture d'une position, data:review). */
-export const POSITION_RULES: Rule[] = [FR_013, FR_014, FR_015, FR_016, FR_017, FR_018, FR_019, FR_020, SCALE];
+export const POSITION_RULES: Rule[] = [FR_013, FR_014, FR_015, FR_016, FR_017, FR_018, FR_019, FR_020, SCALE, VOTE_CAP];
 
 /** Règles portant sur les éléments d'Exemplarité et leurs sources (relecture d'un élément, data:review). */
 export const ELEMENT_RULES: Rule[] = [ID_UNIQUE, REF_EXISTS, FR_013, FR_014, SRC_AGGREGATOR, EXEM_SCHEMA, EXEM_STAGE, EXEM_ACT];
