@@ -1564,3 +1564,57 @@
   reviewer: adrien
   reviewedAt: 2026-12-22
   reviewedHash: sha256:b3b79baeba08686e29840da85a14b054b5b980751b4fed04f345c43227f14a54
+
+# Spec 014, lot B, arbitrages d'adrien (2026-12-22) : positions sur preuves écartées puis tranchées.
+
+- question: securite-reconnaissance-faciale-police
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-gabriel-attal-sur-rtl-retablir-l-ordre-site-de-campagne
+  quote: "utiliser la reconnaissance faciale et l'intelligence artificielle pour identifier les pilleurs et permettre des condamnations rapides"
+  quoteSource: gabriel-attal-gabriel-attal-sur-rtl-retablir-l-ordre-site-de-campagne
+  justification: "Site de campagne (19 octobre 2026) : utiliser « la reconnaissance faciale et l'intelligence artificielle pour identifier les pilleurs » ; soutien qualifié, le temps réel n'étant pas précisé."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:4874f47df6340a301004489b657b5d687d15f40efaffe442d4b1a885e9e4646b
+
+- question: fiscalite-taxe-benefices-exceptionnels
+  value: -1
+  evidence: programme
+  sources:
+    - gabriel-attal-question-au-gouvernement-n-83-reponse-de-gabriel-attal-minis
+    - gabriel-attal-mesure-aucune-hausse-impots
+  quote: "grâce à l'effort de 500 millions annoncé par TotalEnergies, est plus efficace qu'une taxe qui arrive dans les poches de l'État."
+  quoteSource: gabriel-attal-question-au-gouvernement-n-83-reponse-de-gabriel-attal-minis
+  justification: "Il juge l'effort volontaire de TotalEnergies « plus efficace qu'une taxe » et s'engage à n'augmenter aucun impôt pendant le quinquennat : opposition qualifiée à une taxe supplémentaire."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:9fe67abc7d3b0fa4a40c36b60050fb380d45af8cb65fd1e28fa425a9ee5906e7
+
+- question: immigration-ame-soins-urgents
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-an-dpg-2024-01-30
+  quote: "Nous le ferons avant l'été par voie réglementaire avec une base qui est connue : le rapport de Claude Evin et Patrick Stefanini."
+  quoteSource: gabriel-attal-an-dpg-2024-01-30
+  justification: "Il s'engage à réformer l'AME par voie réglementaire sur la base du rapport Evin-Stefanini, qui écartait sa transformation en aide médicale d'urgence : opposition qualifiée à une limitation aux soins urgents."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:e72f8157f4819fd46390eda4ace7d4d06711d17bde81d75c9e1809225aa208d1

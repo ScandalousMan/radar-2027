@@ -109,7 +109,8 @@
   reason: >-
     Position publiée à -1 ; vote « Pour » le texte du scrutin 16/2046 (2023), qui ajoute des
     souplesses au « zéro artificialisation nette » tout en gardant ses objectifs.
-  state: open
+  state: resolved
+  resolution: { at: 2026-12-22, by: adrien, decision: "Valeur -1 gardée : le texte voté garde les objectifs du ZAN, pas de contradiction nette." }
 
 - id: sig-2026-12-21-roussel-armes-ukraine
   kind: UNRESOLVED_CONTRADICTION
@@ -121,7 +122,8 @@
     Vote « Pour » la résolution du 30 novembre 2022 (scrutin 16/652), qui invite à « poursuivre et à
     renforcer les livraisons d'armes » ; le 12 mars 2024 : « comme nous l'avons fait jusqu'à
     maintenant ». Aucune position transcrite tant que ce n'est pas arbitré.
-  state: open
+  state: resolved
+  resolution: { at: 2026-12-22, by: adrien, decision: "Position -1 sur le propos de mars 2024, plus récent que le vote de 2022 et suivi du vote contre l'accord de sécurité." }
 
 - id: sig-2026-12-21-dupont-aignan-uniforme
   kind: POSITION_REVIEW
@@ -134,7 +136,8 @@
     Position relue à +2 ; au scrutin 16/830 du 12 janvier 2023, vote « Pour » la suppression de
     l'article instituant la tenue uniforme : « Députés non inscrits (5) Pour : 1 M. Nicolas
     Dupont-Aignan ».
-  state: open
+  state: resolved
+  resolution: { at: 2026-12-22, by: adrien, decision: "Valeur +2 gardée : le projet d'octobre 2026 est plus récent et explicite ; le vote de 2023 peut viser la forme du texte." }
 
 - id: sig-2026-12-21-le-pen-installation-medecins
   kind: UNRESOLVED_CONTRADICTION
@@ -159,4 +162,32 @@
     Cosigne en 2023 des propositions de loi qui ramènent l'âge légal à 62 ans, mais vote « Contre »
     la proposition du groupe RN qui annulait les réformes (scrutin 17/217, 31 octobre 2024), sans
     explication de vote relevée. Le rejet tient sans doute à l'origine du texte ; à confirmer.
+  state: resolved
+  resolution: { at: 2026-12-22, by: adrien, decision: "Valeur +2 gardée : deux PPL cosignées et un vote pour l'abrogation en 2025 ; le rejet de 2024 tient à l'origine du texte." }
+
+- id: sig-2026-12-22-melenchon-dissuasion
+  kind: UNRESOLVED_CONTRADICTION
+  raisedAt: 2026-12-22
+  journal: 2026-12-21-votes-lot-b-nda-melenchon-le-pen
+  personality: jean-luc-melenchon
+  evidence: [jean-luc-melenchon-defense-010, jean-luc-melenchon-defense-008]
+  reason: >-
+    Amendement cosigné en 2018 pour une composante océanique « modernisée et renouvelée » (-1) ;
+    en 2022, le développement militaire dans l'espace va « rendre la dissuasion nucléaire
+    obsolète » (+1 qualifié). Aucune position, sur décision d'adrien du 2026-12-22, faute de
+    propos net sur la modernisation.
   state: open
+
+- id: sig-2026-12-22-roussel-armes-ukraine-vote-2022
+  kind: POSITION_REVIEW
+  raisedAt: 2026-12-22
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  personality: fabien-roussel
+  position: { candidate: fabien-roussel, question: defense-armes-ukraine }
+  evidence: [fabien-roussel-defense-007]
+  reason: >-
+    Position -1 (propos de mars 2024) ; vote « Pour » la résolution du 30 novembre 2022 (scrutin
+    16/652) qui invite à « renforcer les livraisons d'armes ».
+  state: resolved
+  resolution: { at: 2026-12-22, by: adrien, decision: "Valeur -1 gardée : le propos de 2024 est plus récent, suivi du vote contre l'accord de sécurité ; voir sig-2026-12-21-roussel-armes-ukraine." }
+

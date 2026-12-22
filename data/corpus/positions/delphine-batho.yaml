@@ -922,3 +922,56 @@
   reviewer: adrien
   reviewedAt: 2026-12-22
   reviewedHash: sha256:40d9294bc7885e864ef94b978e9abd94aadf984bb775f88dafba017e09d17327
+
+# Spec 014, lot B, arbitrages d'adrien (2026-12-22) : positions sur preuves écartées puis tranchées.
+
+- question: justice-comparution-immediate-mineurs
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-scrutin-n-1624-liste-nominative-ppl-justice-des-mineurs-deli
+  quote: "Contre : 36 M. Pouria Amirshahi Mme Christine Arrighi Mme Clémentine Autain Mme Léa Balage El Mariky Mme Delphine Batho"
+  quoteSource: delphine-batho-scrutin-n-1624-liste-nominative-ppl-justice-des-mineurs-deli
+  justification: "Assemblée nationale (13 mai 2025) : vote « Contre » l'ensemble de la loi sur la justice des mineurs, dont l'article 4 crée la comparution immédiate dès 16 ans. Vote seul sur l'ensemble d'un texte : valeur plafonnée à ±1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:0aadf2323433604e4fdc1e988c29dac0a4a22e3041fd247fd4120a88f67ca494
+
+- question: justice-sanction-financiere-parents
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-scrutin-n-1624-liste-nominative-ppl-justice-des-mineurs-deli
+  quote: "Écologiste et Social (38 membres) Contre : 36 M. Pouria Amirshahi Mme Christine Arrighi Mme Clémentine Autain Mme Léa Balage El Mariky Mme Delphine Batho"
+  quoteSource: delphine-batho-scrutin-n-1624-liste-nominative-ppl-justice-des-mineurs-deli
+  justification: "Assemblée nationale (13 mai 2025) : vote « Contre » l'ensemble de la loi visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents, qui alourdit leurs sanctions. Vote seul sur l'ensemble d'un texte : valeur plafonnée à ±1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:7bacde51613b51d164e8fcdd7e4ce8fa982104635d39f09b71a89b0db19e7c45
+
+- question: economie-prix-energie-reglementes
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-audition-souverainete-energetique-2023-02
+  quote: "je suis favorable à la proposition de loi, en cours de discussion dans l'hémicycle, sur la nationalisation d'EDF ainsi qu'au rétablissement des tarifs réglementés pour les entreprises et les collectivités territoriales."
+  quoteSource: delphine-batho-audition-souverainete-energetique-2023-02
+  justification: "Février 2023 : favorable « au rétablissement des tarifs réglementés pour les entreprises et les collectivités territoriales », ce qui suppose de garder ceux des ménages ; soutien qualifié, les ménages n'étant pas nommés."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:e5980a9c8529d28b7d8264b31813549957c917b769a8b954974b18c0a0f13839

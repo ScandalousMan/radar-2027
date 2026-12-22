@@ -2,31 +2,24 @@
   "declared": 17,
   "target": 14,
   "size": 100,
-  "atTarget": 13,
-  "saturated": 39,
+  "atTarget": 15,
+  "saturated": 41,
   "distribution": {
     "4": 2,
     "5": 3,
     "6": 3,
     "7": 12,
-    "8": 7,
-    "9": 8,
+    "8": 4,
+    "9": 10,
     "10": 17,
     "11": 13,
     "12": 11,
-    "13": 11,
-    "14": 7,
+    "13": 10,
+    "14": 9,
     "15": 5,
     "16": 1
   },
   "candidates": [
-    {
-      "id": "delphine-batho",
-      "known": 40,
-      "review": 0,
-      "exhausted": 55,
-      "open": 5
-    },
     {
       "id": "anasse-kazib",
       "known": 41,
@@ -47,6 +40,13 @@
       "review": 0,
       "exhausted": 52,
       "open": 6
+    },
+    {
+      "id": "delphine-batho",
+      "known": 43,
+      "review": 0,
+      "exhausted": 53,
+      "open": 4
     },
     {
       "id": "francois-asselineau",
@@ -77,13 +77,6 @@
       "open": 5
     },
     {
-      "id": "gabriel-attal",
-      "known": 63,
-      "review": 0,
-      "exhausted": 35,
-      "open": 2
-    },
-    {
       "id": "bruno-retailleau",
       "known": 65,
       "review": 0,
@@ -96,6 +89,13 @@
       "review": 0,
       "exhausted": 34,
       "open": 1
+    },
+    {
+      "id": "gabriel-attal",
+      "known": 66,
+      "review": 0,
+      "exhausted": 34,
+      "open": 0
     },
     {
       "id": "david-lisnard",
@@ -113,10 +113,10 @@
     },
     {
       "id": "fabien-roussel",
-      "known": 71,
+      "known": 74,
       "review": 0,
-      "exhausted": 23,
-      "open": 6
+      "exhausted": 22,
+      "open": 4
     },
     {
       "id": "nicolas-dupont-aignan",
@@ -176,10 +176,10 @@
     {
       "id": "defense-armes-ukraine",
       "theme": "defense",
-      "coverage": 13,
+      "coverage": 14,
       "review": 0,
       "exhausted": 2,
-      "open": 2
+      "open": 1
     },
     {
       "id": "defense-dissuasion-protection-europe-v2",
@@ -200,10 +200,10 @@
     {
       "id": "defense-renoncer-modernisation-dissuasion",
       "theme": "defense",
-      "coverage": 12,
+      "coverage": 13,
       "review": 0,
       "exhausted": 3,
-      "open": 2
+      "open": 1
     },
     {
       "id": "democratie-champ-referendum-inchange",
@@ -296,10 +296,10 @@
     {
       "id": "economie-prix-energie-reglementes",
       "theme": "economie",
-      "coverage": 11,
+      "coverage": 12,
       "review": 0,
       "exhausted": 5,
-      "open": 1
+      "open": 0
     },
     {
       "id": "economie-reduire-nombre-fonctionnaires",
@@ -472,18 +472,18 @@
     {
       "id": "fiscalite-taxe-benefices-exceptionnels",
       "theme": "fiscalite",
-      "coverage": 13,
+      "coverage": 14,
       "review": 0,
       "exhausted": 3,
-      "open": 1
+      "open": 0
     },
     {
       "id": "immigration-ame-soins-urgents",
       "theme": "immigration",
-      "coverage": 10,
+      "coverage": 11,
       "review": 0,
       "exhausted": 6,
-      "open": 1
+      "open": 0
     },
     {
       "id": "immigration-amende-sejour-irregulier",
@@ -688,9 +688,9 @@
     {
       "id": "justice-comparution-immediate-mineurs",
       "theme": "justice",
-      "coverage": 8,
+      "coverage": 9,
       "review": 0,
-      "exhausted": 9,
+      "exhausted": 8,
       "open": 0
     },
     {
@@ -720,9 +720,9 @@
     {
       "id": "justice-sanction-financiere-parents",
       "theme": "justice",
-      "coverage": 8,
+      "coverage": 9,
       "review": 0,
-      "exhausted": 9,
+      "exhausted": 8,
       "open": 0
     },
     {
@@ -824,9 +824,9 @@
     {
       "id": "securite-reconnaissance-faciale-police",
       "theme": "securite",
-      "coverage": 8,
+      "coverage": 10,
       "review": 0,
-      "exhausted": 9,
+      "exhausted": 7,
       "open": 0
     },
     {
@@ -1342,7 +1342,7 @@
     {
       "question": "defense-armes-ukraine",
       "candidate": "fabien-roussel",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "defense-armes-ukraine",
@@ -1608,7 +1608,7 @@
     {
       "question": "defense-renoncer-modernisation-dissuasion",
       "candidate": "fabien-roussel",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "defense-renoncer-modernisation-dissuasion",
@@ -2669,7 +2669,7 @@
     {
       "question": "economie-prix-energie-reglementes",
       "candidate": "delphine-batho",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "economie-prix-energie-reglementes",
@@ -4678,7 +4678,7 @@
     {
       "question": "fiscalite-taxe-benefices-exceptionnels",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "fiscalite-taxe-benefices-exceptionnels",
@@ -4768,7 +4768,7 @@
     {
       "question": "immigration-ame-soins-urgents",
       "candidate": "gabriel-attal",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "immigration-ame-soins-urgents",
@@ -7119,8 +7119,7 @@
     {
       "question": "justice-comparution-immediate-mineurs",
       "candidate": "delphine-batho",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-delphine-batho-lot-1"
+      "state": "known"
     },
     {
       "question": "justice-comparution-immediate-mineurs",
@@ -7489,8 +7488,7 @@
     {
       "question": "justice-sanction-financiere-parents",
       "candidate": "delphine-batho",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-delphine-batho-lot-1"
+      "state": "known"
     },
     {
       "question": "justice-sanction-financiere-parents",
@@ -8721,8 +8719,7 @@
     {
       "question": "securite-reconnaissance-faciale-police",
       "candidate": "fabien-roussel",
-      "state": "exhausted",
-      "journal": "2026-11-28-campagne-fabien-roussel-lot-5"
+      "state": "known"
     },
     {
       "question": "securite-reconnaissance-faciale-police",
@@ -8738,8 +8735,7 @@
     {
       "question": "securite-reconnaissance-faciale-police",
       "candidate": "gabriel-attal",
-      "state": "exhausted",
-      "journal": "2026-11-28-campagne-gabriel-attal-lot-5"
+      "state": "known"
     },
     {
       "question": "securite-reconnaissance-faciale-police",
@@ -10047,41 +10043,6 @@
   ],
   "missions": [
     {
-      "candidate": "delphine-batho",
-      "theme": "economie",
-      "questions": [
-        "economie-prix-energie-reglementes"
-      ]
-    },
-    {
-      "candidate": "delphine-batho",
-      "theme": "energie",
-      "questions": [
-        "energie-accelerer-eolien-terrestre"
-      ]
-    },
-    {
-      "candidate": "delphine-batho",
-      "theme": "international",
-      "questions": [
-        "international-sortir-marche-europeen-electricite"
-      ]
-    },
-    {
-      "candidate": "delphine-batho",
-      "theme": "securite",
-      "questions": [
-        "securite-hausse-effectifs-police"
-      ]
-    },
-    {
-      "candidate": "delphine-batho",
-      "theme": "transport",
-      "questions": [
-        "transport-autoroutes-concedees-v2"
-      ]
-    },
-    {
       "candidate": "anasse-kazib",
       "theme": "international",
       "questions": [
@@ -10142,6 +10103,34 @@
       "theme": "transport",
       "questions": [
         "transport-subventionner-fret-ferroviaire"
+      ]
+    },
+    {
+      "candidate": "delphine-batho",
+      "theme": "energie",
+      "questions": [
+        "energie-accelerer-eolien-terrestre"
+      ]
+    },
+    {
+      "candidate": "delphine-batho",
+      "theme": "international",
+      "questions": [
+        "international-sortir-marche-europeen-electricite"
+      ]
+    },
+    {
+      "candidate": "delphine-batho",
+      "theme": "securite",
+      "questions": [
+        "securite-hausse-effectifs-police"
+      ]
+    },
+    {
+      "candidate": "delphine-batho",
+      "theme": "transport",
+      "questions": [
+        "transport-autoroutes-concedees-v2"
       ]
     },
     {
@@ -10243,20 +10232,6 @@
       "theme": "international",
       "questions": [
         "international-reconnaissance-etat-palestine"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "fiscalite",
-      "questions": [
-        "fiscalite-taxe-benefices-exceptionnels"
-      ]
-    },
-    {
-      "candidate": "gabriel-attal",
-      "theme": "immigration",
-      "questions": [
-        "immigration-ame-soins-urgents"
       ]
     },
     {
@@ -10377,14 +10352,6 @@
       "theme": "travail",
       "questions": [
         "travail-durcir-indemnisation-chomage"
-      ]
-    },
-    {
-      "candidate": "fabien-roussel",
-      "theme": "defense",
-      "questions": [
-        "defense-armes-ukraine",
-        "defense-renoncer-modernisation-dissuasion"
       ]
     },
     {
