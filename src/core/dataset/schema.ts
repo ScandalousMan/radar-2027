@@ -202,6 +202,16 @@ export const CandidateDetailSchema: z.ZodType<CandidateDetail> = z.strictObject(
       publishedAt: DateWithPrecision,
       accessedAt: Day,
       archiveUrl: z.url().optional(),
+      vote: z
+        .strictObject({
+          legislature: z.int().min(1),
+          number: z.int().min(1),
+          object: z.string().min(1),
+          sense: z.enum(['pour', 'contre', 'abstention']),
+          corrected: z.literal(true).optional(),
+          group: z.strictObject({ name: z.string().min(1), pour: z.int().min(0), contre: z.int().min(0), abstention: z.int().min(0) }),
+        })
+        .optional(),
     }),
   ),
   positions: z.record(

@@ -303,7 +303,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
     const src = position ? published!.sources[position.quoteSource] : undefined;
     const evidence = {
       quote: position?.quote ?? null,
-      source: src ? { title: src.title, url: src.url, date: formatPublishedAt(src.publishedAt, dateFormat) } : null,
+      source: src ? { title: src.title, url: src.url, date: formatPublishedAt(src.publishedAt, dateFormat), ...(src.vote ? { vote: src.vote } : {}) } : null,
     };
     // Signalement : données publiées seulement, jamais la réponse ni le score.
     if (q.position === null || state === 'loading') return evidence;

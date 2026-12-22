@@ -186,6 +186,21 @@ export type MainDataset = {
   exemplarity?: PublishedExemplarity;
 };
 
+/**
+ * Vote nominatif du candidat sur une page de scrutin de l'Assemblée (014 US2), avec la répartition
+ * de son groupe d'alors. Contexte seulement : le fichier détail n'entre dans aucun calcul (FR-008).
+ */
+export type PublishedVote = {
+  legislature: number;
+  number: number;
+  /** Objet exact du scrutin, tel que l'Assemblée le publie (« l'amendement n° 2… »). */
+  object: string;
+  sense: 'pour' | 'contre' | 'abstention';
+  /** Le député a déclaré après coup avoir voulu voter autrement (mise au point). */
+  corrected?: true;
+  group: { name: string; pour: number; contre: number; abstention: number };
+};
+
 export type PublishedSource = {
   url: string;
   title: string;
@@ -193,6 +208,8 @@ export type PublishedSource = {
   publishedAt: DateWithPrecision;
   accessedAt: string;
   archiveUrl?: string;
+  /** Présent seulement sur une page de scrutin où le candidat du fichier a voté (014). */
+  vote?: PublishedVote;
 };
 
 export type PublishedPosition = {

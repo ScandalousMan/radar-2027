@@ -98,3 +98,48 @@ describe('buildDetail', () => {
     expect(serialize(detail)).not.toContain('adrien');
   });
 });
+
+describe('vote et groupe dans le fichier détail (014 US2, SC-003)', () => {
+  /** dupont/economie-q01 cite une page de scrutin où dupont a voté, groupe fictif connu. */
+  function withVote() {
+    const ctx = minimalContext();
+    const source = ctx.corpus.sources.get('dupont')!.find((s) => s.id === 'dupont-programme-2027')!;
+    source.url = 'https://www.assemblee-nationale.fr/dyn/17/scrutins/1234';
+    source.publishedAt = { date: '2025-04-02', precision: 'day' };
+    source.vote = { candidate: 'dupont', object: 'l’amendement n° 12 (fictif).', sense: 'contre', group: 'PO1', split: { pour: 3, contre: 41, abstention: 1 } };
+    ctx.corpus.assemblyGroups = [{ id: 'PO1', legislature: 17, name: 'Groupe fictif', verifiedOn: 'https://www.assemblee-nationale.fr/dyn/17/scrutins/1' }];
+    return ctx;
+  }
+
+  it('le détail du candidat porte le vote et le nom du groupe d’alors', () => {
+    const ctx = withVote();
+    expect(buildDetail(ctx.corpus, 'dupont', opts(ctx)).sources['dupont-programme-2027']!.vote).toEqual({
+      legislature: 17,
+      number: 1234,
+      object: 'l’amendement n° 12 (fictif).',
+      sense: 'contre',
+      group: { name: 'Groupe fictif', pour: 3, contre: 41, abstention: 1 },
+    });
+  });
+
+  it('SC-003 : sans les données de vote et de groupe, main.json est identique octet pour octet', () => {
+    const ctx = withVote();
+    const withData = serialize(buildMain(ctx.corpus, opts(ctx)));
+    const detailWith = buildDetail(ctx.corpus, 'dupont', opts(ctx));
+    for (const list of ctx.corpus.sources.values()) for (const s of list) delete s.vote;
+    delete ctx.corpus.assemblyGroups;
+    // Scores, rangs et couverture ne lisent que main.json (plan R6) : même fichier, mêmes résultats.
+    expect(serialize(buildMain(ctx.corpus, opts(ctx)))).toBe(withData);
+    expect(withData).not.toContain('Groupe fictif');
+    const detailWithout = buildDetail(ctx.corpus, 'dupont', opts(ctx));
+    const { vote, ...rest } = detailWith.sources['dupont-programme-2027']!;
+    expect(vote).toBeDefined();
+    expect(detailWithout).toEqual({ ...detailWith, sources: { ...detailWith.sources, 'dupont-programme-2027': rest } });
+  });
+
+  it('vote d’un autre candidat : absent du détail', () => {
+    const ctx = withVote();
+    ctx.corpus.sources.get('dupont')!.find((s) => s.id === 'dupont-programme-2027')!.vote!.candidate = 'martin';
+    expect(buildDetail(ctx.corpus, 'dupont', opts(ctx)).sources['dupont-programme-2027']!.vote).toBeUndefined();
+  });
+});

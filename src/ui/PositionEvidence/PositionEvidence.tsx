@@ -2,9 +2,18 @@
 
 import { useTranslations } from 'next-intl';
 import { Button } from '../Button';
+import type { PublishedVote } from '@/core/dataset';
 import { EvidenceBadge, type EvidenceLevel } from '../EvidenceBadge';
+import { VoteContext } from '../VoteContext';
 
-export type QuestionDetailSource = { title: string; /** Date déjà formatée selon sa précision. */ date: string; url: string };
+export type QuestionDetailSource = {
+  title: string;
+  /** Date déjà formatée selon sa précision. */
+  date: string;
+  url: string;
+  /** Vote du candidat sur cette page de scrutin et répartition de son groupe (014). */
+  vote?: PublishedVote;
+};
 
 export type PositionEvidenceProps = {
   evidence: EvidenceLevel | null;
@@ -20,7 +29,7 @@ export type PositionEvidenceProps = {
   subject?: string;
 };
 
-/** Preuve d’une position connue : niveau, citation, source et « Signaler une erreur ». */
+/** Preuve d’une position connue : niveau, citation, source (avec le vote s’il s’agit d’un scrutin) et « Signaler une erreur ». */
 export function PositionEvidence({ evidence, quote = null, source = null, detailState, reportHref, reportEmailHref, subject }: PositionEvidenceProps) {
   const t = useTranslations('ui.questionDetail');
   return (
@@ -56,6 +65,7 @@ export function PositionEvidence({ evidence, quote = null, source = null, detail
                   {source.date}
                 </p>
               ) : null}
+              {source?.vote ? <VoteContext vote={source.vote} date={source.date} /> : null}
             </>
           )}
         </div>

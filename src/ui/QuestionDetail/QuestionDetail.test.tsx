@@ -2,6 +2,7 @@ import { screen } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import { GlossaryProvider } from '@/lib/glossary/GlossaryProvider';
 import { fr, renderWithIntl } from '@/lib/test-utils';
+import { VOTE_FIXTURE } from '../VoteContext/fixture';
 import { QuestionDetail, type QuestionDetailProps } from './QuestionDetail';
 
 const L = fr.ui.questionDetail;
@@ -30,6 +31,15 @@ describe('QuestionDetail', () => {
     expect(link).toHaveAttribute('href', 'https://exemple.invalid/programme');
     expect(link).toHaveAttribute('target', '_blank');
     expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+  });
+
+  it('source de scrutin : vote du candidat et répartition du groupe ; aucune sans vote (014)', () => {
+    const { rerender } = renderWithIntl(<QuestionDetail {...base} source={{ ...base.source!, vote: VOTE_FIXTURE }} />);
+    expect(screen.getByRole('region', { name: 'Scrutin n° 1234' })).toBeInTheDocument();
+    expect(screen.getByText('3 pour, 41 contre, 1 abstention', { exact: false })).toBeInTheDocument();
+    expect(screen.getByText(fr.ui.voteContext.groupNote.replace(/\u00a0/g, ' '))).toBeInTheDocument();
+    rerender(<QuestionDetail {...base} />);
+    expect(screen.queryByRole('region', { name: /Scrutin/ })).toBeNull();
   });
 
   it('position inconnue : ni palier ni citation, mention du calcul', () => {

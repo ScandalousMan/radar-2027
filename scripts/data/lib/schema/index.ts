@@ -25,7 +25,7 @@ import type { JournalEntry } from './journal';
 import type { PerimeterReview } from './perimetre';
 import type { Position } from './positions';
 import type { Question } from './questions';
-import type { Source } from './sources';
+import type { AssemblyGroup, Source } from './sources';
 import type { Theme } from './themes';
 
 /** Corpus chargé : fichiers simples et listes regroupées par fichier (nom sans extension). */
@@ -52,5 +52,7 @@ export type Corpus = {
   coreBank?: CoreBankEntry[];
   /** Entrées de `journal.yaml` (spec 012) ; absent si le fichier n'existe pas (aucune vérification JOURNAL). */
   journal?: JournalEntry[];
+  /** Groupes de l'Assemblée de `groupes-parlementaires.yaml` (spec 014) ; absent si le fichier n'existe pas. */
+  assemblyGroups?: AssemblyGroup[];
 };
 export * from './research';

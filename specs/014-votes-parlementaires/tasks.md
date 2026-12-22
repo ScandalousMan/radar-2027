@@ -26,9 +26,12 @@ T010 à T012 sont confiées à trois agents : journaux et preuves dans des fichi
 
 ## Lot C — affichage (US2)
 
-- [ ] T020 [P] Contrat et schéma du vote et de la répartition du groupe dans le fichier détail.
-- [ ] T021 `PositionEvidence` : objet, date, sens du vote, répartition du groupe ; story et test.
-- [ ] T022 Test SC-003 : sans les données de groupe, scores, rangs et couverture identiques.
+- [X] T020 [P] Contrat et schéma du vote et de la répartition du groupe dans le fichier détail. Fait le 2026-12-22 : [contracts/vote-detail.md](contracts/vote-detail.md), bloc `vote` des sources, table `groupes-parlementaires.yaml`, règle `VOTE-SRC`, commande `data:votes annotate [--check]`.
+- [X] T021 `PositionEvidence` : objet, date, sens du vote, répartition du groupe ; story et test. Fait avec le composant `VoteContext`, aussi rendu dans `PositionCard`.
+- [X] T022 Test SC-003 : sans les données de groupe, scores, rangs et couverture identiques (`main.json` identique octet pour octet, `build.test.ts`).
+- [ ] T023 US2 scénario 2 (vote d'un groupe lié au parti d'un candidat sans vote nominatif, position inconnue) : reporté par le propriétaire le 2026-12-22, faute de choix éditorial par question et par candidat.
+
+52 sources de scrutin annotées, 1 écartée (Le Pen absente du scrutin n° 1214, amendement Garot) ; dates des deux sources du scrutin n° 478 (Mélenchon) corrigées au 17 avril 2018 (page officielle). Échantillon de 5 blocs vérifié sur les pages officielles : 0 écart. Les blocs ne s'afficheront qu'à la prochaine version publiée (lot E).
 
 ## Lot D — banque (US3)
 

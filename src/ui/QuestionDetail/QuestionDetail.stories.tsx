@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
+import { VOTE_FIXTURE } from '../VoteContext/fixture';
 import { QuestionDetail } from './QuestionDetail';
 
 const meta = {
@@ -33,4 +34,14 @@ export const CitationAbsente: Story = { name: 'Citation absente', args: { quote:
 export const Chargement: Story = { name: 'Détail en chargement', args: { detailState: 'loading' } };
 export const Erreur: Story = { name: 'Détail en erreur', args: { detailState: 'error' } };
 export const SansSignalement: Story = { name: 'Sans lien de signalement', args: { reportHref: undefined, reportEmailHref: undefined } };
+export const TireeDUnVote: Story = {
+  name: 'Position tirée d’un vote',
+  args: {
+    position: -1,
+    agreement: 'opposite',
+    evidence: 'declaration_vote',
+    quote: 'Mme Exemple, M. Fictif, Mme Modèle',
+    source: { title: 'Scrutin n° 1234 (fictif)', date: '2 avril 2025', url: 'https://exemple.invalid/scrutins/1234', vote: VOTE_FIXTURE },
+  },
+};
 export const Etroit320: Story = { name: 'Étroit 320 px', globals: { viewport: { value: 'mobile320', isRotated: false } } };

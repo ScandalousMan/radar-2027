@@ -104,7 +104,7 @@ export default async function CandidatePage({ params }: { params: Promise<Params
                       quote={p.quote}
                       justification={p.justification}
                       old={p.old === true}
-                      sources={sources.map(({ url, title, publishedAt, accessedAt }) => ({ url, title, publishedAt, accessedAt }))}
+                      sources={sources.map(({ url, title, publishedAt, accessedAt, vote }) => ({ url, title, publishedAt, accessedAt, ...(vote ? { vote } : {}) }))}
                       reportHref={report.github}
                       reportEmailHref={report.email}
                     />

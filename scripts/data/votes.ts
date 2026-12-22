@@ -1,18 +1,23 @@
-// pnpm data:votes fetch|search (014, FR-001 à FR-003) : scrutins publics de l'Assemblée nationale.
+// pnpm data:votes fetch|search|annotate (014) : scrutins publics de l'Assemblée nationale.
 // `fetch` télécharge les archives officielles dans le cache local (jamais versionné) ; `search`
-// liste les votes nominatifs d'un candidat sur un sujet. Pistes seulement : rien n'est écrit au corpus.
+// liste les votes nominatifs d'un candidat sur un sujet (pistes seulement) ; `annotate` écrit le
+// bloc `vote` des sources de scrutin déjà enregistrées (objet, sens, groupe), `--check` le compare.
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+import { isDeepStrictEqual } from 'node:util';
 import { fail, info, parseCli, resolvePaths, runCli, today, usage, type DataPaths } from './lib/cli';
-import { loadCorpus } from './lib/corpus';
+import { Document } from 'yaml';
+import { editYamlListItems, loadCorpus } from './lib/corpus';
+import { annotationGaps, annotations, type Annotation } from './lib/votes/annotate';
 import type { FetchLike } from './source';
 import { LEGISLATURES, parseScrutin, searchLeads, type Lead, type Legislature, type Scrutin } from './lib/votes/scrutins';
 import { readZip } from './lib/votes/zip';
 
 const HELP = `Usage :
   pnpm data:votes fetch [--legislature <15|16|17>]… [--corpus <dossier>]
-  pnpm data:votes search --candidate <id> --term <texte> [--term <texte>]… [--whole] [--limit <n>] [--json] [--corpus <dossier>]`;
+  pnpm data:votes search --candidate <id> --term <texte> [--term <texte>]… [--whole] [--limit <n>] [--json] [--corpus <dossier>]
+  pnpm data:votes annotate [--check] [--corpus <dossier>]`;
 
 const BASE = 'https://data.assemblee-nationale.fr/static/openData/repository';
 export const ARCHIVES: Record<Legislature, string> = {
@@ -84,8 +89,36 @@ export function search(paths: DataPaths, candidate: string, terms: readonly stri
   const known = corpus.candidates.find((c) => c.id === candidate);
   if (!known) usage(`Candidat inconnu : ${candidate}.`);
   if (!known.assembleeId) fail(`${known.name} n'a pas d'identifiant de député (assembleeId) : aucun vote nominatif à chercher.`);
-  const actors = new Map(corpus.candidates.flatMap((c) => (c.assembleeId ? [[c.assembleeId, c.id] as const] : [])));
+  const { actors } = actorsOf(paths);
   return searchLeads(loadScrutins(paths, actors), candidate, terms);
+}
+
+function actorsOf(paths: DataPaths) {
+  const { corpus } = loadCorpus(paths.corpusDir);
+  return { corpus, actors: new Map(corpus.candidates.flatMap((c) => (c.assembleeId ? [[c.assembleeId, c.id] as const] : []))) };
+}
+
+/** Bloc `vote` de chaque source de scrutin de l'Assemblée ; écrit dans le corpus sauf `check`. */
+export function annotate(paths: DataPaths, options: { check?: boolean } = {}): { list: Annotation[]; gaps: string[]; written: number } {
+  const { corpus, actors } = actorsOf(paths);
+  const list = annotations(corpus, loadScrutins(paths, actors));
+  const gaps = annotationGaps(corpus, list);
+  let written = 0;
+  if (!options.check) {
+    const votes = new Map(list.flatMap((a) => ('vote' in a ? [[a.source, a] as const] : [])));
+    const doc = new Document();
+    for (const file of new Set([...votes.values()].map((a) => a.file))) {
+      editYamlListItems(join(paths.corpusDir, 'sources', `${file}.yaml`), (item) => {
+        const a = votes.get(String(item.get('id')));
+        const current = corpus.sources.get(file)?.find((s) => s.id === a?.source)?.vote;
+        if (!a || isDeepStrictEqual(current, a.vote)) return false;
+        item.set('vote', doc.createNode(a.vote));
+        written += 1;
+        return true;
+      });
+    }
+  }
+  return { list, gaps, written };
 }
 
 export function renderLead(lead: Lead): string {
@@ -102,6 +135,7 @@ async function main(argv: string[]): Promise<number> {
       candidate: { type: 'string' },
       term: { type: 'string', multiple: true },
       whole: { type: 'boolean' },
+      check: { type: 'boolean' },
       json: { type: 'boolean' },
       limit: { type: 'string' },
       corpus: { type: 'string' },
@@ -113,6 +147,17 @@ async function main(argv: string[]): Promise<number> {
   if (rest.length > 0) usage(HELP);
   if (command === 'fetch') {
     for (const m of await fetchArchives(paths, parseLegislatures(values.legislature))) info(`${m.scrutins} scrutins : ${m.url} (${m.sha256.slice(0, 19)}…)`);
+    return 0;
+  }
+  if (command === 'annotate') {
+    const { list, gaps, written } = annotate(paths, { check: values.check });
+    for (const a of list) if ('skipped' in a) info(`– ${a.source} : ${a.skipped}`);
+    info(`${list.filter((a) => 'vote' in a).length} source(s) de scrutin annotable(s), ${list.filter((a) => 'skipped' in a).length} écartée(s).`);
+    if (values.check) {
+      for (const g of gaps) info(`✗ ${g}`);
+      if (gaps.length > 0) fail(`${gaps.length} écart(s) entre le corpus et l'archive.`);
+      info('Blocs vote conformes à l’archive.');
+    } else info(`${written} bloc(s) vote écrit(s).`);
     return 0;
   }
   if (command !== 'search' || !values.candidate || !values.term?.length) return usage(HELP);
