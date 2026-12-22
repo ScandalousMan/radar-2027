@@ -12,10 +12,12 @@ import {
   type MainDataset,
   type PositionCell,
   type PublishedSource,
+  type PublishedVote,
 } from '@/core/dataset';
 import { allPositions, allQuestions } from '../corpus';
 import { isKnown, isScaleValue, sourceIndex } from '../positions';
-import { EvidenceKindSchema, type Corpus, type Position, type Research } from '../schema';
+import { EvidenceKindSchema, type Corpus, type Position, type Research, type Source } from '../schema';
+import { assemblyScrutinRef } from '../votes/scrutins';
 import type { SourceCache } from '../rules/types';
 import { DEFAULT_THRESHOLDS } from '../schema';
 import { computeActiveBank, type ActiveBank } from './active-bank';
@@ -111,6 +113,26 @@ export function buildMain(corpus: Corpus, options: BuildOptions): MainDataset {
   return MainDatasetSchema.parse(main);
 }
 
+/** Vote du candidat du fichier sur une page de scrutin (014 US2), avec le nom de son groupe d'alors. */
+function publishedVote(corpus: Corpus, source: Source, candidateId: string): { vote?: PublishedVote } {
+  const vote = source.vote;
+  const ref = assemblyScrutinRef(source.url);
+  if (!vote || !ref || vote.candidate !== candidateId) return {};
+  const group = corpus.assemblyGroups?.find((g) => g.id === vote.group);
+  // VOTE-SRC garantit le groupe ; sans lui, rien n'est publié plutôt qu'un nom inventé.
+  if (!group) return {};
+  return {
+    vote: {
+      legislature: ref.legislature,
+      number: ref.number,
+      object: vote.object,
+      sense: vote.sense,
+      ...(vote.corrected ? { corrected: true as const } : {}),
+      group: { name: group.name, ...vote.split },
+    },
+  };
+}
+
 export function buildDetail(corpus: Corpus, candidateId: string, options: BuildOptions): CandidateDetail {
   const candidate = corpus.candidates.find((c) => c.id === candidateId);
   if (!candidate) throw new Error(`candidat inconnu : ${candidateId}`);
@@ -140,6 +162,7 @@ export function buildDetail(corpus: Corpus, candidateId: string, options: BuildO
         publishedAt: { date: s.publishedAt.date, precision: s.publishedAt.precision },
         accessedAt: s.accessedAt,
         ...(s.archiveUrl ? { archiveUrl: s.archiveUrl } : {}),
+        ...publishedVote(corpus, s, candidateId),
       };
     }
   }

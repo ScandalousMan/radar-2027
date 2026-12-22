@@ -277,6 +277,21 @@
       },
       "quote": "Propos du candidat, le {date}",
       "newTab": "(nouvel onglet)"
+    },
+    "voteContext": {
+      "label": "Scrutin n° {number}",
+      "title": "Scrutin n° {number}, {legislature}e législature, {date}",
+      "object": "Objet",
+      "candidateVote": "Son vote",
+      "sense": {
+        "pour": "pour",
+        "contre": "contre",
+        "abstention": "abstention"
+      },
+      "corrected": "mise au point déposée ensuite : vote déclaré différent",
+      "group": "Son groupe d’alors",
+      "split": "{pour, plural, =0 {aucun pour} one {# pour} other {# pour}}, {contre, plural, =0 {aucun contre} one {# contre} other {# contre}}, {abstention, plural, =0 {aucune abstention} one {# abstention} other {# abstentions}}",
+      "groupNote": "Le vote du groupe est donné comme contexte : il n’entre pas dans le calcul de proximité."
     }
   },
   "methodology": {

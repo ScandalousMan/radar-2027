@@ -1,6 +1,7 @@
 import { screen, within } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import { fr, renderWithIntl } from '@/lib/test-utils';
+import { VOTE_FIXTURE } from '../VoteContext/fixture';
 import { PositionCard, type PositionCardProps } from './PositionCard';
 
 /** Testing Library ramène les espaces insécables à des espaces dans ses recherches de texte. */
@@ -37,6 +38,13 @@ describe('PositionCard', () => {
     expect(link).toHaveAttribute('rel', 'noopener noreferrer');
     expect(screen.getByText(/publiée en octobre 2026/)).toBeInTheDocument();
     expect(screen.getByText(/publiée le 12 septembre 2026/)).toBeInTheDocument();
+  });
+
+  it('source de scrutin : vote et groupe sous la source, rien sur les autres (014)', () => {
+    renderWithIntl(<PositionCard {...props} sources={[props.sources[0]!, { ...props.sources[1]!, vote: VOTE_FIXTURE }]} />);
+    const regions = screen.getAllByRole('region', { name: /Scrutin/ });
+    expect(regions).toHaveLength(1);
+    expect(within(regions[0]!).getByText(text('Scrutin n° 1234, 17e législature, 12 septembre 2026'))).toBeInTheDocument();
   });
 
   it('marque « ancienne » et lien de signalement conditionnels', () => {

@@ -1,11 +1,19 @@
 import { useFormatter, useTranslations } from 'next-intl';
-import type { DateWithPrecision, EvidenceLevel, ScaleValue } from '@/core/dataset';
+import type { DateWithPrecision, EvidenceLevel, PublishedVote, ScaleValue } from '@/core/dataset';
 import { formatPublishedAt, parseDay, type DateParts } from '@/lib/published-date';
 import { Button } from '../Button';
 import { Card } from '../Card';
 import { EvidenceBadge } from '../EvidenceBadge';
+import { VoteContext } from '../VoteContext';
 
-export type PositionCardSource = { url: string; title: string; publishedAt: DateWithPrecision; accessedAt: string };
+export type PositionCardSource = {
+  url: string;
+  title: string;
+  publishedAt: DateWithPrecision;
+  accessedAt: string;
+  /** Vote du candidat sur cette page de scrutin et répartition de son groupe (014). */
+  vote?: PublishedVote;
+};
 
 export type PositionCardProps = {
   /** Énoncé de la question. */
@@ -87,6 +95,7 @@ export function PositionCard({ question, value, level, quote, justification, old
                   {' · '}
                   {t('accessedOn', { date: dateFormat(parseDay(s.accessedAt), { day: 'numeric', month: 'long', year: 'numeric' }) })}
                 </span>
+                {s.vote ? <VoteContext vote={s.vote} date={formatPublishedAt(s.publishedAt, dateFormat)} className="mt-2" /> : null}
               </li>
             ))}
           </ul>

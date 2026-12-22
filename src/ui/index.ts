@@ -29,3 +29,4 @@ export * from './SharePanel';
 export * from './ThemeChip';
 export * from './ThemePicker';
 export * from './ThemeScoreList';
+export * from './VoteContext';

@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
+import { VOTE_FIXTURE } from '../VoteContext/fixture';
 import { PositionCard } from './PositionCard';
 
 const sources = [
@@ -39,4 +40,14 @@ export const Ancienne: Story = {
   args: { old: true, sources: [{ ...sources[1]!, publishedAt: { date: '2019-04-02', precision: 'day' } }], level: 'declaration_vote' },
 };
 export const TroisSources: Story = { name: 'Trois sources de précisions différentes', args: { sources } };
+export const TireeDUnVote: Story = {
+  name: 'Position tirée d’un vote',
+  args: {
+    value: -1,
+    level: 'declaration_vote',
+    quote: 'Mme Exemple, M. Fictif, Mme Modèle',
+    justification: 'Vote personnel contre l’amendement, seule preuve : −1 au plus.',
+    sources: [{ url: 'https://exemple.invalid/scrutins/1234', title: 'Scrutin n° 1234 (fictif)', publishedAt: { date: '2025-04-02', precision: 'day' }, accessedAt: '2026-11-28', vote: VOTE_FIXTURE }],
+  },
+};
 export const SansSignalement: Story = { name: 'Sans lien de signalement', args: { reportHref: undefined } };

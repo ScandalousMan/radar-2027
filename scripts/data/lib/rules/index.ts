@@ -38,6 +38,7 @@ import { SCALE } from './SCALE';
 import { SRC_AGGREGATOR } from './SRC-AGGREGATOR';
 import { SUBJECT } from './SUBJECT';
 import { VOTE_CAP } from './VOTE-CAP';
+import { VOTE_SRC } from './VOTE-SRC';
 import type { Rule, RuleContext, Violation, Warning } from './types';
 
 export const RULES: Rule[] = [
@@ -64,6 +65,7 @@ export const RULES: Rule[] = [
   SCALE,
   // Votes parlementaires (spec 014) : plafond ±1 d'une position fondée sur des votes seuls.
   VOTE_CAP,
+  VOTE_SRC,
   // Banque cœur (spec 010) : muette si data/corpus/banque-coeur.yaml est absent.
   CORE,
   // Corpus de preuves de la recherche (spec 008) : muettes si data/recherche/ est absent.

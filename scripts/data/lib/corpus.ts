@@ -7,6 +7,7 @@ import { isMap, isScalar, isSeq, parse, parseDocument, stringify, type Document,
 import type { z } from 'zod';
 import { EXEMPLARITY_THEME_ID } from '@/core/dataset';
 import {
+  AssemblyGroupSchema,
   CandidateSchema,
   ContributorSchema,
   CoreBankEntrySchema,
@@ -96,6 +97,8 @@ function yamlFiles(dir: string): string[] {
     .sort();
 }
 
+export const ASSEMBLY_GROUPS_FILE = 'groupes-parlementaires.yaml';
+
 export type LoadedCorpus = { corpus: Corpus; violations: Violation[] };
 
 export function loadCorpus(corpusDir: string): LoadedCorpus {
@@ -173,6 +176,9 @@ export function loadCorpus(corpusDir: string): LoadedCorpus {
   // Journal des changements (spec 012) : facultatif.
   const journalFile = join(corpusDir, 'journal.yaml');
   if (existsSync(journalFile)) corpus.journal = loadList(journalFile, 'journal.yaml', JournalEntrySchema, violations);
+  // Groupes de l'Assemblée (spec 014) : facultatif.
+  const groupsFile = join(corpusDir, ASSEMBLY_GROUPS_FILE);
+  if (existsSync(groupsFile)) corpus.assemblyGroups = loadList(groupsFile, ASSEMBLY_GROUPS_FILE, AssemblyGroupSchema, violations);
   return { corpus, violations };
 }
 

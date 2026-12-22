@@ -67,6 +67,12 @@ export function parseScrutin(raw: unknown, actors: ReadonlyMap<string, string>):
   };
 }
 
+/** Législature et numéro d'une page de scrutin de l'Assemblée (`www.` ou `questions.`, ancre admise), sinon `null`. */
+export function assemblyScrutinRef(url: string): { legislature: number; number: number } | null {
+  const m = /^https:\/\/(?:www\.|questions\.)?assemblee-nationale\.fr\/dyn\/(\d+)\/scrutins\/(\d+)\/?(?:#[\w-]*)?$/i.exec(url);
+  return m ? { legislature: Number(m[1]), number: Number(m[2]) } : null;
+}
+
 export const scrutinUrl = (s: Pick<Scrutin, 'legislature' | 'number'>) => `https://www.assemblee-nationale.fr/dyn/${s.legislature}/scrutins/${s.number}`;
 
 export const fold = (value: string) =>

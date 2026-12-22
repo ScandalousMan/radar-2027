@@ -122,6 +122,13 @@ Aucun objectif chiffré de couverture n'est fixé : le nombre de votes réelleme
 
 Hors périmètre : scrutins du Sénat et du Parlement européen, à traiter ensuite avec les mêmes règles pour Bruno Retailleau et Raphaël Glucksmann.
 
+## Tranché le 2026-12-22 (lot C)
+
+- Le vote et la répartition du groupe sont gardés **dans le corpus**, en bloc `vote` des sources de scrutin, écrit depuis l'archive par `pnpm data:votes annotate` ; la publication reste reproductible sans l'archive.
+- **Assemblée seule** : les scrutins du Sénat et du Parlement européen gardent l'affichage habituel (citation et source).
+- Les **noms de groupes** viennent d'une table versionnée, `groupes-parlementaires.yaml`, chaque nom relevé sur une page officielle de scrutin.
+- **US2 scénario 2 reporté** (T023) : il demande un choix éditorial par question et par candidat.
+
 ## Positions déjà publiées à relire (lot B)
 
 Sept positions `reviewed` valent ±2 et ne citent que des votes. Aucune n'est modifiée par cette spec ; chacune est soumise au propriétaire dans la PR de données.
