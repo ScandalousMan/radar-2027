@@ -168,3 +168,8 @@ Sept positions `reviewed` valent ±2 et ne citent que des votes. Aucune n'est mo
 - Elle reste une donnée interne, jamais publiée : la justification publique dit déjà pourquoi ±2 est gardé.
 - Une page de scrutin se reconnaît à son adresse (Assemblée : `/dyn/<législature>/scrutins/`, y compris `questions.` ; Sénat : `/scrutin-public/` ; Parlement européen : résultats des votes par appel nominal, `PV-…-RCV`), car le type `declaration_vote` couvre aussi les comptes rendus de séance.
 - La règle ne contrôle que les positions relues ; un brouillon à ±2 est refusé à sa relecture (`data:review` l'exécute).
+
+## Tranché le 2026-12-22 (lot D)
+
+- Un vote se lit sur le **texte adopté**, pas sur son titre : la loi de 2026 dite « présomption de légitime défense » ne crée plus cette présomption, elle ne documente donc pas la question.
+- Un amendement cosigné qui renforce une interdiction vaut soutien à cette interdiction, à pleine valeur (Le Pen, réseaux sociaux avant 15 ans : +2).
