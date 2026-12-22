@@ -1746,3 +1746,302 @@
   journal: 2026-12-13-coeur-lot-5-b
   createdAt: 2026-12-13
   updatedAt: 2026-12-13
+
+- id: gabriel-attal-environnement-001
+  personality: gabriel-attal
+  kind: POSITION
+  theme: environnement
+  question: environnement-calendrier-logements-mal-isoles
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: PARAPHRASE
+  paraphrase: >-
+    Gabriel Attal a voté contre l'amendement n° 33 (Droite républicaine), qui reportait au 1er janvier
+    2028 l'interdiction de louer les logements « passoires thermiques » prévue à partir de 2025, puis
+    contre l'amendement n° 25 (Horizons), qui décalait tout le calendrier.
+  speaker: Gabriel Attal
+  actionScope: >-
+    Proposition de loi n° 629, 17e législature, première lecture, article premier : scrutin n° 660 (amendement
+    n° 33, vote contre, rejeté) et scrutin n° 661 (amendement n° 25, vote contre, rejeté) ; https://www.assemblee-nationale.fr/dyn/17/scrutins/660
+    et /661. Exposés des amendements lus sur https://www.assemblee-nationale.fr/dyn/17/amendements/0629/AN/33
+    et /25.
+  context: >-
+    Proposition de loi sur les litiges de décence énergétique en copropriété. L'amendement n° 33 reportait
+    le calendrier à 2028, l'amendement n° 25 le remplaçait par 2029, 2032 et 2038.
+  verificationNotes: >-
+    Page officielle du scrutin ouverte le 2026-12-21 et enregistrée en texte ; nom retrouvé dans la liste
+    nominative indiquée. Sources du scrutin n° 661 : gabriel-attal-assemblee-nationale-scrutin-n-661-17e-legislature-amendement.
+    Exposés des amendements lus sur leurs pages officielles (non enregistrées).
+  source: gabriel-attal-assemblee-nationale-scrutin-n-660-17e-legislature-amendement
+  publisher: Assemblée nationale
+  locator: {kind: passage, value: 'liste nominative « Contre », Ensemble pour la République'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: 17e législature, député
+  rationale:
+    interpretation: >-
+      Deux votes contre des amendements qui reportaient l'interdiction de louer (nos 33 et 25, même texte,
+      même séance : un seul vote pour le plafond). Soutien qualifié au maintien du calendrier : le même
+      jour, Attal a voté pour l'article premier (scrutin n° 673, rejeté), qui ouvrait des exceptions en
+      copropriété. Valeur suggérée : +1 (vote seul, plafond).
+  statedAt: {date: 2025-01-29, precision: day}
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+
+- id: gabriel-attal-travail-002
+  personality: gabriel-attal
+  kind: POSITION
+  theme: travail
+  question: travail-retraite-62-ans
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: PARAPHRASE
+  paraphrase: >-
+    Gabriel Attal a voté contre l'ensemble de la proposition de loi visant à annuler les dernières réformes
+    des retraites portant sur l'âge de départ et le nombre d'annuités.
+  speaker: Gabriel Attal
+  actionScope: >-
+    Scrutin n° 217 (17e législature), ensemble de la proposition de loi, première lecture, vote contre
+    ; texte non adopté. https://www.assemblee-nationale.fr/dyn/17/scrutins/217
+  context: Scrutin sur l'ensemble du texte, groupe EPR unanime (58 contre).
+  verificationNotes: >-
+    Page officielle du scrutin ouverte le 2026-12-21 et enregistrée en texte ; nom retrouvé dans la liste
+    nominative indiquée. Texte voté non relu article par article : son objet est pris du titre officiel
+    du scrutin.
+  source: gabriel-attal-assemblee-nationale-scrutin-n-217-17e-legislature-propositio
+  publisher: Assemblée nationale
+  locator: {kind: passage, value: 'liste nominative « Contre », Ensemble pour la République'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  temporalRelevance: DATED
+  period: 17e législature, député
+  rationale:
+    interpretation: >-
+      Vote contre la proposition qui annulait les réformes portant sur l'âge de départ, donc le retour
+      à 62 ans. Vote sur un texte de niche du RN : le rejet peut aussi tenir à son origine, d'où une opposition
+      qualifiée. Valeur suggérée : -1 pour ce vote seul ; -2 avec la proposition de supprimer l'âge légal.
+  statedAt: {date: 2024-10-31, precision: day}
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+
+- id: gabriel-attal-travail-003
+  personality: gabriel-attal
+  kind: POSITION
+  theme: travail
+  question: travail-retraite-62-ans
+  qualification: EXPLICIT_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: >-
+    Seule comptera la durée de cotisation, avec de vraies décotes et surcotes : chacun pourra partir plus
+    tôt avec une pension plus faible, ou plus tard pour toucher davantage.
+  speaker: Gabriel Attal
+  context: >-
+    Page de campagne sur la proposition de 1 000 euros par naissance, qui rappelle la suppression de l'âge
+    légal (vidéo du 3 décembre 2026).
+  verificationNotes: >-
+    Page ouverte le 2026-12-21, texte brut converti et enregistré. La phrase est de la rédaction de la
+    campagne, sous l'intitulé « Gabriel Attal propose de supprimer l'âge légal ».
+  source: gabriel-attal-gabriel-attal-veut-1-000-euros-pour-chaque-bebe-retraites-su
+  publisher: attalpresident.fr (site de campagne)
+  locator: {kind: passage, value: 'section « Fini l''âge légal, place à la durée de cotisation »'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: >-
+      Supprimer tout âge légal au profit de la seule durée de cotisation est incompatible avec un âge
+      légal ramené à 62 ans. Valeur suggérée : -2 (avec le vote du scrutin n° 217). Nuance : un départ
+      à 62 ans resterait possible avec une pension plus faible.
+  statedAt: {date: 2026-12-03, precision: day}
+  publishedAt: {date: 2026-12-12, precision: day}
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+
+- id: gabriel-attal-institutions-001
+  personality: gabriel-attal
+  kind: POSITION
+  theme: institutions
+  question: institutions-competences-retour-etat-v2
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: >-
+    faire du maire l'élu disposant des plus grandes marges de manœuvre et de décision, en accordant davantage
+    de confiance aux acteurs locaux.
+  speaker: Gabriel Attal
+  context: >-
+    Compte rendu de campagne du Salon des maires : Attal souhaite aussi que l'État se recentre sur ses
+    missions régaliennes et partage davantage ses responsabilités avec les collectivités.
+  verificationNotes: Page ouverte et enregistrée le 2026-12-21.
+  source: gabriel-attal-gabriel-attal-veut-faire-du-maire-l-elu-le-plus-puissant-de
+  publisher: attalpresident.fr (site de campagne)
+  locator: {kind: passage, value: section « Replacer les maires au cœur de la décision publique »}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: >-
+      Plus de marges de décision aux élus locaux et un État recentré sur le régalien : sens contraire
+      d'un transfert des collectivités vers l'État. Qualifiée : l'énoncé vise « certaines compétences
+      », et une plateforme Renaissance de 2025 (position de parti) proposait de recentraliser l'aide sociale
+      à l'enfance. Valeur suggérée : -1.
+  statedAt: {date: 2026-11-25, precision: day}
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+
+- id: gabriel-attal-sante-002
+  personality: gabriel-attal
+  kind: POSITION
+  theme: sante
+  question: sante-regulation-installation-medecins
+  qualification: QUALIFIED_OPPOSITION
+  quoteStatus: VERIFIED_QUOTE
+  quote: >-
+    Imposer aux généralistes leur lieu d'installation serait contre-productif, car on ne réussirait pas
+    à couvrir tous les besoins.
+  speaker: Gabriel Attal
+  context: >-
+    Compte rendu d'un débat avec les Français à Blois et à Bourges ; Attal y mise sur la formation de
+    20 000 médecins et sur les délégations de tâches.
+  verificationNotes: >-
+    Page ouverte et enregistrée le 2026-12-21. Confirme et précise gabriel-attal-sante-001 (2024, AMBIGUOUS).
+  source: gabriel-attal-gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges-s
+  publisher: attalpresident.fr (site de campagne)
+  locator: {kind: passage, value: 'section « Santé : former davantage de médecins et libérer du temps
+      médical »'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: >-
+      Refus d'imposer aux généralistes leur lieu d'installation. Qualifiée : l'énoncé parle de régulation
+      dans les zones bien dotées, que la page ne nomme pas. Valeur suggérée : -1.
+  statedAt: {date: 2026-10, precision: month}
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+
+- id: gabriel-attal-securite-003
+  personality: gabriel-attal
+  kind: POSITION
+  theme: securite
+  question: securite-reconnaissance-faciale-police
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: VERIFIED_QUOTE
+  quote: >-
+    utiliser la reconnaissance faciale et l'intelligence artificielle pour identifier les pilleurs et
+    permettre des condamnations rapides
+  speaker: Gabriel Attal
+  context: Mesures défendues sur RTL face aux pillages.
+  verificationNotes: >-
+    Page ouverte et enregistrée le 2026-12-21. Renforce gabriel-attal-securite-002 (UNVERIFIED_QUOTE).
+  source: gabriel-attal-gabriel-attal-sur-rtl-retablir-l-ordre-site-de-campagne
+  publisher: attalpresident.fr (site de campagne)
+  locator: {kind: passage, value: liste des mesures défendues sur RTL}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027, émeutes d'octobre 2026
+  rationale:
+    interpretation: >-
+      Soutien à l'usage de la reconnaissance faciale pour identifier des pilleurs ; le propos ne dit pas
+      qu'elle doit fonctionner en temps réel dans l'espace public (identification possible après les faits).
+      Valeur suggérée : +1.
+  statedAt: {date: 2026-10-19, precision: day}
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+
+- id: gabriel-attal-economie-002
+  personality: gabriel-attal
+  kind: POSITION
+  theme: economie
+  question: economie-prix-energie-reglementes
+  qualification: AMBIGUOUS
+  quoteStatus: VERIFIED_QUOTE
+  quote: Le plan vise un mégawattheure à 75 euros pour les ménages
+  speaker: Gabriel Attal
+  context: Plan « Messmer II » de réduction de la dépendance énergétique.
+  verificationNotes: Page ouverte et enregistrée le 2026-12-21.
+  source: gabriel-attal-reduire-notre-dependance-energetique-plan-messmer-ii
+  publisher: attalpresident.fr (site de campagne)
+  locator: {kind: passage, value: section « Une électricité moins chère »}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DOCUMENT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    interpretation: >-
+      Un objectif de prix pour les ménages n'est pas une réglementation des prix par l'État ; aucun instrument
+      n'est précisé sur la page. Aucune valeur suggérée.
+  statedAt: {date: 2026-09, precision: month}
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21
+
+- id: gabriel-attal-transport-001
+  personality: gabriel-attal
+  kind: POSITION
+  theme: transport
+  question: transport-concurrence-ferroviaire
+  qualification: QUALIFIED_SUPPORT
+  quoteStatus: PARAPHRASE
+  paraphrase: >-
+    Gabriel Attal a voté pour l'ensemble du projet de loi pour un nouveau pacte ferroviaire, en première
+    lecture puis sur le texte de la commission mixte paritaire.
+  speaker: Gabriel Attal
+  actionScope: >-
+    Scrutin n° 942 (15e législature), ensemble, texte de la CMP, vote pour ; première lecture : scrutin
+    n° 477 du 2018-04-17, vote pour. Plusieurs lectures d'un même texte, à compter pour un seul vote.
+    https://www.assemblee-nationale.fr/dyn/15/scrutins/942 et /477
+  context: >-
+    Loi de 2018 pour un nouveau pacte ferroviaire (réforme de la SNCF et calendrier d'ouverture à la concurrence).
+  verificationNotes: >-
+    Page officielle du scrutin ouverte le 2026-12-21 et enregistrée en texte ; nom retrouvé dans la liste
+    nominative indiquée. Le contenu du texte n'a pas été relu article par article : à confirmer sur le
+    dossier législatif.
+  source: gabriel-attal-assemblee-nationale-scrutin-n-942-15e-legislature-nouveau-pa
+  publisher: Assemblée nationale
+  locator: {kind: passage, value: 'liste nominative « Pour », La République en Marche'}
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_ACTION
+  attributionConfidence: HIGH
+  temporalRelevance: HISTORICAL
+  period: 15e législature, député
+  rationale:
+    interpretation: >-
+      Vote pour le nouveau pacte ferroviaire, dont l'ouverture à la concurrence est un objet central.
+      Qualifiée : vote sur l'ensemble d'un texte de 2018, député de la majorité ; le « davantage » de
+      l'énoncé s'apprécie aujourd'hui. Valeur suggérée : +1 (vote seul).
+  statedAt: {date: 2018-06-13, precision: day}
+  researchedAt: 2026-12-21
+  verifiedAt: 2026-12-21
+  journal: 2026-12-21-votes-lot-b-attal-roussel
+  createdAt: 2026-12-21
+  updatedAt: 2026-12-21

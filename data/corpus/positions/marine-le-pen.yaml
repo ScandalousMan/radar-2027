@@ -2222,3 +2222,20 @@
   reviewer: adrien
   reviewedAt: 2026-12-13
   reviewedHash: sha256:964b38d4c1687877f3f4b910cdf4836513a1c27e29ec674e306a89cb4aaa27df
+
+# Spec 014, lot B (2026-12-21) : positions transcrites par l'agent depuis les preuves de data/recherche
+# (journaux 2026-12-21-votes-lot-b-*), après vérification des citations et des votes nominatifs.
+
+- question: sante-hausse-franchises-medicales
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - marine-le-pen-scrutin-n-3598-votes-nominatifs-page-officielle-texte-copie
+  quote: "M. Robert Le Bourgeois Mme Marine Le Pen Mme Nadine Lechon"
+  quoteSource: marine-le-pen-scrutin-n-3598-votes-nominatifs-page-officielle-texte-copie
+  justification: "Assemblée nationale (8 novembre 2025) : vote « Pour » la suppression de l'article 18 du PLFSS 2026, qui étendait la franchise et créait une participation sur les soins dentaires. Vote seul : valeur plafonnée à ±1."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21

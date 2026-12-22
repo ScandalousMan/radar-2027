@@ -14,13 +14,13 @@
 
 ## Lot B — campagne (US1, PR de données)
 
-- [ ] T010 [P] Delphine Batho : 54 positions manquantes de la banque active.
-- [ ] T011 [P] Gabriel Attal (30) et Fabien Roussel (20).
-- [ ] T012 [P] Nicolas Dupont-Aignan (16), Jean-Luc Mélenchon (16) et Marine Le Pen (7).
-- [ ] T013 Chercher, pour les mêmes candidats, les votes qui contredisent une position publiée (FR-009).
+- [X] T010 [P] Delphine Batho : 54 positions manquantes de la banque active.
+- [X] T011 [P] Gabriel Attal (30) et Fabien Roussel (20).
+- [X] T012 [P] Nicolas Dupont-Aignan (16), Jean-Luc Mélenchon (16) et Marine Le Pen (7).
+- [X] T013 Chercher, pour les mêmes candidats, les votes qui contredisent une position publiée (FR-009).
 - [ ] T014 Soumettre au propriétaire les sept positions à ±2 fondées sur des votes seuls.
 - [ ] T015 Règle `VOTE-CAP` (R5), test et fixture de violation. Dépend de T014.
-- [ ] T016 Vérification indépendante, relecture, rapport de couverture avant et après pour les 17 candidats (FR-010).
+- [ ] T016 Vérification indépendante, relecture, rapport de couverture avant et après pour les 17 candidats (FR-010). Vérification et rapport faits le 2026-12-21 (`data/relectures/2026-12-21-votes-lot-b.md`) ; reste la relecture des 22 brouillons et l'arbitrage des cas écartés.
 
 T010 à T012 sont confiées à trois agents : journaux et preuves dans des fichiers propres à chaque candidat, positions en brouillon seulement.
 

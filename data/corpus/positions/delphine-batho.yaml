@@ -793,3 +793,111 @@
   reviewer: adrien
   reviewedAt: 2026-12-13
   reviewedHash: sha256:2b0e89505957beb9e7afae0721b20038b3d5dd661fc7b484791a93d7b3cfe9e1
+
+# Spec 014, lot B (2026-12-21) : positions transcrites par l'agent depuis les preuves de data/recherche
+# (journaux 2026-12-21-votes-lot-b-*), après vérification des citations et des votes nominatifs.
+
+- question: travail-retraite-62-ans
+  value: 2
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-ppl-n-1154-abroger-le-decalage-de-l-age-legal-de-62-a-64-ans
+    - delphine-batho-ppl-n-959-article-11-l-age-legal-de-depart-a-la-retraite-ne
+    - delphine-batho-scrutin-n-2257-liste-nominative-resolution-visant-a-abroger
+  quote: "notamment en ramenant l’âge légal de la retraite à 62 ans, et non 64 ans"
+  quoteSource: delphine-batho-ppl-n-1154-abroger-le-decalage-de-l-age-legal-de-62-a-64-ans
+  justification: "Proposition de loi n° 1154 cosignée (25 avril 2023) : abroger le report de l'âge légal « en ramenant l'âge légal de la retraite à 62 ans » ; même sens que la PPL n° 959 cosignée et que son vote pour l'abrogation (scrutin 17/2257, 2025)."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+
+- question: transport-concurrence-ferroviaire
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-amendement-n-133-au-projet-de-loi-pour-un-nouveau-pacte-ferr
+    - gabriel-attal-assemblee-nationale-scrutin-n-942-15e-legislature-nouveau-pa
+  quote: "fait peser un risque de déstabilisation et de réduction de l’offre de services TGV sur les territoires"
+  quoteSource: delphine-batho-amendement-n-133-au-projet-de-loi-pour-un-nouveau-pacte-ferr
+  justification: "Amendement n° 133 cosigné au pacte ferroviaire (avril 2018) : l'ouverture en libre accès « fait peser un risque » sur l'offre TGV ; vote contre le texte (scrutin 15/942). Réserve sur l'ouverture, sans opposition de principe à toute concurrence."
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+
+- question: sante-hausse-franchises-medicales
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-scrutin-n-3598-liste-nominative-suppression-de-l-article-18
+  quote: "Pour : 18 M. Pouria Amirshahi Mme Clémentine Autain Mme Delphine Batho"
+  quoteSource: delphine-batho-scrutin-n-3598-liste-nominative-suppression-de-l-article-18
+  justification: "Assemblée nationale (8 novembre 2025) : vote « Pour » la suppression de l'article 18 du PLFSS 2026, qui étendait les sommes laissées à la charge des patients. Vote seul : valeur plafonnée à ±1."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+
+- question: democratie-referendum-exceptionnel
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-reporterre-2021-09
+  quote: "la reconnaissance de conventions citoyennes pouvant déboucher sur des référendums à questions multiples"
+  quoteSource: delphine-batho-reporterre-2021-09
+  justification: "Entretien à Reporterre (septembre 2021) : elle propose des conventions citoyennes « pouvant déboucher sur des référendums », ce qui élargit le recours au référendum."
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+
+- question: immigration-regularisation-cinq-ans
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-amendement-n-356-projet-de-loi-immigration-et-droit-d-asile
+  quote: "bénéficient de plein droit, après trois années de présence dans ces organismes, de l’admission exceptionnelle au séjour"
+  quoteSource: delphine-batho-amendement-n-356-projet-de-loi-immigration-et-droit-d-asile
+  justification: "Amendement n° 356 cosigné (projet de loi immigration, avril 2018) : admission exceptionnelle au séjour de plein droit après trois ans de présence dans les organismes d'accueil ; régularisation par la durée de présence, pour un public restreint."
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+
+- question: energie-suspendre-nouvelles-eoliennes
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-amendement-n-cd930-suppression-de-l-article-1er-ca-avis-conf
+  quote: "La mesure proposée dans cet article alourdit les procédures et met en péril l'atteinte par la France de ses objectifs de développement des énergies renouvelables."
+  quoteSource: delphine-batho-amendement-n-cd930-suppression-de-l-article-1er-ca-avis-conf
+  justification: "Amendement CD930 (novembre 2022) : elle demande la suppression d'un article qui « alourdit les procédures » et menace les objectifs de développement des renouvelables ; incompatible avec une suspension des nouvelles éoliennes."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+
+- question: securite-pouvoirs-polices-municipales
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-question-au-gouvernement-n-3077-de-mme-delphine-batho-loppsi
+  quote: "la sécurité dans notre République est une mission régalienne qui appartient à l'État et à lui seul"
+  quoteSource: delphine-batho-question-au-gouvernement-n-3077-de-mme-delphine-batho-loppsi
+  justification: "Question au Gouvernement (16 mars 2011, LOPPSI) : la sécurité est « une mission régalienne qui appartient à l'État et à lui seul » ; opposition, ancienne, à l'extension des pouvoirs des polices municipales."
+  old: true
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21

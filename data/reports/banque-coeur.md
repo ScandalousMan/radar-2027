@@ -2,8 +2,8 @@
 
 100 questions cœur × 17 candidats déclarés = 1700 paires. Objectif : au moins 14 candidats renseignés par question.
 
-- Questions à l’objectif : **13** / 100 ; saturées sous l’objectif (le reste épuisé) : 37.
-- Paires : 1012 renseignées, 0 en relecture, 616 épuisées, 72 ouvertes.
+- Questions à l’objectif : **13** / 100 ; saturées sous l’objectif (le reste épuisé) : 33.
+- Paires : 1012 renseignées, 18 en relecture, 601 épuisées, 69 ouvertes.
 
 ## Distribution de la couverture
 
@@ -27,7 +27,7 @@
 
 | Candidat | Renseignées | En relecture | Épuisées | Ouvertes |
 |---|---|---|---|---|
-| Delphine Batho | 36 | 0 | 59 | 5 |
+| Delphine Batho | 36 | 4 | 55 | 5 |
 | Anasse Kazib | 41 | 0 | 57 | 2 |
 | Nathalie Arthaud | 41 | 0 | 58 | 1 |
 | Dominique de Villepin | 42 | 0 | 52 | 6 |
@@ -35,15 +35,15 @@
 | Édouard Philippe | 52 | 0 | 42 | 6 |
 | Raphaël Glucksmann | 56 | 0 | 38 | 6 |
 | Juan Branco | 58 | 0 | 37 | 5 |
-| Gabriel Attal | 59 | 0 | 39 | 2 |
+| Gabriel Attal | 59 | 4 | 35 | 2 |
 | Bruno Retailleau | 65 | 0 | 29 | 6 |
 | Florian Philippot | 65 | 0 | 34 | 1 |
 | David Lisnard | 69 | 0 | 24 | 7 |
-| Fabien Roussel | 69 | 0 | 23 | 8 |
+| Fabien Roussel | 69 | 2 | 23 | 6 |
 | Éric Zemmour | 70 | 0 | 26 | 4 |
-| Jean-Luc Mélenchon | 76 | 0 | 15 | 9 |
-| Nicolas Dupont-Aignan | 76 | 0 | 21 | 3 |
-| Marine Le Pen | 87 | 0 | 12 | 1 |
+| Jean-Luc Mélenchon | 76 | 5 | 11 | 8 |
+| Nicolas Dupont-Aignan | 76 | 2 | 19 | 3 |
+| Marine Le Pen | 87 | 1 | 11 | 1 |
 
 ## Missions (candidats les moins couverts d’abord)
 
@@ -91,22 +91,20 @@
 42. **David Lisnard × International** (1) : international-quitter-commandement-otan
 43. **David Lisnard × Numérique** (1) : numerique-assouplir-regles-ia
 44. **Fabien Roussel × Défense** (2) : defense-armes-ukraine, defense-renoncer-modernisation-dissuasion
-45. **Fabien Roussel × Justice** (2) : justice-peines-minimales-recidive, justice-sanction-financiere-parents
-46. **Fabien Roussel × Agriculture** (1) : agriculture-retenues-eau-irrigation
-47. **Fabien Roussel × Environnement** (1) : environnement-calendrier-logements-mal-isoles
-48. **Fabien Roussel × Immigration** (1) : immigration-francais-prioritaires-logement-social
-49. **Fabien Roussel × Institutions** (1) : institutions-autonomie-fiscale-collectivites
-50. **Éric Zemmour × Démocratie** (1) : democratie-champ-referendum-inchange
-51. **Éric Zemmour × Éducation** (1) : education-postes-baisse-demographique
-52. **Éric Zemmour × Santé** (1) : sante-regulation-installation-medecins
-53. **Éric Zemmour × Travail** (1) : travail-durcir-indemnisation-chomage
-54. **Jean-Luc Mélenchon × Immigration** (3) : immigration-regroupement-familial-ressources, immigration-asile-examen-hors-europe-v2, immigration-denoncer-accord-franco-algerien-1968
-55. **Jean-Luc Mélenchon × Société** (2) : societe-signes-religieux-competitions-sportives, societe-interdire-voile-mineures-espace-public
-56. **Jean-Luc Mélenchon × Défense** (1) : defense-renoncer-modernisation-dissuasion
-57. **Jean-Luc Mélenchon × Fiscalité** (1) : fiscalite-baisse-impot-societes
-58. **Jean-Luc Mélenchon × International** (1) : international-reconnaissance-etat-palestine
-59. **Jean-Luc Mélenchon × Sécurité** (1) : securite-pouvoirs-polices-municipales
-60. **Nicolas Dupont-Aignan × Environnement** (1) : environnement-taxe-carbone-importations
-61. **Nicolas Dupont-Aignan × Fiscalité** (1) : fiscalite-reduire-allegements-cotisations
-62. **Nicolas Dupont-Aignan × Transport** (1) : transport-subventionner-fret-ferroviaire
-63. **Marine Le Pen × Économie** (1) : economie-reduire-nombre-fonctionnaires
+45. **Fabien Roussel × Agriculture** (1) : agriculture-retenues-eau-irrigation
+46. **Fabien Roussel × Environnement** (1) : environnement-calendrier-logements-mal-isoles
+47. **Fabien Roussel × Immigration** (1) : immigration-francais-prioritaires-logement-social
+48. **Fabien Roussel × Institutions** (1) : institutions-autonomie-fiscale-collectivites
+49. **Éric Zemmour × Démocratie** (1) : democratie-champ-referendum-inchange
+50. **Éric Zemmour × Éducation** (1) : education-postes-baisse-demographique
+51. **Éric Zemmour × Santé** (1) : sante-regulation-installation-medecins
+52. **Éric Zemmour × Travail** (1) : travail-durcir-indemnisation-chomage
+53. **Jean-Luc Mélenchon × Immigration** (3) : immigration-regroupement-familial-ressources, immigration-asile-examen-hors-europe-v2, immigration-denoncer-accord-franco-algerien-1968
+54. **Jean-Luc Mélenchon × Société** (2) : societe-signes-religieux-competitions-sportives, societe-interdire-voile-mineures-espace-public
+55. **Jean-Luc Mélenchon × Défense** (1) : defense-renoncer-modernisation-dissuasion
+56. **Jean-Luc Mélenchon × Fiscalité** (1) : fiscalite-baisse-impot-societes
+57. **Jean-Luc Mélenchon × International** (1) : international-reconnaissance-etat-palestine
+58. **Nicolas Dupont-Aignan × Environnement** (1) : environnement-taxe-carbone-importations
+59. **Nicolas Dupont-Aignan × Fiscalité** (1) : fiscalite-reduire-allegements-cotisations
+60. **Nicolas Dupont-Aignan × Transport** (1) : transport-subventionner-fret-ferroviaire
+61. **Marine Le Pen × Économie** (1) : economie-reduire-nombre-fonctionnaires

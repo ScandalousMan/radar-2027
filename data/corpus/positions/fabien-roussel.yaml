@@ -2307,3 +2307,35 @@
   reviewer: adrien
   reviewedAt: 2026-12-12
   reviewedHash: sha256:674b609ba890ee0493df3f69a88bff4f764f2d932ae8ddc22d95bc55b0c1d4bf
+
+# Spec 014, lot B (2026-12-21) : positions transcrites par l'agent depuis les preuves de data/recherche
+# (journaux 2026-12-21-votes-lot-b-*), après vérification des citations et des votes nominatifs.
+
+- question: societe-aide-active-a-mourir
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - fabien-roussel-assemblee-nationale-scrutin-n-4034-16e-legislature-suppressi
+    - fabien-roussel-fin-de-vie-fabien-roussel-souhaite-que-les-propositions-de-l
+  quote: "Contre : 5 Mme Elsa Faucillon Mme Émeline K/Bidi Mme Karine Lebon M. Fabien Roussel"
+  quoteSource: fabien-roussel-assemblee-nationale-scrutin-n-4034-16e-legislature-suppressi
+  justification: "Assemblée nationale (4 juin 2024) : vote « Contre » la suppression de l'article 5 du projet de loi fin de vie, qui autorisait l'aide à mourir ; franceinfo (2022) le rapporte personnellement favorable, avec réserves. Valeur plafonnée à ±1 (vote seul et paraphrase)."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
+
+- question: energie-supprimer-aides-solaire-eolien
+  value: -1
+  evidence: programme
+  sources:
+    - fabien-roussel-programme-presidentielle-2022-la-france-des-jours-heureux-fa
+  quote: "Ce projet visera à une forte croissance de la production électrique, en investissant dans les énergies renouve- lables (solaire, éolien et surtout dans l'hydraulique"
+  quoteSource: fabien-roussel-programme-presidentielle-2022-la-france-des-jours-heureux-fa
+  justification: "Programme présidentiel 2022 (janvier 2022) : investir dans les énergies renouvelables, « solaire, éolien et surtout dans l'hydraulique » ; sens contraire d'une suppression des aides, qu'il ne nomme pas."
+  status: draft
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-21
