@@ -653,7 +653,7 @@
     "intro": "Vos réponses restent dans votre navigateur. Le site mesure seulement, de façon agrégée, combien de visites franchissent chaque étape.",
     "measured": {
       "title": "Ce qui est mesuré",
-      "intro": "Un message est envoyé quand l’une de ces étapes est franchie :",
+      "intro": "Un message est envoyé quand l’une de ces étapes est franchie. Quand l’étape est l’affichage d’une page (accueil, fin du questionnaire, résultats), un second message compte la page vue, sans l’étape, ni le mode, ni la version :",
       "steps": {
         "home": "l’accueil est affiché ;",
         "themes": "les sujets sont validés ;",
@@ -662,7 +662,7 @@
         "share": "le partage est déclenché ;",
         "verdict": "vous répondez « Oui », « En partie » ou « Non » à la question sur la justesse du classement."
       },
-      "fieldsIntro": "Chaque message contient uniquement :",
+      "fieldsIntro": "Un message contient au plus :",
       "fields": {
         "step": "le nom de l’étape ;",
         "mode": "le mode, court ou complet ;",

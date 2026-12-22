@@ -15,6 +15,10 @@ Les événements et leurs champs sont fixés par
    `questionnaire-commence`.
 4. Rapport **Events** : `resultats-partages-ouverts` et `verdict-*` (à partir du lot C1).
 
+La **vue d'ensemble** (visiteurs, visites, pays, appareils) ne compte que les visites contenant une
+page vue. Le site n'en envoyait aucune avant le 2026-12-22 : elle affiche zéro pour toute la période
+antérieure, alors que les rapports Events et Funnel sont justes. Ne pas la lire avant cette date.
+
 Les trois indicateurs se calculent sur les **totaux d'événements** du rapport Events, pas sur les
 visiteurs du Funnel.
 
@@ -39,7 +43,7 @@ visiteurs du Funnel.
 
 ## Quota
 
-Offre Hobby : 100 000 événements par mois (un parcours complet en émet au plus huit). **Alerte à
+Offre Hobby : 100 000 événements par mois (un parcours complet en émet une dizaine, pages vues comprises). **Alerte à
 80 000** : le noter dans le relevé et décider avant la fin du mois. Un dépassement n'a aucun effet
 sur le site, seule la mesure s'arrête.
 

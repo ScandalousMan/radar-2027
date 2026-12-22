@@ -8,9 +8,11 @@ export const MEASURE_ENDPOINT = 'https://gateway.umami.is/api/send';
 export function isCleanMeasureRequest(request: Request): boolean {
   if (request.url() !== MEASURE_ENDPOINT) return false;
   expect(request.method()).toBe('POST');
-  const { payload, type, ...rest } = request.postDataJSON() as { type: string; payload: Record<string, unknown> & { data: object } };
+  const { payload, type, ...rest } = request.postDataJSON() as { type: string; payload: Record<string, unknown> & { data?: object } };
   expect([type, rest]).toEqual(['event', {}]);
-  expect(Object.keys(payload).sort()).toEqual(['data', 'hostname', 'name', 'screen', 'url', 'website']);
-  expect(Object.keys(payload.data).filter((key) => key !== 'mode' && key !== 'version')).toEqual([]);
+  // Page vue : les seuls champs communs, sans étape ni données.
+  const page = ['hostname', 'screen', 'url', 'website'];
+  expect(Object.keys(payload).sort()).toEqual('name' in payload ? ['data', 'hostname', 'name', 'screen', 'url', 'website'] : page);
+  expect(Object.keys(payload.data ?? {}).filter((key) => key !== 'mode' && key !== 'version')).toEqual([]);
   return true;
 }

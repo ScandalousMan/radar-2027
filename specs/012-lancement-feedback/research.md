@@ -38,7 +38,8 @@ Sources : [FAQ Umami Cloud](https://docs.umami.is/docs/cloud/faq),
   (`src/lib/measure/`) construit lui-même chaque événement et l'envoie par `fetch` (POST JSON,
   `keepalive: true`, `credentials: 'omit'`, `referrerPolicy: 'no-referrer'`) à l'adresse de
   collecte. Aucun envoi automatique de page vue : seuls les événements du catalogue fermé
-  (contracts/measurement-events.md) partent.
+  (contracts/measurement-events.md) partent. **Révisé le 2026-12-22** : une page vue sans nom ni
+  donnée précède les étapes d'affichage (contrat § 2), sinon la vue d'ensemble d'Umami reste à zéro.
 - **Rationale**: c'est le seul moyen de **garantir** la liste fermée de champs du Principe II
   (1.1.0) : le script officiel envoie aussi titre, langue, référent et URL complète, et ses
   options (`data-exclude-hash`, `data-exclude-search`, `data-before-send`) dépendent de sa

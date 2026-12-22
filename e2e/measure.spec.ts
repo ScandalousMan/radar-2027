@@ -43,7 +43,10 @@ const event = (name: string, url: string, mode?: 'court' | 'complet', version = 
   payload: { website: WEBSITE, hostname: 'localhost', url, screen: '768x1024', name, data: { ...(mode ? { mode } : {}), version } },
 });
 
-const names = (sent: Sent[]) => sent.map((s) => (s.body as { payload: { name: string } }).payload.name);
+/** Page vue : précède chaque étape qui est l'affichage d'une page. */
+const view = (url: string) => ({ type: 'event', payload: { website: WEBSITE, hostname: 'localhost', url, screen: '768x1024' } });
+
+const names = (sent: Sent[]) => sent.map((s) => (s.body as { payload: { name?: string } }).payload.name);
 
 /** La séquence exacte, puis un court silence : aucun événement de trop. */
 async function expectEvents(page: Page, sent: Sent[], expected: unknown[]) {
@@ -89,13 +92,16 @@ async function seeResults(page: Page) {
 }
 
 const funnel = (mode: 'court' | 'complet') => [
+  view('/'),
   event('accueil-vu', '/', undefined, BUILT),
   event('sujets-valides', '/questionnaire'),
   event('questionnaire-commence', '/questionnaire/mode', mode),
 ];
 const completed = (mode: 'court' | 'complet') => [
   ...funnel(mode),
+  view('/questionnaire/fin'),
   event('questionnaire-termine', '/questionnaire/fin', mode),
+  view('/resultats'),
   event('resultats-affiches', '/resultats', mode),
 ];
 
@@ -105,7 +111,7 @@ test.beforeEach(async ({ page }) => {
   await servePublished(page);
 });
 
-test('abandon au questionnaire : trois étapes, rien de plus', async ({ page }) => {
+test('abandon au questionnaire : trois étapes et une page vue, rien de plus', async ({ page }) => {
   const { sent, foreign } = await collect(page);
   await start(page, 'short');
   await answer(page, 0, 3, 25);
@@ -162,7 +168,7 @@ test('verdict : un événement avec le mode, e-mail sans réponse, une seule foi
   const prompt = page.getByRole('region', { name: msg('ui.fairnessPrompt.question') });
   await prompt.getByRole('button', { name: msg('ui.fairnessPrompt.partly') }).click();
   const opened = event('resultats-partages-ouverts', '/resultats', 'court');
-  await expectEvents(page, sent, [opened, event('verdict-en-partie', '/resultats', 'court')]);
+  await expectEvents(page, sent, [view('/resultats'), opened, event('verdict-en-partie', '/resultats', 'court')]);
 
   const mailto = (await prompt.getByRole('link', { name: msg('ui.fairnessPrompt.comment') }).getAttribute('href'))!;
   const url = new URL(mailto);
@@ -177,7 +183,7 @@ test('verdict : un événement avec le mode, e-mail sans réponse, une seule foi
   await page.goBack();
   await expect(prompt.getByText(msg('ui.fairnessPrompt.thanks'))).toBeVisible();
   await expect(prompt.getByRole('button')).toHaveCount(0);
-  await expectEvents(page, sent, [opened, event('verdict-en-partie', '/resultats', 'court')]);
+  await expectEvents(page, sent, [view('/resultats'), opened, event('verdict-en-partie', '/resultats', 'court')]);
   expect(foreign).toEqual([]);
   expect(errors).toEqual([]);
 });
@@ -187,8 +193,8 @@ test('lien partagé : compté à part, sans rien du parcours', async ({ page }) 
   const href = linkFor(stateFor('full', FOUR, () => 2));
   await page.goto(href);
   await expect(rankingTitle(page)).toBeVisible();
-  await expectEvents(page, sent, [event('resultats-partages-ouverts', '/resultats', 'complet')]);
-  expect(JSON.stringify(sent[0]!.body)).not.toContain(href.split('#')[1]);
+  await expectEvents(page, sent, [view('/resultats'), event('resultats-partages-ouverts', '/resultats', 'complet')]);
+  expect(JSON.stringify(sent.map((s) => s.body))).not.toContain(href.split('#')[1]);
   expect(foreign).toEqual([]);
 });
 
@@ -214,6 +220,6 @@ test('mesure bloquée : tunnel complet, sans nouvel essai ni erreur du site', as
   await seeResults(page);
   await expect.poll(() => names(sent)).toEqual(names(completed('court').map((body) => ({ body, headers: {} }))));
   await page.waitForTimeout(250);
-  expect(sent).toHaveLength(5);
+  expect(sent).toHaveLength(8);
   expect(errors).toEqual([]);
 });
