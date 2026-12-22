@@ -1153,27 +1153,27 @@
   reviewedHash: sha256:ebf213a85eed7e44edd336b8f5ead5895f4259c8ccec41f36f81b408ee9795c7
 
 - question: immigration-amende-sejour-irregulier
-  value: -2
+  value: -1
   evidence: declaration_vote
   sources:
     - gabriel-attal-an-scrutin-3261-delit-sejour-irregulier
   quote: "Ensemble pour la République (92 membres) Pour : 47 M. Pieyre-Alexandre Anglade M. Gabriel Attal"
   quoteSource: gabriel-attal-an-scrutin-3261-delit-sejour-irregulier
-  justification: "Vote personnel en 2025 pour la suppression de l'article unique d'une proposition de loi rétablissant le délit de séjour irrégulier (3 750 € d'amende), soit exactement la mesure de l'énoncé ; un vote personnel compte à pleine valeur."
+  justification: "Assemblée nationale (2025) : vote « Pour » la suppression de l'article unique d'une proposition de loi rétablissant le délit de séjour irrégulier (3 750 € d'amende), soit la mesure de l'énoncé. Vote seul : valeur plafonnée à ±1 (T014, 2026-12-22)."
   status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-11-27
   reviewer: adrien
-  reviewedAt: 2026-11-27
-  reviewedHash: sha256:d3d220b0678bba110f38409605df06c85ec2231d3573309bd7f95cef9d24f55b
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:281c28db1e51cfe518d7fdbff801e18a13d30a8ea3224a263d4609a03d143aee
 
 # Campagne de couverture 009, lot 5 (2026-11-29) : positions transcrites par l'agent depuis les preuves
 # primaires de data/recherche (journaux 2026-11-28-campagne-*-lot-5).
 
 - question: societe-aide-active-a-mourir
-  value: 2
+  value: 1
   evidence: declaration_vote
   sources:
     - gabriel-attal-analyse-du-scrutin-public-n-2107-ensemble-de-la-proposition
@@ -1181,15 +1181,15 @@
     - gabriel-attal-analyse-du-scrutin-public-n-8280-ensemble-de-la-proposition
   quote: "Ensemble pour la République (91 membres) Pour : 64 M. Pieyre-Alexandre Anglade M. Gabriel Attal"
   quoteSource: gabriel-attal-analyse-du-scrutin-public-n-8280-ensemble-de-la-proposition
-  justification: "Vote personnel « pour » l'ensemble de la proposition de loi sur l'aide à mourir aux trois lectures (scrutins n° 2107, 5729 et 8280, 2025-2026) ; un vote personnel compte à pleine valeur."
+  justification: "Vote « Pour » l'ensemble de la proposition de loi sur l'aide à mourir aux trois lectures (scrutins 2107, 5729 et 8280, 2025-2026), comptées pour un seul vote : valeur plafonnée à ±1 (T014, 2026-12-22)."
   status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-11-29
   reviewer: adrien
-  reviewedAt: 2026-11-29
-  reviewedHash: sha256:42ed3a8bc37a44c8307e1c1936fff2f84ff5c32d092becd8d5f05230147c0c93
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:1bdbe3b126a2908d0225b753a8bfc9f8151b6e5ad9641474ac70cf74c0671c27
 
 # Campagne de couverture 009, lot 6 (2026-11-29) : positions transcrites par l'agent depuis les preuves
 # primaires de data/recherche (journaux 2026-11-29-campagne-*-lot-6).
@@ -1486,11 +1486,14 @@
   quote: "Ensemble pour la République (95 membres) Contre : 11 M. Gabriel Attal"
   quoteSource: gabriel-attal-assemblee-nationale-scrutin-n-660-17e-legislature-amendement
   justification: "Assemblée nationale (29 janvier 2025) : vote « Contre » les amendements qui reportaient l'interdiction de louer les logements les moins bien isolés (scrutins 17/660 et 661, comptés pour un seul vote). Vote seul : valeur plafonnée à ±1."
-  status: draft
+  status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:012837c887ce3a849c28b69568b7d0c5b0f9789a41c09f3a95fe30e20b66b22d
 
 - question: travail-retraite-62-ans
   value: -2
@@ -1501,11 +1504,14 @@
   quote: "Seule comptera la durée de cotisation, avec de vraies décotes et surcotes : chacun pourra partir plus tôt avec une pension plus faible, ou plus tard pour toucher davantage."
   quoteSource: gabriel-attal-gabriel-attal-veut-1-000-euros-pour-chaque-bebe-retraites-su
   justification: "Site de campagne (3 décembre 2026) : « Seule comptera la durée de cotisation », donc plus d'âge légal, ce qui exclut un âge légal ramené à 62 ans ; il a aussi voté contre l'annulation des réformes des retraites (scrutin 17/217, 2024)."
-  status: draft
+  status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:fd5d6d5af6a7330302d469a10f96c1c41a5958c3ab013f3a47acbf507cd5f853
 
 - question: transport-concurrence-ferroviaire
   value: 1
@@ -1516,11 +1522,14 @@
   quoteSource: gabriel-attal-assemblee-nationale-scrutin-n-942-15e-legislature-nouveau-pa
   justification: "Assemblée nationale (13 juin 2018) : vote « Pour » le nouveau pacte ferroviaire, dont l'ouverture à la concurrence est un objet central (scrutins 15/477 et 942, comptés pour un seul vote). Vote seul : valeur plafonnée à ±1."
   old: true
-  status: draft
+  status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:687a0801a8e825452faa174dabf266b473306fa4d0e11492552ca10a21b87a3e
 
 - question: institutions-competences-retour-etat-v2
   value: -1
@@ -1530,11 +1539,14 @@
   quote: "faire du maire l'élu disposant des plus grandes marges de manœuvre et de décision, en accordant davantage de confiance aux acteurs locaux."
   quoteSource: gabriel-attal-gabriel-attal-veut-faire-du-maire-l-elu-le-plus-puissant-de
   justification: "Site de campagne (25 novembre 2026) : faire du maire l'élu disposant « des plus grandes marges de manœuvre et de décision » ; sens contraire d'un transfert de compétences des collectivités vers l'État."
-  status: draft
+  status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:0785270bdcb6fb3237ee989394b9d5472a3b7de6078e3123c0e99dcdfaf6f648
 
 - question: sante-regulation-installation-medecins
   value: -1
@@ -1544,8 +1556,65 @@
   quote: "Imposer aux généralistes leur lieu d'installation serait contre-productif, car on ne réussirait pas à couvrir tous les besoins."
   quoteSource: gabriel-attal-gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges-s
   justification: "Site de campagne (octobre 2026) : imposer aux généralistes leur lieu d'installation « serait contre-productif » ; refus d'une régulation contraignante de l'installation."
-  status: draft
+  status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:b3b79baeba08686e29840da85a14b054b5b980751b4fed04f345c43227f14a54
+
+# Spec 014, lot B, arbitrages d'adrien (2026-12-22) : positions sur preuves écartées puis tranchées.
+
+- question: securite-reconnaissance-faciale-police
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-gabriel-attal-sur-rtl-retablir-l-ordre-site-de-campagne
+  quote: "utiliser la reconnaissance faciale et l'intelligence artificielle pour identifier les pilleurs et permettre des condamnations rapides"
+  quoteSource: gabriel-attal-gabriel-attal-sur-rtl-retablir-l-ordre-site-de-campagne
+  justification: "Site de campagne (19 octobre 2026) : utiliser « la reconnaissance faciale et l'intelligence artificielle pour identifier les pilleurs » ; soutien qualifié, le temps réel n'étant pas précisé."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:4874f47df6340a301004489b657b5d687d15f40efaffe442d4b1a885e9e4646b
+
+- question: fiscalite-taxe-benefices-exceptionnels
+  value: -1
+  evidence: programme
+  sources:
+    - gabriel-attal-question-au-gouvernement-n-83-reponse-de-gabriel-attal-minis
+    - gabriel-attal-mesure-aucune-hausse-impots
+  quote: "grâce à l'effort de 500 millions annoncé par TotalEnergies, est plus efficace qu'une taxe qui arrive dans les poches de l'État."
+  quoteSource: gabriel-attal-question-au-gouvernement-n-83-reponse-de-gabriel-attal-minis
+  justification: "Il juge l'effort volontaire de TotalEnergies « plus efficace qu'une taxe » et s'engage à n'augmenter aucun impôt pendant le quinquennat : opposition qualifiée à une taxe supplémentaire."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:9fe67abc7d3b0fa4a40c36b60050fb380d45af8cb65fd1e28fa425a9ee5906e7
+
+- question: immigration-ame-soins-urgents
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - gabriel-attal-an-dpg-2024-01-30
+  quote: "Nous le ferons avant l'été par voie réglementaire avec une base qui est connue : le rapport de Claude Evin et Patrick Stefanini."
+  quoteSource: gabriel-attal-an-dpg-2024-01-30
+  justification: "Il s'engage à réformer l'AME par voie réglementaire sur la base du rapport Evin-Stefanini, qui écartait sa transformation en aide médicale d'urgence : opposition qualifiée à une limitation aux soins urgents."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:e72f8157f4819fd46390eda4ace7d4d06711d17bde81d75c9e1809225aa208d1

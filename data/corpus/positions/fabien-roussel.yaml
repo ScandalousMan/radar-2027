@@ -2320,11 +2320,14 @@
   quote: "Contre : 5 Mme Elsa Faucillon Mme Émeline K/Bidi Mme Karine Lebon M. Fabien Roussel"
   quoteSource: fabien-roussel-assemblee-nationale-scrutin-n-4034-16e-legislature-suppressi
   justification: "Assemblée nationale (4 juin 2024) : vote « Contre » la suppression de l'article 5 du projet de loi fin de vie, qui autorisait l'aide à mourir ; franceinfo (2022) le rapporte personnellement favorable, avec réserves. Valeur plafonnée à ±1 (vote seul et paraphrase)."
-  status: draft
+  status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:fe22f1411072879b7a41f920c34f82bf3c085b7f1ab5ca35e4988fd68c0eaa2f
 
 - question: energie-supprimer-aides-solaire-eolien
   value: -1
@@ -2334,8 +2337,64 @@
   quote: "Ce projet visera à une forte croissance de la production électrique, en investissant dans les énergies renouve- lables (solaire, éolien et surtout dans l'hydraulique"
   quoteSource: fabien-roussel-programme-presidentielle-2022-la-france-des-jours-heureux-fa
   justification: "Programme présidentiel 2022 (janvier 2022) : investir dans les énergies renouvelables, « solaire, éolien et surtout dans l'hydraulique » ; sens contraire d'une suppression des aides, qu'il ne nomme pas."
-  status: draft
+  status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:d028195e81a77aecabf0f652e8d697e44f173a54318e332295aeb10e84b26bbf
+
+# Spec 014, lot B, arbitrages d'adrien (2026-12-22) : positions sur preuves écartées puis tranchées.
+
+- question: defense-renoncer-modernisation-dissuasion
+  value: -1
+  evidence: programme
+  sources:
+    - fabien-roussel-programme-presidentielle-2022-la-france-des-jours-heureux-fa
+  quote: "Il conservera une force de dissuasion nationale, jusqu’à l’engagement d’un processus de désarmement nucléaire multilatéral et contrôlé."
+  quoteSource: fabien-roussel-programme-presidentielle-2022-la-france-des-jours-heureux-fa
+  justification: "Programme présidentiel 2022 : « Il conservera une force de dissuasion nationale » jusqu'à un désarmement multilatéral ; pas de renoncement unilatéral, sous condition."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:09854062f4a26193ed0af0cdf2b38628325909fcfdbc315e9811a655ca2cb1df
+
+- question: securite-reconnaissance-faciale-police
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - fabien-roussel-amendement-n-642-au-projet-de-loi-jo-2024-n-939-article-7-vi
+  quote: "Or, le déploiement dans l'espace public de caméras \"augmentées\" présente des risques nouveaux pour le droit au respect à la vie privée et à d'autres droits et libertés fondamentales, tels que la liberté d'aller et venir."
+  quoteSource: fabien-roussel-amendement-n-642-au-projet-de-loi-jo-2024-n-939-article-7-vi
+  justification: "Amendement cosigné (loi sur les Jeux olympiques, 2023) : suppression de l'article sur les caméras « augmentées », jugées risquées pour la vie privée ; a fortiori opposé à la reconnaissance faciale en temps réel, que l'article excluait."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:ef1ed1104bf1771e640896807ff7dfd0eb5ec5655f61892204919097a0a7c8af
+
+- question: defense-armes-ukraine
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - fabien-roussel-compte-rendu-de-la-deuxieme-seance-du-12-mars-2024-debat-sur
+  quote: "oui, il faut donner à l’Ukraine les moyens de se défendre, comme nous l’avons fait jusqu’à maintenant."
+  quoteSource: fabien-roussel-compte-rendu-de-la-deuxieme-seance-du-12-mars-2024-debat-sur
+  justification: "Assemblée nationale (12 mars 2024) : « il faut donner à l'Ukraine les moyens de se défendre, comme nous l'avons fait jusqu'à maintenant » ; maintien de l'aide sans surcroît de livraisons. Propos retenu face à son vote de 2022 pour une résolution plus allante (arbitrage du 2026-12-22)."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:ffda6fc83b37051a472d22be28f1f26a77ce50ad37374245490d8e9482b06512

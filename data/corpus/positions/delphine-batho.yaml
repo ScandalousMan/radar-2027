@@ -760,18 +760,19 @@
   value: -2
   evidence: declaration_vote
   sources:
+    - delphine-batho-ppl-n-959-article-11-l-age-legal-de-depart-a-la-retraite-ne
     - delphine-batho-an-scrutin-17-468-retraite-64
-  quote: "Contre : 33 M. Pouria Amirshahi Mme Clémentine Autain Mme Léa Balage El Mariky Mme Delphine Batho"
-  quoteSource: delphine-batho-an-scrutin-17-468-retraite-64
-  justification: "Assemblée nationale (28 novembre 2024) : elle vote « Contre » l'amendement supprimant l'article d'abrogation de la retraite à 64 ans, ce qui s'oppose à un âge légal supérieur."
+  quote: "visant à affirmer que l’âge légal de départ à la retraite ne peut être fixé au-delà de 62 ans"
+  quoteSource: delphine-batho-ppl-n-959-article-11-l-age-legal-de-depart-a-la-retraite-ne
+  justification: "Proposition de loi n° 959 cosignée (20 mars 2023) : l'âge légal « ne peut être fixé au-delà de 62 ans » ; elle vote aussi « Contre » la suppression de l'article d'abrogation de la retraite à 64 ans (scrutin 17/468, 28 novembre 2024)."
   status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-12-06
   reviewer: adrien
-  reviewedAt: 2026-12-06
-  reviewedHash: sha256:f602e1653363a53f08f7e732842d05d1d6369c8966c82cdadc1350e84ee2d84a
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:157d0b83e77a0ec144b8fcd3f1346a756895bae3f677d20c0657a0a35031cd34
 
 # Banque cœur 010, mini-lot 5 (2026-12-13) : positions transcrites par l'agent depuis les preuves primaires
 # de data/recherche (journaux 2026-12-13-coeur-lot-5-*).
@@ -807,11 +808,14 @@
   quote: "notamment en ramenant l’âge légal de la retraite à 62 ans, et non 64 ans"
   quoteSource: delphine-batho-ppl-n-1154-abroger-le-decalage-de-l-age-legal-de-62-a-64-ans
   justification: "Proposition de loi n° 1154 cosignée (25 avril 2023) : abroger le report de l'âge légal « en ramenant l'âge légal de la retraite à 62 ans » ; même sens que la PPL n° 959 cosignée et que son vote pour l'abrogation (scrutin 17/2257, 2025)."
-  status: draft
+  status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:d199d5018c03c2613923ba87c915804e5f547cf4398b431b740e7c8f7eecc299
 
 - question: transport-concurrence-ferroviaire
   value: -1
@@ -823,11 +827,14 @@
   quoteSource: delphine-batho-amendement-n-133-au-projet-de-loi-pour-un-nouveau-pacte-ferr
   justification: "Amendement n° 133 cosigné au pacte ferroviaire (avril 2018) : l'ouverture en libre accès « fait peser un risque » sur l'offre TGV ; vote contre le texte (scrutin 15/942). Réserve sur l'ouverture, sans opposition de principe à toute concurrence."
   old: true
-  status: draft
+  status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:2dbee358878b8aad68aa3a9d97f671c1a7194e4e11d4332eef664d3b8b3cddfe
 
 - question: sante-hausse-franchises-medicales
   value: -1
@@ -837,11 +844,14 @@
   quote: "Pour : 18 M. Pouria Amirshahi Mme Clémentine Autain Mme Delphine Batho"
   quoteSource: delphine-batho-scrutin-n-3598-liste-nominative-suppression-de-l-article-18
   justification: "Assemblée nationale (8 novembre 2025) : vote « Pour » la suppression de l'article 18 du PLFSS 2026, qui étendait les sommes laissées à la charge des patients. Vote seul : valeur plafonnée à ±1."
-  status: draft
+  status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:a5f2f3db0ad4e204705a19f5f8766881d794ae6246b60390a612a72085f75b62
 
 - question: democratie-referendum-exceptionnel
   value: -1
@@ -852,11 +862,14 @@
   quoteSource: delphine-batho-reporterre-2021-09
   justification: "Entretien à Reporterre (septembre 2021) : elle propose des conventions citoyennes « pouvant déboucher sur des référendums », ce qui élargit le recours au référendum."
   old: true
-  status: draft
+  status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:c5d97f3aa75cfc6c27ae9566b2522871171cb9f4b4c094eef3b284c5e802b9b2
 
 - question: immigration-regularisation-cinq-ans
   value: 1
@@ -867,11 +880,14 @@
   quoteSource: delphine-batho-amendement-n-356-projet-de-loi-immigration-et-droit-d-asile
   justification: "Amendement n° 356 cosigné (projet de loi immigration, avril 2018) : admission exceptionnelle au séjour de plein droit après trois ans de présence dans les organismes d'accueil ; régularisation par la durée de présence, pour un public restreint."
   old: true
-  status: draft
+  status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:4a69bf520ad6fdd25f3244a36b676f4840d2404cd0548342f2448d542d0e4ace
 
 - question: energie-suspendre-nouvelles-eoliennes
   value: -1
@@ -881,11 +897,14 @@
   quote: "La mesure proposée dans cet article alourdit les procédures et met en péril l'atteinte par la France de ses objectifs de développement des énergies renouvelables."
   quoteSource: delphine-batho-amendement-n-cd930-suppression-de-l-article-1er-ca-avis-conf
   justification: "Amendement CD930 (novembre 2022) : elle demande la suppression d'un article qui « alourdit les procédures » et menace les objectifs de développement des renouvelables ; incompatible avec une suspension des nouvelles éoliennes."
-  status: draft
+  status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:f7c3f4d1da041accc40a6b34ebb15114ecd39ade08154fc164ffbf8b29d95fd4
 
 - question: securite-pouvoirs-polices-municipales
   value: -1
@@ -896,8 +915,64 @@
   quoteSource: delphine-batho-question-au-gouvernement-n-3077-de-mme-delphine-batho-loppsi
   justification: "Question au Gouvernement (16 mars 2011, LOPPSI) : la sécurité est « une mission régalienne qui appartient à l'État et à lui seul » ; opposition, ancienne, à l'extension des pouvoirs des polices municipales."
   old: true
-  status: draft
+  status: reviewed
   provenance:
     kind: manual
   author: claude
   authoredAt: 2026-12-21
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:40d9294bc7885e864ef94b978e9abd94aadf984bb775f88dafba017e09d17327
+
+# Spec 014, lot B, arbitrages d'adrien (2026-12-22) : positions sur preuves écartées puis tranchées.
+
+- question: justice-comparution-immediate-mineurs
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-scrutin-n-1624-liste-nominative-ppl-justice-des-mineurs-deli
+  quote: "Contre : 36 M. Pouria Amirshahi Mme Christine Arrighi Mme Clémentine Autain Mme Léa Balage El Mariky Mme Delphine Batho"
+  quoteSource: delphine-batho-scrutin-n-1624-liste-nominative-ppl-justice-des-mineurs-deli
+  justification: "Assemblée nationale (13 mai 2025) : vote « Contre » l'ensemble de la loi sur la justice des mineurs, dont l'article 4 crée la comparution immédiate dès 16 ans. Vote seul sur l'ensemble d'un texte : valeur plafonnée à ±1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:0aadf2323433604e4fdc1e988c29dac0a4a22e3041fd247fd4120a88f67ca494
+
+- question: justice-sanction-financiere-parents
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-scrutin-n-1624-liste-nominative-ppl-justice-des-mineurs-deli
+  quote: "Écologiste et Social (38 membres) Contre : 36 M. Pouria Amirshahi Mme Christine Arrighi Mme Clémentine Autain Mme Léa Balage El Mariky Mme Delphine Batho"
+  quoteSource: delphine-batho-scrutin-n-1624-liste-nominative-ppl-justice-des-mineurs-deli
+  justification: "Assemblée nationale (13 mai 2025) : vote « Contre » l'ensemble de la loi visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents, qui alourdit leurs sanctions. Vote seul sur l'ensemble d'un texte : valeur plafonnée à ±1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:7bacde51613b51d164e8fcdd7e4ce8fa982104635d39f09b71a89b0db19e7c45
+
+- question: economie-prix-energie-reglementes
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - delphine-batho-audition-souverainete-energetique-2023-02
+  quote: "je suis favorable à la proposition de loi, en cours de discussion dans l'hémicycle, sur la nationalisation d'EDF ainsi qu'au rétablissement des tarifs réglementés pour les entreprises et les collectivités territoriales."
+  quoteSource: delphine-batho-audition-souverainete-energetique-2023-02
+  justification: "Février 2023 : favorable « au rétablissement des tarifs réglementés pour les entreprises et les collectivités territoriales », ce qui suppose de garder ceux des ménages ; soutien qualifié, les ménages n'étant pas nommés."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-22
+  reviewer: adrien
+  reviewedAt: 2026-12-22
+  reviewedHash: sha256:e5980a9c8529d28b7d8264b31813549957c917b769a8b954974b18c0a0f13839

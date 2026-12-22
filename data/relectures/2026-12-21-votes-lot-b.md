@@ -85,3 +85,11 @@ Une contradiction nette : Dupont-Aignan sur l'uniforme. Deux tensions : Roussel 
 17 candidats déclarés.
 
 Les brouillons ne comptent qu'après relecture. Bilan : 22 positions transcrites, les cas écartés ci-dessus restent à arbitrer ; les autres questions sont restées sans preuve utilisable, surtout parce qu'aucun scrutin ne vise la mesure. Batho reste sous 60 %.
+
+## Arbitrages d'adrien (2026-12-22)
+
+- Les 22 brouillons passent en `reviewed` (validation automatisée après vérification par script).
+- 9 positions ajoutées et relues : Batho comparution immédiate −1, sanction des parents −1 (vote sur l'ensemble admis quand la mesure est l'objet du texte), prix réglementés +1 ; Attal reconnaissance faciale +1, taxe sur les bénéfices exceptionnels −1, AME −1 ; Roussel dissuasion −1, reconnaissance faciale −1, armes à l'Ukraine −1 (propos de 2024 retenu).
+- Aucune position : Mélenchon dissuasion (contradiction ouverte), Le Pen fret et installation des médecins (signalement ouvert), Batho métiers en tension, autoroutes, effectifs de police et dissuasion, Roussel retenues d'eau.
+- Valeurs gardées, signalements clos : Dupont-Aignan uniforme +2, Roussel artificialisation −1, Batho retraite à 62 ans +2.
+- Une signature « M. X et les membres du groupe », sans liste nominative, n'est pas une cosignature personnelle.
