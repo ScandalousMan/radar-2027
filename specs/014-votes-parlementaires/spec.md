@@ -136,4 +136,19 @@ Sept positions `reviewed` valent ±2 et ne citent que des votes. Aucune n'est mo
 | Bruno Retailleau | `justice-imprescriptibilite-crimes-sexuels-mineurs` | +2 | 1 | réserve |
 | Bruno Retailleau | `economie-nationaliser-arcelormittal` | −2 | 1 | réserve |
 
-**Reste à trancher** : plusieurs lectures du même texte comptent-elles comme un seul vote ? Proposition : oui, elles confirment le sens et non l'intensité.
+**Tranché le 2026-12-22 (T014)** :
+
+- Les lectures successives d'un même texte, et plusieurs amendements de même objet dans une même séance, comptent pour **un seul vote** : elles confirment le sens, pas l'intensité.
+- Un vote sur l'ensemble d'un texte à plusieurs mesures est admis (±1 au plus) quand la mesure de la question est l'objet même du texte.
+- Une signature « M. X et les membres du groupe », sans liste nominative, n'est pas une cosignature personnelle.
+- Le propriétaire peut garder ±2 sur un vote seul, par exception motivée dans la justification (Retailleau, imprescriptibilité : vote contre son groupe).
+
+| Candidat | Question | Décision |
+|---|---|---|
+| Delphine Batho | `travail-retraite-au-dela-64-ans` | −2 gardé, PPL n° 959 cosignée ajoutée comme source |
+| Gabriel Attal | `immigration-amende-sejour-irregulier` | −1 |
+| Gabriel Attal | `societe-aide-active-a-mourir` | +1 ; tribune avec Line Renaud (mai 2025) à retrouver |
+| Marine Le Pen | `societe-aide-active-a-mourir` | −1 ; déclaration explicite à chercher |
+| Raphaël Glucksmann | `securite-reconnaissance-faciale-police` | −2 gardé, lettre ouverte cosignée (décembre 2023) ajoutée |
+| Bruno Retailleau | `justice-imprescriptibilite-crimes-sexuels-mineurs` | +2 gardé par exception |
+| Bruno Retailleau | `economie-nationaliser-arcelormittal` | −1 |
