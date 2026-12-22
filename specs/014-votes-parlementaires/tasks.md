@@ -40,4 +40,8 @@ T010 à T012 sont confiées à trois agents : journaux et preuves dans des fichi
 
 ## Lot E — publication
 
-- [ ] T040 Nouvelle version des données, entrée de journal, fixture de rejeu.
+- [x] T040 Nouvelle version des données, entrée de journal, fixture de rejeu. Version 8 : k = 8, 88 questions, règles de sélection 4.
+  - Mode court : 36 questions, 2 par thème, une seule liste pour les 816 triplets de sujets clés. `numerique-assouplir-regles-ia` n'en faisait pas partie ; elle passe en réserve (7 candidats, et le thème Numérique n'a plus besoin de complément).
+  - Trois questions changent : `travail-durcir-indemnisation-chomage`, `numerique-reseaux-sociaux-moins-15-ans` et `transport-concurrence-ferroviaire` remplacent `travail-retraite-capitalisation`, `numerique-taxe-plateformes` et `transport-autoroutes-concedees-v2`.
+  - Classés, min / médiane / max : court 12 / 14 / 14 (v7 : 10 / 13 / 13), complet 9 / 10 / 10 (v7 : 10 / 11 / 11). Delphine Batho entre en mode court (24/36) ; Édouard Philippe sort du mode complet (50/84, il en manque 1), comme Raphaël Glucksmann (50/84), déjà absent en v7.
+  - Piste fermée : omnibus IA au Parlement européen, Glucksmann n'a pas voté le 26 mars 2026 et s'est abstenu le 16 juin (HowTheyVote 189384 et 193665) ; une abstention seule ne donne aucune position (FR-005).

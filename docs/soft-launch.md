@@ -16,7 +16,7 @@ direct (message ou e-mail), aucun développement.
 >
 > https://radar-2027-six.vercel.app
 >
-> Compte 4 minutes en mode court (36 questions) ou 10 minutes en mode complet (83 questions),
+> Compte 4 minutes en mode court (36 questions) ou 10 minutes en mode complet (84 questions),
 > sur téléphone ou ordinateur. Tes réponses restent dans ton navigateur ; le site compte
 > seulement, de façon anonyme, les étapes franchies.
 >
