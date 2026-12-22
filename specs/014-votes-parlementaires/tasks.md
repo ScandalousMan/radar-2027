@@ -19,7 +19,7 @@
 - [X] T012 [P] Nicolas Dupont-Aignan (16), Jean-Luc Mélenchon (16) et Marine Le Pen (7).
 - [X] T013 Chercher, pour les mêmes candidats, les votes qui contredisent une position publiée (FR-009).
 - [X] T014 Soumettre au propriétaire les sept positions à ±2 fondées sur des votes seuls. Tranché le 2026-12-22 (décisions dans la spec).
-- [ ] T015 Règle `VOTE-CAP` (R5), test et fixture de violation. Dépend de T014. Doit admettre l'exception motivée décidée en T014 (Retailleau, imprescriptibilité).
+- [X] T015 Règle `VOTE-CAP` (R5), test et fixture de violation. Dépend de T014. Doit admettre l'exception motivée décidée en T014 (Retailleau, imprescriptibilité). Fait le 2026-12-22 : champ `voteCapException` (`by`, `at`, `reason`), forme choisie par le propriétaire (décisions dans la spec).
 - [X] T016 Vérification indépendante, relecture, rapport de couverture avant et après pour les 17 candidats (FR-010). Vérification et rapport faits le 2026-12-21 (`data/relectures/2026-12-21-votes-lot-b.md`) ; relecture et arbitrages faits le 2026-12-22 (31 positions relues).
 
 T010 à T012 sont confiées à trois agents : journaux et preuves dans des fichiers propres à chaque candidat, positions en brouillon seulement.
