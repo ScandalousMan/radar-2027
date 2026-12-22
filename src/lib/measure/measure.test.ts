@@ -34,7 +34,7 @@ describe('claimEntry', () => {
 
 describe('track, trackResults', () => {
   const fetcher = vi.fn<typeof fetch>();
-  const names = () => fetcher.mock.calls.map(([, init]) => (JSON.parse(String(init!.body)) as { payload: { name: string } }).payload.name);
+  const names = () => fetcher.mock.calls.map(([, init]) => (JSON.parse(String(init!.body)) as { payload: { name?: string } }).payload.name ?? 'page vue');
 
   async function load(hosts = 'localhost') {
     vi.stubEnv('NEXT_PUBLIC_MEASURE_HOSTS', hosts);
@@ -61,7 +61,16 @@ describe('track, trackResults', () => {
     window.history.pushState(null, '');
     measure.trackResults({ mode: 'short', version: 1 });
     await flush();
-    expect(names()).toEqual(['resultats-affiches', 'resultats-partages-ouverts']);
+    expect(names()).toEqual(['page vue', 'resultats-affiches', 'page vue', 'resultats-partages-ouverts']);
+  });
+
+  it('page vue à l’affichage d’une page seulement, jamais sur une action', async () => {
+    const measure = await load();
+    measure.trackOncePerEntry('accueil-vu', { version: 1 });
+    measure.trackOncePerEntry('accueil-vu', { version: 1 });
+    measure.track('sujets-valides', { version: 1 });
+    await flush();
+    expect(names()).toEqual(['page vue', 'accueil-vu', 'sujets-valides']);
   });
 
   it('hôte non listé ou version nulle : aucune requête', async () => {

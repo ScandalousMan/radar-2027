@@ -142,7 +142,7 @@ test('lien partagé dans un autre contexte : même rubrique, même classement', 
 });
 
 test('mesure : ni réponse au bloc, ni fait, ni événement de plus', async ({ page }) => {
-  const bodies: { payload: { name: string; data: object } }[] = [];
+  const bodies: { payload: { name?: string; data?: object } }[] = [];
   await page.route(MEASURE_ENDPOINT, (route) => {
     if (route.request().method() === 'POST') bodies.push(route.request().postDataJSON());
     return route.fulfill({ status: 200, contentType: 'application/json', body: '{}', headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': 'content-type' } });
@@ -156,10 +156,13 @@ test('mesure : ni réponse au bloc, ni fait, ni événement de plus', async ({ p
   }
   await expect(panel(page)).toBeVisible();
   await panel(page).locator('[data-candidate-facts="c00"] summary').click();
-  await expect.poll(() => bodies.length).toBe(2);
+  await expect.poll(() => bodies.length).toBe(4);
   await page.waitForTimeout(250);
+  // Une page vue (sans étape ni donnée) précède chaque étape d'affichage.
   expect(bodies.map((b) => [b.payload.name, b.payload.data])).toEqual([
+    [undefined, undefined],
     ['questionnaire-termine', { mode: 'court', version: V }],
+    [undefined, undefined],
     ['resultats-affiches', { mode: 'court', version: V }],
   ]);
 });

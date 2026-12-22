@@ -1,6 +1,6 @@
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { buildPayload, MEASURE_STEPS, screenClass } from './events';
+import { buildPageView, buildPayload, MEASURE_STEPS, screenClass } from './events';
 
 const event = fc.record(
   {
@@ -32,6 +32,13 @@ describe('buildPayload', () => {
     const body = buildPayload({ name: 'partage', mode: 'full', version: 6, path: '/resultats?x=1#1.abc', width: 375 }, { websiteId: 'w', hostname: 'h' });
     expect(body.payload).toEqual({ website: 'w', hostname: 'h', url: '/resultats', screen: '360x800', name: 'partage', data: { mode: 'complet', version: 6 } });
     expect(buildPayload({ name: 'accueil-vu', version: 1, path: '/', width: 1440 }, { websiteId: 'w', hostname: 'h' }).payload.data).toEqual({ version: 1 });
+  });
+
+  it('page vue : quatre champs, ni étape, ni mode, ni version', () => {
+    expect(buildPageView({ path: '/resultats?x=1#1.abc', width: 375 }, { websiteId: 'w', hostname: 'h' })).toEqual({
+      type: 'event',
+      payload: { website: 'w', hostname: 'h', url: '/resultats', screen: '360x800' },
+    });
   });
 
   it('classes d’écran aux bornes', () => {

@@ -39,6 +39,13 @@ Content-Type: application/json
 }
 ```
 
+**Page vue** (ajout du 2026-12-22, décision d'adrien) : les étapes qui sont l'affichage d'une page
+(`accueil-vu`, `questionnaire-termine`, `resultats-affiches`, `resultats-partages-ouverts`) sont
+précédées d'un second envoi, au même dédoublonnage, **sans `name` ni `data`** : `website`,
+`hostname`, `url`, `screen` seulement. La vue d'ensemble d'Umami (visiteurs, visites, pays,
+appareils) ne retient que les visites contenant au moins une page vue : sans elle, tout y reste à
+zéro. Aucun champ nouveau, donc aucun amendement du Principe II.
+
 Invariants (vérifiés par tests unitaires de propriétés **et** par l'e2e SC-003) :
 
 1. Clés de `payload` ⊆ `{website, hostname, url, screen, name, data}` ; clés de `data` ⊆
