@@ -2,7 +2,7 @@
 // Entièrement déterministes (formules, aucun aléatoire) ; la banque réelle n'est jamais lue.
 // Non réexporté par `bank/index.ts`, sauf les banques des exemples A et B, utilisées par
 // `score/examples.ts`.
-import type { EvidenceCode, ExCategory, ExDomain, MainDataset, PositionCell, PublishedExElement, PublishedExemplarity, PublishedQuestion, ScaleValue } from '../dataset';
+import type { EvidenceCode, ExCategory, ExDomain, MainDataset, Polarity, PositionCell, PublishedExElement, PublishedExemplarity, PublishedQuestion, ScaleValue } from '../dataset';
 import type { Selection } from '../selection/types';
 import type { Mode } from '../types';
 import { bankFromDataset, type BankVersion } from './bank';
@@ -171,17 +171,17 @@ export function bankPair(): { v1: BankVersion; v2: BankVersion } {
 }
 
 /**
- * Petite banque écrite à la main : thèmes, questions `[id, thèmes]` (D_q = 1) et positions par
+ * Petite banque écrite à la main : thèmes, questions `[id, thèmes, polarité]` (`+` par défaut, D_q = 1) et positions par
  * candidat, alignées sur l'ordre des questions donné (qui doit être trié par identifiant).
  */
-export function tinyBank(themes: readonly string[], questions: readonly (readonly [id: string, themes: readonly string[]])[], positions: Readonly<Record<string, readonly PositionCell[]>>): BankVersion {
+export function tinyBank(themes: readonly string[], questions: readonly (readonly [id: string, themes: readonly string[], polarity?: Polarity])[], positions: Readonly<Record<string, readonly PositionCell[]>>): BankVersion {
   return bankFromDataset({
     version: 1,
     publishedAt: '2026-11-08',
     themes: themes.map((id, i) => theme(id, i)),
     candidates: Object.keys(positions).map(candidate),
     withdrawn: [],
-    questions: questions.map(([id, ts]) => ({ id, text: `Énoncé ${id}.`, themes: [...ts], polarity: '+', discriminant: 1 })),
+    questions: questions.map(([id, ts, polarity = '+']) => ({ id, text: `Énoncé ${id}.`, themes: [...ts], polarity, discriminant: 1 })),
     positions: Object.fromEntries(Object.entries(positions).map(([c, row]) => [c, [...row]])),
     governance: GOVERNANCE,
   });
@@ -214,6 +214,23 @@ export function exampleBBank(): BankVersion {
       ['q6', ['t3']],
     ],
     { cand: [[0, 'p'], [0, 'p'], [0, 'p'], [0, 'p'], [0, 'p'], [0, 'p']] },
+  );
+}
+
+/**
+ * Exemple de position (015) : un sujet, quatre questions dont une de polarité `-`, position du
+ * candidat inconnue sur la dernière.
+ */
+export function examplePositionBank(): BankVersion {
+  return tinyBank(
+    ['economie'],
+    [
+      ['q1', ['economie']],
+      ['q2', ['economie'], '-'],
+      ['q3', ['economie']],
+      ['q4', ['economie']],
+    ],
+    { cand: [[1, 'p'], [1, 'p'], [1, 'p'], null] },
   );
 }
 

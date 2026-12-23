@@ -31,6 +31,20 @@ describe('bankFromDataset', () => {
     expect(bank.candidates.map((c) => c.id)).toEqual(['dupont', 'martin']);
   });
 
+  it('expose la polarité des questions et les pôles des thèmes (015)', () => {
+    const ds = minimalMainDataset();
+    ds.themes[1]!.axis = { negative: 'pôle un', positive: 'pôle deux' };
+    const bank = bankFromDataset(ds);
+    expect(bank.questions.map((q) => [q.id, q.polarity])).toEqual([
+      ['economie-a', '+'],
+      ['sante-b', '-'],
+    ]);
+    expect(bank.themes.map((t) => t.axis)).toEqual([
+      { negative: 'moins', positive: 'plus' },
+      { negative: 'pôle un', positive: 'pôle deux' },
+    ]);
+  });
+
   it('expose les règles et l’enjeu (007)', () => {
     const v1 = bankFromDataset(minimalMainDataset());
     expect(v1.selectionRules).toBe(1);

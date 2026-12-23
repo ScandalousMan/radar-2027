@@ -5,5 +5,6 @@ export * from './dataset';
 export * from './bank';
 export * from './selection';
 export * from './score';
+export * from './position';
 export * from './codec';
 export * from './exemplarity';
