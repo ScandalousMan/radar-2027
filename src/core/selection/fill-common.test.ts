@@ -11,10 +11,10 @@ import { selectQuestions } from './select';
 
 /** Banque en règles 4 : `T` thèmes, questions `[thème principal, thème secondaire, enjeu, couverture]`. */
 function bankOf(T: number, specs: readonly (readonly [number, number, number, number])[]): BankVersion {
-  const themes = Array.from({ length: T }, (_, index) => ({ id: `t${String(index).padStart(2, '0')}`, label: `T${index}`, index }));
+  const themes = Array.from({ length: T }, (_, index) => ({ id: `t${String(index).padStart(2, '0')}`, label: `T${index}`, index, axis: { negative: 'moins', positive: 'plus' } }));
   const questions = specs.map(([a, b, subject, coverage], index): BankQuestion => {
     const id = `q${String(index).padStart(3, '0')}`;
-    return { id, text: id, themeIndices: a === b ? [a] : [a, b], discriminant: 1, subject: `s${subject}`, coverage, index };
+    return { id, text: id, themeIndices: a === b ? [a] : [a, b], polarity: '+', discriminant: 1, subject: `s${subject}`, coverage, index };
   });
   return {
     version: 7,

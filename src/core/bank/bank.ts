@@ -5,13 +5,21 @@ import type { ExCriterion, MainDataset, Polarity, PositionCell, PublishedExEleme
 import { EX_CATEGORIES, EX_DOMAINS, MAX_THEMES } from '../dataset';
 import { MAX_PRIORITIES, MIN_PRIORITIES, StateError } from '../types';
 
-export type BankTheme = { readonly id: string; readonly label: string; readonly index: number };
+export type BankTheme = {
+  readonly id: string;
+  readonly label: string;
+  readonly index: number;
+  /** Les deux pôles publiés du sujet (015) ; ni la sélection, ni le score, ni le codec ne les lisent. */
+  readonly axis: { readonly negative: string; readonly positive: string };
+};
 
 export type BankQuestion = {
   readonly id: string;
   readonly text: string;
   /** Indices canoniques de ses 1 ou 2 thèmes (le premier est le thème principal éditorial). */
   readonly themeIndices: readonly number[];
+  /** `+` : l'accord va vers le pôle `positive` du thème principal ; `-` : vers le pôle `negative` (015). */
+  readonly polarity: Polarity;
   /** Pouvoir discriminant `D_q` figé par la 002, dans [0, 2] (FR-020). */
   readonly discriminant: number;
   /** Enjeu (007) ; `null` pour les règles 1, qui l'ignorent. */
@@ -115,7 +123,7 @@ export function bankFromDataset(ds: MainDataset): BankVersion {
   const themes = ds.themes.map((t, index): BankTheme => {
     if (themeIndexById.has(t.id)) throw new BankError('duplicate-theme', t.id);
     themeIndexById.set(t.id, index);
-    return { id: t.id, label: t.label, index };
+    return { id: t.id, label: t.label, index, axis: { negative: t.axis.negative, positive: t.axis.positive } };
   });
 
   // Couverture dérivée de `positions` (009 R3) : cases non `null` des candidats de la version.
@@ -141,6 +149,7 @@ export function bankFromDataset(ds: MainDataset): BankVersion {
       id: q.id,
       text: q.text,
       themeIndices,
+      polarity: q.polarity,
       discriminant: q.discriminant,
       subject: selectionRules !== 1 ? (q.subject ?? null) : null,
       coverage,

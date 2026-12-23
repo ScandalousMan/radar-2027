@@ -13,10 +13,11 @@ est réexportée par [`index.ts`](index.ts) (`@/core`) et décrite dans
 | [`bank/`](bank) | vue « version de banque » d'un `main.json` (`bankFromDataset`), sujets prioritaires | 003 |
 | [`selection/`](selection) | quotas, remplissage glouton (règles 1) ou par enjeu et par ancrage (règles 2), tourniquet : `selectQuestions` | 003, 007 |
 | [`score/`](score) | concordance, scores de thème, `P`, `W`, couverture, plafond `G = min(W, P)`, bandes, classement : `scoreCandidates` ; exemples A et B | 003 |
+| [`position/`](position) | place du répondant et des candidats entre les deux pôles d'un sujet, plus proches, côté, cause d'un écart avec l'accord ; exemple `EXAMPLE_POSITION` | 015 |
 | [`exemplarity/`](exemplarity) | confrontation des exigences du répondant aux faits publiés, par critère, sans total ni rang : `exemplarityReport` ; exemples fictifs de la Méthodologie | 011 |
 | [`codec/`](codec) | fragment `#1.<charge>` ↔ état : base64url, 3 bits par réponse, CRC-8, motifs de rejet ; fragments de référence | 003 |
 
-Graphe de dépendances : `dataset ← bank ← selection ← score, codec, exemplarity`. `zod` est la seule
+Graphe de dépendances : `dataset ← bank ← selection ← score, codec, exemplarity`, puis `score ← position`. `zod` est la seule
 dépendance tierce autorisée dans `src/core` (validation pure, sans I/O).
 
 ## Règles
@@ -85,3 +86,19 @@ soient le mode et les sujets. Un état contient donc `selectionSize(selection)` 
 `items.length` premières sont politiques, les suivantes sont celles du bloc (`unanswered` s'il est
 ignoré). Le format du lien ne change pas. `scoreCandidates` ne lit que les réponses politiques ;
 `exemplarityReport` ne lit que le bloc et range les candidats par ordre alphabétique.
+
+## Positions par sujet (015)
+
+Une **position** n'est pas un accord : c'est la place d'une personne entre les deux pôles d'un sujet
+(`BankTheme.axis`), dans [−1, +1], +1 étant le pôle `positive`.
+
+- Moyenne de `polarité × valeur / 2` sur les questions dont le sujet est le **thème principal**
+  (`themeIndices[0]`) ; `null` sous `MIN_THEME_QUESTIONS` questions. L'accord compte aussi les thèmes
+  secondaires : il peut être connu quand la position ne l'est pas.
+- `candidatePositions` ne lit que les questions répondues où la position du candidat est connue, et
+  donne la position du répondant sur ces mêmes questions (`respondentCommon`).
+- `closestTo` compare des carrés de distance euclidienne en `Ratio` : ex æquo exacts.
+- `gapCauseOf` signale une proximité (`1 − |u − c| / 2`) supérieure de plus de `AGREEMENT_GAP` points à
+  l'accord : `opposed-answers`, `secondary-questions`, ou `unknown-positions` si l'écart n'apparaît
+  qu'entre les deux positions affichées. `Score.ratio` est signé : l'accord vaut `(ratio + 1) / 2`.
+- `sideOf` donne le degré (`between`, `rather`, `clearly`) et le pôle, à traduire par l'interface.

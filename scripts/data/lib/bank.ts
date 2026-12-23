@@ -9,7 +9,7 @@ export function bankFromCorpus(corpus: Corpus): BankVersion {
   const themeIndexById = new Map<string, number>();
   const themes = active.map((t, index): BankTheme => {
     themeIndexById.set(t.id, index);
-    return { id: t.id, label: t.label, index };
+    return { id: t.id, label: t.label, index, axis: { negative: t.axis.negative, positive: t.axis.positive } };
   });
   const questionById = new Map<string, BankQuestion>();
   const questions: BankQuestion[] = [];
@@ -18,7 +18,7 @@ export function bankFromCorpus(corpus: Corpus): BankVersion {
   for (const q of all) {
     const themeIndices = q.themes.map((id) => themeIndexById.get(id)).filter((i): i is number => i !== undefined);
     if (themeIndexById.get(q.themes[0]!) === undefined) continue;
-    const question: BankQuestion = { id: q.id, text: q.text, themeIndices, discriminant: 0, subject: q.subject ?? null, coverage: 0, index: questions.length };
+    const question: BankQuestion = { id: q.id, text: q.text, themeIndices, polarity: q.polarity, discriminant: 0, subject: q.subject ?? null, coverage: 0, index: questions.length };
     questions.push(question);
     questionById.set(q.id, question);
   }

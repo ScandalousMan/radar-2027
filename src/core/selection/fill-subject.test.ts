@@ -17,9 +17,9 @@ type Spec = readonly (readonly [id: string, themes: readonly number[], subject: 
 
 /** Banque à règles 2 écrite à la main : `themeCount` thèmes `t00…`, questions `[id, thèmes, enjeu, D_q]`. */
 function bankOf(themeCount: number, questions: Spec, selectionRules: 2 | 3 = 2): BankVersion {
-  const themes = Array.from({ length: themeCount }, (_, index) => ({ id: `t${String(index).padStart(2, '0')}`, label: `T${index}`, index }));
+  const themes = Array.from({ length: themeCount }, (_, index) => ({ id: `t${String(index).padStart(2, '0')}`, label: `T${index}`, index, axis: { negative: 'moins', positive: 'plus' } }));
   const sorted = [...questions].sort((a, b) => (a[0] < b[0] ? -1 : 1));
-  const qs: BankQuestion[] = sorted.map(([id, themeIndices, subject, discriminant, coverage = 0], index) => ({ id, text: id, themeIndices, discriminant, subject, coverage, index }));
+  const qs: BankQuestion[] = sorted.map(([id, themeIndices, subject, discriminant, coverage = 0], index) => ({ id, text: id, themeIndices, polarity: '+', discriminant, subject, coverage, index }));
   return {
     version: 3,
     publishedAt: '2026-11-21',
