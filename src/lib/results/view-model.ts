@@ -31,7 +31,7 @@ function allScores(data: ReadyData): readonly CandidateScore[] {
   return [...data.board.ranked, ...data.board.insufficient];
 }
 
-function isWithdrawn(data: ReadyData, id: string): boolean {
+export function isWithdrawn(data: ReadyData, id: string): boolean {
   return data.prior !== null && data.prior.withdrawnIds.includes(id);
 }
 
@@ -40,7 +40,7 @@ function isTied(data: ReadyData, score: CandidateScore): boolean {
   return score.rank !== null && data.board.ranked.some((other) => other !== score && other.rank === score.rank);
 }
 
-function themeLabel(data: ReadyData, index: number): string {
+export function themeLabel(data: ReadyData, index: number): string {
   return data.themes[index]?.label ?? data.bank.themes[index]!.label;
 }
 
@@ -190,8 +190,15 @@ export function comparisonView(data: ReadyData, ids: readonly string[]): Compari
  * (la forme reste comparable d'un répondant à l'autre), sujets clés puis « autres » en mode court.
  * `null` si aucun candidat n'a au moins 3 thèmes calculables : la vue garde alors ses barres.
  */
-export function radarView(data: ReadyData, ids: readonly string[]): RadarView | null {
-  const sheets = ids.map((id) => candidateSheet(data, id)).filter((s): s is CandidateSheet => s !== null).slice(0, MAX_COMPARED);
+export function radarView(data: ReadyData, ids: readonly string[], slots?: readonly SeriesSlot[]): RadarView | null {
+  // L'emplacement est lu avant d'écarter les ids inconnus : `slots` est aligné sur `ids` (015).
+  const placed = ids
+    .flatMap((id, i) => {
+      const sheet = candidateSheet(data, id);
+      return sheet ? [{ sheet, slot: slots?.[i] }] : [];
+    })
+    .slice(0, MAX_COMPARED);
+  const sheets = placed.map((p) => p.sheet);
   if (!sheets.some((s) => s.themes.filter((t) => t.percent !== null).length >= MIN_RADAR_AXES)) return null;
   const rank = (key: ThemeKey) => data.bank.themeIndexById.get(key) ?? data.bank.themes.length;
   const order = sheets[0]!.themes.map((_, i) => i).sort((a, b) => rank(sheets[0]!.themes[a]!.key) - rank(sheets[0]!.themes[b]!.key));
@@ -200,7 +207,9 @@ export function radarView(data: ReadyData, ids: readonly string[]): RadarView | 
       const { key, label, priority } = sheets[0]!.themes[i]!;
       return { key, label, priority };
     }),
-    series: sheets.map((s, i) => ({ slot: (i + 1) as SeriesSlot, name: s.name, values: order.map((j) => s.themes[j]!.percent) })),
+    series: placed
+      .map(({ sheet, slot }, i) => ({ slot: slot ?? ((i + 1) as SeriesSlot), name: sheet.name, values: order.map((j) => sheet.themes[j]!.percent) }))
+      .sort((a, b) => a.slot - b.slot),
   };
 }
 

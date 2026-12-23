@@ -14,7 +14,9 @@ async function open(page: Page, mode: Mode) {
   await servePublished(page, { current: 1 });
   const state = stateFor(mode, FOUR, cycle);
   await page.goto(linkFor(state));
-  await expect(visibleRadar(page)).toHaveCount(1);
+  await expect(main(page).locator('[data-open-candidate]').first()).toBeVisible();
+  // En mode complet, la section « place parmi les candidats » (015) remplace ce radar : place.spec.ts.
+  if (mode === 'short') await expect(visibleRadar(page)).toHaveCount(1);
   return expectedBoard(state);
 }
 

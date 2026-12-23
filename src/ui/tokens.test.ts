@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { contrastRatio, parseTokens } from '@/lib/design-tokens';
+import { type ColorVision, colorDistance, contrastRatio, parseTokens } from '@/lib/design-tokens';
 
 const css = readFileSync(join(__dirname, 'tokens.css'), 'utf8');
 const tokens = parseTokens(css);
@@ -27,6 +27,32 @@ const PAIRS: Array<[string, string, number]> = [
   ['--color-series-2', '--color-bg', 3],
   ['--color-series-3', '--color-bg', 3],
   ['--color-series-4', '--color-bg', 3],
+  // Repère du répondant (015, R7) : composant graphique, ≥ 3:1.
+  ['--color-you', '--color-surface', 3],
+  ['--color-you', '--color-bg', 3],
+];
+
+/** Couleurs à distinguer deux à deux dans « Votre place parmi les candidats » (015, R7) : 21 paires. */
+const DISTINCT_COLORS = [
+  '--color-accent',
+  '--color-fg',
+  '--color-you',
+  '--color-series-1',
+  '--color-series-2',
+  '--color-series-3',
+  '--color-series-4',
+];
+
+const DISTINCT_PAIRS = DISTINCT_COLORS.flatMap((a, i) =>
+  DISTINCT_COLORS.slice(i + 1).map((b): [string, string] => [a, b]),
+);
+
+/** Écart minimal (OKLab × 100) par vision (015, R7). */
+const DISTANCE_THRESHOLDS: Array<[ColorVision, number]> = [
+  ['normal', 15],
+  ['protanopia', 8],
+  ['deuteranopia', 8],
+  ['tritanopia', 6],
 ];
 
 const SEMANTIC_COLORS = [
@@ -44,6 +70,7 @@ const SEMANTIC_COLORS = [
   '--color-series-2',
   '--color-series-3',
   '--color-series-4',
+  '--color-you',
 ];
 
 function resolve(theme: 'light' | 'dark', name: string): string {
@@ -80,6 +107,21 @@ describe('tokens.css', () => {
     it.each(PAIRS)('%s sur %s ≥ %s:1', (fg, bg, threshold) => {
       const ratio = contrastRatio(resolve(theme, fg), resolve(theme, bg));
       expect(ratio, `${fg} sur ${bg} (${theme}) = ${ratio.toFixed(2)}:1`).toBeGreaterThanOrEqual(threshold);
+    });
+  });
+
+  it('contrôle les 21 paires de couleurs à distinguer', () => {
+    expect(DISTINCT_PAIRS).toHaveLength(21);
+  });
+
+  describe.each(['light', 'dark'] as const)('écarts entre couleurs en apparence %s', (theme) => {
+    describe.each(DISTANCE_THRESHOLDS)('vision %s, écart ≥ %s', (vision, threshold) => {
+      it.each(DISTINCT_PAIRS)('%s et %s', (a, b) => {
+        const distance = colorDistance(resolve(theme, a), resolve(theme, b), vision);
+        expect(distance, `${a} et ${b} (${theme}, ${vision}) = ${distance.toFixed(1)}`).toBeGreaterThanOrEqual(
+          threshold,
+        );
+      });
     });
   });
 

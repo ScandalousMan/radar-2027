@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
 import { RadarChart } from './RadarChart';
+import { RadarTable } from './RadarTable';
 
 const THEMES = ['International', 'Société', 'Économie', 'Fiscalité', 'Immigration', 'Santé', 'Sécurité', 'Justice', 'Institutions', 'Démocratie', 'Numérique', 'Agriculture', 'Travail', 'Défense', 'Environnement', 'Transport', 'Énergie', 'Éducation'];
 const axes = THEMES.map((label, i) => ({ key: `t${i}`, label, priority: i === 2 || i === 5 || i === 14 }));
@@ -23,3 +24,5 @@ export const AxesSansDonnees: Story = { name: 'Thèmes sans données', args: { s
 export const Court: Story = { name: 'Mode court (autres thèmes)', args: { axes: shortAxes, series: [serie(1, [80, 45, 100, 60, 58]), serie(2, [30, 75, null, 20, 41])], withTable: true } };
 export const Etroit320: Story = { name: 'Étroit 320 px', args: { series: [serie(1, values(1)), serie(2, holes)], withTable: true }, globals: { viewport: { value: 'mobile320', isRotated: false } } };
 export const Sombre: Story = { name: 'Thème sombre', args: Quatre.args, globals: { theme: 'sombre' } };
+export const TableauReplie: Story = { name: 'RadarTable, repliée', args: AxesSansDonnees.args, render: ({ axes, series }) => <RadarTable axes={axes} series={series} /> };
+export const TableauDeplie: Story = { name: 'RadarTable, dépliée', args: AxesSansDonnees.args, render: ({ axes, series }) => <RadarTable axes={axes} series={series} defaultOpen /> };

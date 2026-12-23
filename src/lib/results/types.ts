@@ -169,6 +169,54 @@ export const MIN_RADAR_AXES = 3;
 export const RANKING_RADAR_COUNT = 3;
 export const MIN_COMPARED = 2;
 
+// ── Place parmi les candidats (015, data-model.md § 5 et § 6).
+
+/** Candidats affichés à la fois, un par emplacement de couleur. */
+export const MAX_PLACE_SHOWN = 4;
+/** Candidats affichés au départ : les mêmes premiers que le radar du classement. */
+export const DEFAULT_PLACE_SHOWN = RANKING_RADAR_COUNT;
+/** Sujets croisés à la fois, un par dimension. */
+export const MAX_PLACE_SUBJECTS = 3;
+
+export type PlaceSelection = {
+  /** Vue d'ensemble, utilisée quand `subjects` est vide. */
+  readonly overview: 'column' | 'top';
+  /** 1 à 4 candidats classés, dans l'ordre d'ajout ; `slot`, unique, fait foi pour la couleur. */
+  readonly shown: readonly { readonly candidateId: string; readonly slot: SeriesSlot }[];
+  /** 0 à 3 sujets, dans l'ordre d'ajout. */
+  readonly subjects: readonly ThemeKey[];
+};
+
+export type PlaceAction =
+  | { readonly type: 'toggleCandidate'; readonly candidateId: string }
+  | { readonly type: 'toggleSubject'; readonly subject: ThemeKey }
+  | { readonly type: 'showOverview'; readonly overview: PlaceSelection['overview'] };
+
+export type PlaceRefusal = 'limit' | 'last' | 'subjects-full' | 'blocked';
+
+export type PlaceAxis = { readonly key: ThemeKey; readonly label: string; readonly priority: boolean };
+
+/** `positions` et `gapCauses` viendront avec les vues croisées (T024). */
+export type PlaceCandidate = {
+  readonly candidateId: string;
+  readonly name: string;
+  readonly withdrawn: boolean;
+  /** `null` : non classé, comme `percent`. */
+  readonly rank: number | null;
+  readonly percent: number | null;
+  /** Alignés sur `axes`. */
+  readonly agreements: readonly (number | null)[];
+};
+
+/** `subjects` viendra avec les vues croisées (T024). */
+export type PlaceView = {
+  readonly axes: readonly PlaceAxis[];
+  /** Classés par rang, puis non classés. */
+  readonly candidates: readonly PlaceCandidate[];
+  /** Par axe, les classés à l'accord affiché le plus élevé, ex æquo compris. */
+  readonly bestByAxis: readonly (readonly string[])[];
+};
+
 // ── Exemplarité (011, FR-014) : faits et exigences, sans total, note ni rang.
 
 export type ExSourceView = { readonly title: string; readonly url: string; readonly date: string };

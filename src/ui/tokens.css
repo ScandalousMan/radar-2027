@@ -27,12 +27,15 @@
   --color-focus: #0f766e;        /* anneau de focus */
   --color-danger: #b42318;       /* erreur, limite dépassée */
   --color-success: #027a48;      /* validation */
-  /* Séries de comparaison (005, R9) : attribuées par emplacement (1er au 4e candidat ajouté),
-     jamais par candidat ni parti ; toujours doublées d'une forme et du nom. */
-  --color-series-1: #0f766e;     /* sarcelle */
-  --color-series-2: #8a5a00;     /* ocre */
-  --color-series-3: #86198f;     /* prune */
-  --color-series-4: #6a78d8;     /* pervenche */
+  /* Répondant (015, R7) : jamais orange, couleur de parti ; toujours doublé d'une forme et du nom « Vous ». */
+  --color-you: #a57710;          /* ocre doré */
+  /* Séries de candidats (005, R9 ; valeurs de 015, R7) : attribuées par emplacement (1 à 4),
+     jamais par candidat ni parti ; toujours doublées d'une forme ou d'un motif, et du nom.
+     Écarts entre ces couleurs, `you`, `accent` et `fg`, daltonismes compris : tokens.test.ts. */
+  --color-series-1: #283380;     /* indigo */
+  --color-series-2: #cd6aaf;     /* rose mauve */
+  --color-series-3: #6f3f22;     /* brun */
+  --color-series-4: #7d4ad3;     /* violet */
   --color-transparent: transparent;
   --color-current: currentColor;
 
@@ -129,10 +132,11 @@
   --color-focus: #5eead4;
   --color-danger: #f97066;
   --color-success: #32d583;
-  --color-series-1: #2dd4bf;
-  --color-series-2: #e0b04a;
-  --color-series-3: #e3a6f0;
-  --color-series-4: #6f8fe0;
+  --color-you: #ecbe24;          /* ocre doré */
+  --color-series-1: #8ea5fd;     /* pervenche */
+  --color-series-2: #e45cbe;     /* rose mauve */
+  --color-series-3: #8d6c5a;     /* brun */
+  --color-series-4: #8250da;     /* violet */
   --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.4);
   --shadow-md: 0 4px 12px -2px rgb(0 0 0 / 0.5);
 }

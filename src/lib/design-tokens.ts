@@ -100,3 +100,73 @@ export function contrastRatio(foreground: string, background: string): number {
   const [light, dark] = l1 >= l2 ? [l1, l2] : [l2, l1];
   return (light + 0.05) / (dark + 0.05);
 }
+
+type Triplet = [number, number, number];
+type Matrix = [Triplet, Triplet, Triplet];
+
+export type ColorVision = 'normal' | 'protanopia' | 'deuteranopia' | 'tritanopia';
+
+/**
+ * Simulation des daltonismes : Machado, Oliveira et Fernandes (2009), sévérité 1.
+ * Matrices à appliquer en RVB linéaire (015, R7).
+ */
+const MACHADO_2009: Record<Exclude<ColorVision, 'normal'>, Matrix> = {
+  protanopia: [
+    [0.152286, 1.052583, -0.204868],
+    [0.114503, 0.786281, 0.099216],
+    [-0.003882, -0.048116, 1.051998],
+  ],
+  deuteranopia: [
+    [0.367322, 0.860646, -0.227968],
+    [0.280085, 0.672501, 0.047413],
+    [-0.01182, 0.04294, 0.968881],
+  ],
+  tritanopia: [
+    [1.255528, -0.076749, -0.178779],
+    [-0.078411, 0.930809, 0.147602],
+    [0.004733, 0.691367, 0.3039],
+  ],
+};
+
+function multiply(matrix: Matrix, [x, y, z]: Triplet): Triplet {
+  const row = ([a, b, c]: Triplet) => a * x + b * y + c * z;
+  return [row(matrix[0]), row(matrix[1]), row(matrix[2])];
+}
+
+/** RVB linéaire de la couleur telle que perçue, borné à [0, 1]. */
+function perceivedLinearRgb(hex: string, vision: ColorVision): Triplet {
+  const rgb = hexToRgb(hex);
+  if (!rgb) throw new Error(`Couleur hexadécimale attendue, reçu : ${hex}`);
+  const linear: Triplet = [channel(rgb[0]), channel(rgb[1]), channel(rgb[2])];
+  if (vision === 'normal') return linear;
+  const clamp = (c: number) => Math.min(1, Math.max(0, c));
+  const [r, g, b] = multiply(MACHADO_2009[vision], linear);
+  return [clamp(r), clamp(g), clamp(b)];
+}
+
+/** Conversion RVB linéaire → OKLab (Ottosson, 2020). */
+function linearRgbToOklab(rgb: Triplet): Triplet {
+  const [l, m, s] = multiply(
+    [
+      [0.4122214708, 0.5363325363, 0.0514459929],
+      [0.2119034982, 0.6806995451, 0.1073969566],
+      [0.0883024619, 0.2817188376, 0.6299787005],
+    ],
+    rgb,
+  );
+  return multiply(
+    [
+      [0.2104542553, 0.793617785, -0.0040720468],
+      [1.9779984951, -2.428592205, 0.4505937099],
+      [0.0259040371, 0.7827717662, -0.808675766],
+    ],
+    [Math.cbrt(l), Math.cbrt(m), Math.cbrt(s)],
+  );
+}
+
+/** Écart entre deux couleurs (distance OKLab × 100), en vision normale ou daltonienne simulée. */
+export function colorDistance(a: string, b: string, vision: ColorVision = 'normal'): number {
+  const [l1, a1, b1] = linearRgbToOklab(perceivedLinearRgb(a, vision));
+  const [l2, a2, b2] = linearRgbToOklab(perceivedLinearRgb(b, vision));
+  return 100 * Math.hypot(l1 - l2, a1 - a2, b1 - b2);
+}

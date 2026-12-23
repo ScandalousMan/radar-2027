@@ -4,6 +4,7 @@ import { useFormatter, useTranslations } from 'next-intl';
 import { useId } from 'react';
 import { SeriesMark, type SeriesSlot } from '../ComparisonTable';
 import { extremesOf, pointAt, segmentsOf, type Point } from './geometry';
+import { RadarTable } from './RadarTable';
 
 export type RadarAxis = { key: string; label: string; priority: boolean };
 export type RadarSeries = { slot: SeriesSlot; name: string; values: readonly (number | null)[] };
@@ -162,43 +163,7 @@ export function RadarChart({ axes, series, withTable = false, className = '' }: 
         <span className="text-fg-muted">{t('reading')}</span>
         {hasGap ? <span className="text-fg-muted">{t('gap')}</span> : null}
       </figcaption>
-      {withTable ? (
-        <details className="text-sm">
-          <summary className="min-h-touch cursor-pointer py-3 font-medium text-accent">{t('showTable')}</summary>
-          <table className="w-full border-collapse">
-            <caption className="sr-only">{t('tableCaption')}</caption>
-            <thead>
-              <tr className="border-b border-border">
-                <th scope="col" className="py-2 pr-2 text-left font-medium text-fg-muted">
-                  {t('theme')}
-                </th>
-                {series.map((s) => (
-                  <th key={s.slot} scope="col" className="px-1 py-2 text-left font-semibold break-words">
-                    {s.name}
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {axes.map((axis, i) => (
-                <tr key={axis.key} className="border-b border-border">
-                  <th scope="row" className="py-2 pr-2 text-left font-medium break-words">
-                    {axis.priority ? tThemes('priorityTheme', { label: nameOf(axis) }) : nameOf(axis)}
-                  </th>
-                  {series.map((s) => {
-                    const value = s.values[i] ?? null;
-                    return (
-                      <td key={s.slot} className="px-1 py-2 tabular-nums">
-                        {value === null ? <span className="text-fg-muted">{t('missingAxis')}</span> : percent(value)}
-                      </td>
-                    );
-                  })}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </details>
-      ) : null}
+      {withTable ? <RadarTable axes={axes} series={series} /> : null}
     </figure>
   );
 }

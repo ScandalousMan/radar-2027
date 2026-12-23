@@ -1,6 +1,7 @@
 export * from './AnnotatedText';
 export * from './AnswerSummary';
 export * from './Button';
+export * from './CandidatePlace';
 export * from './Card';
 export * from './ComparisonDetail';
 export * from './ComparisonTable';

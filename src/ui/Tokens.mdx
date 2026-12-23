@@ -15,15 +15,25 @@ couleurs emblématiques des partis. Les contrastes des couples texte/fond sont v
 
 <TokensTable family="color" title="Couleurs" />
 
-### Séries de comparaison
+### Répondant
 
-`series-1` à `series-4` (sarcelle, ocre, prune, pervenche) distinguent les candidats d'une
-comparaison. Elles sont attribuées **par emplacement** — du 1er au 4e candidat ajouté à la
-comparaison — et jamais à un candidat ou à un parti : un même candidat peut changer de couleur
+`you` (ocre doré) est réservé au répondant, jamais à un candidat. Il n'est jamais orange, couleur
+de parti, et il est toujours doublé d'une forme et du nom « Vous ». Contraste ≥ 3:1 sur `surface`
+et `bg` : repère graphique, jamais couleur de texte.
+
+### Séries de candidats
+
+`series-1` à `series-4` (indigo, rose mauve, brun, violet ; en sombre, `series-1` est pervenche)
+distinguent les candidats affichés ensemble. Elles sont attribuées **par emplacement** (du 1er au
+4e) et jamais à un candidat ou à un parti : un même candidat peut changer de couleur
 d'une comparaison à l'autre. Chaque série est toujours doublée d'une forme (rond, triangle,
-carré, losange) et du nom du candidat ; aucune teinte n'évoque une couleur partisane (pas de rouge, de
+carré, losange) ou d'un motif, et du nom du candidat ; aucune teinte n'évoque une couleur partisane (pas de rouge, de
 bleu roi, de vert vif ni d'orange). Contraste ≥ 3:1 sur `surface` et `bg`, vérifié par
 `tokens.test.ts`.
+
+`accent`, `fg`, `you` et les quatre séries se distinguent deux à deux, dans les deux apparences.
+`tokens.test.ts` contrôle l'écart de chaque paire (distance OKLab × 100) : au moins 15 en vision
+normale, 8 en protanopie et deutéranopie simulées, 6 en tritanopie simulée.
 
 <TokensTable family="spacing" title="Espacements" />
 
