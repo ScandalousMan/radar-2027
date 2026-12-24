@@ -194,6 +194,26 @@ describe('radar (011)', () => {
     expect(radarView(syntheticReady('full', (i) => (i < 2 ? 1 : 'unanswered')), ['c05'])).toBeNull();
     expect(radarView(syntheticReady('short', () => 1), [])).toBeNull();
   });
+
+  describe('emplacements explicites (015, T006)', () => {
+    const data = syntheticReady('short', () => 1);
+    const slotsOf = (view: ReturnType<typeof radarView>) => view!.series.map((s) => [s.slot, s.name]);
+
+    it('sans `slots` : emplacements dans l’ordre des ids connus', () => {
+      expect(slotsOf(radarView(data, ['c05', 'inconnu', 'c01']))).toEqual([[1, 'c05'], [2, 'c01']]);
+    });
+
+    it('avec `slots` : chaque série garde le sien et ses valeurs, triées par emplacement', () => {
+      const view = radarView(data, ['c05', 'c01', 'c03'], [4, 1, 3])!;
+      expect(slotsOf(view)).toEqual([[1, 'c01'], [3, 'c03'], [4, 'c05']]);
+      for (const s of view.series) expect(s.values).toEqual(radarView(data, [s.name])!.series[0]!.values);
+      expect(view.axes).toEqual(radarView(data, ['c05'])!.axes);
+    });
+
+    it('un id écarté ne décale pas les emplacements des autres', () => {
+      expect(slotsOf(radarView(data, ['c05', 'inconnu', 'c01'], [3, 1, 2]))).toEqual([[2, 'c01'], [3, 'c05']]);
+    });
+  });
 });
 
 describe('détail par question de la comparaison', () => {

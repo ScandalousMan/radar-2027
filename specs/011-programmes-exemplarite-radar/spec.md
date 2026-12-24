@@ -17,7 +17,7 @@ Actualisation du 2026-12-21 (reprise, décisions du propriétaire) :
 - **Ordre de livraison** : radar (US4) d'abord et seul, puis le code de l'Exemplarité (US3) avec des données fictives ; périmètre et programmes (US1, US2) ensuite.
 - **Exemplarité** : rien n'est visible sur le site, et aucun fait réel n'est écrit dans le dépôt, avant la relecture juridique externe (R16).
 - **Radar en mode court** : axes = sujets clés puis « Autres thèmes » (4 à 6 axes) ; en mode complet, les 18 thèmes.
-- **Radar dès le classement** : la page de résultats montre aussi, sous le classement, le radar des trois premiers candidats classés (FR-017a), sans qu'il faille ouvrir une fiche.
+- **Radar dès le classement** : la page de résultats montre aussi, sous le classement, le radar des trois premiers candidats classés (FR-017a), sans qu'il faille ouvrir une fiche. *Amendé le 2026-12-23 : en mode court seulement ; en mode complet, la section « Votre place parmi les candidats » le remplace ([015](../015-place-parmi-candidats/spec.md), FR-001).*
 - **Règles de sélection** : la spec 013 a pris le numéro 4 (mode court commun). Le bloc d'Exemplarité relève donc des **règles 5** = règles 4 + bloc ; plan, contrats et tâches sont renumérotés.
 - La constitution 1.1.1 et la mesure d'usage (012) s'appliquent : aucune réponse au bloc d'Exemplarité, aucun fait ni aucun candidat consulté n'est envoyé.
 
@@ -151,7 +151,7 @@ En tant que répondant, je vois ma proximité avec un candidat sous la forme d'u
 #### Rendu en radar
 
 - **FR-017**: Les résultats DOIVENT afficher, pour chaque candidat consulté, un radar de proximité par thème politique (0 à 100 %), en complément du texte et des scores existants, avec les thèmes prioritaires mis en évidence et les thèmes sans données marqués comme tels.
-- **FR-017a**: La page de classement DOIT afficher le radar superposé des trois premiers candidats classés (moins s'il y en a moins), avec le même équivalent textuel ; ce radar n'ajoute aucun choix ni aucun calcul.
+- **FR-017a** *(amendée le 2026-12-23 par la 015, FR-001)*: En mode court, la page de classement DOIT afficher le radar superposé des trois premiers candidats classés (moins s'il y en a moins), avec le même équivalent textuel ; ce radar n'ajoute aucun choix ni aucun calcul. En mode complet, il est remplacé par la section « Votre place parmi les candidats » ([015](../015-place-parmi-candidats/spec.md), FR-001).
 - **FR-018**: Le répondant DOIT pouvoir superposer les radars de 2 à 4 candidats, avec une légende, des tracés distinguables sans la couleur et un tableau équivalent.
 - **FR-019**: Chaque radar DOIT avoir un équivalent textuel (résumé et tableau) accessible au clavier et au lecteur d'écran, rester lisible à 320 px et dans les deux thèmes de couleur, et n'utiliser aucune couleur de parti.
 - **FR-020**: Avec moins de 3 thèmes calculables pour un candidat, le système DOIT afficher des barres au lieu d'un radar.

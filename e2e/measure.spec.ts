@@ -198,6 +198,35 @@ test('lien partagé : compté à part, sans rien du parcours', async ({ page }) 
   expect(foreign).toEqual([]);
 });
 
+// 015, FR-003 et SC-008 : le parcours de la section ne provoque aucune requête, d'aucune sorte.
+test('place parmi les candidats : ni événement, ni requête, ni changement d’adresse', async ({ page }) => {
+  const { sent, foreign, errors } = await collect(page);
+  await page.goto(linkFor(stateFor('full', FOUR, (i) => ([-2, -1, 0, 1, 2] as const)[i % 5]!)));
+  const section = page.getByRole('region', { name: msg('ui.place.title') });
+  await expect(section).toBeVisible();
+  const opened = [view('/resultats'), event('resultats-partages-ouverts', '/resultats', 'complet')];
+  await expectEvents(page, sent, opened);
+  await section.scrollIntoViewIfNeeded();
+  await page.waitForLoadState('networkidle');
+
+  const requests: string[] = [];
+  page.on('request', (r) => requests.push(r.url()));
+  const place = () => page.evaluate(() => ({ href: window.location.href, state: JSON.stringify(window.history.state), length: window.history.length, stored: JSON.stringify([{ ...localStorage }, { ...sessionStorage }]) }));
+  const before = await place();
+  const candidates = section.locator('[data-place-candidate]');
+  await candidates.nth(3).click();
+  await expect(candidates.nth(3)).toHaveAttribute('aria-pressed', 'true');
+  await candidates.nth(0).click();
+  await expect(candidates.nth(0)).toHaveAttribute('aria-pressed', 'false');
+  await section.getByText(msg('ui.radarChart.showTable')).click();
+  await expect(section.getByRole('table')).toBeVisible();
+  await expectEvents(page, sent, opened);
+  expect(requests).toEqual([]);
+  expect(await place()).toEqual(before);
+  expect(foreign).toEqual([]);
+  expect(errors).toEqual([]);
+});
+
 for (const signal of ['doNotTrack', 'globalPrivacyControl'] as const) {
   test(`${signal} : aucune requête, parcours identique`, async ({ page }) => {
     await page.addInitScript((name) => {

@@ -19,10 +19,13 @@ import { readDraft, writeDraft } from '@/lib/questionnaire/storage';
 import type { Draft } from '@/lib/questionnaire/types';
 import { pushView, readView, replaceView } from '@/lib/results/history';
 import { loadResults } from '@/lib/results/load';
+import { placeView } from '@/lib/results/place';
+import { initialPlaceSelection, placeSelectionReducer, refusalOf } from '@/lib/results/place-selection';
 import { canShareNatively, copyLink, shareNatively } from '@/lib/results/share';
-import { MAX_COMPARED, MIN_COMPARED, OTHERS_KEY, RANKING_RADAR_COUNT, type PageState, type ReadyData, type ViewState } from '@/lib/results/types';
+import { MAX_COMPARED, MIN_COMPARED, OTHERS_KEY, RANKING_RADAR_COUNT, type PageState, type PlaceAction, type PlaceSelection, type ReadyData, type ThemeKey, type ViewState } from '@/lib/results/types';
 import { candidateSheet, comparisonDetail, comparisonView, exemplarityView, radarView, resultsView } from '@/lib/results/view-model';
 import { Button, buttonClassName } from '@/ui/Button';
+import { CandidatePlace } from '@/ui/CandidatePlace';
 import { ComparisonDetail } from '@/ui/ComparisonDetail';
 import { ComparisonTable } from '@/ui/ComparisonTable';
 import { ConfirmDialog } from '@/ui/ConfirmDialog';
@@ -40,6 +43,8 @@ import { ResumePrompt } from '../ResumePrompt';
 
 const METHODOLOGY = '/methodologie#calcul';
 const RANKING: ViewState = { view: 'ranking' };
+/** Sujets non croisables : aucun tant que les vues croisées n'existent pas (015, T027). */
+const NO_BLOCKED: readonly ThemeKey[] = [];
 const POSITION_KEYS = { [-2]: 'minus2', [-1]: 'minus1', 0: 'zero', 1: 'plus1', 2: 'plus2' } as const;
 
 type DetailState = { key: string; status: 'loading' | 'ready' | 'error'; detail: CandidateDetail | null };
@@ -90,6 +95,8 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   const [storageNotice, setStorageNotice] = useState(false);
   /** Conservé ici : une fiche ou une comparaison ne doit pas reposer la question (012, FR-013). */
   const [verdict, setVerdict] = useState<Verdict | null>(null);
+  /** Choix de la section « place » (015, R12) : `null` tant que rien n'a été changé. Ni adresse, ni stockage. */
+  const [placeChoice, setPlaceChoice] = useState<PlaceSelection | null>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
   /** Vue ouverte depuis le classement de cette page : « Retour » revient en arrière dans l'historique. */
   const pushedFromRanking = useRef(false);
@@ -117,6 +124,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
       setSelected([]);
       setDetail(null);
       setVerdict(null);
+      setPlaceChoice(null);
       setPage({ status: 'loading' });
       setAttempt((a) => a + 1);
     };
@@ -267,6 +275,17 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   // s'ouvrent que pour un lien de la version courante ; sinon, « Refaire le questionnaire ».
   const exemplarity = useMemo(() => (data ? exemplarityView(data) : null), [data]);
   const answerBlock = data && data.state.bankVersion === data.currentBank.version ? () => openDraft(draftOnBlock(data.state, data.currentBank, new Date().toISOString())) : undefined;
+
+  // 015 : `null` en mode court, qui garde le radar des trois premiers (FR-001).
+  const place = useMemo(() => (data ? placeView(data) : null), [data]);
+  const placeSelection = useMemo(() => placeChoice ?? (place ? initialPlaceSelection(place) : null), [place, placeChoice]);
+  const placeRadar = useMemo(
+    () => (data && place && placeSelection ? radarView(data, placeSelection.shown.map((s) => s.candidateId), placeSelection.shown.map((s) => s.slot)) : null),
+    [data, place, placeSelection],
+  );
+  const changePlace = (action: PlaceAction) => {
+    if (place) setPlaceChoice((current) => placeSelectionReducer(current ?? initialPlaceSelection(place), action, NO_BLOCKED));
+  };
 
   const dateFormat = useCallback((date: Date, options: DateParts) => format.dateTime(date, options), [format]);
   const preview = useMemo(() => ({ title: t('meta.title'), description: t('meta.description') }), [t]);
@@ -621,7 +640,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   // Vue « classement ».
   const results = resultsView(ready);
   const topIds = results.ranking.slice(0, RANKING_RADAR_COUNT).map((r) => r.candidateId);
-  const radar = topIds.length > 0 ? radarView(ready, topIds) : null;
+  const radar = ready.state.mode === 'short' && topIds.length > 0 ? radarView(ready, topIds) : null;
   return (
     <div className="flex flex-col gap-8">
       <ResultsHeader headingRef={headingRef} priorities={results.header.priorities} mode={results.header.mode} answered={results.header.answeredCount} total={results.header.totalCount} methodologyHref={METHODOLOGY} />
@@ -673,6 +692,9 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
           <p className="text-sm text-fg-muted">{t('radar.rankingIntro')}</p>
           <RadarChart axes={radar.axes} series={radar.series} withTable />
         </section>
+      ) : null}
+      {place && placeSelection ? (
+        <CandidatePlace view={place} selection={placeSelection} radar={placeRadar} refusalOf={(action) => refusalOf(placeSelection, action, NO_BLOCKED)} onSelectionChange={changePlace} />
       ) : null}
       {exemplarity ? <ExemplarityPanel {...exemplarity} mode="results" onAnswerBlock={answerBlock} /> : null}
       <InsufficientList

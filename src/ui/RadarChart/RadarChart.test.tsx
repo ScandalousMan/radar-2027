@@ -1,8 +1,9 @@
-import { screen, within } from '@testing-library/react';
+import { fireEvent, screen, within } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import { fr, norm, renderWithIntl } from '@/lib/test-utils';
 import { extremesOf, pointAt, segmentsOf } from './geometry';
 import { RadarChart } from './RadarChart';
+import { RadarTable } from './RadarTable';
 
 const L = fr.ui.radarChart;
 const axes = [
@@ -82,5 +83,22 @@ describe('RadarChart', () => {
     renderWithIntl(<RadarChart axes={axes} series={one} withTable />);
     const cells = within(screen.getByRole('table', { hidden: true })).getAllByRole('cell', { hidden: true });
     expect(cells.map((c) => norm(c.textContent!))).toEqual(['80 %', '20 %', L.missingAxis, '55 %']);
+  });
+});
+
+describe('RadarTable', () => {
+  it('repliée par défaut, sans attribut open', () => {
+    renderWithIntl(<RadarTable axes={axes} series={one} />);
+    expect(screen.getByRole('group')).not.toHaveAttribute('open');
+  });
+
+  it('defaultOpen : dépliée d’emblée, le repli du lecteur survit à un nouveau rendu', () => {
+    const { rerender } = renderWithIntl(<RadarTable axes={axes} series={one} defaultOpen />);
+    const details = screen.getByRole('group');
+    expect(details).toHaveAttribute('open');
+    fireEvent.click(screen.getByText(L.showTable));
+    expect(details).not.toHaveAttribute('open');
+    rerender(<RadarTable axes={axes} series={four} defaultOpen />);
+    expect(screen.getByRole('group')).not.toHaveAttribute('open');
   });
 });

@@ -211,6 +211,38 @@
       "tableCaption": "Proximité par thème",
       "theme": "Thème"
     },
+    "place": {
+      "title": "Votre place parmi les candidats",
+      "agreementReading": "Cette vue montre votre accord avec chaque candidat, sujet par sujet : 0 % au centre, 100 % au bord.",
+      "view": {
+        "label": "Vue",
+        "column": "Colonne",
+        "top": "Vue du dessus"
+      },
+      "candidates": {
+        "label": "Candidats affichés",
+        "count": "{count} sur 4 au plus",
+        "limit": "Quatre candidats au plus : retirez-en un pour en ajouter un autre.",
+        "last": "Au moins un candidat reste affiché : ajoutez-en un autre avant de retirer celui-ci."
+      },
+      "legend": {
+        "label": "Légende",
+        "edge": "Vous : accord complet",
+        "best": "Accord le plus élevé sur ce sujet",
+        "priority": "Sujet clé",
+        "gap": "Sujet sans données suffisantes, enjambé",
+        "pattern": "Un motif de trait par candidat"
+      },
+      "noRadar": "Trop peu de sujets calculables pour tracer le radar de ces candidats.",
+      "rotation": {
+        "label": "Tourner la scène",
+        "left": "Tourner vers la gauche",
+        "right": "Tourner vers la droite",
+        "up": "Tourner vers le haut",
+        "down": "Tourner vers le bas",
+        "recenter": "Recentrer"
+      }
+    },
     "exemplarityPanel": {
       "title": "Exemplarité",
       "outsideScore": "Cette rubrique n’entre pas dans le calcul de proximité.",
