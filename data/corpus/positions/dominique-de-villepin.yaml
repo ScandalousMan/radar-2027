@@ -725,3 +725,191 @@
   reviewer: adrien
   reviewedAt: 2026-12-13
   reviewedHash: sha256:9efbf6135bebd95d7bedc2bfda9a5cb358038f56b9b1e4811b69f9ab0e834b55
+
+- question: democratie-referendum-reserve-elus-v2
+  value: -2
+  evidence: programme
+  sources:
+    - dominique-de-villepin-reussir-a-nouveau-chapitre-8-la-democratie-de-consentement-l
+  quote: "Créer le dispositif du référendum citoyen en permettant sur pétition d'une proportion significative d'électeurs validés par le Conseil Constitutionnel la tenue d'un référendum sur le périmètre de l'article 11 de la Constitution"
+  quoteSource: dominique-de-villepin-reussir-a-nouveau-chapitre-8-la-democratie-de-consentement-l
+  justification: "Programme (20 novembre 2026, proposition 74) : un référendum national pourrait être déclenché par une pétition d'électeurs, ce qui est incompatible avec une compétence réservée au président ou au Parlement."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:ad8fd87948bb660f34cfcbda009924d21e57242a37d8bcc54aaed01473af6c5b
+
+- question: immigration-regularisation-metiers-tension
+  value: 2
+  evidence: declaration_vote
+  sources:
+    - dominique-de-villepin-singa-questionnaire-2026-12
+  quote: "Il est utile de conserver et utiliser le titre de séjour « métiers en tension », qui permet une régularisation au cas par cas cohérente avec nos besoins économiques documentés"
+  quoteSource: dominique-de-villepin-singa-questionnaire-2026-12
+  justification: "Questionnaire SINGA (décembre 2026) : il veut conserver et utiliser le titre « métiers en tension » et donner la priorité à ces travailleurs dans les régularisations, soit la mesure même de l'énoncé."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:61fed74b0c19486ac5031601532ced78ccddaad1464b9d81f07beb0ceb7e3494
+
+- question: energie-suspendre-nouvelles-eoliennes
+  value: -2
+  evidence: livre_plateforme
+  sources:
+    - dominique-de-villepin-chronique-bifurcation-ecologique
+  quote: "la recherche nucléaire et la modernisation de nos centrales devront s'adosser au déploiement massif des renouvelables électriques. Eolien terrestre et marin, solaire, hydraulique, biomasse"
+  quoteSource: dominique-de-villepin-chronique-bifurcation-ecologique
+  justification: "Chronique signée (24 août 2025) : il appelle à un « déploiement massif » des renouvelables, éolien terrestre et marin compris, ce qui est incompatible avec une suspension des nouvelles éoliennes."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:844a2f59d1d6d188d1344be08a0c9ec1959f76816e8c4e02c71b5077445ef6c7
+
+- question: travail-retraite-62-ans
+  value: -1
+  evidence: programme
+  sources:
+    - dominique-de-villepin-programme-ch16
+    - dominique-de-villepin-chronique-moment-francais
+  quote: "Chacun part à l'âge qu'il souhaite en fonction d'une formule de calcul universelle"
+  quoteSource: dominique-de-villepin-programme-ch16
+  justification: "Programme (20 novembre 2026, proposition 162) et chronique du 27 mars 2026 : il veut un système par points qui « supprimerait l'âge légal », donc sans retour à 62 ans ; il s'est aussi dit favorable à l'abrogation des 64 ans (2025), d'où -1 plutôt que -2."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:d7d89d46638550de7f6ae9bb68b75a4c1c59b6bb2d1c5b4ecf58bb8863e4ee10
+
+- question: energie-nouveaux-reacteurs-au-dela-epr2
+  value: 0
+  evidence: programme
+  sources:
+    - dominique-de-villepin-programme-ch01
+  quote: "Il faudra poursuivre le programme des six EPR2 mais prendre en compte l'ensemble des coûts et options avant de lancer les tranches suivantes."
+  quoteSource: dominique-de-villepin-programme-ch01
+  justification: "Programme (20 novembre 2026, proposition 6) : il poursuit les six EPR2 et subordonne les tranches suivantes à un examen des coûts et des options ; position conditionnelle, ni soutien ni rejet."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:71ea0ae2a529d7821e24e2d8ee2356e0f47c772d3e95dccb4ff65a9ef7a2e3b5
+
+- question: fiscalite-reduire-droits-succession
+  value: 1
+  evidence: programme
+  sources:
+    - dominique-de-villepin-programme-ch01
+  quote: "En exonérant jusqu'à un million d'euros les successions en ligne directe puis en assurant une forte progressivité à partir d'un million puis de cinq millions, de 50 à 60 %"
+  quoteSource: dominique-de-villepin-programme-ch01
+  justification: "Programme (20 novembre 2026, proposition 9) : il exonère les successions en ligne directe jusqu'à un million d'euros mais alourdit les droits au-delà, d'où 1 plutôt que 2."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:557bdedbb2c14161cc7e71cc3d74e5aa2aaf973d676a0e0aae79f6690c2f0c95
+
+- question: fiscalite-baisse-cotisations-salaries
+  value: 1
+  evidence: programme
+  sources:
+    - dominique-de-villepin-programme-ch12
+  quote: "Décider la bascule massive de plus de 200 milliards d'euros de cotisations sociales non contributives vers la CSG, sur une période de dix ans, avec pour effet d'augmenter à terme de 200 euros les salaires mensuels nets moyens"
+  quoteSource: dominique-de-villepin-programme-ch12
+  justification: "Programme (20 novembre 2026, proposition 106) : il transfère des cotisations vers la CSG pour augmenter le salaire net, sans préciser la part payée par les salariés, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:512b17045568ca2419d3f4b8a0366a5b0cb1cffc4625e48194cb81b79ebf4abb
+
+- question: immigration-ame-soins-urgents
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - dominique-de-villepin-singa-questionnaire-2026-12
+  quote: "Nous souhaitons le maintien structurel de l'AME, sans préjuger d'éventuels aménagements ponctuels concernant les paniers de soins."
+  quoteSource: dominique-de-villepin-singa-questionnaire-2026-12
+  justification: "Questionnaire SINGA (décembre 2026) : il veut maintenir l'AME, ce qui s'oppose à sa limitation aux soins urgents, mais laisse ouverts des aménagements du panier de soins, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:084c26860e128a35916552845ca262e0d854d6121a1417a34114f078c521cb50
+
+- question: economie-alleger-regles-entreprises
+  value: 1
+  evidence: programme
+  sources:
+    - dominique-de-villepin-programme-ch23-propositions
+  quote: "Défendre le rôle des PME dans le tissu économique français à travers un cadre de simplification administrative négocié avec les organisations représentatives"
+  quoteSource: dominique-de-villepin-programme-ch23-propositions
+  justification: "Programme (20 novembre 2026, proposition 238) : il propose une simplification administrative négociée pour les PME, sans viser l'ensemble des entreprises ni détailler les règles allégées, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:8debcbe0ed33744ceca6f11eb408a51f0be186dda8ccf68ee0436d1df2a12edb
+
+- question: defense-budget-armees-3-pib
+  value: 1
+  evidence: programme
+  sources:
+    - dominique-de-villepin-programme-ch06
+  quote: "préparer la LPM 2031-2036 visant les 3,5 % du PIB consacrés à la défense, conditionné dans son déroulement dans le temps à l'évolution de la croissance"
+  quoteSource: dominique-de-villepin-programme-ch06
+  justification: "Programme (20 novembre 2026, proposition 50) : il vise 3,5 % du PIB, au-delà des 3 % de l'énoncé, mais à partir de 2031 et sous condition de croissance et de comptes publics crédibles, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:ac70ce8c6412d41cd99422132e87b4643341c184ad461ba1276d7215f7e6e4e0
+
+- question: agriculture-retenues-eau-irrigation
+  value: -1
+  evidence: livre_plateforme
+  sources:
+    - dominique-de-villepin-chronique-la-grande-adaptation-du-territoire
+  quote: "Les projets de stockage ne sauraient être présumés d'intérêt général : ils doivent démontrer nécessité, proportion et absence d'alternative au niveau du bassin versant."
+  quoteSource: dominique-de-villepin-chronique-la-grande-adaptation-du-territoire
+  justification: "Chronique signée (21 août 2025) : il refuse de présumer d'intérêt général les projets de stockage d'eau et leur impose des conditions strictes, sans les rejeter ni nommer l'irrigation ; opposition qualifiée à leur facilitation."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:28d1c37de4a1349dee4e57279c2308608464eceaff98dff1770830d5d27aa634
