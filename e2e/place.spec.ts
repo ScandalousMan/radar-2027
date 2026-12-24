@@ -476,19 +476,20 @@ test('contrastes élevés : sélection et étoiles lisibles', async ({ page }) =
 
 test('au doigt, la page défile quand le geste part de la scène', { tag: '@parcours' }, async ({ page, isMobile }) => {
   test.skip(!isMobile, 'geste tactile : projet mobile');
-  // Scène immobile : en CI, le dessin logiciel de l'ambiance sature le navigateur, qui perd le geste simulé.
-  await page.emulateMedia({ reducedMotion: 'reduce' });
   await open(page);
   await showColumn(page);
   const cdp = await page.context().newCDPSession(page);
   for (const key of [null, 't01']) {
     if (key) await subject(page, key).click();
     await canvas(page).evaluate((n) => n.scrollIntoView({ block: 'center' }));
-    await expect(async () => {
-      const box = (await canvas(page).boundingBox())!;
-      const before = await page.evaluate(() => window.scrollY);
-      await cdp.send('Input.synthesizeScrollGesture', { x: Math.round(box.x + box.width / 2), y: Math.round(box.y + box.height / 2), yDistance: -150, gestureSourceType: 'touch' });
-      await expect.poll(() => page.evaluate(() => window.scrollY), { timeout: 2000 }).toBeGreaterThan(before + 80);
-    }).toPass({ timeout: 15_000 });
+    const box = (await canvas(page).boundingBox())!;
+    const before = await page.evaluate(() => window.scrollY);
+    // Événements tactiles un à un : `Input.synthesizeScrollGesture` ne défile aucune page sous Linux, même vide.
+    const x = Math.round(box.x + box.width / 2);
+    const y = Math.round(box.y + box.height / 2);
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y }] });
+    for (let i = 1; i <= 15; i++) await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x, y: y - 10 * i }] });
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+    await expect.poll(() => page.evaluate(() => window.scrollY)).toBeGreaterThan(before + 80);
   }
 });
