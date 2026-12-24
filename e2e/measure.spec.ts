@@ -200,6 +200,8 @@ test('lien partagé : compté à part, sans rien du parcours', async ({ page }) 
 
 // 015, FR-003 et SC-008 : le parcours de la section ne provoque aucune requête, d'aucune sorte.
 test('place parmi les candidats : ni événement, ni requête, ni changement d’adresse', async ({ page }) => {
+  // Rendu logiciel de la scène en CI : plusieurs vues à la suite.
+  test.slow();
   const { sent, foreign, errors } = await collect(page);
   await page.goto(linkFor(stateFor('full', FOUR, (i) => ([-2, -1, 0, 1, 2] as const)[i % 5]!)));
   const section = page.getByRole('region', { name: msg('ui.place.title') });
@@ -223,6 +225,13 @@ test('place parmi les candidats : ni événement, ni requête, ni changement d�
   await section.getByText(msg('ui.radarChart.showTable')).click();
   await expect(section.getByRole('table')).toBeVisible();
   await section.locator('[data-place-rotate="left"]').click();
+  // Sujets croisés : un, deux, trois, puis retour.
+  const subjects = section.locator('[data-place-subject]');
+  for (const i of [0, 5, 9]) {
+    await subjects.nth(i).click();
+    await expect(subjects.nth(i)).toHaveAttribute('aria-pressed', 'true');
+  }
+  await section.getByText(msg('ui.positionTable.show')).click();
   await section.locator('[data-place-view="top"]').click();
   await expect(section.locator('svg[data-radar]:visible')).toHaveCount(1);
   await section.locator('[data-place-view="column"]').click();

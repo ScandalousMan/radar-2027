@@ -5,7 +5,7 @@
 // même page portées par l'historique sans changer l'adresse.
 import { useFormatter, useTranslations } from 'next-intl';
 import { useRouter } from 'next/navigation';
-import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from 'react';
+import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from 'react';
 import type { CandidateDetail, ScaleValue } from '@/core';
 import { loadDetail } from '@/lib/dataset-client';
 import { buildReportUrl } from '@/lib/feedback/report';
@@ -19,10 +19,10 @@ import { readDraft, writeDraft } from '@/lib/questionnaire/storage';
 import type { Draft } from '@/lib/questionnaire/types';
 import { pushView, readView, replaceView } from '@/lib/results/history';
 import { loadResults } from '@/lib/results/load';
-import { placeView } from '@/lib/results/place';
+import { crossView, placeView } from '@/lib/results/place';
 import { initialPlaceSelection, placeSelectionReducer, refusalOf } from '@/lib/results/place-selection';
 import { canShareNatively, copyLink, shareNatively } from '@/lib/results/share';
-import { MAX_COMPARED, MIN_COMPARED, OTHERS_KEY, RANKING_RADAR_COUNT, type PageState, type PlaceAction, type PlaceSelection, type ReadyData, type ThemeKey, type ViewState } from '@/lib/results/types';
+import { MAX_COMPARED, MIN_COMPARED, OTHERS_KEY, RANKING_RADAR_COUNT, type PageState, type PlaceAction, type PlaceSelection, type ReadyData, type ViewState } from '@/lib/results/types';
 import { candidateSheet, comparisonDetail, comparisonView, exemplarityView, radarView, resultsView } from '@/lib/results/view-model';
 import { Button, buttonClassName } from '@/ui/Button';
 import { CandidatePlace } from '@/ui/CandidatePlace';
@@ -43,8 +43,6 @@ import { ResumePrompt } from '../ResumePrompt';
 
 const METHODOLOGY = '/methodologie#calcul';
 const RANKING: ViewState = { view: 'ranking' };
-/** Sujets non croisables : aucun tant que les vues croisées n'existent pas (015, T027). */
-const NO_BLOCKED: readonly ThemeKey[] = [];
 const POSITION_KEYS = { [-2]: 'minus2', [-1]: 'minus1', 0: 'zero', 1: 'plus1', 2: 'plus2' } as const;
 
 type DetailState = { key: string; status: 'loading' | 'ready' | 'error'; detail: CandidateDetail | null };
@@ -277,14 +275,18 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   const answerBlock = data && data.state.bankVersion === data.currentBank.version ? () => openDraft(draftOnBlock(data.state, data.currentBank, new Date().toISOString())) : undefined;
 
   // 015 : `null` en mode court, qui garde le radar des trois premiers (FR-001).
-  const place = useMemo(() => (data ? placeView(data) : null), [data]);
+  // Section rendue juste après le classement, qu'elle ne doit pas retarder (FR-024, SC-006).
+  const placeData = useDeferredValue(data, null);
+  const place = useMemo(() => (placeData ? placeView(placeData) : null), [placeData]);
   const placeSelection = useMemo(() => placeChoice ?? (place ? initialPlaceSelection(place) : null), [place, placeChoice]);
   const placeRadar = useMemo(
-    () => (data && place && placeSelection ? radarView(data, placeSelection.shown.map((s) => s.candidateId), placeSelection.shown.map((s) => s.slot)) : null),
-    [data, place, placeSelection],
+    () => (placeData && place && placeSelection ? radarView(placeData, placeSelection.shown.map((s) => s.candidateId), placeSelection.shown.map((s) => s.slot)) : null),
+    [placeData, place, placeSelection],
   );
+  const placeCross = useMemo(() => (place && placeSelection && placeSelection.subjects.length > 0 ? crossView(place, placeSelection.subjects) : null), [place, placeSelection]);
+  const blockedSubjects = useMemo(() => (place ? place.subjects.filter((s) => s.blocked).map((s) => s.key) : []), [place]);
   const changePlace = (action: PlaceAction) => {
-    if (place) setPlaceChoice((current) => placeSelectionReducer(current ?? initialPlaceSelection(place), action, NO_BLOCKED));
+    if (place) setPlaceChoice((current) => placeSelectionReducer(current ?? initialPlaceSelection(place), action, blockedSubjects));
   };
 
   const dateFormat = useCallback((date: Date, options: DateParts) => format.dateTime(date, options), [format]);
@@ -694,7 +696,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
         </section>
       ) : null}
       {place && placeSelection ? (
-        <CandidatePlace view={place} selection={placeSelection} radar={placeRadar} refusalOf={(action) => refusalOf(placeSelection, action, NO_BLOCKED)} onSelectionChange={changePlace} />
+        <CandidatePlace view={place} selection={placeSelection} radar={placeRadar} cross={placeCross} refusalOf={(action) => refusalOf(placeSelection, action, blockedSubjects)} onSelectionChange={changePlace} />
       ) : null}
       {exemplarity ? <ExemplarityPanel {...exemplarity} mode="results" onAnswerBlock={answerBlock} /> : null}
       <InsufficientList

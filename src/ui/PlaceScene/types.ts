@@ -10,8 +10,10 @@ export type ScenePoint = PointRef & {
   readonly at: Vec3;
   /** `null` : candidat non affiché, atténué. */
   readonly slot: SeriesSlot | null;
-  /** Accord le plus élevé de l'axe (FR-007) : seule raison d'un point plus gros. */
+  /** Accord le plus élevé de l'axe (FR-007) ou position la plus proche (FR-015) : seules raisons d'un point plus gros. */
   readonly best: boolean;
+  /** Non classé, dans une vue croisée : plus atténué encore. */
+  readonly unranked: boolean;
 };
 
 /** Trait plein d'un tracé ; les motifs et pointillés sont déjà découpés en traits. */
@@ -33,13 +35,35 @@ export type SceneAxis = {
   readonly head: Vec3;
 };
 
+/** Colonne (accord), puis positions sur un, deux ou trois sujets. */
+export type SceneKind = 'column' | 'line' | 'plane' | 'space';
+
+/** Repère droit d'une vue croisée ; `middle` : milieu entre les pôles, discret et sans nom (FR-014). */
+export type SceneGuide = {
+  readonly from: Vec3;
+  readonly to: Vec3;
+  readonly tone: 'priority' | 'subject' | 'middle' | 'frame' | 'drop' | 'you';
+};
+
+/** Sujet croisé : ses deux pôles, au bord de la zone des points. */
+export type SceneSubject = { readonly key: ThemeKey; readonly negative: Vec3; readonly positive: Vec3 };
+
 export type SceneModel = {
+  readonly kind: SceneKind;
+  /** Rayon de la colonne ; demi-largeur de la zone des points d'une vue croisée. */
   readonly radius: number;
   /** Hauteur totale, centrée sur l'origine. */
   readonly height: number;
   readonly axes: readonly SceneAxis[];
   readonly points: readonly ScenePoint[];
   readonly levels: readonly SceneLevel[];
+  // ── Vues croisées : vides ou `null` dans la colonne.
+  /** Losange du répondant ; dans la colonne, il est le bord. */
+  readonly you: Vec3 | null;
+  readonly subjects: readonly SceneSubject[];
+  readonly guides: readonly SceneGuide[];
+  /** À un sujet : une ligne par classé, position connue ou non. */
+  readonly rows: readonly { readonly candidateId: string; readonly y: number }[];
 };
 
 /** Couleurs lues dans les tokens par l'hôte, jamais écrites dans le moteur. */

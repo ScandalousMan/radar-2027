@@ -4,11 +4,11 @@ import { describe, expect, it } from 'vitest';
 import type { Answer } from '@/core';
 import { readyArbitrary } from '@/lib/results/arbitrary';
 import { syntheticReady } from '@/lib/results/fixtures';
-import { placeView } from '@/lib/results/place';
+import { crossView, placeView } from '@/lib/results/place';
 import { initialPlaceSelection } from '@/lib/results/place-selection';
 import type { PlaceView } from '@/lib/results/types';
 import { pointAt } from '../RadarChart/geometry';
-import { COLUMN_RADIUS, columnModel, dashesOf, FIELD_OF_VIEW, fitDistance, placeLabels, type Label } from './layout';
+import { COLUMN_RADIUS, columnModel, crossModel, dashesOf, FIELD_OF_VIEW, fitDistance, insetsOf, LINE_BANDS, LINE_SCALE, placeLabels, sceneModel, type Label } from './layout';
 import type { Vec3 } from './types';
 
 const view = placeView(syntheticReady('full', (i) => ((i % 5) - 2) as Answer))!;
@@ -119,7 +119,7 @@ describe('dashesOf', () => {
 });
 
 describe('fitDistance', () => {
-  const model = { radius: COLUMN_RADIUS, height: 9.6 };
+  const model = { kind: 'column' as const, radius: COLUMN_RADIUS, height: 9.6 };
   it.each([
     [640, 480],
     [288, 420],
@@ -157,5 +157,86 @@ describe('placeLabels', () => {
     const placed = placeLabels([0, 1, 2, 3].map(() => label(10, 190, true)), frame);
     const ys = placed.map((p) => p!.y).sort((a, b) => a - b);
     expect(ys).toEqual([136, 152, 168, 184]);
+  });
+});
+
+describe('crossModel', () => {
+  const keys = view.subjects.map((s) => s.key);
+  const frame = { width: 900, height: 480 };
+  const crossOf = (n: number) => crossView(view, keys.slice(0, n));
+  const modelOf = (n: number, f = frame) => crossModel(view, shown, crossOf(n), f);
+
+  it('sans sujet : la colonne ; sinon ligne, plan, espace', () => {
+    expect(sceneModel(view, shown, null, frame)).toEqual(columnModel(view, shown));
+    expect([1, 2, 3].map((n) => sceneModel(view, shown, crossOf(n), frame).kind)).toEqual(['line', 'plane', 'space']);
+  });
+
+  it.each([1, 2, 3])('%i sujet(s) : position p à p de la demi-arête, répondant toujours présent', (n) => {
+    const model = modelOf(n);
+    const cross = crossOf(n);
+    const read = ({ x, y, z }: Vec3) => [x, y, z].slice(0, n).map((v) => v / model.radius);
+    expect(model.points).toHaveLength(cross.placed.length);
+    for (const p of model.points) {
+      const { at } = cross.placed.find((c) => c.candidateId === p.candidateId)!;
+      read(p.at).forEach((v, i) => expect(v).toBeCloseTo(at[i]!, 9));
+      expect(p.best).toBe(cross.closest.includes(p.candidateId));
+      expect(p.slot).toBe(shown.find((s) => s.candidateId === p.candidateId)?.slot ?? null);
+      expect(p.unranked).toBe(view.candidates.find((c) => c.candidateId === p.candidateId)!.rank === null);
+    }
+    read(model.you!).forEach((v, i) => expect(v).toBeCloseTo(cross.respondent[i]!, 9));
+    const slots = model.points.map((p) => p.slot !== null);
+    expect(slots).toEqual([...slots].sort((a, b) => Number(a) - Number(b)));
+  });
+
+  it('à un sujet : une ligne par classé, le premier en haut, position inconnue comprise', () => {
+    const unknown = { ...view, candidates: view.candidates.map((c, i) => (i === 1 ? { ...c, positions: c.positions.map(() => null) } : c)) };
+    const model = crossModel(unknown, shown, crossView(unknown, [keys[0]!]), frame);
+    expect(model.rows.map((r) => r.candidateId)).toEqual(ranked.map((c) => c.candidateId));
+    const ys = model.rows.map((r) => r.y);
+    expect(ys).toEqual([...ys].sort((a, b) => b - a));
+    expect(model.points.map((p) => p.candidateId)).not.toContain(ranked[1]!.candidateId);
+    for (const p of model.points) expect(p.at.y).toBe(model.rows.find((r) => r.candidateId === p.candidateId)!.y);
+    expect(model.you!.y).toBeGreaterThan(ys[0]!);
+  });
+
+  it.each([288, 900])('à un sujet, cadre de %i px : hauteur de ligne exacte, tout tient dans la largeur', (width) => {
+    const height = LINE_BANDS + 32 * ranked.length;
+    const model = modelOf(1, { width, height });
+    expect((model.rows[0]!.y - model.rows[1]!.y) * LINE_SCALE).toBeCloseTo(32);
+    const insets = insetsOf(model, width);
+    expect(insets.left + insets.right + 2 * model.radius * LINE_SCALE).toBeCloseTo(width);
+    const focal = height / 2 / Math.tan((FIELD_OF_VIEW * Math.PI) / 360);
+    expect(focal / fitDistance(model, 0, width, height)).toBeCloseTo(LINE_SCALE);
+  });
+
+  it.each([
+    [288, 400],
+    [900, 480],
+  ])('à deux sujets, le plan laisse leurs bandes aux pôles (%i × %i)', (width, height) => {
+    const model = modelOf(2);
+    const insets = insetsOf(model, width);
+    const scale = height / 2 / Math.tan((FIELD_OF_VIEW * Math.PI) / 360) / fitDistance(model, 0, width, height);
+    expect(2 * model.radius * scale).toBeLessThanOrEqual(Math.min(width - insets.left - insets.right, height - insets.top - insets.bottom) + 1e-9);
+  });
+
+  it('aucun trait entre le répondant et un candidat ; milieu et pôles sans graduation', () => {
+    for (const n of [1, 2, 3]) {
+      const model = modelOf(n);
+      const same = (a: Vec3, b: Vec3) => distance(a, b) < 1e-9;
+      for (const g of model.guides) {
+        const ends = [g.from, g.to];
+        if (ends.some((e) => same(e, model.you!))) expect(model.points.some((p) => !same(p.at, model.you!) && ends.some((e) => same(e, p.at)) && g.tone !== 'drop' && g.tone !== 'you')).toBe(false);
+      }
+    }
+  });
+});
+
+describe('placeLabels, vues croisées', () => {
+  const frame = { width: 300, height: 200 };
+  it('évite les points ; essaie les autres places avant de masquer', () => {
+    const point = { x: 100, y: 90, width: 16, height: 16 };
+    const label: Label = { x: 90, y: 92, width: 80, height: 16, required: false };
+    expect(placeLabels([label], frame, [point])).toEqual([null]);
+    expect(placeLabels([{ ...label, others: [{ x: 118, y: 92 }] }], frame, [point])).toEqual([{ x: 118, y: 92 }]);
   });
 });

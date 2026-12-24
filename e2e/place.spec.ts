@@ -1,9 +1,11 @@
-// Votre place parmi les candidats (015, US1) : colonne, vue du dessus, candidats affichés, sélection gardée.
+// Votre place parmi les candidats (015) : colonne, vue du dessus, candidats affichés, sélection gardée (US1),
+// sujets croisés (US2), clavier, animations réduites, petits écrans (US4). Sans WebGL : place-sans-3d.spec.ts.
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import type { Answer, Mode } from '../src/core/types';
 import { expectNoHorizontalScroll } from './fixtures/layout';
-import { expectedBoard, linkFor, msg, servePublished, stateFor } from './fixtures/published';
+import type { Answer, Mode, ResultState } from '../src/core/types';
+import { ADDED_IN_V2, expectedBoard, expectedSelection, linkFor, msg, servePublished, stateFor } from './fixtures/published';
+import { closestIds, expectedAt, expectedRows, positionRows, respondentAt } from './fixtures/place';
 
 const FOUR = ['t01', 't04', 't07', 't10'];
 const cycle = (i: number): Exclude<Answer, 'unanswered'> => ([-2, -1, 0, 1, 2] as const)[i % 5]!;
@@ -28,9 +30,8 @@ async function showTop(page: Page) {
   await expect(radar(page)).toBeVisible();
 }
 
-async function open(page: Page, mode: Mode = 'full') {
-  await servePublished(page, { current: 1 });
-  const state = stateFor(mode, FOUR, cycle);
+async function open(page: Page, mode: Mode = 'full', state: ResultState = stateFor(mode, FOUR, cycle)) {
+  await servePublished(page, { current: state.bankVersion });
   await page.goto(linkFor(state));
   await expect(main(page).locator('[data-open-candidate]').first()).toBeVisible();
   return expectedBoard(state);
@@ -237,4 +238,253 @@ test('passage du radar à la colonne : décalage de mise en page inférieur à 0
   await showColumn(page);
   await page.waitForTimeout(500);
   expect((await total()) - before).toBeLessThan(0.1);
+});
+
+// ── US2 : sujets croisés.
+
+const subject = (page: Page, key: string) => section(page).locator(`[data-place-subject="${key}"]`);
+const scene = (page: Page) => section(page).locator('[data-place-scene]');
+const kind = (page: Page) => scene(page).getAttribute('data-place-scene');
+const shownIds = (page: Page) => section(page).locator('[data-place-candidate][aria-pressed="true"]').evaluateAll((bs) => bs.map((b) => b.getAttribute('data-place-candidate')).sort());
+
+/** Coordonnées tracées : lignes à un sujet, noms à deux et trois. */
+async function tracedAt(page: Page) {
+  const nodes = await section(page).locator('[data-scene-at]').evaluateAll((ns) => ns.map((n) => [n.getAttribute('data-scene-row') ?? n.getAttribute('data-scene-name'), n.getAttribute('data-scene-at')!.split(' ').map(Number)] as const));
+  return Object.fromEntries(nodes);
+}
+
+/** Tableau et tracé égaux au cœur, pour les sujets donnés (US4, f). */
+async function expectCross(page: Page, state: ResultState, keys: string[]) {
+  expect(await positionRows(section(page))).toEqual(expectedRows(state, keys));
+  expect(await tracedAt(page)).toEqual(expectedAt(state, keys));
+  const you = await section(page).locator('[data-scene-you]').getAttribute('data-scene-you');
+  expect(you!.split(' ').map(Number)).toEqual(respondentAt(state, keys));
+  const board = expectedBoard(state);
+  const names = closestIds(state, keys).map((id) => [...board.ranked, ...board.insufficient].find((s) => s.candidate.id === id)!.candidate.name);
+  for (const name of names) await expect(section(page).locator('[data-place-closest]')).toContainText(name);
+}
+
+test('un, deux, trois sujets : positions du cœur, quatrième refusé, retrait complet', { tag: '@parcours' }, async ({ page }) => {
+  // Rendu logiciel de la scène en CI : plusieurs vues à la suite.
+  test.slow();
+  const state = stateFor('full', FOUR, cycle);
+  const board = await open(page);
+  await showColumn(page);
+  await candidate(page, board.ranked[0]!.candidate.id).click();
+  const before = await shownIds(page);
+  const keys: string[] = [];
+  for (const [key, expected] of [['t04', 'line'], ['t02', 'plane'], ['t10', 'space']] as const) {
+    await subject(page, key).click();
+    keys.push(key);
+    await expect(scene(page)).toHaveAttribute('data-place-scene', expected);
+    await expectCross(page, state, keys);
+    await expectNoHorizontalScroll(page);
+  }
+  await expect(section(page).locator('[data-place-rotate]')).toHaveCount(4);
+
+  const fourth = subject(page, 't01');
+  await expect(fourth).toHaveAttribute('aria-disabled', 'true');
+  await expect(fourth).toHaveAccessibleDescription(msg('ui.place.subjects.full'));
+  await fourth.click({ force: true });
+  await expect(fourth).toHaveAttribute('aria-pressed', 'false');
+
+  // Sujets retrouvés après une fiche.
+  await main(page).locator('[data-open-candidate]').first().click();
+  await expect(section(page)).toHaveCount(0);
+  await page.goBack();
+  // Le tableau, déplié, précède la scène : elle se charge quand on y arrive.
+  await section(page).locator('[data-place-counts]').scrollIntoViewIfNeeded();
+  await expect(canvas(page)).toBeVisible();
+  expect(await kind(page)).toBe('space');
+  await expectCross(page, state, keys);
+
+  for (const key of keys) await subject(page, key).click();
+  await expect(viewButton(page, 'column')).toHaveAttribute('aria-pressed', 'true');
+  expect(await kind(page)).toBe('column');
+  expect(await shownIds(page)).toEqual(before);
+});
+
+test('sujet sans réponse bloqué ; candidat à position inconnue décoché depuis sa ligne', { tag: '@parcours' }, async ({ page }) => {
+  const items = expectedSelection('full', FOUR).items;
+  const inTheme = (index: number) => items.flatMap((item, i) => (item.question.themeIndices[0] === index ? [i] : []));
+  // t02 entièrement passé ; sur t05, deux réponses choisies pour qu'un des trois premiers y soit inconnu.
+  const own = inTheme(5);
+  const pairs = own.flatMap((a, i) => own.slice(i + 1).map((b) => [a, b]));
+  const base = stateFor('full', FOUR, cycle);
+  const found = pairs
+    .map((kept) => ({ ...base, answers: base.answers.map((a, i) => (inTheme(2).includes(i) || (own.includes(i) && !kept.includes(i)) ? ('skipped' as const) : a)) }))
+    .map((state) => ({ state, id: expectedBoard(state).ranked.slice(0, 3).find((s) => !(s.candidate.id in expectedAt(state, ['t05'])))?.candidate.id }))
+    .find((x) => x.id !== undefined);
+  const { state, id } = found!;
+  await open(page, 'full', state);
+  await showColumn(page);
+
+  await expect(subject(page, 't02')).toHaveAttribute('aria-disabled', 'true');
+  await expect(subject(page, 't02')).toHaveAccessibleDescription(msg('ui.place.subjects.blocked', { subjects: 't02' }));
+  await subject(page, 't02').click({ force: true });
+  expect(await kind(page)).toBe('column');
+
+  await subject(page, 't05').click();
+  const row = section(page).locator(`[data-scene-row="${id}"]`);
+  await expect(row).toContainText(msg('ui.place.cross.unknownRow'));
+  await expect(section(page).locator('[data-place-counts]')).toContainText(id!);
+  await expectCross(page, state, ['t05']);
+  await expect(section(page).locator('[data-place-candidate]')).toHaveCount(expectedBoard(state).ranked.length);
+  await row.getByRole('button').click();
+  await expect(row.getByRole('button')).toHaveAttribute('aria-pressed', 'false');
+  await subject(page, 't05').click();
+  await expect(candidate(page, id!)).toHaveAttribute('aria-pressed', 'false');
+});
+
+test('candidat non classé : à deux sujets, pas à un', async ({ page }) => {
+  const state = stateFor('full', FOUR, cycle, 2);
+  expect(expectedBoard(state).insufficient.map((s) => s.candidate.id)).toContain(ADDED_IN_V2);
+  const pairs = FOUR.flatMap((a, i) => FOUR.slice(i + 1).map((b) => [a, b]));
+  const keys = pairs.find((pair) => ADDED_IN_V2 in expectedAt(state, pair))!;
+  await open(page, 'full', state);
+  await showColumn(page);
+  await subject(page, keys[0]!).click();
+  await expect(section(page).locator(`[data-scene-row="${ADDED_IN_V2}"]`)).toHaveCount(0);
+  await expect(section(page).getByText(msg('ui.place.legend.unranked'))).toHaveCount(0);
+  await subject(page, keys[1]!).click();
+  await expect(section(page).locator(`[data-scene-name="${ADDED_IN_V2}"]`)).toHaveCount(1);
+  await expect(section(page).getByText(msg('ui.place.legend.unranked'))).toBeVisible();
+  await expectCross(page, state, keys);
+});
+
+// ── US4 : la même information, autrement.
+
+/** Avance à la touche Tab jusqu'à l'élément voulu ; le focus reste visible à chaque arrêt. */
+async function tabTo(page: Page, target: ReturnType<typeof section>) {
+  for (let i = 0; i < 80; i++) {
+    if (await target.evaluate((n) => n === document.activeElement)) {
+      expect(await target.evaluate((n) => getComputedStyle(n).outlineStyle)).not.toBe('none');
+      return;
+    }
+    await page.keyboard.press('Tab');
+  }
+  throw new Error('élément jamais atteint au clavier');
+}
+
+test('clavier seul : vue, candidats, sujets et rotation', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  const board = await open(page);
+  await showColumn(page);
+  await main(page).locator('[data-open-candidate]').first().focus();
+  await tabTo(page, subject(page, 't01'));
+  await tabTo(page, viewButton(page, 'top'));
+  await page.keyboard.press('Enter');
+  await expect(radar(page)).toBeVisible();
+  await page.keyboard.press('Shift+Tab');
+  await page.keyboard.press('Space');
+  await expect(canvas(page)).toBeVisible();
+  const first = board.ranked[0]!.candidate.id;
+  await tabTo(page, candidate(page, first));
+  await page.keyboard.press('Space');
+  await expect(candidate(page, first)).toHaveAttribute('aria-pressed', 'false');
+  await tabTo(page, section(page).locator('[data-place-rotate="left"]'));
+  const label = section(page).locator('[data-scene-axis="t01"]');
+  const before = await label.evaluate((n) => n.style.transform);
+  await page.keyboard.press('Enter');
+  await expect.poll(() => label.evaluate((n) => n.style.transform)).not.toBe(before);
+
+  await subject(page, 't01').focus();
+  await page.keyboard.press('Space');
+  await expect(scene(page)).toHaveAttribute('data-place-scene', 'line');
+  await expect(subject(page, 't01')).toBeFocused();
+  // Les lignes de la scène sont atteintes au clavier, avec les mêmes règles.
+  await tabTo(page, candidate(page, first));
+  await page.keyboard.press('Space');
+  await expect(candidate(page, first)).toHaveAttribute('aria-pressed', 'true');
+  for (const key of ['t04', 't07']) {
+    await subject(page, 't01').focus();
+    await tabTo(page, subject(page, key));
+    await page.keyboard.press('Space');
+  }
+  await expect(scene(page)).toHaveAttribute('data-place-scene', 'space');
+  await tabTo(page, section(page).locator('[data-place-recenter]'));
+  await tabTo(page, section(page).locator('details[data-position-table] summary'));
+  await page.keyboard.press('Enter');
+  await expect(section(page).getByRole('table')).toBeVisible();
+});
+
+test('animations réduites : aucune image rendue sans action', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.addInitScript(() => {
+    const counter = { draws: 0 };
+    Object.assign(window, { counter });
+    const proto = WebGL2RenderingContext.prototype as unknown as Record<string, (...args: unknown[]) => unknown>;
+    for (const name of ['drawArrays', 'drawElements', 'drawArraysInstanced', 'drawElementsInstanced', 'drawRangeElements']) {
+      const original = proto[name]!;
+      proto[name] = function (this: unknown, ...args: unknown[]) {
+        counter.draws += 1;
+        return original.apply(this, args);
+      };
+    }
+  });
+  await open(page);
+  await showColumn(page);
+  const draws = () => page.evaluate(() => (window as unknown as { counter: { draws: number } }).counter.draws);
+  const still = async () => {
+    await page.waitForTimeout(400);
+    const before = await draws();
+    await page.waitForTimeout(800);
+    expect(await draws()).toBe(before);
+    return before;
+  };
+  let last = await still();
+  expect(last).toBeGreaterThan(0);
+  for (const key of ['t01', 't04', 't07']) {
+    await subject(page, key).click();
+    const next = await still();
+    expect(next).toBeGreaterThan(last);
+    last = next;
+  }
+  await section(page).locator('[data-place-rotate="left"]').click();
+  expect(await still()).toBeGreaterThan(last);
+});
+
+for (const colorScheme of ['light', 'dark'] as const) {
+  for (const width of [320, 1280]) {
+    test(`vues croisées, ${width} px, ${colorScheme} : ni défilement horizontal ni violation axe`, async ({ page }) => {
+      await page.emulateMedia({ colorScheme, reducedMotion: 'reduce' });
+      await page.setViewportSize({ width, height: 800 });
+      await open(page);
+      await showColumn(page);
+      for (const key of ['t01', 't02', 't04']) {
+        await subject(page, key).click();
+        await expect(subject(page, key)).toHaveAttribute('aria-pressed', 'true');
+        await section(page).locator('details[data-position-table]').evaluate((d) => d.setAttribute('open', ''));
+        await expectNoHorizontalScroll(page);
+        const { violations } = await new AxeBuilder({ page }).include('[data-place]').analyze();
+        expect(violations.map((v) => v.id)).toEqual([]);
+      }
+    });
+  }
+}
+
+test('contrastes élevés : sélection et étoiles lisibles', async ({ page }) => {
+  await page.emulateMedia({ forcedColors: 'active' });
+  await open(page);
+  await showColumn(page);
+  const colorOf = (key: string) => subject(page, key).evaluate((n) => getComputedStyle(n).backgroundColor);
+  await subject(page, 't01').click();
+  expect(await colorOf('t01')).not.toBe(await colorOf('t04'));
+  const star = subject(page, 't01').locator('[aria-hidden] span');
+  expect(await star.evaluate((n) => getComputedStyle(n).color)).toBe(await subject(page, 't01').evaluate((n) => getComputedStyle(n).color));
+});
+
+test('au doigt, la page défile quand le geste part de la scène', { tag: '@parcours' }, async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'geste tactile : projet mobile');
+  await open(page);
+  await showColumn(page);
+  const cdp = await page.context().newCDPSession(page);
+  for (const key of [null, 't01']) {
+    if (key) await subject(page, key).click();
+    await canvas(page).evaluate((n) => n.scrollIntoView({ block: 'center' }));
+    const box = (await canvas(page).boundingBox())!;
+    const before = await page.evaluate(() => window.scrollY);
+    await cdp.send('Input.synthesizeScrollGesture', { x: Math.round(box.x + box.width / 2), y: Math.round(box.y + box.height / 2), yDistance: -150, gestureSourceType: 'touch' });
+    await expect.poll(() => page.evaluate(() => window.scrollY)).toBeGreaterThan(before + 80);
+  }
 });

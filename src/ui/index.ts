@@ -18,6 +18,7 @@ export * from './Notice';
 export * from './PageShell';
 export * from './PositionCard';
 export * from './PositionEvidence';
+export * from './PositionTable';
 export * from './ProgressBar';
 export * from './QuestionCard';
 export * from './QuestionDetail';

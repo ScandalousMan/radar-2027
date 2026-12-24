@@ -7,10 +7,11 @@ import type { PlaceAction, PlaceSelection, PlaceView } from './types';
 /** `ranked` classés (`c1`, `c2`, …), puis `unranked` non classés (`n1`, …). */
 const viewOf = (ranked: number, unranked = 0): PlaceView => ({
   axes: [],
+  subjects: [],
   bestByAxis: [],
   candidates: [
-    ...Array.from({ length: ranked }, (_, i) => ({ candidateId: `c${i + 1}`, name: `C${i + 1}`, withdrawn: false, rank: i + 1, percent: 90 - i, agreements: [] })),
-    ...Array.from({ length: unranked }, (_, i) => ({ candidateId: `n${i + 1}`, name: `N${i + 1}`, withdrawn: false, rank: null, percent: null, agreements: [] })),
+    ...Array.from({ length: ranked }, (_, i) => ({ candidateId: `c${i + 1}`, name: `C${i + 1}`, withdrawn: false, rank: i + 1, percent: 90 - i, agreements: [], positions: [], gapCauses: [] })),
+    ...Array.from({ length: unranked }, (_, i) => ({ candidateId: `n${i + 1}`, name: `N${i + 1}`, withdrawn: false, rank: null, percent: null, agreements: [], positions: [], gapCauses: [] })),
   ],
 });
 
