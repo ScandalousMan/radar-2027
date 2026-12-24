@@ -214,6 +214,16 @@
     "place": {
       "title": "Votre place parmi les candidats",
       "agreementReading": "Cette vue montre votre accord avec chaque candidat, sujet par sujet : 0 % au centre, 100 % au bord.",
+      "positionReading": {
+        "one": "Cette vue montre les positions, et non l’accord : où se place chaque candidat entre les deux pôles du sujet « {subjects} », et où vous vous situez.",
+        "several": "Cette vue compare les positions, et non l’accord, sur ces sujets : {subjects}. Plus un candidat est près de vous, plus vos positions se ressemblent."
+      },
+      "subjects": {
+        "label": "Sujets à croiser",
+        "count": "{count} sur 3 au plus",
+        "full": "Trois sujets au plus : retirez-en un pour en choisir un autre.",
+        "blocked": "Trop peu de réponses pour vous situer, sujets non croisables : {subjects}."
+      },
       "view": {
         "label": "Vue",
         "column": "Colonne",
@@ -231,7 +241,22 @@
         "best": "Accord le plus élevé sur ce sujet",
         "priority": "Sujet clé",
         "gap": "Sujet sans données suffisantes, enjambé",
-        "pattern": "Un motif de trait par candidat"
+        "pattern": "Un motif de trait par candidat",
+        "you": "Vous",
+        "closest": "{count, plural, one {Position la plus proche de la vôtre} other {Positions les plus proches de la vôtre}} : {names}",
+        "unranked": "En italique : candidats non classés"
+      },
+      "cross": {
+        "placed": "{placed, plural, =0 {Aucun candidat placé} one {# candidat placé} other {# candidats placés}} sur {total}",
+        "unknown": "Position inconnue : {names}.",
+        "empty": "{subjects, plural, one {Aucun candidat classé n’a de position connue sur ce sujet.} other {Aucun candidat n’a de position connue sur ces sujets à la fois. Retirez-en un.}}",
+        "unknownRow": "position inconnue",
+        "unranked": "{name} (non classé)"
+      },
+      "side": {
+        "between": "entre les deux",
+        "rather": "plutôt « {term} »",
+        "clearly": "nettement « {term} »"
       },
       "noRadar": "Trop peu de sujets calculables pour tracer le radar de ces candidats.",
       "rotation": {
@@ -241,6 +266,11 @@
         "up": "Tourner vers le haut",
         "down": "Tourner vers le bas",
         "recenter": "Recentrer"
+      },
+      "degree": {
+        "between": "entre les deux",
+        "rather": "plutôt",
+        "clearly": "nettement"
       }
     },
     "exemplarityPanel": {
@@ -324,6 +354,19 @@
       "group": "Son groupe d’alors",
       "split": "{pour, plural, =0 {aucun pour} one {# pour} other {# pour}}, {contre, plural, =0 {aucun contre} one {# contre} other {# contre}}, {abstention, plural, =0 {aucune abstention} one {# abstention} other {# abstentions}}",
       "groupNote": "Le vote du groupe est donné comme contexte : il n’entre pas dans le calcul de proximité."
+    },
+    "positionTable": {
+      "show": "Voir les positions en tableau",
+      "caption": "Position et accord par sujet",
+      "candidate": "Candidat",
+      "poles": "de « {negative} » à « {positive} »",
+      "you": "Vous",
+      "ranked": "{rank}. {name}",
+      "unranked": "non classé",
+      "closest": "position la plus proche de la vôtre",
+      "unknown": "position inconnue",
+      "agreement": "accord {percent}",
+      "noAgreement": "accord non calculable"
     }
   },
   "methodology": {
@@ -413,7 +456,14 @@
       "exampleB": "Exemple B — un sujet clé à accord nul, deux autres thèmes à accord parfait. Score pondéré {weighted} %, score sur les sujets clés {priority} %, score global {global} % : le plafond s’applique, bande « {band} ».",
       "radarTitle": "Lire un radar",
       "radar": "Le radar dessine les scores de thème déjà calculés, sans rien y ajouter. Chaque axe est un thème : 0 % au centre, 100 % au bord. Les sujets clés sont marqués d’une étoile. En mode court, les axes sont vos sujets clés et une ligne « autres thèmes ».",
-      "radarLimits": "Un thème non calculable porte la mention « données insuffisantes » : il n’a pas de point et n’est jamais dessiné à 0 %. L’aire du dessin dépend de l’ordre des thèmes : seules les valeurs sur les axes se comparent. Avec moins de {min} thèmes calculables, seules les barres sont affichées."
+      "radarLimits": "Un thème non calculable porte la mention « données insuffisantes » : il n’a pas de point et n’est jamais dessiné à 0 %. L’aire du dessin dépend de l’ordre des thèmes : seules les valeurs sur les axes se comparent. Avec moins de {min} thèmes calculables, seules les barres sont affichées.",
+      "placeTitle": "Votre place parmi les candidats",
+      "placeColumn": "En mode complet, la colonne montre votre accord avec les candidats classés : un étage par candidat, le mieux classé en haut, et un rayon par thème. Comme sur le radar, un point au centre vaut 0 % et un point au bord 100 %. Le bord, c’est vous : l’accord complet. Vue du dessus, la colonne est le radar.",
+      "placePosition": "Quand vous choisissez un, deux ou trois sujets, la vue montre des positions. Chaque réponse aux questions dont ce sujet est le thème principal est orientée vers l’un des deux pôles, selon le sens de la question, puis divisée par 2 : elle va de −1, un pôle, à +1, l’autre pôle. Votre position est la moyenne de ces valeurs. Celle d’un candidat ne compte que les questions auxquelles vous avez répondu et où sa position est connue. Il faut au moins {min} questions ; sinon la position est inconnue.",
+      "placeSides": "En toutes lettres, une position est « entre les deux » jusqu’à {between} % de la distance entre le milieu et un pôle, « plutôt » d’un côté jusqu’à {rather} %, « nettement » au-delà.",
+      "placeDifference": "Position et accord ne disent pas la même chose. L’accord compare vos réponses question par question ; la position est une moyenne. Deux personnes peuvent avoir la même position moyenne en ayant répondu différemment. L’accord compte aussi les questions dont le sujet est le thème secondaire, que la position ignore.",
+      "placeClosest": "Le candidat le plus proche est celui dont la position est à la plus petite distance de la vôtre, à vol d’oiseau, tous les sujets choisis pesant autant. Les ex æquo sont tous nommés. À un sujet, seuls les candidats classés sont comparés ; à deux ou trois, tous ceux dont les positions sont connues.",
+      "placeExample": "Exemple — quatre questions sur un sujet, la deuxième tournée dans l’autre sens. Vos réponses {answers} donnent une position de {respondent}, soit « {respondentSide} » du côté du second pôle. Un candidat à +1, +1 et +1, inconnu sur la quatrième, a une position de {candidate}, soit « {candidateSide} ». Votre accord avec lui est de {agreement} %."
     },
     "exemplarity": {
       "title": "Exemplarité",
