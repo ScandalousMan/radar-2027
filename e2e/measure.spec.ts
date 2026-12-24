@@ -225,6 +225,13 @@ test('place parmi les candidats : ni événement, ni requête, ni changement d�
   await section.getByText(msg('ui.radarChart.showTable')).click();
   await expect(section.getByRole('table')).toBeVisible();
   await section.locator('[data-place-rotate="left"]').click();
+  // Fiche : ouverte, remplacée, fermée.
+  await section.locator('[data-place-point][tabindex="0"]').focus();
+  await page.keyboard.press('Enter');
+  await candidates.nth(0).click();
+  await expect(section.getByRole('dialog')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(section.getByRole('dialog')).toHaveCount(0);
   // Sujets croisés : un, deux, trois, puis retour.
   const subjects = section.locator('[data-place-subject]');
   for (const i of [0, 5, 9]) {
@@ -232,6 +239,8 @@ test('place parmi les candidats : ni événement, ni requête, ni changement d�
     await expect(subjects.nth(i)).toHaveAttribute('aria-pressed', 'true');
   }
   await section.getByText(msg('ui.positionTable.show')).click();
+  await section.locator('[data-place-open]:visible').first().click();
+  await expect(section.getByRole('dialog')).toBeVisible();
   await section.locator('[data-place-view="top"]').click();
   await expect(section.locator('svg[data-radar]:visible')).toHaveCount(1);
   await section.locator('[data-place-view="column"]').click();

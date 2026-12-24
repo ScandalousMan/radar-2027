@@ -51,6 +51,8 @@ test.describe('page Méthodologie (FR-042 à FR-045, SC-007)', () => {
     await expect(section).toContainText(/au moins 2 questions\s; sinon la position est inconnue/);
     await expect(section).toContainText(/jusqu’à 20\s% de la distance.*jusqu’à 60\s%/);
     await expect(section).toContainText(/\+2, −2, −1 et \+2 donnent une position de 5\/8, soit «\snettement\s».*une position de 1\/6, soit «\sentre les deux\s».*accord avec lui est de 50\s%/);
+    // L'avertissement de la fiche et ses trois causes (FR-019, FR-025).
+    await expect(section).toContainText(/dépasse l’accord de plus de 20 points\. .*des réponses opposées se compensent.*questions liées à d’autres sujets.*celle du candidat est inconnue/);
   });
 
   test('couverture : questions renseignées en priorité, minimum k de la banque active (009)', async ({ page }) => {

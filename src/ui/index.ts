@@ -16,6 +16,7 @@ export * from './LikertChoice';
 export * from './ModeChoice';
 export * from './Notice';
 export * from './PageShell';
+export * from './PlaceSheet';
 export * from './PositionCard';
 export * from './PositionEvidence';
 export * from './PositionTable';

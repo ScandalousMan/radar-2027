@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getFormatter, getTranslations } from 'next-intl/server';
-import { BANDS, BETWEEN_MAX, COVERAGE_THRESHOLD, EXAMPLE_A, EXAMPLE_B, EXAMPLE_POSITION, MIN_THEME_QUESTIONS, PRIORITY_WEIGHT, QUOTA_FLOOR, RATHER_MAX, SHORT_PER_THEME, type Ratio } from '@/core';
+import { AGREEMENT_GAP, BANDS, BETWEEN_MAX, COVERAGE_THRESHOLD, EXAMPLE_A, EXAMPLE_B, EXAMPLE_POSITION, MIN_THEME_QUESTIONS, PRIORITY_WEIGHT, QUOTA_FLOOR, RATHER_MAX, SHORT_PER_THEME, type Ratio } from '@/core';
 import { loadCurrentMain } from '@/lib/dataset';
 import { AGREEMENT_LEVELS, MIN_RADAR_AXES } from '@/lib/results/types';
 import { parseDay } from '@/lib/published-date';
@@ -96,6 +96,7 @@ export default async function MethodologyPage() {
         <p>{t('scoring.placePosition', { min: MIN_THEME_QUESTIONS })}</p>
         <p>{t('scoring.placeSides', { between: BETWEEN_MAX, rather: RATHER_MAX })}</p>
         <p>{t('scoring.placeDifference')}</p>
+        <p>{t('scoring.placeGap', { gap: AGREEMENT_GAP })}</p>
         <p>{t('scoring.placeClosest')}</p>
         <p>
           {t('scoring.placeExample', {

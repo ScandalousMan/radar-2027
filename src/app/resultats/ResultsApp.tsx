@@ -19,7 +19,7 @@ import { readDraft, writeDraft } from '@/lib/questionnaire/storage';
 import type { Draft } from '@/lib/questionnaire/types';
 import { pushView, readView, replaceView } from '@/lib/results/history';
 import { loadResults } from '@/lib/results/load';
-import { crossView, placeView } from '@/lib/results/place';
+import { crossView, placeSheet, placeView } from '@/lib/results/place';
 import { initialPlaceSelection, placeSelectionReducer, refusalOf } from '@/lib/results/place-selection';
 import { canShareNatively, copyLink, shareNatively } from '@/lib/results/share';
 import { MAX_COMPARED, MIN_COMPARED, OTHERS_KEY, RANKING_RADAR_COUNT, type PageState, type PlaceAction, type PlaceSelection, type ReadyData, type ViewState } from '@/lib/results/types';
@@ -696,7 +696,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
         </section>
       ) : null}
       {place && placeSelection ? (
-        <CandidatePlace view={place} selection={placeSelection} radar={placeRadar} cross={placeCross} refusalOf={(action) => refusalOf(placeSelection, action, blockedSubjects)} onSelectionChange={changePlace} />
+        <CandidatePlace view={place} selection={placeSelection} radar={placeRadar} cross={placeCross} refusalOf={(action) => refusalOf(placeSelection, action, blockedSubjects)} sheetOf={(id, axisKey) => placeSheet(place, id, placeSelection.subjects, axisKey)} onSelectionChange={changePlace} />
       ) : null}
       {exemplarity ? <ExemplarityPanel {...exemplarity} mode="results" onAnswerBlock={answerBlock} /> : null}
       <InsufficientList

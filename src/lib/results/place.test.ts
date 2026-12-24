@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { candidatePositions, gapCauseOf, respondentPositions, sideOf, type Answer } from '@/core';
 import { readyArbitrary } from './arbitrary';
 import { SYNTH_PRIORITIES, syntheticReady } from './fixtures';
-import { crossView, placeView } from './place';
+import { crossView, placeSheet, placeView } from './place';
 import { poleTermsOf } from './pole-terms';
 import { MAX_COMPARED, type SeriesSlot } from './types';
 import { candidateSheet, radarView } from './view-model';
@@ -159,5 +159,51 @@ describe('crossView', () => {
   it('aucun candidat placé : ni point ni plus proche', () => {
     const empty = { ...view, candidates: view.candidates.map((c) => ({ ...c, positions: c.positions.map(() => null) })) };
     expect(crossView(empty, keys.slice(0, 2))).toMatchObject({ placed: [], closest: [] });
+  });
+});
+
+describe('placeSheet', () => {
+  const data = syntheticReady('full', cycle);
+  const view = placeView(data)!;
+  const keys = view.subjects.map((s) => s.key);
+  const first = view.candidates[0]!;
+
+  it('sans sujet choisi : le sujet du point, puis les sujets clés, sans doublon', () => {
+    const rows = (axisKey: string | null) => placeSheet(view, first.candidateId, [], axisKey).rows.map((r) => r.key);
+    const other = keys.find((k) => !SYNTH_PRIORITIES.includes(k))!;
+    expect(rows(other)).toEqual([other, ...SYNTH_PRIORITIES]);
+    expect(rows('t07')).toEqual(['t07', 't01', 't04', 't10']);
+    expect(rows(null)).toEqual(SYNTH_PRIORITIES);
+  });
+
+  it('sujets choisis : eux seuls, dans l’ordre d’ajout', () => {
+    expect(placeSheet(view, first.candidateId, ['t10', 't02'], 't05').rows.map((r) => r.key)).toEqual(['t10', 't02']);
+  });
+
+  it('valeurs de `PlaceView`, telles quelles, pour chaque candidat et chaque sujet', () => {
+    for (const c of view.candidates) {
+      for (const [i, s] of view.subjects.entries()) {
+        const sheet = placeSheet(view, c.candidateId, [s.key], null);
+        expect(sheet).toMatchObject({ candidateId: c.candidateId, name: c.name, withdrawn: c.withdrawn, rank: c.rank, percent: c.percent });
+        expect(sheet.rows).toEqual([{ ...view.axes[i], terms: s.terms, respondent: s.respondent, candidate: c.positions[i], agreement: c.agreements[i], gapCause: c.gapCauses[i] }]);
+      }
+    }
+  });
+
+  it.each(['opposed-answers', 'secondary-questions', 'unknown-positions', null] as const)('cause d’écart reprise : %s', (cause) => {
+    const candidate = { ...first, gapCauses: first.gapCauses.map(() => cause) };
+    expect(placeSheet({ ...view, candidates: [candidate] }, first.candidateId, ['t01'], null).rows[0]!.gapCause).toBe(cause);
+  });
+
+  it('non classé ; position inconnue avec un accord connu', () => {
+    const candidate = { ...first, rank: null, percent: null, positions: first.positions.map(() => null), agreements: first.agreements.map(() => 40) };
+    const sheet = placeSheet({ ...view, candidates: [candidate] }, first.candidateId, ['t01'], null);
+    expect(sheet).toMatchObject({ rank: null, percent: null });
+    expect(sheet.rows[0]).toMatchObject({ candidate: null, agreement: 40 });
+  });
+
+  it('candidat ou sujet inconnu : refusé', () => {
+    expect(() => placeSheet(view, 'absent', [], null)).toThrow(RangeError);
+    expect(() => placeSheet(view, first.candidateId, ['absent'], null)).toThrow(RangeError);
   });
 });

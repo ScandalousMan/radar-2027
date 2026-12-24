@@ -6,6 +6,8 @@ import type { CrossView, PlaceCandidate, PlacePosition, PlaceSubject, PlaceView 
 export type PositionTableProps = {
   view: PlaceView;
   cross: CrossView;
+  /** Ouvre la fiche d'un candidat, avec ou sans scène. */
+  onOpen?: (candidateId: string) => void;
   /** Déplié d'emblée quand la scène n'est pas affichée ; le lecteur peut toujours replier. */
   defaultOpen?: boolean;
   className?: string;
@@ -18,7 +20,7 @@ const STAR = '★';
  * classés. Le côté de chaque position en toutes lettres, jamais en chiffres (FR-014) ; l'accord en
  * pourcentage. Sous 640 px, un bloc par candidat.
  */
-export function PositionTable({ view, cross, defaultOpen = false, className = '' }: PositionTableProps) {
+export function PositionTable({ view, cross, onOpen, defaultOpen = false, className = '' }: PositionTableProps) {
   const t = useTranslations('ui.positionTable');
   const tSide = useTranslations('ui.place.side');
   const tThemes = useTranslations('ui.themeScoreList');
@@ -47,9 +49,16 @@ export function PositionTable({ view, cross, defaultOpen = false, className = ''
     );
   const name = (c: PlaceCandidate) => {
     const notes = [c.rank === null ? t('unranked') : null, c.withdrawn ? tResults('withdrawn') : null, cross.closest.includes(c.candidateId) ? t('closest') : null].filter((n) => n !== null);
+    const label = c.rank === null ? c.name : t('ranked', { rank: c.rank, name: c.name });
     return (
       <>
-        <span className="font-semibold">{c.rank === null ? c.name : t('ranked', { rank: c.rank, name: c.name })}</span>
+        {onOpen ? (
+          <button type="button" data-place-open={c.candidateId} aria-label={t('open', { name: label })} className="min-h-touch max-w-full rounded-sm text-left font-semibold break-words text-accent underline underline-offset-2" onClick={() => onOpen(c.candidateId)}>
+            {label}
+          </button>
+        ) : (
+          <span className="font-semibold">{label}</span>
+        )}
         {notes.map((note) => (
           <span key={note} className="font-normal text-fg-muted">
             {' · '}

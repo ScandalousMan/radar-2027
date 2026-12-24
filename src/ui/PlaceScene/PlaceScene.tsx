@@ -4,8 +4,9 @@ import { useFormatter, useTranslations } from 'next-intl';
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { CrossView, PlaceSelection, PlaceView } from '@/lib/results/types';
 import { canRotate, LINE_BANDS, placeLabels, rowNameWidth, sceneModel, type Frame, type Label } from './layout';
+import type { Locator } from './locator';
 import { columnTexts, crossTexts, POINT_BOX, type SceneText } from './sceneTexts';
-import type { Project, Rotation, SceneModule, SceneStatus } from './types';
+import type { PointRef, Project, Rotation, SceneModule, SceneStatus } from './types';
 import { useScene } from './useScene';
 
 export type PlaceSceneProps = {
@@ -18,6 +19,12 @@ export type PlaceSceneProps = {
   /** Masquée : la scène garde son état, sans rien dessiner. */
   hidden?: boolean;
   onStatus: (status: SceneStatus) => void;
+  /** Point activé au pointeur ; `null` : clic ailleurs dans la scène. */
+  onPick?: (point: PointRef | null) => void;
+  /** Tenu à jour à chaque image : place des points dans le cadre. */
+  locator?: Locator;
+  /** Posé sur la scène, dans son cadre : points au clavier et fiche. */
+  children?: ReactNode;
   loadScene?: () => Promise<SceneModule>;
 };
 
@@ -50,7 +57,7 @@ const CONTROL = 'inline-flex min-h-touch min-w-touch items-center justify-center
  * boutons de rotation quand la vue tourne. Le tableau de la section porte la même information ; seuls les
  * boutons des lignes, à un sujet, s'adressent aussi aux lecteurs d'écran.
  */
-export function PlaceScene({ view, shown, cross = null, rowButton, hidden = false, onStatus, loadScene }: PlaceSceneProps) {
+export function PlaceScene({ view, shown, cross = null, rowButton, hidden = false, onStatus, onPick, locator, children, loadScene }: PlaceSceneProps) {
   const t = useTranslations('ui.place');
   const format = useFormatter();
   const anchor = useRef<HTMLDivElement>(null);
@@ -73,6 +80,10 @@ export function PlaceScene({ view, shown, cross = null, rowButton, hidden = fals
     observer.observe(box.current);
     return () => observer.disconnect();
   }, []);
+
+  // Nom du point survolé, que la scène n'écrit pas toujours ; le contour, lui, est dessiné par le moteur.
+  const [hovered, setHovered] = useState<PointRef | null>(null);
+  const hoverName = useRef<HTMLSpanElement>(null);
 
   const sizes = useRef<{ width: number; height: number }[]>([]);
   useEffect(() => {
@@ -99,16 +110,27 @@ export function PlaceScene({ view, shown, cross = null, rowButton, hidden = fals
         node.style.visibility = at ? 'visible' : 'hidden';
         if (at) node.style.transform = `translate(${at.x.toFixed(1)}px, ${at.y.toFixed(1)}px)`;
       });
+      const locate = ({ candidateId, axisKey }: PointRef) => {
+        const point = model.points.find((q) => q.candidateId === candidateId && q.axisKey === axisKey);
+        return point ? project(point.at) : null;
+      };
+      locator?.update(locate);
+      const over = hovered && locate(hovered);
+      if (hoverName.current && over) {
+        const width = hoverName.current.offsetWidth;
+        const x = Math.max(4, Math.min(size.width - width - 4, over.x - width / 2));
+        hoverName.current.style.transform = `translate(${x.toFixed(1)}px, ${(over.y < 48 ? over.y + 18 : over.y - 40).toFixed(1)}px)`;
+      }
       model.rows.forEach((row, i) => {
         const node = rows.current?.children[i] as HTMLElement | undefined;
         const at = project({ x: -model.radius, y: row.y, z: 0 });
         if (node) node.style.transform = `translate(${(at.x - rowNameWidth(size.width)).toFixed(1)}px, ${at.y.toFixed(1)}px) translateY(-50%)`;
       });
     },
-    [items, model],
+    [items, model, locator, hovered],
   );
 
-  const { rotate, recenter } = useScene({ anchor, canvas, model, onFrame, onStatus, loadScene });
+  const { rotate, recenter } = useScene({ anchor, canvas, model, onFrame, onPick: (point) => onPick?.(point), onHover: setHovered, onStatus, loadScene });
   const nameOf = (id: string) => view.candidates.find((c) => c.candidateId === id)!.name;
   const unknown = new Set(cross?.unknown);
   const placedAt = new Map(cross?.placed.map((c) => [c.candidateId, c.at.join(' ')]));
@@ -173,7 +195,7 @@ export function PlaceScene({ view, shown, cross = null, rowButton, hidden = fals
       <div hidden={hidden} className="flex flex-col gap-3">
         {/* Contrastes élevés : la scène garde ses couleurs, fond compris, puisque le canevas ne suit pas celles du système. */}
         <div ref={box} style={height} className="relative h-(--place-scene-height) overflow-hidden rounded-lg border border-border bg-surface text-fg forced-color-adjust-none">
-          <canvas ref={canvas} aria-hidden="true" className={['absolute inset-0 size-full touch-pan-y', rotatable ? 'cursor-grab active:cursor-grabbing' : ''].join(' ')} />
+          <canvas ref={canvas} aria-hidden="true" className={['absolute inset-0 size-full touch-pan-y', hovered ? 'cursor-pointer' : rotatable ? 'cursor-grab active:cursor-grabbing' : ''].join(' ')} />
           <div ref={texts} aria-hidden="true" className="pointer-events-none absolute inset-0 text-xs select-none">
             {items.map(textNode)}
           </div>
@@ -189,6 +211,12 @@ export function PlaceScene({ view, shown, cross = null, rowButton, hidden = fals
               ))}
             </ol>
           ) : null}
+          {hovered ? (
+            <span ref={hoverName} aria-hidden="true" data-scene-hover={hovered.candidateId} className={[TEXT, 'pointer-events-none rounded-sm border border-border bg-surface px-2 py-1 text-sm font-medium shadow-sm'].join(' ')}>
+              {nameOf(hovered.candidateId)}
+            </span>
+          ) : null}
+          {children}
         </div>
         {rotatable ? (
           <div role="group" aria-label={t('rotation.label')} className="flex flex-wrap gap-2">

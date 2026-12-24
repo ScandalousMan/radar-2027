@@ -1,6 +1,6 @@
 // Valeurs attendues des vues croisées (015, US2), calculées par le cœur avec la seule version du lien.
 import type { Locator } from '@playwright/test';
-import { candidatePositions, closestTo, respondentPositions, sideOf } from '../../src/core/position/position';
+import { candidatePositions, closestTo, gapCauseOf, respondentPositions, sideOf } from '../../src/core/position/position';
 import { toNumber, type Ratio } from '../../src/core/ratio';
 import type { ResultState } from '../../src/core/types';
 import { bankOf, expectedBoard, msg } from './published';
@@ -59,4 +59,40 @@ export function expectedRows(state: ResultState, keys: readonly string[]): strin
 /** Lignes lues dans la page, même tableau replié ou remplacé par les blocs. */
 export function positionRows(section: Locator): Promise<string[][]> {
   return section.locator('tr[data-position-row]').evaluateAll((rows) => rows.map((r) => [...r.children].map((c) => c.textContent!.replace(/\s/g, ' '))));
+}
+
+/** Fiche attendue (US3) : sujet, positions du répondant et du candidat, accord, cause d'écart. */
+export function expectedSheet(state: ResultState, id: string, keys: readonly string[]) {
+  const bank = bankOf(state.bankVersion);
+  const board = expectedBoard(state);
+  const score = [...board.ranked, ...board.insufficient].find((s) => s.candidate.id === id)!;
+  const respondent = respondentPositions(bank, score.questions);
+  const positions = candidatePositions(bank, score.questions);
+  const at = (value: Ratio | null) => (value ? String(toNumber(value)) : null);
+  return {
+    name: score.candidate.name,
+    rows: keys.map((key) => {
+      const i = bank.themes.findIndex((t) => t.id === key);
+      const theme = score.themes.find((t) => t.kind === 'theme' && t.themeId === key);
+      const agreement = theme?.score ?? null;
+      return {
+        key,
+        you: at(respondent[i]!.value),
+        candidate: at(positions[i]!.value),
+        agreement: agreement ? msg('ui.place.sheet.agreement', { percent: `${agreement.percent} %` }) : msg('ui.place.sheet.noAgreement'),
+        gap: gapCauseOf(respondent[i]!, positions[i]!, agreement),
+      };
+    }),
+  };
+}
+
+/** Fiche lue dans la page. */
+export function sheetOf(section: Locator) {
+  return section.getByRole('dialog').evaluate((dialog) => ({
+    name: dialog.querySelector('h3')!.textContent!,
+    rows: [...dialog.querySelectorAll('[data-sheet-row]')].map((r) => {
+      const read = (name: string) => r.querySelector(`[${name}]`)?.getAttribute(name) ?? null;
+      return { key: r.getAttribute('data-sheet-row')!, you: read('data-sheet-you'), candidate: read('data-sheet-candidate'), agreement: r.querySelector('[data-sheet-agreement]')!.textContent!.replace(/\s/g, ' '), gap: read('data-sheet-gap') };
+    }),
+  }));
 }

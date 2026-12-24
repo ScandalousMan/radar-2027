@@ -258,6 +258,29 @@
         "rather": "plutôt « {term} »",
         "clearly": "nettement « {term} »"
       },
+      "points": {
+        "label": "Points des candidats : les flèches passent de l’un à l’autre, Entrée ouvre la fiche",
+        "agreement": "{name}, {subject} : accord {percent}",
+        "positions": "{name} : {positions}",
+        "position": "{subject}, {side}"
+      },
+      "sheet": {
+        "ranked": "Rang {rank} · score global {percent}",
+        "unranked": "Non classé",
+        "you": "Vous",
+        "agreement": "Accord {percent}",
+        "noAgreement": "Accord non calculable",
+        "sides": "Vous : {you}. {name} : {candidate}.",
+        "unknown": "position inconnue",
+        "unknownCandidate": "Trop peu de positions connues pour situer {name} sur ce sujet.",
+        "unknownRespondent": "Trop peu de réponses pour vous situer sur ce sujet.",
+        "gap": {
+          "opposed-answers": "Des réponses opposées se compensent dans cette moyenne.",
+          "secondary-questions": "L’accord compte aussi des questions liées à d’autres sujets.",
+          "unknown-positions": "Votre position compte aussi des questions où celle de {name} est inconnue."
+        },
+        "close": "Fermer la fiche"
+      },
       "noRadar": "Trop peu de sujets calculables pour tracer le radar de ces candidats.",
       "rotation": {
         "label": "Tourner la scène",
@@ -366,7 +389,8 @@
       "closest": "position la plus proche de la vôtre",
       "unknown": "position inconnue",
       "agreement": "accord {percent}",
-      "noAgreement": "accord non calculable"
+      "noAgreement": "accord non calculable",
+      "open": "{name}, ouvrir la fiche"
     }
   },
   "methodology": {
@@ -462,6 +486,7 @@
       "placePosition": "Quand vous choisissez un, deux ou trois sujets, la vue montre des positions. Chaque réponse aux questions dont ce sujet est le thème principal est orientée vers l’un des deux pôles, selon le sens de la question, puis divisée par 2 : elle va de −1, un pôle, à +1, l’autre pôle. Votre position est la moyenne de ces valeurs. Celle d’un candidat ne compte que les questions auxquelles vous avez répondu et où sa position est connue. Il faut au moins {min} questions ; sinon la position est inconnue.",
       "placeSides": "En toutes lettres, une position est « entre les deux » jusqu’à {between} % de la distance entre le milieu et un pôle, « plutôt » d’un côté jusqu’à {rather} %, « nettement » au-delà.",
       "placeDifference": "Position et accord ne disent pas la même chose. L’accord compare vos réponses question par question ; la position est une moyenne. Deux personnes peuvent avoir la même position moyenne en ayant répondu différemment. L’accord compte aussi les questions dont le sujet est le thème secondaire, que la position ignore.",
+      "placeGap": "La fiche d’un candidat signale les sujets où vos positions sont bien plus proches que votre accord : la proximité, de 100 % pour deux positions identiques à 0 % pour deux pôles opposés, dépasse l’accord de plus de {gap} points. Elle en donne la cause. Soit des réponses opposées se compensent : sur les questions communes, vos écarts avec le candidat vont dans les deux sens et la moyenne les efface. Soit l’accord est abaissé par des questions liées à d’autres sujets, dont celui-ci n’est que le thème secondaire. Soit votre position compte aussi des questions où celle du candidat est inconnue.",
       "placeClosest": "Le candidat le plus proche est celui dont la position est à la plus petite distance de la vôtre, à vol d’oiseau, tous les sujets choisis pesant autant. Les ex æquo sont tous nommés. À un sujet, seuls les candidats classés sont comparés ; à deux ou trois, tous ceux dont les positions sont connues.",
       "placeExample": "Exemple — quatre questions sur un sujet, la deuxième tournée dans l’autre sens. Vos réponses {answers} donnent une position de {respondent}, soit « {respondentSide} » du côté du second pôle. Un candidat à +1, +1 et +1, inconnu sur la quatrième, a une position de {candidate}, soit « {candidateSide} ». Votre accord avec lui est de {agreement} %."
     },
