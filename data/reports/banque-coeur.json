@@ -2,7 +2,7 @@
   "declared": 17,
   "target": 14,
   "size": 100,
-  "atTarget": 15,
+  "atTarget": 17,
   "saturated": 41,
   "distribution": {
     "4": 2,
@@ -10,13 +10,13 @@
     "6": 3,
     "7": 12,
     "8": 4,
-    "9": 10,
-    "10": 17,
+    "9": 8,
+    "10": 15,
     "11": 13,
     "12": 11,
-    "13": 10,
+    "13": 12,
     "14": 9,
-    "15": 5,
+    "15": 7,
     "16": 1
   },
   "candidates": [
@@ -35,13 +35,6 @@
       "open": 1
     },
     {
-      "id": "dominique-de-villepin",
-      "known": 42,
-      "review": 0,
-      "exhausted": 52,
-      "open": 6
-    },
-    {
       "id": "delphine-batho",
       "known": 43,
       "review": 0,
@@ -49,31 +42,38 @@
       "open": 4
     },
     {
-      "id": "francois-asselineau",
-      "known": 50,
+      "id": "dominique-de-villepin",
+      "known": 48,
       "review": 0,
-      "exhausted": 50,
+      "exhausted": 48,
+      "open": 4
+    },
+    {
+      "id": "francois-asselineau",
+      "known": 51,
+      "review": 0,
+      "exhausted": 49,
       "open": 0
     },
     {
       "id": "edouard-philippe",
-      "known": 52,
-      "review": 0,
-      "exhausted": 42,
-      "open": 6
-    },
-    {
-      "id": "raphael-glucksmann",
-      "known": 56,
+      "known": 57,
       "review": 0,
       "exhausted": 38,
-      "open": 6
+      "open": 5
     },
     {
       "id": "juan-branco",
       "known": 58,
       "review": 0,
       "exhausted": 37,
+      "open": 5
+    },
+    {
+      "id": "raphael-glucksmann",
+      "known": 61,
+      "review": 0,
+      "exhausted": 34,
       "open": 5
     },
     {
@@ -85,9 +85,9 @@
     },
     {
       "id": "florian-philippot",
-      "known": 65,
+      "known": 66,
       "review": 0,
-      "exhausted": 34,
+      "exhausted": 33,
       "open": 1
     },
     {
@@ -168,9 +168,9 @@
     {
       "id": "agriculture-retenues-eau-irrigation",
       "theme": "agriculture",
-      "coverage": 10,
+      "coverage": 11,
       "review": 0,
-      "exhausted": 6,
+      "exhausted": 5,
       "open": 1
     },
     {
@@ -208,9 +208,9 @@
     {
       "id": "democratie-champ-referendum-inchange",
       "theme": "democratie",
-      "coverage": 11,
+      "coverage": 12,
       "review": 0,
-      "exhausted": 5,
+      "exhausted": 4,
       "open": 1
     },
     {
@@ -248,9 +248,9 @@
     {
       "id": "economie-alleger-regles-entreprises",
       "theme": "economie",
-      "coverage": 12,
+      "coverage": 13,
       "review": 0,
-      "exhausted": 5,
+      "exhausted": 4,
       "open": 0
     },
     {
@@ -360,10 +360,10 @@
     {
       "id": "energie-nouveaux-reacteurs-au-dela-epr2",
       "theme": "energie",
-      "coverage": 14,
+      "coverage": 15,
       "review": 0,
       "exhausted": 2,
-      "open": 1
+      "open": 0
     },
     {
       "id": "energie-petits-reacteurs-modulaires",
@@ -392,9 +392,9 @@
     {
       "id": "environnement-assouplir-artificialisation",
       "theme": "environnement",
-      "coverage": 11,
+      "coverage": 12,
       "review": 0,
-      "exhausted": 6,
+      "exhausted": 5,
       "open": 0
     },
     {
@@ -456,10 +456,10 @@
     {
       "id": "fiscalite-reduire-droits-succession",
       "theme": "fiscalite",
-      "coverage": 12,
+      "coverage": 13,
       "review": 0,
       "exhausted": 4,
-      "open": 1
+      "open": 0
     },
     {
       "id": "fiscalite-supprimer-impots-production",
@@ -480,9 +480,9 @@
     {
       "id": "immigration-ame-soins-urgents",
       "theme": "immigration",
-      "coverage": 11,
+      "coverage": 13,
       "review": 0,
-      "exhausted": 6,
+      "exhausted": 4,
       "open": 0
     },
     {
@@ -504,9 +504,9 @@
     {
       "id": "immigration-condamnes-perte-titre-sejour",
       "theme": "immigration",
-      "coverage": 10,
+      "coverage": 11,
       "review": 0,
-      "exhausted": 7,
+      "exhausted": 6,
       "open": 0
     },
     {
@@ -544,17 +544,17 @@
     {
       "id": "immigration-regularisation-metiers-tension",
       "theme": "immigration",
-      "coverage": 13,
+      "coverage": 15,
       "review": 0,
-      "exhausted": 3,
-      "open": 1
+      "exhausted": 2,
+      "open": 0
     },
     {
       "id": "immigration-supprimer-droit-du-sol",
       "theme": "immigration",
-      "coverage": 13,
+      "coverage": 14,
       "review": 0,
-      "exhausted": 4,
+      "exhausted": 3,
       "open": 0
     },
     {
@@ -600,10 +600,10 @@
     {
       "id": "institutions-competences-retour-etat-v2",
       "theme": "institutions",
-      "coverage": 12,
+      "coverage": 13,
       "review": 0,
       "exhausted": 3,
-      "open": 2
+      "open": 1
     },
     {
       "id": "institutions-proportionnelle-legislatives",
@@ -616,25 +616,25 @@
     {
       "id": "institutions-supprimer-senat",
       "theme": "institutions",
-      "coverage": 9,
-      "review": 0,
-      "exhausted": 8,
-      "open": 0
-    },
-    {
-      "id": "international-aide-developpement-0-7",
-      "theme": "international",
       "coverage": 10,
       "review": 0,
       "exhausted": 7,
       "open": 0
     },
     {
-      "id": "international-primaute-loi-nationale-v2",
+      "id": "international-aide-developpement-0-7",
       "theme": "international",
       "coverage": 11,
       "review": 0,
       "exhausted": 6,
+      "open": 0
+    },
+    {
+      "id": "international-primaute-loi-nationale-v2",
+      "theme": "international",
+      "coverage": 12,
+      "review": 0,
+      "exhausted": 5,
       "open": 0
     },
     {
@@ -664,9 +664,9 @@
     {
       "id": "international-sortir-marche-europeen-electricite",
       "theme": "international",
-      "coverage": 10,
+      "coverage": 11,
       "review": 0,
-      "exhausted": 6,
+      "exhausted": 5,
       "open": 1
     },
     {
@@ -720,9 +720,9 @@
     {
       "id": "justice-sanction-financiere-parents",
       "theme": "justice",
-      "coverage": 9,
+      "coverage": 10,
       "review": 0,
-      "exhausted": 8,
+      "exhausted": 7,
       "open": 0
     },
     {
@@ -1236,8 +1236,7 @@
     {
       "question": "agriculture-retenues-eau-irrigation",
       "candidate": "dominique-de-villepin",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-d"
+      "state": "known"
     },
     {
       "question": "agriculture-retenues-eau-irrigation",
@@ -1686,8 +1685,7 @@
     {
       "question": "democratie-champ-referendum-inchange",
       "candidate": "edouard-philippe",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-edouard-philippe-lot-1"
+      "state": "known"
     },
     {
       "question": "democratie-champ-referendum-inchange",
@@ -2130,8 +2128,7 @@
     {
       "question": "economie-alleger-regles-entreprises",
       "candidate": "dominique-de-villepin",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-b"
+      "state": "known"
     },
     {
       "question": "economie-alleger-regles-entreprises",
@@ -3391,7 +3388,7 @@
     {
       "question": "energie-nouveaux-reacteurs-au-dela-epr2",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "energie-nouveaux-reacteurs-au-dela-epr2",
@@ -3771,8 +3768,7 @@
     {
       "question": "environnement-assouplir-artificialisation",
       "candidate": "florian-philippot",
-      "state": "exhausted",
-      "journal": "2026-11-28-campagne-florian-philippot-lot-4"
+      "state": "known"
     },
     {
       "question": "environnement-assouplir-artificialisation",
@@ -4470,7 +4466,7 @@
     {
       "question": "fiscalite-reduire-droits-succession",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "fiscalite-reduire-droits-succession",
@@ -4735,8 +4731,7 @@
     {
       "question": "immigration-ame-soins-urgents",
       "candidate": "dominique-de-villepin",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
+      "state": "known"
     },
     {
       "question": "immigration-ame-soins-urgents",
@@ -4799,8 +4794,7 @@
     {
       "question": "immigration-ame-soins-urgents",
       "candidate": "raphael-glucksmann",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
+      "state": "known"
     },
     {
       "question": "immigration-amende-sejour-irregulier",
@@ -5075,8 +5069,7 @@
     {
       "question": "immigration-condamnes-perte-titre-sejour",
       "candidate": "raphael-glucksmann",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
+      "state": "known"
     },
     {
       "question": "immigration-denoncer-accord-franco-algerien-1968",
@@ -5473,13 +5466,12 @@
     {
       "question": "immigration-regularisation-metiers-tension",
       "candidate": "dominique-de-villepin",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-dominique-de-villepin-lot-2-c"
+      "state": "known"
     },
     {
       "question": "immigration-regularisation-metiers-tension",
       "candidate": "edouard-philippe",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "immigration-regularisation-metiers-tension",
@@ -5623,8 +5615,7 @@
     {
       "question": "immigration-supprimer-droit-du-sol",
       "candidate": "raphael-glucksmann",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
+      "state": "known"
     },
     {
       "question": "immigration-titre-sejour-longue-duree",
@@ -6180,7 +6171,7 @@
     {
       "question": "institutions-competences-retour-etat-v2",
       "candidate": "raphael-glucksmann",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "institutions-proportionnelle-legislatives",
@@ -6303,8 +6294,7 @@
     {
       "question": "institutions-supprimer-senat",
       "candidate": "edouard-philippe",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-edouard-philippe-lot-1"
+      "state": "known"
     },
     {
       "question": "institutions-supprimer-senat",
@@ -6416,8 +6406,7 @@
     {
       "question": "international-aide-developpement-0-7",
       "candidate": "francois-asselineau",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
+      "state": "known"
     },
     {
       "question": "international-aide-developpement-0-7",
@@ -6488,8 +6477,7 @@
     {
       "question": "international-primaute-loi-nationale-v2",
       "candidate": "edouard-philippe",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-edouard-philippe-lot-1"
+      "state": "known"
     },
     {
       "question": "international-primaute-loi-nationale-v2",
@@ -6851,8 +6839,7 @@
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "edouard-philippe",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-edouard-philippe-lot-1"
+      "state": "known"
     },
     {
       "question": "international-sortir-marche-europeen-electricite",
@@ -7559,8 +7546,7 @@
     {
       "question": "justice-sanction-financiere-parents",
       "candidate": "raphael-glucksmann",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
+      "state": "known"
     },
     {
       "question": "justice-supprimer-reductions-automatiques",
@@ -10064,48 +10050,6 @@
       ]
     },
     {
-      "candidate": "dominique-de-villepin",
-      "theme": "agriculture",
-      "questions": [
-        "agriculture-alleger-normes-agricoles"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "energie",
-      "questions": [
-        "energie-nouveaux-reacteurs-au-dela-epr2"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "fiscalite",
-      "questions": [
-        "fiscalite-reduire-droits-succession"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "international",
-      "questions": [
-        "international-renegocier-traites-competences"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "securite",
-      "questions": [
-        "securite-hausse-effectifs-police"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
-      "theme": "transport",
-      "questions": [
-        "transport-subventionner-fret-ferroviaire"
-      ]
-    },
-    {
       "candidate": "delphine-batho",
       "theme": "energie",
       "questions": [
@@ -10134,11 +10078,31 @@
       ]
     },
     {
-      "candidate": "edouard-philippe",
-      "theme": "immigration",
+      "candidate": "dominique-de-villepin",
+      "theme": "agriculture",
       "questions": [
-        "immigration-regularisation-metiers-tension",
-        "immigration-titre-sejour-longue-duree"
+        "agriculture-alleger-normes-agricoles"
+      ]
+    },
+    {
+      "candidate": "dominique-de-villepin",
+      "theme": "international",
+      "questions": [
+        "international-renegocier-traites-competences"
+      ]
+    },
+    {
+      "candidate": "dominique-de-villepin",
+      "theme": "securite",
+      "questions": [
+        "securite-hausse-effectifs-police"
+      ]
+    },
+    {
+      "candidate": "dominique-de-villepin",
+      "theme": "transport",
+      "questions": [
+        "transport-subventionner-fret-ferroviaire"
       ]
     },
     {
@@ -10147,6 +10111,13 @@
       "questions": [
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
+      ]
+    },
+    {
+      "candidate": "edouard-philippe",
+      "theme": "immigration",
+      "questions": [
+        "immigration-titre-sejour-longue-duree"
       ]
     },
     {
@@ -10161,48 +10132,6 @@
       "theme": "societe",
       "questions": [
         "societe-aide-active-a-mourir"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "defense",
-      "questions": [
-        "defense-reduire-budget-armees"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "economie",
-      "questions": [
-        "economie-participations-etat-industrie"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "institutions",
-      "questions": [
-        "institutions-competences-retour-etat-v2"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "international",
-      "questions": [
-        "international-reconnaissance-etat-palestine"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "justice",
-      "questions": [
-        "justice-courtes-peines-alternatives"
-      ]
-    },
-    {
-      "candidate": "raphael-glucksmann",
-      "theme": "sante",
-      "questions": [
-        "sante-centres-sante-publics"
       ]
     },
     {
@@ -10232,6 +10161,41 @@
       "theme": "international",
       "questions": [
         "international-reconnaissance-etat-palestine"
+      ]
+    },
+    {
+      "candidate": "raphael-glucksmann",
+      "theme": "defense",
+      "questions": [
+        "defense-reduire-budget-armees"
+      ]
+    },
+    {
+      "candidate": "raphael-glucksmann",
+      "theme": "economie",
+      "questions": [
+        "economie-participations-etat-industrie"
+      ]
+    },
+    {
+      "candidate": "raphael-glucksmann",
+      "theme": "international",
+      "questions": [
+        "international-reconnaissance-etat-palestine"
+      ]
+    },
+    {
+      "candidate": "raphael-glucksmann",
+      "theme": "justice",
+      "questions": [
+        "justice-courtes-peines-alternatives"
+      ]
+    },
+    {
+      "candidate": "raphael-glucksmann",
+      "theme": "sante",
+      "questions": [
+        "sante-centres-sante-publics"
       ]
     },
     {

@@ -2013,3 +2013,88 @@
   reviewer: adrien
   reviewedAt: 2026-12-21
   reviewedHash: sha256:f787ad669b09db5aa7b286cbef57e38ca798650db985d072544ebd76e5eaecc6
+
+- question: immigration-supprimer-droit-du-sol
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - raphael-glucksmann-singa-questionnaire-2026-12
+  quote: "Nous défendrons le droit du sol, principe fondateur de la nation française, contre toutes les attaques qui le visent."
+  quoteSource: raphael-glucksmann-singa-questionnaire-2026-12
+  justification: "Questionnaire SINGA (décembre 2026) : il s'engage à défendre le droit du sol contre toute remise en cause, soit le rejet explicite de sa suppression."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:a7e93ef05dbb4442780abea320c2bde9f757280ea6b2e04558d604540b900916
+
+- question: immigration-ame-soins-urgents
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - raphael-glucksmann-singa-questionnaire-2026-12
+  quote: "Je défendrai l'AME. Soigner tôt évite des pathologies aggravées, des contagions et des prises en charge plus coûteuses à l'hôpital."
+  quoteSource: raphael-glucksmann-singa-questionnaire-2026-12
+  justification: "Questionnaire SINGA (décembre 2026) : interrogé sur le maintien, la réforme ou la suppression de l'AME, il la défend au motif qu'il faut soigner tôt, ce qui est incompatible avec une limitation aux soins urgents."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:4599da10092430006118cde97445a60873132863abdd28a65ee0f03bbd142fab
+
+- question: immigration-condamnes-perte-titre-sejour
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - raphael-glucksmann-singa-questionnaire-2026-12
+  quote: "Les dispositions relatives à l'expulsion des étrangers ayant commis des délits sur le territoire de la République Française ou à la faculté de retrait ou de renouvellement des titres en cas de troubles à l'ordre public seront au contraire maintenues."
+  quoteSource: raphael-glucksmann-singa-questionnaire-2026-12
+  justification: "Questionnaire SINGA (décembre 2026) : il maintient l'expulsion des étrangers ayant commis des délits et la faculté de retrait des titres, sans perte systématique après une peine de prison ferme, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:7851d0cf3c660bf9e690fe1407bf794034a1daac118010b92c05429349ff1cdb
+
+- question: justice-sanction-financiere-parents
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - raphael-glucksmann-rmc-grandes-gueules-2026-06-04
+  quote: "on ne va pas punir les familles pour les forfaits, les délits d'un individu."
+  quoteSource: raphael-glucksmann-rmc-grandes-gueules-2026-06-04
+  justification: "RMC (4 juin 2026, à 1 min 48, sous-titres automatiques) : il refuse de retenir les allocations des familles de casseurs au nom de l'individualisation des peines, tout en soutenant le principe du casseur-payeur ; opposition qualifiée."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:efee73174bebb21bfdcd1faaf392b7aa4c4be1aea1eee38c864531753a683210
+
+- question: institutions-competences-retour-etat-v2
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - raphael-glucksmann-grand-continent-2026-12-18
+  quote: "je suis convaincu qu'il faut décentraliser, et que la région est le bon échelon pour exercer des responsabilités."
+  quoteSource: raphael-glucksmann-grand-continent-2026-12-18
+  justification: "Grand Continent (18 décembre 2026) : il veut décentraliser et confier des responsabilités aux régions, à l'inverse d'un transfert de compétences vers l'État, sans exclure explicitement tout retour, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:5b28f7f84984782eb1781f045651376a1642db1ca8f8599824ecd91b64e39867
