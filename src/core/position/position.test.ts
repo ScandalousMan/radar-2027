@@ -194,7 +194,7 @@ describe('gapCauseOf (FR-019)', () => {
 describe('budget temps', () => {
   // Les premiers passages mesurent surtout la compilation du moteur JavaScript, que les tests lancés en
   // parallèle retardent : sur les machines de CI, la médiane des 9 premiers va de 0,8 à 6,7 ms, celle de
-  // 51 passages après 50 de chauffe de 0,3 à 1,0 ms. La chauffe n'est donc pas comptée.
+  // 51 passages après 50 de chauffe de 0,3 à 1,7 ms. La chauffe n'est donc pas comptée.
   const WARMUP_RUNS = 50;
   const MEASURED_RUNS = 51;
 
