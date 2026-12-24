@@ -44,6 +44,15 @@ test.describe('page Méthodologie (FR-042 à FR-045, SC-007)', () => {
     await expect(section).toContainText(/Score pondéré 70\s%, score sur les sujets clés 50\s%, score global 50\s%/);
   });
 
+  test('place parmi les candidats : positions, seuils et exemple du cœur (015, FR-025)', async ({ page }) => {
+    await page.goto('/methodologie#place');
+    const section = page.locator('#calcul');
+    await expect(section.getByRole('heading', { level: 3, name: 'Votre place parmi les candidats' })).toBeVisible();
+    await expect(section).toContainText(/au moins 2 questions\s; sinon la position est inconnue/);
+    await expect(section).toContainText(/jusqu’à 20\s% de la distance.*jusqu’à 60\s%/);
+    await expect(section).toContainText(/\+2, −2, −1 et \+2 donnent une position de 5\/8, soit «\snettement\s».*une position de 1\/6, soit «\sentre les deux\s».*accord avec lui est de 50\s%/);
+  });
+
   test('couverture : questions renseignées en priorité, minimum k de la banque active (009)', async ({ page }) => {
     test.skip(main?.selectionRules !== 3, 'la version courante ne suit pas les règles de sélection 3');
     await page.goto('/methodologie');

@@ -61,3 +61,40 @@ Moteur : **134,7 Ko** compressés en un fichier (environ 145 attendus). **Charge
 
 La fluidité n'est pas mesurable ici, car Chromium sans écran dessine sans carte graphique : elle reste à relever
 sur un vrai téléphone (T051). À refaire après les vues croisées.
+
+## Après les vues croisées (T048 refait, SC-006 et SC-007)
+
+2026-12-24, même machine, même Chromium, même lien `v8-01`. Build de la branche `015-vues-croisees` et build de `34d315a`, servis
+en même temps, mesurés en alternance, 21 visites par série. Aucun build ni test ne tournait. Toutes les séries sont données.
+
+### Affichage du classement
+
+Première version, section rendue en même temps que le classement (charge de 13 à 3) :
+
+| | Médianes des séries (ms) | Moyenne |
+|---|---|---|
+| `34d315a` | 132, 132, 132, 131, 132, 128 | 131,2 |
+| vues croisées | 139, 136, 143, 137, 138, 135 | 138,0 |
+
+Écart de **+5,2 %**, au-dessus des 5 % de SC-006. Correction : la section est rendue juste après le classement.
+
+Version livrée (charge de 6 à 3) :
+
+| | Médianes des séries (ms) | Moyenne | JavaScript transféré |
+|---|---|---|---|
+| `34d315a` | 131, 130, 133, 133, 129, 128 | 130,7 | 234,4 Ko |
+| vues croisées | 125, 121, 130, 129, 121, 122 | 124,7 | 245,2 Ko |
+
+**SC-006 tenu** : −6 ms, soit **−4,6 %**. Les 10,8 Ko de plus couvrent les étapes 1 à 3.
+
+### Scène
+
+`scripts/results/measure-scene.ts` sur la version livrée, mêmes conditions que plus haut :
+
+| Réseau simulé | Médiane | Extrêmes |
+|---|---|---|
+| 4G (9 Mbit/s, 170 ms) | **1,4 s** | 1,39 à 1,52 s |
+| 4G lente (1,6 Mbit/s, 150 ms) | **1,9 s** | 1,94 à 1,97 s |
+
+Moteur : **135,7 Ko** compressés, 1 Ko de plus. **Chargement de SC-007 tenu** (moins de 3 s). La fluidité reste à relever sur un vrai
+téléphone (T051), vues croisées comprises.

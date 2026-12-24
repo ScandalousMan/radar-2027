@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getFormatter, getTranslations } from 'next-intl/server';
-import { BANDS, COVERAGE_THRESHOLD, EXAMPLE_A, EXAMPLE_B, MIN_THEME_QUESTIONS, PRIORITY_WEIGHT, QUOTA_FLOOR, SHORT_PER_THEME } from '@/core';
+import { BANDS, BETWEEN_MAX, COVERAGE_THRESHOLD, EXAMPLE_A, EXAMPLE_B, EXAMPLE_POSITION, MIN_THEME_QUESTIONS, PRIORITY_WEIGHT, QUOTA_FLOOR, RATHER_MAX, SHORT_PER_THEME, type Ratio } from '@/core';
 import { loadCurrentMain } from '@/lib/dataset';
 import { AGREEMENT_LEVELS, MIN_RADAR_AXES } from '@/lib/results/types';
 import { parseDay } from '@/lib/published-date';
@@ -17,6 +17,10 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const H2 = 'text-2xl font-semibold tracking-tight';
+/** Fraction exacte de l'exemple, telle que le cœur la calcule. */
+const fraction = ({ num, den }: Ratio) => (den === 1n ? `${num}` : `${num}/${den}`);
+/** Réponse signée, avec le signe moins typographique. */
+const signed = (value: number | string) => (typeof value === 'number' ? `${value > 0 ? '+' : value < 0 ? '−' : ''}${Math.abs(value)}` : value);
 const SECTION = 'flex flex-col gap-4';
 
 /**
@@ -27,6 +31,7 @@ const SECTION = 'flex flex-col gap-4';
 export default async function MethodologyPage() {
   const t = await getTranslations('methodology');
   const tResults = await getTranslations('results');
+  const tDegree = await getTranslations('ui.place.degree');
   const tGlossary = await getTranslations('glossary');
   const format = await getFormatter();
   const main = loadCurrentMain();
@@ -84,6 +89,24 @@ export default async function MethodologyPage() {
         <h3 className="text-lg font-semibold">{t('scoring.radarTitle')}</h3>
         <p>{t('scoring.radar')}</p>
         <p>{t('scoring.radarLimits', { min: MIN_RADAR_AXES })}</p>
+        <h3 id="place" className="text-lg font-semibold">
+          {t('scoring.placeTitle')}
+        </h3>
+        <p>{t('scoring.placeColumn')}</p>
+        <p>{t('scoring.placePosition', { min: MIN_THEME_QUESTIONS })}</p>
+        <p>{t('scoring.placeSides', { between: BETWEEN_MAX, rather: RATHER_MAX })}</p>
+        <p>{t('scoring.placeDifference')}</p>
+        <p>{t('scoring.placeClosest')}</p>
+        <p>
+          {t('scoring.placeExample', {
+            answers: format.list(EXAMPLE_POSITION.state.answers.map(signed)),
+            respondent: fraction(EXAMPLE_POSITION.expected.respondent.value!),
+            respondentSide: tDegree(EXAMPLE_POSITION.expected.respondentSide.degree),
+            candidate: fraction(EXAMPLE_POSITION.expected.candidate.value!),
+            candidateSide: tDegree(EXAMPLE_POSITION.expected.candidateSide.degree),
+            agreement: EXAMPLE_POSITION.expected.agreementPercent,
+          })}
+        </p>
         <h3 className="text-lg font-semibold">{t('scoring.examplesTitle')}</h3>
         <ul className="flex flex-col gap-2">
           <li>

@@ -1,7 +1,7 @@
 // Types de la page de résultats (data-model.md § 1 à § 7, contracts/results-model.md de la 005).
 // FR-001 à FR-022, FR-031 à FR-035 : états de la page, modèle d'affichage, vues historisées.
 // Les entités métier (ResultState, Scoreboard, Band, …) viennent de `@/core`.
-import type { Band, BankVersion, EvidenceLevel, ExCategory, ExDomain, ExSourceNature, ExStage, Mode, RejectionReason, ResultState, ScaleValue, Scoreboard, Strength } from '@/core';
+import type { Band, BankVersion, EvidenceLevel, ExCategory, ExDomain, ExSourceNature, ExStage, GapCause, Mode, Ratio, RejectionReason, ResultState, ScaleValue, Scoreboard, SideOf, Strength } from '@/core';
 import type { QuestionnaireBank } from '@/lib/questionnaire/types';
 
 /** Palier d'accord : lecture directe de la concordance exacte (R3). */
@@ -196,7 +196,16 @@ export type PlaceRefusal = 'limit' | 'last' | 'subjects-full' | 'blocked';
 
 export type PlaceAxis = { readonly key: ThemeKey; readonly label: string; readonly priority: boolean };
 
-/** `positions` et `gapCauses` viendront avec les vues croisées (T024). */
+/** Position affichable ; `null` : inconnue. `at`, approché, ne sert qu'au dessin. */
+export type PlacePosition = { readonly value: Ratio; readonly at: number; readonly side: SideOf } | null;
+
+/** Sujet proposé au croisement ; `blocked` : trop peu de réponses pour situer le répondant. */
+export type PlaceSubject = PlaceAxis & {
+  readonly terms: { readonly negative: string; readonly positive: string };
+  readonly respondent: PlacePosition;
+  readonly blocked: 'respondent-unknown' | null;
+};
+
 export type PlaceCandidate = {
   readonly candidateId: string;
   readonly name: string;
@@ -206,15 +215,32 @@ export type PlaceCandidate = {
   readonly percent: number | null;
   /** Alignés sur `axes`. */
   readonly agreements: readonly (number | null)[];
+  /** Alignées sur `subjects`. */
+  readonly positions: readonly PlacePosition[];
+  /** Alignées sur `subjects` : pourquoi l'accord est bien plus faible que la proximité (FR-019). */
+  readonly gapCauses: readonly (GapCause | null)[];
 };
 
-/** `subjects` viendra avec les vues croisées (T024). */
 export type PlaceView = {
   readonly axes: readonly PlaceAxis[];
+  /** Même ordre que `axes`. */
+  readonly subjects: readonly PlaceSubject[];
   /** Classés par rang, puis non classés. */
   readonly candidates: readonly PlaceCandidate[];
   /** Par axe, les classés à l'accord affiché le plus élevé, ex æquo compris. */
   readonly bestByAxis: readonly (readonly string[])[];
+};
+
+/** Vue croisée d'un à trois sujets (015, data-model.md § 7) ; coordonnées dans [−1, +1], une par sujet. */
+export type CrossView = {
+  /** Dans l'ordre d'ajout. */
+  readonly subjects: readonly ThemeKey[];
+  readonly respondent: readonly number[];
+  readonly placed: readonly { readonly candidateId: string; readonly at: readonly number[] }[];
+  /** Sans point, faute de position sur au moins un sujet. */
+  readonly unknown: readonly string[];
+  /** Les plus proches du répondant parmi `placed`, ex æquo compris. */
+  readonly closest: readonly string[];
 };
 
 // ── Exemplarité (011, FR-014) : faits et exigences, sans total, note ni rang.

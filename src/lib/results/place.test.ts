@@ -1,10 +1,11 @@
 // @vitest-environment node
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import type { Answer } from '@/core';
+import { candidatePositions, gapCauseOf, respondentPositions, sideOf, type Answer } from '@/core';
 import { readyArbitrary } from './arbitrary';
 import { SYNTH_PRIORITIES, syntheticReady } from './fixtures';
-import { placeView } from './place';
+import { crossView, placeView } from './place';
+import { poleTermsOf } from './pole-terms';
 import { MAX_COMPARED, type SeriesSlot } from './types';
 import { candidateSheet, radarView } from './view-model';
 
@@ -81,4 +82,82 @@ describe('placeView', () => {
     );
     expect(checked).toBe(1000);
   }, 60_000);
+});
+
+describe('positions de placeView', () => {
+  const data = syntheticReady('full', cycle);
+  const view = placeView(data)!;
+
+  it('sujets dans l’ordre des axes, avec leurs termes', () => {
+    expect(view.subjects.map(({ key, label, priority }) => ({ key, label, priority }))).toEqual(view.axes);
+    expect(view.subjects.map((s) => s.terms)).toEqual(data.bank.themes.map(poleTermsOf));
+  });
+
+  it('positions, côtés et causes d’écart du cœur, tels quels', () => {
+    const scores = [...data.board.ranked, ...data.board.insufficient];
+    const respondent = respondentPositions(data.bank, scores[0]!.questions);
+    expect(view.subjects.map((s) => s.respondent?.value ?? null)).toEqual(respondent.map((p) => p.value));
+    let causes = 0;
+    scores.forEach((score, i) => {
+      const own = candidatePositions(data.bank, score.questions);
+      const candidate = view.candidates[i]!;
+      expect(candidate.positions.map((p) => p?.value ?? null)).toEqual(own.map((p) => p.value));
+      for (const p of candidate.positions) {
+        if (!p) continue;
+        expect(p.at).toBeCloseTo(Number(p.value.num) / Number(p.value.den), 12);
+        expect(p.side).toEqual(sideOf(p.value));
+      }
+      const byTheme = new Map(score.themes.flatMap((t) => (t.kind === 'theme' ? [[t.themeId, t.score] as const] : [])));
+      expect(candidate.gapCauses).toEqual(own.map((p, t) => gapCauseOf(respondent[t]!, p, byTheme.get(data.bank.themes[t]!.id) ?? null)));
+      causes += candidate.gapCauses.filter((c) => c !== null).length;
+    });
+    expect(causes).toBeGreaterThan(0);
+  });
+
+  it('sujet sans assez de réponses : bloqué, position inconnue', () => {
+    // Banque fictive : les questions du premier thème sont passées.
+    const base = syntheticReady('full', cycle);
+    const first = base.bank.themes[0]!.id;
+    const answers = base.state.answers.map((a, i) => (base.board.ranked[0]!.questions[i]!.questionId.startsWith(first) ? 'skipped' : a));
+    const questions = base.board.ranked[0]!.questions.map((q, i) => ({ ...q, answer: answers[i]! }));
+    const partial = placeView({ ...base, board: { ...base.board, ranked: base.board.ranked.map((s) => ({ ...s, questions })) } })!;
+    expect(partial.subjects.filter((s) => s.blocked).map((s) => s.key)).toEqual([first]);
+    expect(partial.subjects[0]).toMatchObject({ blocked: 'respondent-unknown', respondent: null });
+    expect(() => crossView(partial, [first])).toThrow(RangeError);
+  });
+});
+
+describe('crossView', () => {
+  const view = placeView(syntheticReady('full', cycle))!;
+  const keys = view.subjects.map((s) => s.key);
+  const positionAt = (id: string, key: string) => view.candidates.find((c) => c.candidateId === id)!.positions[keys.indexOf(key)]!;
+
+  it.each([1, 2, 3])('%i sujet(s) : coordonnées, inconnus et plus proches', (n) => {
+    for (let start = 0; start + n <= keys.length; start++) {
+      const subjects = keys.slice(start, start + n).reverse();
+      const cross = crossView(view, subjects);
+      expect(cross.subjects).toEqual(subjects);
+      expect(cross.respondent).toEqual(subjects.map((k) => view.subjects[keys.indexOf(k)]!.respondent!.at));
+      for (const c of cross.placed) expect(c.at).toEqual(subjects.map((k) => positionAt(c.candidateId, k)!.at));
+      for (const id of cross.unknown) expect(subjects.some((k) => positionAt(id, k) === null)).toBe(true);
+      const expected = view.candidates.filter((c) => n > 1 || c.rank !== null).map((c) => c.candidateId);
+      expect([...cross.placed.map((c) => c.candidateId), ...cross.unknown].sort()).toEqual([...expected].sort());
+      const distance = (at: readonly number[]) => Math.hypot(...at.map((x, i) => x - cross.respondent[i]!));
+      const best = Math.min(...cross.placed.map((c) => distance(c.at)));
+      expect(cross.closest).toEqual(cross.placed.filter((c) => distance(c.at) - best < 1e-9).map((c) => c.candidateId));
+    }
+  });
+
+  it('non classé : absent à un sujet, placé à deux', () => {
+    const [known, ...others] = view.candidates.filter((c) => c.positions[0] && c.positions[1]);
+    const patched = { ...view, candidates: [...others, { ...known!, rank: null, percent: null }] };
+    const one = crossView(patched, [keys[0]!]);
+    expect([...one.placed.map((c) => c.candidateId), ...one.unknown]).not.toContain(known!.candidateId);
+    expect(crossView(patched, keys.slice(0, 2)).placed.map((c) => c.candidateId)).toContain(known!.candidateId);
+  });
+
+  it('aucun candidat placé : ni point ni plus proche', () => {
+    const empty = { ...view, candidates: view.candidates.map((c) => ({ ...c, positions: c.positions.map(() => null) })) };
+    expect(crossView(empty, keys.slice(0, 2))).toMatchObject({ placed: [], closest: [] });
+  });
 });

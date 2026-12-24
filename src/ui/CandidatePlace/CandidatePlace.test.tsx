@@ -122,4 +122,84 @@ describe('CandidatePlace', () => {
       expect(container.querySelector('canvas')).toBeNull();
     });
   });
+
+  describe('sujets croisés', () => {
+    const subject = (key: string) => document.querySelector<HTMLElement>(`[data-place-subject="${key}"]`)!;
+    const table = () => document.querySelector<HTMLDetailsElement>('details[data-position-table]')!;
+
+    it('sujets clés d’abord ; tableau déplié sans scène ; tout retirer ramène le radar et les mêmes candidats', async () => {
+      const { container } = renderWithIntl(<LivePlace view={fakePlaceView()} toggles={['k1']} />);
+      const order = [...container.querySelectorAll('[data-place-subject]')].map((b) => b.getAttribute('data-place-subject'));
+      expect(order.slice(0, 4)).toEqual(['t2', 't5', 't14', 't0']);
+      expect(order).toHaveLength(18);
+      await userEvent.click(subject('t2'));
+      expect(table().open).toBe(true);
+      expect(container.querySelector('svg[data-radar]')).toBeNull();
+      expect(screen.getByText(/et non l’accord/)).toHaveAttribute('aria-live', 'polite');
+      expect(screen.getByText('5 candidats placés sur 7')).toBeInTheDocument();
+      expect(button(/2$/)).toBeInTheDocument();
+      await userEvent.click(subject('t2'));
+      expect(drawn(container)).toEqual(['2', '3']);
+      expect(screen.getByText(norm(L.agreementReading))).toBeInTheDocument();
+    });
+
+    it('quatrième sujet et sujet bloqué refusés, chacun avec sa raison', async () => {
+      renderWithIntl(<LivePlace view={fakePlaceView({}, 7, ['t4'])} />);
+      expect(subject('t4')).toHaveAttribute('aria-disabled', 'true');
+      expect(subject('t4')).toHaveAccessibleDescription(/Trop peu de réponses.*Immigration/);
+      await userEvent.click(subject('t4'));
+      expect(subject('t4')).toHaveAttribute('aria-pressed', 'false');
+      for (const key of ['t2', 't12', 't17']) await userEvent.click(subject(key));
+      expect(subject('t0')).toHaveAccessibleDescription(L.subjects.full);
+      expect(subject('t4')).toHaveAccessibleDescription(/Trop peu de réponses/);
+      await userEvent.click(subject('t0'));
+      expect(subject('t0')).toHaveAttribute('aria-pressed', 'false');
+      expect(subject('t2')).not.toHaveAttribute('aria-disabled');
+    });
+
+    it('aucun candidat placé : phrase de R6', () => {
+      const unplaced = { positions: fakePlaceView().axes.map(() => null) };
+      const nobody = fakePlaceView(Object.fromEntries([1, 2, 3, 4, 5, 6, 7, 8].map((i) => [i, unplaced])));
+      renderWithIntl(<LivePlace view={nobody} subjects={['t2', 't12']} />);
+      expect(screen.getByText(/^Aucun candidat n’a de position connue sur ces sujets à la fois/)).toBeInTheDocument();
+    });
+
+    async function withScene(subjects: string[]) {
+      vi.restoreAllMocks();
+      stubWebgl(true);
+      const engine = fakeEngine();
+      const rendered = renderWithIntl(<LivePlace view={fakePlaceView()} subjects={subjects} loadScene={engine.load} />);
+      expect(table().open).toBe(true);
+      await waitFor(() => expect(table().open).toBe(false));
+      return { ...rendered, engine };
+    }
+
+    it('un sujet : les lignes remplacent la liste, position inconnue comprise, avec les mêmes refus', async () => {
+      const { container } = await withScene(['t2']);
+      expect(screen.getAllByRole('list', { name: L.candidates.label })).toHaveLength(1);
+      const rows = [...container.querySelectorAll('[data-scene-row]')];
+      expect(rows).toHaveLength(7);
+      expect(rows[2]).toHaveTextContent(L.cross.unknownRow);
+      await userEvent.click(button(/3$/));
+      expect(button(/3$/)).toHaveAttribute('aria-pressed', 'false');
+      await userEvent.click(button(/2$/));
+      expect(button(/1$/)).toHaveAccessibleDescription(L.candidates.last);
+      expect(container.querySelector('[data-place-rotate]')).toBeNull();
+    });
+
+    it('légende : « Vous », plus proche nommé, non classés à deux sujets ; rotation à trois seulement', async () => {
+      const { container } = await withScene(['t2', 't12']);
+      const legend = () => within(screen.getByRole('list', { name: L.legend.label }));
+      expect(legend().getByText(L.legend.you)).toBeInTheDocument();
+      expect(legend().getByText(/la plus proche de la vôtre : Camille Exemple 7/)).toBeInTheDocument();
+      expect(legend().getByText(norm(L.legend.unranked))).toBeInTheDocument();
+      expect(legend().queryByText(norm(L.legend.edge))).toBeNull();
+      expect(container.querySelector('[data-place-rotate]')).toBeNull();
+      await userEvent.click(subject('t17'));
+      expect(legend().getByText(/Dominique Hors-Classement \(non classé\)/)).toBeInTheDocument();
+      expect(container.querySelectorAll('[data-place-rotate]')).toHaveLength(4);
+      for (const key of ['t2', 't12', 't17']) await userEvent.click(subject(key));
+      expect(screen.getByRole('button', { name: L.view.column })).toHaveAttribute('aria-pressed', 'true');
+    });
+  });
 });

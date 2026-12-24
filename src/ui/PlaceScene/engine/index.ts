@@ -28,9 +28,9 @@ import {
   WebGLRenderer,
   type Material,
 } from 'three';
-import { FIELD_OF_VIEW, fitDistance, nameBand } from '../layout';
+import { canRotate, FIELD_OF_VIEW, fitDistance, insetsOf } from '../layout';
 import { FULL_QUALITY, nextQuality, QUALITY_WINDOW, type Quality } from '../quality';
-import type { Project, SceneHandle, SceneLevel, SceneModel, SceneOptions, ScenePoint, Vec3 } from '../types';
+import type { Project, SceneGuide, SceneHandle, SceneLevel, SceneModel, SceneOptions, ScenePoint, Vec3 } from '../types';
 
 const HOME = { azimuth: 0.62, elevation: 0.34 };
 const ELEVATION = { min: -0.25, max: 1.5 };
@@ -46,9 +46,12 @@ const AMBIENT_SECONDS = 5;
 const AMBIENT_TURN = 0.05;
 
 const SIZE = { point: 0.075, best: 0.14, trace: 0.032, gap: 0.014 };
+/** Vues croisées : un seul point par candidat, donc plus gros ; losange du répondant, plus haut que large. */
+const CROSS_SIZE = { point: 0.12, best: 0.2, you: { width: 0.17, height: 0.23 } };
 /** Part de la couleur gardée par un point atténué, le reste venant du fond : opaque, donc sans tri. */
-const DIMMED = { point: 0.4, best: 0.8 };
+const DIMMED = { point: 0.4, best: 0.8, cross: 0.85, unranked: 0.4 };
 const OPACITY = { edge: 0.95, boundary: 0.6, ring: 0.14, floor: 0.09, axis: 0.28, priorityAxis: 0.9, panel: 0.3, particle: 0.55 };
+const GUIDE_OPACITY: Record<SceneGuide['tone'], number> = { priority: 0.9, subject: 0.6, middle: 0.4, frame: 0.18, drop: 0.25, you: 0.7 };
 const PARTICLES = { priority: 40, other: 6, size: 0.09 };
 const RINGS = [0.25, 0.5, 0.75];
 
@@ -113,6 +116,9 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
   let turning = true;
   const now = { ...HOME };
   const target = { ...HOME };
+  /** Rapport à la distance cadrée et décalage du centre, ramenés en douceur à 1 et à 0 d'une vue à l'autre. */
+  let zoom = 1;
+  const shift = { x: 0, y: 0 };
 
   // ── Points : un seul maillage instancié, 306 au plus.
   const sphere = new SphereGeometry(1, 20, 14);
@@ -120,17 +126,29 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
   let points = new Map<string, Movable>();
   let pointMesh: InstancedMesh | null = null;
 
-  const pointColor = (p: ScenePoint) =>
-    p.slot !== null ? new Color(colors.series[p.slot]) : new Color(colors.surface).lerp(new Color(colors.fgMuted), p.best ? DIMMED.best : DIMMED.point);
+  const pointColor = (p: ScenePoint) => {
+    if (p.slot !== null) return new Color(colors.series[p.slot]);
+    const share = model?.kind === 'column' ? (p.best ? DIMMED.best : DIMMED.point) : p.unranked && !p.best ? DIMMED.unranked : DIMMED.cross;
+    return new Color(colors.surface).lerp(new Color(colors.fgMuted), share);
+  };
 
   function setPoints(next: readonly ScenePoint[], instant: boolean) {
     const kept = new Map<string, Movable>();
+    const sizes = model!.kind === 'column' ? SIZE : CROSS_SIZE;
+    // D'une vue à l'autre, un point sans équivalent part d'un point du même candidat.
+    const ofCandidate = new Map([...points.values()].map((p) => [p.point.candidateId, p]));
+    const start = (point: ScenePoint, key: string): Movable | undefined => {
+      const same = points.get(key);
+      if (same) return same;
+      const near = ofCandidate.get(point.candidateId);
+      return near && { ...near, position: near.position.clone(), color: near.color.clone() };
+    };
     for (const point of next) {
       const key = `${point.candidateId}/${point.axisKey}`;
-      const old = points.get(key);
+      const old = start(point, key);
       const to = vector(point.at);
       const toColor = pointColor(point);
-      const toSize = point.best ? SIZE.best : SIZE.point;
+      const toSize = point.best ? sizes.best : sizes.point;
       kept.set(key, {
         point,
         to,
@@ -141,6 +159,8 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
         color: instant || !old ? toColor.clone() : old.color,
       });
     }
+    // Les autres points rétrécissent sur place, puis sont oubliés.
+    if (!instant) for (const [key, old] of points) if (!kept.has(key)) kept.set(key, { ...old, to: old.position, toSize: 0 });
     points = kept;
     if (!pointMesh || pointMesh.instanceMatrix.count < kept.size) {
       pointMesh?.removeFromParent();
@@ -149,14 +169,17 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
       pointMesh.frustumCulled = false;
       scene.add(pointMesh);
     }
-    pointMesh.count = kept.size;
   }
 
   const helper = new Object3D();
   function drawPoints(k: number): boolean {
     let moving = false;
     let i = 0;
-    for (const p of points.values()) {
+    for (const [key, p] of points) {
+      if (p.toSize === 0 && p.size < SETTLED * 5) {
+        points.delete(key);
+        continue;
+      }
       p.position.lerp(p.to, k);
       p.size += (p.toSize - p.size) * k;
       p.color.lerp(p.toColor, k);
@@ -169,10 +192,33 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
       i += 1;
     }
     if (pointMesh) {
+      pointMesh.count = i;
       pointMesh.instanceMatrix.needsUpdate = true;
       if (pointMesh.instanceColor) pointMesh.instanceColor.needsUpdate = true;
     }
     return moving;
+  }
+
+  // ── Losange du répondant : plat, toujours de face, jamais caché par un point (FR-016).
+  const youMaterial = new MeshBasicMaterial({ depthTest: false, transparent: true });
+  const you = new Mesh(new BufferGeometry().setFromPoints([[0, 1], [-1, 0], [0, -1], [0, 1], [0, -1], [1, 0]].map(([x, y]) => new Vector3(x, y, 0))), youMaterial);
+  you.renderOrder = 1;
+  you.visible = false;
+  let youTo: Vector3 | null = null;
+  scene.add(you);
+
+  function setYou(at: Vec3 | null, instant: boolean) {
+    youTo = at && vector(at);
+    if (youTo && (instant || !you.visible)) you.position.copy(youTo);
+    you.visible = youTo !== null;
+  }
+
+  function drawYou(k: number): boolean {
+    if (!youTo) return false;
+    you.position.lerp(youTo, k);
+    you.quaternion.copy(camera.quaternion);
+    you.scale.set(CROSS_SIZE.you.width, CROSS_SIZE.you.height, 1);
+    return you.position.distanceTo(youTo) > SETTLED;
   }
 
   // ── Étages affichés : tracé, plan et liseré, qui apparaissent et disparaissent en fondu.
@@ -249,12 +295,26 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
 
   // ── Décor : rayons des sujets, bord de la colonne, particules. Refait avec les axes ou les couleurs.
   let decor: Group | null = null;
+  /** Fondu du décor d'une nouvelle vue croisée : 0 à 1. */
+  let shownDecor = 1;
   let drift: { cloud: Points; speed: Float32Array; half: number } | null = null;
 
   function buildDecor() {
     if (decor) release(decor);
     decor = new Group();
     drift = null;
+    if (model!.kind !== 'column') {
+      const tones = { priority: colors.accent, subject: colors.fg, middle: colors.fg, frame: colors.fg, drop: colors.fg, you: colors.you };
+      for (const tone of Object.keys(tones) as SceneGuide['tone'][]) {
+        const own = model!.guides.filter((g) => g.tone === tone);
+        if (own.length === 0) continue;
+        const material = new LineBasicMaterial({ color: tones[tone], transparent: true, depthWrite: false, opacity: GUIDE_OPACITY[tone] * shownDecor });
+        material.userData['opacity'] = GUIDE_OPACITY[tone];
+        decor.add(new LineSegments(new BufferGeometry().setFromPoints(own.flatMap((g) => [vector(g.from), vector(g.to)])), material));
+      }
+      scene.add(decor);
+      return;
+    }
     const { axes, height, radius } = model!;
     const half = height / 2;
     const accent = new Color(colors.accent);
@@ -307,6 +367,18 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
     scene.add(decor);
   }
 
+  function fadeDecor(k: number): boolean {
+    if (shownDecor === 1) return false;
+    shownDecor += (1 - shownDecor) * k;
+    if (1 - shownDecor < SETTLED * 5) shownDecor = 1;
+    if (model!.kind !== 'column')
+      for (const child of decor!.children) {
+        const { material } = child as LineSegments<BufferGeometry, LineBasicMaterial>;
+        material.opacity = (material.userData['opacity'] as number) * shownDecor;
+      }
+    return shownDecor < 1;
+  }
+
   function moveParticles(dt: number) {
     if (!drift) return;
     const position = drift.cloud.geometry.getAttribute('position');
@@ -334,16 +406,29 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
     now.elevation += (target.elevation - now.elevation) * k;
     const turned = Math.abs(target.azimuth - now.azimuth) + Math.abs(target.elevation - now.elevation) > SETTLED;
     const moved = drawPoints(k);
-    const faded = drawTraces(k);
-    const distance = fitDistance(model!, now.elevation, size.width, size.height);
+    const faded = [drawTraces(k), fadeDecor(k)].some(Boolean);
+    // Dessin centré dans ce que les textes laissent libre.
+    const insets = insetsOf(model!, size.width);
+    const to = { x: (insets.left - insets.right) / 2, y: (insets.top - insets.bottom) / 2 };
+    shift.x += (to.x - shift.x) * k;
+    shift.y += (to.y - shift.y) * k;
+    zoom += (1 - zoom) * k;
+    const framed = Math.abs(1 - zoom) > SETTLED || Math.abs(to.x - shift.x) + Math.abs(to.y - shift.y) > 0.1;
+    if (!framed) {
+      Object.assign(shift, to);
+      zoom = 1;
+    }
+    camera.setViewOffset(size.width, size.height, -shift.x, -shift.y, size.width, size.height);
+    const distance = fitDistance(model!, now.elevation, size.width, size.height) * zoom;
     const flat = Math.cos(now.elevation) * distance;
     camera.position.set(flat * Math.sin(now.azimuth), Math.sin(now.elevation) * distance, flat * Math.cos(now.azimuth));
     camera.lookAt(0, 0, 0);
     camera.updateMatrixWorld();
     sun.position.copy(camera.position);
+    const slid = drawYou(k);
     renderer.render(scene, camera);
     options.onFrame(project);
-    return turned || moved || faded;
+    return turned || moved || faded || framed || slid;
   }
 
   const drawable = () => !disposed && active && model !== null && size.width > 0 && size.height > 0;
@@ -369,10 +454,10 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
     if (running) measure(time - last);
     const elapsed = running ? (time - last) / 1000 : 1 / 60;
     const dt = Math.min(0.05, elapsed);
-    const drifting = !reduced && ambientLeft > 0;
+    const drifting = !reduced && ambientLeft > 0 && (drift !== null || (turning && canRotate(model!.kind)));
     if (drifting) {
       moveParticles(dt);
-      if (turning) target.azimuth += AMBIENT_TURN * dt * Math.min(1, Math.max(0, ambientLeft));
+      if (turning && canRotate(model!.kind)) target.azimuth += AMBIENT_TURN * dt * Math.min(1, Math.max(0, ambientLeft));
       // Durée réelle, même si les images sont lentes.
       ambientLeft -= elapsed;
     }
@@ -394,18 +479,25 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
     wake();
   }
 
+  /** Position de repos la plus proche en tournant : la vue de trois quarts, ou de face. */
+  function goHome() {
+    const home = canRotate(model!.kind) ? HOME : { azimuth: 0, elevation: 0 };
+    target.azimuth = home.azimuth + Math.round((now.azimuth - home.azimuth) / (2 * Math.PI)) * 2 * Math.PI;
+    target.elevation = home.elevation;
+  }
+
   const clampElevation = (value: number) => Math.max(ELEVATION.min, Math.min(ELEVATION.max, value));
 
   // ── Gestes. `touch-action: pan-y` (hôte) : au doigt, un glissement vertical fait défiler la page et
   // le navigateur annule le geste ici ; seul l'horizontal tourne. À la souris, les deux tournent.
   let drag: { id: number; x: number; y: number } | null = null;
   const onDown = (e: PointerEvent) => {
-    if (!e.isPrimary || e.button !== 0) return;
+    if (!e.isPrimary || e.button !== 0 || !model || !canRotate(model.kind)) return;
     drag = { id: e.pointerId, x: e.clientX, y: e.clientY };
     canvas.setPointerCapture(e.pointerId);
   };
   const onMove = (e: PointerEvent) => {
-    if (drag?.id !== e.pointerId) return;
+    if (drag?.id !== e.pointerId || !canRotate(model!.kind)) return;
     target.azimuth -= (e.clientX - drag.x) * DRAG.azimuth;
     if (e.pointerType !== 'touch') target.elevation = clampElevation(target.elevation + (e.clientY - drag.y) * DRAG.elevation);
     drag = { id: e.pointerId, x: e.clientX, y: e.clientY };
@@ -432,8 +524,11 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
     applyDensity();
     renderer.setSize(width, height, false);
     camera.aspect = width / height;
-    // Colonne centrée sous la bande des noms, quand il y en a une.
-    camera.setViewOffset(width, height, 0, -nameBand(width) / 2, width, height);
+    if (model) {
+      // Pas de glissement du cadre à un changement de taille.
+      const insets = insetsOf(model, width);
+      Object.assign(shift, { x: (insets.left - insets.right) / 2, y: (insets.top - insets.bottom) / 2 });
+    }
     // Redimensionner efface le canevas : l'image est refaite avant l'affichage, sans attendre.
     if (drawable() && render(0)) wake();
   });
@@ -442,12 +537,20 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
   return {
     setModel(next) {
       const first = model === null;
-      const reshaped = first || JSON.stringify(model!.axes) !== JSON.stringify(next.axes);
-      model = next;
-      if (reshaped) buildDecor();
+      const shape = (m: SceneModel) => JSON.stringify([m.axes, m.guides]);
+      const reshaped = first || shape(model!) !== shape(next);
+      const turned = first || model!.kind !== next.kind;
       const instant = first || reduced;
+      if (!first && turned && size.width > 0) zoom = (fitDistance(model!, now.elevation, size.width, size.height) * zoom) / fitDistance(next, now.elevation, size.width, size.height);
+      model = next;
+      if (turned) goHome();
+      if (first) Object.assign(now, target);
+      if (turned) shownDecor = instant ? 1 : 0;
+      if (reshaped) buildDecor();
       setPoints(next.points, instant);
       setTraces(next.levels, instant);
+      youMaterial.color.set(colors.you);
+      setYou(next.you, instant);
       if (first) wake();
       else act();
     },
@@ -455,6 +558,7 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
       colors = next;
       if (!model) return;
       buildDecor();
+      youMaterial.color.set(colors.you);
       for (const t of traces) paintTrace(t);
       for (const p of points.values()) p.color.copy((p.toColor = pointColor(p.point)));
       wake();
@@ -466,6 +570,7 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
       wake();
     },
     rotate(direction) {
+      if (!model || !canRotate(model.kind)) return;
       if (direction === 'left') target.azimuth += STEP;
       if (direction === 'right') target.azimuth -= STEP;
       if (direction === 'up') target.elevation = clampElevation(target.elevation - STEP);
@@ -473,9 +578,8 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
       act();
     },
     recenter() {
-      // Au plus court : le tour complet le plus proche de la position actuelle.
-      target.azimuth = HOME.azimuth + Math.round((now.azimuth - HOME.azimuth) / (2 * Math.PI)) * 2 * Math.PI;
-      target.elevation = HOME.elevation;
+      if (!model) return;
+      goHome();
       act();
     },
     setActive(next) {
