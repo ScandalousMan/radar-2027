@@ -1331,3 +1331,88 @@
   reviewer: adrien
   reviewedAt: 2026-12-22
   reviewedHash: sha256:9fd52bca2a6af7452678b70a30801137ab49be445af51be8ce9f5f92e0e32e11
+
+- question: institutions-supprimer-senat
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - edouard-philippe-comment-edouard-philippe-veut-presider-la-france-entretien-e
+  quote: "Je suis partisan du bicamérisme, et je pense qu'il est absolument indispensable."
+  quoteSource: edouard-philippe-comment-edouard-philippe-veut-presider-la-france-entretien-e
+  justification: "Grand Continent (11 décembre 2026) : il juge le bicamérisme « absolument indispensable » et souhaite seulement une autre composition du Sénat, soit le rejet de sa suppression."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:a7c89f697a541e94868df7e1a0210dea82adbd344952c71ff15f9dcb1bb15ef0
+
+- question: international-sortir-marche-europeen-electricite
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - edouard-philippe-comment-edouard-philippe-veut-presider-la-france-entretien-e
+  quote: "Je ne pense pas qu'il faille sortir du marché européen de l'électricité."
+  quoteSource: edouard-philippe-comment-edouard-philippe-veut-presider-la-france-entretien-e
+  justification: "Grand Continent (11 décembre 2026) : il refuse explicitement la sortie du marché européen de l'électricité et demande davantage d'interconnexions."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:57d31f3ea9990e07064741a4b5e541cfb38076d2abe499fd63fc6477bc68699a
+
+- question: international-primaute-loi-nationale-v2
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - edouard-philippe-comment-edouard-philippe-veut-presider-la-france-entretien-e
+  quote: "Je pense qu'il faut le respecter totalement : pas de désobéissance à quelque disposition des traités que ce soit, ou c'en serait fini de notre influence en Europe."
+  quoteSource: edouard-philippe-comment-edouard-philippe-veut-presider-la-france-entretien-e
+  justification: "Grand Continent (11 décembre 2026) : il refuse toute désobéissance au droit européen, mais pose une exception pour la souveraineté de la défense française, d'où -1 plutôt que -2."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:f79ad39fa03690835ccd6e04e0f8218e0fce90e80f0028be1f0d0e07e547e059
+
+- question: democratie-champ-referendum-inchange
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - edouard-philippe-comment-edouard-philippe-veut-presider-la-france-entretien-e
+  quote: "Je pense, et je continue à penser, que les raisons qui ont conduit le constituant à limiter ce champ sont de bonnes raisons."
+  quoteSource: edouard-philippe-comment-edouard-philippe-veut-presider-la-france-entretien-e
+  justification: "Grand Continent (11 décembre 2026) : il défend la limitation du champ de l'article 11, tout en admettant une ouverture ciblée (« Pourquoi pas, sur un sujet comme l'école »), d'où 1 plutôt que 2."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:8c425c15731e3d5afc4ed3838f3b951bc6fe2eed995088b042429adb6c570748
+
+- question: immigration-regularisation-metiers-tension
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - edouard-philippe-singa-questionnaire-2026-12
+  quote: "Je suis favorable à ce que l'on apprécie au cas par cas la régularisation d'étrangers s'étant particulièrement distingués ou des travailleurs exerçant dans des secteurs en tension"
+  quoteSource: edouard-philippe-singa-questionnaire-2026-12
+  justification: "Questionnaire SINGA (décembre 2026) : il accepte une régularisation au cas par cas des travailleurs des secteurs en tension et refuse toute régularisation massive ; soutien conditionnel."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-24
+  reviewer: adrien
+  reviewedAt: 2026-12-24
+  reviewedHash: sha256:4deae57f69bef45a3ad56620c729b4b1b2055cfb519b64d76eb55c882d6be6e4
