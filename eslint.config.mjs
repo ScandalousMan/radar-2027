@@ -35,6 +35,11 @@ const hardcodedStylePatterns = [
   },
 ];
 
+// three.js ne sert qu'au moteur de la scène, chargé à la demande (015, R1). En configuration plate, un
+// bloc `no-restricted-imports` remplace le précédent : le motif est répété dans chaque bloc concerné.
+const threePattern = { group: ['three', 'three/*'], message: 'three est réservé à src/ui/PlaceScene/engine, chargé par import().' };
+const scriptsPattern = { group: ['**/scripts/*', '**/scripts/**'], message: 'src n’importe jamais scripts/.' };
+
 // Attributs qui portent un texte lu par l'utilisateur ou une technologie d'assistance.
 const userFacingAttributes =
   'aria-label|aria-description|aria-placeholder|aria-roledescription|aria-valuetext|title|alt|placeholder|label';
@@ -79,7 +84,8 @@ export default defineConfig([
             { group: ['next/*'], message: 'src/core est un module pur : aucun import Next.js.' },
             { group: ['@/ui', '@/ui/*', '**/ui', '**/ui/*'], message: 'src/core ne dépend pas de src/ui.' },
             { group: ['@/app', '@/app/*', '**/app', '**/app/*'], message: 'src/core ne dépend pas de src/app.' },
-            { group: ['**/scripts/*', '**/scripts/**'], message: 'src n’importe jamais scripts/.' },
+            scriptsPattern,
+            threePattern,
           ],
         },
       ],
@@ -97,12 +103,15 @@ export default defineConfig([
   //        `scripts/`, et les scripts n'importent que `src/core` (jamais l'interface).
   {
     files: ['src/**/*.{ts,tsx}'],
-    ignores: ['src/core/**'],
+    ignores: ['src/core/**', 'src/ui/PlaceScene/engine/**'],
     rules: {
-      'no-restricted-imports': [
-        'error',
-        { patterns: [{ group: ['**/scripts/*', '**/scripts/**'], message: 'src n’importe jamais scripts/.' }] },
-      ],
+      'no-restricted-imports': ['error', { patterns: [scriptsPattern, threePattern] }],
+    },
+  },
+  {
+    files: ['src/ui/PlaceScene/engine/**/*.ts'],
+    rules: {
+      'no-restricted-imports': ['error', { patterns: [scriptsPattern] }],
     },
   },
   {

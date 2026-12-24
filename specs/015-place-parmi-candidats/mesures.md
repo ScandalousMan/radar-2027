@@ -28,3 +28,36 @@ alterner avec un build du commit `34d315a` mesuré le même jour, plutôt que de
 ```bash
 pnpm tsx scripts/results/measure-ranking.ts --runs 21
 ```
+
+## Après la colonne (T048, SC-006 et SC-007)
+
+2026-12-24, même machine, même Chromium, même lien `v8-01`. Build de la branche `015-colonne-3d` et build de `34d315a`, servis
+en même temps par `serve`, mesurés en alternance. Aucun build ni test ne tournait, processus relevés chaque
+demi-seconde ; indexation Spotlight en cours, charge de 7 à 11, d'où des durées plus longues que la veille pour les deux builds.
+
+### Affichage du classement
+
+| Série de 21 visites | Médiane (ms) | JavaScript transféré |
+|---|---|---|
+| `34d315a` | 131 | 234,4 Ko |
+| colonne | 135 | 239,3 Ko |
+| `34d315a` | 131 | 234,4 Ko |
+| colonne | 135 | 239,3 Ko |
+
+**SC-006 tenu** : +4 ms, soit **+3,1 %**, pour 5 % au plus. Les 4,9 Ko de plus couvrent les étapes 1 et 2 ; le moteur n'est
+pas demandé tant que la section n'approche pas (vérifié aussi par `e2e/place.spec.ts`).
+
+### Scène
+
+`scripts/results/measure-scene.ts`, écran de 375 × 812, processeur ralenti quatre fois, 5 visites, de l'arrivée sur la section à la
+première image de la colonne :
+
+| Réseau simulé | Médiane | Extrêmes |
+|---|---|---|
+| 4G (9 Mbit/s, 170 ms) | **1,4 s** | 1,40 à 1,53 s |
+| 4G lente (1,6 Mbit/s, 150 ms) | **1,9 s** | 1,94 à 1,96 s |
+
+Moteur : **134,7 Ko** compressés en un fichier (environ 145 attendus). **Chargement de SC-007 tenu** (moins de 3 s).
+
+La fluidité n'est pas mesurable ici, car Chromium sans écran dessine sans carte graphique : elle reste à relever
+sur un vrai téléphone (T051). À refaire après les vues croisées.

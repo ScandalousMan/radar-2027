@@ -137,4 +137,10 @@ describe('tokens.css', () => {
     expect(value('--defined-term-underline-thickness')).toMatch(/^[\d.]+px$/);
     expect(value('--defined-term-underline-offset')).toMatch(/^[\d.]+em$/);
   });
+
+  it('déclare les hauteurs de la section « place parmi les candidats » (015)', () => {
+    const root = /:root\s*\{([^}]*)\}/.exec(css)?.[1] ?? '';
+    expect(root).toMatch(/--place-scene-height:\s*[\d.]+rem;/);
+    expect(root).toMatch(/--place-row-height:\s*2rem;/);
+  });
 });

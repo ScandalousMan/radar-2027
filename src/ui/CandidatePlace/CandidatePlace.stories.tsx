@@ -4,7 +4,7 @@ import { fakePlaceView, LivePlace } from './fixtures';
 const meta = {
   title: 'UI/CandidatePlace',
   component: LivePlace,
-  args: { view: fakePlaceView() },
+  args: { view: fakePlaceView(), overview: 'top' },
 } satisfies Meta<typeof LivePlace>;
 
 export default meta;
@@ -25,3 +25,15 @@ export const NomsLongs: Story = {
 };
 export const Etroit320: Story = { name: 'Étroit 320 px', args: { ...NomsLongs.args, toggles: ['k5'] }, globals: mobile320 };
 export const Sombre: Story = { name: 'Thème sombre', args: { toggles: ['k5'] }, globals: { theme: 'sombre' } };
+
+// Colonne, avec le vrai moteur. Le radar la précède le temps du chargement.
+const column = { overview: 'column' as const };
+export const Colonne: Story = { args: column };
+export const ColonneQuatre: Story = { name: 'Colonne, quatre affichés', args: { ...column, toggles: ['k5'] } };
+export const ColonneSombre: Story = { name: 'Colonne, thème sombre', args: { ...column, toggles: ['k5'] }, globals: { theme: 'sombre' } };
+export const ColonneSeul: Story = { name: 'Colonne, un seul classé', args: { ...column, view: fakePlaceView({}, 1) } };
+export const ColonneDixSept: Story = { name: 'Colonne, 17 classés', args: { ...column, view: fakePlaceView({}, 17) } };
+export const ColonneNomsLongs: Story = { name: 'Colonne, noms longs', args: { ...column, view: NomsLongs.args!.view } };
+export const ColonneEtroite: Story = { name: 'Colonne, 320 px', args: { ...column, toggles: ['k5'] }, globals: mobile320 };
+export const SceneEnChargement: Story = { name: 'Scène en chargement : radar', args: { ...column, loadScene: () => new Promise(() => {}) } };
+export const SceneImpossible: Story = { name: 'Scène impossible : radar, sans choix de vue', args: { ...column, loadScene: () => Promise.reject(new Error('indisponible')) } };

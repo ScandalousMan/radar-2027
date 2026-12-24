@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import { initialPlaceSelection, placeSelectionReducer, refusalOf } from '@/lib/results/place-selection';
 import type { PlaceCandidate, PlaceSelection, PlaceView, RadarView } from '@/lib/results/types';
-import { CandidatePlace } from './CandidatePlace';
+import { CandidatePlace, type CandidatePlaceProps } from './CandidatePlace';
 
 const THEMES = ['International', 'Société', 'Économie', 'Fiscalité', 'Immigration', 'Santé', 'Sécurité', 'Justice', 'Institutions', 'Démocratie', 'Numérique', 'Agriculture', 'Travail', 'Défense', 'Environnement', 'Transport', 'Énergie', 'Éducation'];
 
@@ -39,15 +39,24 @@ function radarOf(view: PlaceView, { shown }: PlaceSelection): RadarView | null {
   return series.some((s) => s.values.filter((v) => v !== null).length >= 3) ? { axes: view.axes, series } : null;
 }
 
-/** La section avec son état, comme dans la page ; `toggles` : candidats basculés d'avance. */
-export function LivePlace({ view, toggles = [], toRadar = radarOf }: { view: PlaceView; toggles?: readonly string[]; toRadar?: typeof radarOf }) {
-  const [selection, setSelection] = useState(() => toggles.reduce((s, candidateId) => placeSelectionReducer(s, { type: 'toggleCandidate', candidateId }, []), initialPlaceSelection(view)));
+export type LivePlaceProps = {
+  view: PlaceView;
+  /** Candidats basculés d'avance. */
+  toggles?: readonly string[];
+  overview?: PlaceSelection['overview'];
+  toRadar?: typeof radarOf;
+} & Pick<CandidatePlaceProps, 'loadScene'>;
+
+/** La section avec son état, comme dans la page. */
+export function LivePlace({ view, toggles = [], overview = 'column', toRadar = radarOf, loadScene }: LivePlaceProps) {
+  const [selection, setSelection] = useState(() => toggles.reduce((s, candidateId) => placeSelectionReducer(s, { type: 'toggleCandidate', candidateId }, []), { ...initialPlaceSelection(view), overview }));
   return (
     <CandidatePlace
       view={view}
       selection={selection}
       radar={toRadar(view, selection)}
       refusalOf={(action) => refusalOf(selection, action, [])}
+      loadScene={loadScene}
       onSelectionChange={(action) => setSelection((s) => placeSelectionReducer(s, action, []))}
     />
   );

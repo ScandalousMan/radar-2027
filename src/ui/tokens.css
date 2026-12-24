@@ -117,6 +117,17 @@
   --defined-term-close-delay: 200ms;              /* sortie du pointeur avant fermeture */
   --defined-term-underline-thickness: 1px;        /* soulignement pointillé du terme */
   --defined-term-underline-offset: 0.2em;
+
+  /* Place parmi les candidats (015, R3) : cadre de la scène, proche de la hauteur du radar qu'elle remplace. */
+  --place-scene-height: 30rem;
+  --place-row-height: 2rem;                       /* ligne d'un candidat à un sujet, au moins */
+}
+
+/* Petit écran : la largeur limite la colonne, un cadre plus haut serait vide. */
+@media (width < 40rem) {
+  :root {
+    --place-scene-height: 25rem;
+  }
 }
 
 /* Apparence sombre : seules les couleurs et les ombres changent. */

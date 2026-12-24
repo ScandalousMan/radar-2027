@@ -3,7 +3,7 @@
 import { useFormatter, useTranslations } from 'next-intl';
 import { useId } from 'react';
 import { SeriesMark, type SeriesSlot } from '../ComparisonTable';
-import { extremesOf, pointAt, segmentsOf, type Point } from './geometry';
+import { extremesOf, GAP_DASH, pointAt, segmentsOf, SERIES_DASH, type Point } from './geometry';
 import { RadarTable } from './RadarTable';
 
 export type RadarAxis = { key: string; label: string; priority: boolean };
@@ -21,8 +21,6 @@ export type RadarChartProps = {
 
 const STROKE = { 1: 'stroke-series-1', 2: 'stroke-series-2', 3: 'stroke-series-3', 4: 'stroke-series-4' } as const;
 const FILL = { 1: 'fill-series-1', 2: 'fill-series-2', 3: 'fill-series-3', 4: 'fill-series-4' } as const;
-/** Motif de trait par emplacement : les séries se distinguent sans la couleur (FR-018). */
-const DASH = { 1: undefined, 2: '8 4', 3: '3 3', 4: '10 3 2 3' } as const;
 const RINGS = [25, 50, 75, 100];
 
 /** Large : noms des thèmes autour du radar. Étroit : numéros, repris dans une légende (320 px). */
@@ -82,7 +80,7 @@ export function RadarChart({ axes, series, withTable = false, className = '' }: 
               {segments.map(({ from, to, gap: isGap }) => {
                 const a = at(from, s.values[from]!);
                 const b = at(to, s.values[to]!);
-                return <line key={from} x1={a.x} y1={a.y} x2={b.x} y2={b.y} data-gap={isGap} strokeWidth={isGap ? 1 : 2} strokeDasharray={isGap ? '1 4' : DASH[s.slot]} strokeLinecap={isGap ? 'round' : 'butt'} className={STROKE[s.slot]} />;
+                return <line key={from} x1={a.x} y1={a.y} x2={b.x} y2={b.y} data-gap={isGap} strokeWidth={isGap ? 1 : 2} strokeDasharray={isGap ? GAP_DASH : SERIES_DASH[s.slot]} strokeLinecap={isGap ? 'round' : 'butt'} className={STROKE[s.slot]} />;
               })}
             </g>
           );
@@ -125,7 +123,7 @@ export function RadarChart({ axes, series, withTable = false, className = '' }: 
           {series.map((s) => (
             <li key={s.slot} className="flex min-w-0 items-center gap-2 break-words">
               <svg aria-hidden="true" viewBox="0 0 28 4" className="h-1 w-6 shrink-0">
-                <line x1={0} y1={2} x2={28} y2={2} strokeWidth={3} strokeDasharray={DASH[s.slot]} className={STROKE[s.slot]} />
+                <line x1={0} y1={2} x2={28} y2={2} strokeWidth={3} strokeDasharray={SERIES_DASH[s.slot]} className={STROKE[s.slot]} />
               </svg>
               <SeriesMark slot={s.slot} />
               <span>{s.name}</span>
