@@ -22,6 +22,7 @@ import {
   Points,
   PointsMaterial,
   Quaternion,
+  RingGeometry,
   Scene,
   SphereGeometry,
   Vector3,
@@ -29,8 +30,9 @@ import {
   type Material,
 } from 'three';
 import { canRotate, FIELD_OF_VIEW, fitDistance, insetsOf } from '../layout';
+import { CLICK_SLOP, pickTarget } from '../pick';
 import { FULL_QUALITY, nextQuality, QUALITY_WINDOW, type Quality } from '../quality';
-import type { Project, SceneGuide, SceneHandle, SceneLevel, SceneModel, SceneOptions, ScenePoint, Vec3 } from '../types';
+import type { PointRef, Project, SceneGuide, SceneHandle, SceneLevel, SceneModel, SceneOptions, ScenePoint, Vec3 } from '../types';
 
 const HOME = { azimuth: 0.62, elevation: 0.34 };
 const ELEVATION = { min: -0.25, max: 1.5 };
@@ -53,6 +55,8 @@ const DIMMED = { point: 0.4, best: 0.8, cross: 0.85, unranked: 0.4 };
 const OPACITY = { edge: 0.95, boundary: 0.6, ring: 0.14, floor: 0.09, axis: 0.28, priorityAxis: 0.9, panel: 0.3, particle: 0.55 };
 const GUIDE_OPACITY: Record<SceneGuide['tone'], number> = { priority: 0.9, subject: 0.6, middle: 0.4, frame: 0.18, drop: 0.25, you: 0.7 };
 const PARTICLES = { priority: 40, other: 6, size: 0.09 };
+/** Contour du point survolé, en parts de son rayon : le point lui-même ne change pas de taille (FR-007). */
+const HOVER_RING = { inner: 1.15, outer: 1.6 };
 const RINGS = [0.25, 0.5, 0.75];
 
 const UP = new Vector3(0, 1, 0);
@@ -221,6 +225,23 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
     return you.position.distanceTo(youTo) > SETTLED;
   }
 
+  // ── Contour du point survolé : de face, à la place exacte du point.
+  const ringMaterial = new MeshBasicMaterial({ depthTest: false, transparent: true });
+  const ring = new Mesh(new RingGeometry(HOVER_RING.inner, HOVER_RING.outer, 32), ringMaterial);
+  ring.renderOrder = 2;
+  ring.visible = false;
+  let hovered: PointRef | null = null;
+  scene.add(ring);
+
+  function drawRing() {
+    const point = hovered && points.get(`${hovered.candidateId}/${hovered.axisKey}`);
+    ring.visible = Boolean(point) && point!.toSize > 0;
+    if (!point) return;
+    ring.position.copy(point.position);
+    ring.quaternion.copy(camera.quaternion);
+    ring.scale.setScalar(point.size);
+  }
+
   // ── Étages affichés : tracé, plan et liseré, qui apparaissent et disparaissent en fondu.
   let traces: Trace[] = [];
   const rimAt = (scale: number) => new BufferGeometry().setFromPoints(model!.axes.map((a) => new Vector3(a.foot.x * scale, 0, a.foot.z * scale)));
@@ -332,14 +353,14 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
       panel.setAttribute('color', new Float32BufferAttribute(own.flatMap(() => alpha.flatMap((a) => [1, 1, 1, a])), 4));
       decor.add(new Mesh(panel, new MeshBasicMaterial({ color, vertexColors: true, transparent: true, depthWrite: false, side: DoubleSide, opacity: OPACITY.panel })));
     }
-    const ring = (y: number, scale: number, material: LineBasicMaterial) => {
+    const loopAt = (y: number, scale: number, material: LineBasicMaterial) => {
       const loop = new LineLoop(rimAt(scale), material);
       loop.position.y = y;
       return loop;
     };
     const boundary = new LineBasicMaterial({ color: colors.you, transparent: true, depthWrite: false, opacity: OPACITY.boundary });
     const faint = new LineBasicMaterial({ color: fg, transparent: true, depthWrite: false, opacity: OPACITY.ring });
-    decor.add(ring(-half, 1, boundary), ring(half, 1, boundary), ...RINGS.map((r) => ring(-half, r, faint)));
+    decor.add(loopAt(-half, 1, boundary), loopAt(half, 1, boundary), ...RINGS.map((r) => loopAt(-half, r, faint)));
 
     if (quality.particles && !reduced) {
       // Suite pseudo-aléatoire fixe : la même scène à chaque visite.
@@ -426,6 +447,7 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
     camera.updateMatrixWorld();
     sun.position.copy(camera.position);
     const slid = drawYou(k);
+    drawRing();
     renderer.render(scene, camera);
     options.onFrame(project);
     return turned || moved || faded || framed || slid;
@@ -491,13 +513,44 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
   // ── Gestes. `touch-action: pan-y` (hôte) : au doigt, un glissement vertical fait défiler la page et
   // le navigateur annule le geste ici ; seul l'horizontal tourne. À la souris, les deux tournent.
   let drag: { id: number; x: number; y: number } | null = null;
+  /** Dernier appui, tant qu'il peut encore être un clic. */
+  let press: { id: number; x: number; y: number } | null = null;
+
+  /** Point visé : l'équivalent d'un lancer de rayon sur les points, avec une cible minimale à l'écran. */
+  function pointUnder(e: MouseEvent): PointRef | null {
+    if (!model || size.width === 0) return null;
+    const box = canvas.getBoundingClientRect();
+    const focal = size.height / 2 / Math.tan((FIELD_OF_VIEW * Math.PI) / 360);
+    const seen = new Vector3();
+    const targets = [...points.values()].flatMap((p) => {
+      if (p.toSize === 0) return [];
+      const depth = -seen.copy(p.position).applyMatrix4(camera.matrixWorldInverse).z;
+      const { candidateId, axisKey } = p.point;
+      return [{ item: { candidateId, axisKey }, ...project(p.position), radius: (p.size * focal) / depth, depth }];
+    });
+    return pickTarget(targets, { x: e.clientX - box.left, y: e.clientY - box.top });
+  }
+
+  function hover(next: PointRef | null) {
+    if (next?.candidateId === hovered?.candidateId && next?.axisKey === hovered?.axisKey) return;
+    hovered = next;
+    options.onHover(next);
+    wake();
+  }
+
   const onDown = (e: PointerEvent) => {
-    if (!e.isPrimary || e.button !== 0 || !model || !canRotate(model.kind)) return;
-    drag = { id: e.pointerId, x: e.clientX, y: e.clientY };
+    if (!e.isPrimary || e.button !== 0 || !model) return;
+    press = { id: e.pointerId, x: e.clientX, y: e.clientY };
+    if (!canRotate(model.kind)) return;
+    drag = { ...press };
     canvas.setPointerCapture(e.pointerId);
   };
   const onMove = (e: PointerEvent) => {
-    if (drag?.id !== e.pointerId || !canRotate(model!.kind)) return;
+    if (press?.id === e.pointerId && Math.hypot(e.clientX - press.x, e.clientY - press.y) > CLICK_SLOP) press = null;
+    if (!drag && e.pointerType === 'mouse') hover(pointUnder(e));
+    // Tant que l'appui peut être un clic, rien ne tourne.
+    if (press || drag?.id !== e.pointerId || !canRotate(model!.kind)) return;
+    hover(null);
     target.azimuth -= (e.clientX - drag.x) * DRAG.azimuth;
     if (e.pointerType !== 'touch') target.elevation = clampElevation(target.elevation + (e.clientY - drag.y) * DRAG.elevation);
     drag = { id: e.pointerId, x: e.clientX, y: e.clientY };
@@ -506,12 +559,27 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
   const onUp = (e: PointerEvent) => {
     if (drag?.id === e.pointerId) drag = null;
   };
+  /** Geste repris par le navigateur, défilement compris : ni rotation, ni clic. */
+  const onCancel = (e: PointerEvent) => {
+    onUp(e);
+    press = null;
+  };
+  // Au `click`, et non au relâchement : au doigt, la fiche ouverte plus tôt recevrait le clic qui suit.
+  const onClick = (e: MouseEvent) => {
+    if (!press) return;
+    press = null;
+    act();
+    options.onPick(pointUnder(e));
+  };
+  const onLeave = () => hover(null);
   const onLost = () => options.onLost();
   const listeners = [
     ['pointerdown', onDown],
     ['pointermove', onMove],
     ['pointerup', onUp],
-    ['pointercancel', onUp],
+    ['pointercancel', onCancel],
+    ['click', onClick],
+    ['pointerleave', onLeave],
     ['webglcontextlost', onLost],
   ] as const;
   for (const [type, listener] of listeners) canvas.addEventListener(type, listener as EventListener);
@@ -543,13 +611,17 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
       const instant = first || reduced;
       if (!first && turned && size.width > 0) zoom = (fitDistance(model!, now.elevation, size.width, size.height) * zoom) / fitDistance(next, now.elevation, size.width, size.height);
       model = next;
-      if (turned) goHome();
+      if (turned) {
+        hover(null);
+        goHome();
+      }
       if (first) Object.assign(now, target);
       if (turned) shownDecor = instant ? 1 : 0;
       if (reshaped) buildDecor();
       setPoints(next.points, instant);
       setTraces(next.levels, instant);
       youMaterial.color.set(colors.you);
+      ringMaterial.color.set(colors.fg);
       setYou(next.you, instant);
       if (first) wake();
       else act();
@@ -559,6 +631,7 @@ export function createScene(canvas: HTMLCanvasElement, options: SceneOptions): S
       if (!model) return;
       buildDecor();
       youMaterial.color.set(colors.you);
+      ringMaterial.color.set(colors.fg);
       for (const t of traces) paintTrace(t);
       for (const p of points.values()) p.color.copy((p.toColor = pointColor(p.point)));
       wake();

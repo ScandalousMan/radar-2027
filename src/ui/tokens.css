@@ -121,6 +121,7 @@
   /* Place parmi les candidats (015, R3) : cadre de la scène, proche de la hauteur du radar qu'elle remplace. */
   --place-scene-height: 30rem;
   --place-row-height: 2rem;                       /* ligne d'un candidat à un sujet, au moins */
+  --place-sheet-width: 18rem;                     /* fiche d'un candidat, à côté de son point */
 }
 
 /* Petit écran : la largeur limite la colonne, un cadre plus haut serait vide. */

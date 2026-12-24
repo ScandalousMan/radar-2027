@@ -1,7 +1,7 @@
 // Données fictives et section pilotée par le vrai réducteur : stories et tests seulement.
 import { useMemo, useState } from 'react';
 import { ratio, sideOf, toNumber } from '@/core';
-import { crossView } from '@/lib/results/place';
+import { crossView, placeSheet } from '@/lib/results/place';
 import { initialPlaceSelection, placeSelectionReducer, refusalOf } from '@/lib/results/place-selection';
 import poleTerms from '@/lib/results/pole-terms.fr.json';
 import type { PlaceCandidate, PlacePosition, PlaceSelection, PlaceView, RadarView } from '@/lib/results/types';
@@ -85,6 +85,7 @@ export function LivePlace({ view, toggles = [], subjects = [], overview = 'colum
       radar={toRadar(view, selection)}
       cross={cross}
       refusalOf={(action) => refusalOf(selection, action, blocked)}
+      sheetOf={(id, axisKey) => placeSheet(view, id, selection.subjects, axisKey)}
       loadScene={loadScene}
       onSelectionChange={(action) => setSelection((s) => placeSelectionReducer(s, action, blocked))}
     />

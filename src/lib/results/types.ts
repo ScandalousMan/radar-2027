@@ -243,6 +243,17 @@ export type CrossView = {
   readonly closest: readonly string[];
 };
 
+/** Fiche d'un candidat (015, data-model.md § 8) : rang et score `null` s'il n'est pas classé. */
+export type PlaceSheetView = Pick<PlaceCandidate, 'candidateId' | 'name' | 'withdrawn' | 'rank' | 'percent'> & {
+  readonly rows: readonly (PlaceAxis & {
+    readonly terms: PlaceSubject['terms'];
+    readonly respondent: PlacePosition;
+    readonly candidate: PlacePosition;
+    readonly agreement: number | null;
+    readonly gapCause: GapCause | null;
+  })[];
+};
+
 // ── Exemplarité (011, FR-014) : faits et exigences, sans total, note ni rang.
 
 export type ExSourceView = { readonly title: string; readonly url: string; readonly date: string };

@@ -1,4 +1,4 @@
-import { screen, waitFor, within } from '@testing-library/react';
+import { act, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import type { Answer } from '@/core';
@@ -200,6 +200,97 @@ describe('CandidatePlace', () => {
       expect(container.querySelectorAll('[data-place-rotate]')).toHaveLength(4);
       for (const key of ['t2', 't12', 't17']) await userEvent.click(subject(key));
       expect(screen.getByRole('button', { name: L.view.column })).toHaveAttribute('aria-pressed', 'true');
+    });
+  });
+  describe('fiche', () => {
+    const subject = (key: string) => document.querySelector<HTMLElement>(`[data-place-subject="${key}"]`)!;
+    const sheet = () => screen.queryByRole('dialog');
+    const point = (ref: string) => document.querySelector<HTMLElement>(`[data-place-point="${ref}"]`);
+    const rows = () => [...document.querySelectorAll('[data-sheet-row]')].map((r) => r.getAttribute('data-sheet-row'));
+
+    async function withScene(subjects: string[] = []) {
+      vi.restoreAllMocks();
+      stubWebgl(true);
+      const engine = fakeEngine();
+      const rendered = renderWithIntl(<LivePlace view={fakePlaceView()} subjects={subjects} loadScene={engine.load} />);
+      await waitFor(() => expect(rendered.container.querySelector('[data-place-scene] > [hidden]')).toBeNull());
+      const pick = (ref: { candidateId: string; axisKey: string } | null) => act(() => engine.created[0]!.onPick(ref));
+      return { ...rendered, engine, pick };
+    }
+
+    it('point activé : fiche du candidat ; clic dans le vide : fermée, focus rendu au point', async () => {
+      const { pick } = await withScene();
+      expect(sheet()).toBeNull();
+      pick({ candidateId: 'k5', axisKey: 't3' });
+      expect(sheet()).toHaveAccessibleName('Camille Exemple 5');
+      expect(rows()).toEqual(['t3', 't2', 't5', 't14']);
+      expect(within(sheet()!).getByRole('heading')).toHaveFocus();
+      pick(null);
+      expect(sheet()).toBeNull();
+      expect(point('k5/t3')).toHaveFocus();
+    });
+
+    it('un nom coché n’ouvre pas la fiche, la remplace si elle est ouverte ; décoché, ne la change pas', async () => {
+      const { pick } = await withScene();
+      await userEvent.click(button(/4$/));
+      expect(sheet()).toBeNull();
+      await userEvent.click(button(/4$/));
+      pick({ candidateId: 'k1', axisKey: 't3' });
+      await userEvent.click(button(/6$/));
+      expect(sheet()).toHaveAccessibleName('Camille Exemple 6');
+      expect(rows()[0]).toBe('t3');
+      expect(button(/6$/)).toHaveFocus();
+      await userEvent.click(button(/6$/));
+      await userEvent.click(button(/2$/));
+      expect(sheet()).toHaveAccessibleName('Camille Exemple 6');
+      // Échap ferme depuis la liste aussi.
+      await userEvent.keyboard('{Escape}');
+      expect(sheet()).toBeNull();
+    });
+
+    it('changer de vue ou de sujets ferme la fiche, sans reprendre le focus', async () => {
+      const { pick } = await withScene();
+      pick({ candidateId: 'k1', axisKey: 't3' });
+      await userEvent.click(subject('t2'));
+      expect(sheet()).toBeNull();
+      expect(subject('t2')).toHaveFocus();
+      pick({ candidateId: 'k1', axisKey: 't2' });
+      expect(rows()).toEqual(['t2']);
+      await userEvent.click(screen.getByRole('button', { name: L.view.top }));
+      expect(sheet()).toBeNull();
+    });
+
+    it('clavier : colonne par sujet et candidat, radar pour les affichés, vue croisée par candidat', async () => {
+      await withScene();
+      point('k1/t0')!.focus();
+      await userEvent.keyboard('{ArrowRight}{ArrowDown}{Enter}');
+      expect(sheet()).toHaveAccessibleName('Camille Exemple 2');
+      expect(rows()[0]).toBe('t1');
+      await userEvent.click(within(sheet()!).getByRole('button', { name: L.sheet.close }));
+      expect(point('k2/t1')).toHaveFocus();
+      expect(point('k2/t1')).toHaveAccessibleName(new RegExp(`^Camille Exemple 2, Société\\s: accord ${fakePlaceView().candidates[1]!.agreements[1]}\\s%$`));
+
+      await userEvent.click(screen.getByRole('button', { name: L.view.top }));
+      document.querySelector<HTMLElement>('[data-place-point][tabindex="0"]')!.focus();
+      await userEvent.keyboard('{ArrowDown}{ArrowDown}{ArrowDown}');
+      expect(document.activeElement!.getAttribute('data-place-point')).toMatch(/^k3\//);
+
+      await userEvent.click(subject('t2'));
+      const placed = [...document.querySelectorAll('[data-place-point]')].map((n) => n.getAttribute('data-place-point'));
+      expect(placed).toEqual(['k1/t2', 'k2/t2', 'k4/t2', 'k6/t2', 'k7/t2']);
+      expect(point('k1/t2')).toHaveAccessibleName(/^Camille Exemple 1\s: Économie, /);
+    });
+
+    it('tableau, scène affichée ou non : même fiche, focus rendu au bouton de la ligne', async () => {
+      renderWithIntl(<LivePlace view={fakePlaceView()} subjects={['t2', 't12']} />);
+      const open = within(screen.getByRole('table')).getByRole('button', { name: '3. Camille Exemple 3, ouvrir la fiche' });
+      await userEvent.click(open);
+      expect(sheet()).toHaveAccessibleName('Camille Exemple 3');
+      expect(rows()).toEqual(['t2', 't12']);
+      await userEvent.keyboard('{Escape}');
+      expect(sheet()).toBeNull();
+      expect(document.activeElement).toHaveAttribute('data-place-open', 'k3');
+      expect(point('k3/t2')).toBeNull();
     });
   });
 });

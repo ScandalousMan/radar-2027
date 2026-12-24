@@ -98,3 +98,35 @@ Version livrée (charge de 6 à 3) :
 
 Moteur : **135,7 Ko** compressés, 1 Ko de plus. **Chargement de SC-007 tenu** (moins de 3 s). La fluidité reste à relever sur un vrai
 téléphone (T051), vues croisées comprises.
+
+## Après la fiche (SC-006 et SC-007)
+
+2026-12-24, même machine, même Chromium, même lien `v8-01`. Build de la branche `015-fiche` et build de `34d315a`, servis en même
+temps, mesurés en alternance, 21 visites par série. Aucun build ni test ne tournait ; charge de 13 à 4. Toutes les séries sont données.
+
+| | Médianes des séries (ms) | Moyenne | JavaScript transféré |
+|---|---|---|---|
+| `34d315a` | 84, 83, 82 | 83,0 | 234,3 Ko |
+| fiche | 80, 79, 78 | 79,0 | 249,1 Ko |
+
+**SC-006 tenu** : −4 ms, soit **−4,8 %**. Les 14,8 Ko de plus couvrent les étapes 1 à 4.
+
+Scène, processeur ralenti quatre fois, 5 visites : **1,0 s** en 4G (0,95 à 1,02 s), **1,5 s** en 4G lente (1,51 à 1,53 s). Moteur :
+**136,4 Ko** compressés. **Chargement de SC-007 tenu.** La fluidité reste à relever sur un vrai téléphone (T051).
+
+## Vérification visuelle (T049)
+
+2026-12-24, export statique, lien `v8-01`, Chromium. Captures à 320, 375 et 1 280 px, en clair et en sombre : colonne, un, deux et
+trois sujets, chacun avec et sans fiche, et vue du dessus avec fiche. Un échantillon de chaque vue a été relu, et comparé à la maquette v4 locale (colonne et sa fiche).
+
+| Écart relevé | Correction |
+|---|---|
+| Sur grand écran, fiche trop large : elle masquait la scène | largeur fixée par un token, `--place-sheet-width` |
+| Fiche posée sur son point quand il est au milieu du cadre | 18rem au lieu de 20 ; elle passe du côté libre |
+| Anneau de focus du titre sur la ligne du rang | espace ajouté |
+| Terme de pôle coupé au milieu d'un mot à 320 px | coupure entre les mots seulement |
+| Point de la fiche ouverte non repérable, contrairement à la maquette | point cerclé |
+
+Différences gardées : celles du quickstart § 3, et « Rang 1 · score global 69 % » au lieu de « 1er sur 10, alignement 67 % », pour
+reprendre les mots du reste du site. Fiche candidat, comparaison à quatre et mode court (1 280 px, clair) : nouvelle palette lisible,
+formes et motifs inchangés.

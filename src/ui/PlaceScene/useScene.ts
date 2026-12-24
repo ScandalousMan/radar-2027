@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState, type RefObject } from 'react';
 import { APPEARANCE_ATTRIBUTE } from '@/lib/appearance';
-import type { Project, SceneColors, SceneHandle, SceneModel, SceneModule, SceneStatus } from './types';
+import type { Project, SceneColors, SceneHandle, SceneModel, SceneModule, SceneOptions, SceneStatus } from './types';
 
 /** La scène se charge un peu avant d'arriver à l'écran (R3). */
 const NEAR_MARGIN = '400px';
@@ -40,6 +40,8 @@ export type UseSceneOptions = {
   canvas: RefObject<HTMLCanvasElement | null>;
   model: SceneModel;
   onFrame: (project: Project) => void;
+  onPick: SceneOptions['onPick'];
+  onHover: SceneOptions['onHover'];
   onStatus: (status: SceneStatus) => void;
   loadScene?: () => Promise<SceneModule>;
 };
@@ -49,13 +51,13 @@ export type UseSceneOptions = {
  * trace si WebGL 2 est refusé, si le module ne se charge pas, si la création échoue ou si le contexte
  * est perdu. Un seul chargement, aucune reprise.
  */
-export function useScene({ anchor, canvas, model, onFrame, onStatus, loadScene = loadEngine }: UseSceneOptions) {
+export function useScene({ anchor, canvas, model, onFrame, onPick, onHover, onStatus, loadScene = loadEngine }: UseSceneOptions) {
   const handle = useRef<SceneHandle | null>(null);
   const [status, setStatus] = useState<SceneStatus>('idle');
   // Dernières valeurs, lues par des fonctions qui vivent aussi longtemps que la scène.
-  const latest = useRef({ model, onFrame, loadScene });
+  const latest = useRef({ model, onFrame, onPick, onHover, loadScene });
   useEffect(() => {
-    latest.current = { model, onFrame, loadScene };
+    latest.current = { model, onFrame, onPick, onHover, loadScene };
   });
 
   useEffect(() => {
@@ -90,6 +92,8 @@ export function useScene({ anchor, canvas, model, onFrame, onStatus, loadScene =
           colors: readColors(target),
           reducedMotion: motion?.matches ?? false,
           onFrame: (project) => latest.current.onFrame(project),
+          onPick: (point) => latest.current.onPick(point),
+          onHover: (point) => latest.current.onHover(point),
           onLost: fail,
         });
         handle.current = scene;
