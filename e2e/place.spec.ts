@@ -1,4 +1,4 @@
-// Votre place parmi les candidats (015, US1) : vue du dessus, candidats affichés, sélection gardée.
+// Votre place parmi les candidats (015, US1) : colonne, vue du dessus, candidats affichés, sélection gardée.
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import type { Answer, Mode } from '../src/core/types';
@@ -11,6 +11,22 @@ const main = (page: Page) => page.getByRole('main');
 const section = (page: Page) => page.getByRole('region', { name: msg('ui.place.title') });
 const radar = (page: Page) => section(page).locator('svg[data-radar]:visible');
 const candidate = (page: Page, id: string) => section(page).locator(`[data-place-candidate="${id}"]`);
+
+const canvas = (page: Page) => section(page).locator('canvas');
+const viewButton = (page: Page, view: 'column' | 'top') => section(page).locator(`[data-place-view="${view}"]`);
+
+/** Fait approcher la section : la scène se charge, et la colonne remplace le radar. */
+async function showColumn(page: Page) {
+  await section(page).scrollIntoViewIfNeeded();
+  await expect(canvas(page)).toBeVisible();
+  await expect(viewButton(page, 'column')).toHaveAttribute('aria-pressed', 'true');
+}
+
+async function showTop(page: Page) {
+  await showColumn(page);
+  await viewButton(page, 'top').click();
+  await expect(radar(page)).toBeVisible();
+}
 
 async function open(page: Page, mode: Mode = 'full') {
   await servePublished(page, { current: 1 });
@@ -26,6 +42,7 @@ const slots = (page: Page) => radar(page).locator('g[data-series]').evaluateAll(
 
 test('vue du dessus : valeurs du cœur, quatre candidats au plus, un au moins', { tag: '@parcours' }, async ({ page }) => {
   const board = await open(page);
+  await showTop(page);
   const ids = board.ranked.map((s) => s.candidate.id);
   const names = board.ranked.map((s) => s.candidate.name);
   await expect(section(page).locator('[data-place-candidate]')).toHaveCount(ids.length);
@@ -67,6 +84,7 @@ test('vue du dessus : valeurs du cœur, quatre candidats au plus, un au moins', 
 
 test('sélection retrouvée après une fiche et une comparaison, oubliée au changement de lien', async ({ page }) => {
   const board = await open(page);
+  await showTop(page);
   const names = board.ranked.map((s) => s.candidate.name);
   await candidate(page, board.ranked[1]!.candidate.id).click();
   await candidate(page, board.ranked[5]!.candidate.id).click();
@@ -91,7 +109,7 @@ test('sélection retrouvée après une fiche et une comparaison, oubliée au cha
     window.location.hash = hash;
   }, linkFor(other).split('#')[1]!);
   const next = expectedBoard(other).ranked.slice(0, 3).map((s) => s.candidate.name);
-  await expect(section(page)).toBeVisible();
+  await showTop(page);
   await expect.poll(() => legend(page)).toEqual(next);
 });
 
@@ -107,6 +125,7 @@ for (const colorScheme of ['light', 'dark'] as const) {
     await page.emulateMedia({ colorScheme });
     await page.setViewportSize({ width: 320, height: 720 });
     const board = await open(page);
+    await showTop(page);
     const fourth = candidate(page, board.ranked[3]!.candidate.id);
     await candidate(page, board.ranked[2]!.candidate.id).focus();
     await page.keyboard.press('Tab');
@@ -118,5 +137,104 @@ for (const colorScheme of ['light', 'dark'] as const) {
     await expectNoHorizontalScroll(page);
     const { violations } = await new AxeBuilder({ page }).include('main').analyze();
     expect(violations.map((v) => v.id)).toEqual([]);
+
+    await showColumnAgain(page);
+    await expectNoHorizontalScroll(page);
+    const column = await new AxeBuilder({ page }).include('main').analyze();
+    expect(column.violations.map((v) => v.id)).toEqual([]);
   });
 }
+
+async function showColumnAgain(page: Page) {
+  await viewButton(page, 'column').click();
+  await expect(canvas(page)).toBeVisible();
+}
+
+/** Adresses des scripts qui contiennent le moteur de la scène. */
+function engineScripts(page: Page) {
+  const scripts: Promise<string | null>[] = [];
+  page.on('response', (r) => {
+    if (r.request().resourceType() === 'script') scripts.push(r.text().then((body) => (body.includes('WebGLRenderer') ? r.url() : null), () => null));
+  });
+  return async () => (await Promise.all(scripts)).filter((url) => url !== null);
+}
+
+test('colonne par défaut à l’approche, même sélection que vue du dessus, tableau du cœur', { tag: '@parcours' }, async ({ page }) => {
+  const errors: string[] = [];
+  // La mesure d'audience, bloquée par playwright.config.ts, n'est pas une erreur du site.
+  page.on('console', (m) => m.type() === 'error' && !m.location().url.includes('umami') && errors.push(m.text()));
+  const engine = engineScripts(page);
+  const board = await open(page);
+  await page.waitForLoadState('networkidle');
+  expect(await engine()).toEqual([]);
+
+  await showColumn(page);
+  expect(await engine()).toHaveLength(1);
+  await expect(radar(page)).toHaveCount(0);
+  const shown = () => section(page).locator('[data-scene-name]').evaluateAll((ns) => ns.map((n) => n.getAttribute('data-scene-name')));
+  const ids = board.ranked.map((s) => s.candidate.id);
+  expect(await shown()).toEqual(ids.slice(0, 3));
+
+  await candidate(page, ids[0]!).click();
+  await candidate(page, ids[4]!).click();
+  expect(await shown()).toEqual([ids[1], ids[2], ids[4]]);
+  await section(page).getByText(msg('ui.radarChart.showTable')).click();
+  const cells = await section(page).getByRole('table').locator('tbody tr').evaluateAll((rows) => rows.map((r) => [...r.querySelectorAll('td')].map((c) => c.textContent!.replace(/\s/g, ' '))));
+  // Colonnes par emplacement : le cinquième a pris la place libre du premier.
+  const columns = [4, 1, 2].map((i) => board.ranked[i]!.themes.flatMap((t) => (t.kind === 'theme' ? [t.score?.percent ?? null] : [])));
+  expect(cells).toEqual(columns[0]!.map((_, row) => columns.map((c) => (c[row] === null ? msg('ui.radarChart.missingAxis') : `${c[row]} %`))));
+
+  await viewButton(page, 'top').click();
+  const names = [4, 1, 2].map((i) => board.ranked[i]!.candidate.name);
+  expect(await legend(page)).toEqual(names);
+  await showColumnAgain(page);
+  expect(await shown()).toEqual([ids[1], ids[2], ids[4]]);
+  await expectNoHorizontalScroll(page);
+  expect(errors).toEqual([]);
+});
+
+test('mode court : aucun fichier de scène demandé, même après défilement', async ({ page }) => {
+  const engine = engineScripts(page);
+  await open(page, 'short');
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+  await page.waitForLoadState('networkidle');
+  expect(await engine()).toEqual([]);
+});
+
+test('rotation par les boutons, puis recentrage', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await open(page);
+  await showColumn(page);
+  // Le nom d'un sujet clé, toujours visible, suit la colonne.
+  const label = section(page).locator('[data-scene-axis="t01"]');
+  const at = () => label.evaluate((n) => n.style.transform);
+  await expect.poll(at).toMatch(/translate/);
+  const home = await at();
+  for (const direction of ['left', 'right', 'up', 'down']) {
+    const before = await at();
+    await section(page).locator(`[data-place-rotate="${direction}"]`).click();
+    await expect.poll(at).not.toBe(before);
+  }
+  await section(page).locator('[data-place-rotate="left"]').click();
+  await expect.poll(at).not.toBe(home);
+  await section(page).locator('[data-place-recenter]').click();
+  await expect.poll(at).toBe(home);
+});
+
+test('passage du radar à la colonne : décalage de mise en page inférieur à 0,1', { tag: '@parcours' }, async ({ page }) => {
+  await page.addInitScript(() => {
+    const shifts: number[] = [];
+    Object.assign(window, { shifts });
+    // Tout décalage compte, même juste après une action.
+    new PerformanceObserver((list) => {
+      for (const e of list.getEntries()) shifts.push((e as unknown as { value: number }).value);
+    }).observe({ type: 'layout-shift', buffered: true });
+  });
+  await open(page);
+  await page.waitForLoadState('networkidle');
+  const total = () => page.evaluate(() => (window as unknown as { shifts: number[] }).shifts.reduce((a, b) => a + b, 0));
+  const before = await total();
+  await showColumn(page);
+  await page.waitForTimeout(500);
+  expect((await total()) - before).toBeLessThan(0.1);
+});

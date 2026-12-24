@@ -199,7 +199,8 @@ comme le glossaire (requête et cas d'échec de plus pour un kilo-octet).
 **Décision** : la boucle de rendu ne tourne que si la section est à l'écran et qu'une animation est en
 cours. Densité de pixels plafonnée à 2 ; si la moyenne dépasse 33 ms par image sur 60 images, la densité
 passe à 1 puis les particules sont retirées. Avec `prefers-reduced-motion`, ni particules mobiles, ni
-rotation automatique, ni transition : une image par action.
+rotation automatique, ni transition : une image par action. Sinon, le mouvement d'ambiance dure 5 secondes au plus
+(WCAG 2.2.2), puis la scène s'immobilise.
 
 **Justification** : FR-008, US4 4, SC-007, batterie des téléphones.
 

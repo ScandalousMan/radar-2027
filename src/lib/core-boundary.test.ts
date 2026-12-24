@@ -46,6 +46,22 @@ describe('frontière src/core (FR-018, principe III)', () => {
   });
 });
 
+// Fonctionnalité 015 (R1) : le moteur de la scène est le seul à importer three.
+describe('frontière de three (015)', () => {
+  const restricted = async (file: string, statement: string) => (await lintVirtualFile(file, `${statement}\nexport const x = 1;\n`)).some((m) => m.ruleId === 'no-restricted-imports');
+
+  it.each(['src/core/exemple.ts', 'src/lib/exemple.ts', 'src/ui/PlaceScene/layout.ts', 'src/app/exemple.tsx'])('refusé dans %s', async (file) => {
+    expect(await restricted(file, "import { Scene } from 'three';")).toBe(true);
+    expect(await restricted(file, "import { Line2 } from 'three/addons/lines/Line2.js';")).toBe(true);
+  });
+
+  it('accepté dans le moteur, qui n’importe toujours pas scripts/', async () => {
+    const engine = 'src/ui/PlaceScene/engine/exemple.ts';
+    expect(await restricted(engine, "import { Scene } from 'three';")).toBe(false);
+    expect(await restricted(engine, "import x from '../../../../scripts/data/validate';")).toBe(true);
+  });
+});
+
 // Fonctionnalité 004 : le parcours dépend du cœur, jamais l'inverse ; l'état du parcours ne
 // dépend ni du routeur Next ni des composants (lecture des sources par node:fs).
 describe('frontières du parcours questionnaire (004)', () => {

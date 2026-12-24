@@ -1,9 +1,9 @@
 // @vitest-environment node
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import type { Answer, ResultState } from '@/core';
-import { selectionSize, selectQuestions } from '@/core';
-import { readyFrom, SYNTH_PRIORITIES, syntheticQuestionnaireBank, syntheticReady } from './fixtures';
+import type { Answer } from '@/core';
+import { readyArbitrary } from './arbitrary';
+import { SYNTH_PRIORITIES, syntheticReady } from './fixtures';
 import { placeView } from './place';
 import { MAX_COMPARED, type SeriesSlot } from './types';
 import { candidateSheet, radarView } from './view-model';
@@ -58,27 +58,12 @@ describe('placeView', () => {
   });
 
   it('SC-001 : sur 1 000 résultats, accord = radar = fiche pour chaque candidat', () => {
-    const { bank } = syntheticQuestionnaireBank();
-    const ids = bank.themes.map((t) => t.id);
-    // Les sélections, coûteuses, sont partagées ; les réponses changent à chaque tirage.
-    const selections = [3, 4, 5].map((n) => {
-      const priorities = ids.filter((_, i) => i % 3 === 0).slice(0, n);
-      return { priorities, selection: selectQuestions(bank, 'full', priorities) };
-    });
     let checked = 0;
     fc.assert(
       fc.property(
-        fc.constantFrom(...selections).chain(({ priorities, selection }) =>
-          fc.record({
-            selection: fc.constant(selection),
-            priorities: fc.constant(priorities),
-            answers: fc.array(fc.constantFrom<Answer>(-2, -1, 0, 1, 2, 'skipped'), { minLength: selectionSize(selection), maxLength: selectionSize(selection) }),
-            from: fc.nat(21),
-          }),
-        ),
-        ({ selection, priorities, answers, from }) => {
-          const state: ResultState = { bankVersion: bank.version, mode: 'full', priorities, answers };
-          const ready = readyFrom(bank, selection, state);
+        readyArbitrary(),
+        fc.nat(21),
+        (ready, from) => {
           const place = placeView(ready);
           if (!place) return;
           checked += 1;

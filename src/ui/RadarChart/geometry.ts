@@ -9,6 +9,11 @@ export function pointAt(index: number, count: number, value: number, radius: num
   return { x: center.x + r * Math.cos(angle), y: center.y + r * Math.sin(angle) };
 }
 
+/** Motif de trait par emplacement : les séries se distinguent sans la couleur (FR-018 ; colonne de la 015). */
+export const SERIES_DASH = { 1: undefined, 2: '8 4', 3: '3 3', 4: '10 3 2 3' } as const;
+/** Tronçon qui enjambe un axe sans donnée : pointillé fin. */
+export const GAP_DASH = '1 4';
+
 export type Segment = { readonly from: number; readonly to: number; readonly gap: boolean };
 
 /** Tronçons entre axes renseignés successifs ; `gap` si au moins un axe sans donnée les sépare. */

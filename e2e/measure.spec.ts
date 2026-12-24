@@ -207,6 +207,8 @@ test('place parmi les candidats : ni événement, ni requête, ni changement d�
   const opened = [view('/resultats'), event('resultats-partages-ouverts', '/resultats', 'complet')];
   await expectEvents(page, sent, opened);
   await section.scrollIntoViewIfNeeded();
+  // La scène se télécharge à l'approche de la section, depuis le site ; ensuite, plus aucune requête.
+  await expect(section.locator('canvas')).toBeVisible();
   await page.waitForLoadState('networkidle');
 
   const requests: string[] = [];
@@ -220,6 +222,11 @@ test('place parmi les candidats : ni événement, ni requête, ni changement d�
   await expect(candidates.nth(0)).toHaveAttribute('aria-pressed', 'false');
   await section.getByText(msg('ui.radarChart.showTable')).click();
   await expect(section.getByRole('table')).toBeVisible();
+  await section.locator('[data-place-rotate="left"]').click();
+  await section.locator('[data-place-view="top"]').click();
+  await expect(section.locator('svg[data-radar]:visible')).toHaveCount(1);
+  await section.locator('[data-place-view="column"]').click();
+  await expect(section.locator('canvas')).toBeVisible();
   await expectEvents(page, sent, opened);
   expect(requests).toEqual([]);
   expect(await place()).toEqual(before);

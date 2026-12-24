@@ -58,6 +58,7 @@ type SceneOptions = {
 type SceneHandle = {
   setModel(model: SceneModel): void;
   setColors(colors: SceneColors): void;
+  setReducedMotion(reduced: boolean): void;   // préférence suivie en direct
   rotate(direction: 'left' | 'right' | 'up' | 'down'): void;
   recenter(): void;
   setActive(active: boolean): void;       // section à l'écran ou non
