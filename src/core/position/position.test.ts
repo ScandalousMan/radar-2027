@@ -192,7 +192,13 @@ describe('gapCauseOf (FR-019)', () => {
 });
 
 describe('budget temps', () => {
-  it('positions, plus proches et causes de 22 candidats en moins de 5 ms (médiane de 9 passages)', () => {
+  // Les premiers passages mesurent surtout la compilation du moteur JavaScript, que les tests lancés en
+  // parallèle retardent : sur les machines de CI, la médiane des 9 premiers va de 0,8 à 6,7 ms, celle de
+  // 51 passages après 50 de chauffe de 0,3 à 1,0 ms. La chauffe n'est donc pas comptée.
+  const WARMUP_RUNS = 50;
+  const MEASURED_RUNS = 51;
+
+  it(`positions, plus proches et causes de 22 candidats en moins de 5 ms (médiane de ${MEASURED_RUNS} passages après chauffe)`, () => {
     const bank = syntheticBank();
     const ids = bank.questions.filter((_, i) => i % 3 === 0).slice(0, 100).map((q) => q.id);
     const selection = selectionOf(bank, ids, 'full', [0, 1, 2]);
@@ -201,7 +207,7 @@ describe('budget temps', () => {
     const all = [...board.ranked, ...board.insufficient];
     expect(all).toHaveLength(22);
     const times: number[] = [];
-    for (let run = 0; run < 9; run++) {
+    for (let run = 0; run < WARMUP_RUNS + MEASURED_RUNS; run++) {
       const started = performance.now();
       const me = respondentPositions(bank, all[0]!.questions);
       const known = [0, 1, 2].filter((t) => me[t]!.value);
@@ -216,10 +222,11 @@ describe('budget temps', () => {
         if (point.every((v) => v !== null)) points.push(point);
       }
       closestTo(known.map((t) => me[t]!.value!), points);
-      times.push(performance.now() - started);
+      const elapsed = performance.now() - started;
+      if (run >= WARMUP_RUNS) times.push(elapsed);
       expect(points.length).toBeGreaterThan(0);
     }
-    const median = times.sort((a, b) => a - b)[4]!;
+    const median = times.sort((a, b) => a - b)[MEASURED_RUNS >> 1]!;
     console.info(`015 : positions de 22 candidats en ${median.toFixed(2)} ms`);
     expect(median).toBeLessThan(5);
   });
