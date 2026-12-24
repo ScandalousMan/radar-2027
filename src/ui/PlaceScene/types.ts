@@ -80,10 +80,13 @@ export type Project = (p: Vec3) => { readonly x: number; readonly y: number };
 
 export type Rotation = 'left' | 'right' | 'up' | 'down';
 
-/** `onPick` et `onHover` viendront avec la fiche (T040). */
 export type SceneOptions = {
   readonly colors: SceneColors;
   readonly reducedMotion: boolean;
+  /** Clic sur un point, à 24 px de large au moins ; `null` : clic dans le vide. Un glissement n'est pas un clic. */
+  onPick(point: PointRef | null): void;
+  /** Point sous la souris ; `null` : aucun. */
+  onHover(point: PointRef | null): void;
   /** Appelé après chaque image, en pixels CSS du canevas : place les textes HTML. */
   onFrame(project: Project): void;
   onLost(): void;

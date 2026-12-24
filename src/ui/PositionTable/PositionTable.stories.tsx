@@ -18,6 +18,7 @@ type Story = StoryObj<typeof meta>;
 export const DeuxSujets: Story = { name: 'Deux sujets, non classé compris' };
 export const UnSujet: Story = { name: 'Un sujet, classés seulement', args: { cross: crossView(view, ['t2']) } };
 export const TroisSujets: Story = { name: 'Trois sujets', args: { cross: crossView(view, ['t2', 't12', 't17']) } };
+export const Ouvrable: Story = { name: 'Lignes qui ouvrent la fiche', args: { onOpen: () => {} } };
 export const Replie: Story = { name: 'Replié', args: { defaultOpen: false } };
-export const Etroit320: Story = { name: 'Blocs, 320 px', args: { cross: crossView(view, ['t0', 't3', 't17']) }, globals: mobile320 };
+export const Etroit320: Story = { name: 'Blocs, 320 px', args: { cross: crossView(view, ['t0', 't3', 't17']), onOpen: () => {} }, globals: mobile320 };
 export const Sombre: Story = { name: 'Thème sombre', globals: { theme: 'sombre' } };

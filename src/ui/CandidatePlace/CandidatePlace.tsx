@@ -1,13 +1,16 @@
 'use client';
 
-import { useLocale, useTranslations } from 'next-intl';
-import { useId, useMemo, useState } from 'react';
-import type { CrossView, PlaceAction, PlaceRefusal, PlaceSelection, PlaceView, RadarView } from '@/lib/results/types';
+import { useFormatter, useLocale, useTranslations } from 'next-intl';
+import { useCallback, useEffect, useId, useMemo, useRef, useState, type ComponentProps } from 'react';
+import type { CrossView, PlaceAction, PlacePosition, PlaceRefusal, PlaceSelection, PlaceSheetView, PlaceSubject, PlaceView, RadarView, ThemeKey } from '@/lib/results/types';
 import { SeriesMark } from '../ComparisonTable';
-import { PlaceScene, SceneDot, type SceneModule, type SceneStatus } from '../PlaceScene';
+import { createLocator, PlaceScene, SceneDot, type Locator, type PointRef, type SceneModule, type SceneStatus } from '../PlaceScene';
+import { PlaceSheet } from '../PlaceSheet';
 import { PositionTable } from '../PositionTable';
 import { RadarChart, RadarTable } from '../RadarChart';
 import { GAP_DASH, segmentsOf, SERIES_DASH } from '../RadarChart/geometry';
+import { PlacePoints, type PlacePoint } from './PlacePoints';
+import { RadarFrame } from './RadarFrame';
 
 export type CandidatePlaceProps = {
   view: PlaceView;
@@ -18,6 +21,8 @@ export type CandidatePlaceProps = {
   cross: CrossView | null;
   /** Raison du refus d'une action, état et sujets bloqués déjà liés. */
   refusalOf: (action: PlaceAction) => PlaceRefusal | null;
+  /** Fiche d'un candidat, sujets choisis déjà liés ; `axisKey` : sujet du point activé. */
+  sheetOf: (candidateId: string, axisKey: ThemeKey | null) => PlaceSheetView;
   onSelectionChange: (action: PlaceAction) => void;
   /** Moteur de la scène, remplacé dans les tests et les stories. */
   loadScene?: () => Promise<SceneModule>;
@@ -39,6 +44,30 @@ const ROW_BUTTON = 'flex min-h-(--place-row-height) w-full items-center justify-
 const STROKE = { 1: 'stroke-series-1', 2: 'stroke-series-2', 3: 'stroke-series-3', 4: 'stroke-series-4' } as const;
 const OVERVIEWS = ['column', 'top'] as const;
 
+/** Fiche ouverte, et d'où : le focus y revient à la fermeture. */
+type Opened = { readonly candidateId: string; readonly axisKey: ThemeKey | null; readonly from: 'point' | 'table'; readonly origin: string; readonly turn: number };
+
+/** Fiche qui suit son point, à chaque image de la scène, sans que la section soit rendue de nouveau. */
+function AnchoredSheet({ locator, point, ...sheet }: { locator: Locator; point: PointRef } & Omit<ComponentProps<typeof PlaceSheet>, 'anchor'>) {
+  const { candidateId, axisKey } = point;
+  const [anchor, setAnchor] = useState(() => locator.locate(point));
+  useEffect(() => {
+    const follow = () => {
+      const next = locator.locate({ candidateId, axisKey });
+      setAnchor((old) => (old && next && Math.abs(old.x - next.x) + Math.abs(old.y - next.y) < 0.5 ? old : next));
+    };
+    follow();
+    return locator.subscribe(follow);
+  }, [locator, candidateId, axisKey]);
+  return (
+    <>
+      {/* Contour du point de la fiche : le point lui-même garde sa taille (FR-007). */}
+      {anchor ? <span aria-hidden="true" data-place-active="" style={{ left: anchor.x, top: anchor.y }} className="pointer-events-none absolute size-6 -translate-1/2 rounded-full border-2 border-fg" /> : null}
+      <PlaceSheet {...sheet} anchor={anchor} />
+    </>
+  );
+}
+
 /** Échantillon de trait d'une légende. */
 function LineSample({ className, width, dash, round = false }: { className: string; width: number; dash?: string; round?: boolean }) {
   return (
@@ -54,11 +83,13 @@ function LineSample({ className, width, dash, round = false }: { className: stri
  * positions entre leurs deux pôles. Tant que la scène n'est pas prête, ou si elle est impossible, le
  * radar et le tableau des positions la remplacent, sans message (R2).
  */
-export function CandidatePlace({ view, selection, radar, cross, refusalOf, onSelectionChange, loadScene, className = '' }: CandidatePlaceProps) {
+export function CandidatePlace({ view, selection, radar, cross, refusalOf, sheetOf, onSelectionChange, loadScene, className = '' }: CandidatePlaceProps) {
   const locale = useLocale();
   const t = useTranslations('ui.place');
   const tThemes = useTranslations('ui.themeScoreList');
   const tResults = useTranslations('results');
+  const format = useFormatter();
+  const root = useRef<HTMLElement>(null);
   const titleId = useId();
   const reasonId = useId();
   const fullId = useId();
@@ -68,6 +99,46 @@ export function CandidatePlace({ view, selection, radar, cross, refusalOf, onSel
   const column = ready && !cross && selection.overview === 'column';
   /** La scène est à l'écran : colonne ou vue croisée. */
   const scene = ready && (cross !== null || column);
+  const [locator] = useState(createLocator);
+  /** Point qui porte l'arrêt de tabulation. */
+  const [point, setPoint] = useState<PointRef | null>(null);
+  const [opened, setOpened] = useState<Opened | null>(null);
+  const openSheet = (candidateId: string, axisKey: ThemeKey | null, from: Opened['from']) => setOpened((old) => ({ candidateId, axisKey, from, origin: candidateId, turn: (old?.turn ?? 0) + 1 }));
+  const openPoint = (p: PointRef) => {
+    setPoint(p);
+    openSheet(p.candidateId, p.axisKey, 'point');
+  };
+  /** Ferme la fiche et rend le focus au point ou au bouton d'origine, s'il est encore là. */
+  const closeSheet = useCallback(
+    (options?: FocusOptions) => {
+      if (!opened) return;
+      const find = (selector: string) => [...(root.current?.querySelectorAll<HTMLElement>(selector) ?? [])];
+      const button = opened.from === 'table' ? find(`[data-place-open="${opened.origin}"]`).find((n) => n.checkVisibility?.() ?? true) : undefined;
+      (button ?? find('[data-place-point][tabindex="0"]')[0])?.focus(options);
+      setOpened(null);
+    },
+    [opened],
+  );
+  const pick = (p: PointRef | null) => {
+    if (p) openPoint(p);
+    else closeSheet({ preventScroll: true });
+  };
+  useEffect(() => {
+    if (!opened) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      const at = document.activeElement;
+      // Échap reste à ce qui est ouvert ailleurs dans la page.
+      if (e.key === 'Escape' && !e.defaultPrevented && (at === document.body || root.current?.contains(at))) closeSheet();
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, [opened, closeSheet]);
+  /** Cocher un nom n'ouvre jamais la fiche, mais la remplace ; changer de vue ou de sujets la ferme (FR-018). */
+  const change = (action: PlaceAction) => {
+    if (action.type !== 'toggleCandidate') setOpened(null);
+    else if (!selection.shown.some((s) => s.candidateId === action.candidateId)) setOpened((old) => old && { ...old, candidateId: action.candidateId });
+    onSelectionChange(action);
+  };
   // Sujets clés d'abord, puis l'ordre des axes.
   const subjects = [...view.subjects.filter((s) => s.priority), ...view.subjects.filter((s) => !s.priority)].map((s) => {
     const action: PlaceAction = { type: 'toggleSubject', subject: s.key };
@@ -122,7 +193,7 @@ export function CandidatePlace({ view, selection, radar, cross, refusalOf, onSel
       aria-describedby={c.refusal !== null ? reasonId : undefined}
       className={className}
       onClick={() => {
-        if (c.refusal === null) onSelectionChange(c.action);
+        if (c.refusal === null) change(c.action);
       }}
     >
       {c.slot ? scene ? <SceneDot slot={c.slot} /> : <SeriesMark slot={c.slot} /> : inRows ? <span aria-hidden="true" className="size-3 shrink-0 rounded-full border border-fg-muted" /> : null}
@@ -134,8 +205,40 @@ export function CandidatePlace({ view, selection, radar, cross, refusalOf, onSel
     return candidateButton(c, [ROW_BUTTON, c.slot ? 'font-semibold' : 'text-fg-muted'].join(' '));
   };
 
+  // Points de la vue affichée, pour le clavier (R9) : tous les classés dans la colonne, les affichés sur le radar.
+  const pointRows = useMemo((): readonly (readonly PlacePoint[])[] => {
+    if (cross) {
+      if (!scene) return [];
+      const at = new Map(cross.placed.map((c) => [c.candidateId, c.at.join(' ')]));
+      const side = ({ terms }: PlaceSubject, position: NonNullable<PlacePosition>) => (position.side.degree === 'between' ? t('side.between') : t(`side.${position.side.degree}`, { term: terms[position.side.pole] }));
+      const indices = cross.subjects.map((key) => view.subjects.findIndex((s) => s.key === key));
+      return [
+        view.candidates.flatMap(({ candidateId, name, positions }) => {
+          const value = at.get(candidateId);
+          if (value === undefined) return [];
+          const sides = indices.map((i) => t('points.position', { subject: view.subjects[i]!.label, side: side(view.subjects[i]!, positions[i]!) }));
+          return [{ candidateId, axisKey: cross.subjects[0]!, value, label: t('points.positions', { name, positions: list.format(sides) }) }];
+        }),
+      ];
+    }
+    const drawn = new Set(selection.shown.map((s) => s.candidateId));
+    return view.candidates
+      .filter((c) => c.rank !== null && (scene || drawn.has(c.candidateId)))
+      .map(({ candidateId, name, agreements }) =>
+        view.axes.flatMap(({ key, label }, i) => {
+          const value = agreements[i];
+          if (value === null || value === undefined) return [];
+          return [{ candidateId, axisKey: key, value: String(value), label: t('points.agreement', { name, subject: label, percent: format.number(value / 100, { style: 'percent', maximumFractionDigits: 0 }) }) }];
+        }),
+      )
+      .filter((r) => r.length > 0);
+  }, [view, cross, scene, selection.shown, t, list, format]);
+  const points = <PlacePoints rows={pointRows} label={t('points.label')} current={point} onCurrent={setPoint} onOpen={openPoint} locator={locator} />;
+  const sheetProps = opened && { sheet: sheetOf(opened.candidateId, opened.axisKey), slot: slotOf.get(opened.candidateId) ?? null };
+  const anchored = opened && sheetProps ? <AnchoredSheet key={opened.turn} locator={locator} point={{ candidateId: opened.candidateId, axisKey: cross ? cross.subjects[0]! : (opened.axisKey ?? '') }} {...sheetProps} onClose={() => closeSheet()} /> : null;
+
   return (
-    <section aria-labelledby={titleId} data-place="" className={['flex min-w-0 flex-col gap-3', className].filter(Boolean).join(' ')}>
+    <section ref={root} aria-labelledby={titleId} data-place="" className={['flex min-w-0 flex-col gap-3', className].filter(Boolean).join(' ')}>
       <h2 id={titleId} className="text-xl font-semibold">
         {t('title')}
       </h2>
@@ -157,7 +260,7 @@ export function CandidatePlace({ view, selection, radar, cross, refusalOf, onSel
               aria-describedby={s.refusal === 'blocked' ? blockedId : s.refusal !== null ? fullId : undefined}
               className={[CHIP, s.pressed ? PRESSED : UNPRESSED].join(' ')}
               onClick={() => {
-                if (s.refusal === null) onSelectionChange(s.action);
+                if (s.refusal === null) change(s.action);
               }}
             >
               {s.priority ? (
@@ -196,7 +299,7 @@ export function CandidatePlace({ view, selection, radar, cross, refusalOf, onSel
                 data-place-view={overview}
                 aria-pressed={pressed}
                 className={[CHIP, pressed ? PRESSED : UNPRESSED].join(' ')}
-                onClick={() => onSelectionChange({ type: 'showOverview', overview })}
+                onClick={() => change({ type: 'showOverview', overview })}
               >
                 {t(`view.${overview}`)}
               </button>
@@ -222,7 +325,16 @@ export function CandidatePlace({ view, selection, radar, cross, refusalOf, onSel
           {t(`candidates.${reason}`)}
         </p>
       ) : null}
-      {status === 'unavailable' ? null : <PlaceScene view={view} shown={selection.shown} cross={cross} rowButton={rowButton} hidden={!scene} onStatus={setStatus} loadScene={loadScene} />}
+      {status === 'unavailable' ? null : (
+        <PlaceScene view={view} shown={selection.shown} cross={cross} rowButton={rowButton} hidden={!scene} onStatus={setStatus} onPick={pick} locator={locator} loadScene={loadScene}>
+          {scene ? (
+            <>
+              {points}
+              {anchored}
+            </>
+          ) : null}
+        </PlaceScene>
+      )}
       {cross ? (
         <>
           {scene ? (
@@ -247,7 +359,8 @@ export function CandidatePlace({ view, selection, radar, cross, refusalOf, onSel
             <p>{cross.placed.length === 0 ? t('cross.empty', { subjects: cross.subjects.length }) : t('cross.placed', { placed: cross.placed.length, total: cross.placed.length + cross.unknown.length })}</p>
             {cross.unknown.length > 0 ? <p className="text-fg-muted">{t('cross.unknown', { names: list.format(cross.unknown.map(mention)) })}</p> : null}
           </div>
-          <PositionTable key={scene ? 'scene' : 'seul'} view={view} cross={cross} defaultOpen={!scene} />
+          {opened && sheetProps && !scene ? <PlaceSheet key={opened.turn} {...sheetProps} anchor={null} inline onClose={() => closeSheet()} /> : null}
+          <PositionTable key={scene ? 'scene' : 'seul'} view={view} cross={cross} onOpen={(id) => openSheet(id, null, 'table')} defaultOpen={!scene} />
         </>
       ) : column ? (
         <>
@@ -276,7 +389,10 @@ export function CandidatePlace({ view, selection, radar, cross, refusalOf, onSel
         </>
       ) : radar ? (
         <>
-          <RadarChart axes={radar.axes} series={radar.series} withTable />
+          <RadarFrame shown={selection.shown} locator={locator} onPick={pick} radar={<RadarChart axes={radar.axes} series={radar.series} withTable />}>
+            {points}
+            {anchored}
+          </RadarFrame>
           <ul aria-label={t('legend.label')} className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
             {priorityItem}
             {gapItem}

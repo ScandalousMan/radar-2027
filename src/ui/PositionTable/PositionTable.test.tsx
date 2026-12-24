@@ -1,5 +1,6 @@
 import { screen, within } from '@testing-library/react';
-import { describe, expect, it } from 'vitest';
+import userEvent from '@testing-library/user-event';
+import { describe, expect, it, vi } from 'vitest';
 import { crossView } from '@/lib/results/place';
 import { fr, norm, renderWithIntl } from '@/lib/test-utils';
 import { fakePlaceView } from '../CandidatePlace/fixtures';
@@ -47,5 +48,18 @@ describe('PositionTable', () => {
     expect(rows).toHaveLength(8);
     const blocks = [...container.querySelectorAll('[data-layout="blocks"] > li')];
     expect(blocks.map((b) => norm(b.querySelector('dd')!.textContent!))).toEqual(rows.map((r) => r[1]));
+  });
+
+  it('un bouton par ligne de candidat, avec `onOpen` seulement', async () => {
+    const onOpen = vi.fn();
+    const cross = crossView(view, ['t2', 't12']);
+    const { rerender } = renderWithIntl(<PositionTable view={view} cross={cross} defaultOpen onOpen={onOpen} />);
+    const buttons = within(screen.getByRole('table')).getAllByRole('button');
+    expect(buttons).toHaveLength(8);
+    expect(buttons[7]).toHaveAccessibleName('Dominique Hors-Classement, ouvrir la fiche');
+    await userEvent.click(buttons[1]!);
+    expect(onOpen.mock.calls).toEqual([['k2']]);
+    rerender(<PositionTable view={view} cross={cross} defaultOpen />);
+    expect(screen.queryByRole('button')).toBeNull();
   });
 });

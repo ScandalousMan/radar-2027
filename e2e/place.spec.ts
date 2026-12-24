@@ -1,11 +1,11 @@
 // Votre place parmi les candidats (015) : colonne, vue du dessus, candidats affichés, sélection gardée (US1),
-// sujets croisés (US2), clavier, animations réduites, petits écrans (US4). Sans WebGL : place-sans-3d.spec.ts.
+// sujets croisés (US2), fiche (US3), clavier, animations réduites, petits écrans (US4). Sans WebGL : place-sans-3d.spec.ts.
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { expectNoHorizontalScroll } from './fixtures/layout';
 import type { Answer, Mode, ResultState } from '../src/core/types';
 import { ADDED_IN_V2, expectedBoard, expectedSelection, linkFor, msg, servePublished, stateFor } from './fixtures/published';
-import { closestIds, expectedAt, expectedRows, positionRows, respondentAt } from './fixtures/place';
+import { closestIds, expectedAt, expectedRows, expectedSheet, positionRows, respondentAt, sheetOf } from './fixtures/place';
 
 const FOUR = ['t01', 't04', 't07', 't10'];
 const cycle = (i: number): Exclude<Answer, 'unanswered'> => ([-2, -1, 0, 1, 2] as const)[i % 5]!;
@@ -350,6 +350,186 @@ test('candidat non classé : à deux sujets, pas à un', async ({ page }) => {
   await expect(section(page).locator(`[data-scene-name="${ADDED_IN_V2}"]`)).toHaveCount(1);
   await expect(section(page).getByText(msg('ui.place.legend.unranked'))).toBeVisible();
   await expectCross(page, state, keys);
+});
+
+// ── US3 : la fiche d'un candidat.
+
+const sheet = (page: Page) => section(page).getByRole('dialog');
+const point = (page: Page, ref: string) => section(page).locator(`[data-place-point="${ref}"]`);
+
+/** Clic à l'endroit d'un point, là où son bouton invisible est posé. */
+async function clickPoint(page: Page, ref: string) {
+  await point(page, ref).evaluate((n) => n.scrollIntoView({ block: 'center' }));
+  // La scène finit de s'installer : le bouton ne bouge plus.
+  const at = () => point(page, ref).boundingBox();
+  await expect.poll(async () => JSON.stringify(await at()) === (await page.waitForTimeout(150), JSON.stringify(await at()))).toBe(true);
+  const box = (await at())!;
+  await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
+}
+
+test('fiche depuis la colonne, le radar et une vue croisée : valeurs du cœur', { tag: '@parcours' }, async ({ page }) => {
+  test.slow();
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  const state = stateFor('full', FOUR, cycle);
+  const board = await open(page);
+  const ids = board.ranked.map((s) => s.candidate.id);
+  await showColumn(page);
+  await expect(sheet(page)).toHaveCount(0);
+
+  await clickPoint(page, `${ids[0]}/t02`);
+  await expect(sheet(page)).toBeVisible();
+  expect(await sheetOf(section(page))).toEqual(expectedSheet(state, ids[0]!, ['t02', ...FOUR]));
+  await expect(sheet(page).getByRole('heading')).toBeFocused();
+  await expectNoHorizontalScroll(page);
+
+  // Un clic ailleurs dans la scène la ferme ; le focus revient au point. Un nom coché ne l'ouvre pas.
+  await canvas(page).click({ position: { x: 3, y: 3 } });
+  await expect(sheet(page)).toHaveCount(0);
+  await expect(point(page, `${ids[0]}/t02`)).toBeFocused();
+  await candidate(page, ids[4]!).click();
+  await expect(candidate(page, ids[4]!)).toHaveAttribute('aria-pressed', 'true');
+  await expect(sheet(page)).toHaveCount(0);
+  await candidate(page, ids[4]!).click();
+
+  // Fiche ouverte : un nom coché la remplace, un nom décoché ne la change pas.
+  await point(page, `${ids[0]}/t02`).focus();
+  await page.keyboard.press('Enter');
+  await candidate(page, ids[4]!).click();
+  expect(await sheetOf(section(page))).toEqual(expectedSheet(state, ids[4]!, ['t02', ...FOUR]));
+  await candidate(page, ids[4]!).click();
+  await expect(candidate(page, ids[4]!)).toHaveAttribute('aria-pressed', 'false');
+  expect((await sheetOf(section(page))).name).toBe(board.ranked[4]!.candidate.name);
+  await sheet(page).getByRole('button', { name: msg('ui.place.sheet.close') }).click();
+  await expect(sheet(page)).toHaveCount(0);
+
+  // Vue du dessus : le point le plus proche du clic.
+  await viewButton(page, 'top').click();
+  await expect(radar(page)).toBeVisible();
+  const mark = radar(page).locator(`[data-point="3/t04"]`);
+  await mark.scrollIntoViewIfNeeded();
+  const at = (await mark.boundingBox())!;
+  await page.mouse.click(at.x + at.width / 2 + 2, at.y + at.height / 2 + 2);
+  await expect(sheet(page)).toBeVisible();
+  const picked = await sheetOf(section(page));
+  const pickedId = board.ranked.slice(0, 3).find((s) => s.candidate.name === picked.name)!.candidate.id;
+  expect(picked).toEqual(expectedSheet(state, pickedId, [picked.rows[0]!.key, ...FOUR.filter((k) => k !== picked.rows[0]!.key)]));
+  await page.keyboard.press('Escape');
+  await expect(sheet(page)).toHaveCount(0);
+
+  // Vue croisée, puis changement de sujets : la fiche se ferme.
+  await subject(page, 't04').click();
+  await subject(page, 't02').click();
+  await expect(scene(page)).toHaveAttribute('data-place-scene', 'plane');
+  const [placed] = Object.keys(expectedAt(state, ['t04', 't02']));
+  await clickPoint(page, `${placed}/t04`);
+  await expect(sheet(page)).toBeVisible();
+  const cross = await sheetOf(section(page));
+  const crossId = [...board.ranked, ...board.insufficient].find((s) => s.candidate.name === cross.name)!.candidate.id;
+  expect(cross).toEqual(expectedSheet(state, crossId, ['t04', 't02']));
+  await subject(page, 't02').click();
+  await expect(sheet(page)).toHaveCount(0);
+});
+
+test('un glissement tourne la colonne sans ouvrir ni fermer la fiche', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  const board = await open(page);
+  await showColumn(page);
+  const ref = `${board.ranked[0]!.candidate.id}/t01`;
+  await canvas(page).evaluate((n) => n.scrollIntoView({ block: 'center' }));
+  const drag = async (dx: number) => {
+    const box = (await point(page, ref).boundingBox())!;
+    await page.mouse.move(box.x + 12, box.y + 12);
+    await page.mouse.down();
+    await page.mouse.move(box.x + 12 + dx, box.y + 12, { steps: 6 });
+    await page.mouse.up();
+  };
+  const at = () => point(page, ref).evaluate((n) => n.style.transform);
+  const before = await at();
+  await drag(60);
+  await expect.poll(at).not.toBe(before);
+  await expect(sheet(page)).toHaveCount(0);
+  await point(page, ref).focus();
+  await page.keyboard.press('Enter');
+  const moved = await at();
+  await section(page).locator('[data-place-rotate="left"]').click();
+  await expect.poll(at).not.toBe(moved);
+  await expect(sheet(page)).toBeVisible();
+});
+
+test('fiche au clavier seul, retour du focus compris', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  const state = stateFor('full', FOUR, cycle);
+  const board = await open(page);
+  const ids = board.ranked.map((s) => s.candidate.id);
+  await showColumn(page);
+  await candidate(page, ids[0]!).focus();
+  const first = section(page).locator('[data-place-point][tabindex="0"]');
+  await tabTo(page, first);
+  await expect(section(page).locator('[data-place-point]')).toHaveCount(expectedBoard(state).ranked[0]!.themes.filter((t) => t.kind === 'theme' && t.score !== null).length);
+  await page.keyboard.press('ArrowRight');
+  await page.keyboard.press('ArrowDown');
+  const ref = (await page.evaluate(() => document.activeElement!.getAttribute('data-place-point')))!;
+  const [id, key] = ref.split('/') as [string, string];
+  expect(id).toBe(ids[1]);
+  await page.keyboard.press('Enter');
+  expect(await sheetOf(section(page))).toEqual(expectedSheet(state, id, [key, ...FOUR.filter((k) => k !== key)]));
+  await page.keyboard.press('Escape');
+  await expect(sheet(page)).toHaveCount(0);
+  await expect(point(page, ref)).toBeFocused();
+  await page.keyboard.press('Enter');
+  await tabTo(page, sheet(page).getByRole('button', { name: msg('ui.place.sheet.close') }));
+  await page.keyboard.press('Enter');
+  await expect(point(page, ref)).toBeFocused();
+
+  // Depuis le tableau d'une vue croisée, y compris pour un candidat sans point.
+  await subject(page, 't04').click();
+  await section(page).locator('details[data-position-table] summary').focus();
+  await page.keyboard.press('Enter');
+  const line = section(page).locator(`[data-place-open="${ids[2]}"]:visible`);
+  await tabTo(page, line);
+  await page.keyboard.press('Enter');
+  expect(await sheetOf(section(page))).toEqual(expectedSheet(state, ids[2]!, ['t04']));
+  await page.keyboard.press('Escape');
+  await expect(line).toBeFocused();
+});
+
+for (const colorScheme of ['light', 'dark'] as const) {
+  for (const width of [320, 1280]) {
+    test(`fiche, ${width} px, ${colorScheme} : dans le cadre, ni défilement horizontal ni violation axe`, async ({ page }) => {
+      await page.emulateMedia({ colorScheme, reducedMotion: 'reduce' });
+      await page.setViewportSize({ width, height: 800 });
+      await open(page);
+      await showColumn(page);
+      for (const view of ['column', 'top'] as const) {
+        await viewButton(page, view).click();
+        await section(page).locator('[data-place-point][tabindex="0"]').focus();
+        await page.keyboard.press('Enter');
+        const frame = (await (view === 'column' ? canvas(page) : section(page).locator('[data-place-frame]')).boundingBox())!;
+        await expect.poll(async () => {
+          const box = (await sheet(page).boundingBox())!;
+          return box.x >= frame.x && box.x + box.width <= frame.x + frame.width && box.y >= 0 && box.height <= 800;
+        }).toBe(true);
+        await expectNoHorizontalScroll(page);
+        const { violations } = await new AxeBuilder({ page }).include('[data-place]').analyze();
+        expect(violations.map((v) => v.id)).toEqual([]);
+      }
+    });
+  }
+}
+
+test('au doigt, un appui sur un point ouvre la fiche et la laisse ouverte', { tag: '@parcours' }, async ({ page, isMobile }) => {
+  test.skip(!isMobile, 'geste tactile : projet mobile');
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  const board = await open(page);
+  await showColumn(page);
+  const ref = `${board.ranked[0]!.candidate.id}/t01`;
+  await canvas(page).evaluate((n) => n.scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(300);
+  const box = (await point(page, ref).boundingBox())!;
+  await page.touchscreen.tap(box.x + box.width / 2, box.y + box.height / 2);
+  await expect(sheet(page)).toBeVisible();
+  await page.waitForTimeout(500);
+  await expect(sheet(page).getByRole('heading')).toBeFocused();
 });
 
 // ── US4 : la même information, autrement.

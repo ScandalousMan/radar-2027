@@ -2,7 +2,7 @@
 // quel de `ThemeScore.percent`, les positions et le plus proche de `@/core` : aucune formule ici (principe III).
 import { candidatePositions, closestTo, gapCauseOf, respondentPositions, sideOf, toNumber, type CandidateScore, type Ratio } from '@/core';
 import { poleTermsOf } from './pole-terms';
-import { MIN_RADAR_AXES, type CrossView, type PlaceCandidate, type PlacePosition, type PlaceView, type ReadyData, type ThemeKey } from './types';
+import { MIN_RADAR_AXES, type CrossView, type PlaceCandidate, type PlacePosition, type PlaceSheetView, type PlaceView, type ReadyData, type ThemeKey } from './types';
 import { isWithdrawn, themeLabel } from './view-model';
 
 const positionOf = (value: Ratio | null): PlacePosition => (value ? { value, at: toNumber(value), side: sideOf(value) } : null);
@@ -75,5 +75,31 @@ export function crossView(view: PlaceView, subjects: readonly ThemeKey[]): Cross
     placed: placed.map(({ candidateId, positions }) => ({ candidateId, at: positions.map((p) => p.at) })),
     unknown: candidates.filter((c) => !c.positions).map((c) => c.candidateId),
     closest: closest.map((i) => placed[i]!.candidateId),
+  };
+}
+
+/**
+ * Fiche d'un candidat (data-model.md § 8) : les sujets choisis ; sinon le sujet du point activé, puis
+ * les sujets clés, sans doublon. `axisKey` est ignoré dès qu'un sujet est choisi.
+ */
+export function placeSheet(view: PlaceView, candidateId: string, subjects: readonly ThemeKey[], axisKey: ThemeKey | null): PlaceSheetView {
+  const found = view.candidates.find((c) => c.candidateId === candidateId);
+  if (!found) throw new RangeError(`candidat inconnu : ${candidateId}`);
+  const priorities = view.axes.filter((a) => a.priority).map((a) => a.key);
+  const keys = subjects.length > 0 ? subjects : [...new Set([...(axisKey === null ? [] : [axisKey]), ...priorities])];
+  const { name, withdrawn, rank, percent } = found;
+  return {
+    candidateId,
+    name,
+    withdrawn,
+    rank,
+    percent,
+    rows: keys.map((key) => {
+      const i = view.subjects.findIndex((s) => s.key === key);
+      const subject = view.subjects[i];
+      if (!subject) throw new RangeError(`sujet inconnu : ${key}`);
+      const { label, priority, terms, respondent } = subject;
+      return { key, label, priority, terms, respondent, candidate: found.positions[i]!, agreement: found.agreements[i]!, gapCause: found.gapCauses[i]! };
+    }),
   };
 }

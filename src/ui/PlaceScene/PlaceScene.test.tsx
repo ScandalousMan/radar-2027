@@ -4,6 +4,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { fr, renderWithIntl } from '@/lib/test-utils';
 import { fakePlaceView } from '../CandidatePlace/fixtures';
 import { fakeEngine, stubWebgl } from './fake-engine';
+import { createLocator } from './locator';
 import { PlaceScene, type PlaceSceneProps } from './PlaceScene';
 import type { SceneModule, SceneStatus } from './types';
 
@@ -186,5 +187,26 @@ describe('PlaceScene', () => {
     expect(container.querySelector('canvas')).toHaveAttribute('aria-hidden', 'true');
     expect([...container.querySelectorAll('[data-scene-name]')].map((n) => n.textContent)).toEqual(['Camille Exemple 1', 'Camille Exemple 2']);
     expect(container.querySelector('[data-scene-name]')!.closest('[aria-hidden="true"]')).not.toBeNull();
+  });
+
+  it('choix et survol d’un point : transmis, nom écrit au survol ; place des points annoncée à chaque image', async () => {
+    const engine = fakeEngine();
+    const onPick = vi.fn();
+    const locator = createLocator();
+    const { container } = mount({ loadScene: engine.load, onPick, locator });
+    await waitFor(() => expect(engine.created).toHaveLength(1));
+    const [options] = engine.created;
+    const point = { candidateId: 'k5', axisKey: 't0' };
+    act(() => options!.onPick(point));
+    act(() => options!.onPick(null));
+    expect(onPick.mock.calls).toEqual([[point], [null]]);
+    act(() => options!.onHover(point));
+    expect(container.querySelector('[data-scene-hover]')).toHaveTextContent('Camille Exemple 5');
+    expect(container.querySelector('canvas')).toHaveClass('cursor-pointer');
+    act(() => options!.onHover(null));
+    expect(container.querySelector('[data-scene-hover]')).toBeNull();
+    act(() => options!.onFrame(({ x, y }) => ({ x, y })));
+    expect(locator.locate(point)).not.toBeNull();
+    expect(locator.locate({ candidateId: 'k5', axisKey: 'absent' })).toBeNull();
   });
 });
