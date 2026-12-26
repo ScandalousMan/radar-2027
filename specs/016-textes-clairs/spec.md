@@ -8,6 +8,14 @@
 
 **Input**: Premiers retours d'utilisateurs, transmis par le propriétaire le 2026-12-24 (résumés et anonymisés ci-dessous) : « Propose des approches de solutions, uniquement à la maille de spécification, en respectant le principe de neutralité. Si certains sujets sont moins faciles que d'autres, commencer par les plus simples. »
 
+Décisions du propriétaire (2026-12-26) :
+
+- **Relire tous les textes du site**, repérer les tournures habituelles des textes générés, et proposer chaque phrase entière à la validation. Résultat : [textes.md](textes.md).
+- **Comparer plusieurs rendus** pour signaler un terme défini.
+- **Un seul classement** par questionnaire : le classement supplémentaire proposé dans la 017 est abandonné.
+- Le nombre de candidats classés par mode est affiché (FR-010).
+- « Neutre » et « Sans avis » : en discussion, voir US2.
+
 ## Des retours aux spécifications
 
 | Retour | Réponse | Spec | Difficulté |
@@ -17,9 +25,9 @@
 | « L'impression d'être un peu de chaque candidat », environ 50 % partout | Séparer « neutre » de « sans avis », dire ce que vaut 50 % | 016, US1 et US2 | faible |
 | | Montrer ce qui sépare les candidats | 017, US2 et US3 | moyenne |
 | Le mode complet écarte des candidats, dont les deux premiers de la veille | Prévenir avant le choix du mode | 016, US4 | faible |
-| | Classement sur les questions communes | 017, US1 | moyenne |
-| Pas de point de repère (nucléaire remplacé par quoi, pesticides réduits de moitié) | Repères factuels par question | 018 | élevée |
-| Questions qui dépendent du contexte (allègements de cotisations) | Repères, puis reformulation si nécessaire | 018 | élevée |
+| | Fiche par candidat, y compris non classé : sujets clés, plus proches, moins proches | 017, US1 | moyenne |
+| Pas de point de repère (nucléaire remplacé par quoi, pesticides réduits de moitié) | « En savoir plus » facultatif : faits, avis opposés, infographie | 018 | élevée |
+| Questions qui dépendent du contexte (allègements de cotisations) | La même explication, puis reformulation si nécessaire | 018 | élevée |
 
 Ordre proposé : 016, puis 017, puis 018. Chaque spec est livrable seule.
 
@@ -38,6 +46,7 @@ Mesures sur la v8, avec le moteur de score du site et des **répondants simulés
 | Réponse « neutre » | 40 points | 27 points | 64 % |
 | Question passée | 55 points | 40 points | 77 % |
 
+- **Les candidats sont presque jamais « neutres »** : 4 positions sur 991 en v8. Une réponse neutre ne rapproche donc presque jamais d'un candidat neutre ; elle donne un accord moyen avec tous les autres.
 - **Le glossaire couvre peu la banque publiée.** 19 des 88 énoncés de la v8 contiennent un terme défini. Plusieurs termes avaient été écartés en 009 faute de source ouverte, et marqués « à reprendre ».
 
 ## User Scenarios & Testing *(mandatory)*
@@ -63,6 +72,15 @@ En tant que répondant, je distingue une opinion au milieu de l'échelle d'une a
 
 **Why this priority**: c'est la correction la plus simple parmi celles qui agissent sur les scores trop serrés, et elle ne touche pas à la formule.
 
+**Objection du propriétaire** (2026-12-26) : pour situer une personne, neutre et sans avis reviennent au même, et l'on peut déjà passer la question. C'est vrai pour la personne qui répond, pas pour le calcul : « neutre » compte (75 % ou 50 % d'accord), « passer » ne compte pas. Deux corrections sont possibles :
+
+| Option | Effet | Limite |
+|---|---|---|
+| **A. Déplacer « sans avis »** vers le bouton qui passe (proposée) | Six choix, comme aujourd'hui, chacun avec un sens | Il faut expliquer « neutre » en une phrase |
+| B. Un seul bouton « Neutre ou sans avis », hors calcul | Écran plus simple | En mode court, un sujet n'a que deux questions. Avec 20 % de réponses neutres, 23 % des sujets clés n'auraient plus de résultat (simulation v8), contre 0 % aujourd'hui |
+
+Wahl-O-Mat garde aussi les deux : « neutre » compte pour moitié, « passer » sort la question du calcul.
+
 **Independent Test**: répondre deux fois au même questionnaire, une fois en choisissant « neutre » et une fois « sans avis » sur les mêmes dix questions, puis comparer le nombre de réponses comptées.
 
 **Acceptance Scenarios**:
@@ -86,6 +104,16 @@ En tant que répondant, j'ouvre la définition d'un terme technique depuis l'én
 
 1. **Given** la question sur les prestations sociales non contributives, **When** le répondant touche le terme, **Then** la définition dit ce qui distingue une prestation contributive d'une prestation non contributive et cite sa source.
 2. **Given** la question sur le référendum portant sur un texte de loi, **When** le répondant touche le terme, **Then** la définition dit quels sujets la Constitution permet aujourd'hui.
+3. **Given** un terme défini dans un énoncé, **When** la question s'affiche, **Then** le répondant voit qu'il peut l'ouvrir sans survol ni légende, sur téléphone comme sur ordinateur.
+
+**Rendus comparés** (visibles sur la page de validation) :
+
+| Rendu | Pour | Contre |
+|---|---|---|
+| A. Actuel : pointillé d'un pixel, couleur du texte | Discret | Peu visible sous un énoncé de 24 px ; rien ne dit que l'on peut toucher |
+| **B. Pointillé épais, couleur d'accent, suivi d'un « ? »** (proposé) | Compris sans légende, ne dépend pas de la couleur | Un signe de plus dans l'énoncé |
+| C. Fond surligné | Très visible | Met en avant une partie de l'énoncé, ce qui peut orienter la lecture |
+| D. Mots expliqués listés sous l'énoncé | Cible large au doigt, énoncé intact | Répète le terme et allonge chaque question |
 
 ---
 
@@ -102,12 +130,29 @@ En tant que répondant, je sais avant de commencer que le mode complet détaille
 1. **Given** l'écran du mode, **When** il s'affiche, **Then** chaque mode indique le nombre de candidats classés pour une personne qui répond à tout, et la raison de l'écart : tous les candidats n'ont pas de position publique connue sur chaque question.
 2. **Given** une nouvelle version des données, **When** elle est publiée, **Then** ces nombres suivent la version sans réécriture du texte.
 
+---
+
+### User Story 5 - Lire un site écrit par une personne (Priority: P1)
+
+En tant que visiteur, je comprends chaque phrase du site à la première lecture et elle ne me semble pas produite par une machine.
+
+**Why this priority**: une phrase obscure ou artificielle fait douter du sérieux des données.
+
+**Independent Test**: faire lire l'accueil, le questionnaire et les résultats à cinq personnes ; elles entourent les phrases relues deux fois.
+
+**Acceptance Scenarios**:
+
+1. **Given** les textes proposés, **When** le propriétaire les relit, **Then** il voit pour chacun la phrase entière, actuelle et proposée, et peut l'accepter, garder l'actuelle ou écrire la sienne.
+2. **Given** un texte accepté, **When** il est appliqué, **Then** son sens, ses nombres et ses variables sont inchangés, sauf changement décrit dans la proposition.
+3. **Given** un nouveau texte, **When** il est ajouté au site, **Then** il suit la grille de FR-013.
+
 ### Edge Cases
 
 - **Mode court et questions passées** : chaque thème y a deux questions, le minimum pour un score. Passer une question peut donc rendre un sujet non calculable. L'aide le dit sans décourager de passer.
 - **Répondant qui passe presque tout** : les règles actuelles s'appliquent (aucun candidat classé, invitation à répondre davantage).
 - **Questionnaire commencé avant le changement** : les réponses « neutre / sans avis » restent des réponses neutres ; aucune n'est convertie.
 - **Terme sans source institutionnelle** : il reste écarté avec son motif, et la question est transmise à la 018.
+- **Texte repris dans un test ou une image de partage** : il change partout en même temps.
 - **Même nombre de candidats classés dans les deux modes** : l'écran n'annonce pas de différence.
 
 ## Requirements *(mandatory)*
@@ -116,13 +161,13 @@ En tant que répondant, je sais avant de commencer que le mode complet détaille
 
 #### Explication du calcul
 
-- **FR-001**: L'explication du choix des sujets DOIT être réécrite en deux phrases au plus, sans la tournure « ne peut pas obtenir un score global supérieur à ». Texte proposé : « Vos sujets clés comptent trois fois plus que les autres. Si vous êtes en désaccord avec un candidat sur ces sujets, son score reste bas, même si vous êtes d'accord sur tout le reste. »
-- **FR-002**: La page de résultats DOIT expliquer la même règle avec le même vocabulaire et donner le sens de 0, 50 et 100 %.
+- **FR-001**: L'explication du choix des sujets DOIT être réécrite en deux phrases au plus, sans la tournure « ne peut pas obtenir un score global supérieur à ». Le texte proposé est dans [textes.md](textes.md) (`questionnaire.themes.explain`).
+- **FR-002**: La page de résultats DOIT expliquer la même règle avec le même vocabulaire et donner le sens de 0, 50 et 100 %. Phrase proposée : « 100 % : vous répondez comme lui à toutes les questions. 50 % : vous êtes autant en désaccord qu'en accord. »
 - **FR-003**: Ces textes DOIVENT rester exacts au regard de la page Méthodologie, qui garde la formule complète.
 
 #### Réponse neutre et absence d'avis
 
-- **FR-004**: Le niveau du milieu DOIT s'intituler « Neutre » et l'action qui passe la question « Sans avis, passer la question ». Ce point remplace les libellés de 004 FR-012 ; l'échelle garde cinq niveaux.
+- **FR-004** *(option A, à confirmer)*: Le niveau du milieu DOIT s'intituler « Neutre » et l'action qui passe la question « Sans avis, passer la question ». Ce point remplace les libellés de 004 FR-012 ; l'échelle garde cinq niveaux.
 - **FR-005**: L'aide DOIT dire, à la première question, qu'une réponse neutre compte comme une position au milieu de l'échelle et que « sans avis » retire la question du calcul pour tous les candidats.
 - **FR-006**: Les valeurs des réponses, la formule de score, le format des liens et la reprise d'un questionnaire NE DOIVENT PAS changer.
 
@@ -131,6 +176,28 @@ En tant que répondant, je sais avant de commencer que le mode complet détaille
 - **FR-007**: L'agent DOIT dresser l'inventaire des termes techniques des énoncés de la version courante. Chaque terme est défini, ou écarté avec un motif.
 - **FR-008**: Le lot DOIT traiter au moins : prestations sociales non contributives, référendum sur un texte de loi, cotisations sociales et leurs allègements, prélèvements obligatoires, impôts de production, bénéfices exceptionnels, retraite par capitalisation, revenu national brut, EPR2, petits réacteurs modulaires, marché européen de l'électricité, commandement intégré de l'OTAN, métiers en tension, réductions automatiques de peine, concession autoroutière, agences et opérateurs de l'État.
 - **FR-009**: Chaque définition DOIT respecter les règles de 009 (FR-013 à FR-015) : factuelle, 280 caractères au plus, source institutionnelle ouverte et vérifiée, relecture avant publication. Une définition NE DOIT PAS dire si une mesure est ambitieuse, coûteuse ou efficace.
+
+- **FR-009a**: Un terme défini DOIT être signalé par le rendu retenu (B proposé), de la même façon partout. Le repère NE DOIT PAS dépendre de la seule couleur, et le terme DOIT garder ses comportements actuels (toucher, clavier, survol, lecteur d'écran).
+- **FR-009b**: Les définitions existantes difficiles à lire DOIVENT être réécrites (dix proposées dans [textes.md](textes.md)). Chacune DOIT être comparée à sa source avant publication.
+
+#### Relecture des textes
+
+- **FR-012**: Seuls les textes acceptés par le propriétaire DOIVENT être appliqués.
+- **FR-013**: Tout texte du site DOIT éviter ces tournures :
+
+| Tournure | Exemple sur le site | À la place |
+|---|---|---|
+| Négation qui rassure | « Ce n'est pas un jugement : la même règle s'applique à tous. » | Dire la règle |
+| Deux-points qui expliquent | « L'aire dépend de l'ordre des thèmes : seules les valeurs se comparent. » | Deux phrases |
+| Propositions enchaînées par des points-virgules | Aide de la première question | Une idée par phrase |
+| Formule qui sonne bien | « Le bord, c'est vous : l'accord complet. » | Dire ce que l'on voit |
+| Série de trois, triple « ni » | Page Confidentialité | Garder l'utile, varier la construction |
+| Personne n'agit | « n'ont pas pu être chargées » | Nommer qui agit |
+| Mot abstrait ou interne | exploitable, calculable, couverture, plafond, bande | Mot courant |
+
+- **FR-014**: Une même notion DOIT porter un seul nom. Proposition : « accord » pour tous les pourcentages, à la place de score, proximité, alignement et affinité ; « sujet » à la place de « thème ».
+- **FR-015**: Une vérification automatique DOIT signaler, sans bloquer, les mots écartés par FR-014 dans les textes d'interface.
+- **FR-016**: Les textes d'Exemplarité DOIVENT être figés avant l'envoi du dossier à l'avocat. Les textes de confidentialité DOIVENT garder toutes les informations actuelles.
 
 #### Choix du mode
 
@@ -159,6 +226,8 @@ En tant que répondant, je sais avant de commencer que le mode complet détaille
 - **SC-002**: Au moins 4 personnes sur 5, face à une question qu'elles ne comprennent pas, choisissent « Sans avis » plutôt que « Neutre ».
 - **SC-003**: 100 % des termes de l'inventaire sont définis ou écartés avec un motif ; les deux termes cités par les utilisateurs sont définis.
 - **SC-004**: 100 % des liens de test des versions publiées donnent les mêmes scores et les mêmes rangs qu'avant.
+- **SC-006**: Sur un énoncé avec un terme défini, au moins 4 personnes sur 5 disent, sans aide, que l'on peut l'ouvrir.
+- **SC-007**: 100 % des textes de [textes.md](textes.md) ont une décision du propriétaire avant leur application.
 - **SC-005**: Les nombres affichés sur l'écran du mode sont égaux à ceux du rapport de couverture de la version.
 
 ## Assumptions
@@ -169,5 +238,9 @@ En tant que répondant, je sais avant de commencer que le mode complet détaille
 
 ## Décisions attendues du propriétaire
 
-1. **Libellé du milieu** (FR-004) : « Neutre » est proposé parce que les positions des candidats portent déjà ce mot. Autre possibilité : « Ni d'accord, ni pas d'accord », plus explicite mais plus long sur mobile.
-2. **Nombre de candidats sur l'écran du mode** (FR-010) : proposé avec le chiffre. Une phrase sans chiffre suffirait si la 017 est livrée en même temps.
+À donner sur la page de validation ou dans la conversation :
+
+1. **Textes** : accepter, garder ou réécrire chaque proposition.
+2. **Neutre et sans avis** : option A (proposée) ou B.
+3. **Rendu des termes définis** : B proposé.
+4. **Vocabulaire** : « accord » et « sujet » proposés.
