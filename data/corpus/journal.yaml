@@ -90,3 +90,18 @@
       text: Un vote personnel à l’Assemblée peut fonder une position, limitée à « Plutôt d’accord » ou « Plutôt pas d’accord » s’il est la seule preuve, sauf exception motivée. Le détail affiche le scrutin et la répartition du groupe, qui ne compte jamais dans le score.
     - kind: methode
       text: "Classement (position connue sur au moins 60 % des questions posées) : Delphine Batho y entre en mode court ; Édouard Philippe en sort en mode complet, avec 59,5 %."
+
+- version: 9
+  date: 2026-12-26
+  summary: Deux questions ajoutées à la banque ; Édouard Philippe et Raphaël Glucksmann classés en mode complet.
+  changes:
+    - kind: question
+      text: "Deux questions ajoutées : « Les cotisations sociales payées par les salariés doivent baisser », posée en mode complet, et « Le budget des armées doit atteindre 3 % du PIB », gardée en banque mais non posée, le questionnaire retenant déjà une autre question sur le même budget."
+    - kind: question
+      text: "Mode court : une question sur 36 change (agriculture). « La construction de retenues d’eau pour l’irrigation doit être facilitée » remplace « L'usage des pesticides de synthèse doit être réduit de moitié d'ici 2030 »."
+    - kind: position
+      text: 22 positions sourcées ajoutées sur les questions déjà publiées, dont 9 pour Dominique de Villepin, 5 pour Édouard Philippe et 5 pour Raphaël Glucksmann. Aucune valeur modifiée.
+    - kind: position
+      text: 16 positions sourcées sur les deux questions ajoutées, 8 pour chacune.
+    - kind: methode
+      text: "Classement (position connue sur au moins 60 % des questions posées) : Édouard Philippe et Raphaël Glucksmann entrent en mode complet, avec 64,7 % chacun ; personne n’en sort, et le mode court ne change pas."
