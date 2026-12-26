@@ -1,5 +1,5 @@
 // @vitest-environment node
-// SC-006, FR-013 (006), R8 ; SC-003 (009) ; 011 T003 : les liens de partage v1 à v8, figés avant la
+// SC-006, FR-013 (006), R8 ; SC-003 (009) ; 011 T003 : les liens de partage v1 à v9, figés avant la
 // publication de la version suivante (v5 et v6 : produits après coup, identiques à ceux du code de
 // leur commit de publication), sont rejoués par le chemin réel (`loadResults` : version choisie par
 // l'en-tête du fragment, jeu lu dans `public/data/versions/` sur le disque) et donnent le même
@@ -26,6 +26,7 @@ const VERSIONS = [
   { version: 6, themes: 18 },
   { version: 7, themes: 18 },
   { version: 8, themes: 18 },
+  { version: 9, themes: 18 },
 ] as const;
 
 afterEach(() => clearDatasetCache());
