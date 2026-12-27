@@ -100,7 +100,8 @@
         "duration": "Environ 10 minutes",
         "detail": "Plus de questions sur chaque sujet, pour un résultat plus détaillé."
       },
-      "questions": "{count, plural, one {# question} other {# questions}}"
+      "questions": "{count, plural, one {# question} other {# questions}}",
+      "ranked": "{ranked, plural, one {# candidat classé} other {# candidats classés}} sur {total}"
     },
     "questionCard": {
       "answerLegend": "Votre réponse",
@@ -530,6 +531,7 @@
     "mode": {
       "title": "Combien de temps avez-vous ?",
       "legend": "Longueur du questionnaire",
+      "rankedNote": "Ces nombres valent si vous répondez à toutes les questions. Un candidat est classé quand nous connaissons sa position sur assez de questions.",
       "back": "Revenir aux sujets",
       "continue": "Commencer le questionnaire"
     },
