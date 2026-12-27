@@ -29,13 +29,15 @@
     - url: https://www.vie-publique.fr/questions-reponses/297250-nationalite-francaise-le-droit-du-sol-en-quatre-questions
       title: "Nationalité française : le droit du sol en quatre questions"
       publisher: Vie-publique.fr
-      accessedAt: 2026-11-22
+      accessedAt: 2026-12-27
     - url: https://www.service-public.gouv.fr/particuliers/vosdroits/F295
       title: Nationalité française d'un enfant né en France de parents étrangers
       publisher: Service-Public.fr
       accessedAt: 2026-11-22
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: article-49-3
   label: article 49.3 de la Constitution
   forms:
@@ -46,9 +48,11 @@
     - url: https://www.vie-publique.fr/fiches/19494-le-recours-larticle-493-de-la-constitution
       title: "Le recours à l'article 49.3 de la Constitution : dans quels cas ?"
       publisher: Vie-publique.fr
-      accessedAt: 2026-11-22
-  status: draft
+      accessedAt: 2026-12-27
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: referendum-initiative-partagee
   label: référendum d'initiative partagée (RIP)
   forms:
@@ -221,9 +225,11 @@
     - url: https://www.vie-publique.fr/questions-reponses/284126-armee-dissuasion-nucleaire-europe-de-la-defense-en-10-questions
       title: Armée, dissuasion nucléaire, Europe de la défense... L'essentiel en 10 questions-réponses
       publisher: Vie-publique.fr
-      accessedAt: 2026-11-22
-  status: draft
+      accessedAt: 2026-12-27
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: peines-minimales
   label: peines minimales (peines planchers)
   forms:
@@ -248,9 +254,11 @@
     - url: https://www.vie-publique.fr/eclairage/297540-comparution-immediate-procedure-penale-rapide-justice-expeditive
       title: "Comparution immédiate : une procédure pénale de plus en plus utilisée"
       publisher: Vie-publique.fr
-      accessedAt: 2026-11-22
-  status: draft
+      accessedAt: 2026-12-27
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: espace-schengen
   label: espace Schengen
   forms:
@@ -479,14 +487,16 @@
   forms:
     - PIB
     - produit intérieur brut
-  definition: "Valeur de tout ce qui est produit dans le pays pendant une période, en général un an. Il sert à mesurer la taille de l'économie."
+  definition: "Valeur des richesses créées dans le pays pendant une période, en général un an. Il sert à mesurer la taille de l'économie."
   sources:
     - url: https://www.insee.fr/fr/metadonnees/definition/c1365
       title: Produit intérieur brut
       publisher: Insee
-      accessedAt: 2026-11-22
-  status: draft
+      accessedAt: 2026-12-27
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: zone-faibles-emissions
   label: zone à faibles émissions (ZFE)
   forms:
@@ -507,30 +517,30 @@
   label: artificialisation des sols
   forms:
     - artificialisation des sols
-  definition: "Transformation d'un sol naturel, agricole ou forestier, par exemple par des constructions ou des routes, qui l'empêche durablement d'absorber l'eau, de stocker du carbone ou de faire pousser des plantes."
+  definition: "Transformation d'un sol naturel, agricole ou forestier, par exemple par des constructions ou des routes, qui réduit durablement sa capacité à absorber l'eau, à stocker du carbone ou à faire pousser des plantes."
   sources:
     - url: https://www.ecologie.gouv.fr/politiques-publiques/artificialisation-sols
       title: Artificialisation des sols
       publisher: Ministère de la Transition écologique
-      accessedAt: 2026-11-22
-  status: draft
+      accessedAt: 2026-12-27
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: aide-publique-developpement
   label: aide publique au développement (APD)
   forms:
     - aide publique au développement
   definition: "Argent que la France donne, ou prête à un taux avantageux, pour aider des pays en développement. L'ONU demande aux pays riches d'y consacrer 0,7 % de leur revenu national chaque année."
   sources:
-    - url: https://www.senat.fr/rap/l23-128-34/l23-128-341.html
-      title: "Projet de loi de finances pour 2024 : Aide publique au développement"
-      publisher: Sénat
-      accessedAt: 2026-11-26
-    - url: https://www.diplomatie.gouv.fr/fr/le-ministere-en-action/contribuer-a-une-mondialisation-durable-et-equilibree/lutter-contre-les-inegalites-mondiales
-      title: Lutter contre les inégalités mondiales
-      publisher: France Diplomatie
-      accessedAt: 2026-11-22
-  status: draft
+    - url: https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L15B1057.html
+      title: Rapport d'information n° 1057 sur l'aide publique au développement
+      publisher: Assemblée nationale
+      accessedAt: 2026-12-27
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: prestations-sociales-non-contributives
   label: prestations sociales non contributives
   forms:
@@ -545,8 +555,10 @@
       title: Minima sociaux
       publisher: Insee
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: cotisations-sociales
   label: cotisations sociales
   forms:
@@ -561,8 +573,10 @@
       title: Qu'est-ce que la protection sociale ?
       publisher: Vie-publique.fr
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: allegements-cotisations-sociales
   label: allègements de cotisations sociales
   forms:
@@ -577,8 +591,10 @@
       title: Maîtriser la dynamique des allègements généraux de cotisations sociales
       publisher: Cour des comptes
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: prelevements-obligatoires
   label: prélèvements obligatoires
   forms:
@@ -589,8 +605,10 @@
       title: Que sont les prélèvements obligatoires ?
       publisher: Vie-publique.fr
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: impots-de-production
   label: impôts de production
   forms:
@@ -605,20 +623,24 @@
       title: Impôts sur la production et les importations
       publisher: Insee
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: benefices-exceptionnels
   label: bénéfices exceptionnels
   forms:
     - bénéfices exceptionnels
-  definition: "Bénéfices bien supérieurs à la normale, dus à un évènement extérieur à l'entreprise, comme une flambée des prix. Il n'en existe pas de définition unique."
+  definition: "Bénéfices supérieurs à la normale, le plus souvent dus à un évènement extérieur à l'entreprise, comme une flambée des prix. Il n'en existe pas de définition unique."
   sources:
     - url: https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L16B0807.html
       title: Rapport n° 807 sur la proposition de loi portant création d'une contribution additionnelle sur les bénéfices exceptionnels des grandes entreprises
       publisher: Assemblée nationale
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: retraite-par-capitalisation
   label: retraite par capitalisation
   forms:
@@ -626,11 +648,13 @@
   definition: "Retraite que chacun finance en épargnant pour lui-même. Elle diffère de la répartition, où les cotisations des actifs servent tout de suite à payer les pensions des retraités."
   sources:
     - url: https://www.vie-publique.fr/fiches/37942-les-retraites-supplementaires-par-capitalisation-un-etage-facultatif
-      title: "Les retraites supplémentaires par capitalisation : un étage facultatif"
+      title: Qu'est-ce que la retraite par capitalisation ?
       publisher: Vie-publique.fr
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: revenu-national-brut
   label: revenu national brut
   forms:
@@ -641,8 +665,10 @@
       title: Solde des revenus primaires bruts
       publisher: Insee
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: referendum-texte-de-loi
   label: référendum sur un texte de loi
   forms:
@@ -653,8 +679,10 @@
       title: Texte intégral de la Constitution du 4 octobre 1958 en vigueur
       publisher: Conseil constitutionnel
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: agences-operateurs-etat
   label: agences et opérateurs de l'État
   forms:
@@ -669,8 +697,10 @@
       title: "Agencification : une méthodologie repensée pour une action publique renforcée"
       publisher: Sénat
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: commandement-integre-otan
   label: commandement intégré de l'OTAN
   forms:
@@ -685,8 +715,10 @@
       title: "L'Alliance atlantique : le cadre de sécurité UE-OTAN"
       publisher: France Diplomatie
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: marche-europeen-electricite
   label: marché européen de l'électricité
   forms:
@@ -701,8 +733,10 @@
       title: L'essentiel sur le rapport d'information sur le marché européen de l'électricité
       publisher: Sénat
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: epr2
   label: EPR2
   forms:
@@ -713,8 +747,10 @@
       title: "Construction de réacteurs EPR2 : quel coût, quels risques ?"
       publisher: Vie-publique.fr
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: petits-reacteurs-modulaires
   label: petits réacteurs nucléaires modulaires (SMR)
   forms:
@@ -725,8 +761,10 @@
       title: Small modular reactors explained
       publisher: Commission européenne
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: metiers-en-tension
   label: métiers en tension
   forms:
@@ -737,8 +775,10 @@
       title: "Qu'est-ce que la régularisation d'un étranger par le travail ?"
       publisher: Service-Public.fr
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: concession-autoroutiere
   label: concession autoroutière
   forms:
@@ -753,8 +793,10 @@
       title: Les péages et autoroutes en France
       publisher: Ministère de la Transition écologique
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: signes-religieux-ostensibles
   label: signes religieux ostensibles
   forms:
@@ -765,8 +807,10 @@
       title: "La laïcité et l'enseignement"
       publisher: Conseil constitutionnel
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
 - id: peines-alternatives
   label: peines alternatives
   forms:
@@ -777,5 +821,7 @@
       title: "Les peines"
       publisher: Ministère de la Justice
       accessedAt: 2026-12-27
-  status: draft
+  status: reviewed
   author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-27
