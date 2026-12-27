@@ -59,6 +59,6 @@ La liste est accompagnée du nombre de questions où les deux positions sont con
 | État | Porté par | Durée |
 |---|---|---|
 | Sujet visé dans la fiche | `history.state`, champ facultatif de `ViewState` | entrée d'historique |
-| Résumé ouvert sur téléphone | état React du composant | page |
+| Résumés ouverts sur téléphone | état React de `ResultsApp`, par candidat | page ; remis à zéro quand le lien change |
 | Paire de candidats choisie | état React de `ResultsApp` | page ; remise à zéro quand le lien change |
 | Sources de tous les candidats | cache de `loadDetail` : `idle`, `loading`, `ready`, `error` | page |
