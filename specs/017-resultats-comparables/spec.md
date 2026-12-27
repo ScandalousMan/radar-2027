@@ -21,7 +21,7 @@ Un candidat est classé si sa position est connue sur au moins 60 % des question
 
 Sans second classement, la réponse tient en trois points :
 
-1. **Trouver les positions manquantes.** La v9 fait passer la médiane du mode complet à 12.
+1. **Trouver les positions manquantes.** La v9 fera passer la médiane du mode complet de 10 à 12.
 2. **Prévenir** du nombre de candidats classés avant le choix du mode (016, FR-010).
 3. **Ne plus faire disparaître les candidats non classés** : leur fiche montre ce que l'on sait, sujet par sujet, sans rang ni pourcentage global.
 
@@ -157,6 +157,6 @@ En tant que répondant, je suis averti quand l'écart est trop faible pour que l
 ## Assumptions
 
 - Le seuil de 60 % reste inchangé (décision de la 009).
-- La v9 est publiée séparément ; cette spec n'en dépend pas.
+- La v9 est publiée après la livraison de la 016 et de la 017 (décision du propriétaire, 2026-12-27). Cette spec se développe et se teste sur la v8.
 - Les mesures viennent de répondants simulés ; les parts varieront avec les vraies réponses.
 - La maquette du résumé est sur la page de validation du 2026-12-26.

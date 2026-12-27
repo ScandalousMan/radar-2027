@@ -31,7 +31,7 @@ Décisions du propriétaire (2026-12-26 et 2026-12-27) :
 
 Ordre proposé : 016, puis 017, puis 018. Chaque spec est livrable seule.
 
-**Sans attendre ces specs** : une publication à blanc de la v9 avec les positions déjà relues (2026-12-24, minimum de couverture 8) fait passer le mode complet de 10 à 12 candidats classés à la médiane. Édouard Philippe et Raphaël Glucksmann, à qui il manquait une position chacun en v8, franchissent le seuil.
+**Version de données** (décision du propriétaire, 2026-12-27) : la v9 est publiée une fois la 016 et la 017 livrées, pas avant. Elle est préparée dans la PR #84. Avec les positions déjà relues, elle fait passer le mode complet de 10 à 12 candidats classés à la médiane : Édouard Philippe et Raphaël Glucksmann, à qui il manquait une position chacun en v8, franchissent le seuil.
 
 ## Contexte
 
@@ -206,7 +206,7 @@ En tant que visiteur, je comprends chaque phrase du site à la première lecture
 - **SC-003**: 100 % des termes de l'inventaire sont définis ou écartés avec un motif ; les deux termes cités par les utilisateurs sont définis.
 - **SC-004**: 100 % des liens de test des versions publiées donnent les mêmes scores et les mêmes rangs qu'avant.
 - **SC-006**: Sur un énoncé avec un terme défini, au moins 4 personnes sur 5 disent, sans aide, que l'on peut l'ouvrir.
-- **SC-007**: 100 % des textes retenus dans [textes.md](textes.md) sont en ligne : l'interface et le glossaire avec cette spec, les règles de neutralité, les niveaux de preuve et la question 171 avec la version de données qui suit la v9. Aucune tournure interdite par la charte ne reste dans les textes d'interface.
+- **SC-007**: 100 % des textes retenus dans [textes.md](textes.md) sont en ligne : l'interface et le glossaire avec cette spec, les règles de neutralité, les niveaux de preuve et la question 171 avec la v9, publiée après la 016 et la 017. Aucune tournure interdite par la charte ne reste dans les textes d'interface.
 - **SC-005**: Les nombres affichés sur l'écran du mode sont égaux à ceux du rapport de couverture de la version, pour chaque combinaison de trois sujets.
 
 ## Assumptions

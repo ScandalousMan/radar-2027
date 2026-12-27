@@ -104,9 +104,11 @@ e2e/                                 # libellés adaptés, écran du mode, terme
 | C | Recherche et rédaction du second lot du glossaire, un agent par groupe de termes | données | A, B |
 | D | Nombre de candidats classés et sens de l'échelle | code | C |
 | E | Relecture du glossaire par un agent différent de l'auteur, puis publication | données | D |
-| F | Textes figés dans le jeu publié (R8) | données, prochaine version | après la v9 |
+| F | Textes figés dans le jeu publié et question 171 (R8) | données, dans la v9 (PR #84) | après la livraison de la 016 et de la 017 |
 
 D attend A, car les deux modifient `fr.json`. Modèles, outils et consignes des agents : [organisation](../../docs/organisation-016-018.md).
+
+Tous les lots de code se développent et se testent sur la **v8**, version en ligne. Aucun texte ni test ne doit écrire en dur un nombre propre à une version. Le lot F ne bloque pas la livraison de la 016.
 
 ## Risques
 

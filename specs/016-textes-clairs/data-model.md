@@ -10,8 +10,8 @@ Source : [textes.md](textes.md). Champs : numéro, clé, origine (accepté, gard
 |---|---|---|
 | clé de `fr.json` | `src/i18n/messages/fr.json` | lot A |
 | `glossaire:<id>` | `data/corpus/glossaire.yaml` | lots C et E |
-| `gouvernance:<id>` | `data/corpus/governance.yaml`, copié dans `main.json` | prochaine version |
-| `question:<id>` | nouvelle question de `data/corpus/questions/` | prochaine version, avec 018 |
+| `gouvernance:<id>` | `data/corpus/governance.yaml`, copié dans `main.json` | v9, après 016 et 017 |
+| `question:<id>` | nouvelle question de `data/corpus/questions/` | v9 si ses positions sont relues, sinon version suivante |
 
 Règles : mêmes variables ICU que le texte actuel ; « gardé » ne modifie rien.
 

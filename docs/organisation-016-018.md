@@ -27,11 +27,25 @@ L'auteur d'un contenu n'en est jamais le relecteur. Le relecteur reçoit le text
 | 2 | 018-D Bibliothèque d'illustrations et six formes d'infographie en Storybook | général, Opus, skill `dataviz` | édition, navigateur | données | maquette validée |
 | 3 | 017-B Affichage du résumé et des désaccords | général, Opus | interface, Storybook, parcours | cœur métier | 017-A, 016-B |
 | 3 | 018-E Rédiger les 13 explications | Opus | écriture | code | 018-C |
+| 4 | V9 Publication de la version 9 des données (détail plus bas) | général, Sonnet | données, tests | code | 016 et 017 livrées, 016-D |
 | 4 | 018-F Relecture « partisan » et relecture « opposant » | deux agents Opus séparés | lecture, web | le texte lui-même | 018-E |
 | 4 | 018-G Modale « En savoir plus » | général, Opus | interface, parcours | données | 018-D |
 | 5 | Relecture extérieure, test avec cinq personnes | propriétaire | site de prévisualisation | | 018-F, 018-G |
 
 016-A, 017-B et 018-G modifient tous le fichier de messages : ils ne tournent jamais en même temps.
+
+## Publication de la v9
+
+La v9 attend la **livraison de la 016 et de la 017** (décision du propriétaire, 2026-12-27). Jusque-là, la v8 reste en ligne, la [PR #84](https://github.com/ScandalousMan/radar-2027/pull/84) reste en brouillon et aucun lot ne lance `pnpm data:publish`. Le glossaire est hors versions : il se publie avec la 016.
+
+Le moment venu, sur la branche `publication-v9` :
+
+1. Mettre la branche à jour avec `main`, sans reprendre les fichiers générés de la v9 (jeu, registre, rapport de couverture, liens de rejeu).
+2. Appliquer les textes 154 à 160 dans `governance.yaml`. Remplacer la question sur le champ du référendum par la 171 si ses positions sont relues, après avoir chiffré l'effet sur le nombre de candidats classés.
+3. Garder ce qui est déjà préparé : question sur les réductions de peine retirée, deux questions et 38 positions ajoutées.
+4. Retirer l'entrée v9 du journal, lancer `pnpm data:core report`, puis `pnpm data:publish --next --min-coverage 8`.
+5. Régénérer les liens de rejeu, réécrire l'entrée du journal avec les chiffres et la date du jour, corriger `docs/soft-launch.md` si le nombre de questions change.
+6. Lancer tous les contrôles, puis sortir la PR du brouillon.
 
 ## Consigne commune à chaque sous-agent
 

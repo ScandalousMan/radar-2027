@@ -42,11 +42,11 @@
 
 ## R6. Glossaire, second lot
 
-**Decision** : suivre le circuit de 009. Inventaire des termes sur les énoncés de la v9, recherche par groupes de huit termes, rédaction en `draft`, relecture par un agent différent, puis `pnpm data:glossary`. Les sept définitions réécrites passent par la même relecture.
+**Decision** : suivre le circuit de 009. Inventaire des termes sur les énoncés de la v8 en ligne, plus les deux questions ajoutées par la v9 et la question 171, recherche par groupes de huit termes, rédaction en `draft`, relecture par un agent différent, puis `pnpm data:glossary`. Les sept définitions réécrites passent par la même relecture.
 
 **Rationale** : le glossaire est hors versions, donc publiable seul. Le fichier publié a de la place : la limite est de 30 Kio.
 
-**Points d'attention** : « réductions automatiques de peine » sort de la liste, car la question est retirée en v9. « Prestations sociales non contributives » et « référendum » sur un texte de loi passent en premier : ce sont les deux termes cités par les testeurs. Sources déjà repérées : article 11 de la Constitution (Conseil constitutionnel) et définition des minima sociaux (Insee).
+**Points d'attention** : « réductions automatiques de peine » sort de la liste, car la question sera retirée en v9. « Prestations sociales non contributives » et « référendum » sur un texte de loi passent en premier : ce sont les deux termes cités par les testeurs. Sources déjà repérées : article 11 de la Constitution (Conseil constitutionnel) et définition des minima sociaux (Insee).
 
 ## R7. Vérification des mots et tournures
 
@@ -58,11 +58,11 @@
 
 ## R8. Textes figés dans le jeu publié
 
-**Decision** : les textes 154 à 160 et la question 171 ne peuvent pas être appliqués dans `fr.json`. Les premiers viennent de `governance.yaml` et la seconde de la banque de questions, tous deux copiés dans `main.json`. Ils entrent dans la version qui suit la v9, avec la relecture des positions pour la 171 (018, FR-019 et FR-020).
+**Decision** : les textes 154 à 160 et la question 171 ne peuvent pas être appliqués dans `fr.json`. Les premiers viennent de `governance.yaml` et la seconde de la banque de questions, tous deux copiés dans `main.json`. Ils entrent dans la v9, avec la relecture des positions pour la 171 (018, FR-019 et FR-020).
 
-**Rationale** : une version publiée ne se modifie pas. Attendre évite de publier une version pour quelques phrases.
+**Rationale** : une version publiée ne se modifie pas. La v9 n'est pas encore publiée : le propriétaire a choisi d'attendre la livraison de la 016 et de la 017, ce qui permet d'y réunir tous ces changements. Si les positions de la 171 ne sont pas relues à temps, la question actuelle reste et la 171 attend la version suivante.
 
-**Conséquence** : SC-007 est atteint en deux temps, interface puis prochaine version.
+**Conséquence** : SC-007 est atteint en deux temps : l'interface et le glossaire avec la 016, le reste avec la v9.
 
 ## R9. Sens de l'échelle sur la page de résultats
 
