@@ -23,8 +23,9 @@ import { crossView, placeSheet, placeView } from '@/lib/results/place';
 import { initialPlaceSelection, placeSelectionReducer, refusalOf } from '@/lib/results/place-selection';
 import { canShareNatively, copyLink, shareNatively } from '@/lib/results/share';
 import { MAX_COMPARED, MIN_COMPARED, OTHERS_KEY, RANKING_RADAR_COUNT, type PageState, type PlaceAction, type PlaceSelection, type ReadyData, type ViewState } from '@/lib/results/types';
-import { candidateSheet, comparisonDetail, comparisonView, exemplarityView, radarView, resultsView } from '@/lib/results/view-model';
+import { candidateSheet, comparisonDetail, comparisonView, differencesView, exemplarityView, radarView, resultsView } from '@/lib/results/view-model';
 import { Button, buttonClassName } from '@/ui/Button';
+import { CandidateDifferences } from '@/ui/CandidateDifferences';
 import { CandidatePlace } from '@/ui/CandidatePlace';
 import { ComparisonDetail } from '@/ui/ComparisonDetail';
 import { ComparisonTable } from '@/ui/ComparisonTable';
@@ -102,8 +103,12 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   const [selected, setSelected] = useState<string[]>([]);
   const [announcement, setAnnouncement] = useState('');
   const [detail, setDetail] = useState<DetailState | null>(null);
-  /** Fichiers de détail de la comparaison, par `version/candidat`, demandés au premier dépliage. */
-  const [compareDetails, setCompareDetails] = useState<Readonly<Record<string, DetailState>>>({});
+  /** Paire choisie dans « Ce qui sépare deux candidats » (017) : `null`, les deux premiers. */
+  const [pair, setPair] = useState<readonly [string, string] | null>(null);
+  /** Sources de tous les candidats demandées, à l'approche de cette section (017, R9). */
+  const [allWanted, setAllWanted] = useState(false);
+  /** Fichiers de détail de la comparaison et des écarts, par `version/candidat`. */
+  const [loadedDetails, setLoadedDetails] = useState<Readonly<Record<string, DetailState>>>({});
   const [compareWanted, setCompareWanted] = useState(false);
   const [pendingDraft, setPendingDraft] = useState<Draft | null>(null);
   const [storageNotice, setStorageNotice] = useState(false);
@@ -145,6 +150,8 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
       setVerdict(null);
       setPlaceChoice(null);
       setExpanded(new Set());
+      setPair(null);
+      setAllWanted(false);
       lastOpened.current = null;
       setPage({ status: 'loading' });
       setAttempt((a) => a + 1);
@@ -239,7 +246,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
     let cancelled = false;
     for (const id of view.candidateIds) {
       const key = `${data.bank.version}/${id}`;
-      const done = (entry: Omit<DetailState, 'key'>) => !cancelled && setCompareDetails((all) => ({ ...all, [key]: { key, ...entry } }));
+      const done = (entry: Omit<DetailState, 'key'>) => !cancelled && setLoadedDetails((all) => ({ ...all, [key]: { key, ...entry } }));
       // `loadDetail` garde en cache : un candidat déjà lu ne repart pas sur le réseau.
       loadDetail(data.bank.version, id, fetcher).then(
         (value) => done({ status: 'ready', detail: value }),
@@ -252,6 +259,26 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
     // `view.candidateIds` est contenu dans `compareKey`.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [compareKey, fetcher]);
+
+  /**
+   * Citations et sources de **tous** les candidats, dans l'ordre du jeu (017, R9). Ne demander que
+   * ceux de la paire écrirait les premiers candidats de la personne dans les journaux de l'hébergeur.
+   * Les fichiers déjà lus ne repartent pas sur le réseau : un nouvel appel relance ceux en échec.
+   */
+  const loadAllDetails = useCallback(() => {
+    if (!data) return;
+    const { version, candidates } = data.bank;
+    setAllWanted(true);
+    setLoadedDetails((all) => Object.fromEntries(Object.entries(all).filter(([, entry]) => entry.status !== 'error')));
+    for (const { id } of candidates) {
+      const key = `${version}/${id}`;
+      const done = (entry: Omit<DetailState, 'key'>) => setLoadedDetails((all) => ({ ...all, [key]: { key, ...entry } }));
+      loadDetail(version, id, fetcher).then(
+        (value) => done({ status: 'ready', detail: value }),
+        () => done({ status: 'error', detail: null }),
+      );
+    }
+  }, [data, fetcher]);
 
   const openView = useCallback((next: ViewState) => {
     if (next.view === 'candidate') lastOpened.current = next;
@@ -281,6 +308,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   }, []);
 
   const results = useMemo(() => (data ? resultsView(data) : null), [data]);
+  const differences = useMemo(() => (data ? differencesView(data, pair) : null), [data, pair]);
   const nameOf = useCallback((id: string) => (data ? [...data.board.ranked, ...data.board.insufficient].find((s) => s.candidate.id === id)?.candidate.name ?? id : id), [data]);
 
   const toggleCompare = useCallback(
@@ -401,6 +429,16 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
     );
     return { ...evidence, reportHref: links.github, reportEmailHref: links.email };
   };
+
+  /** Question comparée, avec la preuve de chaque position dès que son fichier est lu. */
+  const withSources = <C extends { candidateId: string; name: string; position: ScaleValue | null }, Q extends { questionId: string; text: string; cells: readonly C[] }>(ready: ReadyData, q: Q & { cells: readonly C[] }) => ({
+    ...q,
+    cells: q.cells.map((cell) => {
+      const loaded = loadedDetails[`${ready.bank.version}/${cell.candidateId}`];
+      const detailState = loaded?.status ?? 'loading';
+      return { ...cell, detailState, ...positionExtras(ready, loaded?.detail ?? null, detailState, cell, { questionId: q.questionId, text: q.text, position: cell.position }) };
+    }),
+  });
 
   // États sans résultat : aucun nom, pourcentage ni sujet clé (SC-005).
   if (page.status === 'loading') {
@@ -658,14 +696,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
     const radar = radarView(ready, view.candidateIds);
     const groups = comparisonDetail(ready, view.candidateIds).map((group) => ({
       ...group,
-      questions: group.questions.map((q) => ({
-        ...q,
-        cells: q.cells.map((cell) => {
-          const loaded = compareDetails[`${ready.bank.version}/${cell.candidateId}`];
-          const detailState = loaded?.status ?? 'loading';
-          return { ...cell, detailState, ...positionExtras(ready, loaded?.detail ?? null, detailState, cell, { questionId: q.questionId, text: q.text, position: cell.position }) };
-        }),
-      })),
+      questions: group.questions.map((q) => withSources(ready, q)),
     }));
     return (
       <div className="flex flex-col gap-6">
@@ -727,6 +758,9 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   // Vue « classement ».
   if (!results) return null;
   const topIds = results.ranking.slice(0, RANKING_RADAR_COUNT).map((r) => r.candidateId);
+  // Un seul état pour tous les fichiers : l'échec d'un candidat hors de la paire compte aussi (R9).
+  const statuses = ready.bank.candidates.map((c) => loadedDetails[`${ready.bank.version}/${c.id}`]?.status ?? 'loading');
+  const allDetails = !allWanted ? 'idle' : statuses.includes('loading') ? 'loading' : statuses.includes('error') ? 'error' : 'ready';
   const radar = ready.state.mode === 'short' && topIds.length > 0 ? radarView(ready, topIds) : null;
   return (
     <div className="flex flex-col gap-8">
@@ -784,6 +818,18 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
         onExpandedChange={changeExpanded}
         onOpenSubject={openSubject}
       />
+      {differences ? (
+        <CandidateDifferences
+          options={differences.options}
+          pair={differences.pair}
+          onPairChange={setPair}
+          questions={differences.questions.map((q) => withSources(ready, q))}
+          state={differences.state}
+          detailState={allDetails}
+          onNear={loadAllDetails}
+          onRetry={loadAllDetails}
+        />
+      ) : null}
       {radar ? (
         <section aria-labelledby="radar-title" className="flex flex-col gap-3">
           <h2 id="radar-title" className="text-xl font-semibold">

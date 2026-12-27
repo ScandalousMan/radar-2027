@@ -61,7 +61,9 @@ export function loadMain(version: number, fetcher: Fetcher = fetch): Promise<Mai
 
 /**
  * Fichier de détail d'un candidat (citations, sources) d'une version, chargé à l'ouverture de sa
- * fiche seulement (FR-042) ; immuable, mémoïsé par (version, identifiant), échec non mémorisé.
+ * fiche ou d'une comparaison (FR-042). Seule exception : à l'approche de « Ce qui sépare deux candidats »,
+ * les fichiers de **tous** les candidats sont demandés, dans l'ordre du jeu, pour ne pas révéler les
+ * premiers du classement (017, R9). Immuable, mémoïsé par (version, identifiant), échec non mémorisé.
  */
 export function loadDetail(version: number, candidateId: string, fetcher: Fetcher = fetch): Promise<CandidateDetail> {
   if (!Number.isInteger(version) || version < 1 || !CANDIDATE_ID.test(candidateId)) {

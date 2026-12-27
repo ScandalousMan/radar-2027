@@ -181,6 +181,18 @@ export type ComparisonDetailView = readonly {
   }[];
 }[];
 
+/** Ce qui sépare deux candidats classés (017, R8) : aucune mention d'accord ni de gagnant. */
+export type DifferencesView = {
+  /** Candidats classés, dans l'ordre du classement. */
+  readonly options: readonly { readonly id: string; readonly name: string }[];
+  readonly pair: readonly [string, string];
+  /** `same` : positions toutes identiques ; `nothing-shared` : jamais les deux positions connues. */
+  readonly state: 'gaps' | 'same' | 'nothing-shared';
+  readonly questions: readonly (Pick<QuestionRow, 'questionId' | 'text' | 'answer'> & {
+    readonly cells: readonly (Pick<ComparisonColumn, 'candidateId' | 'name' | 'slot'> & Pick<QuestionRow, 'position' | 'evidence'>)[];
+  })[];
+};
+
 /** Vue affichée, portée par `history.state.radarResults` (R1). */
 export type ViewState =
   | { readonly view: 'ranking' }

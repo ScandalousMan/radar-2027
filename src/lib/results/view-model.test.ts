@@ -2,12 +2,12 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { bankFromDataset, candidateSummary, EXAMPLE_A, EXAMPLE_B, selectionSize, selectQuestions, subjectScores, unrankedReason, type CandidateScore, type MainDataset, type Mode, type ScoreExample } from '@/core';
+import { bankFromDataset, candidateSummary, EXAMPLE_A, EXAMPLE_B, positionGaps, selectionSize, selectQuestions, subjectScores, unrankedReason, type CandidateScore, type MainDataset, type Mode, type ScoreExample } from '@/core';
 import { syntheticDatasetRules45 } from '@/core/bank/fixtures';
 import { questionnaireBankFrom } from '@/lib/questionnaire/bank-view';
 import { exemplarityReady, fakeBoard, readyFrom, SYNTH_PRIORITIES, syntheticReady } from './fixtures';
 import { OTHERS_KEY, type ReadyData, type SummaryRow } from './types';
-import { candidateSheet, comparisonDetail, comparisonView, exemplarityView, orderedThemeKeys, radarView, resultsView, shortDate } from './view-model';
+import { candidateSheet, comparisonDetail, comparisonView, differencesView, exemplarityView, orderedThemeKeys, radarView, resultsView, shortDate } from './view-model';
 
 const fromExample = (ex: ScoreExample) => readyFrom(ex.bank, ex.selection, ex.state);
 
@@ -338,6 +338,66 @@ describe.each(RESULTS)('résumé et fiche par sujet (017) : %s', (_name, data) =
     const { others } = candidateSheet(data, scores[0]!.candidate.id)!;
     const expected = data.state.mode === 'short' ? data.bank.themes.filter((t) => !priority.has(t.index)).map((t) => t.id) : [];
     expect(others.map((r) => r.key)).toEqual(expected);
+  });
+});
+
+describe.each(RESULTS)('ce qui sépare deux candidats (017) : %s', (_name, data) => {
+  const { ranked } = data.board;
+  const priority = new Set(data.state.priorities.map((id) => data.bank.themeIndexById.get(id)!));
+
+  it('paire de départ : les deux premiers ; choix : les classés, dans l’ordre du classement', () => {
+    const view = differencesView(data)!;
+    expect(view.pair).toEqual([ranked[0]!.candidate.id, ranked[1]!.candidate.id]);
+    expect(view.options).toEqual(ranked.map((s) => ({ id: s.candidate.id, name: s.candidate.name })));
+  });
+
+  it('questions, réponse, positions et preuves du cœur pour toute paire, sans mention d’accord', () => {
+    for (const [a, b] of [[ranked[0]!, ranked[1]!], [ranked[1]!, ranked[0]!], [ranked.at(-1)!, ranked[0]!]] as const) {
+      const core = positionGaps(data.bank, priority, a, b);
+      const view = differencesView(data, [a.candidate.id, b.candidate.id])!;
+      expect(view.pair).toEqual([a.candidate.id, b.candidate.id]);
+      expect(view.state).toBe(core.gaps.length > 0 ? 'gaps' : core.shared > 0 ? 'same' : 'nothing-shared');
+      expect(view.questions.map((q) => [q.questionId, q.answer, q.cells.map((c) => c.position)])).toEqual(core.gaps.map((g) => [g.questionId, g.answer, [...g.positions]]));
+      for (const q of view.questions) {
+        expect(q.text).toBe(data.bank.questionById.get(q.questionId)!.text);
+        expect(q.cells.map((c) => [c.candidateId, c.name, c.slot])).toEqual([[a.candidate.id, a.candidate.name, 1], [b.candidate.id, b.candidate.name, 2]]);
+        for (const cell of q.cells) {
+          const row = candidateSheet(data, cell.candidateId)!.groups.flatMap((g) => g.questions).find((r) => r.questionId === q.questionId)!;
+          expect(cell.evidence).toBe(row.evidence);
+          expect(cell).not.toHaveProperty('agreement');
+        }
+      }
+    }
+  });
+});
+
+describe('ce qui sépare deux candidats (017) : cas limites', () => {
+  const base = syntheticReady('short', varied);
+  const [a, b] = [base.board.ranked[0]!, base.board.ranked[1]!];
+
+  it('ex æquo : les deux premiers dans l’ordre du classement ; positions identiques ⇒ `same`', () => {
+    const view = differencesView({ ...base, board: fakeBoard(base.board, [70, 70, 70]) })!;
+    expect(view).toMatchObject({ pair: ['k00', 'k01'], state: 'same', questions: [] });
+  });
+
+  it('moins de deux classés ⇒ `null`', () => {
+    for (const percents of [[], [70]]) expect(differencesView({ ...base, board: fakeBoard(base.board, percents) })).toBeNull();
+  });
+
+  it('non classés absents du choix ; paire invalide ⇒ les deux premiers', () => {
+    const board = { ...base.board, ranked: [a, b], insufficient: [{ ...base.board.ranked[2]!, status: 'insufficient-data' as const, rank: null }] };
+    const unranked = board.insufficient[0]!.candidate.id;
+    const start = [a.candidate.id, b.candidate.id];
+    expect(differencesView({ ...base, board })!.options.map((o) => o.id)).toEqual(start);
+    for (const pair of [[a.candidate.id, unranked], ['inconnu', b.candidate.id], [a.candidate.id, a.candidate.id]] as const) expect(differencesView({ ...base, board }, pair)!.pair).toEqual(start);
+  });
+
+  it('jamais les deux positions connues ⇒ `nothing-shared`', () => {
+    const hide = (score: CandidateScore, parity: number): CandidateScore => ({
+      ...score,
+      questions: score.questions.map((q, i) => (i % 2 === parity ? { questionId: q.questionId, answer: q.answer, candidatePosition: null } : q)) as CandidateScore['questions'],
+    });
+    expect(differencesView({ ...base, board: { ...base.board, ranked: [hide(a, 0), hide(b, 1)] } })).toMatchObject({ state: 'nothing-shared', questions: [] });
   });
 });
 
