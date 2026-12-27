@@ -46,6 +46,22 @@ for (const colorScheme of ['light', 'dark'] as const) {
       await check(page);
     });
 
+    test('ce qui sépare deux candidats : sources lues, puis en échec, à 320 px (017)', async ({ page }) => {
+      await page.setViewportSize({ width: 320, height: 720 });
+      const href = linkFor(stateFor('short', FOUR, cycle));
+      const section = page.locator('[data-differences]');
+      await page.goto(href);
+      await section.scrollIntoViewIfNeeded();
+      await expect(section).toContainText('Citation de');
+      await expect(section.getByText(msg('results.candidate.detailLoading'))).toHaveCount(0);
+      await check(page);
+      await page.route('**/data/versions/*/candidates/*.json', (route) => route.abort());
+      await page.reload();
+      await section.scrollIntoViewIfNeeded();
+      await expect(section).toContainText(msg('results.differences.error'));
+      await check(page);
+    });
+
     test('sujets, mode, questionnaire, fin, résultats', async ({ page }) => {
       test.setTimeout(90_000);
       await page.goto('/questionnaire');

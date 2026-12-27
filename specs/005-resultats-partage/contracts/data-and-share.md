@@ -19,7 +19,12 @@ inséré tel quel après vérification `^[a-z0-9-]+$`.
 | `GET /data/versions.json` | chargement |
 | `GET /data/versions/<v>/main.json` | chargement (version du lien) |
 | `GET /data/versions/<current>/main.json` | chargement, seulement si `v < current` (R4) |
-| `GET /data/versions/<v>/candidates/<id>.json` | ouverture de la fiche `<id>` (R5) |
+| `GET /data/versions/<v>/candidates/<id>.json` | ouverture de la fiche `<id>` (R5) ; premier thème déplié d'une comparaison, pour les candidats comparés (012) ; approche de « Ce qui sépare deux candidats », pour **tous** les candidats de la version, dans l'ordre du jeu (017) |
+
+La section « Ce qui sépare deux candidats » compare d'abord les deux premiers du classement. Demander
+leurs seuls fichiers inscrirait ce résultat dans les journaux de l'hébergeur : elle demande donc toujours
+ceux de tous les candidats, et le bouton de rechargement tous ceux en échec
+([R9 de la 017](../../017-resultats-comparables/research.md)).
 
 Aucune requête ne porte de query string, d'en-tête ajouté ni de corps ; aucune ne contient la
 charge du fragment. Les liens vers les sources sont des navigations utilisateur en nouvel

@@ -8,6 +8,7 @@ import { answerToCode } from '../src/core/codec/bits';
 import { buildPayload } from '../src/core/codec/payload';
 import type { CandidateScore } from '../src/core/score/types';
 import { subjectScores } from '../src/core/score/themes';
+import { positionGaps } from '../src/core/summary/gaps';
 import { unrankedReason } from '../src/core/summary/reason';
 import { candidateSummary } from '../src/core/summary/summary';
 import type { Answer, Mode, ResultState } from '../src/core/types';
@@ -101,6 +102,28 @@ function expectedSummary(state: ResultState, score: CandidateScore) {
   const bank = bankOf(state.bankVersion);
   return candidateSummary(subjectScores(bank, new Set(state.priorities.map((id) => bank.themeIndexById.get(id)!)), score.questions));
 }
+
+/** Écarts attendus entre deux candidats, calculés par le cœur (017). */
+function expectedGaps(state: ResultState, a: CandidateScore, b: CandidateScore) {
+  const bank = bankOf(state.bankVersion);
+  return positionGaps(bank, new Set(state.priorities.map((id) => bank.themeIndexById.get(id)!)), a, b);
+}
+
+const differences = (page: Page) => page.locator('[data-differences]');
+const firstChoice = (page: Page) => differences(page).getByRole('combobox', { name: msg('results.differences.first') });
+const secondChoice = (page: Page) => differences(page).getByRole('combobox', { name: msg('results.differences.second') });
+
+/** Chemins des fichiers de sources demandés, dans l'ordre des requêtes. */
+function watchDetails(page: Page): string[] {
+  const requests: string[] = [];
+  page.on('request', (r) => {
+    if (r.url().includes('/candidates/')) requests.push(new URL(r.url()).pathname);
+  });
+  return requests;
+}
+const detailPath = (id: string, version = 1) => `/data/versions/${version}/candidates/${id}.json`;
+/** Un fichier par candidat de la version, dans l'ordre du jeu (017, R9). */
+const allDetailPaths = (version = 1) => bankOf(version).candidates.map((c) => detailPath(c.id, version));
 
 /** Sur téléphone, les autres sujets s'ouvrent d'un geste ; ailleurs, le bouton est absent. */
 async function expandSummary(item: Locator) {
@@ -651,6 +674,139 @@ test.describe('017 — candidats non classés', { tag: '@parcours' }, () => {
   }
 });
 
+test.describe('017 — ce qui sépare deux candidats', { tag: '@parcours' }, () => {
+  const POSITION = { [-2]: 'minus2', [-1]: 'minus1', 0: 'zero', 1: 'plus1', 2: 'plus2' } as const;
+
+  /** Titre, questions, réponse et positions affichés, comparés au cœur. */
+  async function expectDifferences(page: Page, state: ResultState, a: CandidateScore, b: CandidateScore) {
+    const { gaps } = expectedGaps(state, a, b);
+    const section = differences(page);
+    await expect(section.getByRole('heading', { level: 2 })).toHaveText(msg('results.differences.title', { a: a.candidate.name, b: b.candidate.name }));
+    await expect(firstChoice(page)).toHaveValue(a.candidate.id);
+    await expect(secondChoice(page)).toHaveValue(b.candidate.id);
+    const rows = section.locator('li[data-question]');
+    await expect(rows).toHaveCount(gaps.length);
+    expect(await rows.evaluateAll((lis) => lis.map((li) => li.getAttribute('data-question')))).toEqual(gaps.map((g) => g.questionId));
+    for (const [i, gap] of gaps.entries()) {
+      const row = rows.nth(i);
+      await expect(row.getByRole('heading', { level: 3 })).toHaveText(bankOf(state.bankVersion).questionById.get(gap.questionId)!.text);
+      await expect(row).toContainText(`${msg('ui.questionDetail.yourAnswer')} : ${LIKERT[gap.answer]}`);
+      for (const [j, score] of [a, b].entries()) await expect(row.locator(`[data-candidate="${score.candidate.id}"]`)).toContainText(msg(`ui.positionCard.value.${POSITION[gap.positions[j]!]}`));
+    }
+  }
+
+  /** Classé le mieux placé dont une position diffère de celles du premier : la banque fictive a des profils répétés. */
+  function apartFrom(state: ResultState, a: CandidateScore) {
+    const other = expectedBoard(state).ranked.find((s) => expectedGaps(state, a, s).gaps.length > 0);
+    expect(other, 'un classé a une position différente du premier').toBeTruthy();
+    return other!;
+  }
+
+  for (const mode of ['short', 'full'] as Mode[]) {
+    test(`${mode} : les deux premiers, puis une autre paire et un échange ; questions du cœur, positions et sources`, async ({ page }) => {
+      const state = stateFor(mode, FOUR, withSkips);
+      const { ranked } = expectedBoard(state);
+      const a = ranked[0]!;
+      const b = apartFrom(state, a);
+      const c = ranked.at(-1)!;
+      await openResults(page, state);
+      const url = page.url();
+      await expectDifferences(page, state, a, ranked[1]!);
+      await secondChoice(page).selectOption(b.candidate.id);
+      await expectDifferences(page, state, a, b);
+      await expect(firstChoice(page).getByRole('option')).toHaveText(ranked.map((s) => s.candidate.name));
+      await differences(page).scrollIntoViewIfNeeded();
+      await expect(differences(page).locator(`[data-candidate="${a.candidate.id}"] a[href^="https://exemple.invalid/"]`).first()).toHaveAttribute('href', new RegExp(`^https://exemple\\.invalid/${a.candidate.id}/`));
+      await expect(differences(page)).toContainText(`Citation de ${b.candidate.name}`);
+      await expect(differences(page).getByRole('link', { name: new RegExp(`${msg('ui.questionDetail.report')} · ${b.candidate.name}`) }).first()).toBeVisible();
+
+      await secondChoice(page).selectOption(c.candidate.id);
+      await expectDifferences(page, state, a, c);
+      // Le candidat déjà présent dans l'autre liste : les deux s'échangent.
+      await firstChoice(page).selectOption(c.candidate.id);
+      await expectDifferences(page, state, c, a);
+      expect(page.url()).toBe(url);
+      // Le choix est conservé après la lecture d'une fiche.
+      await rankingItems(page).first().locator('[data-open-candidate]').click();
+      await page.goBack();
+      await expect(firstChoice(page)).toHaveValue(c.candidate.id);
+      await expectNoHorizontalScroll(page);
+    });
+  }
+
+  test('mêmes positions : une phrase, aucune liste ; aucun classé : section absente', async ({ page }) => {
+    const state = stateFor('full', FIVE, withSkips);
+    const [a, b] = expectedBoard(state).ranked as [CandidateScore, CandidateScore];
+    expect(expectedGaps(state, a, b), 'les deux premiers ont les mêmes positions').toMatchObject({ gaps: [], shared: expect.any(Number) });
+    await openResults(page, state);
+    await expect(differences(page)).toContainText(msg('results.differences.same', { a: a.candidate.name, b: b.candidate.name }));
+    await expect(differences(page).locator('li[data-question]')).toHaveCount(0);
+
+    const none = stateFor('short', FOUR, (i) => (i < 3 ? 1 : 'unanswered'));
+    expect(expectedBoard(none).ranked).toHaveLength(0);
+    await page.goto(linkFor(none));
+    await expect(main(page).getByText(msg('results.ranking.noneTitle'))).toBeVisible();
+    await expect(differences(page)).toHaveCount(0);
+  });
+
+  test('échec des sources : positions affichées, message même hors de la paire, rechargement des seuls fichiers en échec', async ({ page }) => {
+    const state = stateFor('short', FOUR, cycle);
+    const { ranked } = expectedBoard(state);
+    const failing = [ranked[0]!.candidate.id, ranked.at(-1)!.candidate.id];
+    let broken = true;
+    await page.route('**/data/versions/*/candidates/*.json', (route) => (broken && failing.some((id) => route.request().url().endsWith(`/${id}.json`)) ? route.abort() : route.fallback()));
+    const requests = watchDetails(page);
+    await openResults(page, state);
+    await differences(page).scrollIntoViewIfNeeded();
+    const section = differences(page);
+    await expect(section).toContainText(msg('results.differences.error'));
+    await expectDifferences(page, state, ranked[0]!, ranked[1]!);
+    await expect(section).toContainText(msg('ui.questionDetail.error'));
+    // Aucun des deux n'est en échec : le message reste, sinon le rechargement désignerait la paire.
+    await firstChoice(page).selectOption(ranked[2]!.candidate.id);
+    await expect(section).toContainText(msg('results.differences.error'));
+    await firstChoice(page).selectOption(ranked[0]!.candidate.id);
+    requests.length = 0;
+    broken = false;
+    await section.getByRole('button', { name: msg('results.candidate.detailRetry') }).click();
+    await expect(section).not.toContainText(msg('results.differences.error'));
+    await expect(section).toContainText(`Citation de ${ranked[0]!.candidate.name}`);
+    expect(requests).toEqual(allDetailPaths().filter((p) => failing.some((id) => p === detailPath(id))));
+  });
+
+  test('320 px : listes et questions sans défilement horizontal', async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 720 });
+    const state = stateFor('full', FIVE, withSkips);
+    await openResults(page, state);
+    await secondChoice(page).selectOption(apartFrom(state, expectedBoard(state).ranked[0]!).candidate.id);
+    await differences(page).scrollIntoViewIfNeeded();
+    await expect(differences(page)).toContainText('Citation de');
+    await expect(firstChoice(page)).toBeVisible();
+    await expectNoHorizontalScroll(page);
+  });
+
+  test('requêtes : aucune en haut de page ; à l’approche, tous les candidats, dans le même ordre pour deux résultats', async ({ page }) => {
+    const states = [stateFor('short', FOUR, cycle), stateFor('short', THREE, (i) => cycle(i + 2))];
+    const tops = states.map((s) => expectedBoard(s).ranked.slice(0, 2).map((r) => r.candidate.id));
+    expect(tops[0], 'deux liens aux premiers candidats différents').not.toEqual(tops[1]);
+    const requests = watchDetails(page);
+    for (const state of states) {
+      requests.length = 0;
+      await page.goto('/');
+      await openResults(page, state);
+      await expect(differences(page)).toHaveCount(1);
+      await page.waitForLoadState('networkidle');
+      expect(requests).toEqual([]);
+      await differences(page).scrollIntoViewIfNeeded();
+      await expect.poll(() => requests.length).toBe(allDetailPaths().length);
+      await secondChoice(page).selectOption(apartFrom(state, expectedBoard(state).ranked[0]!).candidate.id);
+      await expect(differences(page)).toContainText('Citation de');
+      await expect(differences(page).getByText(msg('results.candidate.detailLoading'))).toHaveCount(0);
+      expect(requests).toEqual(allDetailPaths());
+    }
+  });
+});
+
 test.describe('012 US3 — signaler une erreur', { tag: '@parcours' }, () => {
   test('depuis la fiche : formulaire prérempli en 2 clics, sans donnée du parcours (SC-004)', async ({ page }) => {
     const state = stateFor('short', FOUR, cycle);
@@ -682,11 +838,8 @@ test.describe('012 US3 — signaler une erreur', { tag: '@parcours' }, () => {
 });
 
 test.describe('012 US3 — signaler depuis la comparaison', { tag: '@parcours' }, () => {
-  test('thème déplié : positions côte à côte, formulaire prérempli en 2 clics, détail chargé à ce moment (SC-004)', async ({ page }) => {
-    const detailRequests: string[] = [];
-    page.on('request', (r) => {
-      if (r.url().includes('/candidates/')) detailRequests.push(new URL(r.url()).pathname);
-    });
+  test('thème déplié : positions côte à côte, formulaire prérempli en 2 clics, sources des comparés ou de tous (SC-004)', async ({ page }) => {
+    const detailRequests = watchDetails(page);
     const state = stateFor('short', FOUR, cycle);
     await openResults(page, state);
     const fragment = new URL(page.url()).hash.slice(1);
@@ -694,7 +847,11 @@ test.describe('012 US3 — signaler depuis la comparaison', { tag: '@parcours' }
     for (const id of ids) await main(page).locator(`[data-compare-candidate="${id}"]`).click();
     await page.getByRole('button', { name: msg('results.compare.action', { count: 2 }) }).click();
     await expect(page.getByRole('heading', { level: 2, name: msg('results.compare.detailTitle') })).toBeVisible();
-    expect(detailRequests).toEqual([]);
+    // Atteindre « Comparer » peut faire passer près de « Ce qui sépare » : aucun candidat ou tous,
+    // jamais une partie, qui désignerait les premiers (017, R9).
+    await page.waitForLoadState('networkidle');
+    const before = [...detailRequests];
+    if (before.length > 0) expect(before).toEqual(allDetailPaths());
     // Clic 1 : le thème ; clic 2 : le lien.
     await main(page).locator('details[data-group] > summary').first().click();
     const row = main(page).locator('details[open] li[data-question]').filter({ has: page.getByRole('link', { name: new RegExp(msg('ui.questionDetail.report')) }) }).first();
@@ -704,7 +861,8 @@ test.describe('012 US3 — signaler depuis la comparaison', { tag: '@parcours' }
     expect(url.searchParams.get('question')).toBe(await row.getAttribute('data-question'));
     expect(url.searchParams.get('source')).toContain('https://exemple.invalid/');
     expect(url.href).not.toContain(fragment);
-    expect(detailRequests.sort()).toEqual(ids.map((id) => `/data/versions/1/candidates/${id}.json`).sort());
+    // Les fichiers déjà lus ne repartent pas ; sinon, ceux des deux candidats comparés.
+    expect(detailRequests.slice(before.length)).toEqual(before.length > 0 ? [] : ids.map((id) => detailPath(id)));
     await page.setViewportSize({ width: 320, height: 720 });
     await expectNoHorizontalScroll(page);
   });

@@ -643,6 +643,15 @@
       "intro": "Nous n’avons pas trouvé assez de positions publiques de ces candidats sur les questions auxquelles vous avez répondu.",
       "methodology": "Voir la règle dans la méthodologie"
     },
+    "differences": {
+      "title": "Ce qui sépare {a} et {b}",
+      "intro": "{count, plural, one {Voici la question} other {Voici les # questions}} où leurs positions sont les plus éloignées, parmi celles auxquelles vous avez répondu.",
+      "first": "Premier candidat",
+      "second": "Deuxième candidat",
+      "same": "{a} et {b} ont la même position sur toutes les questions que nous pouvons comparer.",
+      "nothingShared": "Nous ne connaissons pas à la fois la position de {a} et celle de {b} sur les questions auxquelles vous avez répondu.",
+      "error": "Certaines citations et sources ne se sont pas chargées. Les positions affichées sont correctes."
+    },
     "compare": {
       "detailTitle": "Détail par question",
       "detailIntro": "Ouvrez un sujet pour lire la position de chaque candidat et sa source. Vous pouvez aussi y signaler une erreur.",

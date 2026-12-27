@@ -2,7 +2,7 @@
 // FR-001, FR-002, FR-004, FR-007, FR-008, FR-011 à FR-019, FR-033 : le rang, l'ordre, la bande
 // et les pourcentages viennent tels quels du `Scoreboard` du cœur ; ce module trie pour
 // l'affichage, compte et traduit des identifiants, sans recalculer aucun score (principe III).
-import { candidateSummary, evidenceLevelFromCode, exemplarityReport, subjectScores, unrankedReason, type Answer, type BankExemplarity, type CandidateExemplarity, type CandidateScore, type DateWithPrecision, type PositionCell, type QuestionScore, type SubjectScore, type ThemeScore } from '@/core';
+import { candidateSummary, evidenceLevelFromCode, exemplarityReport, positionGaps, subjectScores, unrankedReason, type Answer, type BankExemplarity, type CandidateExemplarity, type CandidateScore, type DateWithPrecision, type PositionCell, type QuestionScore, type SubjectScore, type ThemeScore } from '@/core';
 import { agreementOf } from './agreement';
 import {
   MAX_COMPARED,
@@ -11,6 +11,7 @@ import {
   type CandidateSheet,
   type ComparisonDetailView,
   type ComparisonView,
+  type DifferencesView,
   type ExElementView,
   type ExemplarityView,
   type ExSourceView,
@@ -267,6 +268,35 @@ export function comparisonDetail(data: ReadyData, ids: readonly string[]): Compa
       }),
     })),
   }));
+}
+
+/**
+ * Questions qui séparent deux candidats classés (017, FR-008) : choix et ordre viennent du cœur.
+ * Sans paire, ou si elle n'est plus valable, les deux premiers du classement. `null` avec moins de deux classés.
+ */
+export function differencesView(data: ReadyData, pair?: readonly [string, string] | null): DifferencesView | null {
+  const { ranked } = data.board;
+  if (ranked.length < 2) return null;
+  const chosen = (pair ?? []).flatMap((id) => ranked.find((s) => s.candidate.id === id) ?? []);
+  const [a, b] = chosen.length === 2 && chosen[0] !== chosen[1] ? [chosen[0]!, chosen[1]!] : [ranked[0]!, ranked[1]!];
+  const { gaps, shared } = positionGaps(data.bank, new Set(priorityIndices(data)), a, b);
+  const cell = ({ candidate, questions }: CandidateScore, slot: SeriesSlot, questionId: string) => ({
+    candidateId: candidate.id,
+    name: candidate.name,
+    slot,
+    ...cellValue(questions.find((q) => q.questionId === questionId)!.candidatePosition),
+  });
+  return {
+    options: ranked.map(({ candidate: { id, name } }) => ({ id, name })),
+    pair: [a.candidate.id, b.candidate.id],
+    state: gaps.length > 0 ? 'gaps' : shared > 0 ? 'same' : 'nothing-shared',
+    questions: gaps.map(({ questionId, answer }) => ({
+      questionId,
+      text: data.bank.questionById.get(questionId)!.text,
+      answer,
+      cells: [cell(a, 1, questionId), cell(b, 2, questionId)],
+    })),
+  };
 }
 
 /** `2026-05-14` → `14/05/2026`, `2026-05` → `05/2026`, `2026` → `2026`. */
