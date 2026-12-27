@@ -20,6 +20,8 @@ export const ScoreIndefini: Story = {
   args: { value: undefined },
 };
 
+export const LibelleMasque: Story = { name: 'Libellé masqué', args: { hideLabel: true } };
+
 export const Compacte: Story = {
   args: { compact: true },
 };

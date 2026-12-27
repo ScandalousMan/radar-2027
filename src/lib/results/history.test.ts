@@ -11,6 +11,12 @@ describe('readView (R1)', () => {
     expect(readView({ radarResults: { view: 'candidate', candidateId: 'c01' } })).toEqual({ view: 'candidate', candidateId: 'c01' });
     expect(readView({ __NA: true, radarResults: { view: 'compare', candidateIds: ['c01', 'c02', 'c03'] } })).toEqual({ view: 'compare', candidateIds: ['c01', 'c02', 'c03'] });
   });
+
+  it('sujet visé dans la fiche : lu s’il est valide, ignoré sinon (017, R6)', () => {
+    const sheet = { view: 'candidate', candidateId: 'c01' };
+    expect(readView({ radarResults: { ...sheet, subjectId: 't04' } })).toEqual({ ...sheet, subjectId: 't04' });
+    for (const subjectId of ['', 4, null, ['t04']]) expect(readView({ radarResults: { ...sheet, subjectId } })).toEqual(sheet);
+  });
 });
 
 function fakeHistory(state: unknown = { __NA: true, tree: 1 }) {
@@ -25,6 +31,12 @@ describe('pushView / replaceView', () => {
     pushView({ view: 'candidate', candidateId: 'c01' }, h, href);
     expect(h.pushState).toHaveBeenCalledWith({ __NA: true, tree: 1, radarResults: { view: 'candidate', candidateId: 'c01' } }, '', href);
     expect(h.replaceState).not.toHaveBeenCalled();
+  });
+
+  it('pushView garde le sujet visé dans l’état, jamais dans l’adresse', () => {
+    const h = fakeHistory(null);
+    pushView({ view: 'candidate', candidateId: 'c01', subjectId: 't04' }, h, href);
+    expect(h.pushState).toHaveBeenCalledWith({ radarResults: { view: 'candidate', candidateId: 'c01', subjectId: 't04' } }, '', href);
   });
 
   it('replaceView remplace, état nul toléré', () => {

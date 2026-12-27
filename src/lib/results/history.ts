@@ -17,7 +17,7 @@ export function readView(state: unknown): ViewState {
   const view = (state as Record<string, unknown>)[KEY];
   if (typeof view !== 'object' || view === null) return RANKING;
   const v = view as Record<string, unknown>;
-  if (v.view === 'candidate' && isId(v.candidateId)) return { view: 'candidate', candidateId: v.candidateId };
+  if (v.view === 'candidate' && isId(v.candidateId)) return { view: 'candidate', candidateId: v.candidateId, ...(isId(v.subjectId) ? { subjectId: v.subjectId } : {}) };
   if (v.view === 'compare' && Array.isArray(v.candidateIds)) {
     const ids = v.candidateIds;
     if (ids.length >= MIN_COMPARED && ids.length <= MAX_COMPARED && ids.every(isId) && new Set(ids).size === ids.length) return { view: 'compare', candidateIds: [...ids] };

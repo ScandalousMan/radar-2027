@@ -29,6 +29,7 @@ export * from './ResultsHeader';
 export * from './ResumeCard';
 export * from './ScoreBar';
 export * from './SharePanel';
+export * from './SubjectSummary';
 export * from './ThemeChip';
 export * from './ThemePicker';
 export * from './ThemeScoreList';

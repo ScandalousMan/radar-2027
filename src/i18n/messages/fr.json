@@ -144,7 +144,24 @@
     "insufficientList": {
       "status": "données insuffisantes",
       "coverage": "Position connue sur {percent} % des questions",
-      "unknown": "{unknown, plural, one {# position inconnue} other {# positions inconnues}} sur {answered, plural, one {# question répondue} other {# questions répondues}}"
+      "reason": {
+        "positions": "{known, plural, =0 {Nous ne connaissons aucune de ses positions} one {Nous connaissons # de ses positions} other {Nous connaissons # de ses positions}} sur {answered, plural, one {votre réponse} other {vos # réponses}}. Il en faudrait {required}.",
+        "priorities": "Nous connaissons {known} de ses positions sur vos {answered} réponses, mais pas assez sur vos sujets clés pour le classer.",
+        "noAnswer": "Vous n’avez donné votre avis sur aucune question."
+      }
+    },
+    "subjectSummary": {
+      "priorities": "Vos sujets clés",
+      "most": "Vous êtes le plus alignés",
+      "least": "Vous êtes le moins alignés",
+      "count": "{count, plural, one {# question} other {# questions}}",
+      "flat": "Sur {count} autres sujets, votre score est le même : {percent}.",
+      "more": "Voir les autres sujets",
+      "less": "Masquer les autres sujets",
+      "moreLabel": "Voir les autres sujets pour {name}",
+      "lessLabel": "Masquer les autres sujets pour {name}",
+      "open": "{label}, {percent} avec {name}, {count, plural, one {# question} other {# questions}}. Voir les questions",
+      "openMissing": "{label}, pas assez de données pour {name}. Voir les questions"
     },
     "themeScoreList": {
       "priorityTheme": "Sujet clé : {label}",
@@ -640,7 +657,7 @@
     },
     "candidate": {
       "back": "Retour au classement",
-      "insufficient": "Ce candidat n’est pas classé, car nous connaissons trop peu de ses positions.",
+      "insufficient": "Ce candidat n’est pas classé.",
       "themes": "Scores par sujet",
       "questions": "Ses positions selon vos réponses",
       "noQuestions": "Aucune question répondue.",
@@ -652,7 +669,7 @@
       "detailError": "Les citations et les sources ne se sont pas chargées. Les pourcentages affichés sont corrects.",
       "detailRetry": "Recharger les citations",
       "rank": "Rang {rank}",
-      "othersGroup": "Autres sujets"
+      "alsoCounts": "Ces questions comptent aussi dans ce sujet"
     },
     "share": {
       "title": "Partager mes résultats",

@@ -6,10 +6,14 @@ import { decodeFragment } from '../src/core/codec/decode';
 import { decodeBase64Url, encodeBase64Url } from '../src/core/codec/base64url';
 import { answerToCode } from '../src/core/codec/bits';
 import { buildPayload } from '../src/core/codec/payload';
+import type { CandidateScore } from '../src/core/score/types';
+import { subjectScores } from '../src/core/score/themes';
+import { unrankedReason } from '../src/core/summary/reason';
+import { candidateSummary } from '../src/core/summary/summary';
 import type { Answer, Mode, ResultState } from '../src/core/types';
 import { expectNoHorizontalScroll } from './fixtures/layout';
 import { isCleanMeasureRequest } from './fixtures/measure';
-import { ADDED_IN_V2, bankOf, expectedBoard, linkFor, msg, rawMsg, servePublished, stateFor, WITHDRAWN_IN_V2 } from './fixtures/published';
+import { ADDED_IN_V2, bankOf, detail, expectedBoard, expectedSelection, linkFor, msg, rawMsg, servePublished, stateFor, WITHDRAWN_IN_V2 } from './fixtures/published';
 
 const KEY = 'radar-questionnaire';
 const FOUR = ['t01', 't04', 't07', 't10'];
@@ -82,9 +86,35 @@ async function expectBoard(page: Page, state: ResultState, current = state.bankV
     expect(row.text.includes(msg('ui.rankingList.tied')), `${s.candidate.id} ex æquo`).toBe(tied);
   });
   const insufficient = await displayedInsufficient(page);
-  expect(insufficient.map((r) => r.id)).toEqual(board.insufficient.map((s) => s.candidate.id));
+  // Ordre alphabétique des non classés, quel que soit celui du jeu publié (017).
+  const collator = new Intl.Collator('fr');
+  expect(insufficient.map((r) => r.id)).toEqual([...board.insufficient].sort((a, b) => collator.compare(a.candidate.name, b.candidate.name)).map((s) => s.candidate.id));
   return board;
 }
+
+const candidateItem = (page: Page, id: string) => main(page).locator(`li[data-candidate="${id}"]`);
+const subjectButton = (page: Page, id: string, subjectId: string) => candidateItem(page, id).locator(`[data-open-subject="${subjectId}"]`);
+const groupTitle = (page: Page, subjectId: string) => page.locator(`[data-group="${subjectId}"] > h3`);
+
+/** Résumé attendu d'un candidat, calculé par le cœur (017). */
+function expectedSummary(state: ResultState, score: CandidateScore) {
+  const bank = bankOf(state.bankVersion);
+  return candidateSummary(subjectScores(bank, new Set(state.priorities.map((id) => bank.themeIndexById.get(id)!)), score.questions));
+}
+
+/** Sur téléphone, les autres sujets s'ouvrent d'un geste ; ailleurs, le bouton est absent. */
+async function expandSummary(item: Locator) {
+  const more = item.getByRole('button', { name: new RegExp(`^${msg('ui.subjectSummary.more')}`) });
+  if (await more.isVisible()) await more.click();
+}
+
+/** Sujets écrits dans le résumé d'un candidat : liste, sujet, pourcentage, nombre de questions. */
+async function displayedSummary(item: Locator) {
+  return item.locator('[data-subjects] [data-open-subject]').evaluateAll((buttons) =>
+    buttons.map((b) => ({ list: b.closest('[data-subjects]')!.getAttribute('data-subjects'), id: b.getAttribute('data-open-subject'), text: b.querySelector<HTMLElement>('[aria-hidden]')!.innerText.replace(/\s+/g, ' ').trim() })),
+  );
+}
+const questions = (n: number) => `${n} ${n === 1 ? 'question' : 'questions'}`;
 
 test.beforeEach(async ({ page }) => {
   await servePublished(page);
@@ -94,7 +124,7 @@ test.describe('US1 — consulter mon classement', () => {
   test('4 sujets, mode court : sujets rappelés, ordre, pourcentages, bandes et ex æquo du cœur', { tag: '@parcours' }, async ({ page }) => {
     const state = stateFor('short', FOUR, cycle);
     await openResults(page, state);
-    await expect(page.getByRole('list', { name: msg('ui.resultsHeader.priorities') }).getByRole('listitem')).toHaveText(FOUR);
+    await expect(page.getByRole('list', { name: msg('ui.resultsHeader.priorities') }).first().getByRole('listitem')).toHaveText(FOUR);
     await expect(main(page)).toContainText('Mode court · 25 réponses sur 25 questions');
     await expectBoard(page, state);
   });
@@ -109,7 +139,7 @@ test.describe('US1 — consulter mon classement', () => {
     await expect(rankingList(page).getByText(msg('ui.rankingList.tied')).first()).toBeVisible();
   });
 
-  test('données insuffisantes : section distincte, mention « N positions inconnues sur M »', { tag: '@parcours' }, async ({ page }) => {
+  test('données insuffisantes : section distincte, raison et part connue', { tag: '@parcours' }, async ({ page }) => {
     await page.unrouteAll();
     await servePublished(page, { current: 2 });
     const state = stateFor('short', FOUR, cycle, 2);
@@ -117,10 +147,11 @@ test.describe('US1 — consulter mon classement', () => {
     const board = await expectBoard(page, state);
     const added = board.insufficient.find((s) => s.candidate.id === ADDED_IN_V2)!;
     expect(added, 'c22 est en données insuffisantes').toBeTruthy();
-    const unknown = board.answeredCount - (added.coverage?.known ?? 0);
+    const reason = unrankedReason(added)!;
+    if (reason.kind !== 'too-few-positions') throw new Error('c22 a trop peu de positions connues');
     const item = insufficientSection(page).locator(`li[data-candidate="${ADDED_IN_V2}"]`);
     await expect(item).toContainText(msg('ui.insufficientList.status'));
-    await expect(item).toContainText(`${unknown} positions inconnues sur ${board.answeredCount} questions répondues`);
+    await expect(item).toContainText(`Nous connaissons ${reason.known} de ses positions sur vos ${board.answeredCount} réponses. Il en faudrait ${reason.required}.`);
     await expect(item).toContainText(msg('ui.insufficientList.coverage', { percent: 0 }));
   });
 
@@ -132,7 +163,7 @@ test.describe('US1 — consulter mon classement', () => {
     await expect(rankingList(page)).toHaveCount(0);
     await expect(main(page).getByRole('button', { name: msg('results.ranking.answerMore') })).toBeVisible();
     await expect(insufficientSection(page).locator('li[data-candidate]')).toHaveCount(22);
-    await expect(insufficientSection(page).locator('li[data-candidate]').first()).toContainText('sur 3 questions répondues');
+    await expect(insufficientSection(page).locator('li[data-candidate]').first()).toContainText('sur vos 3 réponses');
   });
 
   test('phrase de plafonnement et lien Méthodologie', async ({ page }) => {
@@ -436,6 +467,8 @@ test.describe('US4 — fiche d’un candidat', { tag: '@parcours' }, () => {
     const themes = page.getByRole('list', { name: msg('results.candidate.themes') }).locator(':scope > li');
     await expect(themes).toHaveCount(5);
     await expect(themes.last()).toContainText(msg('ui.themeScoreList.others'));
+    // Les sujets réunis dans cette ligne sont détaillés un par un (017).
+    await expect(themes.last().getByRole('listitem')).toHaveCount(bankOf(1).themes.length - FOUR.length);
   });
 
   test('fiche d’un candidat en données insuffisantes : ni rang ni score global', async ({ page }) => {
@@ -452,6 +485,170 @@ test.describe('US4 — fiche d’un candidat', { tag: '@parcours' }, () => {
     await page.getByRole('button', { name: msg('results.candidate.back') }).first().click();
     await expect(resultsHeading(page)).toBeVisible();
   });
+});
+
+test.describe('017 — résumé par candidat', { tag: '@parcours' }, () => {
+  for (const mode of ['short', 'full'] as Mode[]) {
+    test(`${mode} : résumé égal au cœur et à la fiche pour trois candidats (SC-001)`, async ({ page }) => {
+      const state = stateFor(mode, FOUR, withSkips);
+      const { ranked } = expectedBoard(state);
+      await openResults(page, state);
+      for (const score of [ranked[0]!, ranked[Math.floor(ranked.length / 2)]!, ranked.at(-1)!]) {
+        const id = score.candidate.id;
+        const summary = expectedSummary(state, score);
+        const lines = (['priorities', 'most', 'least'] as const).flatMap((list) =>
+          summary[list].map((s) => ({ list, id: s.themeId, text: s.score ? `${s.themeId} ${s.score.percent} % ${questions(s.count)}` : `${s.themeId} ${msg('ui.themeScoreList.undefined')}` })),
+        );
+        await expandSummary(candidateItem(page, id));
+        expect(await displayedSummary(candidateItem(page, id))).toEqual(lines);
+        await page.locator(`[data-open-candidate="${id}"]`).click();
+        const scores = page.getByRole('list', { name: msg('results.candidate.themes') });
+        for (const s of [...summary.priorities, ...summary.most, ...summary.least]) {
+          const line = scores.locator(`[data-theme="${s.themeId}"], [data-subject="${s.themeId}"]`);
+          await expect(line).toContainText(s.score ? `${s.score.percent} %` : msg('ui.themeScoreList.undefined'));
+          await expect(line).toContainText(new RegExp(`${s.count} positions? connues? sur`));
+          await expect(groupTitle(page, s.themeId)).toBeVisible();
+        }
+        await page.goBack();
+        await resultsShown(page);
+      }
+      await expectNoHorizontalScroll(page);
+    });
+
+    test(`${mode} : un sujet ouvre ses questions, le retour rend le focus au sujet, adresse inchangée`, async ({ page }) => {
+      const state = stateFor(mode, FOUR, cycle);
+      await openResults(page, state);
+      const url = page.url();
+      const id = expectedBoard(state).ranked[1]!.candidate.id;
+      await subjectButton(page, id, FOUR[2]!).click();
+      await expect(page.getByRole('heading', { level: 1, name: id })).toBeVisible();
+      await expect(groupTitle(page, FOUR[2]!)).toBeFocused();
+      await expect(page.getByText(msg('results.candidate.detailLoading'))).toHaveCount(0);
+      await expect(groupTitle(page, FOUR[2]!)).toBeInViewport();
+      expect(page.url()).toBe(url);
+      await page.goBack();
+      await expect(subjectButton(page, id, FOUR[2]!)).toBeFocused();
+      expect(page.url()).toBe(url);
+    });
+
+    test(`${mode} : une question qui compte aussi dans un autre sujet y est signalée et accessible`, async ({ page }) => {
+      const state = stateFor(mode, FOUR, cycle);
+      const bank = bankOf(1);
+      const shared = expectedSelection(mode, FOUR).items.map((item) => item.question).filter((q) => q.themeIndices.length === 2);
+      expect(shared.length, 'la sélection contient une question à deux sujets').toBeGreaterThan(0);
+      const question = shared[0]!;
+      const [first, second] = question.themeIndices.map((i) => bank.themes[i]!.id);
+      await openResults(page, state);
+      const url = page.url();
+      await rankingItems(page).first().locator('[data-open-candidate]').click();
+      await expect(page.getByText(msg('results.candidate.detailLoading'))).toHaveCount(0);
+      const row = page.locator(`li[data-question="${question.id}"]`);
+      await expect(row).toHaveCount(1);
+      await expect(page.locator(`[data-group="${first}"]`).locator(row)).toHaveCount(1);
+      const other = page.locator(`[data-group="${second}"]`);
+      await expect(other).toContainText(msg('results.candidate.alsoCounts'));
+      await other.locator(`[data-go-question="${question.id}"]`).click();
+      await expect(row).toBeFocused();
+      await expect(row).toBeInViewport();
+      expect(page.url()).toBe(url);
+    });
+  }
+
+  test('320 px : autres sujets fermés puis ouverts, encore ouverts au retour avec le focus sur le sujet', async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 720 });
+    const state = stateFor('full', FOUR, cycle);
+    await openResults(page, state);
+    const score = expectedBoard(state).ranked[2]!;
+    const id = score.candidate.id;
+    const subjectId = expectedSummary(state, score).least[0]!.themeId;
+    await expect(subjectButton(page, id, FOUR[0]!)).toBeVisible();
+    await expect(subjectButton(page, id, subjectId)).toBeHidden();
+    await expandSummary(candidateItem(page, id));
+    await expectNoHorizontalScroll(page);
+    await subjectButton(page, id, subjectId).click();
+    await expect(groupTitle(page, subjectId)).toBeFocused();
+    await expectNoHorizontalScroll(page);
+    await page.goBack();
+    await expect(subjectButton(page, id, subjectId)).toBeFocused();
+    await expect(subjectButton(page, id, subjectId)).toBeInViewport();
+  });
+
+  for (const scrolled of [false, true]) {
+    test(`citations tardives : ${scrolled ? 'la fiche ne bouge pas si la personne a fait défiler' : 'la fiche revient au sujet'}`, async ({ page }) => {
+      let release = () => {};
+      const held = new Promise<void>((resolve) => {
+        release = resolve;
+      });
+      const state = stateFor('full', FOUR, cycle);
+      const score = expectedBoard(state).ranked[0]!;
+      await page.route('**/data/versions/*/candidates/*.json', async (route) => {
+        await held;
+        await route.fulfill({ json: detail(1, score.candidate.id) });
+      });
+      await openResults(page, state);
+      const subjectId = FOUR[3]!;
+      await subjectButton(page, score.candidate.id, subjectId).click();
+      await expect(groupTitle(page, subjectId)).toBeFocused();
+      if (scrolled) await page.evaluate(() => window.scrollTo(0, 0));
+      release();
+      await expect(page.getByText(msg('results.candidate.detailLoading'))).toHaveCount(0);
+      if (scrolled) expect(await page.evaluate(() => window.scrollY)).toBe(0);
+      else await expect.poll(async () => Math.round((await groupTitle(page, subjectId).boundingBox())!.y)).toBeLessThan(40);
+    });
+  }
+});
+
+test.describe('017 — candidats non classés', { tag: '@parcours' }, () => {
+  for (const mode of ['short', 'full'] as Mode[]) {
+    test(`${mode} : après le classement, raison du cœur, ni rang ni score global, ouverture d’un sujet`, async ({ page }) => {
+      await page.unrouteAll();
+      await servePublished(page, { current: 2 });
+      const state = stateFor(mode, FOUR, cycle, 2);
+      await openResults(page, state);
+      const board = await expectBoard(page, state);
+      const titles = (await main(page).getByRole('heading', { level: 2 }).allTextContents()).map((h) => h.replace(/\s/g, ' '));
+      expect(titles.indexOf(msg('results.insufficient.title'))).toBe(titles.indexOf(msg('results.ranking.title')) + 1);
+
+      const score = board.insufficient.find((s) => s.candidate.id === ADDED_IN_V2)!;
+      const reason = unrankedReason(score)!;
+      if (reason.kind !== 'too-few-positions') throw new Error('c22 a trop peu de positions connues');
+      const text = `Nous connaissons ${reason.known} de ses positions sur vos ${reason.answered} réponses. Il en faudrait ${reason.required}.`;
+      const item = candidateItem(page, ADDED_IN_V2);
+      await expect(item).toContainText(text);
+      await expect(item).not.toContainText('Rang');
+      await expect(item.getByRole('meter')).toHaveCount(0);
+
+      const summary = expectedSummary(state, score);
+      await expandSummary(item);
+      const listed = [...summary.priorities, ...summary.most, ...summary.least].map((s) => s.themeId);
+      expect((await displayedSummary(item)).map((s) => s.id)).toEqual(listed);
+      const subjectId = listed.at(-1)!;
+      await subjectButton(page, ADDED_IN_V2, subjectId).click();
+      await expect(groupTitle(page, subjectId)).toBeFocused();
+      await expect(main(page)).toContainText(text);
+      await expect(main(page)).not.toContainText('Rang ');
+      await page.goBack();
+      await expect(subjectButton(page, ADDED_IN_V2, subjectId)).toBeFocused();
+    });
+
+    test(`${mode} : au-dessus du seuil sans données sur les sujets clés, le texte parle des sujets clés`, async ({ page }) => {
+      // Toutes les questions liées à un sujet clé sont passées : aucun sujet clé n'a de score.
+      const bank = bankOf(1);
+      const keys = new Set(FOUR.map((id) => bank.themeIndexById.get(id)!));
+      const items = expectedSelection(mode, FOUR).items;
+      const state = stateFor(mode, FOUR, (i) => (items[i]!.question.themeIndices.some((t) => keys.has(t)) ? 'skipped' : cycle(i)));
+      const score = expectedBoard(state).insufficient.find((s) => unrankedReason(s)?.kind === 'too-few-on-priorities');
+      expect(score, 'un candidat atteint le seuil sans sujet clé').toBeTruthy();
+      const { known, answered } = score!.coverage!;
+      await page.goto(linkFor(state));
+      const item = candidateItem(page, score!.candidate.id);
+      await expect(item).toContainText(`Nous connaissons ${known} de ses positions sur vos ${answered} réponses, mais pas assez sur vos sujets clés pour le classer.`);
+      await expect(item).not.toContainText('Il en faudrait');
+      // La personne a passé toutes les questions de ses sujets clés : rien à ouvrir, un simple texte.
+      await expect(item.locator('[data-subjects="priorities"] li')).toHaveCount(FOUR.length);
+      await expect(item.locator('[data-subjects="priorities"] button')).toHaveCount(0);
+    });
+  }
 });
 
 test.describe('012 US3 — signaler une erreur', { tag: '@parcours' }, () => {
@@ -645,7 +842,8 @@ test.describe('Transversal', () => {
     await openResults(page, state);
     const ids = expectedBoard(state).ranked.map((s) => s.candidate.id);
     const focusOn = async (locator: Locator) => {
-      for (let i = 0; i < 200; i++) {
+      // Chaque sujet d'un résumé est un bouton (017) : tout le classement compte plus de 200 arrêts.
+      for (let i = 0; i < 500; i++) {
         if (await locator.evaluate((el) => el === document.activeElement)) return;
         await page.keyboard.press('Tab');
       }

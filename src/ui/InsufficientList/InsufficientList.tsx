@@ -5,9 +5,11 @@ import { useTranslations } from 'next-intl';
 import { useId } from 'react';
 import { buttonClassName } from '../Button/classes';
 import { CompareToggle } from '../RankingList/CompareToggle';
+import { SubjectSummary, type SubjectSummaryView } from '../SubjectSummary';
+import { UnrankedReason, type UnrankedReasonView } from './UnrankedReason';
 
 /** `coverage` : part (0 à 1) des questions de la version publiée où la position du candidat est connue. */
-export type InsufficientRowView = { id: string; name: string; unknown: number; answered: number; coverage: number; withdrawn: boolean };
+export type InsufficientRowView = { id: string; name: string; reason: UnrankedReasonView; coverage: number; withdrawn: boolean; summary: SubjectSummaryView | null };
 
 export type InsufficientListProps = {
   rows: readonly InsufficientRowView[];
@@ -15,14 +17,19 @@ export type InsufficientListProps = {
   maxSelected?: number;
   onOpen: (id: string) => void;
   onToggleCompare: (id: string) => void;
+  /** Candidats dont le résumé est ouvert sous 640 px. */
+  expanded: ReadonlySet<string>;
+  onExpandedChange: (id: string, expanded: boolean) => void;
+  onOpenSubject: (id: string, subjectId: string) => void;
   className?: string;
 };
 
 /**
- * Candidats en données insuffisantes (FR-007, FR-008) : sans rang ni score global, rendu atténué
+ * Candidats en données insuffisantes (FR-007, FR-008) : sans rang ni score global, avec la raison
+ * et le même résumé que les classés (017), rendu atténué
  * par la couleur de texte secondaire (contraste AA), jamais par l'opacité seule, et signalé en texte.
  */
-export function InsufficientList({ rows, selected, maxSelected = 3, onOpen, onToggleCompare, className = '' }: InsufficientListProps) {
+export function InsufficientList({ rows, selected, maxSelected = 3, onOpen, onToggleCompare, expanded, onExpandedChange, onOpenSubject, className = '' }: InsufficientListProps) {
   const t = useTranslations('ui.insufficientList');
   const tList = useTranslations('ui.rankingList');
   const tResults = useTranslations('results');
@@ -45,11 +52,10 @@ export function InsufficientList({ rows, selected, maxSelected = 3, onOpen, onTo
         {rows.map((row) => (
           <li key={row.id} data-candidate={row.id} className="flex flex-col gap-3 rounded-lg border border-dashed border-border bg-bg p-4 text-fg-muted">
             <div className="flex flex-col gap-1">
-              <p className="font-medium break-words">{row.name}</p>
+              <h3 className="font-medium break-words">{row.name}</h3>
+              <UnrankedReason reason={row.reason} className="text-sm text-fg" />
               <p className="text-sm">
                 <span className="font-medium">{t('status')}</span>
-                {' · '}
-                {t('unknown', { unknown: row.unknown, answered: row.answered })}
                 {' · '}
                 {t('coverage', { percent: Math.round(row.coverage * 100) })}
                 {row.withdrawn ? (
@@ -75,6 +81,9 @@ export function InsufficientList({ rows, selected, maxSelected = 3, onOpen, onTo
                 onToggle={onToggleCompare}
               />
             </div>
+            {row.summary ? (
+              <SubjectSummary {...row.summary} name={row.name} expanded={expanded.has(row.id)} onExpandedChange={(open) => onExpandedChange(row.id, open)} onOpenSubject={(subjectId) => onOpenSubject(row.id, subjectId)} />
+            ) : null}
           </li>
         ))}
       </ul>

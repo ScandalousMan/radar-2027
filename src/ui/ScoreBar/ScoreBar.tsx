@@ -10,6 +10,8 @@ export type ScoreBarProps = {
   label: string;
   /** Variante dense pour les listes. */
   compact?: boolean;
+  /** Le nom est déjà écrit à côté : le libellé ne reste que comme nom accessible. */
+  hideLabel?: boolean;
   className?: string;
 } & Omit<HTMLAttributes<HTMLDivElement>, 'children' | 'className'>;
 
@@ -23,12 +25,12 @@ function clampScore(value: number): number {
   return value;
 }
 
-export function ScoreBar({ value, label, compact = false, className = '', ...rest }: ScoreBarProps) {
+export function ScoreBar({ value, label, compact = false, hideLabel = false, className = '', ...rest }: ScoreBarProps) {
   const t = useTranslations('ui.scoreBar');
   const format = useFormatter();
   const score = value === undefined ? undefined : clampScore(value);
   const classes = [compact ? 'flex items-center gap-3' : 'flex flex-col gap-1', className].filter(Boolean).join(' ');
-  const labelClass = compact ? 'min-w-0 flex-1 truncate text-sm' : 'text-base font-medium';
+  const labelClass = hideLabel ? 'sr-only' : compact ? 'min-w-0 flex-1 truncate text-sm' : 'text-base font-medium';
   const trackClass = compact ? 'h-1.5 w-24 shrink-0' : 'h-2.5 w-full';
 
   if (score === undefined) {
@@ -49,7 +51,7 @@ export function ScoreBar({ value, label, compact = false, className = '', ...res
   const percentText = format.number(score / 100, { style: 'percent', maximumFractionDigits: 0 });
   return (
     <div {...rest} className={classes}>
-      <span className={labelClass}>{label}</span>
+      {hideLabel ? null : <span className={labelClass}>{label}</span>}
       <span className="flex items-center gap-3">
         <span
           role="meter"

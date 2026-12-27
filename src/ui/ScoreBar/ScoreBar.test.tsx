@@ -34,6 +34,14 @@ describe('ScoreBar', () => {
     expect(screen.getByRole('meter', { name: 'Négatif' })).toHaveAttribute('aria-valuenow', '0');
   });
 
+  it('libellé masqué : absent du texte, gardé comme nom accessible', () => {
+    renderWithIntl(<ScoreBar value={50} label="Candidate A" hideLabel />);
+    expect(screen.queryByText('Candidate A')).toBeNull();
+    expect(screen.getByRole('meter', { name: 'Candidate A' })).toBeInTheDocument();
+    renderWithIntl(<ScoreBar value={undefined} label="Candidate B" hideLabel />);
+    expect(screen.getByText('Candidate B')).toHaveClass('sr-only');
+  });
+
   it('compacte : disposition en ligne', () => {
     renderWithIntl(<ScoreBar value={50} label="Compact" compact />);
     expect(screen.getByText('Compact').parentElement?.className).toContain('items-center');
