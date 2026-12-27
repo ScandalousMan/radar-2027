@@ -6,7 +6,7 @@
 import { useFormatter, useTranslations } from 'next-intl';
 import { useRouter } from 'next/navigation';
 import { useCallback, useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from 'react';
-import type { CandidateDetail, ScaleValue } from '@/core';
+import { TIGHT_RANKING_POINTS, type CandidateDetail, type ScaleValue } from '@/core';
 import { loadDetail } from '@/lib/dataset-client';
 import { buildReportUrl } from '@/lib/feedback/report';
 import { verdictMailto, verdictStep, type Verdict } from '@/lib/feedback/verdict';
@@ -22,7 +22,7 @@ import { loadResults } from '@/lib/results/load';
 import { crossView, placeSheet, placeView } from '@/lib/results/place';
 import { initialPlaceSelection, placeSelectionReducer, refusalOf } from '@/lib/results/place-selection';
 import { canShareNatively, copyLink, shareNatively } from '@/lib/results/share';
-import { MAX_COMPARED, MIN_COMPARED, OTHERS_KEY, RANKING_RADAR_COUNT, type PageState, type PlaceAction, type PlaceSelection, type ReadyData, type ViewState } from '@/lib/results/types';
+import { MAX_COMPARED, MIN_COMPARED, MIXED_RANGE, OTHERS_KEY, RANKING_RADAR_COUNT, type PageState, type PlaceAction, type PlaceSelection, type ReadyData, type ViewState } from '@/lib/results/types';
 import { candidateSheet, comparisonDetail, comparisonView, differencesView, exemplarityView, radarView, resultsView } from '@/lib/results/view-model';
 import { Button, buttonClassName } from '@/ui/Button';
 import { CandidateDifferences } from '@/ui/CandidateDifferences';
@@ -644,7 +644,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
                 {group.alsoCounts.length > 0 ? (
                   <div className="flex flex-col gap-1">
                     <p id={`also-${group.key}`} className="text-sm text-fg-muted">
-                      {t('candidate.alsoCounts')}
+                      {t('candidate.alsoCounts', { count: group.alsoCounts.length })}
                     </p>
                     <ul aria-labelledby={`also-${group.key}`} className="flex flex-col">
                       {group.alsoCounts.map((q) => (
@@ -782,6 +782,14 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
         </Notice>
       ) : null}
       {confirm}
+      {results.tight || results.mixed ? (
+        <Notice tone="info" title={t(results.tight ? 'tight.title' : 'mixed.title')} data-ranking-notice="">
+          <div className="flex flex-col gap-2">
+            {results.tight ? <p>{t('tight.body', { count: results.tight.count, points: TIGHT_RANKING_POINTS })}</p> : null}
+            {results.mixed ? <p>{t('mixed.body', { count: results.mixed.count, ...MIXED_RANGE })}</p> : null}
+          </div>
+        </Notice>
+      ) : null}
       <section aria-labelledby="ranking-title" className="flex flex-col gap-3">
         <h2 id="ranking-title" className="text-xl font-semibold">
           {t('ranking.title')}

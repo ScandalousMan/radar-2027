@@ -2,7 +2,7 @@
 // FR-001, FR-002, FR-004, FR-007, FR-008, FR-011 à FR-019, FR-033 : le rang, l'ordre, la bande
 // et les pourcentages viennent tels quels du `Scoreboard` du cœur ; ce module trie pour
 // l'affichage, compte et traduit des identifiants, sans recalculer aucun score (principe III).
-import { candidateSummary, evidenceLevelFromCode, exemplarityReport, positionGaps, subjectScores, unrankedReason, type Answer, type BankExemplarity, type CandidateExemplarity, type CandidateScore, type DateWithPrecision, type PositionCell, type QuestionScore, type SubjectScore, type ThemeScore } from '@/core';
+import { candidateSummary, evidenceLevelFromCode, exemplarityReport, positionGaps, rankingTightness, subjectScores, unrankedReason, type Answer, type BankExemplarity, type CandidateExemplarity, type CandidateScore, type DateWithPrecision, type PositionCell, type QuestionScore, type SubjectScore, type ThemeScore } from '@/core';
 import { agreementOf } from './agreement';
 import {
   MAX_COMPARED,
@@ -112,6 +112,7 @@ export function resultsView(data: ReadyData): ResultsView {
   }));
   // Ordre alphabétique : aucune place ne situe un non classé par rapport aux autres (017, FR-007).
   insufficient.sort((a, b) => collator.compare(a.name, b.name) || (a.candidateId < b.candidateId ? -1 : 1));
+  const { closeCount, allMixed } = rankingTightness(board.ranked);
   return {
     header: {
       priorities: priorityIndices(data).map((i) => themeLabel(data, i)),
@@ -123,6 +124,9 @@ export function resultsView(data: ReadyData): ResultsView {
     ranking,
     insufficient,
     noneRanked: ranking.length === 0,
+    // Le premier est toujours compris : il faut au moins un autre candidat pour un classement serré.
+    tight: closeCount >= 2 ? { count: closeCount } : null,
+    mixed: allMixed ? { count: ranking.length } : null,
     prior: data.prior ? { publishedAt: data.prior.publishedAt, withdrawnCount: data.prior.withdrawnIds.length } : null,
   };
 }

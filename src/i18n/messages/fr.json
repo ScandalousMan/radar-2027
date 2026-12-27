@@ -146,7 +146,7 @@
       "coverage": "Position connue sur {percent} % des questions",
       "reason": {
         "positions": "{known, plural, =0 {Nous ne connaissons aucune de ses positions} one {Nous connaissons # de ses positions} other {Nous connaissons # de ses positions}} sur {answered, plural, one {votre réponse} other {vos # réponses}}. Il en faudrait {required}.",
-        "priorities": "Nous connaissons {known} de ses positions sur vos {answered} réponses, mais pas assez sur vos sujets clés pour le classer.",
+        "priorities": "Nous connaissons {known} de ses positions sur {answered, plural, one {votre réponse} other {vos # réponses}}, mais pas assez sur vos sujets clés pour le classer.",
         "noAnswer": "Vous n’avez donné votre avis sur aucune question."
       }
     },
@@ -496,6 +496,13 @@
       "examplesTitle": "Exemples chiffrés",
       "exampleA": "Exemple A : un sujet clé (économie, deux questions) et un autre sujet (santé). Les accords valent 1/2 et 0 sur l’économie, puis 1 sur la santé. La quatrième question ne compte pas, car la position du candidat est inconnue. L’économie obtient {economie} %. La santé n’a pas assez de données, avec une seule question qui compte. Le score global est de {global} % et la position du candidat est connue sur {coverage} % des questions. Il est « {band} ».",
       "exampleB": "Exemple B : un sujet clé à accord nul et deux autres sujets à accord parfait. Le score pondéré est de {weighted} % et le score sur les sujets clés de {priority} %. Le score global est le plus petit des deux, soit {global} %. Le candidat est « {band} ».",
+      "summaryTitle": "Lire le résumé d’un candidat",
+      "summary": "Le résumé montre d’abord vos sujets clés. Il montre ensuite, parmi les autres sujets, jusqu’à {size} sujets où vous êtes le plus alignés avec le candidat et jusqu’à {size} où vous l’êtes le moins. Un sujet a un score à partir de {min} questions où vous avez répondu et où la position du candidat est connue. La règle est la même pour les candidats classés et non classés.",
+      "summaryTies": "Les sujets sont triés par score exact, avant troncature. À égalité, celui qui compte le plus de questions passe d’abord, puis nous suivons l’ordre habituel des sujets. Les plus alignés sont choisis en premier. Les moins alignés ont toujours un score plus bas qu’eux, donc cette liste peut être plus courte ou absente. Quand tous les autres sujets ont le même pourcentage affiché, une phrase remplace les deux listes.",
+      "differencesTitle": "Ce qui sépare deux candidats",
+      "differences": "Nous comparons les deux premiers candidats du classement, et vous pouvez en choisir deux autres parmi les classés. La liste montre au plus {max} questions auxquelles vous avez répondu et où leurs positions sont connues et différentes. Les plus grands écarts passent d’abord. À écart égal, les questions liées à vos sujets clés passent devant, puis nous suivons un ordre fixe, le même pour tous.",
+      "tightTitle": "Classement serré",
+      "tight": "Un message vous prévient quand au moins un autre candidat est à {points} points ou moins du premier, d’après les pourcentages affichés. Le nombre de candidats annoncé comprend le premier. Un autre message apparaît quand tous les candidats classés ont un score global entre {min} et {max} %.",
       "radarTitle": "Lire un radar",
       "radar": "Le radar montre votre proximité avec les candidats sur chaque sujet. Un point au centre vaut 0 %, un point au bord vaut 100 %. Une étoile signale vos sujets clés. En mode court, les sujets que vous n’avez pas choisis sont regroupés.",
       "radarLimits": "Un sujet sans assez de données n’a pas de point sur le radar. Comparez les points, pas la surface dessinée : elle change avec l’ordre des sujets. Avec moins de {min} sujets calculés, le radar est remplacé par des barres.",
@@ -638,6 +645,14 @@
       "answerMore": "Répondre à davantage de questions",
       "tied": "ex æquo"
     },
+    "tight": {
+      "title": "Le classement est serré",
+      "body": "{count} candidats se tiennent en {points} points ou moins. Leur ordre peut changer avec une ou deux réponses."
+    },
+    "mixed": {
+      "title": "Aucun candidat ne se détache",
+      "body": "Vos réponses ne vous rapprochent nettement d’aucun candidat. {count, plural, one {Le seul score est} other {Tous les scores sont}} entre {min} et {max} %."
+    },
     "insufficient": {
       "title": "Données insuffisantes",
       "intro": "Nous n’avons pas trouvé assez de positions publiques de ces candidats sur les questions auxquelles vous avez répondu.",
@@ -678,7 +693,7 @@
       "detailError": "Les citations et les sources ne se sont pas chargées. Les pourcentages affichés sont corrects.",
       "detailRetry": "Recharger les citations",
       "rank": "Rang {rank}",
-      "alsoCounts": "Ces questions comptent aussi dans ce sujet"
+      "alsoCounts": "{count, plural, one {Cette question compte} other {Ces questions comptent}} aussi dans ce sujet"
     },
     "share": {
       "title": "Partager mes résultats",

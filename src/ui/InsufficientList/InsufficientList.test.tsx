@@ -36,6 +36,7 @@ describe('InsufficientList', () => {
   it.each([
     [{ kind: 'too-few-positions', known: 0, answered: 21, required: 13 }, 'Nous ne connaissons aucune de ses positions sur vos 21 réponses. Il en faudrait 13.'],
     [{ kind: 'too-few-positions', known: 0, answered: 1, required: 1 }, 'Nous ne connaissons aucune de ses positions sur votre réponse. Il en faudrait 1.'],
+    [{ kind: 'too-few-on-priorities', known: 1, answered: 1 }, 'Nous connaissons 1 de ses positions sur votre réponse, mais pas assez sur vos sujets clés pour le classer.'],
     [{ kind: 'no-answer' }, fr.ui.insufficientList.reason.noAnswer],
   ] as const)('raison %o', (reason, text) => {
     setup([{ ...rows[0]!, reason }]);

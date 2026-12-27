@@ -2,11 +2,11 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { bankFromDataset, candidateSummary, EXAMPLE_A, EXAMPLE_B, positionGaps, selectionSize, selectQuestions, subjectScores, unrankedReason, type CandidateScore, type MainDataset, type Mode, type ScoreExample } from '@/core';
+import { bankFromDataset, bandOf, candidateSummary, EXAMPLE_A, EXAMPLE_B, positionGaps, selectionSize, selectQuestions, subjectScores, unrankedReason, type CandidateScore, type MainDataset, type Mode, type ScoreExample } from '@/core';
 import { syntheticDatasetRules45 } from '@/core/bank/fixtures';
 import { questionnaireBankFrom } from '@/lib/questionnaire/bank-view';
 import { exemplarityReady, fakeBoard, readyFrom, SYNTH_PRIORITIES, syntheticReady } from './fixtures';
-import { OTHERS_KEY, type ReadyData, type SummaryRow } from './types';
+import { MIXED_RANGE, OTHERS_KEY, type ReadyData, type SummaryRow } from './types';
 import { candidateSheet, comparisonDetail, comparisonView, differencesView, exemplarityView, orderedThemeKeys, radarView, resultsView, shortDate } from './view-model';
 
 const fromExample = (ex: ScoreExample) => readyFrom(ex.bank, ex.selection, ex.state);
@@ -62,6 +62,25 @@ describe('resultsView — classements construits', () => {
 
   it('aucun classé ⇒ noneRanked', () => {
     expect(resultsView(withBoard([])).noneRanked).toBe(true);
+  });
+
+  it.each([
+    { cas: 'le premier est détaché', percents: [81, 75, 60], tight: null, mixed: null },
+    { cas: 'serré, premier compris', percents: [72, 70, 67, 66], tight: { count: 3 }, mixed: null },
+    { cas: 'tous mitigés sans être serrés', percents: [59, 53, 40], tight: null, mixed: { count: 3 } },
+    { cas: 'les deux', percents: [55, 52, 41], tight: { count: 2 }, mixed: { count: 3 } },
+    { cas: 'ex æquo', percents: [90, 90], tight: { count: 2 }, mixed: null },
+    { cas: 'un seul classé, mitigé', percents: [50], tight: null, mixed: { count: 1 } },
+    { cas: 'un seul classé, non mitigé', percents: [81], tight: null, mixed: null },
+    { cas: 'aucun classé', percents: [], tight: null, mixed: null },
+  ])('encart du classement (017, FR-010) : $cas', ({ percents, tight, mixed }) => {
+    const view = resultsView(withBoard(percents));
+    expect(view.tight).toEqual(tight);
+    expect(view.mixed).toEqual(mixed);
+  });
+
+  it('bornes de « mitigé » : celles des bandes du cœur', () => {
+    expect([MIXED_RANGE.min - 1, MIXED_RANGE.min, MIXED_RANGE.max, MIXED_RANGE.max + 1].map(bandOf)).toEqual(['distant', 'mixed', 'mixed', 'rather-aligned']);
   });
 
   it('pourcentage jamais recalculé : identique à global.percent', () => {
