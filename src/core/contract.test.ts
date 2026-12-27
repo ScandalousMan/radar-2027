@@ -2,7 +2,7 @@
 // Contrat d'export de `@/core` (contracts/core-api.md), consommé par les fonctionnalités 004 et 005.
 import { describe, expect, expectTypeOf, it } from 'vitest';
 import * as core from '@/core';
-import type { Answer, BankVersion, CandidateThemePosition, DecodeResult, DecodedHeader, ExemplarityReport, GapCause, Mode, QuestionScore, Ratio, ResultState, Score, Scoreboard, Selection, SideOf, ThemePosition } from '@/core';
+import type { Answer, BankVersion, CandidateScore, CandidateSummary, CandidateThemePosition, DecodeResult, DecodedHeader, ExemplarityReport, GapCause, Mode, PositionGaps, QuestionScore, RankingTightness, Ratio, ResultState, Score, Scoreboard, Selection, SideOf, SubjectScore, ThemePosition, UnrankedReason } from '@/core';
 
 describe('API publique de src/core', () => {
   it('fonctions et constantes exportées', () => {
@@ -40,11 +40,22 @@ describe('API publique de src/core', () => {
     expect(core.EXAMPLE_POSITION.expected.gapCause).toBe('opposed-answers');
   });
 
+  it('résumé des résultats (017)', () => {
+    expectTypeOf(core.subjectScores).toEqualTypeOf<(bank: BankVersion, priority: ReadonlySet<number>, questions: readonly QuestionScore[]) => readonly SubjectScore[]>();
+    expectTypeOf(core.candidateSummary).toEqualTypeOf<(subjects: readonly SubjectScore[]) => CandidateSummary>();
+    expectTypeOf(core.unrankedReason).toEqualTypeOf<(score: CandidateScore) => UnrankedReason | null>();
+    expectTypeOf(core.positionGaps).toEqualTypeOf<(bank: BankVersion, priority: ReadonlySet<number>, a: CandidateScore, b: CandidateScore) => PositionGaps>();
+    expectTypeOf(core.rankingTightness).toEqualTypeOf<(ranked: readonly CandidateScore[]) => RankingTightness>();
+    for (const fn of [core.subjectScores, core.candidateSummary, core.unrankedReason, core.positionGaps, core.rankingTightness]) expect(typeof fn).toBe('function');
+    expect([core.SUMMARY_LIST_SIZE, core.MAX_POSITION_GAPS, core.TIGHT_RANKING_POINTS]).toEqual([3, 5, 5]);
+  });
+
   it('les banques fictives de test ne sont pas exportées', () => {
     expect('syntheticBank' in core).toBe(false);
     expect('bankPair' in core).toBe(false);
     expect('examplePositionBank' in core).toBe(false);
     expect('selectionOf' in core).toBe(false);
     expect('syntheticExemplarity' in core).toBe(false);
+    expect('resultOf' in core).toBe(false);
   });
 });

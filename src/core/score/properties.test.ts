@@ -7,6 +7,8 @@ import { syntheticBank, syntheticDatasetRules45 } from '../bank/fixtures';
 import { selectQuestions, selectionSize } from '../selection';
 import { StateError, type Answer, type Mode, type ResultState } from '../types';
 import { scoreCandidates } from './score';
+import { subjectScores } from './themes';
+import type { ThemeScore } from './types';
 
 const bank = syntheticBank();
 const themeIds = bank.themes.map((t) => t.id);
@@ -45,6 +47,24 @@ describe('propriétés du score (SC-005)', () => {
     const answers = selection.items.map((_, i) => ([-2, -1, 0, 1, 2] as const)[i % 5]!);
     const board = scoreCandidates({ bank, selection, state: { bankVersion: 1, mode: 'full', priorities: ['t00', 't05', 't10'], answers }, versionCount: 1 });
     expect(board.ranked.length).toBeGreaterThan(0);
+  });
+});
+
+describe('scores par sujet dans les deux modes (017, SC-001, FR-005)', () => {
+  it('égaux aux lignes de sujet du score : toutes en mode complet, celles des sujets clés en mode court', () => {
+    fc.assert(
+      fc.property(arbInput, ({ selection, state }) => {
+        const board = scoreCandidates({ bank, selection, state, versionCount: 1 });
+        const priority = new Set(selection.priorityIndices);
+        for (const c of [...board.ranked, ...board.insufficient]) {
+          const subjects = subjectScores(bank, priority, c.questions);
+          expect(subjects.map((s) => s.themeId)).toEqual(themeIds);
+          const shown = state.mode === 'full' ? subjects : subjects.filter((s) => s.priority);
+          expect(shown.map((s): ThemeScore => ({ kind: 'theme', ...s }))).toEqual(c.themes.filter((t) => t.kind === 'theme'));
+        }
+      }),
+      { numRuns: 50 },
+    );
   });
 });
 
