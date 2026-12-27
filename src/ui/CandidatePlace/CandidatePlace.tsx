@@ -35,8 +35,11 @@ const CHIP = 'inline-flex min-h-touch items-center gap-2 rounded-md border px-4 
 /** En contrastes élevés, fonds et bordures colorés disparaissent : la sélection prend les couleurs du système. */
 const PRESSED = 'border-accent bg-accent-soft forced-colors:bg-[SelectedItem] forced-colors:text-[SelectedItemText] forced-colors:forced-color-adjust-none';
 const UNPRESSED = 'border-border bg-surface hover:bg-bg';
-/** Rangée défilante sous 640 px ; la marge intérieure laisse voir l'anneau de focus. */
-const ROW = '-mx-1 flex gap-2 overflow-x-auto p-1 sm:flex-wrap sm:overflow-visible';
+/**
+ * Rangée défilante sous 640 px ; la marge intérieure laisse voir l'anneau de focus, et `relative`
+ * garde dans la rangée les textes masqués des boutons, qui sinon élargissent la page.
+ */
+const ROW = 'relative -mx-1 flex gap-2 overflow-x-auto p-1 sm:flex-wrap sm:overflow-visible';
 
 /** Nom d'une ligne de la vue à un sujet : la ligne entière, au moins `--place-row-height` de haut. */
 const ROW_BUTTON = 'flex min-h-(--place-row-height) w-full items-center justify-end gap-1.5 rounded-sm px-1 text-right leading-3.5 hover:bg-bg aria-disabled:cursor-not-allowed';
