@@ -2,8 +2,8 @@ import type { Decorator, Meta, StoryObj } from '@storybook/nextjs-vite';
 import { useState } from 'react';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { GlossaryProvider } from '@/lib/glossary/GlossaryProvider';
-import { expectHighlighted } from '@/ui/DefinedTerm/story-checks';
 import { QuestionCard, type QuestionCardProps } from './QuestionCard';
+import { expectHighlighted } from '@/ui/DefinedTerm/story-checks';
 
 function Controlled(props: QuestionCardProps) {
   const [value, setValue] = useState(props.value);
