@@ -3,10 +3,13 @@
 // emploie la même fonction du cœur : les deux nombres sont comparables (SC-005).
 import { rankedCandidates, type Selection } from '@/core/selection';
 import type { BankVersion } from '@/core/bank';
-import type { ModeOption } from '@/ui/ModeChoice';
+import type { Mode } from '@/core/types';
+
+/** Forme attendue par `ModeChoice`, redite ici : ce dossier n'importe pas `@/ui`. */
+export type ModeCounts = { mode: Mode; questionCount: number; rankedCount: number; candidateCount: number };
 
 /** Le mode court d'abord, comme sur l'écran. */
-export function modeOptions(bank: BankVersion, selections: { readonly short: Selection; readonly full: Selection }): ModeOption[] {
+export function modeOptions(bank: BankVersion, selections: { readonly short: Selection; readonly full: Selection }): ModeCounts[] {
   return (['short', 'full'] as const).map((mode) => ({
     mode,
     questionCount: selections[mode].items.length,
