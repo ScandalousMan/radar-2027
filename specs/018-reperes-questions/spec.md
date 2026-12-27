@@ -14,6 +14,10 @@ Décisions du propriétaire (2026-12-26) :
 - **L'explication s'ouvre à la demande**, jamais au moment où la question s'affiche.
 - **Une infographie quand elle aide**, selon un modèle commun.
 - **S'inspirer d'autres sites** pour la méthode, sans tenir leurs affirmations pour vraies, et sans jamais reprendre un chiffre de sondage.
+- **Une modale**, et non un texte qui apparaît dans la page (2026-12-27).
+- **Un déclencheur qui suit le design system** : le bouton à contour de la première maquette est écarté (2026-12-27).
+- **Une vraie infographie**, avec des illustrations et un mécanisme, et non un simple graphique en barres (2026-12-27). Le [modèle](blueprint-infographies.md) est refait.
+- **Reformulations** : la 171 est acceptée. Les 172 et 173 sont refusées, leurs énoncés actuels restent.
 - La seconde relecture du lot pilote est faite par une personne extérieure.
 
 ## Documents joints
@@ -45,21 +49,22 @@ Le tri du 2026-12-26 donne 60 questions où une explication aide, 18 où il manq
 
 **Une question publiée est dépassée** : « Les réductions automatiques de peine doivent être supprimées ». La loi n° 2021-1729 du 22 décembre 2021 a supprimé les crédits automatiques de réduction de peine pour les personnes écrouées depuis le 1er janvier 2023 ([ministère de la Justice](https://www.justice.gouv.fr/actualites/espace-presse/projet-loi-deric-dupond-moretti-definitivement-adopte), [code de procédure pénale, art. 721 et suivants](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006167533)). L'énoncé présuppose donc une règle qui ne vaut plus que pour les personnes écrouées avant cette date, ce que la grille de neutralité interdit. Elle doit être retirée ou réécrite sans attendre cette spec (décision 3).
 
-## Expérience proposée
+## Expérience
 
-La question s'affiche comme aujourd'hui, avec un bouton « En savoir plus » sous l'énoncé.
+Sous l'énoncé, un lien « En savoir plus sur cette question » a le même style que tous les liens du site : couleur d'accent, souligné, sans cadre. Il ouvre une **modale**, la même sur téléphone et sur ordinateur. La question ne bouge pas derrière.
 
-**Niveau 1, à l'ouverture** (80 mots au plus, hors infographie) :
+La modale contient, dans cet ordre :
 
-1. **Aujourd'hui** : la règle ou la situation actuelle, avec l'infographie s'il y en a une.
-2. **Ce que veulent les personnes pas d'accord** et **Ce que veulent les personnes d'accord** : deux blocs identiques, côte à côte ou l'un sous l'autre, dans l'ordre des boutons de réponse.
-3. **Ce que la question ne dit pas** : les points ouverts.
+1. l'énoncé de la question et un bouton pour fermer ;
+2. l'infographie, ou une à deux phrases sur la situation actuelle quand l'image n'apporte rien ;
+3. « Pourquoi répondre « pas d'accord » » et « Pourquoi répondre « d'accord » », deux blocs identiques, dans l'ordre des boutons de réponse ;
+4. « Ce que la question ne précise pas » ;
+5. « Voir les sources », replié : source de chaque élément, date de vérification, faits débattus, signalement d'une erreur ;
+6. un bouton « Revenir à la question ».
 
-**Niveau 2, replié** : « Sources et détails », avec les faits admis, les points débattus, la source de chaque élément, la date de vérification et le signalement d'une erreur.
+Hors infographie et sources, l'explication compte 80 mots au plus. On ne répond pas dans la modale. La même modale s'ouvre depuis le détail des résultats.
 
-Sur ordinateur, l'explication s'ouvre sous l'énoncé et les réponses descendent. Sur téléphone, un panneau monte du bas, se ferme d'un geste et laisse l'énoncé visible. La question suivante s'affiche toujours fermée. La même explication est accessible depuis le détail des résultats.
-
-Une maquette figure sur la page de validation du 2026-12-26.
+La maquette du 2026-12-27 montre trois questions avec des chiffres vérifiés : nucléaire, prestations non contributives, allègements de cotisations.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -73,11 +78,11 @@ En tant que répondant, j'ouvre l'explication d'une question pour connaître la 
 
 **Acceptance Scenarios**:
 
-1. **Given** une question avec explication, **When** elle s'affiche, **Then** seul le bouton est visible, au même endroit pour toutes les questions.
+1. **Given** une question avec explication, **When** elle s'affiche, **Then** seul le lien « En savoir plus sur cette question » est visible, au même endroit pour toutes les questions.
 2. **Given** l'explication ouverte, **When** le répondant la lit, **Then** les deux avis ont le même style et une longueur comparable, et chacun pourrait être signé par ceux qui le défendent.
 3. **Given** un point que l'énoncé laisse ouvert, **When** la réponse en dépend, **Then** le texte rappelle que l'on peut passer la question.
 4. **Given** un répondant qui n'ouvre rien, **When** il répond, **Then** son parcours est le même qu'aujourd'hui.
-5. **Given** l'explication ouverte sur téléphone, **When** le répondant la ferme, **Then** il retrouve l'énoncé et les réponses sans avoir perdu sa place.
+5. **Given** la modale ouverte, **When** le répondant la ferme avec le bouton, la croix, la touche Échap ou un appui à l'extérieur, **Then** il retrouve la question à la même place, sa réponse en cours est gardée et le focus revient sur le lien.
 
 ---
 
@@ -143,8 +148,9 @@ En tant que propriétaire, je remplace un énoncé ambigu sans attribuer à un c
 
 #### Affichage
 
-- **FR-001**: L'explication DOIT être fermée par défaut et s'ouvrir d'un geste. Aucun message NE DOIT inciter à l'ouvrir.
-- **FR-002**: Elle DOIT suivre les deux niveaux décrits plus haut, être utilisable au clavier et rester lisible à 320 px.
+- **FR-001**: L'explication DOIT être fermée par défaut et s'ouvrir dans une modale, d'un geste. Aucun message NE DOIT inciter à l'ouvrir. Aucun contenu NE DOIT apparaître dans la page de la question ou déplacer les réponses.
+- **FR-001a**: Le déclencheur DOIT avoir le style des liens du site, sans cadre ni fond, avec une zone tactile de 44 px.
+- **FR-002**: La modale DOIT suivre l'ordre décrit plus haut, reprendre l'apparence et le comportement de la boîte de dialogue existante, garder le bouton de fermeture visible pendant le défilement, être utilisable au clavier et rester lisible à 320 px.
 - **FR-003**: Les deux avis DOIVENT suivre l'ordre des boutons de réponse, avec le même titre, le même style et la même place. Aucune couleur NE DOIT évoquer le bien, le mal ou un parti.
 - **FR-004**: L'explication NE DOIT avoir aucun effet sur la sélection, le score, les rangs ou le lien. Son ouverture NE DOIT PAS être mesurée.
 
@@ -161,7 +167,7 @@ En tant que propriétaire, je remplace un énoncé ambigu sans attribuer à un c
 
 #### Infographies
 
-- **FR-013**: Une infographie DOIT suivre l'un des six modèles du [blueprint](blueprint-infographies.md). Elle est dessinée par le site à partir de données vérifiées, jamais produite comme une image par une IA.
+- **FR-013**: Une infographie DOIT raconter un mécanisme, un parcours ou une comparaison avec des illustrations, selon le [modèle](blueprint-infographies.md). Un graphique seul (barres, courbe) ne suffit pas. Elle est dessinée par le site à partir de données vérifiées, jamais produite comme une image par une IA.
 - **FR-014**: Elle DOIT être omise quand une phrase suffit.
 
 #### Contrôle
@@ -189,7 +195,7 @@ En tant que propriétaire, je remplace un énoncé ambigu sans attribuer à un c
 | I. Neutralité | Avis symétriques et sourcés, grille publique, trois relectures pour le pilote |
 | II. Vie privée | Ouverture jamais mesurée ; aucun contenu chargé depuis un autre site |
 | III. Cœur métier | Score, sélection et liens indépendants |
-| IV, VI. Design system et i18n | Un composant d'explication, six modèles d'infographie dans Storybook ; contenus séparés des textes d'interface |
+| IV, VI. Design system et i18n | Un composant d'explication, une bibliothèque d'illustrations et six modèles d'infographie dans Storybook ; contenus séparés des textes d'interface |
 | V. Tests | Vérification des données bloquante ; parcours ouvert et fermé |
 | VII. Simplicité | Contenu statique, chargé à l'ouverture pour ne pas alourdir le questionnaire |
 
@@ -198,7 +204,7 @@ En tant que propriétaire, je remplace un énoncé ambigu sans attribuer à un c
 - **SC-001**: Au moins 4 personnes sur 5 disent avoir assez d'éléments pour répondre ou passer volontairement.
 - **SC-002**: Au moins 4 personnes sur 5 reformulent correctement l'avis opposé au leur.
 - **SC-003**: Aucune explication du pilote n'est jugée orientée par deux testeurs ou plus, dans un groupe d'au moins cinq personnes comprenant des partisans et des opposants.
-- **SC-004**: Pour une personne qui n'ouvre rien, le temps de réponse ne change pas. Une explication de niveau 1 se lit en moins de 30 secondes.
+- **SC-004**: Pour une personne qui n'ouvre rien, le temps de réponse ne change pas. Une explication, sources repliées, se lit en moins de 30 secondes.
 - **SC-005**: 100 % des faits publiés ont une source ouverte, vérifiée et datée.
 - **SC-006**: 0 position n'est reprise sur un énoncé reformulé sans relecture consignée.
 - **SC-007**: 100 % des liens existants gardent leurs scores et leurs rangs.
@@ -212,6 +218,5 @@ En tant que propriétaire, je remplace un énoncé ambigu sans attribuer à un c
 
 ## Décisions attendues du propriétaire
 
-1. **Expérience proposée** : à valider sur la maquette.
-2. **Questions à reformuler** : trois propositions dans [textes.md](../016-textes-clairs/textes.md), numéros 171 à 173.
-3. **Question sur les réductions automatiques de peine** : la mettre en réserve est proposé. La réécrire (« Les détenus doivent pouvoir obtenir des réductions de peine… ») demanderait de relire les positions connues.
+1. **Style des infographies** : à valider sur la maquette du 2026-12-27.
+2. **Question sur les réductions automatiques de peine** : la mettre en réserve est proposé. La réécrire (« Les détenus doivent pouvoir obtenir des réductions de peine… ») demanderait de relire les positions connues.

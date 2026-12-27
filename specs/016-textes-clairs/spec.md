@@ -4,17 +4,17 @@
 
 **Created**: 2026-12-24
 
-**Status**: Draft
+**Status**: Validée par le propriétaire le 2026-12-27, sauf le texte n° 104
 
 **Input**: Premiers retours d'utilisateurs, transmis par le propriétaire le 2026-12-24 (résumés et anonymisés ci-dessous) : « Propose des approches de solutions, uniquement à la maille de spécification, en respectant le principe de neutralité. Si certains sujets sont moins faciles que d'autres, commencer par les plus simples. »
 
-Décisions du propriétaire (2026-12-26) :
+Décisions du propriétaire (2026-12-26 et 2026-12-27) :
 
-- **Relire tous les textes du site**, repérer les tournures habituelles des textes générés, et proposer chaque phrase entière à la validation. Résultat : [textes.md](textes.md).
-- **Comparer plusieurs rendus** pour signaler un terme défini.
+- **Textes** : les 173 textes ont une décision, voir [textes.md](textes.md). Seul le n° 104 reste à trancher. L'agent choisit désormais les formulations, selon la [charte de rédaction](../../docs/charte-redaction.md).
+- **Termes définis** : rendu C, surligné.
+- **Neutre et sans avis** : option A. « Sans avis » rejoint le bouton qui passe la question, « Neutre » reste une réponse.
 - **Un seul classement** par questionnaire : le classement supplémentaire proposé dans la 017 est abandonné.
 - Le nombre de candidats classés par mode est affiché (FR-010).
-- « Neutre » et « Sans avis » : en discussion, voir US2.
 
 ## Des retours aux spécifications
 
@@ -61,7 +61,7 @@ En tant que répondant, je comprends dès le choix des sujets ce que ce choix ch
 
 **Acceptance Scenarios**:
 
-1. **Given** l'écran de choix des sujets, **When** le répondant lit l'explication, **Then** elle dit en phrases courtes que les sujets clés comptent trois fois plus, et qu'un désaccord sur ces sujets limite le score même en cas d'accord sur le reste.
+1. **Given** l'écran de choix des sujets, **When** le répondant lit l'explication, **Then** elle dit en phrases courtes que les sujets clés comptent trois fois plus, et qu'un désaccord sur ces sujets garde bas le score de proximité même en cas d'accord sur le reste.
 2. **Given** la page de résultats, **When** le répondant lit l'en-tête, **Then** il y trouve la même règle avec les mêmes mots, et le sens de l'échelle : 100 % pour des réponses identiques, 50 % pour autant d'accord que de désaccord, 0 % pour des réponses toutes opposées.
 
 ---
@@ -72,12 +72,7 @@ En tant que répondant, je distingue une opinion au milieu de l'échelle d'une a
 
 **Why this priority**: c'est la correction la plus simple parmi celles qui agissent sur les scores trop serrés, et elle ne touche pas à la formule.
 
-**Objection du propriétaire** (2026-12-26) : pour situer une personne, neutre et sans avis reviennent au même, et l'on peut déjà passer la question. C'est vrai pour la personne qui répond, pas pour le calcul : « neutre » compte (75 % ou 50 % d'accord), « passer » ne compte pas. Deux corrections sont possibles :
-
-| Option | Effet | Limite |
-|---|---|---|
-| **A. Déplacer « sans avis »** vers le bouton qui passe (proposée) | Six choix, comme aujourd'hui, chacun avec un sens | Il faut expliquer « neutre » en une phrase |
-| B. Un seul bouton « Neutre ou sans avis », hors calcul | Écran plus simple | En mode court, un sujet n'a que deux questions. Avec 20 % de réponses neutres, 23 % des sujets clés n'auraient plus de résultat (simulation v8), contre 0 % aujourd'hui |
+**Décision** (2026-12-27) : « sans avis » passe la question, « neutre » reste une réponse. L'autre option, un seul bouton hors calcul, aurait privé 23 % des sujets clés de résultat en mode court avec 20 % de réponses neutres (simulation v8), car un sujet n'y a que deux questions.
 
 Wahl-O-Mat garde aussi les deux : « neutre » compte pour moitié, « passer » sort la question du calcul.
 
@@ -106,14 +101,9 @@ En tant que répondant, j'ouvre la définition d'un terme technique depuis l'én
 2. **Given** la question sur le référendum portant sur un texte de loi, **When** le répondant touche le terme, **Then** la définition dit quels sujets la Constitution permet aujourd'hui.
 3. **Given** un terme défini dans un énoncé, **When** la question s'affiche, **Then** le répondant voit qu'il peut l'ouvrir sans survol ni légende, sur téléphone comme sur ordinateur.
 
-**Rendus comparés** (visibles sur la page de validation) :
+**Rendu retenu** (2026-12-27) : le terme est surligné avec la couleur d'accent claire du site (`accent-soft`) et souligné d'un trait plein de la couleur d'accent. Trois autres rendus ont été comparés : le pointillé actuel, un pointillé suivi d'un « ? », et la liste des mots sous l'énoncé.
 
-| Rendu | Pour | Contre |
-|---|---|---|
-| A. Actuel : pointillé d'un pixel, couleur du texte | Discret | Peu visible sous un énoncé de 24 px ; rien ne dit que l'on peut toucher |
-| **B. Pointillé épais, couleur d'accent, suivi d'un « ? »** (proposé) | Compris sans légende, ne dépend pas de la couleur | Un signe de plus dans l'énoncé |
-| C. Fond surligné | Très visible | Met en avant une partie de l'énoncé, ce qui peut orienter la lecture |
-| D. Mots expliqués listés sous l'énoncé | Cible large au doigt, énoncé intact | Répète le terme et allonge chaque question |
+Le surlignage attire l'œil sur une partie de l'énoncé. Pour ne pas orienter la lecture, il a la même apparence pour tous les termes et ne sert à rien d'autre dans une question.
 
 ---
 
@@ -142,9 +132,9 @@ En tant que visiteur, je comprends chaque phrase du site à la première lecture
 
 **Acceptance Scenarios**:
 
-1. **Given** les textes proposés, **When** le propriétaire les relit, **Then** il voit pour chacun la phrase entière, actuelle et proposée, et peut l'accepter, garder l'actuelle ou écrire la sienne.
+1. **Given** un écran où la personne doit agir, **When** elle lit le texte, **Then** elle sait quoi faire et ce qu'elle obtiendra.
 2. **Given** un texte accepté, **When** il est appliqué, **Then** son sens, ses nombres et ses variables sont inchangés, sauf changement décrit dans la proposition.
-3. **Given** un nouveau texte, **When** il est ajouté au site, **Then** il suit la grille de FR-013.
+3. **Given** un nouveau texte, **When** il est ajouté au site, **Then** il suit la charte de rédaction.
 
 ### Edge Cases
 
@@ -167,7 +157,7 @@ En tant que visiteur, je comprends chaque phrase du site à la première lecture
 
 #### Réponse neutre et absence d'avis
 
-- **FR-004** *(option A, à confirmer)*: Le niveau du milieu DOIT s'intituler « Neutre » et l'action qui passe la question « Sans avis, passer la question ». Ce point remplace les libellés de 004 FR-012 ; l'échelle garde cinq niveaux.
+- **FR-004**: Le niveau du milieu DOIT s'intituler « Neutre » et l'action qui passe la question « Sans avis, passer la question ». Ce point remplace les libellés de 004 FR-012 ; l'échelle garde cinq niveaux.
 - **FR-005**: L'aide DOIT dire, à la première question, qu'une réponse neutre compte comme une position au milieu de l'échelle et que « sans avis » retire la question du calcul pour tous les candidats.
 - **FR-006**: Les valeurs des réponses, la formule de score, le format des liens et la reprise d'un questionnaire NE DOIVENT PAS changer.
 
@@ -177,26 +167,15 @@ En tant que visiteur, je comprends chaque phrase du site à la première lecture
 - **FR-008**: Le lot DOIT traiter au moins : prestations sociales non contributives, référendum sur un texte de loi, cotisations sociales et leurs allègements, prélèvements obligatoires, impôts de production, bénéfices exceptionnels, retraite par capitalisation, revenu national brut, EPR2, petits réacteurs modulaires, marché européen de l'électricité, commandement intégré de l'OTAN, métiers en tension, réductions automatiques de peine, concession autoroutière, agences et opérateurs de l'État.
 - **FR-009**: Chaque définition DOIT respecter les règles de 009 (FR-013 à FR-015) : factuelle, 280 caractères au plus, source institutionnelle ouverte et vérifiée, relecture avant publication. Une définition NE DOIT PAS dire si une mesure est ambitieuse, coûteuse ou efficace.
 
-- **FR-009a**: Un terme défini DOIT être signalé par le rendu retenu (B proposé), de la même façon partout. Le repère NE DOIT PAS dépendre de la seule couleur, et le terme DOIT garder ses comportements actuels (toucher, clavier, survol, lecteur d'écran).
-- **FR-009b**: Les définitions existantes difficiles à lire DOIVENT être réécrites (dix proposées dans [textes.md](textes.md)). Chacune DOIT être comparée à sa source avant publication.
+- **FR-009a**: Un terme défini DOIT être surligné et souligné d'un trait plein, de la même façon partout où il s'ouvre. Le trait reste visible sans la couleur. Le fond et le trait DOIVENT garder un contraste suffisant en thèmes clair et sombre. Le surlignage NE DOIT signaler rien d'autre dans un énoncé. Le terme DOIT garder ses comportements actuels (toucher, clavier, survol, lecteur d'écran).
+- **FR-009b**: Les sept définitions retenues dans [textes.md](textes.md) (n° 161 à 167) DOIVENT remplacer les définitions actuelles. Chacune DOIT être comparée à sa source avant publication.
 
 #### Relecture des textes
 
-- **FR-012**: Seuls les textes acceptés par le propriétaire DOIVENT être appliqués.
-- **FR-013**: Tout texte du site DOIT éviter ces tournures :
-
-| Tournure | Exemple sur le site | À la place |
-|---|---|---|
-| Négation qui rassure | « Ce n'est pas un jugement : la même règle s'applique à tous. » | Dire la règle |
-| Deux-points qui expliquent | « L'aire dépend de l'ordre des thèmes : seules les valeurs se comparent. » | Deux phrases |
-| Propositions enchaînées par des points-virgules | Aide de la première question | Une idée par phrase |
-| Formule qui sonne bien | « Le bord, c'est vous : l'accord complet. » | Dire ce que l'on voit |
-| Série de trois, triple « ni » | Page Confidentialité | Garder l'utile, varier la construction |
-| Personne n'agit | « n'ont pas pu être chargées » | Nommer qui agit |
-| Mot abstrait ou interne | exploitable, calculable, couverture, plafond, bande | Mot courant |
-
-- **FR-014**: Une même notion DOIT porter un seul nom. Proposition : « accord » pour tous les pourcentages, à la place de score, proximité, alignement et affinité ; « sujet » à la place de « thème ».
-- **FR-015**: Une vérification automatique DOIT signaler, sans bloquer, les mots écartés par FR-014 dans les textes d'interface.
+- **FR-012**: Les textes retenus dans [textes.md](textes.md) DOIVENT être appliqués tels quels. Tout autre texte modifié DOIT suivre la charte et être ajouté à ce fichier. L'agent demande une décision seulement si le texte change le sens d'une règle, un engagement juridique ou l'énoncé d'une question.
+- **FR-013**: Tout texte du site DOIT suivre la [charte de rédaction](../../docs/charte-redaction.md) : ses cinq règles, ses tournures interdites et son vocabulaire.
+- **FR-014**: Une même notion DOIT porter un seul nom, celui du tableau de la charte. En particulier : « sujet » à la place de « thème », « score de proximité » pour le pourcentage avec un candidat, « d'accord » pour comparer deux réponses, « aligné » pour qualifier le résultat.
+- **FR-015**: Une vérification automatique DOIT signaler, sans bloquer, les mots et tournures écartés par la charte dans les textes d'interface.
 - **FR-016**: Les textes d'Exemplarité DOIVENT être figés avant l'envoi du dossier à l'avocat. Les textes de confidentialité DOIVENT garder toutes les informations actuelles.
 
 #### Choix du mode
@@ -227,7 +206,7 @@ En tant que visiteur, je comprends chaque phrase du site à la première lecture
 - **SC-003**: 100 % des termes de l'inventaire sont définis ou écartés avec un motif ; les deux termes cités par les utilisateurs sont définis.
 - **SC-004**: 100 % des liens de test des versions publiées donnent les mêmes scores et les mêmes rangs qu'avant.
 - **SC-006**: Sur un énoncé avec un terme défini, au moins 4 personnes sur 5 disent, sans aide, que l'on peut l'ouvrir.
-- **SC-007**: 100 % des textes de [textes.md](textes.md) ont une décision du propriétaire avant leur application.
+- **SC-007**: 100 % des textes retenus dans [textes.md](textes.md) sont en ligne, et aucune tournure interdite par la charte ne reste dans les textes d'interface.
 - **SC-005**: Les nombres affichés sur l'écran du mode sont égaux à ceux du rapport de couverture de la version.
 
 ## Assumptions
@@ -236,11 +215,6 @@ En tant que visiteur, je comprends chaque phrase du site à la première lecture
 - Les définitions entrent dans une pull request de données, distincte de celle des textes.
 - L'effet de FR-004 sur de vrais répondants n'est pas mesurable par le site : les réponses ne sont jamais envoyées. Il se vérifie par le test avec cinq personnes.
 
-## Décisions attendues du propriétaire
+## Décision attendue du propriétaire
 
-À donner sur la page de validation ou dans la conversation :
-
-1. **Textes** : accepter, garder ou réécrire chaque proposition.
-2. **Neutre et sans avis** : option A (proposée) ou B.
-3. **Rendu des termes définis** : B proposé.
-4. **Vocabulaire** : « accord » et « sujet » proposés.
+**Texte n° 104, qui relit les positions.** La phrase demandée parle de deux relecteurs. Les données indiquent un agent qui rédige et une personne qui relit. Proposition : « Les positions et les questions sont préparées avec l'aide d'une IA, puis relues avant publication. » Cette décision ne bloque pas le plan.

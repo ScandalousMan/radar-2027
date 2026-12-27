@@ -4,7 +4,7 @@
 
 **Created**: 2026-12-24 (révisée le 2026-12-26)
 
-**Status**: Draft
+**Status**: Validée par le propriétaire le 2026-12-27
 
 **Input**: Premiers retours d'utilisateurs (tableau complet dans la [016](../016-textes-clairs/spec.md)) : le mode complet écarte des candidats faute de données ; les résultats ne semblent pas départager les candidats.
 
@@ -13,6 +13,7 @@ Décisions du propriétaire (2026-12-26) :
 - **Un seul classement par questionnaire.** Le classement supplémentaire sur les questions du mode court, proposé dans la première version de cette spec, est abandonné.
 - **Pour chaque candidat**, montrer l'accord sur les sujets clés, les sujets où l'on est le plus aligné et ceux où l'on est le moins aligné.
 - Le message de classement serré est retenu, à cinq points.
+- La fiche proposée est validée (2026-12-27). Ses titres suivent la [charte de rédaction](../../docs/charte-redaction.md) : « Vos sujets clés », « Vous êtes le plus alignés », « Vous êtes le moins alignés ».
 
 ## Contexte
 
@@ -111,6 +112,7 @@ En tant que répondant, je suis averti quand l'écart est trop faible pour que l
 - **FR-001**: La page de résultats DOIT présenter un seul classement. Aucun autre rang ni score global NE DOIT être calculé sur une partie des questions.
 - **FR-002**: Le résumé de chaque candidat DOIT montrer tous les sujets clés, dans l'ordre habituel, avec leur pourcentage ou « pas assez de données ».
 - **FR-003**: Il DOIT montrer ensuite au plus trois sujets les plus proches et au plus trois les moins proches, pris parmi les sujets qui ne sont pas des sujets clés.
+- **FR-003a**: Les deux listes DOIVENT s'intituler « Vous êtes le plus alignés » et « Vous êtes le moins alignés ». Le titre « Vous êtes d'accord » NE DOIT PAS être employé pour un sujet : un sujet peut être le premier de la liste à 45 %. Il convient à une question où les deux réponses vont dans le même sens.
 - **FR-004**: Un sujet DOIT compter au moins deux questions répondues dont la position du candidat est connue, seuil actuel. L'ordre est : pourcentage exact, puis nombre de questions décroissant, puis ordre habituel.
 - **FR-005**: En mode court, ces pourcentages par sujet DOIVENT être calculés comme en mode complet, pour l'affichage seulement. Le score global du mode court, qui regroupe les autres sujets, NE DOIT PAS changer.
 - **FR-006**: Chaque sujet du résumé DOIT indiquer le nombre de questions sur lequel il repose et mener au détail de ces questions.

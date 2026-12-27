@@ -32,4 +32,4 @@
 ## Notes
 
 - « Feature meets measurable outcomes » se vérifie après la mise en œuvre et les tests avec des personnes.
-- 2 décisions attendues du propriétaire, chacune avec une valeur proposée ; à trancher avant `/speckit-plan`.
+- Toutes les décisions sont prises (2026-12-27).
