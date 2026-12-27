@@ -165,6 +165,36 @@ describe('DefinedTerm — survol à la souris', () => {
   });
 });
 
+describe('DefinedTerm — surlignage (016, FR-009a)', () => {
+  // Classes issues des tokens ; le style calculé et la coupure en fin de ligne sont vérifiés dans les stories.
+  it('fond accent-soft et trait plein accent, repris sur chaque ligne', () => {
+    renderTerm();
+    expect(term()).toHaveClass('bg-accent-soft', 'underline', 'decoration-solid', 'decoration-accent', 'box-decoration-clone');
+    expect(term()).not.toHaveClass('decoration-dotted');
+  });
+
+  it('ne change pas la couleur du texte', () => {
+    renderTerm();
+    expect(term().className).not.toMatch(/(^|\s)text-(fg|accent|current|you|danger|success)/);
+  });
+
+  it('n’est pas un <button> : les navigateurs ne le coupent pas en fin de ligne', () => {
+    renderTerm();
+    expect(term().tagName).toBe('SPAN');
+    expect(term()).toHaveAttribute('tabindex', '0');
+  });
+
+  it.each(['Enter', ' '])('la touche %j ne fait pas défiler la page et ne bascule pas en se répétant', (key) => {
+    renderTerm();
+    expect(fireEvent.keyDown(term(), { key })).toBe(false);
+    expect(bubble()).toBeInTheDocument();
+    expect(fireEvent.keyDown(term(), { key, repeat: true })).toBe(false);
+    expect(bubble()).toBeInTheDocument();
+    fireEvent.keyDown(term(), { key });
+    expect(bubble()).not.toBeInTheDocument();
+  });
+});
+
 describe('DefinedTerm — groupe, attributs et contenu', () => {
   it('une seule bulle ouverte dans un groupe', async () => {
     const user = userEvent.setup();
