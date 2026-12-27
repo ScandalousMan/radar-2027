@@ -7,7 +7,7 @@
 | clés de [textes.md](../textes.md) | remplacées | texte retenu |
 | `ui.modeChoice.ranked` | ajoutée | `{ranked, plural, one {# candidat classé} other {# candidats classés}} sur {total}` |
 | `questionnaire.mode.rankedNote` | ajoutée | « Ces nombres valent si vous répondez à toutes les questions. Un candidat est classé quand nous connaissons sa position sur assez de questions. » |
-| `results.header.scale` | ajoutée | « À 100 %, vous répondez comme lui à toutes les questions. À 50 %, vos accords et vos désaccords s’équilibrent. À 0 %, vos réponses sont toutes opposées. » |
+| `results.header.scale` | ajoutée | « À 100 %, vous répondez comme lui à toutes les questions. À 50 %, vos accords et vos désaccords s’équilibrent. À 0 %, vos réponses sont toutes opposées sur vos sujets clés. » |
 
 Aucune clé n'est renommée ni supprimée, sauf si plus aucun code ne l'emploie.
 

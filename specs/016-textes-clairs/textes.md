@@ -4,10 +4,10 @@ Relecture complète des 581 textes de l'interface (`src/i18n/messages/fr.json`),
 
 | Décision | Nombre |
 |---|---|
-| Proposition acceptée | 95 |
+| Proposition acceptée | 93 |
 | Texte actuel gardé | 42 |
 | Écrit par le propriétaire | 21 |
-| Ajusté par l'agent, avec la raison | 15 |
+| Ajusté par l'agent, avec la raison | 17 |
 
 « Ajusté » désigne un texte aligné sur la [charte de rédaction](../../docs/charte-redaction.md) après la réponse du propriétaire, ou corrigé parce qu'il serait inexact.
 
@@ -739,10 +739,10 @@ Relecture complète des 581 textes de l'interface (`src/i18n/messages/fr.json`),
 - Actuel : Ce que radar-2027 mesure, ce qu’il ne mesure jamais et vos droits.
 - Retenu : Détails de la politique de confidentialité du site.
 
-**141** · `privacy.intro` · ajusté (« seules données collectées » serait inexact : l’hébergeur traite aussi l’adresse IP, comme le dit la suite de la page)
+**141** · `privacy.intro` · ajusté (« affluence » ne couvrait pas toutes les étapes mesurées et « agrégée » avait disparu, FR-016)
 
 - Actuel : Vos réponses restent dans votre navigateur. Le site mesure seulement, de façon agrégée, combien de visites franchissent chaque étape.
-- Retenu : Vos réponses restent dans votre navigateur. Le site ne mesure que son affluence, avec des statistiques anonymes.
+- Retenu : Vos réponses restent dans votre navigateur. Le site mesure seulement combien de visites franchissent chaque étape, avec des statistiques anonymes et agrégées.
 
 **142** · `privacy.measured.intro` · écrit par le propriétaire
 
@@ -845,7 +845,7 @@ Relecture complète des 581 textes de l'interface (`src/i18n/messages/fr.json`),
 
 ## Glossaire : définitions
 
-**161** · `glossaire:aide-publique-developpement` · ajusté (nouvelle rédaction demandée)
+**161** · `glossaire:aide-publique-developpement` · ajusté (nouvelle rédaction demandée ; sources remplacées à la relecture)
 
 - Actuel : Financements publics, dons ou prêts à conditions favorables, destinés au développement économique et à l'amélioration du niveau de vie des pays en développement. Son niveau est exprimé en part du revenu national brut ; l'objectif fixé par les Nations unies est de 0,7 %.
 - Retenu : Argent que la France donne, ou prête à un taux avantageux, pour aider des pays en développement. L’ONU demande aux pays riches d’y consacrer 0,7 % de leur revenu national chaque année.
@@ -855,10 +855,10 @@ Relecture complète des 581 textes de l'interface (`src/i18n/messages/fr.json`),
 - Actuel : Procédure par laquelle le Premier ministre engage la responsabilité du Gouvernement sur un texte : celui-ci est considéré comme adopté sans vote, sauf si une motion de censure est votée par l'Assemblée nationale.
 - Retenu : Procédure qui permet au Premier ministre de faire adopter un texte sans vote. Le texte est adopté, sauf si l’Assemblée nationale vote une motion de censure, qui renverse le Gouvernement.
 
-**163** · `glossaire:artificialisation-des-sols` · accepté
+**163** · `glossaire:artificialisation-des-sols` · ajusté à la relecture (la source parle d’une partie des fonctions du sol)
 
 - Actuel : Altération durable des fonctions écologiques d'un sol (biologiques, hydriques, climatiques) et de son potentiel agronomique par son occupation ou son usage, par exemple par l'urbanisation d'espaces naturels, agricoles ou forestiers.
-- Retenu : Transformation d’un sol naturel, agricole ou forestier, par exemple par des constructions ou des routes, qui l’empêche durablement d’absorber l’eau, de stocker du carbone ou de faire pousser des plantes.
+- Retenu : Transformation d’un sol naturel, agricole ou forestier, par exemple par des constructions ou des routes, qui réduit durablement sa capacité à absorber l’eau, à stocker du carbone ou à faire pousser des plantes.
 
 **164** · `glossaire:comparution-immediate` · accepté
 
@@ -875,10 +875,10 @@ Relecture complète des 581 textes de l'interface (`src/i18n/messages/fr.json`),
 - Actuel : Principe qui permet d'attribuer la nationalité française en raison de la naissance d'un enfant en France, et éventuellement de celle d'un de ses parents. Le droit français le combine avec le droit du sang, qui l'attribue par filiation.
 - Retenu : Règle qui permet de devenir français parce qu’on est né en France, sous certaines conditions. Elle s’ajoute au droit du sang : un enfant est français si l’un de ses parents l’est.
 
-**167** · `glossaire:produit-interieur-brut` · accepté
+**167** · `glossaire:produit-interieur-brut` · ajusté à la relecture (le PIB additionne des valeurs ajoutées, pas toute la production)
 
 - Actuel : Indicateur qui mesure la richesse créée par l'ensemble des agents, privés et publics, sur le territoire national pendant une période donnée, notamment comme la somme des valeurs ajoutées.
-- Retenu : Valeur de tout ce qui est produit dans le pays pendant une période, en général un an. Il sert à mesurer la taille de l’économie.
+- Retenu : Valeur des richesses créées dans le pays pendant une période, en général un an. Il sert à mesurer la taille de l’économie.
 
 **168** · `glossaire:scrutin-proportionnel` · gardé
 

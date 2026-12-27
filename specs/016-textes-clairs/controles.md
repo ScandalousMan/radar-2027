@@ -73,3 +73,9 @@ Hors du périmètre de T010, mais lié à FR-003 (`results.header.scale`, texte 
 
 - « À 0 %, vos réponses sont toutes opposées » : le score global est le minimum du score pondéré et du score sur les sujets clés. Il vaut 0 % dès que les sujets clés sont à l'opposé, même avec un accord sur le reste.
 - « Toutes opposées » s'entend de −2 contre +2. Des réponses toutes opposées à un cran du milieu (−1 contre +1) donnent 50 %.
+
+## Suites données (2026-12-27)
+
+- `results.header.scale` : corrigé, « sur vos sujets clés » est ajouté pour 0 %. Le score global vaut 0 exactement quand toutes les réponses sur les sujets clés sont opposées.
+- `privacy.intro` (n° 141) : corrigé, la mesure des étapes et « agrégées » sont rétablies. Les tableaux ci-dessus décrivent l'état avant cette correction.
+- Les autres écarts sont mineurs et portent sur des textes acceptés ou écrits par le propriétaire. Ils restent en l'état et lui sont signalés.

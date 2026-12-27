@@ -29,7 +29,7 @@
 
 ## Phase 1: Setup
 
-- [ ] T001 Vérifier que chaque « Actuel » de `specs/016-textes-clairs/textes.md` est égal au texte de `src/i18n/messages/fr.json`, puis écrire chaque « Retenu » avec un script à usage unique, non versionné (R1). Le script refuse d'écrire si un texte diffère ou si les variables ICU changent, hors formes du pluriel. Attendu : 153 clés comparées, 117 textes remplacés, 36 gardés. Les numéros 154 à 173 ne sont pas concernés.
+- [X] T001 Vérifier que chaque « Actuel » de `specs/016-textes-clairs/textes.md` est égal au texte de `src/i18n/messages/fr.json`, puis écrire chaque « Retenu » avec un script à usage unique, non versionné (R1). Le script refuse d'écrire si un texte diffère ou si les variables ICU changent, hors formes du pluriel. Attendu : 153 clés comparées, 117 textes remplacés, 36 gardés. Les numéros 154 à 173 ne sont pas concernés.
 
 ---
 
@@ -37,7 +37,7 @@
 
 **⚠️ Le lot A doit finir cette phase avant ses histoires. Les lots B et C n'en dépendent pas.**
 
-- [ ] T002 Aligner les 14 textes hors liste qui emploient un mot écarté (R2) dans `src/i18n/messages/fr.json` : `ui.coverageList.coverageLabel`, `ui.questionCard.themes`, `ui.themeScoreList.others`, `ui.comparisonTable.theme`, `ui.radarChart.axes`, `ui.radarChart.theme`, `methodology.selection.coverage`, `methodology.selection.priorities`, `methodology.coverage.priorities`, `methodology.themes.title`, `methodology.scoring.exampleA`, `methodology.scoring.exampleB`, `results.candidate.othersGroup`, `privacy.measured.fieldsIntro`. Ajouter chaque changement à une section « Textes ajoutés par l'agent » de `textes.md`, au même format, avec les numéros suivants. Dépend de T001.
+- [X] T002 Aligner les 14 textes hors liste qui emploient un mot écarté (R2) dans `src/i18n/messages/fr.json` : `ui.coverageList.coverageLabel`, `ui.questionCard.themes`, `ui.themeScoreList.others`, `ui.comparisonTable.theme`, `ui.radarChart.axes`, `ui.radarChart.theme`, `methodology.selection.coverage`, `methodology.selection.priorities`, `methodology.coverage.priorities`, `methodology.themes.title`, `methodology.scoring.exampleA`, `methodology.scoring.exampleB`, `results.candidate.othersGroup`, `privacy.measured.fieldsIntro`. Ajouter chaque changement à une section « Textes ajoutés par l'agent » de `textes.md`, au même format, avec les numéros suivants. Dépend de T001.
 
 **Checkpoint**: `src/i18n/messages.test.ts` passe.
 
@@ -49,12 +49,12 @@
 
 **Independent Test**: `pnpm check:wording` ne trouve aucun mot écarté hors des exceptions, et chaque texte retenu se retrouve dans `fr.json`.
 
-- [ ] T003 [US5] Adapter les tests, stories et fixtures qui écrivent un ancien texte en dur, dans `src/**` et `e2e/**` (dont `e2e/methodology.spec.ts` et `e2e/results.spec.ts`). Préférer la lecture du message par sa clé. Aucune assertion n'est supprimée ni affaiblie.
-- [ ] T004 [P] [US5] Tests de la vérification dans `src/i18n/wording.test.ts` et `scripts/i18n/check-wording.test.ts` : mot trouvé, exception respectée, exception sans raison, clé d'exception inconnue, format `::warning::` en CI, codes de sortie du contrat.
-- [ ] T005 [US5] Écrire `src/i18n/wording.ts` (motifs, conseils, exceptions avec leur raison, tirés de la charte) et `scripts/i18n/check-wording.ts`, puis le script `check:wording` de `package.json`. Les textes gardés ou écrits par le propriétaire qui emploient un mot écarté entrent dans les exceptions. Dépend de T002 et T004.
-- [ ] T006 [US5] Ajouter l'étape `check:wording` à `.github/workflows/ci.yml` et à `verify` dans `package.json`. Elle avertit sans bloquer. Dépend de T005.
-- [ ] T007 [US5] Refaire les images de partage `src/app/opengraph-image.png` et `src/app/twitter-image.png` avec `pnpm exec tsx scripts/og/render.ts`, car elles contiennent `home.description` et `home.privacy`, puis les regarder.
-- [ ] T008 [US5] Relire la page de confidentialité, ancienne et nouvelle version, information par information (FR-016), avec `privacy.*` de `src/i18n/messages/fr.json`. Consigner le tableau dans `specs/016-textes-clairs/controles.md`.
+- [X] T003 [US5] Adapter les tests, stories et fixtures qui écrivent un ancien texte en dur, dans `src/**` et `e2e/**` (dont `e2e/methodology.spec.ts` et `e2e/results.spec.ts`). Préférer la lecture du message par sa clé. Aucune assertion n'est supprimée ni affaiblie.
+- [X] T004 [P] [US5] Tests de la vérification dans `src/i18n/wording.test.ts` et `scripts/i18n/check-wording.test.ts` : mot trouvé, exception respectée, exception sans raison, clé d'exception inconnue, format `::warning::` en CI, codes de sortie du contrat.
+- [X] T005 [US5] Écrire `src/i18n/wording.ts` (motifs, conseils, exceptions avec leur raison, tirés de la charte) et `scripts/i18n/check-wording.ts`, puis le script `check:wording` de `package.json`. Les textes gardés ou écrits par le propriétaire qui emploient un mot écarté entrent dans les exceptions. Dépend de T002 et T004.
+- [X] T006 [US5] Ajouter l'étape `check:wording` à `.github/workflows/ci.yml` et à `verify` dans `package.json`. Elle avertit sans bloquer. Dépend de T005.
+- [X] T007 [US5] Refaire les images de partage `src/app/opengraph-image.png` et `src/app/twitter-image.png` avec `pnpm exec tsx scripts/og/render.ts`, car elles contiennent `home.description` et `home.privacy`, puis les regarder.
+- [X] T008 [US5] Relire la page de confidentialité, ancienne et nouvelle version, information par information (FR-016), avec `privacy.*` de `src/i18n/messages/fr.json`. Consigner le tableau dans `specs/016-textes-clairs/controles.md`.
 
 ---
 
@@ -64,8 +64,8 @@
 
 **Independent Test**: lire l'écran des sujets et l'en-tête des résultats ; la règle est la même et le sens de 0, 50 et 100 % est donné.
 
-- [ ] T009 [US1] Ajouter `results.header.scale` à `src/i18n/messages/fr.json` et l'afficher dans `src/ui/ResultsHeader/ResultsHeader.tsx`, après la règle des sujets clés et avant le lien vers la Méthodologie. Mettre à jour `ResultsHeader.test.tsx` et `ResultsHeader.stories.tsx`, dont 320 px (R9).
-- [ ] T010 [US1] Comparer chaque texte `methodology.scoring.*`, `methodology.selection.*` et `methodology.coverage.*` au code de `src/core` et de `src/lib/results/place.ts` (FR-003). Consigner clé, règle dans le code et conclusion dans `specs/016-textes-clairs/controles.md`. Un écart se signale à l'agent principal ; un texte du propriétaire n'est pas modifié sans lui.
+- [X] T009 [US1] Ajouter `results.header.scale` à `src/i18n/messages/fr.json` et l'afficher dans `src/ui/ResultsHeader/ResultsHeader.tsx`, après la règle des sujets clés et avant le lien vers la Méthodologie. Mettre à jour `ResultsHeader.test.tsx` et `ResultsHeader.stories.tsx`, dont 320 px (R9).
+- [X] T010 [US1] Comparer chaque texte `methodology.scoring.*`, `methodology.selection.*` et `methodology.coverage.*` au code de `src/core` et de `src/lib/results/place.ts` (FR-003). Consigner clé, règle dans le code et conclusion dans `specs/016-textes-clairs/controles.md`. Un écart se signale à l'agent principal ; un texte du propriétaire n'est pas modifié sans lui.
 
 ---
 
@@ -75,9 +75,9 @@
 
 **Independent Test**: choisir « Sans avis, passer la question » : la réponse enregistrée est `skipped`, et la question ne compte pour aucun candidat.
 
-- [ ] T011 [US2] Vérifier que les nouveaux libellés de `ui.likert.neutral`, `ui.likert.skip` et `questionnaire.questions.hint` s'affichent dans `src/ui/LikertChoice` et `src/ui/QuestionCard`, sans débordement à 320 px. Mettre à jour leurs stories. Les valeurs `0` et `'skipped'` ne changent pas (FR-006).
-- [ ] T012 [US2] Compléter `e2e/questionnaire.spec.ts` : aide visible dès la première question, « Neutre » sans « sans avis », « Sans avis » enregistré comme question passée, et reprise d'un questionnaire commencé avant le changement sans conversion des réponses neutres.
-- [ ] T013 [US2] Contrôles du lot A : lint, types, tests unitaires, stories en clair et en sombre, `check:wording`, `build:e2e` et parcours. Le rejeu des liens de toutes les versions publiées donne les mêmes scores et les mêmes rangs (SC-004). Aucun fichier de `src/core` ne change.
+- [X] T011 [US2] Vérifier que les nouveaux libellés de `ui.likert.neutral`, `ui.likert.skip` et `questionnaire.questions.hint` s'affichent dans `src/ui/LikertChoice` et `src/ui/QuestionCard`, sans débordement à 320 px. Mettre à jour leurs stories. Les valeurs `0` et `'skipped'` ne changent pas (FR-006).
+- [X] T012 [US2] Compléter `e2e/questionnaire.spec.ts` : aide visible dès la première question, « Neutre » sans « sans avis », « Sans avis » enregistré comme question passée, et reprise d'un questionnaire commencé avant le changement sans conversion des réponses neutres.
+- [X] T013 [US2] Contrôles du lot A : lint, types, tests unitaires, stories en clair et en sombre, `check:wording`, `build:e2e` et parcours. Le rejeu des liens de toutes les versions publiées donne les mêmes scores et les mêmes rangs (SC-004). Aucun fichier de `src/core` ne change.
 
 ---
 
@@ -89,25 +89,25 @@
 
 ### Lot B : surlignage
 
-- [ ] T014 [P] [US3] Ajouter à `src/ui/tokens.test.ts` le contraste du couple `--color-accent` et `--color-accent-soft`, à 3:1 au moins dans les deux thèmes, et à `src/ui/DefinedTerm/DefinedTerm.test.tsx` les exigences du contrat : fond, trait plein, couleur du texte inchangée.
-- [ ] T015 [US3] Surligner le terme dans `src/ui/DefinedTerm/DefinedTerm.tsx` : fond `accent-soft`, trait plein `accent`, `box-decoration-break: clone`. Passer les tokens d'épaisseur et de décalage à 2 px et 0,2 em dans `src/ui/tokens.css`. Les comportements ne changent pas (FR-009a). Dépend de T014.
-- [ ] T016 [US3] Compléter `src/ui/DefinedTerm/DefinedTerm.stories.tsx` : terme coupé sur deux lignes à 320 px, deux termes dans un énoncé, thème sombre. Vérifier aussi `QuestionCard` et `QuestionDetail`, seuls autres écrans où un terme s'ouvre, et qu'aucun autre élément d'un énoncé n'emploie ce rendu. Regarder les captures.
-- [ ] T017 [US3] Mettre à jour la ligne « Repère (FR-016) » de `specs/009-couverture-definitions/contracts/defined-term-ui.md`, avec un renvoi vers la 016. Ajouter à `e2e/glossary.spec.ts` le contrôle du surlignage et du trait.
+- [X] T014 [P] [US3] Ajouter à `src/ui/tokens.test.ts` le contraste du couple `--color-accent` et `--color-accent-soft`, à 3:1 au moins dans les deux thèmes, et à `src/ui/DefinedTerm/DefinedTerm.test.tsx` les exigences du contrat : fond, trait plein, couleur du texte inchangée.
+- [X] T015 [US3] Surligner le terme dans `src/ui/DefinedTerm/DefinedTerm.tsx` : fond `accent-soft`, trait plein `accent`, `box-decoration-break: clone`. Passer les tokens d'épaisseur et de décalage à 2 px et 0,2 em dans `src/ui/tokens.css`. Les comportements ne changent pas (FR-009a). Dépend de T014.
+- [X] T016 [US3] Compléter `src/ui/DefinedTerm/DefinedTerm.stories.tsx` : terme coupé sur deux lignes à 320 px, deux termes dans un énoncé, thème sombre. Vérifier aussi `QuestionCard` et `QuestionDetail`, seuls autres écrans où un terme s'ouvre, et qu'aucun autre élément d'un énoncé n'emploie ce rendu. Regarder les captures.
+- [X] T017 [US3] Mettre à jour la ligne « Repère (FR-016) » de `specs/009-couverture-definitions/contracts/defined-term-ui.md`, avec un renvoi vers la 016. Ajouter à `e2e/glossary.spec.ts` le contrôle du surlignage et du trait.
 
 ### Lot C : recherche et rédaction du second lot
 
-- [ ] T018 [US3] Inventaire des termes techniques des énoncés de la v8, des deux questions ajoutées par la v9 et de la question 171, dans `data/relectures/2026-12-27-glossaire-2.md` : chaque terme est à définir, déjà défini, ou écarté avec un motif (FR-007).
-- [ ] T019 [P] [US3] Groupe 1, recherche et rédaction : prestations sociales non contributives, cotisations sociales, allègements de cotisations sociales, prélèvements obligatoires, impôts de production, bénéfices exceptionnels, retraite par capitalisation, revenu national brut.
-- [ ] T020 [P] [US3] Groupe 2, recherche et rédaction : référendum sur un texte de loi, agences et opérateurs de l'État, commandement intégré de l'OTAN, marché européen de l'électricité, EPR2, petits réacteurs modulaires, métiers en tension, concession autoroutière.
-- [ ] T021 [P] [US3] Groupe 3, à définir seulement si une source institutionnelle le permet et si le terme gêne la lecture : accords de libre-échange, peines alternatives, aide active à mourir, instruction en famille, titre de séjour, logiciels libres, signes religieux ostensibles, reconnaissance faciale en temps réel.
-- [ ] T022 [US3] Réunir les trois groupes dans `data/corpus/glossaire.yaml` (`status: draft`, `author: claude`) et dans le dossier de relecture. Reprendre mot pour mot les sept définitions retenues (n° 161 à 167, FR-009b). Dépend de T018 à T021.
-- [ ] T023 [US3] Contrôle par script : 280 caractères au plus, formes retrouvées dans les énoncés, aucun conflit de forme, sources sur un domaine de `institutionalDomains`, liens ouverts, fichier publié sous 30 Kio. Dépend de T022.
+- [X] T018 [US3] Inventaire des termes techniques des énoncés de la v8, des deux questions ajoutées par la v9 et de la question 171, dans `data/relectures/2026-12-27-glossaire-2.md` : chaque terme est à définir, déjà défini, ou écarté avec un motif (FR-007).
+- [X] T019 [P] [US3] Groupe 1, recherche et rédaction : prestations sociales non contributives, cotisations sociales, allègements de cotisations sociales, prélèvements obligatoires, impôts de production, bénéfices exceptionnels, retraite par capitalisation, revenu national brut.
+- [X] T020 [P] [US3] Groupe 2, recherche et rédaction : référendum sur un texte de loi, agences et opérateurs de l'État, commandement intégré de l'OTAN, marché européen de l'électricité, EPR2, petits réacteurs modulaires, métiers en tension, concession autoroutière.
+- [X] T021 [P] [US3] Groupe 3, à définir seulement si une source institutionnelle le permet et si le terme gêne la lecture : accords de libre-échange, peines alternatives, aide active à mourir, instruction en famille, titre de séjour, logiciels libres, signes religieux ostensibles, reconnaissance faciale en temps réel.
+- [X] T022 [US3] Réunir les trois groupes dans `data/corpus/glossaire.yaml` (`status: draft`, `author: claude`) et dans le dossier de relecture. Reprendre mot pour mot les sept définitions retenues (n° 161 à 167, FR-009b). Dépend de T018 à T021.
+- [X] T023 [US3] Contrôle par script : 280 caractères au plus, formes retrouvées dans les énoncés, aucun conflit de forme, sources sur un domaine de `institutionalDomains`, liens ouverts, fichier publié sous 30 Kio. Dépend de T022.
 
 ### Lot E : relecture et publication
 
-- [ ] T024 [US3] Relecture par un agent qui n'est pas l'auteur : il reçoit les termes et les sources, sans les raisons de l'auteur. Il ouvre chaque source et juge l'exactitude, la neutralité (FR-009) et la clarté, y compris pour les sept définitions réécrites. Résultat dans `data/relectures/2026-12-27-glossaire-2.md`. Dépend de T023.
-- [ ] T025 [US3] Corriger ou écarter chaque terme refusé, le faire relire à nouveau, puis passer les termes validés à `reviewed` au nom d'adrien (validation automatisée au-delà de dix éléments). Dépend de T024.
-- [ ] T026 [US3] `pnpm data:glossary`, `pnpm data:validate`, tests unitaires et rejeu des liens. `public/data/glossary.json` est le seul fichier publié qui change. Dépend de T025.
+- [X] T024 [US3] Relecture par un agent qui n'est pas l'auteur : il reçoit les termes et les sources, sans les raisons de l'auteur. Il ouvre chaque source et juge l'exactitude, la neutralité (FR-009) et la clarté, y compris pour les sept définitions réécrites. Résultat dans `data/relectures/2026-12-27-glossaire-2.md`. Dépend de T023.
+- [X] T025 [US3] Corriger ou écarter chaque terme refusé, le faire relire à nouveau, puis passer les termes validés à `reviewed` au nom d'adrien (validation automatisée au-delà de dix éléments). Dépend de T024.
+- [X] T026 [US3] `pnpm data:glossary`, `pnpm data:validate`, tests unitaires et rejeu des liens. `public/data/glossary.json` est le seul fichier publié qui change. Dépend de T025.
 
 ---
 
