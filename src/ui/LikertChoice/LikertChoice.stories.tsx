@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
 import { useState } from 'react';
 import { expect, fn, userEvent, within } from 'storybook/test';
+import fr from '@/i18n/messages/fr.json';
 import { LikertChoice, type LikertChoiceProps } from './LikertChoice';
 
 function Controlled(props: LikertChoiceProps) {
@@ -53,6 +54,13 @@ export const Etroit320: Story = {
   name: 'Étroit 320 px',
   globals: { viewport: { value: 'mobile320', isRotated: false } },
   args: { value: 1 },
+  // 016 (FR-004) : « Neutre » seul au milieu, « Sans avis » sur l'action qui passe, sans débordement.
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    await expect(canvas.getByRole('radio', { name: fr.ui.likert.neutral })).toBeInTheDocument();
+    await expect(canvas.getByText(fr.ui.likert.skip)).toBeVisible();
+    await expect(document.documentElement.scrollWidth).toBeLessThanOrEqual(document.documentElement.clientWidth);
+  },
 };
 
 export const Commit: Story = {

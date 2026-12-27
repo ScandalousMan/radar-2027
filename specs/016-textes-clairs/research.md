@@ -66,6 +66,6 @@
 
 ## R9. Sens de l'échelle sur la page de résultats
 
-**Decision** : une phrase ajoutée sous la règle des sujets clés, dans `ResultsHeader` : « À 100 %, vous répondez comme lui à toutes les questions. À 50 %, vos accords et vos désaccords s'équilibrent. À 0 %, vos réponses sont toutes opposées. »
+**Decision** : une phrase ajoutée sous la règle des sujets clés, dans `ResultsHeader` : « À 100 %, vous répondez comme lui à toutes les questions. À 50 %, vos accords et vos désaccords s'équilibrent. À 0 %, vos réponses sont toutes opposées sur vos sujets clés. »
 
-**Rationale** : FR-002 demande le sens de 0, 50 et 100 %. La phrase suit la charte et reste vraie quand les réponses sont mêlées. La formule exacte reste sur la page Méthodologie.
+**Rationale** : FR-002 demande le sens de 0, 50 et 100 %. La phrase suit la charte et reste vraie quand les réponses sont mêlées. Correction du 2026-12-27 : « sur vos sujets clés » est ajouté pour 0 %, car le score global est le plus petit de deux nombres. Il vaut 0 dès que toutes les réponses sur les sujets clés sont opposées, même avec un accord sur le reste. La formule exacte reste sur la page Méthodologie.

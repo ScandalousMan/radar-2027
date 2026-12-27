@@ -4,10 +4,10 @@ Relecture complète des 581 textes de l'interface (`src/i18n/messages/fr.json`),
 
 | Décision | Nombre |
 |---|---|
-| Proposition acceptée | 95 |
+| Proposition acceptée | 93 |
 | Texte actuel gardé | 42 |
 | Écrit par le propriétaire | 21 |
-| Ajusté par l'agent, avec la raison | 15 |
+| Ajusté par l'agent, avec la raison | 17 |
 
 « Ajusté » désigne un texte aligné sur la [charte de rédaction](../../docs/charte-redaction.md) après la réponse du propriétaire, ou corrigé parce qu'il serait inexact.
 
@@ -739,10 +739,10 @@ Relecture complète des 581 textes de l'interface (`src/i18n/messages/fr.json`),
 - Actuel : Ce que radar-2027 mesure, ce qu’il ne mesure jamais et vos droits.
 - Retenu : Détails de la politique de confidentialité du site.
 
-**141** · `privacy.intro` · ajusté (« seules données collectées » serait inexact : l’hébergeur traite aussi l’adresse IP, comme le dit la suite de la page)
+**141** · `privacy.intro` · ajusté (« affluence » ne couvrait pas toutes les étapes mesurées et « agrégée » avait disparu, FR-016)
 
 - Actuel : Vos réponses restent dans votre navigateur. Le site mesure seulement, de façon agrégée, combien de visites franchissent chaque étape.
-- Retenu : Vos réponses restent dans votre navigateur. Le site ne mesure que son affluence, avec des statistiques anonymes.
+- Retenu : Vos réponses restent dans votre navigateur. Le site mesure seulement combien de visites franchissent chaque étape, avec des statistiques anonymes et agrégées.
 
 **142** · `privacy.measured.intro` · écrit par le propriétaire
 
@@ -845,7 +845,7 @@ Relecture complète des 581 textes de l'interface (`src/i18n/messages/fr.json`),
 
 ## Glossaire : définitions
 
-**161** · `glossaire:aide-publique-developpement` · ajusté (nouvelle rédaction demandée)
+**161** · `glossaire:aide-publique-developpement` · ajusté (nouvelle rédaction demandée ; sources remplacées à la relecture)
 
 - Actuel : Financements publics, dons ou prêts à conditions favorables, destinés au développement économique et à l'amélioration du niveau de vie des pays en développement. Son niveau est exprimé en part du revenu national brut ; l'objectif fixé par les Nations unies est de 0,7 %.
 - Retenu : Argent que la France donne, ou prête à un taux avantageux, pour aider des pays en développement. L’ONU demande aux pays riches d’y consacrer 0,7 % de leur revenu national chaque année.
@@ -855,10 +855,10 @@ Relecture complète des 581 textes de l'interface (`src/i18n/messages/fr.json`),
 - Actuel : Procédure par laquelle le Premier ministre engage la responsabilité du Gouvernement sur un texte : celui-ci est considéré comme adopté sans vote, sauf si une motion de censure est votée par l'Assemblée nationale.
 - Retenu : Procédure qui permet au Premier ministre de faire adopter un texte sans vote. Le texte est adopté, sauf si l’Assemblée nationale vote une motion de censure, qui renverse le Gouvernement.
 
-**163** · `glossaire:artificialisation-des-sols` · accepté
+**163** · `glossaire:artificialisation-des-sols` · ajusté à la relecture (la source parle d’une partie des fonctions du sol)
 
 - Actuel : Altération durable des fonctions écologiques d'un sol (biologiques, hydriques, climatiques) et de son potentiel agronomique par son occupation ou son usage, par exemple par l'urbanisation d'espaces naturels, agricoles ou forestiers.
-- Retenu : Transformation d’un sol naturel, agricole ou forestier, par exemple par des constructions ou des routes, qui l’empêche durablement d’absorber l’eau, de stocker du carbone ou de faire pousser des plantes.
+- Retenu : Transformation d’un sol naturel, agricole ou forestier, par exemple par des constructions ou des routes, qui réduit durablement sa capacité à absorber l’eau, à stocker du carbone ou à faire pousser des plantes.
 
 **164** · `glossaire:comparution-immediate` · accepté
 
@@ -875,10 +875,10 @@ Relecture complète des 581 textes de l'interface (`src/i18n/messages/fr.json`),
 - Actuel : Principe qui permet d'attribuer la nationalité française en raison de la naissance d'un enfant en France, et éventuellement de celle d'un de ses parents. Le droit français le combine avec le droit du sang, qui l'attribue par filiation.
 - Retenu : Règle qui permet de devenir français parce qu’on est né en France, sous certaines conditions. Elle s’ajoute au droit du sang : un enfant est français si l’un de ses parents l’est.
 
-**167** · `glossaire:produit-interieur-brut` · accepté
+**167** · `glossaire:produit-interieur-brut` · ajusté à la relecture (le PIB additionne des valeurs ajoutées, pas toute la production)
 
 - Actuel : Indicateur qui mesure la richesse créée par l'ensemble des agents, privés et publics, sur le territoire national pendant une période donnée, notamment comme la somme des valeurs ajoutées.
-- Retenu : Valeur de tout ce qui est produit dans le pays pendant une période, en général un an. Il sert à mesurer la taille de l’économie.
+- Retenu : Valeur des richesses créées dans le pays pendant une période, en général un an. Il sert à mesurer la taille de l’économie.
 
 **168** · `glossaire:scrutin-proportionnel` · gardé
 
@@ -911,3 +911,82 @@ Relecture complète des 581 textes de l'interface (`src/i18n/messages/fr.json`),
 
 - Actuel : La durée légale du travail doit pouvoir être fixée par accord d'entreprise au-delà de 35 heures.
 - Retenu : texte actuel.
+
+## Textes ajoutés par l’agent
+
+Textes absents de la relecture qui employaient un mot ou une tournure écartés par la charte.
+
+**174** · `ui.coverageList.coverageLabel` · ajusté (« Couverture » reste, car le n° 117 emploie ce mot et ce libellé dit ce qu’il désigne)
+
+- Actuel : Couverture des questions : {percent} %
+- Retenu : Couverture : position connue sur {percent} % des questions
+
+**175** · `ui.questionCard.themes` · ajusté (vocabulaire)
+
+- Actuel : Thèmes de la question
+- Retenu : Sujets de la question
+
+**176** · `ui.themeScoreList.others` · ajusté (vocabulaire)
+
+- Actuel : Autres thèmes
+- Retenu : Autres sujets
+
+**177** · `ui.comparisonTable.theme` · ajusté (vocabulaire)
+
+- Actuel : Thème
+- Retenu : Sujet
+
+**178** · `ui.radarChart.axes` · ajusté (vocabulaire)
+
+- Actuel : Thèmes du radar
+- Retenu : Sujets du radar
+
+**179** · `ui.radarChart.theme` · ajusté (vocabulaire)
+
+- Actuel : Thème
+- Retenu : Sujet
+
+**180** · `methodology.selection.coverage` · ajusté (vocabulaire)
+
+- Actuel : Chaque thème reçoit au moins {short, plural, one {# question} other {# questions}} en mode court et {full, plural, one {# question} other {# questions}} en mode complet, que vous l’ayez choisi comme sujet clé ou non, tant qu’il compte assez d’enjeux différents.
+- Retenu : Chaque sujet reçoit au moins {short, plural, one {# question} other {# questions}} en mode court et {full, plural, one {# question} other {# questions}} en mode complet, que vous l’ayez choisi comme sujet clé ou non, tant qu’il compte assez de mesures différentes.
+
+**181** · `methodology.selection.priorities` · ajusté (vocabulaire)
+
+- Actuel : Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres thèmes leur part minimale. Dans un thème, les questions retenues sont celles qui départagent le mieux les candidats.
+- Retenu : Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres sujets leur part minimale. Dans un sujet, les questions retenues sont celles qui départagent le mieux les candidats.
+
+**182** · `methodology.coverage.priorities` · ajusté (vocabulaire)
+
+- Actuel : Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres thèmes leur part minimale. Dans un thème, les questions retenues sont d’abord celles pour lesquelles la position du plus grand nombre de candidats est connue, puis celles qui départagent le mieux les candidats.
+- Retenu : Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres sujets leur part minimale. Dans un sujet, les questions retenues sont d’abord celles pour lesquelles la position du plus grand nombre de candidats est connue, puis celles qui départagent le mieux les candidats.
+
+**183** · `methodology.themes.title` · ajusté (vocabulaire)
+
+- Actuel : Thèmes
+- Retenu : Sujets
+
+**184** · `methodology.scoring.exampleA` · ajusté (vocabulaire et tournures, mêmes valeurs)
+
+- Actuel : Exemple A — un sujet clé (économie, deux questions) et un autre thème (santé). Accords 1/2 et 0 sur l’économie, 1 sur la santé ; la quatrième question, à position inconnue, est exclue. Économie {economie} %, santé non calculable (une seule question exploitable), score global {global} %, couverture {coverage} %, bande « {band} ».
+- Retenu : Exemple A : un sujet clé (économie, deux questions) et un autre sujet (santé). Les accords valent 1/2 et 0 sur l’économie, puis 1 sur la santé. La quatrième question ne compte pas, car la position du candidat est inconnue. L’économie obtient {economie} %. La santé n’a pas assez de données, avec une seule question qui compte. Le score global est de {global} % et la position du candidat est connue sur {coverage} % des questions. Il est « {band} ».
+
+**185** · `methodology.scoring.exampleB` · ajusté (vocabulaire et tournures, mêmes valeurs)
+
+- Actuel : Exemple B — un sujet clé à accord nul, deux autres thèmes à accord parfait. Score pondéré {weighted} %, score sur les sujets clés {priority} %, score global {global} % : le plafond s’applique, bande « {band} ».
+- Retenu : Exemple B : un sujet clé à accord nul et deux autres sujets à accord parfait. Le score pondéré est de {weighted} % et le score sur les sujets clés de {priority} %. Le score global est le plus petit des deux, soit {global} %. Le candidat est « {band} ».
+
+**186** · `results.candidate.othersGroup` · ajusté (vocabulaire)
+
+- Actuel : Autres thèmes
+- Retenu : Autres sujets
+
+**187** · `privacy.measured.fieldsIntro` · ajusté (« évènement » remplace « message », comme au n° 142)
+
+- Actuel : Un message contient au plus :
+- Retenu : Un évènement contient au plus :
+
+**188** · `privacy.service.ip` · ajusté (tournure : une phrase par idée, sans point-virgule)
+
+- Actuel : Comme pour toute requête, le service reçoit votre adresse IP et l’identification de votre navigateur. Il s’en sert pour déduire une localisation approximative (pays, région, ville) et pour calculer un identifiant anonyme dont la clé change chaque mois. L’adresse IP n’est pas enregistrée dans les statistiques ; elle peut figurer dans les journaux techniques et de sécurité du service.
+- Retenu : Comme pour toute requête, le service reçoit votre adresse IP et l’identification de votre navigateur. Il s’en sert pour déduire une localisation approximative (pays, région, ville) et pour calculer un identifiant anonyme dont la clé change chaque mois. L’adresse IP n’est pas enregistrée dans les statistiques. Elle peut figurer dans les journaux techniques et de sécurité du service.

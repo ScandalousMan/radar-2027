@@ -62,7 +62,7 @@ En tant que répondant, je comprends dès le choix des sujets ce que ce choix ch
 **Acceptance Scenarios**:
 
 1. **Given** l'écran de choix des sujets, **When** le répondant lit l'explication, **Then** elle dit en phrases courtes que les sujets clés comptent trois fois plus, et qu'un désaccord sur ces sujets garde bas le score de proximité même en cas d'accord sur le reste.
-2. **Given** la page de résultats, **When** le répondant lit l'en-tête, **Then** il y trouve la même règle avec les mêmes mots, et le sens de l'échelle : 100 % pour des réponses identiques, 50 % pour autant d'accord que de désaccord, 0 % pour des réponses toutes opposées.
+2. **Given** la page de résultats, **When** le répondant lit l'en-tête, **Then** il y trouve la même règle avec les mêmes mots, et le sens de l'échelle : 100 % pour des réponses identiques, 50 % pour autant d'accord que de désaccord, 0 % pour des réponses toutes opposées sur les sujets clés.
 
 ---
 
@@ -152,7 +152,7 @@ En tant que visiteur, je comprends chaque phrase du site à la première lecture
 #### Explication du calcul
 
 - **FR-001**: L'explication du choix des sujets DOIT être réécrite en deux phrases au plus, sans la tournure « ne peut pas obtenir un score global supérieur à ». Le texte proposé est dans [textes.md](textes.md) (`questionnaire.themes.explain`).
-- **FR-002**: La page de résultats DOIT expliquer la même règle avec le même vocabulaire et donner le sens de 0, 50 et 100 %. Phrase retenue : « À 100 %, vous répondez comme lui à toutes les questions. À 50 %, vos accords et vos désaccords s'équilibrent. À 0 %, vos réponses sont toutes opposées. »
+- **FR-002**: La page de résultats DOIT expliquer la même règle avec le même vocabulaire et donner le sens de 0, 50 et 100 %. Phrase retenue : « À 100 %, vous répondez comme lui à toutes les questions. À 50 %, vos accords et vos désaccords s'équilibrent. À 0 %, vos réponses sont toutes opposées sur vos sujets clés. »
 - **FR-003**: Ces textes DOIVENT rester exacts au regard de la page Méthodologie, qui garde la formule complète.
 
 #### Réponse neutre et absence d'avis

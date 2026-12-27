@@ -135,7 +135,7 @@ describe('CandidatePlace', () => {
       await userEvent.click(subject('t2'));
       expect(table().open).toBe(true);
       expect(container.querySelector('svg[data-radar]')).toBeNull();
-      expect(screen.getByText(/et non l’accord/)).toHaveAttribute('aria-live', 'polite');
+      expect(screen.getByText(/Les scores de proximité n’y figurent pas\./)).toHaveAttribute('aria-live', 'polite');
       expect(screen.getByText('5 candidats placés sur 7')).toBeInTheDocument();
       expect(button(/2$/)).toBeInTheDocument();
       await userEvent.click(subject('t2'));
@@ -161,7 +161,7 @@ describe('CandidatePlace', () => {
       const unplaced = { positions: fakePlaceView().axes.map(() => null) };
       const nobody = fakePlaceView(Object.fromEntries([1, 2, 3, 4, 5, 6, 7, 8].map((i) => [i, unplaced])));
       renderWithIntl(<LivePlace view={nobody} subjects={['t2', 't12']} />);
-      expect(screen.getByText(/^Aucun candidat n’a de position connue sur ces sujets à la fois/)).toBeInTheDocument();
+      expect(screen.getByText(/^Nous ne connaissons la position d’aucun candidat sur tous ces sujets à la fois/)).toBeInTheDocument();
     });
 
     async function withScene(subjects: string[]) {
