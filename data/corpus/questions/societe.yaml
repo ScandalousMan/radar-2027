@@ -4,6 +4,7 @@
 
 # Seconde passe du 2026-11-10 : validé par adrien le 2026-11-11 (activation de toute la banque). Proposition de la 1re relecture : SEMANTIC_DRIFT ; axe : VALID_AXIS_AND_POLARITY.
 # Détail : data/relectures/2026-11-10-seconde-passe.md
+# Retirée le 2026-12-27 (décision d'adrien) : la loi n° 2026-794 du 18 août 2026 autorise déjà une aide à mourir sous conditions, « doit être autorisée » suppose le contraire (critère no-presupposition). Remplacée par societe-demander-aide-a-mourir. Les positions relevées sont gardées.
 - id: societe-aide-active-a-mourir
   text: "L'aide active à mourir doit être autorisée pour les adultes atteints d'une maladie incurable."
   themes:
@@ -11,7 +12,7 @@
     - sante
   subject: societe-aide-active-a-mourir
   polarity: +
-  status: active
+  status: retired
   author: claude
   reviewer: adrien
   reviewedAt: 2026-11-11
@@ -22,6 +23,25 @@
     single-claim: true
     both-ends-defensible: true
   introducedIn: 1
+# Remplace societe-aide-active-a-mourir (décision d'adrien, 2026-12-27) : l'énoncé porte sur le principe et reste juste que la loi de 2026 soit gardée ou non. « La loi doit être maintenue » a été écarté : voter contre une loi ne dit pas que l'on veut l'abroger.
+# Détail : data/relectures/2026-12-27-aide-a-mourir.md
+- id: societe-demander-aide-a-mourir
+  text: "Les adultes atteints d'une maladie grave et incurable doivent pouvoir demander une aide à mourir."
+  themes:
+    - societe
+    - sante
+  subject: societe-demander-aide-a-mourir
+  polarity: +
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-27
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
 # Seconde passe du 2026-11-10 : validé par adrien le 2026-11-11 (activation de toute la banque). Proposition de la 1re relecture : FAITHFUL_WITH_MINOR_CLARIFICATION ; axe : VALID_AXIS_AND_POLARITY.
 # Texte d'origine (societe-gpa-interdite) : La gestation pour autrui doit rester interdite en France.
 # Détail : data/relectures/2026-11-10-seconde-passe.md
