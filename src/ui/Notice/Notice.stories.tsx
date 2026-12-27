@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
+import fr from '@/i18n/messages/fr.json';
 import { Notice } from './Notice';
 
 const meta = {
@@ -16,7 +17,7 @@ export const Avertissement: Story = { args: { tone: 'warning', role: 'alert', ch
 
 export const AvecTitre: Story = {
   name: 'Avec titre',
-  args: { tone: 'warning', title: 'Résultat peu fiable sur certains sujets', children: 'Vous pouvez revenir compléter vos réponses.' },
+  args: { tone: 'warning', title: fr.questionnaire.end.warning.title, children: 'Vous pouvez revenir compléter vos réponses.' },
 };
 
 export const LongTexte320: Story = {

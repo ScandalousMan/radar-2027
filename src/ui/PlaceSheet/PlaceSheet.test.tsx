@@ -24,7 +24,7 @@ describe('PlaceSheet', () => {
     const { dialog, onClose, text } = mount('k3', []);
     expect(dialog).not.toHaveAttribute('aria-modal');
     expect(within(dialog).getByRole('heading', { name: 'Camille Exemple 3' })).toHaveFocus();
-    expect(text(dialog)).toContain('Rang 3 · score global 65 %');
+    expect(text(dialog)).toContain('Rang 3 · score de proximité 65 %');
     const close = within(dialog).getByRole('button', { name: L.close });
     expect(close).toHaveClass('min-h-touch', 'min-w-touch');
     await userEvent.click(close);

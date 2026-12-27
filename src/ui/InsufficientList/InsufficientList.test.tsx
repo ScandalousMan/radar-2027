@@ -18,8 +18,8 @@ describe('InsufficientList', () => {
     expect(items[1]).toHaveTextContent('9 positions inconnues sur 21 questions répondues');
     expect(items[0]).toHaveTextContent(fr.ui.insufficientList.status);
     expect(items[1]).toHaveTextContent(fr.results.withdrawn);
-    expect(items[0]).toHaveTextContent(/Couverture\s:\s38\s% des questions/);
-    expect(items[1]).toHaveTextContent(/Couverture\s:\s50\s% des questions/);
+    expect(items[0]).toHaveTextContent(/Position connue sur\s38\s% des questions/);
+    expect(items[1]).toHaveTextContent(/Position connue sur\s50\s% des questions/);
     expect(items[0]).not.toHaveTextContent(/Rang/);
     expect(within(section).getByRole('link', { name: fr.results.insufficient.methodology })).toHaveAttribute('href', '/methodologie#calcul');
   });

@@ -4,7 +4,7 @@
 // couverte par les stories DefinedTerm et QuestionCard (addon a11y).
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test, type Locator, type Page } from '@playwright/test';
 import type { Answer, Mode } from '../src/core/types';
 import { expectedBoard, GLOSSARY, linkFor, msg, serveGlossary, servePublished, stateFor } from './fixtures/published';
 
@@ -32,6 +32,33 @@ async function startQuestionnaire(page: Page, mode: Mode = 'short') {
   await expect(page).toHaveURL(/\/questionnaire\/questions$/);
   await expect(progress(page, 1)).toBeVisible();
   await expect(term(page)).toBeVisible();
+}
+
+/** Style calculé du terme, et couleurs des tokens résolues au même endroit (016, FR-009a). */
+const highlight = (el: Element) => {
+  const token = (name: string) => {
+    const probe = document.createElement('span');
+    probe.style.color = `var(${name})`;
+    el.parentElement!.append(probe);
+    const color = getComputedStyle(probe).color;
+    probe.remove();
+    return color;
+  };
+  const style = getComputedStyle(el);
+  return {
+    background: [style.backgroundColor, token('--color-accent-soft')],
+    line: [style.textDecorationColor, token('--color-accent')],
+    text: [style.color, getComputedStyle(el.parentElement!).color],
+    stroke: `${style.textDecorationLine} ${style.textDecorationStyle} ${style.textDecorationThickness}`,
+  };
+};
+
+async function expectHighlighted(target: Locator) {
+  const { background, line, text, stroke } = await target.evaluate(highlight);
+  expect(background[0]).toBe(background[1]);
+  expect(line[0]).toBe(line[1]);
+  expect(text[0]).toBe(text[1]);
+  expect(stroke).toBe('underline solid 2px');
 }
 
 test.beforeEach(async ({ page }) => {
@@ -96,6 +123,24 @@ test.describe('US4 — bulle de définition au questionnaire', () => {
     await expect(term(page)).toHaveAttribute('aria-expanded', 'false');
   });
 
+  for (const theme of ['light', 'dark'] as const) {
+    test(`terme surligné et souligné d’un trait plein, apparence ${theme} (016, FR-009a)`, async ({ page }) => {
+      await startQuestionnaire(page);
+      await page.evaluate((value) => document.documentElement.setAttribute('data-theme', value), theme);
+      await expectHighlighted(term(page));
+    });
+  }
+
+  test('contraste élevé : le trait reste, sans le fond (016, FR-009a)', async ({ page }) => {
+    await page.emulateMedia({ forcedColors: 'active' });
+    await startQuestionnaire(page);
+    const style = await term(page).evaluate((el) => {
+      const { backgroundColor, textDecorationLine, textDecorationStyle } = getComputedStyle(el);
+      return { plainBackground: backgroundColor === getComputedStyle(document.body).backgroundColor, textDecorationLine, textDecorationStyle };
+    });
+    expect(style).toEqual({ plainBackground: true, textDecorationLine: 'underline', textDecorationStyle: 'solid' });
+  });
+
   test('glossaire indisponible : énoncé sans repère', async ({ page }) => {
     await page.unroute('**/data/glossary.json');
     await serveGlossary(page, null);
@@ -150,6 +195,7 @@ test.describe('US4 — résultats', () => {
     await expect(page.getByRole('heading', { level: 1, name: first })).toBeFocused();
     const detailTerm = page.getByRole('heading', { level: 4 }).first().getByRole('button', { name: 'Énoncé' });
     await expect(detailTerm).toBeVisible();
+    await expectHighlighted(detailTerm);
     await detailTerm.click();
     await expect(bubble(page)).toBeVisible();
 

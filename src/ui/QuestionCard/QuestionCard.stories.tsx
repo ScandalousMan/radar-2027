@@ -2,7 +2,9 @@ import type { Decorator, Meta, StoryObj } from '@storybook/nextjs-vite';
 import { useState } from 'react';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { GlossaryProvider } from '@/lib/glossary/GlossaryProvider';
+import fr from '@/i18n/messages/fr.json';
 import { QuestionCard, type QuestionCardProps } from './QuestionCard';
+import { expectHighlighted } from '@/ui/DefinedTerm/story-checks';
 
 function Controlled(props: QuestionCardProps) {
   const [value, setValue] = useState(props.value);
@@ -45,7 +47,7 @@ export const PlusUn: Story = { name: 'Réponse +1', args: { value: 1 } };
 export const PlusDeux: Story = { name: 'Réponse +2', args: { value: 2 } };
 export const Passee: Story = { name: 'Passée', args: { value: 'skipped' } };
 export const DeuxThemesDontUnCle: Story = {
-  name: 'Deux thèmes dont un clé',
+  name: 'Deux sujets dont un clé',
   args: {
     themes: [
       { id: 'sante', label: 'Santé', priority: true },
@@ -55,7 +57,7 @@ export const DeuxThemesDontUnCle: Story = {
 };
 export const AvecAide: Story = {
   name: 'Avec aide',
-  args: { hint: '« Neutre / sans avis » compte comme une réponse au milieu de l’échelle ; « Passer » retire la question du calcul.' },
+  args: { hint: fr.questionnaire.questions.hint },
 };
 export const Desactivee: Story = { name: 'Désactivée', args: { value: 1, disabled: true } };
 export const Etroit320: Story = {
@@ -67,6 +69,18 @@ export const Etroit320: Story = {
       { id: 'ecologie', label: 'Transition écologique et énergie', priority: true },
       { id: 'economie', label: 'Économie et emploi', priority: false },
     ],
+  },
+};
+/** Première question à 320 px : l'aide (016, FR-005) et les deux libellés tiennent sans débordement. */
+export const AvecAideEtroit: Story = {
+  name: 'Avec aide, 320 px',
+  globals: { viewport: { value: 'mobile320', isRotated: false } },
+  args: { hint: fr.questionnaire.questions.hint },
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    await expect(canvas.getByRole('radio', { name: fr.ui.likert.neutral })).toBeInTheDocument();
+    await expect(canvas.getByText(fr.ui.likert.skip)).toBeVisible();
+    await expect(document.documentElement.scrollWidth).toBeLessThanOrEqual(document.documentElement.clientWidth);
   },
 };
 
@@ -97,7 +111,14 @@ const openTerm: Story['play'] = async ({ canvasElement }) => {
 
 const termStatement = 'Il faut supprimer l’aide médicale de l’État et la remplacer par une aide limitée aux soins urgents.';
 
-export const AvecTermeDefini: Story = { name: 'Avec terme défini', decorators: [withGlossary], args: { statement: termStatement } };
+export const AvecTermeDefini: Story = {
+  name: 'Avec terme défini',
+  decorators: [withGlossary],
+  args: { statement: termStatement },
+  play: async ({ canvasElement }) => {
+    await expectHighlighted(within(canvasElement).getByRole('button', { name: 'aide médicale de l’État' }));
+  },
+};
 export const AvecTermeDefiniOuvert: Story = {
   name: 'Avec terme défini, bulle ouverte',
   decorators: [withGlossary],
