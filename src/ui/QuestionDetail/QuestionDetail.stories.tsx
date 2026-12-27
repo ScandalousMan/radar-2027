@@ -1,4 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
+import { within } from 'storybook/test';
+import { GlossaryProvider } from '@/lib/glossary/GlossaryProvider';
+import { expectHighlighted, expectSplitAcrossLines } from '../DefinedTerm/story-checks';
 import { VOTE_FIXTURE } from '../VoteContext/fixture';
 import { QuestionDetail } from './QuestionDetail';
 
@@ -45,3 +48,38 @@ export const TireeDUnVote: Story = {
   },
 };
 export const Etroit320: Story = { name: 'Étroit 320 px', globals: { viewport: { value: 'mobile320', isRotated: false } } };
+
+const TERM = 'prestations sociales non contributives';
+
+/** Énoncé avec un terme défini, sur le fond `surface` de la carte (016, FR-009a). */
+export const AvecTermeDefini: Story = {
+  name: 'Avec terme défini, 320 px',
+  globals: { viewport: { value: 'mobile320', isRotated: false } },
+  args: { text: `Il faut réserver les ${TERM} aux personnes qui résident en France depuis cinq ans.` },
+  decorators: [
+    (Story) => (
+      <GlossaryProvider
+        glossary={{
+          updatedAt: '2026-12-27',
+          terms: [
+            {
+              id: 'prestations-sociales-non-contributives',
+              label: TERM,
+              forms: [TERM],
+              definition: 'Aides versées sans condition de cotisation préalable (définition fictive, pour la mise en page).',
+              sources: [{ url: 'https://www.vie-publique.fr/', title: 'Prestations sociales', publisher: 'Vie-publique.fr' }],
+            },
+          ],
+        }}
+      >
+        <Story />
+      </GlossaryProvider>
+    ),
+  ],
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const term = canvas.getByRole('button', { name: TERM });
+    await expectHighlighted(term);
+    await expectSplitAcrossLines(term, canvas.getByRole('heading', { level: 4 }));
+  },
+};

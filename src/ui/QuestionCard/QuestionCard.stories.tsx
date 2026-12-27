@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { GlossaryProvider } from '@/lib/glossary/GlossaryProvider';
 import { QuestionCard, type QuestionCardProps } from './QuestionCard';
+import { expectHighlighted } from '@/ui/DefinedTerm/story-checks';
 
 function Controlled(props: QuestionCardProps) {
   const [value, setValue] = useState(props.value);
@@ -97,7 +98,14 @@ const openTerm: Story['play'] = async ({ canvasElement }) => {
 
 const termStatement = 'Il faut supprimer l’aide médicale de l’État et la remplacer par une aide limitée aux soins urgents.';
 
-export const AvecTermeDefini: Story = { name: 'Avec terme défini', decorators: [withGlossary], args: { statement: termStatement } };
+export const AvecTermeDefini: Story = {
+  name: 'Avec terme défini',
+  decorators: [withGlossary],
+  args: { statement: termStatement },
+  play: async ({ canvasElement }) => {
+    await expectHighlighted(within(canvasElement).getByRole('button', { name: 'aide médicale de l’État' }));
+  },
+};
 export const AvecTermeDefiniOuvert: Story = {
   name: 'Avec terme défini, bulle ouverte',
   decorators: [withGlossary],

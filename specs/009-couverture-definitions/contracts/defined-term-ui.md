@@ -35,7 +35,7 @@ type DefinedTermProps = {
 
 | Exigence | Comportement |
 |---|---|
-| Repère (FR-016) | bouton en ligne, souligné en pointillé, couleur du texte inchangée, anneau de focus du design system, curseur `help` à la souris |
+| Repère (FR-016) | élément en ligne de rôle `button`, surligné (`accent-soft`) et souligné d'un trait plein de 2 px (`accent`), fond et trait repris sur chaque ligne si le terme est coupé, couleur du texte inchangée ([016, `DefinedTerm`](../../016-textes-clairs/contracts/ui-et-textes.md#definedterm), FR-009a), anneau de focus du design system, curseur `help` à la souris |
 | Ouverture (FR-017) | clic ou toucher (bascule) ; Entrée ou Espace ; survol à la souris après 300 ms |
 | Maintien | ouverte tant que le pointeur est sur le terme ou la bulle ; un clic sur une bulle ouverte par survol la fixe |
 | Fermeture (FR-017) | nouveau clic, toucher ou touche sur le terme ; `pointerdown` extérieur ; bouton Fermer ; Échap ; sortie du focus ; 200 ms après la sortie du pointeur (si non fixée) ; démontage |
