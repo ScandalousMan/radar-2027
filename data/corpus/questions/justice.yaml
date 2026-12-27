@@ -70,13 +70,14 @@
     single-claim: true
     both-ends-defensible: true
   introducedIn: 1
+# Retirée le 2026-12-27 (décision d'adrien) : l'énoncé tient pour en vigueur une règle que la loi n° 2021-1729 du 22 décembre 2021 a supprimée pour les personnes écrouées depuis le 1er janvier 2023 (critère no-presupposition). Les positions relevées sont gardées.
 - id: justice-supprimer-reductions-automatiques
   text: Les réductions automatiques de peine doivent être supprimées.
   themes:
     - justice
   subject: justice-supprimer-reductions-automatiques
   polarity: +
-  status: active
+  status: retired
   author: claude
   reviewer: adrien
   reviewedAt: 2026-11-11
@@ -87,6 +88,7 @@
     single-claim: true
     both-ends-defensible: true
   introducedIn: 1
+  retiredIn: 9
 # Seconde passe du 2026-11-10 : validé par adrien le 2026-11-11 (activation de toute la banque). Proposition de la 1re relecture : SEMANTIC_DRIFT ; axe : VALID_AXIS_AND_POLARITY.
 # Détail : data/relectures/2026-11-10-seconde-passe.md
 - id: justice-accompagnement-emploi-detenus
