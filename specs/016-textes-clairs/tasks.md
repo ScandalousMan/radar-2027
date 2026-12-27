@@ -119,18 +119,18 @@
 
 **⚠️ Commence après le lot A : les deux modifient `fr.json`.**
 
-- [ ] T027 [P] [US4] Test `src/lib/questionnaire/mode-options.test.ts` : pour chaque combinaison de trois sujets de la dernière version publiée, les deux nombres sont égaux à `ranked.byTriple` de son rapport `data/reports/couverture-v<N>.json` (SC-005). La version est lue dans `public/data/versions.json`.
-- [ ] T028 [US4] Fonction pure `modeOptions(bank, selections)` dans `src/lib/questionnaire/mode-options.ts`, avec `rankedCandidates` du cœur (R5). Dépend de T027.
-- [ ] T029 [US4] Ajouter `rankedCount` et `candidateCount` à `ModeOption`, et leur affichage dans `src/ui/ModeChoice/ModeChoice.tsx`, à l'intérieur de la description accessible. Ajouter `ui.modeChoice.ranked` à `fr.json`. Tests et stories du contrat : nombres différents, égaux, un seul candidat classé, 320 px, thème sombre.
-- [ ] T030 [US4] Brancher `modeOptions` dans `src/app/questionnaire/mode/page.tsx` et afficher `questionnaire.mode.rankedNote` une seule fois, sous les deux cartes. Aucun candidat n'est nommé et aucun mode n'est mis en avant (FR-011). Dépend de T028 et T029.
-- [ ] T031 [US4] Compléter `e2e/questionnaire.spec.ts` : les nombres affichés sont ceux du cœur et suivent un changement de sujet.
+- [X] T027 [P] [US4] Test `src/lib/questionnaire/mode-options.test.ts` : pour chaque combinaison de trois sujets de la dernière version publiée, les deux nombres sont égaux à `ranked.byTriple` de son rapport `data/reports/couverture-v<N>.json` (SC-005). La version est lue dans `public/data/versions.json`.
+- [X] T028 [US4] Fonction pure `modeOptions(bank, selections)` dans `src/lib/questionnaire/mode-options.ts`, avec `rankedCandidates` du cœur (R5). Dépend de T027.
+- [X] T029 [US4] Ajouter `rankedCount` et `candidateCount` à `ModeOption`, et leur affichage dans `src/ui/ModeChoice/ModeChoice.tsx`, à l'intérieur de la description accessible. Ajouter `ui.modeChoice.ranked` à `fr.json`. Tests et stories du contrat : nombres différents, égaux, un seul candidat classé, 320 px, thème sombre.
+- [X] T030 [US4] Brancher `modeOptions` dans `src/app/questionnaire/mode/page.tsx` et afficher `questionnaire.mode.rankedNote` une seule fois, sous les deux cartes. Aucun candidat n'est nommé et aucun mode n'est mis en avant (FR-011). Dépend de T028 et T029.
+- [X] T031 [US4] Compléter `e2e/questionnaire.spec.ts` : les nombres affichés sont ceux du cœur et suivent un changement de sujet.
 
 ---
 
 ## Phase 8: Polish
 
-- [ ] T032 Réunir les branches A, B, C et D dans une branche locale de contrôle, puis lancer tous les contrôles de `quickstart.md`, parcours compris.
-- [ ] T033 Parcourir les sept scénarios de `quickstart.md` à l'écran, en clair et en sombre, à 320 px et en bureau. Consigner le résultat dans `specs/016-textes-clairs/controles.md`.
+- [X] T032 Réunir les branches A, B, C et D dans une branche locale de contrôle, puis lancer tous les contrôles de `quickstart.md`, parcours compris.
+- [X] T033 Parcourir les sept scénarios de `quickstart.md` à l'écran, en clair et en sombre, à 320 px et en bureau. Consigner le résultat dans `specs/016-textes-clairs/controles.md`.
 - [ ] T034 Test avec cinq personnes, par le propriétaire : SC-001, SC-002 et SC-006.
 
 ## Dependencies & Execution Order

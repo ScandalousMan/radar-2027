@@ -1,7 +1,12 @@
 // Parcours questionnaire de bout en bout (spec 004, quickstart § 3) contre l'export statique,
 // avec la banque fictive servie par interception de route (R6).
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { expect, test, type Page } from '@playwright/test';
+import { bankFromDataset } from '../src/core/bank/bank';
 import { decodeFragment } from '../src/core/codec/decode';
+import type { MainDataset } from '../src/core/dataset/types';
+import { rankedCandidates, selectQuestions } from '../src/core/selection';
 import type { Answer, Mode } from '../src/core/types';
 import { expectNoHorizontalScroll } from './fixtures/layout';
 import { isCleanMeasureRequest, MEASURE_ENDPOINT } from './fixtures/measure';
@@ -534,5 +539,53 @@ test.describe('009 — banque en règles de sélection 3', () => {
     const decoded = decodeFragment(href!.split('#')[1]!, bankOf(3));
     expect(decoded.ok && decoded.value.bankVersion).toBe(3);
     expect(decoded.ok && decoded.value.answers).toEqual(Array.from({ length: 25 }, (_, i) => cycle(i)));
+  });
+});
+
+// La banque fictive classe tout le monde dans les deux modes : ce parcours lit la version publiée en
+// cours, sans nombre écrit en dur.
+test.describe('016 — candidats classés par mode', () => {
+  const published = <T,>(file: string) => JSON.parse(readFileSync(join(__dirname, '../public/data', file), 'utf8')) as T;
+  const { current } = published<{ current: number }>('versions.json');
+  const bank = bankFromDataset(published<MainDataset>(`versions/${current}/main.json`));
+  const ranked = (ids: readonly string[]) => (['short', 'full'] as const).map((mode) => rankedCandidates(bank, selectQuestions(bank, mode, ids)).length);
+  const label = (id: string) => bank.themes.find((t) => t.id === id)!.label;
+
+  /** Trois sujets, puis les mêmes avec le dernier remplacé, dont les nombres diffèrent. */
+  function twoChoices(): [string[], string[]] {
+    const ids = bank.themes.map((t) => t.id);
+    for (let c = 2; c < ids.length; c++)
+      for (let d = c + 1; d < ids.length; d++) {
+        const [a, b] = [[ids[0]!, ids[1]!, ids[c]!], [ids[0]!, ids[1]!, ids[d]!]];
+        if (ranked(a).join() !== ranked(b).join()) return [a, b];
+      }
+    throw new Error('aucun changement de sujet ne change le nombre de candidats classés');
+  }
+
+  async function expectCounts(page: Page, ids: readonly string[]) {
+    await page.getByRole('button', { name: msg('questionnaire.themes.continue') }).click();
+    await expect(page).toHaveURL(/\/questionnaire\/mode$/);
+    const counts = ranked(ids);
+    for (const [i, mode] of (['short', 'full'] as const).entries()) {
+      const n = counts[i]!;
+      const text = `${n} ${n === 1 || n === 0 ? 'candidat classé' : 'candidats classés'} sur ${bank.candidates.length}`;
+      await expect(page.getByRole('radio', { name: msg(`ui.modeChoice.${mode}.title`) })).toHaveAccessibleDescription(new RegExp(text));
+    }
+    await expect(page.getByText(msg('questionnaire.mode.rankedNote'))).toHaveCount(1);
+    // FR-011 : aucun candidat nommé.
+    const main = await page.getByRole('main').innerText();
+    for (const candidate of bank.candidates) expect(main).not.toContain(candidate.name);
+    await expectNoHorizontalScroll(page);
+  }
+
+  test('les nombres sont ceux du cœur et suivent un changement de sujet', { tag: '@parcours' }, async ({ page }) => {
+    const [first, second] = twoChoices();
+    await page.unrouteAll();
+    await chooseThemes(page, first.map(label));
+    await expectCounts(page, first);
+    await page.getByRole('link', { name: msg('questionnaire.mode.back') }).click();
+    await page.getByRole('button', { name: label(first[2]!), exact: true }).click();
+    await page.getByRole('button', { name: label(second[2]!), exact: true }).click();
+    await expectCounts(page, second);
   });
 });

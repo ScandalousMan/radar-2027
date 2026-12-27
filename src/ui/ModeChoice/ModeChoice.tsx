@@ -5,10 +5,16 @@ import { useId, useRef, type KeyboardEvent } from 'react';
 
 export type QuestionnaireMode = 'full' | 'short';
 
-export type ModeOption = { mode: QuestionnaireMode; questionCount: number };
+export type ModeOption = {
+  mode: QuestionnaireMode;
+  questionCount: number;
+  /** Candidats classés pour une personne qui répond à toutes les questions. */
+  rankedCount: number;
+  candidateCount: number;
+};
 
 export type ModeChoiceProps = {
-  /** Les deux modes avec le nombre exact de questions (calculé par le parent). */
+  /** Les deux modes, avec leurs nombres calculés par le parent. */
   options: readonly ModeOption[];
   value: QuestionnaireMode | null;
   onChange: (mode: QuestionnaireMode) => void;
@@ -23,7 +29,7 @@ const IDLE = 'border-border hover:border-fg-muted';
 const SELECTED = 'border-accent bg-accent-soft';
 const DISABLED = 'cursor-not-allowed opacity-60 hover:border-border';
 
-/** Choix du mode : deux cartes radio (titre, nombre de questions, durée, précision). */
+/** Choix du mode : deux cartes radio (titre, nombre de questions, candidats classés, durée, précision). */
 export function ModeChoice({ options, value, onChange, legend, disabled = false, className = '' }: ModeChoiceProps) {
   const t = useTranslations('ui.modeChoice');
   const groupId = useId();
@@ -98,6 +104,7 @@ export function ModeChoice({ options, value, onChange, legend, disabled = false,
               </span>
               <span id={`${id}-details`} className="flex flex-col gap-1">
                 <span className="font-medium">{t('questions', { count: option.questionCount })}</span>
+                <span className="text-sm text-fg-muted">{t('ranked', { ranked: option.rankedCount, total: option.candidateCount })}</span>
                 <span className="text-sm text-fg-muted">{t(`${option.mode}.duration`)}</span>
                 <span className="text-sm text-fg-muted">{t(`${option.mode}.detail`)}</span>
               </span>
