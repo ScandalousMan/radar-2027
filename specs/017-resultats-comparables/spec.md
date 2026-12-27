@@ -134,6 +134,17 @@ En tant que répondant, je suis averti quand l'écart est trop faible pour que l
 - **Résumé d'un candidat** : sujets clés, sujets les plus proches, sujets les moins proches, chacun avec pourcentage et nombre de questions. Dérivé, jamais enregistré.
 - **Désaccord entre candidats** : question, deux positions, réponse du répondant, écart.
 
+## Précisions apportées par le plan (2026-12-27)
+
+Ces points complètent les exigences sans changer les décisions du propriétaire. Raisons et mesures : [research.md](research.md).
+
+- **FR-003** : un sujet n'entre dans « Vous êtes le moins alignés » que si son pourcentage est inférieur à celui du dernier sujet de « Vous êtes le plus alignés ». Un même pourcentage n'apparaît donc jamais dans les deux listes.
+- **FR-006** : une question liée à deux sujets compte dans les deux. La fiche la montre une fois et la signale dans l'autre sujet.
+- **FR-007** : un candidat peut avoir assez de positions connues au total et trop peu sur les sujets clés. La raison affichée le dit, sans nombre requis.
+- **FR-008** : le choix porte sur les candidats classés. Deux positions différentes ne sont pas toujours opposées : le texte ne parle pas de désaccord.
+- **FR-009** : les sources de tous les candidats sont chargées ensemble, à l'approche de la section, pour que les requêtes ne révèlent pas les premiers candidats de la personne.
+- **FR-010** : le nombre annoncé comprend le premier candidat.
+
 ## Conformité aux principes
 
 | Principe | Vérification |

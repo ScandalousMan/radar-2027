@@ -25,7 +25,7 @@ L'auteur d'un contenu n'en est jamais le relecteur. Le relecteur reçoit le text
 | 2 | 017-A Calcul du résumé par candidat | général, Opus | cœur métier, tests | interface | 016-A pour le vocabulaire |
 | 2 | 018-C Vérifier les sources du pilote | un agent Sonnet par lot de questions | web, scripts | code | 018-B, ou recherche directe |
 | 2 | 018-D Bibliothèque d'illustrations et six formes d'infographie en Storybook | général, Opus, skill `dataviz` | édition, navigateur | données | maquette validée |
-| 3 | 017-B Affichage du résumé et des désaccords | général, Opus | interface, Storybook, parcours | cœur métier | 017-A, 016-B |
+| 3 | 017-B Affichage, en trois lots successifs : résumé, écarts entre deux candidats, classement serré ([plan](../specs/017-resultats-comparables/plan.md)) | général, Opus | interface, Storybook, parcours | cœur métier | 017-A, 016-B |
 | 3 | 018-E Rédiger les 13 explications | Opus | écriture | code | 018-C |
 | 4 | V9 Publication de la version 9 des données (détail plus bas) | général, Sonnet | données, tests | code | 016 et 017 livrées, 016-D |
 | 4 | 018-F Relecture « partisan » et relecture « opposant » | deux agents Opus séparés | lecture, web | le texte lui-même | 018-E |
