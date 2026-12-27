@@ -22,6 +22,8 @@ type SubjectSummaryProps = {
   most: readonly SummaryRow[];
   least: readonly SummaryRow[];
   flat: null | { percent: number; count: number };
+  expanded: boolean;               // autres listes ouvertes sous 640 px
+  onExpandedChange: (expanded: boolean) => void;
   onOpenSubject: (subjectId: string) => void;
 };
 ```
@@ -31,6 +33,7 @@ type SubjectSummaryProps = {
 - Un sujet clé sans score affiche « pas assez de données ». Il reste un bouton si la personne a répondu à une de ses questions, sinon c'est un simple texte.
 - Sous 640 px, les sujets clés sont visibles. Un bouton avec `aria-expanded` ouvre les autres listes. Au-delà, tout est visible en trois colonnes et ce bouton est absent.
 - Le masquage dépend du CSS et de l'état du bouton, jamais d'une mesure d'écran en JavaScript.
+- Cet état est gardé par `ResultsApp`, candidat par candidat. L'ouverture d'une fiche retire le classement de la page : sans cela, le sujet touché serait masqué au retour et ne pourrait pas reprendre le focus.
 
 Stories : classé, non classé, sujet clé sans données, liste basse absente, tous au même pourcentage, libellés longs, 320 px ouvert et fermé, sombre.
 
@@ -46,7 +49,7 @@ Stories : classé, non classé, sujet clé sans données, liste basse absente, t
 - Sous un groupe, liste des questions qui comptent aussi dans ce sujet. Chaque entrée est un bouton qui mène à la question.
 - Un groupe existe dès qu'une question répondue compte dans le sujet, même si elle est écrite ailleurs.
 - Non classé : la fiche donne la même raison que la liste.
-- Le détail de la comparaison reprend ces groupes. Son tableau et ses radars ne changent pas.
+- Le détail de la comparaison reprend ces groupes, sauf ceux où aucune question n'est écrite : un bloc à déplier sans question n'aurait pas d'intérêt. Son tableau et ses radars ne changent pas.
 
 ## `CandidateDifferences`
 
@@ -103,4 +106,4 @@ Stories : cinq écarts, un seul, mêmes positions, rien à comparer, sources en 
 
 Si les deux encarts s'appliquent, un seul s'affiche avec le titre « Le classement est serré » et les deux textes.
 
-La clé `ui.insufficientList.unknown` est supprimée, car la raison la remplace.
+La clé `ui.insufficientList.unknown` est supprimée, car la raison la remplace. La clé `results.candidate.othersGroup` l'est aussi, car la fiche n'a plus de groupe commun aux autres sujets.
