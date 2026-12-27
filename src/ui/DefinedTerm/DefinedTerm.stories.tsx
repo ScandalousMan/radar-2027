@@ -2,6 +2,7 @@ import type { Meta, StoryObj } from '@storybook/nextjs-vite';
 import { expect, userEvent, within } from 'storybook/test';
 import { DefinedTerm } from './DefinedTerm';
 import { DefinedTermGroup } from './DefinedTermGroup';
+import { expectFocusRing, expectHighlighted, expectSplitAcrossLines } from './story-checks';
 
 const AME = {
   id: 'aide-medicale-etat',
@@ -21,6 +22,13 @@ const SOL = {
   label: 'droit du sol',
   definition: 'Principe selon lequel la naissance sur le territoire d’un État ouvre droit à sa nationalité, à des conditions fixées par la loi.',
   sources: [{ url: 'https://www.vie-publique.fr/', title: 'Nationalité française', publisher: 'Vie-publique.fr' }],
+};
+
+const PRESTATIONS = {
+  id: 'prestations-sociales-non-contributives',
+  label: 'prestations sociales non contributives',
+  definition: 'Aides versées sans condition de cotisation préalable (définition fictive, pour la mise en page).',
+  sources: [{ url: 'https://www.vie-publique.fr/', title: 'Prestations sociales', publisher: 'Vie-publique.fr' }],
 };
 
 const meta = {
@@ -44,7 +52,14 @@ const openBubble: Story['play'] = async ({ canvasElement }) => {
   await expect(dialog).toBeVisible();
 };
 
-export const Ferme: Story = { name: 'Fermé' };
+export const Ferme: Story = {
+  name: 'Fermé',
+  play: async ({ canvasElement }) => {
+    const term = within(canvasElement).getByRole('button', { name: 'AME' });
+    await expectHighlighted(term);
+    await expectFocusRing(term);
+  },
+};
 
 export const Ouvert: Story = { play: openBubble };
 
@@ -77,9 +92,42 @@ export const DeuxTermes: Story = {
   ),
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
+    const terms = canvas.getAllByRole('button');
+    await expect(terms).toHaveLength(2);
+    for (const term of terms) await expectHighlighted(term);
+    // Rien d'autre dans l'énoncé ne porte ce fond ni un trait (FR-009a).
+    const marked = [...canvasElement.querySelectorAll<HTMLElement>('p, p *')].filter((el) => {
+      const style = getComputedStyle(el);
+      return style.backgroundColor === getComputedStyle(terms[0]!).backgroundColor || style.textDecorationLine !== 'none';
+    });
+    await expect(marked).toEqual(terms);
     await userEvent.click(canvas.getByRole('button', { name: 'AME' }));
     await userEvent.click(canvas.getByRole('button', { name: 'droit du sol' }));
     const dialogs = within(canvasElement.ownerDocument.body).getAllByRole('dialog');
     await expect(dialogs).toHaveLength(1);
   },
 };
+
+const checkSplit: Story['play'] = async ({ canvasElement }) => {
+  const canvas = within(canvasElement);
+  const term = canvas.getByRole('button', { name: PRESTATIONS.label });
+  await expectHighlighted(term);
+  await expectSplitAcrossLines(term, canvas.getByRole('heading'));
+};
+
+export const CoupeSurDeuxLignes: Story = {
+  name: 'Coupé en fin de ligne, 320 px',
+  globals: { viewport: { value: 'mobile320', isRotated: false } },
+  render: () => (
+    <h2 className="text-2xl font-semibold tracking-tight break-words">
+      Il faut réserver les{' '}
+      <DefinedTerm term={PRESTATIONS} glossaryHref="/glossaire#prestations-sociales-non-contributives">
+        {PRESTATIONS.label}
+      </DefinedTerm>{' '}
+      aux personnes qui résident en France depuis cinq ans.
+    </h2>
+  ),
+  play: checkSplit,
+};
+
+export const CoupeSombre: Story = { ...CoupeSurDeuxLignes, name: 'Coupé en fin de ligne, thème sombre', globals: { ...CoupeSurDeuxLignes.globals, theme: 'sombre' } };
