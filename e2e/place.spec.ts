@@ -536,7 +536,7 @@ test('au doigt, un appui sur un point ouvre la fiche et la laisse ouverte', { ta
 
 /** Avance à la touche Tab jusqu'à l'élément voulu ; le focus reste visible à chaque arrêt. */
 async function tabTo(page: Page, target: ReturnType<typeof section>) {
-  for (let i = 0; i < 80; i++) {
+  for (let i = 0; i < 500; i++) {
     if (await target.evaluate((n) => n === document.activeElement)) {
       expect(await target.evaluate((n) => getComputedStyle(n).outlineStyle)).not.toBe('none');
       return;

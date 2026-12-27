@@ -1,7 +1,7 @@
 // Types de la page de résultats (data-model.md § 1 à § 7, contracts/results-model.md de la 005).
 // FR-001 à FR-022, FR-031 à FR-035 : états de la page, modèle d'affichage, vues historisées.
 // Les entités métier (ResultState, Scoreboard, Band, …) viennent de `@/core`.
-import type { Band, BankVersion, EvidenceLevel, ExCategory, ExDomain, ExSourceNature, ExStage, GapCause, Mode, Ratio, RejectionReason, ResultState, ScaleValue, Scoreboard, SideOf, Strength } from '@/core';
+import type { Band, BankVersion, EvidenceLevel, ExCategory, ExDomain, ExSourceNature, ExStage, GapCause, Mode, Ratio, RejectionReason, ResultState, ScaleValue, Scoreboard, SideOf, Strength, UnrankedReason } from '@/core';
 import type { QuestionnaireBank } from '@/lib/questionnaire/types';
 
 /** Palier d'accord : lecture directe de la concordance exacte (R3). */
@@ -38,6 +38,24 @@ export type PageState =
   | { readonly status: 'error'; readonly reason: 'network' | 'invalid-data' | 'internal' }
   | { readonly status: 'ready'; readonly data: ReadyData };
 
+/** Sujet du résumé d'un candidat (017) : mêmes valeurs que sa ligne dans la fiche. */
+export type SummaryRow = {
+  readonly subjectId: string;
+  readonly label: string;
+  readonly percent: number | null;
+  /** Questions répondues dont la position du candidat est connue. */
+  readonly count: number;
+  /** La personne a répondu à une question du sujet : la fiche a un groupe à ouvrir. */
+  readonly hasQuestions: boolean;
+};
+
+export type SummaryView = {
+  readonly priorities: readonly SummaryRow[];
+  readonly most: readonly SummaryRow[];
+  readonly least: readonly SummaryRow[];
+  readonly flat: null | { readonly percent: number; readonly count: number };
+};
+
 export type RankingRow = {
   readonly candidateId: string;
   readonly name: string;
@@ -46,17 +64,19 @@ export type RankingRow = {
   readonly percent: number;
   readonly band: Band;
   readonly withdrawn: boolean;
+  /** `null` : aucun sujet n'a de score. */
+  readonly summary: SummaryView | null;
 };
 
 export type InsufficientRow = {
   readonly candidateId: string;
   readonly name: string;
-  /** Positions inconnues parmi les questions répondues. */
-  readonly unknown: number;
-  readonly answered: number;
+  readonly reason: UnrankedReason;
   /** Part (0 à 1) des questions de la version du lien où la position du candidat est connue. */
   readonly coverage: number;
   readonly withdrawn: boolean;
+  /** `null` : aucun sujet n'a de score, seule la raison s'affiche. */
+  readonly summary: SummaryView | null;
 };
 
 export type ResultsHeaderView = {
@@ -102,7 +122,15 @@ export type QuestionRow = {
   readonly evidence: EvidenceLevel | null;
 };
 
-export type QuestionGroup = { readonly key: ThemeKey; readonly label: string; readonly priority: boolean; readonly questions: readonly QuestionRow[] };
+/** Questions répondues d'un sujet ; chacune est écrite une seule fois, sous son sujet principal. */
+export type QuestionGroup = {
+  readonly key: string;
+  readonly label: string;
+  readonly priority: boolean;
+  readonly questions: readonly QuestionRow[];
+  /** Questions écrites sous un autre sujet, mais qui comptent aussi dans celui-ci (017, R5). */
+  readonly alsoCounts: readonly Pick<QuestionRow, 'questionId' | 'text'>[];
+};
 
 export type SkippedRow = {
   readonly questionId: string;
@@ -121,9 +149,13 @@ export type CandidateSheet = {
   readonly tied: boolean;
   readonly band: Band | null;
   readonly percent: number | null;
+  /** Pourquoi il n'est pas classé ; `null` s'il l'est. */
+  readonly reason: UnrankedReason | null;
   readonly withdrawn: boolean;
   readonly themes: readonly ThemeRow[];
-  /** Questions répondues, regroupées par thème principal dans l'ordre de `themes`. */
+  /** Mode court : détail des sujets réunis dans la ligne `others` de `themes`, qui sert aussi au radar. */
+  readonly others: readonly ThemeRow[];
+  /** Questions répondues par sujet, sujets clés d'abord, puis ordre canonique, dans les deux modes. */
   readonly groups: readonly QuestionGroup[];
   readonly skipped: readonly SkippedRow[];
   readonly unansweredCount: number;
@@ -152,7 +184,7 @@ export type ComparisonDetailView = readonly {
 /** Vue affichée, portée par `history.state.radarResults` (R1). */
 export type ViewState =
   | { readonly view: 'ranking' }
-  | { readonly view: 'candidate'; readonly candidateId: string }
+  | { readonly view: 'candidate'; readonly candidateId: string; /** Sujet visé à l'ouverture (017, R6). */ readonly subjectId?: string }
   | { readonly view: 'compare'; readonly candidateIds: readonly string[] };
 
 export const MAX_COMPARED = 4;

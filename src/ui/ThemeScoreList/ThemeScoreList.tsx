@@ -2,7 +2,10 @@
 
 import { useFormatter, useTranslations } from 'next-intl';
 
-export type ThemeRowView = { key: string; label: string; priority: boolean; percent: number | null; known: number; answered: number };
+type SubjectRowView = { key: string; label: string; percent: number | null; known: number; answered: number };
+
+/** `subjects` : sujets réunis dans la ligne « Autres sujets » du mode court, avec leur propre score (017). */
+export type ThemeRowView = SubjectRowView & { priority: boolean; subjects?: readonly SubjectRowView[] };
 
 export type ThemeScoreListProps = {
   rows: readonly ThemeRowView[];
@@ -23,13 +26,14 @@ function KeyIcon() {
 export function ThemeScoreList({ rows, label, className = '' }: ThemeScoreListProps) {
   const t = useTranslations('ui.themeScoreList');
   const format = useFormatter();
+  const percentOf = (percent: number) => format.number(percent / 100, { style: 'percent', maximumFractionDigits: 0 });
   return (
     <ul aria-label={label} className={['flex flex-col gap-3', className].filter(Boolean).join(' ')}>
       {rows.map((row) => {
         const name = row.key === 'others' ? t('others') : row.label;
         // Sur fond de sujet clé, le texte secondaire reste en couleur principale (contraste AA en sombre).
         const muted = row.priority ? 'text-fg' : 'text-fg-muted';
-        const percentText = row.percent === null ? null : format.number(row.percent / 100, { style: 'percent', maximumFractionDigits: 0 });
+        const percentText = row.percent === null ? null : percentOf(row.percent);
         return (
           <li key={row.key} data-theme={row.key} className={['flex flex-col gap-1.5 rounded-md border p-3', row.priority ? 'border-accent bg-accent-soft' : 'border-border bg-surface'].join(' ')}>
             <div className="flex items-baseline justify-between gap-3">
@@ -63,6 +67,17 @@ export function ThemeScoreList({ rows, label, className = '' }: ThemeScoreListPr
               </span>
             )}
             <p className={['text-sm', muted].join(' ')}>{t('coverage', { known: row.known, answered: row.answered })}</p>
+            {row.subjects && row.subjects.length > 0 ? (
+              <ul aria-label={name} className="flex flex-col divide-y divide-border border-t border-border">
+                {row.subjects.map((subject) => (
+                  <li key={subject.key} data-subject={subject.key} className="flex flex-wrap items-baseline justify-between gap-x-3 py-2 text-sm">
+                    <span className="min-w-0 break-words">{subject.label}</span>
+                    <span className={subject.percent === null ? 'text-fg-muted' : 'font-medium tabular-nums'}>{subject.percent === null ? t('undefined') : percentOf(subject.percent)}</span>
+                    <span className="w-full text-xs text-fg-muted">{t('coverage', { known: subject.known, answered: subject.answered })}</span>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
           </li>
         );
       })}

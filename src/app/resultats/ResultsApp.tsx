@@ -5,7 +5,7 @@
 // même page portées par l'historique sans changer l'adresse.
 import { useFormatter, useTranslations } from 'next-intl';
 import { useRouter } from 'next/navigation';
-import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from 'react';
+import { useCallback, useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode, type RefObject } from 'react';
 import type { CandidateDetail, ScaleValue } from '@/core';
 import { loadDetail } from '@/lib/dataset-client';
 import { buildReportUrl } from '@/lib/feedback/report';
@@ -31,7 +31,7 @@ import { ComparisonTable } from '@/ui/ComparisonTable';
 import { ConfirmDialog } from '@/ui/ConfirmDialog';
 import { ExemplarityPanel } from '@/ui/ExemplarityPanel';
 import { FairnessPrompt } from '@/ui/FairnessPrompt';
-import { InsufficientList } from '@/ui/InsufficientList';
+import { InsufficientList, UnrankedReason } from '@/ui/InsufficientList';
 import { Notice } from '@/ui/Notice';
 import { QuestionDetail } from '@/ui/QuestionDetail';
 import { RadarChart } from '@/ui/RadarChart';
@@ -52,13 +52,29 @@ const linkClass = 'rounded-sm text-accent underline underline-offset-4';
 /** Bouton à libellé long dans un encart étroit : passe à la ligne (320 px, FR-038). */
 const wrappingButton = buttonClassName({ size: 'sm' }).replace('whitespace-nowrap', 'whitespace-normal py-2 text-left');
 
-/** Vue valide pour ce résultat ; sinon le classement (data-model § 3). */
+/** Titre d'un sujet et question de la fiche : cibles du focus, placées un peu sous le bord de l'écran. */
+const targetClass = 'scroll-mt-4 rounded-md outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus';
+
+/** Vue valide pour ce résultat ; sinon le classement (data-model § 3). Un sujet inconnu est ignoré. */
 function validView(view: ViewState, data: ReadyData): ViewState {
   const ids = new Set([...data.board.ranked, ...data.board.insufficient].map((s) => s.candidate.id));
-  if (view.view === 'candidate') return ids.has(view.candidateId) ? view : RANKING;
+  if (view.view === 'candidate') {
+    if (!ids.has(view.candidateId)) return RANKING;
+    return view.subjectId === undefined || data.bank.themeIndexById.has(view.subjectId) ? view : { view: 'candidate', candidateId: view.candidateId };
+  }
   if (view.view === 'compare') return view.candidateIds.every((id) => ids.has(id)) ? view : RANKING;
   return view;
 }
+
+/** Place l'élément en haut de l'écran et lui donne le focus, sans toucher au fragment, qui porte les réponses. */
+function goTo(element: HTMLElement | null): boolean {
+  if (!element) return false;
+  element.scrollIntoView({ block: 'start', behavior: 'instant' });
+  element.focus({ preventScroll: true });
+  return document.activeElement === element;
+}
+
+const subjectTitle = (subjectId: string) => document.querySelector<HTMLElement>(`[data-group="${subjectId}"] > h3`);
 
 function Shell({ title, headingRef, children }: { title: string; headingRef?: RefObject<HTMLHeadingElement | null>; children?: ReactNode }) {
   return (
@@ -95,10 +111,15 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   const [verdict, setVerdict] = useState<Verdict | null>(null);
   /** Choix de la section « place » (015, R12) : `null` tant que rien n'a été changé. Ni adresse, ni stockage. */
   const [placeChoice, setPlaceChoice] = useState<PlaceSelection | null>(null);
+  /** Résumés ouverts sur téléphone (017) : gardés ici, car une fiche retire le classement de la page. */
+  const [expanded, setExpanded] = useState<ReadonlySet<string>>(new Set());
   const headingRef = useRef<HTMLHeadingElement>(null);
   /** Vue ouverte depuis le classement de cette page : « Retour » revient en arrière dans l'historique. */
   const pushedFromRanking = useRef(false);
-  const lastCandidate = useRef<string | null>(null);
+  /** Dernière fiche ouverte, et le sujet touché : ils reprennent le focus au retour. */
+  const lastOpened = useRef<{ candidateId: string; subjectId?: string } | null>(null);
+  /** Défilement où la fiche a été placée sur un sujet, tant que les citations ne sont pas arrivées. */
+  const placedAt = useRef<number | null>(null);
   const rankingScroll = useRef(0);
   const firstView = useRef(true);
 
@@ -123,6 +144,8 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
       setDetail(null);
       setVerdict(null);
       setPlaceChoice(null);
+      setExpanded(new Set());
+      lastOpened.current = null;
       setPage({ status: 'loading' });
       setAttempt((a) => a + 1);
     };
@@ -156,8 +179,23 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
     }
     if (view.view === 'ranking') {
       window.scrollTo(0, rankingScroll.current);
-      const target = lastCandidate.current ? document.querySelector<HTMLElement>(`[data-open-candidate="${lastCandidate.current}"]`) : null;
-      (target ?? headingRef.current)?.focus({ preventScroll: true });
+      const opened = lastOpened.current;
+      const find = (selector: string) => document.querySelector<HTMLElement>(selector);
+      // Un sujet masqué (fenêtre rétrécie entre-temps) ne prend pas le focus : on passe au suivant.
+      const targets = [
+        opened?.subjectId ? find(`li[data-candidate="${opened.candidateId}"] [data-open-subject="${opened.subjectId}"]`) : null,
+        opened ? find(`[data-open-candidate="${opened.candidateId}"]`) : null,
+        headingRef.current,
+      ];
+      for (const target of targets) {
+        target?.focus({ preventScroll: true });
+        if (target && document.activeElement === target) break;
+      }
+      return;
+    }
+    placedAt.current = null;
+    if (view.view === 'candidate' && view.subjectId && goTo(subjectTitle(view.subjectId))) {
+      placedAt.current = window.scrollY;
       return;
     }
     window.scrollTo(0, 0);
@@ -170,9 +208,15 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
     if (!data || view.view !== 'candidate' || !detailKey) return;
     // Tant que `detail.key` diffère de `detailKey`, la fiche affiche « chargement ».
     let cancelled = false;
+    const done = (entry: Omit<DetailState, 'key'>) => {
+      if (cancelled) return;
+      // La personne a déjà fait défiler la fiche : on ne la déplace plus.
+      if (placedAt.current !== null && Math.abs(window.scrollY - placedAt.current) > 1) placedAt.current = null;
+      setDetail({ key: detailKey, ...entry });
+    };
     loadDetail(data.bank.version, view.candidateId, fetcher).then(
-      (value) => !cancelled && setDetail({ key: detailKey, status: 'ready', detail: value }),
-      () => !cancelled && setDetail({ key: detailKey, status: 'error', detail: null }),
+      (value) => done({ status: 'ready', detail: value }),
+      () => done({ status: 'error', detail: null }),
     );
     return () => {
       cancelled = true;
@@ -180,6 +224,14 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
     // `view.candidateId` est contenu dans `detailKey`.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [detailKey, fetcher]);
+
+  // Les citations allongent les questions placées au-dessus du sujet visé : la fiche y revient (017).
+  const targetSubject = view.view === 'candidate' ? view.subjectId : undefined;
+  useLayoutEffect(() => {
+    if (!detail || detail.key !== detailKey || placedAt.current === null || !targetSubject) return;
+    placedAt.current = null;
+    subjectTitle(targetSubject)?.scrollIntoView({ block: 'start', behavior: 'instant' });
+  }, [detail, detailKey, targetSubject]);
 
   const compareKey = data && view.view === 'compare' && compareWanted ? view.candidateIds.join(',') : null;
   useEffect(() => {
@@ -202,7 +254,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   }, [compareKey, fetcher]);
 
   const openView = useCallback((next: ViewState) => {
-    if (next.view === 'candidate') lastCandidate.current = next.candidateId;
+    if (next.view === 'candidate') lastOpened.current = next;
     rankingScroll.current = window.scrollY;
     pushedFromRanking.current = true;
     pushView(next);
@@ -218,6 +270,17 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
     setView(RANKING);
   }, []);
 
+  const openSubject = useCallback((candidateId: string, subjectId: string) => openView({ view: 'candidate', candidateId, subjectId }), [openView]);
+  const changeExpanded = useCallback((id: string, open: boolean) => {
+    setExpanded((current) => {
+      const next = new Set(current);
+      if (open) next.add(id);
+      else next.delete(id);
+      return next;
+    });
+  }, []);
+
+  const results = useMemo(() => (data ? resultsView(data) : null), [data]);
   const nameOf = useCallback((id: string) => (data ? [...data.board.ranked, ...data.board.insufficient].find((s) => s.candidate.id === id)?.candidate.name ?? id : id), [data]);
 
   const toggleCompare = useCallback(
@@ -492,6 +555,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
             ) : (
               <p className="text-lg text-fg-muted">{t('candidate.insufficient')}</p>
             )}
+            {sheet.reason ? <UnrankedReason reason={sheet.reason} /> : null}
             <div className="flex flex-wrap gap-2">
               <Button variant="secondary" size="sm" aria-pressed={inSelection} onClick={() => toggleCompare(sheet.candidateId)}>
                 {inSelection ? t('candidate.compareRemove') : t('candidate.compare')}
@@ -509,7 +573,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
               {t('candidate.themes')}
             </h2>
             {radar ? <RadarChart axes={radar.axes} series={radar.series} /> : null}
-            <ThemeScoreList label={t('candidate.themes')} rows={sheet.themes} />
+            <ThemeScoreList label={t('candidate.themes')} rows={sheet.themes.map((row) => (row.key === OTHERS_KEY ? { ...row, subjects: sheet.others } : row))} />
           </section>
           {confirm}
           {exemplarity && facts.length > 0 ? <ExemplarityPanel {...exemplarity} mode="sheet" candidates={facts} onAnswerBlock={answerBlock} /> : null}
@@ -526,15 +590,36 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
             ) : null}
             {sheet.groups.length === 0 ? <p className="text-fg-muted">{t('candidate.noQuestions')}</p> : null}
             {sheet.groups.map((group) => (
-              <section key={group.key} aria-label={group.key === OTHERS_KEY ? undefined : group.label} className="flex flex-col gap-3" data-group={group.key}>
-                <h3 className="text-lg font-semibold">{group.key === OTHERS_KEY ? t('candidate.othersGroup') : group.label}</h3>
-                <ul className="flex flex-col gap-3">
-                  {group.questions.map((q) => (
-                    <li key={q.questionId} data-question={q.questionId}>
-                      <QuestionDetail text={q.text} themes={q.themeLabels} answer={q.answer} position={q.position} agreement={q.agreement} evidence={q.evidence} detailState={detailState} {...extrasOf(q)} />
-                    </li>
-                  ))}
-                </ul>
+              <section key={group.key} aria-label={group.label} className="flex flex-col gap-3" data-group={group.key}>
+                <h3 tabIndex={-1} className={`text-lg font-semibold ${targetClass}`}>
+                  {group.label}
+                </h3>
+                {group.questions.length > 0 ? (
+                  <ul className="flex flex-col gap-3">
+                    {group.questions.map((q) => (
+                      <li key={q.questionId} data-question={q.questionId} tabIndex={-1} className={targetClass}>
+                        <QuestionDetail text={q.text} themes={q.themeLabels} answer={q.answer} position={q.position} agreement={q.agreement} evidence={q.evidence} detailState={detailState} {...extrasOf(q)} />
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
+                {group.alsoCounts.length > 0 ? (
+                  <div className="flex flex-col gap-1">
+                    <p id={`also-${group.key}`} className="text-sm text-fg-muted">
+                      {t('candidate.alsoCounts')}
+                    </p>
+                    <ul aria-labelledby={`also-${group.key}`} className="flex flex-col">
+                      {group.alsoCounts.map((q) => (
+                        <li key={q.questionId}>
+                          {/* Jamais un lien « #… » : le fragment de l'adresse porte les réponses. */}
+                          <button type="button" data-go-question={q.questionId} className="min-h-touch rounded-sm py-1 text-left text-sm break-words text-accent underline underline-offset-4" onClick={() => goTo(document.querySelector<HTMLElement>(`li[data-question="${q.questionId}"]`))}>
+                            {q.text}
+                          </button>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
               </section>
             ))}
           </section>
@@ -640,7 +725,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
   }
 
   // Vue « classement ».
-  const results = resultsView(ready);
+  if (!results) return null;
   const topIds = results.ranking.slice(0, RANKING_RADAR_COUNT).map((r) => r.candidateId);
   const radar = ready.state.mode === 'short' && topIds.length > 0 ? radarView(ready, topIds) : null;
   return (
@@ -678,14 +763,27 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
           </Notice>
         ) : (
           <RankingList
-            rows={results.ranking.map((r) => ({ id: r.candidateId, name: r.name, rank: r.rank, tied: r.tied, percent: r.percent, band: r.band, withdrawn: r.withdrawn }))}
+            rows={results.ranking.map((r) => ({ id: r.candidateId, name: r.name, rank: r.rank, tied: r.tied, percent: r.percent, band: r.band, withdrawn: r.withdrawn, summary: r.summary }))}
             selected={selected}
             maxSelected={MAX_COMPARED}
             onOpen={(id) => openView({ view: 'candidate', candidateId: id })}
             onToggleCompare={toggleCompare}
+            expanded={expanded}
+            onExpandedChange={changeExpanded}
+            onOpenSubject={openSubject}
           />
         )}
       </section>
+      <InsufficientList
+        rows={results.insufficient.map((r) => ({ id: r.candidateId, name: r.name, reason: r.reason, coverage: r.coverage, withdrawn: r.withdrawn, summary: r.summary }))}
+        selected={selected}
+        maxSelected={MAX_COMPARED}
+        onOpen={(id) => openView({ view: 'candidate', candidateId: id })}
+        onToggleCompare={toggleCompare}
+        expanded={expanded}
+        onExpandedChange={changeExpanded}
+        onOpenSubject={openSubject}
+      />
       {radar ? (
         <section aria-labelledby="radar-title" className="flex flex-col gap-3">
           <h2 id="radar-title" className="text-xl font-semibold">
@@ -699,13 +797,6 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
         <CandidatePlace view={place} selection={placeSelection} radar={placeRadar} cross={placeCross} refusalOf={(action) => refusalOf(placeSelection, action, blockedSubjects)} sheetOf={(id, axisKey) => placeSheet(place, id, placeSelection.subjects, axisKey)} onSelectionChange={changePlace} />
       ) : null}
       {exemplarity ? <ExemplarityPanel {...exemplarity} mode="results" onAnswerBlock={answerBlock} /> : null}
-      <InsufficientList
-        rows={results.insufficient.map((r) => ({ id: r.candidateId, name: r.name, unknown: r.unknown, answered: r.answered, coverage: r.coverage, withdrawn: r.withdrawn }))}
-        selected={selected}
-        maxSelected={MAX_COMPARED}
-        onOpen={(id) => openView({ view: 'candidate', candidateId: id })}
-        onToggleCompare={toggleCompare}
-      />
       <section aria-labelledby="compare-title" className="flex flex-col gap-3 rounded-lg border border-border bg-surface p-4">
         <h2 id="compare-title" className="text-xl font-semibold">
           {t('compare.title')}

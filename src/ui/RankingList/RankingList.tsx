@@ -4,12 +4,13 @@ import { useTranslations } from 'next-intl';
 import { useId } from 'react';
 import { buttonClassName } from '../Button/classes';
 import { ScoreBar } from '../ScoreBar';
+import { SubjectSummary, type SubjectSummaryView } from '../SubjectSummary';
 import { CompareToggle } from './CompareToggle';
 
 /** Bande d'alignement (liste fermée FR-003), redéclarée pour ne pas dépendre du cœur. */
 export type Band = 'very-aligned' | 'rather-aligned' | 'mixed' | 'distant';
 
-export type RankingRowView = { id: string; name: string; rank: number; tied: boolean; percent: number; band: Band; withdrawn: boolean };
+export type RankingRowView = { id: string; name: string; rank: number; tied: boolean; percent: number; band: Band; withdrawn: boolean; summary: SubjectSummaryView | null };
 
 export type RankingListProps = {
   rows: readonly RankingRowView[];
@@ -18,11 +19,15 @@ export type RankingListProps = {
   maxSelected?: number;
   onOpen: (id: string) => void;
   onToggleCompare: (id: string) => void;
+  /** Candidats dont le résumé est ouvert sous 640 px. */
+  expanded: ReadonlySet<string>;
+  onExpandedChange: (id: string, expanded: boolean) => void;
+  onOpenSubject: (id: string, subjectId: string) => void;
   className?: string;
 };
 
-/** Classement des candidats classables : rang (et « ex æquo » en texte), nom, pourcentage, bande. */
-export function RankingList({ rows, selected, maxSelected = 3, onOpen, onToggleCompare, className = '' }: RankingListProps) {
+/** Classement des candidats classables : rang (et « ex æquo » en texte), nom, pourcentage, bande, résumé par sujet. */
+export function RankingList({ rows, selected, maxSelected = 3, onOpen, onToggleCompare, expanded, onExpandedChange, onOpenSubject, className = '' }: RankingListProps) {
   const t = useTranslations('ui.rankingList');
   const tBand = useTranslations('results.band');
   const tResults = useTranslations('results');
@@ -42,7 +47,8 @@ export function RankingList({ rows, selected, maxSelected = 3, onOpen, onToggleC
                 {row.tied ? <span className="text-xs text-fg-muted">{t('tied')}</span> : null}
               </p>
               <div className="flex min-w-0 flex-1 flex-col gap-1">
-                <ScoreBar value={row.percent} label={row.name} />
+                <h3 className="font-medium break-words">{row.name}</h3>
+                <ScoreBar value={row.percent} label={row.name} hideLabel />
                 <p className="text-sm">
                   <span className="font-medium">{tBand(row.band)}</span>
                   {row.withdrawn ? (
@@ -69,6 +75,9 @@ export function RankingList({ rows, selected, maxSelected = 3, onOpen, onToggleC
                 onToggle={onToggleCompare}
               />
             </div>
+            {row.summary ? (
+              <SubjectSummary {...row.summary} name={row.name} expanded={expanded.has(row.id)} onExpandedChange={(open) => onExpandedChange(row.id, open)} onOpenSubject={(subjectId) => onOpenSubject(row.id, subjectId)} />
+            ) : null}
           </li>
         ))}
       </ol>

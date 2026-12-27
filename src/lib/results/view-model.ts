@@ -2,7 +2,7 @@
 // FR-001, FR-002, FR-004, FR-007, FR-008, FR-011 à FR-019, FR-033 : le rang, l'ordre, la bande
 // et les pourcentages viennent tels quels du `Scoreboard` du cœur ; ce module trie pour
 // l'affichage, compte et traduit des identifiants, sans recalculer aucun score (principe III).
-import { evidenceLevelFromCode, exemplarityReport, type Answer, type BankExemplarity, type CandidateExemplarity, type CandidateScore, type DateWithPrecision, type PositionCell, type QuestionScore, type ThemeScore } from '@/core';
+import { candidateSummary, evidenceLevelFromCode, exemplarityReport, subjectScores, unrankedReason, type Answer, type BankExemplarity, type CandidateExemplarity, type CandidateScore, type DateWithPrecision, type PositionCell, type QuestionScore, type SubjectScore, type ThemeScore } from '@/core';
 import { agreementOf } from './agreement';
 import {
   MAX_COMPARED,
@@ -23,6 +23,8 @@ import {
   type ResultsView,
   type SeriesSlot,
   type SkippedRow,
+  type SummaryRow,
+  type SummaryView,
   type ThemeKey,
   type ThemeRow,
 } from './types';
@@ -57,6 +59,36 @@ export function orderedThemeKeys(data: ReadyData): readonly ThemeKey[] {
   return [...prioIds, ...others];
 }
 
+/** Sujets de la banque avec leur score et leurs réponses, sujets clés d'abord, dans les deux modes. */
+function subjectLines(data: ReadyData, score: CandidateScore): readonly { readonly subject: SubjectScore; readonly row: ThemeRow }[] {
+  const priority = new Set(priorityIndices(data));
+  const answered = data.bank.themes.map(() => 0);
+  for (const q of score.questions) {
+    if (typeof q.answer !== 'number') continue;
+    for (const t of data.bank.questionById.get(q.questionId)!.themeIndices) answered[t]!++;
+  }
+  const subjects = subjectScores(data.bank, priority, score.questions);
+  return [...subjects.filter((s) => s.priority), ...subjects.filter((s) => !s.priority)].map((subject) => ({
+    subject,
+    row: { key: subject.themeId, label: themeLabel(data, subject.themeIndex), priority: subject.priority, percent: subject.score?.percent ?? null, known: subject.count, answered: answered[subject.themeIndex]! },
+  }));
+}
+
+/** Résumé d'un candidat (017) : le choix et l'ordre des sujets viennent du cœur. */
+function summaryOf(data: ReadyData, score: CandidateScore): SummaryView | null {
+  const lines = subjectLines(data, score);
+  const rowOf = new Map(lines.map((l) => [l.subject.themeId, l.row]));
+  const { priorities, most, least, flat, empty } = candidateSummary(lines.map((l) => l.subject));
+  if (empty) return null;
+  const toRow = ({ themeId }: SubjectScore): SummaryRow => {
+    const { label, percent, known, answered } = rowOf.get(themeId)!;
+    return { subjectId: themeId, label, percent, count: known, hasQuestions: answered > 0 };
+  };
+  return { priorities: priorities.map(toRow), most: most.map(toRow), least: least.map(toRow), flat };
+}
+
+const collator = new Intl.Collator('fr');
+
 export function resultsView(data: ReadyData): ResultsView {
   const { board, state } = data;
   const ranking: RankingRow[] = board.ranked.map((s) => ({
@@ -67,15 +99,18 @@ export function resultsView(data: ReadyData): ResultsView {
     percent: s.global!.percent,
     band: s.band!,
     withdrawn: isWithdrawn(data, s.candidate.id),
+    summary: summaryOf(data, s),
   }));
   const insufficient: InsufficientRow[] = board.insufficient.map((s) => ({
     candidateId: s.candidate.id,
     name: s.candidate.name,
-    unknown: board.answeredCount - (s.coverage?.known ?? 0),
-    answered: board.answeredCount,
+    reason: unrankedReason(s)!,
     coverage: data.coverage[s.candidate.id] ?? 0,
     withdrawn: isWithdrawn(data, s.candidate.id),
+    summary: summaryOf(data, s),
   }));
+  // Ordre alphabétique : aucune place ne situe un non classé par rapport aux autres (017, FR-007).
+  insufficient.sort((a, b) => collator.compare(a.name, b.name) || (a.candidateId < b.candidateId ? -1 : 1));
   return {
     header: {
       priorities: priorityIndices(data).map((i) => themeLabel(data, i)),
@@ -136,26 +171,22 @@ function questionRow(data: ReadyData, q: QuestionScore): QuestionRow {
   return { questionId: q.questionId, text, themeLabels: labelsOf(data, q.questionId), answer, position: null, agreement: null, evidence: null };
 }
 
-/** Ligne de regroupement d'une question : son thème principal, ou `others` s'il n'a pas de ligne propre. */
-function groupKeyOf(data: ReadyData, questionId: string, keys: readonly ThemeKey[]): ThemeKey {
-  const primary = data.bank.themes[data.bank.questionById.get(questionId)!.themeIndices[0]!]!.id;
-  return keys.includes(primary) ? primary : OTHERS_KEY;
-}
-
 export function candidateSheet(data: ReadyData, candidateId: string): CandidateSheet | null {
   const score = allScores(data).find((s) => s.candidate.id === candidateId);
   if (!score) return null;
-  const themes = themeRows(data, score);
-  const keys = themes.map((t) => t.key);
-  const answered = score.questions.filter((q) => typeof q.answer === 'number');
-  const groups: QuestionGroup[] = themes
-    .map((t) => ({
-      key: t.key,
-      label: t.label,
-      priority: t.priority,
-      questions: answered.filter((q) => groupKeyOf(data, q.questionId, keys) === t.key).map((q) => questionRow(data, q)),
-    }))
-    .filter((g) => g.questions.length > 0);
+  const lines = subjectLines(data, score);
+  const answered = score.questions
+    .filter((q) => typeof q.answer === 'number')
+    .map((q) => ({ row: questionRow(data, q), subjects: data.bank.questionById.get(q.questionId)!.themeIndices }));
+  const groups: QuestionGroup[] = lines
+    .filter(({ row }) => row.answered > 0)
+    .map(({ subject: { themeIndex }, row: { key, label, priority } }) => ({
+      key,
+      label,
+      priority,
+      questions: answered.filter((q) => q.subjects[0] === themeIndex).map((q) => q.row),
+      alsoCounts: answered.filter((q) => q.subjects.indexOf(themeIndex) > 0).map(({ row: { questionId, text } }) => ({ questionId, text })),
+    }));
   const skipped: SkippedRow[] = score.questions
     .filter((q) => q.answer === 'skipped')
     .map((q) => ({ questionId: q.questionId, text: data.bank.questionById.get(q.questionId)!.text, themeLabels: labelsOf(data, q.questionId), ...cellValue(q.candidatePosition) }));
@@ -168,8 +199,10 @@ export function candidateSheet(data: ReadyData, candidateId: string): CandidateS
     tied: isTied(data, score),
     band: score.band,
     percent: score.status === 'ranked' ? score.global!.percent : null,
+    reason: unrankedReason(score),
     withdrawn: isWithdrawn(data, candidateId),
-    themes,
+    themes: themeRows(data, score),
+    others: data.state.mode === 'short' ? lines.filter((l) => !l.subject.priority).map((l) => l.row) : [],
     groups,
     skipped,
     unansweredCount: score.questions.filter((q) => q.answer === 'unanswered').length,
@@ -216,11 +249,12 @@ export function radarView(data: ReadyData, ids: readonly string[], slots?: reado
 /**
  * Détail par question de la comparaison (012, T036) : mêmes groupes que la fiche (chaque question
  * une seule fois, sous son thème principal), une cellule par candidat dans l'ordre des colonnes.
+ * Un groupe sans question écrite n'aurait rien à déplier : il est écarté (017).
  */
 export function comparisonDetail(data: ReadyData, ids: readonly string[]): ComparisonDetailView {
   const sheets = ids.map((id) => candidateSheet(data, id)).filter((s): s is CandidateSheet => s !== null).slice(0, MAX_COMPARED);
   const byId = sheets.map((s) => new Map(s.groups.flatMap((g) => g.questions).map((q) => [q.questionId, q])));
-  return (sheets[0]?.groups ?? []).map((group) => ({
+  return (sheets[0]?.groups ?? []).filter((g) => g.questions.length > 0).map((group) => ({
     key: group.key,
     label: group.label,
     questions: group.questions.map((q) => ({

@@ -33,6 +33,19 @@ for (const colorScheme of ['light', 'dark'] as const) {
       }
     });
 
+    test('résultats avec un résumé ouvert à 320 px, puis fiche ouverte sur un sujet (017)', async ({ page }) => {
+      await page.setViewportSize({ width: 320, height: 720 });
+      await page.goto(linkFor(stateFor('short', FOUR, cycle)));
+      const item = page.getByRole('list', { name: msg('ui.rankingList.label') }).locator(':scope > li').first();
+      await item.getByRole('button', { name: new RegExp(`^${msg('ui.subjectSummary.more')}`) }).click();
+      await expect(item.getByText(msg('ui.subjectSummary.most'))).toBeVisible();
+      await check(page);
+      await item.locator('[data-open-subject]').last().click();
+      await expect(page.locator('[data-group] > h3:focus')).toHaveCount(1);
+      await expect(page.getByText(msg('results.candidate.detailLoading'))).toHaveCount(0);
+      await check(page);
+    });
+
     test('sujets, mode, questionnaire, fin, résultats', async ({ page }) => {
       test.setTimeout(90_000);
       await page.goto('/questionnaire');
