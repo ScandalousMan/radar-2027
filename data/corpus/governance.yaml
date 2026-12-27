@@ -15,26 +15,26 @@ inclusionCriteria:
 
 neutralityChecklist:
   - id: no-loaded-term
-    text: L'énoncé n'emploie aucun terme connoté ou militant ; le vocabulaire est descriptif et accepté par les partisans comme par les opposants de la mesure.
+    text: L’énoncé n’emploie aucun terme connoté ou militant. Le vocabulaire est descriptif et accepté par les partisans comme par les opposants de la mesure.
   - id: no-presupposition
-    text: L'énoncé ne présuppose aucun fait contesté et ne contient pas de jugement implicite sur la situation actuelle.
+    text: La question ne tient pour acquis aucun fait contesté et ne juge pas la situation actuelle.
   - id: no-person-or-party
     text: L'énoncé ne nomme ni personne, ni parti, ni mouvement politique.
   - id: single-claim
-    text: L'énoncé porte une seule proposition, sans conjonction qui en combinerait deux, et sans double négation.
+    text: La question porte sur une seule mesure. Elle n’en réunit pas deux avec « et », et n’emploie pas de double négation.
   - id: both-ends-defensible
     text: Les deux extrémités de l'échelle (pas du tout d'accord, tout à fait d'accord) correspondent à des positions effectivement défendues dans le débat public.
 
 evidenceLevels:
   - id: programme
     label: Programme
-    definition: Le programme officiel de la candidature pour 2027, publié par la candidate ou le candidat ou son équipe de campagne.
+    definition: Le programme officiel pour 2027, publié par le candidat ou son équipe de campagne.
   - id: livre_plateforme
     label: Livre ou plateforme
-    definition: Un livre signé, une plateforme programmatique ou un document thématique publié par la candidate ou le candidat ou son mouvement.
+    definition: Un livre signé par le candidat, ou un texte de propositions publié par lui ou par son mouvement.
   - id: declaration_vote
     label: Déclaration ou vote
-    definition: Une déclaration publique datée (discours, entretien, débat, publication) ou un vote enregistré de la candidate ou du candidat.
+    definition: Une déclaration publique datée (discours, entretien, débat, publication) ou un vote enregistré du candidat.
 
 thresholds:
   polarityMin: 0.4

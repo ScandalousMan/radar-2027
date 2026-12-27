@@ -90,3 +90,26 @@
       text: Un vote personnel à l’Assemblée peut fonder une position, limitée à « Plutôt d’accord » ou « Plutôt pas d’accord » s’il est la seule preuve, sauf exception motivée. Le détail affiche le scrutin et la répartition du groupe, qui ne compte jamais dans le score.
     - kind: methode
       text: "Classement (position connue sur au moins 60 % des questions posées) : Delphine Batho y entre en mode court ; Édouard Philippe en sort en mode complet, avec 59,5 %."
+
+- version: 9
+  date: 2026-12-27
+  summary: Deux questions ajoutées, une reformulée, une retirée. Édouard Philippe et Raphaël Glucksmann sont classés en mode complet.
+  changes:
+    - kind: question
+      text: "Question retirée : « Les réductions automatiques de peine doivent être supprimées ». La loi du 22 décembre 2021 les a supprimées pour les personnes écrouées depuis le 1er janvier 2023. Les anciens liens de résultats la gardent."
+    - kind: question
+      text: "Question reformulée : « Les adultes atteints d'une maladie grave et incurable doivent pouvoir demander une aide à mourir » remplace « L'aide active à mourir doit être autorisée pour les adultes atteints d'une maladie incurable ». La loi du 18 août 2026 autorise déjà une aide à mourir sous conditions. Les anciens liens de résultats gardent l'ancienne question."
+    - kind: question
+      text: "Deux questions ajoutées : « Les cotisations sociales payées par les salariés doivent baisser », posée en mode complet, et « Le budget des armées doit atteindre 3 % du PIB », enregistrée mais non posée, car une autre question porte déjà sur ce budget."
+    - kind: question
+      text: "Mode court : trois questions sur 36 changent. La question reformulée sur l'aide à mourir remplace l'ancienne. « La construction de nouvelles places de prison doit être arrêtée » remplace la question retirée. « La construction de retenues d'eau pour l'irrigation doit être facilitée » remplace « L'usage des pesticides de synthèse doit être réduit de moitié d'ici 2030 », qui reste posée en mode complet."
+    - kind: position
+      text: 22 positions sourcées ajoutées sur les questions déjà publiées, dont 9 pour Dominique de Villepin, 5 pour Édouard Philippe et 5 pour Raphaël Glucksmann. Sur ces questions, aucune valeur n'est modifiée.
+    - kind: position
+      text: 16 positions sourcées sur les deux questions ajoutées, 8 pour chacune.
+    - kind: position
+      text: "Aide à mourir : les positions ont été relues sur la nouvelle question. Nicolas Dupont-Aignan passe de « Plutôt pas d’accord » à « Pas du tout d’accord ». Éric Zemmour reçoit une position : « Pas du tout d’accord ». Les 10 autres valeurs sont inchangées."
+    - kind: methode
+      text: "Les définitions des niveaux de preuve et la grille de neutralité, affichées dans la Méthodologie, sont réécrites plus simplement. Les règles sont les mêmes."
+    - kind: methode
+      text: "Classement (position connue sur au moins 60 % des questions posées) : Édouard Philippe (64,3 %) et Raphaël Glucksmann (65,5 %) entrent en mode complet. Personne ne sort du classement, en mode court comme en mode complet."

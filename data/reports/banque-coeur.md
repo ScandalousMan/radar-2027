@@ -1,9 +1,9 @@
 # Banque cœur — avancement
 
-100 questions cœur × 17 candidats déclarés = 1700 paires. Objectif : au moins 14 candidats renseignés par question.
+99 questions cœur × 17 candidats déclarés = 1683 paires. Objectif : au moins 14 candidats renseignés par question.
 
-- Questions à l’objectif : **17** / 100 ; saturées sous l’objectif (le reste épuisé) : 41.
-- Paires : 1058 renseignées, 0 en relecture, 578 épuisées, 64 ouvertes.
+- Questions à l’objectif : **17** / 99 ; saturées sous l’objectif (le reste épuisé) : 40.
+- Paires : 1046 renseignées, 0 en relecture, 573 épuisées, 64 ouvertes.
 
 ## Distribution de la couverture
 
@@ -13,7 +13,7 @@
 | 15 | 7 |
 | 14 | 9 |
 | 13 | 12 |
-| 12 | 12 |
+| 12 | 11 |
 | 11 | 12 |
 | 10 | 15 |
 | 9 | 8 |
@@ -27,23 +27,23 @@
 
 | Candidat | Renseignées | En relecture | Épuisées | Ouvertes |
 |---|---|---|---|---|
-| Anasse Kazib | 41 | 0 | 56 | 3 |
-| Nathalie Arthaud | 41 | 0 | 58 | 1 |
-| Delphine Batho | 43 | 0 | 53 | 4 |
-| Dominique de Villepin | 48 | 0 | 47 | 5 |
-| François Asselineau | 51 | 0 | 48 | 1 |
-| Édouard Philippe | 57 | 0 | 38 | 5 |
-| Juan Branco | 58 | 0 | 36 | 6 |
-| Raphaël Glucksmann | 61 | 0 | 34 | 5 |
-| Bruno Retailleau | 65 | 0 | 29 | 6 |
-| Florian Philippot | 66 | 0 | 33 | 1 |
-| Gabriel Attal | 66 | 0 | 34 | 0 |
-| David Lisnard | 69 | 0 | 24 | 7 |
-| Éric Zemmour | 71 | 0 | 25 | 4 |
-| Fabien Roussel | 74 | 0 | 22 | 4 |
-| Nicolas Dupont-Aignan | 78 | 0 | 19 | 3 |
-| Jean-Luc Mélenchon | 81 | 0 | 11 | 8 |
-| Marine Le Pen | 88 | 0 | 11 | 1 |
+| Anasse Kazib | 41 | 0 | 55 | 3 |
+| Nathalie Arthaud | 41 | 0 | 57 | 1 |
+| Delphine Batho | 43 | 0 | 52 | 4 |
+| Dominique de Villepin | 48 | 0 | 46 | 5 |
+| François Asselineau | 50 | 0 | 48 | 1 |
+| Édouard Philippe | 56 | 0 | 38 | 5 |
+| Juan Branco | 57 | 0 | 36 | 6 |
+| Raphaël Glucksmann | 61 | 0 | 33 | 5 |
+| Bruno Retailleau | 64 | 0 | 29 | 6 |
+| Florian Philippot | 65 | 0 | 33 | 1 |
+| Gabriel Attal | 65 | 0 | 34 | 0 |
+| David Lisnard | 68 | 0 | 24 | 7 |
+| Éric Zemmour | 70 | 0 | 25 | 4 |
+| Fabien Roussel | 73 | 0 | 22 | 4 |
+| Nicolas Dupont-Aignan | 77 | 0 | 19 | 3 |
+| Jean-Luc Mélenchon | 80 | 0 | 11 | 8 |
+| Marine Le Pen | 87 | 0 | 11 | 1 |
 
 ## Missions (candidats les moins couverts d’abord)
 
