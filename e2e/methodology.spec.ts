@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
+import { msg } from './fixtures/published';
 
 type Messages = {
   methodology: { title: string; rules: { title: string }; neutrality: { title: string }; inclusion: { title: string }; noVersion: string; report: { cta: string } };
@@ -40,30 +41,30 @@ test.describe('page Méthodologie (FR-042 à FR-045, SC-007)', () => {
     const section = page.locator('#calcul');
     await expect(section.getByRole('heading', { level: 2, name: 'Calcul des résultats' })).toBeVisible();
     await expect(section).toContainText('très aligné');
-    await expect(section).toContainText(/Économie 62\s%.*score global 62\s%.*couverture 75\s%/);
-    await expect(section).toContainText(/Score pondéré 70\s%, score sur les sujets clés 50\s%, score global 50\s%/);
+    await expect(section).toContainText(msg('methodology.scoring.exampleA', { economie: 62, global: 62, coverage: 75, band: msg('results.band.rather-aligned') }));
+    await expect(section).toContainText(msg('methodology.scoring.exampleB', { weighted: 70, priority: 50, global: 50, band: msg('results.band.mixed') }));
   });
 
   test('place parmi les candidats : positions, seuils et exemple du cœur (015, FR-025)', async ({ page }) => {
     await page.goto('/methodologie#place');
     const section = page.locator('#calcul');
     await expect(section.getByRole('heading', { level: 3, name: 'Votre place parmi les candidats' })).toBeVisible();
-    await expect(section).toContainText(/au moins 2 questions\s; sinon la position est inconnue/);
+    await expect(section).toContainText(msg('methodology.scoring.placePosition', { min: 2 }));
     await expect(section).toContainText(/jusqu’à 20\s% de la distance.*jusqu’à 60\s%/);
     await expect(section).toContainText(/\+2, −2, −1 et \+2 donnent une position de 5\/8, soit «\snettement\s».*une position de 1\/6, soit «\sentre les deux\s».*accord avec lui est de 50\s%/);
     // L'avertissement de la fiche et ses trois causes (FR-019, FR-025).
-    await expect(section).toContainText(/dépasse l’accord de plus de 20 points\. .*des réponses opposées se compensent.*questions liées à d’autres sujets.*celle du candidat est inconnue/);
+    await expect(section).toContainText(msg('methodology.scoring.placeGap', { gap: 20 }));
   });
 
   test('couverture : questions renseignées en priorité, minimum k de la banque active (009)', async ({ page }) => {
     test.skip(main?.selectionRules !== 3, 'la version courante ne suit pas les règles de sélection 3');
     await page.goto('/methodologie');
     const section = page.locator('#couverture');
-    await expect(section.getByRole('heading', { level: 2, name: 'Questions renseignées en priorité' })).toBeVisible();
-    await expect(section.getByTestId('coverage-bank')).toContainText(`Cette version retient ${main!.questions.length} questions`);
+    await expect(section.getByRole('heading', { level: 2, name: msg('methodology.coverage.title') })).toBeVisible();
+    await expect(section.getByTestId('coverage-bank')).toContainText(`Cette version compte ${main!.questions.length} questions`);
     await expect(section.getByTestId('coverage-bank')).toContainText(`au moins ${main!.minQuestionCoverage} candidat`);
     await expect(section).toContainText('pistes de recherche');
-    await expect(page.locator('#choix-questions')).toContainText('celles pour lesquelles la position du plus grand nombre de candidats est connue');
+    await expect(page.locator('#choix-questions')).toContainText(msg('methodology.coverage.priorities'));
   });
 
   test('choix des questions : une question par enjeu, plancher par thème (007)', async ({ page }) => {
@@ -71,10 +72,10 @@ test.describe('page Méthodologie (FR-042 à FR-045, SC-007)', () => {
     await page.goto('/methodologie');
     const section = page.locator('#choix-questions');
     await expect(section.getByRole('heading', { level: 2, name: 'Choix des questions' })).toBeVisible();
-    await expect(section).toContainText('jamais deux questions du même enjeu');
+    await expect(section).toContainText(msg('methodology.selection.subject'));
     if (main?.selectionRules === 4) {
-      await expect(section).toContainText('En mode court, chaque thème reçoit 2 questions, et la liste est la même pour tout le monde');
-      await expect(section).toContainText('au moins 3 questions');
+      await expect(section).toContainText('En mode court, tout le monde répond aux mêmes questions, 2 par sujet.');
+      await expect(section).toContainText('au moins 3 questions par sujet');
     } else await expect(section).toContainText('au moins 1 question en mode court et 3 questions en mode complet');
   });
 

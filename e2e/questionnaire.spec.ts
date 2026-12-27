@@ -170,6 +170,37 @@ test.describe('US1 — répondre de bout en bout', () => {
   });
 });
 
+test.describe('016 — « Neutre » et « Sans avis »', () => {
+  test('aide dès la première question, « Neutre » sans « sans avis », « Sans avis » enregistré comme passée (FR-004, FR-005)', async ({ page }) => {
+    await startQuestionnaire(page, 'short', FOUR);
+    await expect(page.getByText(msg('questionnaire.questions.hint'), { exact: true })).toBeVisible();
+    await expect(page.getByRole('radio', { name: msg('ui.likert.neutral'), exact: true })).toHaveCount(1);
+    expect(msg('ui.likert.neutral')).not.toMatch(/sans avis/i);
+    await expect(page.getByRole('radio', { name: msg('ui.likert.skip'), exact: true })).toHaveCount(1);
+    expect(msg('ui.likert.skip')).toMatch(/^Sans avis/);
+    await answer(page, 1, 25, 'skipped');
+    await expect(page.getByText(msg('questionnaire.questions.hint'), { exact: true })).toHaveCount(0);
+    expect(JSON.parse((await storedDraft(page))!).answers.slice(0, 2)).toEqual(['skipped', 'unanswered']);
+  });
+
+  test('questionnaire commencé avant le changement : les réponses neutres restent neutres (FR-006)', async ({ page }) => {
+    // Forme enregistrée avant la 016, où le milieu s'intitulait « Neutre / sans avis ».
+    const before = Array.from({ length: 25 }, (_, i) => (i === 2 ? 'skipped' : i < 3 ? 0 : 'unanswered'));
+    const draft = { format: 1, bankVersion: 1, mode: 'short', priorities: FOUR, answers: before, position: 3, updatedAt: '2026-11-08T17:42:10.000Z' };
+    await page.goto('/');
+    await page.evaluate(([key, value]) => window.localStorage.setItem(key!, value!), [KEY, JSON.stringify(draft)]);
+    await page.reload();
+    await page.getByRole('button', { name: msg('ui.resumeCard.resume') }).click();
+    await expect(progress(page, 4, 25)).toBeVisible();
+    const previous = page.getByRole('button', { name: msg('questionnaire.questions.previous') });
+    await previous.click();
+    await expect(radio(page, 'skipped')).toBeChecked();
+    await previous.click();
+    await expect(radio(page, 0)).toBeChecked();
+    expect(JSON.parse((await storedDraft(page))!).answers).toEqual(before);
+  });
+});
+
 test.describe('US2 — naviguer, passer, corriger', () => {
   test('passer, précédent, corriger, Suivant actif seulement avec une réponse', async ({ page }) => {
     await startQuestionnaire(page, 'short', FOUR);

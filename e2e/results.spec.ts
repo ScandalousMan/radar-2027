@@ -9,7 +9,7 @@ import { buildPayload } from '../src/core/codec/payload';
 import type { Answer, Mode, ResultState } from '../src/core/types';
 import { expectNoHorizontalScroll } from './fixtures/layout';
 import { isCleanMeasureRequest } from './fixtures/measure';
-import { ADDED_IN_V2, bankOf, expectedBoard, linkFor, msg, servePublished, stateFor, WITHDRAWN_IN_V2 } from './fixtures/published';
+import { ADDED_IN_V2, bankOf, expectedBoard, linkFor, msg, rawMsg, servePublished, stateFor, WITHDRAWN_IN_V2 } from './fixtures/published';
 
 const KEY = 'radar-questionnaire';
 const FOUR = ['t01', 't04', 't07', 't10'];
@@ -148,7 +148,7 @@ test.describe('US1 — consulter mon classement', () => {
     expect(html).not.toContain('role="meter"');
     expect(html).not.toContain('data-candidate');
     expect(html).not.toContain(`aria-label="${msg('ui.rankingList.label')}"`);
-    expect(html).toContain(`<meta property="og:title" content="${msg('results.meta.title')}"`);
+    expect(html).toContain(`<meta property="og:title" content="${rawMsg('results.meta.title')}"`);
   });
 
   test('320 px : aucun défilement horizontal', async ({ page }) => {
@@ -225,7 +225,7 @@ test.describe('US2 — partager et rouvrir', () => {
       await expect(main(page)).toContainText(msg('results.meta.description'));
     }
     expect(metas[0]).toEqual(metas[1]);
-    expect(metas[0]!.og).toBe(msg('results.meta.title'));
+    expect(metas[0]!.og).toBe(rawMsg('results.meta.title'));
     expect(JSON.stringify(metas[0])).not.toMatch(/c\d\d|t\d\d|%/);
   });
 
@@ -327,7 +327,7 @@ test.describe('US3 — liens invalides, anciens ou absents', () => {
     });
   }
 
-  test('lien v1 alors que v2 est courante : avertissement daté, chiffres de v1, « ne se présente plus »', async ({ page }) => {
+  test('lien v1 alors que v2 est courante : avertissement daté, chiffres de v1, « n’est plus candidat »', async ({ page }) => {
     await page.unrouteAll();
     await servePublished(page, { current: 2 });
     const state = stateFor('short', FOUR, cycle, 1);
@@ -429,7 +429,7 @@ test.describe('US4 — fiche d’un candidat', { tag: '@parcours' }, () => {
     expect(page.url()).toBe(url);
   });
 
-  test('mode court : ligne « Autres thèmes »', async ({ page }) => {
+  test('mode court : ligne « Autres sujets »', async ({ page }) => {
     const state = stateFor('short', FOUR, cycle);
     await openResults(page, state);
     await rankingItems(page).first().locator('[data-open-candidate]').click();

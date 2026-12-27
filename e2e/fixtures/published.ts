@@ -166,10 +166,15 @@ type Messages = Record<string, unknown>;
 /** Messages `fr` (lus depuis le fichier, comme dans home.spec.ts). */
 export const fr = JSON.parse(readFileSync(join(__dirname, '../../src/i18n/messages/fr.json'), 'utf8')) as Messages;
 
-/** Valeur d'une clé `a.b.c` de fr.json, espaces insécables remplacés par des espaces simples. */
-export function msg(key: string, values: Record<string, string | number> = {}): string {
+/** Texte tel qu'il est publié, insécables comprises : pour comparer un attribut ou le HTML brut. */
+export function rawMsg(key: string, values: Record<string, string | number> = {}): string {
   let value = key.split('.').reduce<unknown>((node, part) => (node as Messages)[part], fr);
   if (typeof value !== 'string') throw new Error(`clé absente : ${key}`);
   for (const [name, v] of Object.entries(values)) value = (value as string).replaceAll(`{${name}}`, String(v));
-  return (value as string).replace(/[  ]/g, ' ');
+  return value as string;
+}
+
+/** Valeur d'une clé `a.b.c` de fr.json, espaces insécables remplacés par des espaces simples. */
+export function msg(key: string, values: Record<string, string | number> = {}): string {
+  return rawMsg(key, values).replace(/[\u00a0\u202f]/g, ' ');
 }

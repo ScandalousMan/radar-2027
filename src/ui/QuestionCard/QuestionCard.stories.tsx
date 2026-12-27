@@ -46,7 +46,7 @@ export const PlusUn: Story = { name: 'Réponse +1', args: { value: 1 } };
 export const PlusDeux: Story = { name: 'Réponse +2', args: { value: 2 } };
 export const Passee: Story = { name: 'Passée', args: { value: 'skipped' } };
 export const DeuxThemesDontUnCle: Story = {
-  name: 'Deux thèmes dont un clé',
+  name: 'Deux sujets dont un clé',
   args: {
     themes: [
       { id: 'sante', label: 'Santé', priority: true },
@@ -68,6 +68,18 @@ export const Etroit320: Story = {
       { id: 'ecologie', label: 'Transition écologique et énergie', priority: true },
       { id: 'economie', label: 'Économie et emploi', priority: false },
     ],
+  },
+};
+/** Première question à 320 px : l'aide (016, FR-005) et les deux libellés tiennent sans débordement. */
+export const AvecAideEtroit: Story = {
+  name: 'Avec aide, 320 px',
+  globals: { viewport: { value: 'mobile320', isRotated: false } },
+  args: { hint: fr.questionnaire.questions.hint },
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    await expect(canvas.getByRole('radio', { name: fr.ui.likert.neutral })).toBeInTheDocument();
+    await expect(canvas.getByText(fr.ui.likert.skip)).toBeVisible();
+    await expect(document.documentElement.scrollWidth).toBeLessThanOrEqual(document.documentElement.clientWidth);
   },
 };
 

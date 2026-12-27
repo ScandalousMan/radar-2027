@@ -23,7 +23,8 @@ function KeyIcon() {
   );
 }
 
-/** En-tête des résultats (FR-001, FR-005, FR-041) : sujets clés, mode, réponses, plafonnement, Méthodologie. */
+/** En-tête des résultats (FR-001, FR-005, FR-041) : sujets clés, mode, réponses, règle des sujets clés,
+ * sens de l’échelle (016, FR-002), Méthodologie. */
 export function ResultsHeader({ priorities, mode, answered, total, methodologyHref, headingRef, className = '' }: ResultsHeaderProps) {
   const t = useTranslations('results');
   const tHeader = useTranslations('ui.resultsHeader');
@@ -44,8 +45,9 @@ export function ResultsHeader({ priorities, mode, answered, total, methodologyHr
         </ul>
       </div>
       <p className="text-sm text-fg-muted">{t('header.mode', { mode, answered, total })}</p>
+      <p className="text-base">{t('header.cap')}</p>
       <p className="text-base">
-        {t('header.cap')}{' '}
+        {t('header.scale')}{' '}
         <a href={methodologyHref} className="rounded-sm text-accent underline underline-offset-4">
           {t('header.methodology')}
         </a>
