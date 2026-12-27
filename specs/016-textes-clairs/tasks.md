@@ -75,7 +75,7 @@
 
 **Independent Test**: choisir « Sans avis, passer la question » : la réponse enregistrée est `skipped`, et la question ne compte pour aucun candidat.
 
-- [ ] T011 [US2] Vérifier que les nouveaux libellés de `ui.likert.neutral`, `ui.likert.skip` et `questionnaire.questions.hint` s'affichent dans `src/ui/LikertScale` et `src/ui/QuestionCard`, sans débordement à 320 px. Mettre à jour leurs stories. Les valeurs `0` et `'skipped'` ne changent pas (FR-006).
+- [ ] T011 [US2] Vérifier que les nouveaux libellés de `ui.likert.neutral`, `ui.likert.skip` et `questionnaire.questions.hint` s'affichent dans `src/ui/LikertChoice` et `src/ui/QuestionCard`, sans débordement à 320 px. Mettre à jour leurs stories. Les valeurs `0` et `'skipped'` ne changent pas (FR-006).
 - [ ] T012 [US2] Compléter `e2e/questionnaire.spec.ts` : aide visible dès la première question, « Neutre » sans « sans avis », « Sans avis » enregistré comme question passée, et reprise d'un questionnaire commencé avant le changement sans conversion des réponses neutres.
 - [ ] T013 [US2] Contrôles du lot A : lint, types, tests unitaires, stories en clair et en sombre, `check:wording`, `build:e2e` et parcours. Le rejeu des liens de toutes les versions publiées donne les mêmes scores et les mêmes rangs (SC-004). Aucun fichier de `src/core` ne change.
 
