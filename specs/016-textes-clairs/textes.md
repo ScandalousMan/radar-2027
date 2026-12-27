@@ -911,3 +911,82 @@ Relecture complète des 581 textes de l'interface (`src/i18n/messages/fr.json`),
 
 - Actuel : La durée légale du travail doit pouvoir être fixée par accord d'entreprise au-delà de 35 heures.
 - Retenu : texte actuel.
+
+## Textes ajoutés par l’agent
+
+Textes absents de la relecture qui employaient un mot ou une tournure écartés par la charte.
+
+**174** · `ui.coverageList.coverageLabel` · ajusté (« Couverture » reste, car le n° 117 emploie ce mot et ce libellé dit ce qu’il désigne)
+
+- Actuel : Couverture des questions : {percent} %
+- Retenu : Couverture : position connue sur {percent} % des questions
+
+**175** · `ui.questionCard.themes` · ajusté (vocabulaire)
+
+- Actuel : Thèmes de la question
+- Retenu : Sujets de la question
+
+**176** · `ui.themeScoreList.others` · ajusté (vocabulaire)
+
+- Actuel : Autres thèmes
+- Retenu : Autres sujets
+
+**177** · `ui.comparisonTable.theme` · ajusté (vocabulaire)
+
+- Actuel : Thème
+- Retenu : Sujet
+
+**178** · `ui.radarChart.axes` · ajusté (vocabulaire)
+
+- Actuel : Thèmes du radar
+- Retenu : Sujets du radar
+
+**179** · `ui.radarChart.theme` · ajusté (vocabulaire)
+
+- Actuel : Thème
+- Retenu : Sujet
+
+**180** · `methodology.selection.coverage` · ajusté (vocabulaire)
+
+- Actuel : Chaque thème reçoit au moins {short, plural, one {# question} other {# questions}} en mode court et {full, plural, one {# question} other {# questions}} en mode complet, que vous l’ayez choisi comme sujet clé ou non, tant qu’il compte assez d’enjeux différents.
+- Retenu : Chaque sujet reçoit au moins {short, plural, one {# question} other {# questions}} en mode court et {full, plural, one {# question} other {# questions}} en mode complet, que vous l’ayez choisi comme sujet clé ou non, tant qu’il compte assez de mesures différentes.
+
+**181** · `methodology.selection.priorities` · ajusté (vocabulaire)
+
+- Actuel : Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres thèmes leur part minimale. Dans un thème, les questions retenues sont celles qui départagent le mieux les candidats.
+- Retenu : Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres sujets leur part minimale. Dans un sujet, les questions retenues sont celles qui départagent le mieux les candidats.
+
+**182** · `methodology.coverage.priorities` · ajusté (vocabulaire)
+
+- Actuel : Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres thèmes leur part minimale. Dans un thème, les questions retenues sont d’abord celles pour lesquelles la position du plus grand nombre de candidats est connue, puis celles qui départagent le mieux les candidats.
+- Retenu : Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres sujets leur part minimale. Dans un sujet, les questions retenues sont d’abord celles pour lesquelles la position du plus grand nombre de candidats est connue, puis celles qui départagent le mieux les candidats.
+
+**183** · `methodology.themes.title` · ajusté (vocabulaire)
+
+- Actuel : Thèmes
+- Retenu : Sujets
+
+**184** · `methodology.scoring.exampleA` · ajusté (vocabulaire et tournures, mêmes valeurs)
+
+- Actuel : Exemple A — un sujet clé (économie, deux questions) et un autre thème (santé). Accords 1/2 et 0 sur l’économie, 1 sur la santé ; la quatrième question, à position inconnue, est exclue. Économie {economie} %, santé non calculable (une seule question exploitable), score global {global} %, couverture {coverage} %, bande « {band} ».
+- Retenu : Exemple A : un sujet clé (économie, deux questions) et un autre sujet (santé). Les accords valent 1/2 et 0 sur l’économie, puis 1 sur la santé. La quatrième question ne compte pas, car la position du candidat est inconnue. L’économie obtient {economie} %. La santé n’a pas assez de données, avec une seule question qui compte. Le score global est de {global} % et la position du candidat est connue sur {coverage} % des questions. Il est « {band} ».
+
+**185** · `methodology.scoring.exampleB` · ajusté (vocabulaire et tournures, mêmes valeurs)
+
+- Actuel : Exemple B — un sujet clé à accord nul, deux autres thèmes à accord parfait. Score pondéré {weighted} %, score sur les sujets clés {priority} %, score global {global} % : le plafond s’applique, bande « {band} ».
+- Retenu : Exemple B : un sujet clé à accord nul et deux autres sujets à accord parfait. Le score pondéré est de {weighted} % et le score sur les sujets clés de {priority} %. Le score global est le plus petit des deux, soit {global} %. Le candidat est « {band} ».
+
+**186** · `results.candidate.othersGroup` · ajusté (vocabulaire)
+
+- Actuel : Autres thèmes
+- Retenu : Autres sujets
+
+**187** · `privacy.measured.fieldsIntro` · ajusté (« évènement » remplace « message », comme au n° 142)
+
+- Actuel : Un message contient au plus :
+- Retenu : Un évènement contient au plus :
+
+**188** · `privacy.service.ip` · ajusté (tournure : une phrase par idée, sans point-virgule)
+
+- Actuel : Comme pour toute requête, le service reçoit votre adresse IP et l’identification de votre navigateur. Il s’en sert pour déduire une localisation approximative (pays, région, ville) et pour calculer un identifiant anonyme dont la clé change chaque mois. L’adresse IP n’est pas enregistrée dans les statistiques ; elle peut figurer dans les journaux techniques et de sécurité du service.
+- Retenu : Comme pour toute requête, le service reçoit votre adresse IP et l’identification de votre navigateur. Il s’en sert pour déduire une localisation approximative (pays, région, ville) et pour calculer un identifiant anonyme dont la clé change chaque mois. L’adresse IP n’est pas enregistrée dans les statistiques. Elle peut figurer dans les journaux techniques et de sécurité du service.

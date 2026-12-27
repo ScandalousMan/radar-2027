@@ -18,12 +18,12 @@
   },
   "home": {
     "title": "Quels candidats sont proches de vous ?",
-    "description": "Comparez vos réponses aux positions des candidats à la présidentielle 2027, en donnant plus de poids aux sujets qui comptent pour vous.",
+    "description": "Répondez au questionnaire et voyez de quels candidats à la présidentielle 2027 vous êtes le plus proche. Les sujets que vous choisissez comptent davantage.",
     "lead": "radar-2027 compare vos réponses aux positions des candidats à la présidentielle 2027, en donnant plus de poids aux sujets qui comptent pour vous.",
-    "privacy": "Tout est calculé dans votre navigateur : aucune réponse n’est envoyée à un serveur.",
+    "privacy": "Vos réponses restent sur votre appareil. Elles ne sont envoyées nulle part.",
     "cta": "Commencer",
     "ctaSoon": "Le questionnaire arrive bientôt.",
-    "methodology": "Comment sont choisis les thèmes, les questions et les candidats",
+    "methodology": "Voir comment nous choisissons les questions et vérifions les positions",
     "resume": {
       "title": "Un questionnaire est en cours",
       "summary": "{mode, select, short {Mode court} full {Mode complet} other {Questionnaire}} · {done} / {total} questions · dernière réponse le {date}",
@@ -37,15 +37,15 @@
     "likert": {
       "stronglyDisagree": "Pas du tout d’accord",
       "disagree": "Plutôt pas d’accord",
-      "neutral": "Neutre / sans avis",
+      "neutral": "Neutre",
       "agree": "Plutôt d’accord",
       "stronglyAgree": "Tout à fait d’accord",
-      "skip": "Passer cette question"
+      "skip": "Sans avis, passer la question"
     },
     "themePicker": {
       "counter": "{count} / {max}",
       "counterLabel": "{count} sujet(s) choisi(s) sur {max}",
-      "maxReached": "Vous avez atteint le maximum de {max} sujets.",
+      "maxReached": "Vous avez déjà choisi {max} sujets, le maximum. Retirez-en un pour en choisir un autre.",
       "minNotReached": "Choisissez encore {missing, plural, one {# sujet} other {# sujets}} (minimum {min})."
     },
     "scoreBar": {
@@ -83,7 +83,7 @@
     },
     "coverageList": {
       "coverage": "{percent} %",
-      "coverageLabel": "Couverture des questions : {percent} %",
+      "coverageLabel": "Couverture : position connue sur {percent} % des questions",
       "status": {
         "declared": "Candidature déclarée"
       },
@@ -93,18 +93,18 @@
       "short": {
         "title": "Mode court",
         "duration": "Environ 4 minutes",
-        "detail": "Deux questions par thème, les mêmes pour tout le monde."
+        "detail": "Deux questions par sujet, les mêmes pour tout le monde."
       },
       "full": {
         "title": "Mode complet",
         "duration": "Environ 10 minutes",
-        "detail": "Tous les thèmes sont détaillés."
+        "detail": "Plus de questions sur chaque sujet, pour un résultat plus détaillé."
       },
       "questions": "{count, plural, one {# question} other {# questions}}"
     },
     "questionCard": {
       "answerLegend": "Votre réponse",
-      "themes": "Thèmes de la question",
+      "themes": "Sujets de la question",
       "priorityTheme": "Sujet clé : {label}",
       "priorityMark": "sujet clé"
     },
@@ -138,25 +138,25 @@
       "openLabel": "Voir le détail de {name}",
       "compare": "Comparer",
       "compareLabel": "Comparer {name}",
-      "compareDisabled": "Quatre candidats au plus : retirez-en un pour en ajouter un autre."
+      "compareDisabled": "Vous pouvez comparer quatre candidats au plus. Retirez-en un pour en ajouter un autre."
     },
     "insufficientList": {
       "status": "données insuffisantes",
-      "coverage": "Couverture : {percent} % des questions",
+      "coverage": "Position connue sur {percent} % des questions",
       "unknown": "{unknown, plural, one {# position inconnue} other {# positions inconnues}} sur {answered, plural, one {# question répondue} other {# questions répondues}}"
     },
     "themeScoreList": {
       "priorityTheme": "Sujet clé : {label}",
       "priorityMark": "sujet clé",
-      "others": "Autres thèmes",
-      "undefined": "non calculable",
+      "others": "Autres sujets",
+      "undefined": "pas assez de données",
       "coverage": "{known, plural, one {# position connue} other {# positions connues}} sur {answered, plural, one {# question répondue} other {# questions répondues}}"
     },
     "questionDetail": {
       "yourAnswer": "Votre réponse",
       "position": "Position du candidat",
       "agreement": "Accord",
-      "unknown": "inconnue",
+      "unknown": "position inconnue",
       "unknownNote": "Cette question n’entre pas dans le calcul pour ce candidat.",
       "skipped": "question passée",
       "quoteLabel": "Citation",
@@ -174,10 +174,10 @@
     },
     "comparisonTable": {
       "caption": "Comparaison des candidats",
-      "theme": "Thème",
+      "theme": "Sujet",
       "global": "Score global",
       "insufficient": "données insuffisantes",
-      "undefined": "non calculable",
+      "undefined": "pas assez de données",
       "remove": "Retirer {name}"
     },
     "fairnessPrompt": {
@@ -191,37 +191,37 @@
     "sharePanel": {
       "copy": "Copier le lien",
       "copied": "Lien copié dans le presse-papiers.",
-      "manualHint": "La copie automatique n’est pas disponible : sélectionnez le lien ci-dessous et copiez-le.",
+      "manualHint": "La copie automatique ne marche pas sur ce navigateur. Sélectionnez le lien ci-dessous et copiez-le.",
       "manualLabel": "Lien de vos résultats",
       "native": "Partager…",
       "previewTitle": "Aperçu dans les messageries"
     },
     "radarChart": {
       "legend": "Candidats du radar",
-      "axes": "Thèmes du radar",
+      "axes": "Sujets du radar",
       "point": "{name} — {theme} : {percent}",
       "missingAxis": "données insuffisantes",
       "summary": "{name} : le plus proche de vous sur {closest} ({max}), le plus éloigné sur {farthest} ({min}).",
-      "summaryFlat": "{name} : même proximité sur tous les thèmes calculables ({percent}).",
-      "summaryNone": "{name} : données insuffisantes sur tous les thèmes.",
+      "summaryFlat": "{name} : votre proximité est la même sur tous les sujets ({percent}).",
+      "summaryNone": "{name} : nous n’avons pas assez de données pour calculer votre score de proximité.",
       "missing": "Données insuffisantes : {themes}.",
-      "reading": "Plus un point est loin du centre, plus vous êtes proches sur ce thème. ★ : sujet clé.",
-      "gap": "Un trait fin pointillé enjambe un thème sans données suffisantes : il n’indique aucune valeur.",
+      "reading": "Plus un point est proche du bord, plus vous êtes d’accord avec le candidat sur ce sujet. L’étoile ★ signale vos sujets clés.",
+      "gap": "Un trait pointillé passe par-dessus un sujet pour lequel nous n’avons pas assez de données.",
       "showTable": "Voir les valeurs en tableau",
-      "tableCaption": "Proximité par thème",
-      "theme": "Thème"
+      "tableCaption": "Votre proximité avec chaque candidat, par sujet",
+      "theme": "Sujet"
     },
     "place": {
       "title": "Votre place parmi les candidats",
-      "agreementReading": "Cette vue montre votre accord avec chaque candidat, sujet par sujet : 0 % au centre, 100 % au bord.",
+      "agreementReading": "Cette vue montre votre proximité avec chaque candidat, sujet par sujet : 0 % au centre, 100 % au bord.",
       "positionReading": {
-        "one": "Cette vue montre les positions, et non l’accord : où se place chaque candidat entre les deux pôles du sujet « {subjects} », et où vous vous situez.",
-        "several": "Cette vue compare les positions, et non l’accord, sur ces sujets : {subjects}. Plus un candidat est près de vous, plus vos positions se ressemblent."
+        "one": "Cette vue montre où se place chaque candidat sur « {subjects} », entre les deux opinions opposées, et où vous vous placez. Les scores de proximité n’y figurent pas.",
+        "several": "Cette vue montre où se placent les candidats sur ces sujets : {subjects}. Plus un candidat est près de vous, plus vos opinions se ressemblent."
       },
       "subjects": {
         "label": "Sujets à croiser",
         "count": "{count} sur 3 au plus",
-        "full": "Trois sujets au plus : retirez-en un pour en choisir un autre.",
+        "full": "Vous pouvez croiser trois sujets au plus. Retirez-en un pour en choisir un autre.",
         "blocked": "Trop peu de réponses pour vous situer, sujets non croisables : {subjects}."
       },
       "view": {
@@ -232,15 +232,15 @@
       "candidates": {
         "label": "Candidats affichés",
         "count": "{count} sur 4 au plus",
-        "limit": "Quatre candidats au plus : retirez-en un pour en ajouter un autre.",
-        "last": "Au moins un candidat reste affiché : ajoutez-en un autre avant de retirer celui-ci."
+        "limit": "Vous pouvez afficher quatre candidats au plus. Retirez-en un pour en ajouter un autre.",
+        "last": "Il faut garder au moins un candidat affiché. Ajoutez-en un autre avant de retirer celui-ci."
       },
       "legend": {
         "label": "Légende",
-        "edge": "Vous : accord complet",
+        "edge": "Au bord : vous êtes d’accord sur tout",
         "best": "Accord le plus élevé sur ce sujet",
         "priority": "Sujet clé",
-        "gap": "Sujet sans données suffisantes, enjambé",
+        "gap": "Sujet sans assez de données",
         "pattern": "Un motif de trait par candidat",
         "you": "Vous",
         "closest": "{count, plural, one {Position la plus proche de la vôtre} other {Positions les plus proches de la vôtre}} : {names}",
@@ -249,7 +249,7 @@
       "cross": {
         "placed": "{placed, plural, =0 {Aucun candidat placé} one {# candidat placé} other {# candidats placés}} sur {total}",
         "unknown": "Position inconnue : {names}.",
-        "empty": "{subjects, plural, one {Aucun candidat classé n’a de position connue sur ce sujet.} other {Aucun candidat n’a de position connue sur ces sujets à la fois. Retirez-en un.}}",
+        "empty": "{subjects, plural, one {Nous ne connaissons la position d’aucun candidat classé sur ce sujet.} other {Nous ne connaissons la position d’aucun candidat sur tous ces sujets à la fois. Retirez-en un.}}",
         "unknownRow": "position inconnue",
         "unranked": "{name} (non classé)"
       },
@@ -265,23 +265,23 @@
         "position": "{subject}, {side}"
       },
       "sheet": {
-        "ranked": "Rang {rank} · score global {percent}",
+        "ranked": "Rang {rank} · score de proximité {percent}",
         "unranked": "Non classé",
         "you": "Vous",
         "agreement": "Accord {percent}",
-        "noAgreement": "Accord non calculable",
+        "noAgreement": "Pas assez de données",
         "sides": "Vous : {you}. {name} : {candidate}.",
         "unknown": "position inconnue",
         "unknownCandidate": "Trop peu de positions connues pour situer {name} sur ce sujet.",
         "unknownRespondent": "Trop peu de réponses pour vous situer sur ce sujet.",
         "gap": {
-          "opposed-answers": "Des réponses opposées se compensent dans cette moyenne.",
-          "secondary-questions": "L’accord compte aussi des questions liées à d’autres sujets.",
-          "unknown-positions": "Votre position compte aussi des questions où celle de {name} est inconnue."
+          "opposed-answers": "Vos opinions semblent proches en moyenne, mais vous répondez différemment à plusieurs questions.",
+          "secondary-questions": "Le score de proximité compte aussi des questions qui touchent à d’autres sujets.",
+          "unknown-positions": "Vous avez répondu à des questions où la position de {name} est inconnue."
         },
         "close": "Fermer la fiche"
       },
-      "noRadar": "Trop peu de sujets calculables pour tracer le radar de ces candidats.",
+      "noRadar": "Nous n’avons pas assez de données pour tracer le radar de ces candidats.",
       "rotation": {
         "label": "Tourner la scène",
         "left": "Tourner vers la gauche",
@@ -298,13 +298,13 @@
     },
     "exemplarityPanel": {
       "title": "Exemplarité",
-      "outsideScore": "Cette rubrique n’entre pas dans le calcul de proximité.",
-      "order": "Candidats par ordre alphabétique. La même recherche est faite pour chacun.",
-      "currentFacts": "Les faits affichés sont ceux de la version actuelle des données, et non ceux de la version de ce lien.",
+      "outsideScore": "Cette rubrique n’entre pas dans le calcul de proximité à un candidat.",
+      "order": "Les candidats sont classés par ordre alphabétique. Nous avons fait la même recherche pour chacun.",
+      "currentFacts": "Les faits affichés sont les plus récents, même si votre lien est plus ancien.",
       "answer": "Répondre aux questions d’Exemplarité",
       "edit": "Modifier mes réponses d’Exemplarité",
-      "invite": "Vos réponses à ces questions, facultatives, font apparaître les faits qui se rapportent à vos exigences.",
-      "noRequirement": "Vos réponses n’expriment aucune exigence : seuls les faits sont affichés.",
+      "invite": "Vous pouvez répondre à ces questions si vous le souhaitez. Le site vous montrera alors les faits qui correspondent à vos attentes.",
+      "noRequirement": "Vos réponses n’expriment aucune exigence. Nous nous contentons d’afficher des sources factuelles.",
       "requirementsTitle": "Vos exigences",
       "requirement": "Vous avez jugé {intensity, select, 2 {très important} other {important}} : {principle}.",
       "noMatch": "Aucun fait relevé pour ce critère.",
@@ -389,49 +389,49 @@
       "closest": "position la plus proche de la vôtre",
       "unknown": "position inconnue",
       "agreement": "accord {percent}",
-      "noAgreement": "accord non calculable",
+      "noAgreement": "pas assez de données",
       "open": "{name}, ouvrir la fiche"
     }
   },
   "methodology": {
     "title": "Méthodologie",
-    "description": "Comment radar-2027 choisit ses thèmes, ses questions et ses candidats, et comment chaque position est sourcée puis relue.",
-    "intro": "radar-2027 compare vos réponses aux positions des candidats. Cette page décrit les règles appliquées à toutes les données, de manière identique pour chaque candidat.",
+    "description": "Comment nous choisissons les sujets, les questions et les candidats, et comment nous vérifions chaque position.",
+    "intro": "Cette page explique comment le site est fait : d’où viennent les positions, comment les questions sont choisies et comment le calcul marche. Les règles sont les mêmes pour tous les candidats.",
     "rules": {
-      "title": "Règles appliquées aux données",
-      "traceability": "Chaque position publiée renvoie à au moins une source datée et à une citation retrouvée mot pour mot dans le texte de cette source.",
-      "review": "Chaque position est relue par une personne différente de celle qui l’a saisie, et chaque question par une personne différente de celle qui l’a rédigée.",
-      "draft": "Une position non relue, contestée ou sans source n’est jamais publiée : elle compte comme inconnue.",
-      "versioned": "Les données sont publiées par versions numérotées qui ne changent plus une fois publiées ; un lien de résultat se rejoue toujours sur sa propre version."
+      "title": "Comment nous vérifions les positions",
+      "traceability": "Chaque position s’appuie sur au moins une source datée. La citation affichée est copiée mot pour mot depuis cette source.",
+      "review": "Les positions et les questions sont préparées avec l’aide d’une IA, puis relues avant publication.",
+      "draft": "Une position sans source, contestée ou pas encore relue n’est pas publiée. Le site la considère comme inconnue.",
+      "versioned": "Chaque mise à jour des données est versionnée. Un lien de résultats garde toujours les données du jour où il a été créé."
     },
     "selection": {
       "title": "Choix des questions",
-      "subject": "Chaque question porte sur un enjeu précis, par exemple l’âge légal de départ à la retraite. Un questionnaire ne contient jamais deux questions du même enjeu, même quand elles relèvent de thèmes différents.",
-      "coverage": "Chaque thème reçoit au moins {short, plural, one {# question} other {# questions}} en mode court et {full, plural, one {# question} other {# questions}} en mode complet, que vous l’ayez choisi comme sujet clé ou non, tant qu’il compte assez d’enjeux différents.",
-      "common": "En mode court, chaque thème reçoit {short, plural, one {# question} other {# questions}}, et la liste est la même pour tout le monde. En mode complet, chaque thème reçoit au moins {full, plural, one {# question} other {# questions}}, tant qu’il compte assez d’enjeux différents.",
-      "priorities": "Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres thèmes leur part minimale. Dans un thème, les questions retenues sont celles qui départagent le mieux les candidats."
+      "subject": "Deux questions du même questionnaire ne portent jamais sur la même mesure. Il n’y a par exemple qu’une seule question sur l’âge de départ à la retraite.",
+      "coverage": "Chaque sujet reçoit au moins {short, plural, one {# question} other {# questions}} en mode court et {full, plural, one {# question} other {# questions}} en mode complet, que vous l’ayez choisi comme sujet clé ou non, tant qu’il compte assez de mesures différentes.",
+      "common": "En mode court, tout le monde répond aux mêmes questions, {short, plural, one {# par sujet} other {# par sujet}}. En mode complet, il y a au moins {full, plural, one {# question} other {# questions}} par sujet quand nous en avons assez.",
+      "priorities": "Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres sujets leur part minimale. Dans un sujet, les questions retenues sont celles qui départagent le mieux les candidats."
     },
     "coverage": {
-      "title": "Questions renseignées en priorité",
-      "priorities": "Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres thèmes leur part minimale. Dans un thème, les questions retenues sont d’abord celles pour lesquelles la position du plus grand nombre de candidats est connue, puis celles qui départagent le mieux les candidats.",
-      "common": "Les sujets clés que vous choisissez ne changent pas les questions du mode court : ils changent leur ordre et leur poids dans le score. Dans un thème, les questions retenues sont d’abord celles pour lesquelles la position du plus grand nombre de candidats est connue, puis celles qui départagent le mieux les candidats.",
-      "why": "Un candidat n’est classé que si sa position est connue pour au moins {threshold} % des questions auxquelles vous répondez. Privilégier les questions renseignées permet de comparer vos réponses au plus grand nombre de candidats, avec la même règle pour tous.",
-      "bank": "Cette version retient {count, plural, one {# question} other {# questions}} : celles dont la position est connue pour au moins {k, plural, one {# candidat} other {# candidats}}, complétées au besoin pour que chaque thème garde au moins {floor} enjeux différents. Les autres questions restent en réserve et reviendront dès que leurs positions seront documentées.",
+      "title": "Pourquoi ces questions plutôt que d’autres",
+      "priorities": "Les sujets clés que vous choisissez reçoivent davantage de questions, sans retirer aux autres sujets leur part minimale. Dans un sujet, les questions retenues sont d’abord celles pour lesquelles la position du plus grand nombre de candidats est connue, puis celles qui départagent le mieux les candidats.",
+      "common": "Pour chaque sujet, nous prenons d’abord les questions où nous connaissons la position du plus grand nombre de candidats. À égalité, nous gardons celles sur lesquelles ils sont le plus en désaccord. Vos sujets clés ne changent pas les questions du mode court. Ils changent leur ordre et leur poids dans le calcul.",
+      "why": "Pour être classé, un candidat doit avoir une position connue sur au moins {threshold} % des questions auxquelles vous répondez. Choisir les questions les mieux documentées permet d’en classer davantage.",
+      "bank": "Cette version compte {count, plural, one {# question} other {# questions}}. Nous retenons une question quand nous connaissons la position d’au moins {k, plural, one {# candidat} other {# candidats}}. Si un sujet a moins de {floor} questions, nous ajoutons les mieux documentées.",
       "aggregators": "Les sites qui rassemblent les programmes des candidats servent seulement de pistes de recherche : chaque position publiée cite une source primaire, jamais un tel site."
     },
     "evidenceLevels": {
       "title": "Niveaux de preuve"
     },
     "themes": {
-      "title": "Thèmes",
+      "title": "Sujets",
       "axis": "{negative} ⟷ {positive}"
     },
     "neutrality": {
-      "title": "Grille de neutralité des questions",
-      "intro": "Avant d’être utilisée, chaque question est relue avec cette grille, dont tous les critères doivent être remplis."
+      "title": "Comment nous vérifions la neutralité des questions",
+      "intro": "Une question n’est utilisée que si elle respecte tous ces critères."
     },
     "inclusion": {
-      "title": "Critères d’inclusion et de retrait des candidats",
+      "title": "Qui figure sur le site",
       "inclusion": "Inclusion",
       "withdrawal": "Retrait"
     },
@@ -448,46 +448,46 @@
       "title": "Version des données",
       "summary": "Version {version} du {date}, {count, plural, one {# question active} other {# questions actives}}."
     },
-    "noVersion": "Aucun jeu de données n’est encore publié. Les règles ci-dessus s’appliqueront dès la première version.",
+    "noVersion": "Aucune donnée n’est encore publiée.",
     "report": {
       "cta": "Signaler une erreur"
     },
-    "license": "Les données publiées sont produites par le projet radar-2027 à partir des sources publiques citées.",
+    "license": "Les données publiées sont consolidées par le projet radar-2027 à partir des sources publiques citées.",
     "backToList": "Retour à la méthodologie",
     "candidate": {
       "metaTitle": "Positions de {name}",
-      "description": "Positions relues et sourcées de {name}, avec citation et sources.",
+      "description": "Les positions de {name}, avec les citations et les sources.",
       "positionsTitle": "Positions sourcées",
-      "noPositions": "Aucune position relue et sourcée n’est encore publiée pour cette candidature."
+      "noPositions": "Nous n’avons pas encore publié de position pour ce candidat."
     },
     "scoring": {
       "title": "Calcul des résultats",
       "intro": "Le calcul est le même pour chaque candidat. Il ne dépend que de vos réponses, de vos sujets clés et des positions publiées dans la version des données de votre lien.",
-      "concordance": "Pour chaque question, l’accord entre votre réponse et la position du candidat vaut 1 − écart ÷ 2, l’écart étant mesuré sur l’échelle de −2 à +2 : il va de 1 (même réponse) à −1 (réponses opposées). Une question passée, non répondue ou dont la position est inconnue n’entre pas dans le calcul.",
+      "concordance": "Pour chaque question, nous comparons votre réponse à la position du candidat sur une échelle à cinq niveaux, de −2 à +2. La même réponse donne 1 et deux réponses opposées donnent −1. La formule est 1 − écart ÷ 2. Une question passée, sans réponse ou sans position connue ne compte pas.",
       "agreementTitle": "Niveaux d’accord affichés pour chaque question",
       "agreementItem": "{label} : {gap, plural, =0 {même réponse} one {écart de # cran} other {écart de # crans}}",
-      "theme": "Le score d’un thème est la moyenne des accords de ses questions. Il n’est calculé qu’à partir de {min} questions exploitables ; sinon il s’affiche « — » (non calculable).",
-      "weighted": "Le score pondéré est la moyenne des scores de thème, vos sujets clés comptant {weight} fois plus que les autres thèmes. En mode court, les thèmes qui ne sont pas des sujets clés forment une seule ligne « autres thèmes ».",
+      "theme": "Le résultat d’un sujet est la moyenne de ses questions. Il en faut au moins {min} où vous avez répondu et où la position du candidat est connue. Sinon, le site affiche « — ».",
+      "weighted": "Nous faisons ensuite la moyenne de tous les sujets. Vos sujets clés y comptent {weight} fois plus que les autres. En mode court, les autres sujets sont regroupés sur une seule ligne.",
       "cap": "Le score global est le plus petit des deux nombres suivants : le score pondéré et votre score sur vos sujets clés. Il ne dépasse donc jamais votre accord avec le candidat sur ce qui compte le plus pour vous.",
-      "percent": "Les pourcentages sont tronqués, jamais arrondis (62,9 % s’affiche 62 %). Les candidats au même pourcentage affiché partagent le même rang, avec la mention « ex æquo », et le rang suivant est décalé d’autant (1, 1, 3).",
-      "coverage": "Un candidat n’est classé que si au moins {threshold} % des questions auxquelles vous avez répondu ont une position connue chez lui et si son score sur vos sujets clés est calculable. Sinon, il figure dans la section « Données insuffisantes », sans rang ni score global.",
-      "bandsTitle": "Bandes d’alignement",
+      "percent": "Les pourcentages sont tronqués (62,9 % s’affiche 62 %). Les candidats au même pourcentage affiché partagent le même rang, avec la mention « ex æquo ». Le rang suivant est décalé d’autant (1, 1, 3).",
+      "coverage": "Pour être classé, un candidat doit avoir une position connue sur au moins {threshold} % des questions auxquelles vous avez répondu, et assez de positions sur vos sujets clés. Sinon, il apparaît parmi les candidats non classés.",
+      "bandsTitle": "Ce que veulent dire « proche » et « éloigné »",
       "bandFrom": "{label} : {min} % et plus",
       "bandRange": "{label} : de {min} à {max} %",
       "bandBelow": "{label} : moins de {max} %",
       "examplesTitle": "Exemples chiffrés",
-      "exampleA": "Exemple A — un sujet clé (économie, deux questions) et un autre thème (santé). Accords 1/2 et 0 sur l’économie, 1 sur la santé ; la quatrième question, à position inconnue, est exclue. Économie {economie} %, santé non calculable (une seule question exploitable), score global {global} %, couverture {coverage} %, bande « {band} ».",
-      "exampleB": "Exemple B — un sujet clé à accord nul, deux autres thèmes à accord parfait. Score pondéré {weighted} %, score sur les sujets clés {priority} %, score global {global} % : le plafond s’applique, bande « {band} ».",
+      "exampleA": "Exemple A : un sujet clé (économie, deux questions) et un autre sujet (santé). Les accords valent 1/2 et 0 sur l’économie, puis 1 sur la santé. La quatrième question ne compte pas, car la position du candidat est inconnue. L’économie obtient {economie} %. La santé n’a pas assez de données, avec une seule question qui compte. Le score global est de {global} % et la position du candidat est connue sur {coverage} % des questions. Il est « {band} ».",
+      "exampleB": "Exemple B : un sujet clé à accord nul et deux autres sujets à accord parfait. Le score pondéré est de {weighted} % et le score sur les sujets clés de {priority} %. Le score global est le plus petit des deux, soit {global} %. Le candidat est « {band} ».",
       "radarTitle": "Lire un radar",
-      "radar": "Le radar dessine les scores de thème déjà calculés, sans rien y ajouter. Chaque axe est un thème : 0 % au centre, 100 % au bord. Les sujets clés sont marqués d’une étoile. En mode court, les axes sont vos sujets clés et une ligne « autres thèmes ».",
-      "radarLimits": "Un thème non calculable porte la mention « données insuffisantes » : il n’a pas de point et n’est jamais dessiné à 0 %. L’aire du dessin dépend de l’ordre des thèmes : seules les valeurs sur les axes se comparent. Avec moins de {min} thèmes calculables, seules les barres sont affichées.",
+      "radar": "Le radar montre votre proximité avec les candidats sur chaque sujet. Un point au centre vaut 0 %, un point au bord vaut 100 %. Une étoile signale vos sujets clés. En mode court, les sujets que vous n’avez pas choisis sont regroupés.",
+      "radarLimits": "Un sujet sans assez de données n’a pas de point sur le radar. Comparez les points, pas la surface dessinée : elle change avec l’ordre des sujets. Avec moins de {min} sujets calculés, le radar est remplacé par des barres.",
       "placeTitle": "Votre place parmi les candidats",
-      "placeColumn": "En mode complet, la colonne montre votre accord avec les candidats classés : un étage par candidat, le mieux classé en haut, et un rayon par thème. Comme sur le radar, un point au centre vaut 0 % et un point au bord 100 %. Le bord, c’est vous : l’accord complet. Vue du dessus, la colonne est le radar.",
-      "placePosition": "Quand vous choisissez un, deux ou trois sujets, la vue montre des positions. Chaque réponse aux questions dont ce sujet est le thème principal est orientée vers l’un des deux pôles, selon le sens de la question, puis divisée par 2 : elle va de −1, un pôle, à +1, l’autre pôle. Votre position est la moyenne de ces valeurs. Celle d’un candidat ne compte que les questions auxquelles vous avez répondu et où sa position est connue. Il faut au moins {min} questions ; sinon la position est inconnue.",
+      "placeColumn": "En mode complet, la colonne montre votre accord avec les candidats classés, affichés dans leur ordre de proximité. Chaque rayon est un sujet. Un point au centre vaut 0 %, un point au bord vaut 100 %.",
+      "placePosition": "Quand vous choisissez un à trois sujets, la vue montre les opinions et non l’accord. Chaque réponse est placée entre deux opinions opposées, de −1 à +1. Votre position est la moyenne de vos réponses aux questions dont c’est le sujet principal. Celle d’un candidat est calculée de la même façon, sur les questions où sa position est connue et où vous avez répondu. Il faut au moins {min} questions.",
       "placeSides": "En toutes lettres, une position est « entre les deux » jusqu’à {between} % de la distance entre le milieu et un pôle, « plutôt » d’un côté jusqu’à {rather} %, « nettement » au-delà.",
-      "placeDifference": "Position et accord ne disent pas la même chose. L’accord compare vos réponses question par question ; la position est une moyenne. Deux personnes peuvent avoir la même position moyenne en ayant répondu différemment. L’accord compte aussi les questions dont le sujet est le thème secondaire, que la position ignore.",
-      "placeGap": "La fiche d’un candidat signale les sujets où vos positions sont bien plus proches que votre accord : la proximité, de 100 % pour deux positions identiques à 0 % pour deux pôles opposés, dépasse l’accord de plus de {gap} points. Elle en donne la cause. Soit des réponses opposées se compensent : sur les questions communes, vos écarts avec le candidat vont dans les deux sens et la moyenne les efface. Soit l’accord est abaissé par des questions liées à d’autres sujets, dont celui-ci n’est que le thème secondaire. Soit votre position compte aussi des questions où celle du candidat est inconnue.",
-      "placeClosest": "Le candidat le plus proche est celui dont la position est à la plus petite distance de la vôtre, à vol d’oiseau, tous les sujets choisis pesant autant. Les ex æquo sont tous nommés. À un sujet, seuls les candidats classés sont comparés ; à deux ou trois, tous ceux dont les positions sont connues.",
+      "placeDifference": "Être proche en moyenne ne veut pas dire être d’accord. Deux personnes peuvent avoir la même moyenne en répondant différemment à chaque question. L’accord, lui, compare les réponses une par une. Il compte aussi les questions qui touchent au sujet sans en faire leur sujet principal.",
+      "placeGap": "La fiche d’un candidat vous prévient quand vos opinions semblent plus proches que votre proximité réelle, avec plus de {gap} points d’écart. Il y a trois raisons possibles : vos réponses diffèrent mais se compensent dans la moyenne, l’accord compte des questions liées à d’autres sujets, ou la position du candidat est inconnue sur certaines questions.",
+      "placeClosest": "Le candidat le plus proche est celui dont le point est le plus près du vôtre. Tous les sujets choisis comptent autant. En cas d’égalité, tous les noms sont donnés. Avec un seul sujet, seuls les candidats classés sont comparés. Avec deux ou trois, tous ceux dont la position est connue le sont.",
       "placeExample": "Exemple — quatre questions sur un sujet, la deuxième tournée dans l’autre sens. Vos réponses {answers} donnent une position de {respondent}, soit « {respondentSide} » du côté du second pôle. Un candidat à +1, +1 et +1, inconnu sur la quatrième, a une position de {candidate}, soit « {candidateSide} ». Votre accord avec lui est de {agreement} %."
     },
     "exemplarity": {
@@ -518,18 +518,18 @@
   "questionnaire": {
     "title": "Questionnaire",
     "loading": "Chargement des questions…",
-    "noVersion": "Le questionnaire n’est pas encore disponible : aucune version des questions n’est publiée.",
-    "loadError": "Les questions n’ont pas pu être chargées. Vérifiez votre connexion puis réessayez.",
+    "noVersion": "Le questionnaire n’est pas encore disponible. Revenez bientôt.",
+    "loadError": "Les questions ne se sont pas chargées. Vérifiez votre connexion, puis réessayez.",
     "retry": "Réessayer",
     "themes": {
       "title": "Quels sujets comptent le plus pour vous ?",
       "legend": "Choisissez de 3 à 5 sujets clés",
-      "explain": "Vos sujets clés pèsent trois fois plus que les autres dans le calcul, et un candidat ne peut pas obtenir un score global supérieur à son score sur ces sujets.",
+      "explain": "Vos sujets clés comptent trois fois plus que les autres. Si vous êtes en désaccord avec un candidat sur ces sujets, son score de proximité avec vous reste bas, même si vous êtes d’accord avec lui sur le reste.",
       "continue": "Continuer"
     },
     "mode": {
-      "title": "Choisissez votre mode",
-      "legend": "Mode du questionnaire",
+      "title": "Combien de temps avez-vous ?",
+      "legend": "Longueur du questionnaire",
       "back": "Revenir aux sujets",
       "continue": "Commencer le questionnaire"
     },
@@ -540,33 +540,33 @@
       "finish": "Terminer",
       "changeThemes": "Modifier mes sujets clés",
       "changeMode": "Modifier le mode",
-      "hint": "« Neutre / sans avis » compte comme une réponse au milieu de l’échelle ; « Passer » retire la question du calcul.",
+      "hint": "« Neutre » veut dire que votre avis se situe entre les deux. Si vous n’avez pas d’avis ou si la question vous semble obscure, passez-la : elle ne comptera pas.",
       "storageUnavailable": "Votre navigateur ne permet pas de conserver votre progression : si vous quittez cette page, vos réponses seront perdues."
     },
     "confirm": {
       "change": {
         "title": "Modifier vos choix ?",
-        "description": "L’ordre des questions dépend de vos sujets clés, et leur liste du mode : vos réponses en cours seront perdues.",
+        "description": "Si vous changez de sujets ou de mode, le questionnaire recommence et vos réponses sont perdues.",
         "confirm": "Modifier et recommencer"
       },
       "restart": {
         "title": "Recommencer le questionnaire ?",
-        "description": "Vos réponses en cours seront effacées de cet appareil.",
+        "description": "Vos réponses seront effacées et vous repartirez de la première question.",
         "confirm": "Recommencer"
       },
       "clear": {
         "title": "Effacer le questionnaire ?",
-        "description": "Toutes les données du questionnaire seront supprimées de cet appareil. Rien n’a jamais été envoyé ailleurs.",
+        "description": "Vos réponses et vos choix seront effacés de cet appareil.",
         "confirm": "Effacer"
       },
       "cancel": "Annuler"
     },
     "end": {
       "title": "Vous avez terminé",
-      "intro": "Voici le nombre de réponses données pour chacun de vos sujets clés.",
+      "intro": "Voici combien de questions vous avez traitées pour chacun de vos sujets clés.",
       "totals": "{answered, plural, one {# question répondue} other {# questions répondues}}, {skipped, plural, =0 {aucune passée} one {# passée} other {# passées}}",
       "warning": {
-        "title": "Résultat peu fiable sur certains sujets",
+        "title": "Certains sujets ont trop peu de réponses",
         "description": "Vous avez répondu à moins de {min} questions sur : {themes}. Le score de ces sujets ne pourra pas être calculé. Vous pouvez revenir compléter vos réponses ou afficher vos résultats malgré tout."
       },
       "back": "Revenir aux questions",
@@ -588,14 +588,14 @@
   },
   "results": {
     "meta": {
-      "title": "Mes affinités avec les candidats à la présidentielle 2027",
-      "description": "Comparez vos réponses aux positions des candidats, en donnant plus de poids aux sujets qui comptent pour vous."
+      "title": "De quels candidats à la présidentielle 2027 suis-je proche ?",
+      "description": "Répondez au questionnaire et comparez vos réponses aux positions des candidats. Les sujets que vous choisissez comptent davantage."
     },
     "title": "Vos résultats",
-    "loading": "Calcul de vos résultats…",
+    "loading": "Nous calculons vos résultats…",
     "header": {
       "mode": "{mode, select, short {Mode court} other {Mode complet}} · {answered, plural, one {# réponse} other {# réponses}} sur {total} questions",
-      "cap": "Votre score global avec un candidat ne dépasse jamais votre accord avec lui sur vos sujets clés.",
+      "cap": "Vos sujets clés passent en premier. Si vous êtes en désaccord avec un candidat sur ces sujets, son score de proximité avec vous reste bas, même si vous êtes d’accord avec lui sur le reste.",
       "methodology": "Comprendre le calcul"
     },
     "band": {
@@ -613,66 +613,66 @@
     },
     "ranking": {
       "title": "Classement",
-      "noneTitle": "Aucun candidat ne dispose d’assez de données",
-      "noneBody": "Avec vos réponses actuelles, aucun candidat n’a assez de positions connues pour être classé. Répondez à davantage de questions pour obtenir un classement.",
+      "noneTitle": "Aucun candidat ne peut être classé",
+      "noneBody": "Nous connaissons trop peu de positions des candidats sur les questions auxquelles vous avez répondu. Répondez à d’autres questions pour obtenir un classement.",
       "answerMore": "Répondre à davantage de questions",
       "tied": "ex æquo"
     },
     "insufficient": {
       "title": "Données insuffisantes",
-      "intro": "Ces candidats n’ont pas assez de positions publiques sourcées sur les questions auxquelles vous avez répondu pour recevoir un rang ni un score global. Ce n’est pas un jugement : la même règle s’applique à tous.",
+      "intro": "Nous n’avons pas trouvé assez de positions publiques de ces candidats sur les questions auxquelles vous avez répondu.",
       "methodology": "Voir la règle dans la méthodologie"
     },
     "compare": {
       "detailTitle": "Détail par question",
-      "detailIntro": "Ouvrez un thème pour voir la position de chaque candidat, sa source, et signaler une erreur.",
+      "detailIntro": "Ouvrez un sujet pour lire la position de chaque candidat et sa source. Vous pouvez aussi y signaler une erreur.",
       "title": "Comparaison",
-      "intro": "Sélectionnez de 2 à 4 candidats avec « Comparer », puis ouvrez la comparaison.",
+      "intro": "Choisissez de 2 à 4 candidats avec le bouton « Comparer ».",
       "selected": "{count, plural, =0 {Aucun candidat sélectionné} one {# candidat sélectionné} other {# candidats sélectionnés}} sur 4",
       "action": "Comparer ({count})",
-      "limit": "Quatre candidats au plus : retirez-en un pour en ajouter un autre.",
+      "limit": "Vous pouvez comparer quatre candidats au plus. Retirez-en un pour en ajouter un autre.",
       "added": "{name} ajouté à la comparaison.",
       "removed": "{name} retiré de la comparaison.",
       "back": "Retour au classement"
     },
     "candidate": {
       "back": "Retour au classement",
-      "insufficient": "Données insuffisantes : ce candidat n’est pas classé.",
-      "themes": "Scores par thème",
-      "questions": "Détail par question",
+      "insufficient": "Ce candidat n’est pas classé, car nous connaissons trop peu de ses positions.",
+      "themes": "Scores par sujet",
+      "questions": "Ses positions selon vos réponses",
       "noQuestions": "Aucune question répondue.",
       "skipped": "Questions passées",
       "unanswered": "{count, plural, one {# question non répondue} other {# questions non répondues}}",
       "compare": "Ajouter à la comparaison",
       "compareRemove": "Retirer de la comparaison",
-      "detailLoading": "Chargement des citations et des sources…",
-      "detailError": "Les citations et sources n’ont pas pu être chargées. Les chiffres ci-dessus restent valables.",
+      "detailLoading": "Nous chargeons les citations et les sources…",
+      "detailError": "Les citations et les sources ne se sont pas chargées. Les pourcentages affichés sont corrects.",
       "detailRetry": "Recharger les citations",
       "rank": "Rang {rank}",
-      "othersGroup": "Autres thèmes"
+      "othersGroup": "Autres sujets"
     },
     "share": {
       "title": "Partager mes résultats",
-      "explain": "Le lien contient vos réponses, encodées après le signe #. Elles ne sont envoyées à aucun serveur : seule la personne qui ouvre le lien les voit."
+      "explain": "Ce lien contient vos réponses. Seuls vous et les personnes à qui vous l’envoyez pouvez les voir."
     },
     "modify": {
       "action": "Modifier mes réponses",
       "confirm": {
         "title": "Remplacer le questionnaire en cours ?",
-        "description": "Un autre questionnaire est enregistré sur cet appareil. Le remplacer par les réponses de ces résultats l’effacera.",
+        "description": "Un autre questionnaire est déjà en cours sur cet appareil. Si vous continuez, il sera effacé et remplacé par ces réponses.",
         "confirm": "Remplacer",
         "cancel": "Annuler"
       },
-      "storageUnavailable": "Votre navigateur ne permet pas de conserver vos réponses : le questionnaire démarrera sans les vôtres."
+      "storageUnavailable": "Votre navigateur bloque l’enregistrement. Le questionnaire va recommencer sans vos réponses."
     },
     "prior": {
-      "title": "Données d’une version antérieure",
-      "warning": "Résultats calculés avec les données du {date} ; des données plus récentes existent.",
+      "title": "Ces résultats datent d’une ancienne version",
+      "warning": "Ils ont été calculés avec les données du {date}. Elles ont été mises à jour depuis.",
       "withdrawn": "{count, plural, one {# candidat de ces résultats ne se présente plus} other {# candidats de ces résultats ne se présentent plus}}.",
-      "redo": "Refaire le questionnaire avec les données actuelles",
+      "redo": "Refaire le questionnaire avec les données à jour",
       "methodology": "Voir la méthodologie"
     },
-    "withdrawn": "ne se présente plus",
+    "withdrawn": "n’est plus candidat",
     "empty": {
       "title": "Aucun résultat à afficher",
       "body": "Cette page affiche les résultats d’un questionnaire. Répondez au questionnaire pour obtenir les vôtres.",
@@ -680,7 +680,7 @@
     },
     "invalid": {
       "title": "Ce lien est incomplet ou invalide",
-      "body": "Il a peut-être été tronqué ou modifié lors de sa copie. Aucun résultat ne peut être affiché à partir de ce lien.",
+      "body": "Il a sans doute été coupé ou modifié quand il a été copié. Demandez à la personne de vous l’envoyer à nouveau.",
       "start": "Commencer le questionnaire"
     },
     "unknownVersion": {
@@ -689,8 +689,8 @@
       "reload": "Recharger la page"
     },
     "error": {
-      "title": "Les données n’ont pas pu être chargées",
-      "body": "Vérifiez votre connexion puis réessayez. Aucun résultat n’est affiché tant que les données ne sont pas disponibles.",
+      "title": "Les résultats ne se sont pas chargés",
+      "body": "Vérifiez votre connexion, puis réessayez.",
       "retry": "Réessayer"
     },
     "radar": {
@@ -707,8 +707,8 @@
     "newTab": "(nouvel onglet)",
     "page": {
       "title": "Glossaire",
-      "description": "Définitions des termes techniques employés dans les questions, avec leurs sources institutionnelles.",
-      "intro": "Ces définitions sont factuelles et neutres. Chacune est sourcée auprès d’une institution et relue avant publication. Elles ne modifient ni les questions, ni le calcul des résultats.",
+      "description": "Définitions des termes techniques employés dans les questions, expliqués avec des sources.",
+      "intro": "Chaque définition s’appuie sur une source officielle et a été relue. Elle vous aide à comprendre les questions et n’a pas d’effet sur vos résultats.",
       "empty": "Aucun terme publié pour le moment.",
       "sources": "Sources",
       "updatedAt": "Mis à jour le {date}"
@@ -756,11 +756,11 @@
   },
   "privacy": {
     "title": "Confidentialité",
-    "description": "Ce que radar-2027 mesure, ce qu’il ne mesure jamais et vos droits.",
-    "intro": "Vos réponses restent dans votre navigateur. Le site mesure seulement, de façon agrégée, combien de visites franchissent chaque étape.",
+    "description": "Détails de la politique de confidentialité du site.",
+    "intro": "Vos réponses restent dans votre navigateur. Le site ne mesure que son affluence, avec des statistiques anonymes.",
     "measured": {
       "title": "Ce qui est mesuré",
-      "intro": "Un message est envoyé quand l’une de ces étapes est franchie. Quand l’étape est l’affichage d’une page (accueil, fin du questionnaire, résultats), un second message compte la page vue, sans l’étape, ni le mode, ni la version :",
+      "intro": "Un évènement anonyme est envoyé à chacune de ces étapes. Un second évènement se déclenche à chaque page vue sur l’accueil, la fin du questionnaire et les résultats. Il ne contient ni l’étape, ni le mode, ni la version des données.",
       "steps": {
         "home": "l’accueil est affiché ;",
         "themes": "les sujets sont validés ;",
@@ -769,7 +769,7 @@
         "share": "le partage est déclenché ;",
         "verdict": "vous répondez « Oui », « En partie » ou « Non » à la question sur la justesse du classement."
       },
-      "fieldsIntro": "Un message contient au plus :",
+      "fieldsIntro": "Un évènement contient au plus :",
       "fields": {
         "step": "le nom de l’étape ;",
         "mode": "le mode, court ou complet ;",
@@ -781,18 +781,18 @@
     },
     "never": {
       "title": "Ce qui n’est jamais envoyé",
-      "body": "Ni vos réponses, ni vos sujets, ni vos scores ou rangs, ni le lien de vos résultats, ni le titre de la page, ni la langue, ni la page d’où vous venez. Le calcul se fait entièrement dans votre navigateur."
+      "body": "Le site n’envoie pas vos réponses, vos sujets, vos pourcentages, votre classement ou le lien de vos résultats. Il n’envoie pas non plus le titre de la page, votre langue ou la page d’où vous venez. Tout le calcul se fait dans votre navigateur."
     },
     "service": {
       "title": "Service de mesure",
       "body": "La mesure est confiée à Umami Cloud, avec un stockage des statistiques dans l’Union européenne. Certains traitements techniques du service (réseau de diffusion, sécurité, assistance) peuvent avoir lieu hors de l’Union européenne.",
-      "ip": "Comme pour toute requête, le service reçoit votre adresse IP et l’identification de votre navigateur. Il s’en sert pour déduire une localisation approximative (pays, région, ville) et pour calculer un identifiant anonyme dont la clé change chaque mois. L’adresse IP n’est pas enregistrée dans les statistiques ; elle peut figurer dans les journaux techniques et de sécurité du service.",
+      "ip": "Comme pour toute requête, le service reçoit votre adresse IP et l’identification de votre navigateur. Il s’en sert pour déduire une localisation approximative (pays, région, ville) et pour calculer un identifiant anonyme dont la clé change chaque mois. L’adresse IP n’est pas enregistrée dans les statistiques. Elle peut figurer dans les journaux techniques et de sécurité du service.",
       "retention": "Les statistiques sont conservées 6 mois.",
-      "cookies": "Aucun cookie n’est déposé et rien n’est enregistré sur votre appareil à des fins de mesure. Cette mesure d’audience est exemptée de consentement : aucun bandeau n’est affiché."
+      "cookies": "Aucun cookie n’est déposé et rien n’est enregistré sur votre appareil pour cette mesure. Ce type de mesure est dispensé de consentement, c’est pourquoi vous ne voyez pas de bandeau."
     },
     "optout": {
       "title": "Vous opposer",
-      "body": "Activez « Ne pas me suivre » ou le signal « Global Privacy Control » dans votre navigateur, ou utilisez un bloqueur : aucun message n’est alors envoyé et le site fonctionne à l’identique."
+      "body": "Activez « Ne pas me suivre » ou « Global Privacy Control » dans votre navigateur, ou utilisez un bloqueur. Le site n’enverra plus aucun évènement et marchera comme avant."
     },
     "local": {
       "title": "Ce qui reste sur votre appareil",

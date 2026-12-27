@@ -31,7 +31,7 @@ describe('ThemePicker', () => {
     expect(sixth).toHaveAttribute('aria-disabled', 'true');
     await userEvent.click(sixth);
     expect(onChange).not.toHaveBeenCalled();
-    expect(screen.getByText('Vous avez atteint le maximum de 5 sujets.')).toBeInTheDocument();
+    expect(screen.getByText('Vous avez déjà choisi 5 sujets, le maximum. Retirez-en un pour en choisir un autre.')).toBeInTheDocument();
     // Les sujets sélectionnés restent désélectionnables.
     await userEvent.click(screen.getByRole('button', { name: 'Sujet A' }));
     expect(onChange).toHaveBeenCalledWith(['b', 'c', 'd', 'e'], { valid: true });

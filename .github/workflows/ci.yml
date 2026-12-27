@@ -49,6 +49,10 @@ jobs:
       - name: data:validate
         run: pnpm data:validate
 
+      # Mots écartés par la charte de rédaction (016, FR-015) : un avertissement par texte, sans échec.
+      - name: check:wording
+        run: pnpm check:wording
+
       - name: test
         run: pnpm test
 

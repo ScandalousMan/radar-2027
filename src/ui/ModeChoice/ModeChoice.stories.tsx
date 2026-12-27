@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
 import { useState } from 'react';
 import { fn } from 'storybook/test';
+import fr from '@/i18n/messages/fr.json';
 import { ModeChoice, type ModeChoiceProps } from './ModeChoice';
 
 function Controlled(props: ModeChoiceProps) {
@@ -27,7 +28,7 @@ const meta = {
       { mode: 'full', questionCount: 100 },
     ],
     value: null,
-    legend: 'Mode du questionnaire',
+    legend: fr.questionnaire.mode.legend,
     disabled: false,
     onChange: fn(),
   },

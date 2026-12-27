@@ -19,7 +19,7 @@ function setup(initial: QuestionnaireMode | null = null, disabled = false) {
       <ModeChoice
         options={OPTIONS}
         value={value}
-        legend="Mode du questionnaire"
+        legend={fr.questionnaire.mode.legend}
         disabled={disabled}
         onChange={(m) => {
           setValue(m);
@@ -35,7 +35,7 @@ function setup(initial: QuestionnaireMode | null = null, disabled = false) {
 describe('ModeChoice', () => {
   it('rend deux cartes radio avec le nombre exact de questions', () => {
     setup();
-    expect(screen.getByRole('radiogroup', { name: 'Mode du questionnaire' })).toBeInTheDocument();
+    expect(screen.getByRole('radiogroup', { name: fr.questionnaire.mode.legend })).toBeInTheDocument();
     const short = screen.getByRole('radio', { name: L.short.title });
     const full = screen.getByRole('radio', { name: L.full.title });
     expect(short).not.toBeChecked();

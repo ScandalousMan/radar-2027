@@ -2,6 +2,7 @@ import type { Decorator, Meta, StoryObj } from '@storybook/nextjs-vite';
 import { useState } from 'react';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { GlossaryProvider } from '@/lib/glossary/GlossaryProvider';
+import fr from '@/i18n/messages/fr.json';
 import { QuestionCard, type QuestionCardProps } from './QuestionCard';
 
 function Controlled(props: QuestionCardProps) {
@@ -55,7 +56,7 @@ export const DeuxThemesDontUnCle: Story = {
 };
 export const AvecAide: Story = {
   name: 'Avec aide',
-  args: { hint: '« Neutre / sans avis » compte comme une réponse au milieu de l’échelle ; « Passer » retire la question du calcul.' },
+  args: { hint: fr.questionnaire.questions.hint },
 };
 export const Desactivee: Story = { name: 'Désactivée', args: { value: 1, disabled: true } };
 export const Etroit320: Story = {

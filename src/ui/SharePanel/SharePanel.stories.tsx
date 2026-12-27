@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
 import { expect, fn, userEvent, within } from 'storybook/test';
+import fr from '@/i18n/messages/fr.json';
 import { SharePanel } from './SharePanel';
 
 const meta = {
@@ -8,8 +9,8 @@ const meta = {
   args: {
     url: 'https://radar-2027.exemple/resultats#1.AAEkAgAbcDeFgHiJkLmNoPqRsTuVwXyZ0123456789-_AbCdEfGh',
     preview: {
-      title: 'Mes affinités avec les candidats à la présidentielle 2027',
-      description: 'Comparez vos réponses aux positions des candidats, en donnant plus de poids aux sujets qui comptent pour vous.',
+      title: fr.results.meta.title,
+      description: fr.results.meta.description,
     },
     onCopy: fn(async (): Promise<'copied' | 'manual'> => 'copied'),
   },

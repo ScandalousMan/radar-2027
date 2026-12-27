@@ -1,6 +1,6 @@
 import { screen } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
-import { renderWithIntl } from '@/lib/test-utils';
+import { fr, renderWithIntl } from '@/lib/test-utils';
 import { CoverageList } from './CoverageList';
 
 const items = [
@@ -21,7 +21,7 @@ describe('CoverageList', () => {
     const bars = screen.getAllByRole('progressbar');
     expect(bars[0]).toHaveAttribute('aria-valuenow', '60');
     expect(bars[1]).toHaveAttribute('aria-valuenow', '12');
-    expect(bars[0]).toHaveAccessibleName('Couverture des questions : 60 %');
+    expect(bars[0]).toHaveAccessibleName(fr.ui.coverageList.coverageLabel.replace('{percent}', '60'));
     expect(screen.getAllByText(/60\s%/).length).toBeGreaterThan(0);
   });
 

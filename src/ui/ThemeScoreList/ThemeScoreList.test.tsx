@@ -9,7 +9,7 @@ describe('ThemeScoreList', () => {
   it('sujet clé en texte, pourcentage, « — » non calculable, couverture', () => {
     renderWithIntl(
       <ThemeScoreList
-        label="Scores par thème"
+        label={fr.results.candidate.themes}
         rows={[
           { key: 'eco', label: 'Économie', priority: true, percent: 62, known: 2, answered: 2 },
           { key: 'sante', label: 'Santé', priority: false, percent: null, known: 1, answered: 2 },
@@ -17,7 +17,7 @@ describe('ThemeScoreList', () => {
         ]}
       />,
     );
-    const items = within(screen.getByRole('list', { name: 'Scores par thème' })).getAllByRole('listitem');
+    const items = within(screen.getByRole('list', { name: fr.results.candidate.themes })).getAllByRole('listitem');
     expect(items[0]).toHaveTextContent('Sujet clé : Économie');
     expect(within(items[0]!).getByRole('meter', { name: 'Économie' })).toHaveAttribute('aria-valuenow', '62');
     expect(items[0]).toHaveTextContent('2 positions connues sur 2 questions répondues');

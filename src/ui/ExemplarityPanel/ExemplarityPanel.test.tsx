@@ -13,7 +13,7 @@ describe('ExemplarityPanel', () => {
   it.each(['results', 'sheet'] as const)('%s : titre et phrase hors score toujours présents', (mode) => {
     show({ mode });
     expect(screen.getByRole('heading', { level: 2, name: 'Exemplarité' })).toBeInTheDocument();
-    expect(text()).toContain("Cette rubrique n’entre pas dans le calcul de proximité.");
+    expect(text()).toContain("Cette rubrique n’entre pas dans le calcul de proximité à un candidat.");
   });
 
   it.each(['results', 'sheet'] as const)('%s : aucun fait, phrase datée, sans exigence répétée ni pli', (mode) => {

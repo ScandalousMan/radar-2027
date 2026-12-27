@@ -1,7 +1,7 @@
 import { screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { describe, expect, it, vi } from 'vitest';
-import { fr, renderWithIntl } from '@/lib/test-utils';
+import { fr, norm, renderWithIntl } from '@/lib/test-utils';
 import { SharePanel } from './SharePanel';
 
 const L = fr.ui.sharePanel;
@@ -34,8 +34,8 @@ describe('SharePanel', () => {
     const nativeShare = vi.fn(async () => 'shared' as const);
     const { rerender } = renderWithIntl(<SharePanel url={URL} preview={preview} onCopy={async () => 'copied'} />);
     expect(screen.queryByRole('button', { name: L.native })).toBeNull();
-    expect(screen.getByText(preview.title)).toBeInTheDocument();
-    expect(screen.getByText(preview.description)).toBeInTheDocument();
+    expect(screen.getByText(norm(preview.title))).toBeInTheDocument();
+    expect(screen.getByText(norm(preview.description))).toBeInTheDocument();
     rerender(<SharePanel url={URL} preview={preview} onCopy={async () => 'copied'} nativeShare={nativeShare} />);
     await userEvent.click(screen.getByRole('button', { name: L.native }));
     expect(nativeShare).toHaveBeenCalled();
