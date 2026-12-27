@@ -2,7 +2,7 @@
 
 import { useTranslations } from 'next-intl';
 import { createPortal } from 'react-dom';
-import { useCallback, useContext, useEffect, useId, useLayoutEffect, useRef, useState, useSyncExternalStore, type FocusEvent, type PointerEvent } from 'react';
+import { useCallback, useContext, useEffect, useId, useLayoutEffect, useRef, useState, useSyncExternalStore, type FocusEvent, type KeyboardEvent as ReactKeyboardEvent, type PointerEvent } from 'react';
 import { DefinedTermGroupContext } from './DefinedTermGroup';
 
 export type DefinedTermSource = { url: string; title: string; publisher: string };
@@ -35,8 +35,9 @@ function readToken(name: string, unit: 'length' | 'time'): number {
 }
 
 /**
- * Terme défini (009, R9) : toggletip non modal. Bouton souligné en pointillé dans l'énoncé ;
- * bulle `popover="manual"` placée juste après lui, ouverte au clic, au toucher, au clavier ou au
+ * Terme défini (009, R9) : toggletip non modal. Terme surligné et souligné d'un trait plein dans
+ * l'énoncé (016, R4). C'est un `<span role="button">` : un `<button>` est toujours mis en page d'un seul
+ * bloc et ne se coupe pas en fin de ligne. La marge de 1 px évite que le fond rogne l'apostrophe qui précède. Bulle `popover="manual"` placée juste après lui, ouverte au clic, au toucher, au clavier ou au
  * survol temporisé de la souris, fermée par Échap, un geste extérieur, la sortie du focus ou le
  * bouton Fermer. Aucun effet sur l'état du questionnaire, l'historique ou l'URL (FR-018).
  */
@@ -57,7 +58,7 @@ export function DefinedTerm({ children, term, glossaryHref }: DefinedTermProps) 
   const open = group ? group.openKey === instance : localOpen;
 
   const wrapperRef = useRef<HTMLSpanElement>(null);
-  const buttonRef = useRef<HTMLButtonElement>(null);
+  const buttonRef = useRef<HTMLSpanElement>(null);
   const bubbleRef = useRef<HTMLSpanElement>(null);
   /** Bulle fixée par un clic (elle ne se ferme plus à la sortie du pointeur). */
   const pinned = useRef(false);
@@ -165,6 +166,13 @@ export function DefinedTerm({ children, term, glossaryHref }: DefinedTermProps) 
     }
   };
 
+  // Entrée et Espace, comme un bouton natif ; `preventDefault` évite le défilement de la page par Espace.
+  const onTermKeyDown = (event: ReactKeyboardEvent) => {
+    if (event.key !== 'Enter' && event.key !== ' ') return;
+    event.preventDefault();
+    if (!event.repeat) onClick();
+  };
+
   const onPointerEnter = (event: PointerEvent) => {
     if (event.pointerType !== 'mouse') return;
     if (closeTimer.current) clearTimeout(closeTimer.current);
@@ -196,19 +204,21 @@ export function DefinedTerm({ children, term, glossaryHref }: DefinedTermProps) 
     // Le conteneur écoute seulement la sortie du focus du terme et de sa bulle (fermeture, FR-017).
     // eslint-disable-next-line jsx-a11y/no-static-element-interactions
     <span ref={wrapperRef} onBlur={onBlur}>
-      <button
+      <span
         ref={buttonRef}
-        type="button"
+        role="button"
+        tabIndex={0}
         aria-expanded={open}
         aria-controls={bubbleId}
         aria-describedby={descriptionId}
         onClick={onClick}
+        onKeyDown={onTermKeyDown}
         onPointerEnter={onPointerEnter}
         onPointerLeave={onPointerLeave}
-        className="inline cursor-help rounded-sm text-left underline decoration-dotted decoration-(length:--defined-term-underline-thickness) underline-offset-(--defined-term-underline-offset) outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        className="ml-px cursor-help rounded-sm bg-accent-soft box-decoration-clone underline decoration-accent decoration-solid decoration-(length:--defined-term-underline-thickness) underline-offset-(--defined-term-underline-offset) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
       >
         {children}
-      </button>
+      </span>
       {/* Description « terme défini » hors de l'énoncé (portail) : le nom accessible du titre reste l'énoncé seul. */}
       {mounted ? createPortal(<span id={descriptionId} hidden>{t('definedTerm')}</span>, document.body) : null}
       {open ? (

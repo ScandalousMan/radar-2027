@@ -18,6 +18,10 @@ const PAIRS: Array<[string, string, number]> = [
   ['--color-danger', '--color-bg', 4.5],
   ['--color-success', '--color-bg', 4.5],
   ['--color-fg', '--color-accent-soft', 4.5],
+  // Trait d'un terme défini (016, R4), sur son fond et sur les fonds qu'il peut déborder : ≥ 3:1.
+  ['--color-accent', '--color-accent-soft', 3],
+  ['--color-accent', '--color-surface', 3],
+  ['--color-accent', '--color-bg', 3],
   // Marqueurs de série de la comparaison (005, R9) : composants graphiques, ≥ 3:1.
   ['--color-series-1', '--color-surface', 3],
   ['--color-series-2', '--color-surface', 3],
@@ -134,8 +138,8 @@ describe('tokens.css', () => {
     expect(value('--defined-term-open-delay')).toBe('300ms');
     expect(value('--defined-term-close-delay')).toBe('200ms');
     expect(value('--defined-term-offset')).toMatch(/^[\d.]+rem$/);
-    expect(value('--defined-term-underline-thickness')).toMatch(/^[\d.]+px$/);
-    expect(value('--defined-term-underline-offset')).toMatch(/^[\d.]+em$/);
+    expect(value('--defined-term-underline-thickness')).toBe('2px');
+    expect(value('--defined-term-underline-offset')).toBe('0.2em');
   });
 
   it('déclare les hauteurs de la section « place parmi les candidats » (015)', () => {
