@@ -29,7 +29,7 @@
 
 ## Phase 1: Setup
 
-- [ ] T001 Créer la branche `017-coeur-resume` depuis `main` à jour, puis vérifier que `src/lib/results/replay.test.ts` et `src/core/score` passent avant toute modification. Ce résultat sert de référence pour SC-002.
+- [X] T001 Créer la branche `017-coeur-resume` depuis `main` à jour, puis vérifier que `src/lib/results/replay.test.ts` et `src/core/score` passent avant toute modification. Ce résultat sert de référence pour SC-002.
 
 ---
 
@@ -41,22 +41,22 @@
 
 ### Score par sujet dans les deux modes
 
-- [ ] T002 Tests de `subjectScores` dans `src/core/score/themes.test.ts` et `src/core/score/properties.test.ts` : un score par sujet de la banque, en ordre habituel, dans les deux modes ; lignes égales à celles de `scoreCandidates` en mode complet, et à celles des sujets clés en mode court ; question à deux sujets comptée dans les deux ; `null` sous `MIN_THEME_QUESTIONS`.
-- [ ] T003 Extraire `subjectScores(bank, priority, questions)` de `themeScores` dans `src/core/score/themes.ts` (R2), déclarer `SubjectScore` dans `src/core/score/types.ts` et l'exporter par `src/core/score/index.ts`. `themeScores` l'emploie pour ses lignes de sujet ; la ligne `others` garde son calcul. Dépend de T002.
+- [X] T002 Tests de `subjectScores` dans `src/core/score/themes.test.ts` et `src/core/score/properties.test.ts` : un score par sujet de la banque, en ordre habituel, dans les deux modes ; lignes égales à celles de `scoreCandidates` en mode complet, et à celles des sujets clés en mode court ; question à deux sujets comptée dans les deux ; `null` sous `MIN_THEME_QUESTIONS`.
+- [X] T003 Extraire `subjectScores(bank, priority, questions)` de `themeScores` dans `src/core/score/themes.ts` (R2), déclarer `SubjectScore` dans `src/core/score/types.ts` et l'exporter par `src/core/score/index.ts`. `themeScores` l'emploie pour ses lignes de sujet ; la ligne `others` garde son calcul. Dépend de T002.
 
 ### Résumé, raison, écarts, classement serré
 
-- [ ] T004 [P] Tests dans `src/core/summary/summary.test.ts` : un, deux, trois, quatre et sept sujets avec score, tous égaux, égalités départagées par le nombre de questions puis l'ordre habituel dans les deux listes, sujet clé sans score gardé dans `priorities`, `empty`. Propriétés sur des banques et réponses arbitraires : aucun sujet dans deux listes (SC-003), tout sujet de `least` strictement sous le dernier de `most` (R3).
-- [ ] T005 [P] Tests dans `src/core/summary/reason.test.ts` : `null` si et seulement si le candidat est classé ; ordre de priorité des trois raisons ; `required` pour 1, 2, 3, 5 et 84 réponses ; `known ≥ required` équivaut au seuil du score (R7).
-- [ ] T006 [P] Tests dans `src/core/summary/gaps.test.ts` : tri par écart, sujet clé principal ou second, puis identifiant ; cinq au plus ; `positionGaps(a, b)` et `positionGaps(b, a)` donnent les mêmes questions ; question passée, sans réponse ou position inconnue jamais listée ; bloc d'Exemplarité absent ; `shared` distingue « mêmes positions » de « rien à comparer » (R8).
-- [ ] T007 [P] Tests dans `src/core/summary/tightness.test.ts` : classement vide, seul candidat, écarts affichés de 5 et 6 points, ex æquo, premier candidat compris dans `closeCount`, `allMixed` aux bornes 39, 40, 59 et 60 % (R10).
-- [ ] T008 [P] Écrire `candidateSummary` et `SUMMARY_LIST_SIZE` dans `src/core/summary/summary.ts`. Comparaisons avec `cmp` sur les fractions, sauf `flat`, qui compare les pourcentages affichés (R4). Dépend de T003 et T004.
-- [ ] T009 [P] Écrire `unrankedReason` dans `src/core/summary/reason.ts`, avec `COVERAGE_THRESHOLD` et sans nombre décimal approché. Dépend de T005.
-- [ ] T010 [P] Écrire `positionGaps` et `MAX_POSITION_GAPS` dans `src/core/summary/gaps.ts`. Dépend de T006.
-- [ ] T011 [P] Écrire `rankingTightness` et `TIGHT_RANKING_POINTS` dans `src/core/summary/tightness.ts`, avec les bornes de `BANDS`. Dépend de T007.
-- [ ] T012 Exporter le module par `src/core/summary/index.ts` et `src/core/index.ts`. Ajouter ses signatures et ses constantes à `src/core/contract.test.ts`, et une section « Résumé des résultats (017) » à `src/core/README.md`. Dépend de T008 à T011.
-- [ ] T013 Test de durée dans `src/core/summary/perf.test.ts` : résumés, raisons et sujets de 22 candidats pour 100 questions en moins de 50 ms. Chauffe non comptée, puis médiane de plusieurs passages. Dépend de T012.
-- [ ] T014 Contrôles du lot A : lint, types, tests unitaires, rejeu des versions 1 à 8 (`src/lib/results/replay.test.ts`) sans fixture modifiée. Ouvrir la pull request.
+- [X] T004 [P] Tests dans `src/core/summary/summary.test.ts` : un, deux, trois, quatre et sept sujets avec score, tous égaux, égalités départagées par le nombre de questions puis l'ordre habituel dans les deux listes, sujet clé sans score gardé dans `priorities`, `empty`. Propriétés sur des banques et réponses arbitraires : aucun sujet dans deux listes (SC-003), tout sujet de `least` strictement sous le dernier de `most` (R3).
+- [X] T005 [P] Tests dans `src/core/summary/reason.test.ts` : `null` si et seulement si le candidat est classé ; ordre de priorité des trois raisons ; `required` pour 1, 2, 3, 5 et 84 réponses ; `known ≥ required` équivaut au seuil du score (R7).
+- [X] T006 [P] Tests dans `src/core/summary/gaps.test.ts` : tri par écart, sujet clé principal ou second, puis identifiant ; cinq au plus ; `positionGaps(a, b)` et `positionGaps(b, a)` donnent les mêmes questions ; question passée, sans réponse ou position inconnue jamais listée ; bloc d'Exemplarité absent ; `shared` distingue « mêmes positions » de « rien à comparer » (R8).
+- [X] T007 [P] Tests dans `src/core/summary/tightness.test.ts` : classement vide, seul candidat, écarts affichés de 5 et 6 points, ex æquo, premier candidat compris dans `closeCount`, `allMixed` aux bornes 39, 40, 59 et 60 % (R10).
+- [X] T008 [P] Écrire `candidateSummary` et `SUMMARY_LIST_SIZE` dans `src/core/summary/summary.ts`. Comparaisons avec `cmp` sur les fractions, sauf `flat`, qui compare les pourcentages affichés (R4). Dépend de T003 et T004.
+- [X] T009 [P] Écrire `unrankedReason` dans `src/core/summary/reason.ts`, avec `COVERAGE_THRESHOLD` et sans nombre décimal approché. Dépend de T005.
+- [X] T010 [P] Écrire `positionGaps` et `MAX_POSITION_GAPS` dans `src/core/summary/gaps.ts`. Dépend de T006.
+- [X] T011 [P] Écrire `rankingTightness` et `TIGHT_RANKING_POINTS` dans `src/core/summary/tightness.ts`, avec les bornes de `BANDS`. Dépend de T007.
+- [X] T012 Exporter le module par `src/core/summary/index.ts` et `src/core/index.ts`. Ajouter ses signatures et ses constantes à `src/core/contract.test.ts`, et une section « Résumé des résultats (017) » à `src/core/README.md`. Dépend de T008 à T011.
+- [X] T013 Test de durée dans `src/core/summary/perf.test.ts` : résumés, raisons et sujets de 22 candidats pour 100 questions en moins de 50 ms. Chauffe non comptée, puis médiane de plusieurs passages. Dépend de T012.
+- [X] T014 Contrôles du lot A : lint, types, tests unitaires, rejeu des versions 1 à 8 (`src/lib/results/replay.test.ts`) sans fixture modifiée. Ouvrir la pull request.
 
 **Checkpoint**: le cœur donne tout ce que les lots B affichent. Rien n'a changé à l'écran.
 

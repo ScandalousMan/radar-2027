@@ -9,8 +9,11 @@ export type Score = { readonly ratio: Ratio; readonly percent: number; readonly 
 
 export type Coverage = { readonly known: number; readonly answered: number; readonly ratio: Ratio; readonly percent: number };
 
+/** Score d'un sujet de la banque ; `count` : questions répondues où la position du candidat est connue. */
+export type SubjectScore = { readonly themeIndex: number; readonly themeId: string; readonly priority: boolean; readonly count: number; readonly score: Score | null };
+
 export type ThemeScore =
-  | { readonly kind: 'theme'; readonly themeIndex: number; readonly themeId: string; readonly priority: boolean; readonly count: number; readonly score: Score | null }
+  | ({ readonly kind: 'theme' } & SubjectScore)
   | { readonly kind: 'others'; readonly count: number; readonly score: Score | null };
 
 export type QuestionScore = {
