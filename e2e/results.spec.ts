@@ -11,6 +11,7 @@ import { subjectScores } from '../src/core/score/themes';
 import { positionGaps } from '../src/core/summary/gaps';
 import { unrankedReason } from '../src/core/summary/reason';
 import { candidateSummary } from '../src/core/summary/summary';
+import { rankingTightness, TIGHT_RANKING_POINTS } from '../src/core/summary/tightness';
 import type { Answer, Mode, ResultState } from '../src/core/types';
 import { expectNoHorizontalScroll } from './fixtures/layout';
 import { isCleanMeasureRequest } from './fixtures/measure';
@@ -569,7 +570,8 @@ test.describe('017 — résumé par candidat', { tag: '@parcours' }, () => {
       await expect(row).toHaveCount(1);
       await expect(page.locator(`[data-group="${first}"]`).locator(row)).toHaveCount(1);
       const other = page.locator(`[data-group="${second}"]`);
-      await expect(other).toContainText(msg('results.candidate.alsoCounts'));
+      const also = shared.filter((q) => bank.themes[q.themeIndices[1]!]!.id === second).length;
+      await expect(other).toContainText(also === 1 ? 'Cette question compte aussi dans ce sujet' : 'Ces questions comptent aussi dans ce sujet');
       await other.locator(`[data-go-question="${question.id}"]`).click();
       await expect(row).toBeFocused();
       await expect(row).toBeInViewport();
@@ -804,6 +806,75 @@ test.describe('017 — ce qui sépare deux candidats', { tag: '@parcours' }, () 
       await expect(differences(page).getByText(msg('results.candidate.detailLoading'))).toHaveCount(0);
       expect(requests).toEqual(allDetailPaths());
     }
+  });
+});
+
+test.describe('017 — classement serré', { tag: '@parcours' }, () => {
+  const notice = (page: Page) => page.locator('[data-ranking-notice]');
+  const tightnessOf = (state: ResultState) => rankingTightness(expectedBoard(state).ranked);
+
+  /** Premier résultat qui remplit la condition : sujets et réponses varient, le cœur décide. */
+  function findState(mode: Mode, accept: (t: ReturnType<typeof tightnessOf>) => boolean): ResultState {
+    const answers: ((i: number) => Exclude<Answer, 'unanswered'>)[] = [cycle, withSkips, () => 0, () => 1, () => 2, () => -2, (i) => (i % 2 ? 2 : -2), ...[1, 2, 3, 4].map((k) => (i: number) => cycle(i + k)), ...[2, 3, 4].map((k) => (i: number) => cycle(i * k))];
+    for (const priorities of [FOUR, THREE, FIVE]) {
+      for (const answerAt of answers) {
+        const state = stateFor(mode, priorities, answerAt);
+        if (accept(tightnessOf(state))) return state;
+      }
+    }
+    throw new Error(`aucun résultat ne remplit la condition en mode ${mode}`);
+  }
+
+  /**
+   * Résultat où le premier est détaché. Les profils de la banque fictive se répètent : les réponses
+   * suivent un candidat, et contredisent son semblable là où sa propre position est inconnue.
+   */
+  function detachedState(mode: Mode): ResultState {
+    const board = expectedBoard(stateFor(mode, FOUR, () => 0));
+    const scores = [...board.ranked, ...board.insufficient];
+    for (const leader of scores) {
+      for (const twin of scores) {
+        const state = stateFor(mode, FOUR, (i) => leader.questions[i]!.candidatePosition?.[0] ?? ((twin.questions[i]!.candidatePosition?.[0] ?? 0) > 0 ? -2 : 2));
+        const t = tightnessOf(state);
+        if (t.closeCount === 1 && !t.allMixed) return state;
+      }
+    }
+    throw new Error(`aucun premier détaché en mode ${mode}`);
+  }
+
+  for (const mode of ['short', 'full'] as Mode[]) {
+    test(`${mode} : encart au-dessus du classement, nombre du cœur, premier compris`, async ({ page }) => {
+      const state = findState(mode, (t) => t.closeCount >= 2 && !t.allMixed);
+      const { ranked } = expectedBoard(state);
+      const first = ranked[0]!.global!.percent;
+      const close = ranked.filter((s) => first - s.global!.percent <= TIGHT_RANKING_POINTS).length;
+      await openResults(page, state);
+      await expect(notice(page)).toHaveCount(1);
+      await expect(notice(page)).toContainText(msg('results.tight.title'));
+      await expect(notice(page)).toContainText(msg('results.tight.body', { count: close, points: TIGHT_RANKING_POINTS }));
+      await expect(notice(page)).not.toContainText('Vos réponses ne vous rapprochent');
+      const [box, list] = [await notice(page).boundingBox(), await rankingList(page).boundingBox()];
+      expect(box!.y + box!.height).toBeLessThanOrEqual(list!.y);
+    });
+
+    test(`${mode} : premier détaché, aucun encart`, async ({ page }) => {
+      const state = detachedState(mode);
+      await openResults(page, state);
+      await expectBoard(page, state);
+      await expect(notice(page)).toHaveCount(0);
+    });
+  }
+
+  test('320 px : serré et tous mitigés, un seul encart avec les deux textes', async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 720 });
+    const state = findState('short', (t) => t.closeCount >= 2 && t.allMixed);
+    await openResults(page, state);
+    await expect(notice(page)).toHaveCount(1);
+    await expect(notice(page)).toContainText(msg('results.tight.title'));
+    await expect(notice(page)).toContainText(msg('results.tight.body', { count: tightnessOf(state).closeCount, points: TIGHT_RANKING_POINTS }));
+    await expect(notice(page)).toContainText('Tous les scores sont entre 40 et 59 %.');
+    await expect(notice(page)).not.toContainText(msg('results.mixed.title'));
+    await expectNoHorizontalScroll(page);
   });
 });
 

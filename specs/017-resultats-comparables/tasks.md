@@ -137,20 +137,20 @@
 
 **Independent Test**: ouvrir un résultat où trois candidats tiennent en cinq points, puis un autre où le premier a dix points d'avance.
 
-- [ ] T043 [US4] Tests puis calcul de l'encart dans `src/lib/results/view-model.test.ts`, `types.ts` et `view-model.ts`, à partir de `rankingTightness` et de classements fabriqués avec `fakeBoard` : aucun encart, serré, tous mitigés, les deux, un seul classé, aucun classé.
-- [ ] T044 [US4] Ajouter `results.tight.*` et `results.mixed.*` à `src/i18n/messages/fr.json`, puis afficher l'encart avec `Notice`, sur un ton d'information, au-dessus du classement dans `src/app/resultats/ResultsApp.tsx`. Si les deux cas s'appliquent, un seul encart porte le titre « Le classement est serré » et les deux textes. `points`, `min` et `max` viennent des constantes du cœur. Dépend de T043.
-- [ ] T045 [US4] Parcours dans `e2e/results.spec.ts` : encart serré avec le nombre donné par le cœur, premier candidat compris, et classement sans encart. Chercher les réponses avec `expectedBoard`, sans écrire de score en dur. Dépend de T044.
+- [X] T043 [US4] Tests puis calcul de l'encart dans `src/lib/results/view-model.test.ts`, `types.ts` et `view-model.ts`, à partir de `rankingTightness` et de classements fabriqués avec `fakeBoard` : aucun encart, serré, tous mitigés, les deux, un seul classé, aucun classé.
+- [X] T044 [US4] Ajouter `results.tight.*` et `results.mixed.*` à `src/i18n/messages/fr.json`, puis afficher l'encart avec `Notice`, sur un ton d'information, au-dessus du classement dans `src/app/resultats/ResultsApp.tsx`. Si les deux cas s'appliquent, un seul encart porte le titre « Le classement est serré » et les deux textes. `points`, `min` et `max` viennent des constantes du cœur. Dépend de T043.
+- [X] T045 [US4] Parcours dans `e2e/results.spec.ts` : encart serré avec le nombre donné par le cœur, premier candidat compris, et classement sans encart. Chercher les réponses avec `expectedBoard`, sans écrire de score en dur. Dépend de T044.
 
 ---
 
 ## Phase 7: Polish — lot B3
 
-- [ ] T046 Ajouter à la section du calcul de `src/app/methodologie/page.tsx` les trois règles du contrat : résumé, écarts, classement serré (FR-012, R11). Écrire les textes `methodology.scoring.*` dans `src/i18n/messages/fr.json`. Les nombres viennent de `SUMMARY_LIST_SIZE`, `MAX_POSITION_GAPS`, `TIGHT_RANKING_POINTS`, `MIN_THEME_QUESTIONS` et `BANDS`. Dire que la règle est la même pour les classés et les non classés.
-- [ ] T047 Compléter `e2e/methodology.spec.ts` : les trois règles affichées avec les constantes du cœur. Dépend de T046.
-- [ ] T048 Relire chaque texte ajouté par la 017 avec la liste de contrôle de la [charte](../../docs/charte-redaction.md), cas limites compris : 0 %, un seul candidat, une seule question. Vérifier que la Méthodologie et le code disent la même règle.
-- [ ] T049 Lancer tous les contrôles de [quickstart.md](quickstart.md) et vérifier que `git diff --stat` ne montre aucun fichier de `public/data` depuis le début de la 017.
-- [ ] T050 Parcourir les neuf scénarios de [quickstart.md](quickstart.md) sur la v8, dans les deux modes et les deux thèmes, à 320 px et sur grand écran. Consigner le résultat dans `specs/017-resultats-comparables/controles.md`.
-- [ ] T051 Ouvrir la pull request du lot B3. Après sa fusion, la 017 est livrée et la publication de la v9 peut commencer, selon [docs/organisation-016-018.md](../../docs/organisation-016-018.md).
+- [X] T046 Ajouter à la section du calcul de `src/app/methodologie/page.tsx` les trois règles du contrat : résumé, écarts, classement serré (FR-012, R11). Écrire les textes `methodology.scoring.*` dans `src/i18n/messages/fr.json`. Les nombres viennent de `SUMMARY_LIST_SIZE`, `MAX_POSITION_GAPS`, `TIGHT_RANKING_POINTS`, `MIN_THEME_QUESTIONS` et `BANDS`. Dire que la règle est la même pour les classés et les non classés.
+- [X] T047 Compléter `e2e/methodology.spec.ts` : les trois règles affichées avec les constantes du cœur. Dépend de T046.
+- [X] T048 Relire chaque texte ajouté par la 017 avec la liste de contrôle de la [charte](../../docs/charte-redaction.md), cas limites compris : 0 %, un seul candidat, une seule question. Vérifier que la Méthodologie et le code disent la même règle.
+- [X] T049 Lancer tous les contrôles de [quickstart.md](quickstart.md) et vérifier que `git diff --stat` ne montre aucun fichier de `public/data` depuis le début de la 017.
+- [X] T050 Parcourir les neuf scénarios de [quickstart.md](quickstart.md) sur la v8, dans les deux modes et les deux thèmes, à 320 px et sur grand écran. Consigner le résultat dans `specs/017-resultats-comparables/controles.md`.
+- [X] T051 Ouvrir la pull request du lot B3. Après sa fusion, la 017 est livrée et la publication de la v9 peut commencer, selon [docs/organisation-016-018.md](../../docs/organisation-016-018.md).
 - [ ] T052 Test avec cinq personnes, par le propriétaire : SC-004 et SC-005. Consigner le résultat dans `specs/017-resultats-comparables/controles.md`. Il ne bloque ni la fusion ni la v9.
 
 ---

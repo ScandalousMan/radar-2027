@@ -88,9 +88,9 @@ Stories : cinq écarts, un seul, mêmes positions, rien à comparer, sources en 
 | `ui.subjectSummary.open` | `{label}, {percent} avec {name}, {count, plural, one {# question} other {# questions}}. Voir les questions` |
 | `ui.subjectSummary.openMissing` | `{label}, pas assez de données pour {name}. Voir les questions` |
 | `ui.insufficientList.reason.positions` | `{known, plural, =0 {Nous ne connaissons aucune de ses positions} one {Nous connaissons # de ses positions} other {Nous connaissons # de ses positions}} sur {answered, plural, one {votre réponse} other {vos # réponses}}. Il en faudrait {required}.` |
-| `ui.insufficientList.reason.priorities` | `Nous connaissons {known} de ses positions sur vos {answered} réponses, mais pas assez sur vos sujets clés pour le classer.` |
+| `ui.insufficientList.reason.priorities` | `Nous connaissons {known} de ses positions sur {answered, plural, one {votre réponse} other {vos # réponses}}, mais pas assez sur vos sujets clés pour le classer.` |
 | `ui.insufficientList.reason.noAnswer` | Vous n’avez donné votre avis sur aucune question. |
-| `results.candidate.alsoCounts` | Ces questions comptent aussi dans ce sujet |
+| `results.candidate.alsoCounts` | `{count, plural, one {Cette question compte} other {Ces questions comptent}} aussi dans ce sujet` |
 | `results.differences.title` | `Ce qui sépare {a} et {b}` |
 | `results.differences.intro` | `{count, plural, one {Voici la question} other {Voici les # questions}} où leurs positions sont les plus éloignées, parmi celles auxquelles vous avez répondu.` |
 | `results.differences.first` / `second` | Premier candidat / Deuxième candidat |
@@ -100,7 +100,7 @@ Stories : cinq écarts, un seul, mêmes positions, rien à comparer, sources en 
 | `results.tight.body` | `{count} candidats se tiennent en {points} points ou moins. Leur ordre peut changer avec une ou deux réponses.` |
 | `results.mixed.title` | Aucun candidat ne se détache |
 | `results.mixed.body` | `Vos réponses ne vous rapprochent nettement d’aucun candidat. {count, plural, one {Le seul score est} other {Tous les scores sont}} entre {min} et {max} %.` |
-| `methodology.scoring.summaryTitle` / `summary` | Lire le résumé d’un candidat / règle de R3 et R4 |
+| `methodology.scoring.summaryTitle` / `summary`, `summaryTies` | Lire le résumé d’un candidat / règle de R3 et R4 |
 | `methodology.scoring.differencesTitle` / `differences` | Ce qui sépare deux candidats / règle de R8 |
 | `methodology.scoring.tightTitle` / `tight` | Classement serré / règle de R10 |
 

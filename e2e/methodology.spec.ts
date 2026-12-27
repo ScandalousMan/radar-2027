@@ -1,6 +1,10 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { expect, test } from '@playwright/test';
+import { MAX_POSITION_GAPS } from '../src/core/summary/gaps';
+import { SUMMARY_LIST_SIZE } from '../src/core/summary/summary';
+import { TIGHT_RANKING_POINTS } from '../src/core/summary/tightness';
+import { BANDS, MIN_THEME_QUESTIONS } from '../src/core/types';
 import { msg } from './fixtures/published';
 
 type Messages = {
@@ -54,6 +58,23 @@ test.describe('page Méthodologie (FR-042 à FR-045, SC-007)', () => {
     await expect(section).toContainText(/\+2, −2, −1 et \+2 donnent une position de 5\/8, soit «\snettement\s».*une position de 1\/6, soit «\sentre les deux\s».*accord avec lui est de 50\s%/);
     // L'avertissement de la fiche et ses trois causes (FR-019, FR-025).
     await expect(section).toContainText(msg('methodology.scoring.placeGap', { gap: 20 }));
+  });
+
+  test('résumé, écarts et classement serré : règles et constantes du cœur (017, FR-012)', async ({ page }) => {
+    await page.goto('/methodologie#calcul');
+    const section = page.locator('#calcul');
+    const mixed = BANDS.findIndex((b) => b.band === 'mixed');
+    const rules = [
+      ['summaryTitle', 'summary', { size: SUMMARY_LIST_SIZE, min: MIN_THEME_QUESTIONS }],
+      ['summaryTitle', 'summaryTies', {}],
+      ['differencesTitle', 'differences', { max: MAX_POSITION_GAPS }],
+      ['tightTitle', 'tight', { points: TIGHT_RANKING_POINTS, min: BANDS[mixed]!.min, max: BANDS[mixed - 1]!.min - 1 }],
+    ] as const;
+    for (const [title, body, values] of rules) {
+      await expect(section.getByRole('heading', { level: 3, name: msg(`methodology.scoring.${title}`), exact: true })).toBeVisible();
+      await expect(section).toContainText(msg(`methodology.scoring.${body}`, values));
+    }
+    await expect(section).toContainText('La règle est la même pour les candidats classés et non classés.');
   });
 
   test('couverture : questions renseignées en priorité, minimum k de la banque active (009)', async ({ page }) => {

@@ -1,6 +1,7 @@
 // Types de la page de résultats (data-model.md § 1 à § 7, contracts/results-model.md de la 005).
 // FR-001 à FR-022, FR-031 à FR-035 : états de la page, modèle d'affichage, vues historisées.
 // Les entités métier (ResultState, Scoreboard, Band, …) viennent de `@/core`.
+import { BANDS } from '@/core';
 import type { Band, BankVersion, EvidenceLevel, ExCategory, ExDomain, ExSourceNature, ExStage, GapCause, Mode, Ratio, RejectionReason, ResultState, ScaleValue, Scoreboard, SideOf, Strength, UnrankedReason } from '@/core';
 import type { QuestionnaireBank } from '@/lib/questionnaire/types';
 
@@ -79,6 +80,10 @@ export type InsufficientRow = {
   readonly summary: SummaryView | null;
 };
 
+const MIXED = BANDS.findIndex((b) => b.band === 'mixed');
+/** Pourcentages affichés de la bande « mitigé », bornes comprises (017, R10). */
+export const MIXED_RANGE = { min: BANDS[MIXED]!.min, max: BANDS[MIXED - 1]!.min - 1 } as const;
+
 export type ResultsHeaderView = {
   /** Libellés des sujets clés, en ordre canonique. */
   readonly priorities: readonly string[];
@@ -92,6 +97,10 @@ export type ResultsView = {
   readonly ranking: readonly RankingRow[];
   readonly insufficient: readonly InsufficientRow[];
   readonly noneRanked: boolean;
+  /** Classement serré (017, R10) : candidats proches du premier, premier compris. */
+  readonly tight: null | { readonly count: number };
+  /** Tous les classés sont mitigés (017, R10) : leur nombre. */
+  readonly mixed: null | { readonly count: number };
   readonly prior: null | { readonly publishedAt: string; readonly withdrawnCount: number };
 };
 

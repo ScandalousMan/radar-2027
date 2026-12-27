@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getFormatter, getTranslations } from 'next-intl/server';
-import { AGREEMENT_GAP, BANDS, BETWEEN_MAX, COVERAGE_THRESHOLD, EXAMPLE_A, EXAMPLE_B, EXAMPLE_POSITION, MIN_THEME_QUESTIONS, PRIORITY_WEIGHT, QUOTA_FLOOR, RATHER_MAX, SHORT_PER_THEME, type Ratio } from '@/core';
+import { AGREEMENT_GAP, BANDS, BETWEEN_MAX, COVERAGE_THRESHOLD, EXAMPLE_A, EXAMPLE_B, EXAMPLE_POSITION, MAX_POSITION_GAPS, MIN_THEME_QUESTIONS, PRIORITY_WEIGHT, QUOTA_FLOOR, RATHER_MAX, SHORT_PER_THEME, SUMMARY_LIST_SIZE, TIGHT_RANKING_POINTS, type Ratio } from '@/core';
 import { loadCurrentMain } from '@/lib/dataset';
-import { AGREEMENT_LEVELS, MIN_RADAR_AXES } from '@/lib/results/types';
+import { AGREEMENT_LEVELS, MIN_RADAR_AXES, MIXED_RANGE } from '@/lib/results/types';
 import { parseDay } from '@/lib/published-date';
 import { Button } from '@/ui/Button';
 import { Card } from '@/ui/Card';
@@ -86,6 +86,13 @@ export default async function MethodologyPage() {
             return <li key={b.band}>{upper === null ? t('scoring.bandFrom', { label, min: b.min }) : b.min === 0 ? t('scoring.bandBelow', { label, max: upper }) : t('scoring.bandRange', { label, min: b.min, max: upper - 1 })}</li>;
           })}
         </ul>
+        <h3 className="text-lg font-semibold">{t('scoring.tightTitle')}</h3>
+        <p>{t('scoring.tight', { points: TIGHT_RANKING_POINTS, ...MIXED_RANGE })}</p>
+        <h3 className="text-lg font-semibold">{t('scoring.summaryTitle')}</h3>
+        <p>{t('scoring.summary', { size: SUMMARY_LIST_SIZE, min: MIN_THEME_QUESTIONS })}</p>
+        <p>{t('scoring.summaryTies')}</p>
+        <h3 className="text-lg font-semibold">{t('scoring.differencesTitle')}</h3>
+        <p>{t('scoring.differences', { max: MAX_POSITION_GAPS })}</p>
         <h3 className="text-lg font-semibold">{t('scoring.radarTitle')}</h3>
         <p>{t('scoring.radar')}</p>
         <p>{t('scoring.radarLimits', { min: MIN_RADAR_AXES })}</p>

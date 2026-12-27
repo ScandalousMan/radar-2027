@@ -63,3 +63,37 @@ Parcourus par un script sur le site construit, avec la vraie v8 : quatre résult
 - **« Rien à comparer » ne peut pas arriver entre deux classés** : chacun a au moins 60 % de positions connues, donc 20 % au moins en commun. Le texte et l'état existent, testés sur un classement fabriqué.
 - **Texte ajouté au contrat** : `results.differences.error`. Le chargement et le bouton reprennent `results.candidate.detailLoading` et `detailRetry`.
 - **Paire annoncée** : le titre de la section est une zone `aria-live`, car un échange modifie aussi l'autre liste.
+
+## T048 à T050 : lot B3 (2026-12-27, v8)
+
+### Contrôles automatiques
+
+| Contrôle | Résultat |
+|---|---|
+| `pnpm lint`, `pnpm typecheck` | Sans erreur |
+| Tests unitaires, rejeu des versions 1 à 8 compris | Réussis, fixtures non modifiées |
+| Stories avec axe, thèmes clair et sombre | Réussies |
+| `pnpm check:wording` | Aucun mot écarté |
+| `pnpm build:e2e && pnpm e2e` | Réussis, sur ordinateur et en 375 px, en deux passages (voir la remarque sur la scène 3D) |
+| `public/data` et fixtures de rejeu depuis le début de la 017 | Aucun fichier modifié |
+
+### Scénarios à l'écran
+
+Parcourus par un script sur le site construit, avec la vraie v8 : trois résultats par mode (serré, premier détaché, tous mitigés). Clair à 1280 px, sombre à 320 px. Une partie des captures a été relue.
+
+| Scénario | Résultat |
+|---|---|
+| 1 et 2. Résumé, ouvrir un sujet | 438 sujets égaux à la fiche. Focus sur le sujet ouvert, puis sur le sujet touché au retour, adresse inchangée |
+| 3. Non classés | Ordre alphabétique, nombres connus et requis recalculés à partir du jeu publié, ni rang ni score global |
+| 4. Ce qui sépare | 84 paires égales à un tri refait sans le code du cœur |
+| 5 et 6. Requêtes, sans réseau | Aucune requête en haut de page, puis un fichier par candidat, dans le même ordre pour tous les résultats. Positions affichées après un échec, puis sources rechargées |
+| 7. Classement serré | Encart égal à un calcul refait à partir des pourcentages lus à l'écran : 3 candidats en 5 points, premier à 10 points d'avance ou plus sans encart, tous entre 40 et 59 %. Quand les deux cas se produisent, un seul encart porte les deux textes |
+| 8. Anciens liens | v1 et v7, un lien par mode : même ordre, mêmes rangs et mêmes pourcentages que les fixtures |
+| 9. Clavier | Autres sujets ouverts au clavier, noms des candidats en titres de niveau 3. Le changement de paire au clavier, vérifié au lot B2, n'a pas été refait. Aucun essai avec un vrai lecteur d'écran |
+
+### Écarts et remarques
+
+- **Deux textes corrigés à la relecture (T048)** : avec une seule réponse, la raison d'un non classé disait « vos 1 réponses ». Avec une seule question, la fiche disait « Ces questions comptent aussi ». Le contrat est mis à jour.
+- **Texte ajouté au contrat** : `methodology.scoring.summaryTies`, pour les égalités et les listes courtes.
+- **Banque fictive** : ses profils se répètent, donc aucun jeu de réponses simple n'y détache le premier. Le parcours sans encart construit ses réponses à partir des positions d'un candidat.
+- **Scène 3D sous charge** : avec 6 processus Playwright, 5 tests de `place.spec.ts` et `measure.spec.ts` ont dépassé leur délai, dont 2 aussi au second essai. Rejoués à 3 processus sans second essai, les 44 tests de ces deux fichiers passent.
