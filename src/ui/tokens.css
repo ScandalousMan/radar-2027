@@ -115,7 +115,7 @@
   --defined-term-max-height: min(50vh, 18rem);    /* au-delà : défilement interne */
   --defined-term-open-delay: 300ms;               /* survol à la souris avant ouverture */
   --defined-term-close-delay: 200ms;              /* sortie du pointeur avant fermeture */
-  --defined-term-underline-thickness: 1px;        /* soulignement pointillé du terme */
+  --defined-term-underline-thickness: 2px;        /* trait plein sous le terme surligné (016, R4) */
   --defined-term-underline-offset: 0.2em;
 
   /* Place parmi les candidats (015, R3) : cadre de la scène, proche de la hauteur du radar qu'elle remplace. */
