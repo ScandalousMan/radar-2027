@@ -128,6 +128,8 @@ La France doit pouvoir appliquer sa loi nationale lorsqu'elle entre en conflit a
 
 ### `justice-supprimer-reductions-automatiques`
 
+**Retirée de la banque en v9 (2026-12-27) : hors du lot pilote.**
+
 Les réductions automatiques de peine doivent être supprimées.
 
 - Tri : reformuler. Infographie : avant-apres.

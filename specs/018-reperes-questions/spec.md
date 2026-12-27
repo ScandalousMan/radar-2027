@@ -4,7 +4,7 @@
 
 **Created**: 2026-12-24 (révisée le 2026-12-26)
 
-**Status**: Draft
+**Status**: Validée par le propriétaire le 2026-12-27
 
 **Input**: Premiers retours d'utilisateurs (tableau complet dans la [016](../016-textes-clairs/spec.md)) : des questions sont difficiles sans point de comparaison (le nucléaire laisse-t-il place aux renouvelables ou aux énergies fossiles ? réduire les pesticides de moitié est-il ambitieux ?) ; d'autres dépendent du contexte (allègements de cotisations).
 
@@ -16,7 +16,7 @@ Décisions du propriétaire (2026-12-26) :
 - **S'inspirer d'autres sites** pour la méthode, sans tenir leurs affirmations pour vraies, et sans jamais reprendre un chiffre de sondage.
 - **Une modale**, et non un texte qui apparaît dans la page (2026-12-27).
 - **Un déclencheur qui suit le design system** : le bouton à contour de la première maquette est écarté (2026-12-27).
-- **Une vraie infographie**, avec des illustrations et un mécanisme, et non un simple graphique en barres (2026-12-27). Le [modèle](blueprint-infographies.md) est refait.
+- **Une vraie infographie**, avec des illustrations et un mécanisme, et non un simple graphique en barres. Le style de la maquette est validé (2026-12-27), voir le [modèle](blueprint-infographies.md).
 - **Reformulations** : la 171 est acceptée. Les 172 et 173 sont refusées, leurs énoncés actuels restent.
 - La seconde relecture du lot pilote est faite par une personne extérieure.
 
@@ -47,7 +47,7 @@ Une information placée près d'une question peut orienter la réponse. Le choix
 
 Le tri du 2026-12-26 donne 60 questions où une explication aide, 18 où il manque surtout une définition, 6 claires et 4 à reformuler. Pour 74 questions, une infographie peut aider : règle actuelle et règle proposée (24), répartition (15), évolution (11), comparaison (9), étapes (9), échelle (6).
 
-**Une question publiée est dépassée** : « Les réductions automatiques de peine doivent être supprimées ». La loi n° 2021-1729 du 22 décembre 2021 a supprimé les crédits automatiques de réduction de peine pour les personnes écrouées depuis le 1er janvier 2023 ([ministère de la Justice](https://www.justice.gouv.fr/actualites/espace-presse/projet-loi-deric-dupond-moretti-definitivement-adopte), [code de procédure pénale, art. 721 et suivants](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006167533)). L'énoncé présuppose donc une règle qui ne vaut plus que pour les personnes écrouées avant cette date, ce que la grille de neutralité interdit. Elle doit être retirée ou réécrite sans attendre cette spec (décision 3).
+**Une question publiée est dépassée** : « Les réductions automatiques de peine doivent être supprimées ». La loi n° 2021-1729 du 22 décembre 2021 a supprimé les crédits automatiques de réduction de peine pour les personnes écrouées depuis le 1er janvier 2023 ([ministère de la Justice](https://www.justice.gouv.fr/actualites/espace-presse/projet-loi-deric-dupond-moretti-definitivement-adopte), [code de procédure pénale, art. 721 et suivants](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006167533)). L'énoncé présuppose donc une règle qui ne vaut plus que pour les personnes écrouées avant cette date, ce que la grille de neutralité interdit. Le propriétaire a décidé de la retirer (2026-12-27). Elle quitte la banque dès la v9 ; les positions relevées et les anciens liens sont gardés.
 
 ## Expérience
 
@@ -175,7 +175,7 @@ En tant que propriétaire, je remplace un énoncé ambigu sans attribuer à un c
 - **FR-015**: Une grille propre aux explications DOIT être publiée sur la page Méthodologie.
 - **FR-016**: Chaque explication DOIT être relue par une personne différente de son auteur, puis par une relecture qui se met à la place d'un partisan et d'un opposant. Pour le lot pilote, une personne extérieure au projet fait une relecture de plus.
 - **FR-017**: La vérification des données DOIT refuser une explication non relue, sans source, trop longue, déséquilibrée (FR-006) ou rattachée à une question inconnue.
-- **FR-018**: Le lot pilote DOIT compter les 14 questions de priorité 1 du tri. L'extension attend le bilan de SC-001 à SC-004.
+- **FR-018**: Le lot pilote DOIT compter les 13 questions de priorité 1 du tri encore publiées. L'extension attend le bilan de SC-001 à SC-004.
 
 #### Reformulation
 
@@ -218,5 +218,4 @@ En tant que propriétaire, je remplace un énoncé ambigu sans attribuer à un c
 
 ## Décisions attendues du propriétaire
 
-1. **Style des infographies** : à valider sur la maquette du 2026-12-27.
-2. **Question sur les réductions automatiques de peine** : la mettre en réserve est proposé. La réécrire (« Les détenus doivent pouvoir obtenir des réductions de peine… ») demanderait de relire les positions connues.
+Aucune avant le plan. Restent à fournir les réponses de ChatGPT, utiles sans être bloquantes, puis les testeurs et la relecture extérieure du lot pilote.

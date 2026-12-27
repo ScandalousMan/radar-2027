@@ -7,12 +7,13 @@ Relecture complète des 581 textes de l'interface (`src/i18n/messages/fr.json`),
 | Proposition acceptée | 95 |
 | Texte actuel gardé | 42 |
 | Écrit par le propriétaire | 21 |
-| Ajusté par l'agent, avec la raison | 14 |
-| En attente | 1 |
+| Ajusté par l'agent, avec la raison | 15 |
 
 « Ajusté » désigne un texte aligné sur la [charte de rédaction](../../docs/charte-redaction.md) après la réponse du propriétaire, ou corrigé parce qu'il serait inexact.
 
-**N° 104, à trancher.** La phrase demandée, « relue par au minimum 2 personnes différentes », ne correspond pas aux données : `data/corpus/contributors.yaml` indique que l'agent rédige et qu'une seule personne relit. Le texte publié aujourd'hui (« relue par une personne différente de celle qui l'a saisie ») laisse aussi croire que deux personnes interviennent, et le site ne mentionne nulle part l'aide d'une IA.
+**N° 104.** La phrase demandée parlait de deux relecteurs, ce qui ne correspond pas aux données. Le propriétaire a validé une phrase qui dit l'aide d'une IA (2026-12-27).
+
+**Dans la version de données qui suit la v9** : les textes 154 à 160 et la question 171, car une version publiée ne se modifie pas.
 
 **Avant publication** : les définitions du glossaire (161 à 170) sont comparées à leur source. La question 171 demande une relecture des positions (018, FR-019 et FR-020).
 
@@ -549,10 +550,10 @@ Relecture complète des 581 textes de l'interface (`src/i18n/messages/fr.json`),
 - Actuel : Chaque position publiée renvoie à au moins une source datée et à une citation retrouvée mot pour mot dans le texte de cette source.
 - Retenu : Chaque position s’appuie sur au moins une source datée. La citation affichée est copiée mot pour mot depuis cette source.
 
-**104** · `methodology.rules.review` · en attente
+**104** · `methodology.rules.review` · ajusté (validé par le propriétaire)
 
 - Actuel : Chaque position est relue par une personne différente de celle qui l’a saisie, et chaque question par une personne différente de celle qui l’a rédigée.
-- Retenu : texte actuel, jusqu’à la décision. Proposé : Les positions et les questions sont préparées avec l’aide d’une IA, puis relues avant publication.
+- Retenu : Les positions et les questions sont préparées avec l’aide d’une IA, puis relues avant publication.
 
 **105** · `methodology.rules.draft` · accepté
 

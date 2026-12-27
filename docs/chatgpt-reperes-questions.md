@@ -1,6 +1,6 @@
 # Recherche de sources avec ChatGPT : explications des questions
 
-Pour la spec [018](../specs/018-reperes-questions/spec.md), lot pilote de 14 questions. Le fichier des [positions de candidats](chatgpt-recherche-sources.md) garde son propre prompt.
+Pour la spec [018](../specs/018-reperes-questions/spec.md), lot pilote de 13 questions. Le fichier des [positions de candidats](chatgpt-recherche-sources.md) garde son propre prompt.
 
 ## Mode d'emploi
 
@@ -142,14 +142,6 @@ Ce que la mesure ne dit pas : La date à atteindre, les pays aidés et la part d
 ## Lot 3 : droit, santé, environnement, numérique
 
 ```text
-ID : justice-supprimer-reductions-automatiques
-Mesure : Les réductions automatiques de peine doivent être supprimées.
-Mots à expliquer avec une source officielle : réduction de peine.
-Faits à chercher :
-- Régime des réductions de peine en vigueur, avec la date d'entrée en application et les personnes concernées
-- Régime précédent des crédits de réduction de peine
-Ce que la mesure ne dit pas : Si les réductions accordées pour bonne conduite ou efforts de réinsertion seraient gardées.
-
 ID : international-primaute-loi-nationale-v2
 Mesure : La France doit pouvoir appliquer sa loi nationale lorsqu'elle entre en conflit avec une règle de l'Union européenne.
 Mots à expliquer avec une source officielle : primauté du droit européen.
@@ -182,5 +174,3 @@ Faits à chercher :
 - Règles actuelles sur l'usage des logiciels libres et l'hébergement des données des administrations françaises
 Ce que la mesure ne dit pas : Lequel des deux critères prime et ce que « en priorité » autorise comme exception.
 ```
-
-La question sur les réductions de peine repose sur une règle changée par la loi du 22 décembre 2021. La réponse de ChatGPT doit confirmer le régime actuel ; si la question est mise en réserve, retirer ce bloc.

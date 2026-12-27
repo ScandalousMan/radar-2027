@@ -4,13 +4,13 @@
 
 **Created**: 2026-12-24
 
-**Status**: Validée par le propriétaire le 2026-12-27, sauf le texte n° 104
+**Status**: Validée par le propriétaire le 2026-12-27
 
 **Input**: Premiers retours d'utilisateurs, transmis par le propriétaire le 2026-12-24 (résumés et anonymisés ci-dessous) : « Propose des approches de solutions, uniquement à la maille de spécification, en respectant le principe de neutralité. Si certains sujets sont moins faciles que d'autres, commencer par les plus simples. »
 
 Décisions du propriétaire (2026-12-26 et 2026-12-27) :
 
-- **Textes** : les 173 textes ont une décision, voir [textes.md](textes.md). Seul le n° 104 reste à trancher. L'agent choisit désormais les formulations, selon la [charte de rédaction](../../docs/charte-redaction.md).
+- **Textes** : les 173 textes ont une décision, voir [textes.md](textes.md). Le n° 104 dit désormais que les positions et les questions sont préparées avec l'aide d'une IA. L'agent choisit désormais les formulations, selon la [charte de rédaction](../../docs/charte-redaction.md).
 - **Termes définis** : rendu C, surligné.
 - **Neutre et sans avis** : option A. « Sans avis » rejoint le bouton qui passe la question, « Neutre » reste une réponse.
 - **Un seul classement** par questionnaire : le classement supplémentaire proposé dans la 017 est abandonné.
@@ -152,7 +152,7 @@ En tant que visiteur, je comprends chaque phrase du site à la première lecture
 #### Explication du calcul
 
 - **FR-001**: L'explication du choix des sujets DOIT être réécrite en deux phrases au plus, sans la tournure « ne peut pas obtenir un score global supérieur à ». Le texte proposé est dans [textes.md](textes.md) (`questionnaire.themes.explain`).
-- **FR-002**: La page de résultats DOIT expliquer la même règle avec le même vocabulaire et donner le sens de 0, 50 et 100 %. Phrase proposée : « 100 % : vous répondez comme lui à toutes les questions. 50 % : vous êtes autant en désaccord qu'en accord. »
+- **FR-002**: La page de résultats DOIT expliquer la même règle avec le même vocabulaire et donner le sens de 0, 50 et 100 %. Phrase retenue : « À 100 %, vous répondez comme lui à toutes les questions. À 50 %, vos accords et vos désaccords s'équilibrent. À 0 %, vos réponses sont toutes opposées. »
 - **FR-003**: Ces textes DOIVENT rester exacts au regard de la page Méthodologie, qui garde la formule complète.
 
 #### Réponse neutre et absence d'avis
@@ -164,7 +164,7 @@ En tant que visiteur, je comprends chaque phrase du site à la première lecture
 #### Glossaire, second lot
 
 - **FR-007**: L'agent DOIT dresser l'inventaire des termes techniques des énoncés de la version courante. Chaque terme est défini, ou écarté avec un motif.
-- **FR-008**: Le lot DOIT traiter au moins : prestations sociales non contributives, référendum sur un texte de loi, cotisations sociales et leurs allègements, prélèvements obligatoires, impôts de production, bénéfices exceptionnels, retraite par capitalisation, revenu national brut, EPR2, petits réacteurs modulaires, marché européen de l'électricité, commandement intégré de l'OTAN, métiers en tension, réductions automatiques de peine, concession autoroutière, agences et opérateurs de l'État.
+- **FR-008**: Le lot DOIT traiter au moins : prestations sociales non contributives, référendum sur un texte de loi, cotisations sociales et leurs allègements, prélèvements obligatoires, impôts de production, bénéfices exceptionnels, retraite par capitalisation, revenu national brut, EPR2, petits réacteurs modulaires, marché européen de l'électricité, commandement intégré de l'OTAN, métiers en tension, concession autoroutière, agences et opérateurs de l'État.
 - **FR-009**: Chaque définition DOIT respecter les règles de 009 (FR-013 à FR-015) : factuelle, 280 caractères au plus, source institutionnelle ouverte et vérifiée, relecture avant publication. Une définition NE DOIT PAS dire si une mesure est ambitieuse, coûteuse ou efficace.
 
 - **FR-009a**: Un terme défini DOIT être surligné et souligné d'un trait plein, de la même façon partout où il s'ouvre. Le trait reste visible sans la couleur. Le fond et le trait DOIVENT garder un contraste suffisant en thèmes clair et sombre. Le surlignage NE DOIT signaler rien d'autre dans un énoncé. Le terme DOIT garder ses comportements actuels (toucher, clavier, survol, lecteur d'écran).
@@ -180,7 +180,7 @@ En tant que visiteur, je comprends chaque phrase du site à la première lecture
 
 #### Choix du mode
 
-- **FR-010**: L'écran du mode DOIT afficher, pour chaque mode, le nombre médian de candidats classés pour une personne qui répond à tout, calculé sur la version courante.
+- **FR-010**: L'écran du mode DOIT afficher, pour chaque mode, le nombre de candidats classés pour une personne qui répond à tout, avec les sujets clés qu'elle vient de choisir et la version courante. Ce nombre remplace la médiane prévue d'abord : il est exact pour elle (plan, R5).
 - **FR-011**: Le texte NE DOIT nommer aucun candidat, ni présenter un mode comme meilleur que l'autre.
 
 ### Key Entities
@@ -206,8 +206,8 @@ En tant que visiteur, je comprends chaque phrase du site à la première lecture
 - **SC-003**: 100 % des termes de l'inventaire sont définis ou écartés avec un motif ; les deux termes cités par les utilisateurs sont définis.
 - **SC-004**: 100 % des liens de test des versions publiées donnent les mêmes scores et les mêmes rangs qu'avant.
 - **SC-006**: Sur un énoncé avec un terme défini, au moins 4 personnes sur 5 disent, sans aide, que l'on peut l'ouvrir.
-- **SC-007**: 100 % des textes retenus dans [textes.md](textes.md) sont en ligne, et aucune tournure interdite par la charte ne reste dans les textes d'interface.
-- **SC-005**: Les nombres affichés sur l'écran du mode sont égaux à ceux du rapport de couverture de la version.
+- **SC-007**: 100 % des textes retenus dans [textes.md](textes.md) sont en ligne : l'interface et le glossaire avec cette spec, les règles de neutralité, les niveaux de preuve et la question 171 avec la version de données qui suit la v9. Aucune tournure interdite par la charte ne reste dans les textes d'interface.
+- **SC-005**: Les nombres affichés sur l'écran du mode sont égaux à ceux du rapport de couverture de la version, pour chaque combinaison de trois sujets.
 
 ## Assumptions
 
@@ -215,6 +215,6 @@ En tant que visiteur, je comprends chaque phrase du site à la première lecture
 - Les définitions entrent dans une pull request de données, distincte de celle des textes.
 - L'effet de FR-004 sur de vrais répondants n'est pas mesurable par le site : les réponses ne sont jamais envoyées. Il se vérifie par le test avec cinq personnes.
 
-## Décision attendue du propriétaire
+## Décisions attendues du propriétaire
 
-**Texte n° 104, qui relit les positions.** La phrase demandée parle de deux relecteurs. Les données indiquent un agent qui rédige et une personne qui relit. Proposition : « Les positions et les questions sont préparées avec l'aide d'une IA, puis relues avant publication. » Cette décision ne bloque pas le plan.
+Aucune. La suite est décrite dans [plan.md](plan.md).
