@@ -79,3 +79,26 @@ Hors du périmètre de T010, mais lié à FR-003 (`results.header.scale`, texte 
 - `results.header.scale` : corrigé, « sur vos sujets clés » est ajouté pour 0 %. Le score global vaut 0 exactement quand toutes les réponses sur les sujets clés sont opposées.
 - `privacy.intro` (n° 141) : corrigé, la mesure des étapes et « agrégées » sont rétablies. Les tableaux ci-dessus décrivent l'état avant cette correction.
 - Les autres écarts sont mineurs et portent sur des textes acceptés ou écrits par le propriétaire. Ils restent en l'état et lui sont signalés.
+
+## T032 et T033 : les quatre lots réunis (2026-12-27)
+
+Fusion locale des lots A, B, C et D, sur la v8 :
+
+| Contrôle | Résultat |
+|---|---|
+| Lint, types, `data:validate`, `data:glossary --check`, `check:wording` | sans erreur |
+| Tests unitaires, dont le rejeu des liens et les 816 combinaisons de trois sujets | 1 861 réussis, 1 ignoré |
+| Stories, en clair et en sombre | 510 réussies |
+| Parcours | 202 réussis, 3 ignorés |
+
+| Scénario de `quickstart.md` | Comment | Résultat |
+|---|---|---|
+| 1. Sujets | captures sur les données réelles | conforme |
+| 2. Mode | captures ; parcours qui change un sujet | conforme |
+| 3. Première question | captures ; parcours | conforme |
+| 4. Terme défini | parcours au toucher et au clavier ; captures de Storybook d'un terme coupé à 320 px | conforme |
+| 5. Reprise | parcours avec un questionnaire enregistré avant le changement | conforme |
+| 6. Résultats | captures | conforme |
+| 7. Confidentialité | tableau T008 ; captures | conforme après correction du n° 141 |
+
+Captures à 320 et 1 280 px, en clair et en sombre : aucun défilement horizontal. Non vérifiés : Firefox, téléphone réel, lecteur d'écran.

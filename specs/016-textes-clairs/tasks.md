@@ -129,8 +129,8 @@
 
 ## Phase 8: Polish
 
-- [ ] T032 Réunir les branches A, B, C et D dans une branche locale de contrôle, puis lancer tous les contrôles de `quickstart.md`, parcours compris.
-- [ ] T033 Parcourir les sept scénarios de `quickstart.md` à l'écran, en clair et en sombre, à 320 px et en bureau. Consigner le résultat dans `specs/016-textes-clairs/controles.md`.
+- [X] T032 Réunir les branches A, B, C et D dans une branche locale de contrôle, puis lancer tous les contrôles de `quickstart.md`, parcours compris.
+- [X] T033 Parcourir les sept scénarios de `quickstart.md` à l'écran, en clair et en sombre, à 320 px et en bureau. Consigner le résultat dans `specs/016-textes-clairs/controles.md`.
 - [ ] T034 Test avec cinq personnes, par le propriétaire : SC-001, SC-002 et SC-006.
 
 ## Dependencies & Execution Order
