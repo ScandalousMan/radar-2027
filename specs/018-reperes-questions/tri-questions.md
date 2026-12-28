@@ -4,7 +4,12 @@ Fait le 2026-12-26 par un sous-agent, à partir des énoncés et du glossaire, s
 
 Classes : claire, terme (mot à définir), contexte (explication utile), reformuler. Priorité 1 : lot pilote.
 
-Classes : contexte 60, terme 18, claire 6, reformuler 4. Infographies : avant-apres 24, repartition 15, aucune 14, evolution 11, comparaison 9, etapes 9, echelle 6.
+Mis à jour le 2026-12-28 :
+
+- la question sur le champ du référendum est remplacée par `democratie-referendum-tous-sujets`, qui passe de « reformuler » à « contexte » ;
+- trois questions entrées avec la v9 ne sont pas encore triées, et le seront avant l'extension : `defense-budget-armees-3-pib`, `fiscalite-baisse-cotisations-salaries` et `societe-demander-aide-a-mourir`, qui remplace `societe-aide-active-a-mourir`.
+
+Classes : contexte 61, terme 18, claire 6, reformuler 3. Infographies : avant-apres 24, repartition 15, aucune 14, evolution 11, comparaison 9, etapes 9, echelle 6.
 
 ## Lot pilote
 
@@ -20,17 +25,18 @@ L'usage des pesticides de synthèse doit être réduit de moitié d'ici 2030.
 - D'accord : Protéger la santé, l'eau et la biodiversité, avec une échéance assez proche pour accélérer le changement des pratiques.
 - À chercher : Évolution annuelle de l'usage des produits phytosanitaires en France, usages agricoles, selon l'indicateur officiel national ; Objectif public de réduction en vigueur : échéance, année de référence et indicateur ; Évolution des quantités de substances actives vendues en France, avec la part des produits de synthèse.
 
-### `democratie-champ-referendum-inchange`
+### `democratie-referendum-tous-sujets`
 
-Le référendum sur un texte de loi doit rester limité à ses sujets actuels (notamment institutions, politique économique, sociale ou environnementale), sans être étendu à tous les domaines de la loi.
+**Remplace `democratie-champ-referendum-inchange` le 2026-12-28 ([relecture](../../data/relectures/2026-12-28-referendum-tous-sujets.md)). Le sens s'inverse : les deux avis ont été échangés. La question paraît avec la v10 ; la v9 en ligne garde l'ancienne, sans explication.**
 
-- Tri : reformuler. Infographie : avant-apres.
-- Difficulté : L'énoncé est long, demande de garder une limite et de refuser son extension, et suppose de connaître la Constitution.
-- À définir : référendum législatif (article 11).
-- Non précisé : Les sujets qui seraient ajoutés en cas d'extension.
-- Pas d'accord : Permettre aux citoyens de trancher directement sur tous les sujets que le Parlement peut traiter.
-- D'accord : Garder un cadre précis au référendum, pour que les sujets sensibles soient débattus et amendés au Parlement.
-- À chercher : Sujets ouverts au référendum par l'article 11 de la Constitution, texte en vigueur ; Liste des référendums nationaux depuis 1958, avec leur objet et l'article utilisé.
+Un référendum doit pouvoir porter sur n'importe quel sujet qui relève de la loi, y compris ceux qui en sont exclus aujourd'hui.
+
+- Tri : contexte. Infographie : avant-apres.
+- Difficulté : L'énoncé ne dit pas quels sujets sont ouverts au référendum aujourd'hui, ni lesquels en sont exclus.
+- Non précisé : Qui déclencherait le référendum (le président, le Parlement ou les citoyens) et les contrôles avant le vote.
+- Pas d'accord : Garder un cadre précis au référendum, pour que les sujets sensibles soient débattus et amendés au Parlement.
+- D'accord : Permettre aux citoyens de trancher directement sur tous les sujets que le Parlement peut traiter.
+- À chercher : Sujets ouverts au référendum par l'article 11 de la Constitution, texte en vigueur ; Exemples de sujets de loi qui en sont exclus, avec une source officielle ; Liste des référendums nationaux depuis 1958, avec leur objet et l'article utilisé.
 
 ### `economie-baisse-depense-publique`
 

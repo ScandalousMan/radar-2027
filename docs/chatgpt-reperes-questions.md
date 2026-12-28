@@ -11,6 +11,8 @@ Pour la spec [018](../specs/018-reperes-questions/spec.md), lot pilote de 13 que
 
 Si un seul lot est possible, commencer par le lot 1 : il contient les questions citées par les utilisateurs.
 
+Le lot 1 a changé le 2026-12-28 : la question sur le référendum a un nouvel énoncé, de sens inverse. Dans une réponse obtenue avant cette date, les parties B et C de cette question sont à échanger.
+
 ## Prompt commun
 
 ```text
@@ -84,13 +86,13 @@ Faits à chercher :
 - Évaluations publiques de l'effet des allègements sur l'emploi et les salaires
 Ce que la mesure ne dit pas : L'ampleur de la baisse, les salaires visés et l'usage des sommes récupérées.
 
-ID : democratie-champ-referendum-inchange
-Mesure : Le référendum sur un texte de loi doit rester limité à ses sujets actuels (notamment institutions, politique économique, sociale ou environnementale), sans être étendu à tous les domaines de la loi.
-Mots à expliquer avec une source officielle : référendum législatif (article 11).
+ID : democratie-referendum-tous-sujets
+Mesure : Un référendum doit pouvoir porter sur n'importe quel sujet qui relève de la loi, y compris ceux qui en sont exclus aujourd'hui.
 Faits à chercher :
 - Sujets ouverts au référendum par l'article 11 de la Constitution, texte en vigueur
+- Exemples de sujets de loi qui en sont exclus
 - Liste des référendums nationaux depuis 1958, avec leur objet et l'article utilisé
-Ce que la mesure ne dit pas : Les sujets qui seraient ajoutés en cas d'extension.
+Ce que la mesure ne dit pas : Qui déclencherait le référendum (le président, le Parlement ou les citoyens) et les contrôles avant le vote.
 
 ID : immigration-prestations-duree-residence
 Mesure : L'accès des étrangers aux prestations sociales non contributives doit être soumis à cinq ans de résidence.

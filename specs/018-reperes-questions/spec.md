@@ -45,7 +45,7 @@ Une information placée près d'une question peut orienter la réponse. Le choix
 
 ## Tri des 88 questions
 
-Le tri du 2026-12-26 donne 60 questions où une explication aide, 18 où il manque surtout une définition, 6 claires et 4 à reformuler. Pour 74 questions, une infographie peut aider : règle actuelle et règle proposée (24), répartition (15), évolution (11), comparaison (9), étapes (9), échelle (6).
+Le tri du 2026-12-26 donne 60 questions où une explication aide, 18 où il manque surtout une définition, 6 claires et 4 à reformuler. Depuis, la question sur le champ du référendum a été reformulée (2026-12-28) et rejoint les 60 premières. Pour 74 questions, une infographie peut aider : règle actuelle et règle proposée (24), répartition (15), évolution (11), comparaison (9), étapes (9), échelle (6).
 
 **Une question publiée est dépassée** : « Les réductions automatiques de peine doivent être supprimées ». La loi n° 2021-1729 du 22 décembre 2021 a supprimé les crédits automatiques de réduction de peine pour les personnes écrouées depuis le 1er janvier 2023 ([ministère de la Justice](https://www.justice.gouv.fr/actualites/espace-presse/projet-loi-deric-dupond-moretti-definitivement-adopte), [code de procédure pénale, art. 721 et suivants](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006167533)). L'énoncé présuppose donc une règle qui ne vaut plus que pour les personnes écrouées avant cette date, ce que la grille de neutralité interdit. Le propriétaire a décidé de la retirer (2026-12-27). Elle quittera la banque avec la v9, publiée après la 016 et la 017 ; d'ici là, elle reste en ligne. Les positions relevées et les anciens liens sont gardés.
 
@@ -213,6 +213,7 @@ En tant que propriétaire, je remplace un énoncé ambigu sans attribuer à un c
 
 - La 016, la 017 et la v9 sont livrées avant. La 016 apporte le second lot du glossaire, le rendu des termes et le libellé pour passer une question.
 - Les explications suivent le chemin du glossaire : pull request de données distincte, publication sans nouvelle version. Une reformulation demande une nouvelle version.
+- `democratie-referendum-tous-sujets` fait partie du lot pilote. Elle paraît avec la v10 : le pilote montre donc 12 explications sur la v9, puis 13. L'ancienne question sur le champ du référendum n'a pas d'explication, car son sens est inverse.
 - Les phrases « d'accord » et « pas d'accord » du tri sont des hypothèses, pas des contenus publiables.
 - Le propriétaire recrute les testeurs et la personne extérieure.
 
