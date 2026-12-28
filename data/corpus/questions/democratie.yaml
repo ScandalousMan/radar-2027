@@ -316,13 +316,14 @@
 # Texte v4 (revue adverse n° 1) : Le référendum doit rester limité aux sujets actuels : institutions, réformes économiques, sociales ou environnementales, services publics et certains traités.
 # Revue corrective (2026-11-11) : data/relectures/2026-11-11-revue-corrective.md
 # Texte v5 (revue adverse n° 2) : Le référendum sur un projet de loi doit rester limité aux sujets prévus aujourd'hui, sans être étendu à tous les domaines de la loi, comme la justice pénale ou les sujets de société.
+# Retirée le 2026-12-28 : énoncé long, qui demandait à la fois de garder une limite et de refuser son extension. Remplacée par democratie-referendum-tous-sujets. Les positions relevées sont gardées.
 - id: democratie-champ-referendum-inchange
   text: "Le référendum sur un texte de loi doit rester limité à ses sujets actuels (notamment institutions, politique économique, sociale ou environnementale), sans être étendu à tous les domaines de la loi."
   themes:
     - democratie
   subject: democratie-champ-referendum-inchange
   polarity: "-"
-  status: active
+  status: retired
   author: claude
   reviewer: adrien
   reviewedAt: 2026-11-11
@@ -333,6 +334,24 @@
     single-claim: true
     both-ends-defensible: true
   introducedIn: 1
+# Remplace democratie-champ-referendum-inchange (texte 171 de la spec 016, accepté par adrien le 2026-12-27) : énoncé plus court, sans limite à garder ni double refus. Le sens s'inverse, d'où la polarité +.
+# Détail : data/relectures/2026-12-28-referendum-tous-sujets.md
+- id: democratie-referendum-tous-sujets
+  text: "Un référendum doit pouvoir porter sur n'importe quel sujet qui relève de la loi, y compris ceux qui en sont exclus aujourd'hui."
+  themes:
+    - democratie
+  subject: democratie-referendum-tous-sujets
+  polarity: "+"
+  status: active
+  author: claude
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  neutralityChecklist:
+    no-loaded-term: true
+    no-presupposition: true
+    no-person-or-party: true
+    single-claim: true
+    both-ends-defensible: true
 # Retiré par la revue corrective du 2026-11-11 : democratie-cours-criminelles-sans-jury (REJECT_OFF_AXIS, voir data/relectures/2026-11-11-revue-corrective.md).
 # Il remplaçait democratie-quorum-referendum (retiré par la revue n° 2).
 # Texte retiré : Les crimes punis de 15 ou 20 ans de réclusion doivent continuer à être jugés par des magistrats sans jury populaire, dans les cours criminelles départementales.

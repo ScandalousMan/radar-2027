@@ -11,9 +11,9 @@
     "7": 12,
     "8": 4,
     "9": 8,
-    "10": 15,
+    "10": 16,
     "11": 12,
-    "12": 11,
+    "12": 10,
     "13": 12,
     "14": 9,
     "15": 7,
@@ -24,22 +24,22 @@
       "id": "anasse-kazib",
       "known": 41,
       "review": 0,
-      "exhausted": 55,
-      "open": 3
+      "exhausted": 54,
+      "open": 4
     },
     {
       "id": "nathalie-arthaud",
       "known": 41,
       "review": 0,
-      "exhausted": 57,
-      "open": 1
+      "exhausted": 56,
+      "open": 2
     },
     {
       "id": "delphine-batho",
       "known": 43,
       "review": 0,
-      "exhausted": 52,
-      "open": 4
+      "exhausted": 51,
+      "open": 5
     },
     {
       "id": "dominique-de-villepin",
@@ -73,8 +73,8 @@
       "id": "raphael-glucksmann",
       "known": 61,
       "review": 0,
-      "exhausted": 33,
-      "open": 5
+      "exhausted": 32,
+      "open": 6
     },
     {
       "id": "bruno-retailleau",
@@ -84,18 +84,18 @@
       "open": 6
     },
     {
+      "id": "gabriel-attal",
+      "known": 64,
+      "review": 0,
+      "exhausted": 34,
+      "open": 1
+    },
+    {
       "id": "florian-philippot",
       "known": 65,
       "review": 0,
       "exhausted": 33,
       "open": 1
-    },
-    {
-      "id": "gabriel-attal",
-      "known": 65,
-      "review": 0,
-      "exhausted": 34,
-      "open": 0
     },
     {
       "id": "david-lisnard",
@@ -113,10 +113,10 @@
     },
     {
       "id": "fabien-roussel",
-      "known": 73,
+      "known": 72,
       "review": 0,
       "exhausted": 22,
-      "open": 4
+      "open": 5
     },
     {
       "id": "nicolas-dupont-aignan",
@@ -206,14 +206,6 @@
       "open": 1
     },
     {
-      "id": "democratie-champ-referendum-inchange",
-      "theme": "democratie",
-      "coverage": 12,
-      "review": 0,
-      "exhausted": 4,
-      "open": 1
-    },
-    {
       "id": "democratie-referendum-exceptionnel",
       "theme": "democratie",
       "coverage": 15,
@@ -236,6 +228,14 @@
       "review": 0,
       "exhausted": 10,
       "open": 0
+    },
+    {
+      "id": "democratie-referendum-tous-sujets",
+      "theme": "democratie",
+      "coverage": 10,
+      "review": 0,
+      "exhausted": 0,
+      "open": 7
     },
     {
       "id": "economie-accords-libre-echange",
@@ -1648,95 +1648,6 @@
       "state": "known"
     },
     {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "anasse-kazib",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-anasse-kazib-lot-1"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "bruno-retailleau",
-      "state": "known"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "david-lisnard",
-      "state": "known"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "delphine-batho",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-delphine-batho-lot-1"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "dominique-de-villepin",
-      "state": "known"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "edouard-philippe",
-      "state": "known"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "eric-zemmour",
-      "state": "open"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "fabien-roussel",
-      "state": "known"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "florian-philippot",
-      "state": "known"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "francois-asselineau",
-      "state": "known"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "gabriel-attal",
-      "state": "known"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "jean-luc-melenchon",
-      "state": "known"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "juan-branco",
-      "state": "known"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "marine-le-pen",
-      "state": "known"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "nathalie-arthaud",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-nathalie-arthaud-lot-1"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "nicolas-dupont-aignan",
-      "state": "known"
-    },
-    {
-      "question": "democratie-champ-referendum-inchange",
-      "candidate": "raphael-glucksmann",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
-    },
-    {
       "question": "democratie-referendum-exceptionnel",
       "candidate": "anasse-kazib",
       "state": "exhausted",
@@ -2006,6 +1917,91 @@
       "candidate": "raphael-glucksmann",
       "state": "exhausted",
       "journal": "2026-12-06-coeur-raphael-glucksmann-lot-2"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "anasse-kazib",
+      "state": "open"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "bruno-retailleau",
+      "state": "known"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "david-lisnard",
+      "state": "known"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "delphine-batho",
+      "state": "open"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "dominique-de-villepin",
+      "state": "known"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "edouard-philippe",
+      "state": "known"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "eric-zemmour",
+      "state": "open"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "fabien-roussel",
+      "state": "open"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "florian-philippot",
+      "state": "known"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "francois-asselineau",
+      "state": "known"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "gabriel-attal",
+      "state": "open"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "jean-luc-melenchon",
+      "state": "known"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "juan-branco",
+      "state": "known"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "marine-le-pen",
+      "state": "known"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "nathalie-arthaud",
+      "state": "open"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "nicolas-dupont-aignan",
+      "state": "known"
+    },
+    {
+      "question": "democratie-referendum-tous-sujets",
+      "candidate": "raphael-glucksmann",
+      "state": "open"
     },
     {
       "question": "economie-accords-libre-echange",
@@ -9927,6 +9923,13 @@
   "missions": [
     {
       "candidate": "anasse-kazib",
+      "theme": "democratie",
+      "questions": [
+        "democratie-referendum-tous-sujets"
+      ]
+    },
+    {
+      "candidate": "anasse-kazib",
       "theme": "international",
       "questions": [
         "international-quitter-commandement-otan"
@@ -9948,9 +9951,23 @@
     },
     {
       "candidate": "nathalie-arthaud",
+      "theme": "democratie",
+      "questions": [
+        "democratie-referendum-tous-sujets"
+      ]
+    },
+    {
+      "candidate": "nathalie-arthaud",
       "theme": "fiscalite",
       "questions": [
         "fiscalite-supprimer-impots-production"
+      ]
+    },
+    {
+      "candidate": "delphine-batho",
+      "theme": "democratie",
+      "questions": [
+        "democratie-referendum-tous-sujets"
       ]
     },
     {
@@ -10097,6 +10114,13 @@
     },
     {
       "candidate": "raphael-glucksmann",
+      "theme": "democratie",
+      "questions": [
+        "democratie-referendum-tous-sujets"
+      ]
+    },
+    {
+      "candidate": "raphael-glucksmann",
       "theme": "economie",
       "questions": [
         "economie-participations-etat-industrie"
@@ -10160,6 +10184,13 @@
       ]
     },
     {
+      "candidate": "gabriel-attal",
+      "theme": "democratie",
+      "questions": [
+        "democratie-referendum-tous-sujets"
+      ]
+    },
+    {
       "candidate": "florian-philippot",
       "theme": "environnement",
       "questions": [
@@ -10219,7 +10250,7 @@
       "candidate": "eric-zemmour",
       "theme": "democratie",
       "questions": [
-        "democratie-champ-referendum-inchange"
+        "democratie-referendum-tous-sujets"
       ]
     },
     {
@@ -10248,6 +10279,13 @@
       "theme": "agriculture",
       "questions": [
         "agriculture-retenues-eau-irrigation"
+      ]
+    },
+    {
+      "candidate": "fabien-roussel",
+      "theme": "democratie",
+      "questions": [
+        "democratie-referendum-tous-sujets"
       ]
     },
     {
