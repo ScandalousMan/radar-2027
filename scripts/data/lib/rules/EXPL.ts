@@ -3,7 +3,7 @@
 // Le contenu est contrôlé aussi sur un brouillon ; les relectures et la grille remplie ne sont
 // exigées que d'une explication à publier. Sans cache des documents, les extraits sont signalés
 // non vérifiés. Un avis affaibli ou un chiffre exact mais trompeur relève des relecteurs.
-import { COMPARISON_COUNTRIES, countFigures, countWords, EXPLANATION_LIMITS, ILLUSTRATION_NAMES, sceneFigures, SKIP_REMINDER_WORDS } from '@/core/dataset';
+import { COMPARISON_COUNTRIES, convertUnit, countFigures, countWords, EXPLANATION_LIMITS, figureLimit, ILLUSTRATION_NAMES, sceneFigures, SKIP_REMINDER_WORDS } from '@/core/dataset';
 import { WORDING_RULES } from '@/i18n/wording';
 import { allQuestions, allSources } from '../corpus';
 import { buildPublishedExplanations, EXPLANATIONS_FILE_NAME, isPublishable, parsePublishedExplanations, requiredRoles, sameExplanationsContent } from '../explanations';
@@ -256,10 +256,11 @@ function checkInfographic(e: ExplanationEntry, { error }: Report): void {
   if (!i.scope.trim()) error('infographie sans périmètre');
   if (!i.textEquivalent?.trim()) error('équivalent texte absent');
   const figures = countFigures(i);
-  if (figures > EXPLANATION_LIMITS.figures) error(`${figures} chiffres dans l’infographie (au plus ${EXPLANATION_LIMITS.figures})`);
+  if (figures > figureLimit(i)) error(`${figures} chiffres dans l’infographie (au plus ${figureLimit(i)})`);
   for (const object of new Set(sceneObjects(i))) if (!(ILLUSTRATION_NAMES as readonly string[]).includes(object)) error(`objet absent de la bibliothèque : ${object}`);
 
   for (const s of i.scenes) {
+    checkProportions(s, error);
     if (s.form === 'evolution') {
       const years = s.dates.map((d) => d.year);
       if (!i.period) error('évolution sans période justifiée');
@@ -267,6 +268,24 @@ function checkInfographic(e: ExplanationEntry, { error }: Report): void {
       if (years.some((y, n) => n > 0 && y <= years[n - 1]!)) error('dates de l’évolution dans le désordre');
     }
     if (s.form === 'quantites' && s.groups.some((g) => g.country !== undefined)) checkCountries(s.groups.map((g) => g.country), i.missingCountries ?? [], error);
+  }
+}
+
+/** Rubans, pages et objets sont dessinés à partir des valeurs : elles doivent se comparer entre elles. */
+function checkProportions(s: InfographicEntry['scenes'][number], error: Report['error']): void {
+  if (s.form === 'flux' && new Set(s.origins.map((o) => o.value.unit)).size > 1) error('flux : origines en unités différentes');
+  if (s.form === 'parcours') {
+    for (const { value, unit } of [...s.lines.map((l) => l.current), s.proposed]) {
+      const placed = convertUnit(value, unit, s.scale.unit);
+      if (placed === null) error(`parcours : ${value} ${unit} ne se place pas sur une échelle en ${s.scale.unit}`);
+      else if (placed > s.scale.max) error(`parcours : ${value} ${unit} dépasse l’échelle (${s.scale.max} ${s.scale.unit})`);
+    }
+  }
+  if (s.form === 'quantites') {
+    const foreign = s.groups.find((g) => g.value.unit !== s.objectValue.unit);
+    if (foreign) return error(`quantités : un objet vaut ${s.objectValue.value} ${s.objectValue.unit}, un groupe est en ${foreign.value.unit}`);
+    const objects = Math.ceil(Math.max(...s.groups.map((g) => g.value.value)) / s.objectValue.value);
+    if (objects > EXPLANATION_LIMITS.objects) error(`quantités : ${objects} objets à dessiner (au plus ${EXPLANATION_LIMITS.objects})`);
   }
 }
 

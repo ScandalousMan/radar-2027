@@ -13,8 +13,12 @@ export const EXPLANATION_LIMITS = {
   opinionWords: 25,
   /** Le plus long des deux avis fait au plus ce nombre de fois le plus court. */
   opinionRatio: 1.4,
-  /** Chiffres affichés dans l'ensemble des scènes. */
+  /** Chiffres affichés dans l'ensemble des scènes ; une comparaison de pays en montre un par pays. */
   figures: 5,
+  /** Groupes d'une scène `quantites`, hors comparaison de pays. */
+  groups: 4,
+  /** Objets dessinés pour un groupe : au-delà, plus personne ne les compte. */
+  objects: 30,
 } as const;
 
 /** Mots de `ui.explanation.skip` : « Si votre réponse en dépend, vous pouvez passer la question. » */
@@ -92,7 +96,13 @@ export function sceneSchema<V extends z.ZodType, O extends z.ZodType, C extends 
       object,
       /** Ce que représente un objet dessiné (« une pièce représente environ 4 € »). */
       objectValue: plain,
-      groups: z.array(z.strictObject({ label: Text, value, country: country.optional() })).min(2).max(4),
+      groups: z
+        .array(z.strictObject({ label: Text, value, country: country.optional() }))
+        .min(2)
+        .max(COMPARISON_COUNTRIES.length)
+        .refine((groups) => groups.length <= EXPLANATION_LIMITS.groups || groups.every((g) => g.country !== undefined), {
+          message: `plus de ${EXPLANATION_LIMITS.groups} groupes hors comparaison de pays`,
+        }),
     }),
     z.strictObject({
       form: z.literal('evolution'),
@@ -211,6 +221,23 @@ export function countFigures(infographic: { scenes: readonly SceneOf<unknown>[] 
   return infographic.scenes.reduce((n, s) => n + sceneFigures(s).length + (s.form === 'parcours' ? 1 : 0), 0);
 }
 
+/** Chiffres permis : cinq, ou un par pays quand une comparaison de pays en montre davantage. */
+export function figureLimit(infographic: { scenes: readonly { form: string; groups?: readonly { country?: unknown }[] }[] }): number {
+  const countries = infographic.scenes.map((s) => s.groups?.filter((g) => g.country !== undefined).length ?? 0);
+  return Math.max(EXPLANATION_LIMITS.figures, ...countries);
+}
+
+/** Durées en mois ; une année compte 365,25 jours. */
+const MONTHS: Record<string, number> = { an: 12, année: 12, mois: 1, semaine: 84 / 365.25, jour: 12 / 365.25 };
+
+/** `value` exprimée dans l'unité `to`, ou `null` si les deux unités n'ont pas de rapport connu. */
+export function convertUnit(value: number, from: string, to: string): number | null {
+  const months = (unit: string) => MONTHS[unit] ?? MONTHS[unit.replace(/s$/, '')];
+  if (from === to) return value;
+  const [a, b] = [months(from), months(to)];
+  return a === undefined || b === undefined ? null : (value * a) / b;
+}
+
 type Cited = { source?: string };
 type FigureLike = Cited & { computed?: { terms: Cited[] } };
 type ExplanationLike = {
@@ -227,4 +254,15 @@ export function citedSources(e: ExplanationLike): (string | undefined)[] {
   const figures = e.infographic?.scenes.flatMap((s) => sceneFigures(s)).flatMap((f) => (f.computed ? f.computed.terms : [f])) ?? [];
   const opinions = [e.disagree, e.agree].flatMap((o) => [...o.sources, ...(o.facts ?? [])]);
   return [...(e.situation ? [e.situation] : []), ...figures, ...opinions, ...e.agreed, ...e.debated].map((c) => c.source);
+}
+
+/** Documents cités par les chiffres d'une infographie, chacun une fois, avec ses pages dans l'ordre. */
+export function citedInfographicSources(infographic: PublishedInfographic): { source: string; pages: string[] }[] {
+  const out = new Map<string, string[]>();
+  const terms = infographic.scenes.flatMap((s) => sceneFigures<ExplanationFigure>(s)).flatMap((f) => ('computed' in f ? f.computed.terms : [f]));
+  for (const { source, page } of terms) {
+    const pages = out.get(source) ?? [];
+    out.set(source, page === undefined || pages.includes(page) ? pages : [...pages, page]);
+  }
+  return [...out].map(([source, pages]) => ({ source, pages }));
 }

@@ -36,6 +36,15 @@
   --color-series-2: #cd6aaf;     /* rose mauve */
   --color-series-3: #6f3f22;     /* brun */
   --color-series-4: #7d4ad3;     /* violet */
+  /* Illustrations et infographies (018) : attribuées à des objets, jamais à un avis ni à un parti ;
+     l'étiquette voisine dit tout ce que dit la couleur. Fonds clairs `soft` : texte courant par-dessus. */
+  --color-illus-1: #283380;      /* indigo */
+  --color-illus-2: #0f766e;      /* sarcelle */
+  --color-illus-3: #6f3f22;      /* brun */
+  --color-illus-4: #a87b1a;      /* or */
+  --color-illus-1-soft: #e3e6f6;
+  --color-illus-2-soft: #dcf3ef;
+  --color-illus-3-soft: #f1e5dc;
   --color-transparent: transparent;
   --color-current: currentColor;
 
@@ -149,6 +158,13 @@
   --color-series-2: #e45cbe;     /* rose mauve */
   --color-series-3: #8d6c5a;     /* brun */
   --color-series-4: #8250da;     /* violet */
+  --color-illus-1: #8ea5fd;
+  --color-illus-2: #2dd4bf;
+  --color-illus-3: #c08a6c;
+  --color-illus-4: #e0b650;
+  --color-illus-1-soft: #262c4d;
+  --color-illus-2-soft: #15403c;
+  --color-illus-3-soft: #3d2c22;
   --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.4);
   --shadow-md: 0 4px 12px -2px rgb(0 0 0 / 0.5);
 }

@@ -13,6 +13,8 @@ export * from './DefinedTerm';
 export * from './EvidenceBadge';
 export * from './ExemplarityPanel';
 export * from './FairnessPrompt';
+export * from './Illustration';
+export * from './Infographic';
 export * from './InsufficientList';
 export * from './LikertChoice';
 export * from './ModeChoice';

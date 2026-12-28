@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { countFigures, countWords, ExplanationsSchema, ILLUSTRATION_NAMES, InfographicSchema, type PublishedExplanation, type PublishedInfographic } from './explanations';
+import { convertUnit, countFigures, countWords, ExplanationsSchema, figureLimit, COMPARISON_COUNTRIES, ILLUSTRATION_NAMES, InfographicSchema, type PublishedExplanation, type PublishedInfographic } from './explanations';
 
 const value = (n: number, unit = '%') => ({ value: n, unit, source: 'bilan', page: '8' });
 
@@ -82,6 +82,16 @@ describe('InfographicSchema', () => {
     expect(InfographicSchema.safeParse(infographic([SCENES.flux], { conclusion: 'x' })).success).toBe(false);
   });
 
+  it('quatre groupes au plus, sept pour une comparaison de pays', () => {
+    const groups = (n: number, country?: string[]) => infographic([{ ...SCENES.quantites, groups: Array.from({ length: n }, (_, i) => ({ label: `Groupe ${i}`, value: value(8), ...(country?.[i] ? { country: country[i] } : {}) })) }]);
+    const ok = (i: unknown) => InfographicSchema.safeParse(i).success;
+    expect(ok(groups(4))).toBe(true);
+    expect(ok(groups(5))).toBe(false);
+    expect(ok(groups(7, [...COMPARISON_COUNTRIES]))).toBe(true);
+    expect(ok(groups(7, COMPARISON_COUNTRIES.slice(0, 6)))).toBe(false);
+    expect(ok(groups(8, [...COMPARISON_COUNTRIES, 'france']))).toBe(false);
+  });
+
   it('avant et après : `inchange` et `change` disent vrai', () => {
     const items = (SCENES['avant-apres']!.items as object[]).map((i) => ({ ...i, state: 'change' }));
     expect(InfographicSchema.safeParse(infographic([{ ...SCENES['avant-apres'], items }])).success).toBe(false);
@@ -106,6 +116,21 @@ describe('aides de comptage', () => {
     expect(count('quantites', 'mecanisme')).toBe(3);
     expect(count('avant-apres')).toBe(0);
     expect(count('evolution')).toBe(3);
+  });
+
+  it('cinq chiffres au plus, sauf une comparaison de pays, qui en montre un par pays', () => {
+    const compare = (n: number) => infographic([{ ...SCENES.quantites, groups: COMPARISON_COUNTRIES.slice(0, n).map((country) => ({ label: country, value: value(8), country })) }]) as PublishedInfographic;
+    expect(figureLimit(infographic([SCENES.flux]) as PublishedInfographic)).toBe(5);
+    expect(figureLimit(compare(4))).toBe(5);
+    expect(figureLimit(compare(7))).toBe(7);
+  });
+
+  it('durées ramenées à une même unité, rien entre deux unités sans rapport', () => {
+    expect(convertUnit(3, 'mois', 'ans')).toBe(0.25);
+    expect(convertUnit(1, 'an', 'ans')).toBe(1);
+    expect(convertUnit(2, 'années', 'mois')).toBe(24);
+    expect(convertUnit(40, '€', '€')).toBe(40);
+    expect(convertUnit(40, '€', 'ans')).toBeNull();
   });
 
   it('noms d’illustration uniques', () => expect(new Set(ILLUSTRATION_NAMES).size).toBe(ILLUSTRATION_NAMES.length));

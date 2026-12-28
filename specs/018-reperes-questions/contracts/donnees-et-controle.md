@@ -38,7 +38,8 @@ Chaque message commence par l'identifiant de la question.
 | nom d'un candidat ou d'un parti du corpus, mot « sondage » | FR-008 |
 | `situation` et `infographic` présents ensemble, ou absents tous les deux | expérience de la spec |
 | évolution sans période justifiée ; comparaison de pays hors de la liste commune | FR-012 |
-| objet absent de la bibliothèque, plus de cinq chiffres, équivalent texte absent | FR-013 |
+| objet absent de la bibliothèque, plus de cinq chiffres (sept pour une comparaison de pays), équivalent texte absent | FR-013 |
+| valeurs qui ne se comparent pas entre elles dans un dessin à l'échelle, ou plus de 30 objets par groupe | FR-013 |
 | extrait introuvable dans le document enregistré, valeur absente de l'extrait, calcul faux | FR-005 |
 | fichier publié qui ne suit pas le corpus | FR-017 |
 
