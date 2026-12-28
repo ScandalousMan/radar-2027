@@ -8,7 +8,7 @@ Si une phrase suffit, il n'y a pas d'infographie.
 
 1. **Une question en titre**, ou un titre descriptif : « D'où vient l'électricité produite en France », « Combien d'années faut-il avoir passées en France pour y avoir droit ? ». Jamais une conclusion.
 2. **Une scène principale** : deux à quatre objets illustrés, reliés par un flux, un chemin ou une comparaison.
-3. **Les chiffres dans la scène**, en grand, à côté de l'objet qu'ils mesurent. Cinq au plus.
+3. **Les chiffres dans la scène**, en grand, à côté de l'objet qu'ils mesurent. Cinq au plus, sauf une comparaison de pays, qui montre les sept de la liste commune.
 4. **Le lien avec la question posée** : ce que la mesure changerait, ou ce qu'elle laisse ouvert. Un contour en pointillé signale ce que la question ne précise pas.
 5. **Une ligne de source** : périmètre, année, organisme, document et page.
 

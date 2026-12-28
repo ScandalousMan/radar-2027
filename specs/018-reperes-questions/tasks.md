@@ -115,21 +115,30 @@ Style à suivre : la maquette validée le 2026-12-27, artéfact privé du propri
 
 ### Couleurs et objets
 
-- [ ] T023 [US2] Relire la maquette et relever ses couleurs, ses objets et ses trois scènes. Lire le skill `dataviz` pour les couleurs et les proportions ; ses formes de graphiques et ses titres qui concluent ne s'appliquent pas.
-- [ ] T024 [US2] Tests puis tokens `--color-illus-1` à `-4` et `--color-illus-1-soft` à `-3-soft` dans `src/ui/tokens.test.ts` et `src/ui/tokens.css`, dans les deux thèmes : texte à 4,5:1 sur les fonds clairs, objets à 3:1 sur leur fond. Mettre à jour `src/ui/Tokens.mdx` et `src/ui/docs/TokensTable.tsx` si les tokens y sont listés à la main. Dépend de T023.
-- [ ] T025 [US2] Tests puis composant `src/ui/Illustration/` (`Illustration.test.tsx`, `Illustration.tsx`, `Illustration.stories.tsx`, `index.ts`), exporté par `src/ui/index.ts`. Chaque nom de `ILLUSTRATION_NAMES` a son dessin, ce que le typage impose. Objets de la maquette d'abord, `aria-hidden`, trois couleurs au plus, trait de sol commun. Une story montre toute la bibliothèque. Tant que le lot A n'est pas fusionné, la liste des noms est locale. Dépend de T024.
+- [X] T023 [US2] Relire la maquette et relever ses couleurs, ses objets et ses trois scènes. Lire le skill `dataviz` pour les couleurs et les proportions ; ses formes de graphiques et ses titres qui concluent ne s'appliquent pas.
+- [X] T024 [US2] Tests puis tokens `--color-illus-1` à `-4` et `--color-illus-1-soft` à `-3-soft` dans `src/ui/tokens.test.ts` et `src/ui/tokens.css`, dans les deux thèmes : texte à 4,5:1 sur les fonds clairs, objets à 3:1 sur leur fond. Mettre à jour `src/ui/Tokens.mdx` et `src/ui/docs/TokensTable.tsx` si les tokens y sont listés à la main. Dépend de T023.
+- [X] T025 [US2] Tests puis composant `src/ui/Illustration/` (`Illustration.test.tsx`, `Illustration.tsx`, `Illustration.stories.tsx`, `index.ts`), exporté par `src/ui/index.ts`. Chaque nom de `ILLUSTRATION_NAMES` a son dessin, ce que le typage impose. Objets de la maquette d'abord, `aria-hidden`, trois couleurs au plus, trait de sol commun. Une story montre toute la bibliothèque. Tant que le lot A n'est pas fusionné, la liste des noms est locale. Dépend de T024.
 
 ### Composants
 
-- [ ] T026 [US2] Ajouter `ui.infographic.*` à `src/i18n/messages/fr.json`, puis tests et cadre commun dans `src/ui/Infographic/` (`Infographic.test.tsx`, `Infographic.tsx`, `index.ts`) : `<figure>`, titre en `<figcaption>`, ligne de source avec périmètre, année, organisme, document et page, phrase équivalente, tableau des données chiffrées pour les lecteurs d'écran, scène masquée pour eux, options ouvertes de même taille en pointillé. Dépend de T003 (lot A fusionné) et de T025.
-- [ ] T027 [P] [US2] Tests puis forme `flux` dans `src/ui/Infographic/Flux.tsx` : largeur de chaque ruban calculée à partir de sa valeur. Dépend de T026.
-- [ ] T028 [P] [US2] Tests puis forme `parcours` dans `src/ui/Infographic/Parcours.tsx` : durées sur une échelle commune, durée proposée encadrée. Dépend de T026.
-- [ ] T029 [P] [US2] Tests puis forme `mecanisme` dans `src/ui/Infographic/Mecanisme.tsx` : deux à quatre étapes, ordre gardé sur téléphone. Dépend de T026.
-- [ ] T030 [P] [US2] Tests puis forme `avant-apres` dans `src/ui/Infographic/AvantApres.tsx` : mêmes objets dans les deux scènes, seule la différence est mise en valeur, et elle est aussi écrite. Dépend de T026.
-- [ ] T031 [P] [US2] Tests puis forme `quantites` dans `src/ui/Infographic/Quantites.tsx` : nombre d'objets calculé, valeur d'un objet écrite, pays sans donnée nommé. Dépend de T026.
-- [ ] T032 [P] [US2] Tests puis forme `evolution` dans `src/ui/Infographic/Evolution.tsx` : deux ou trois dates, objectif légal facultatif, raison de la période affichée. Dépend de T026.
-- [ ] T033 [US2] Écrire `src/ui/Infographic/Infographic.stories.tsx` : une story par forme, une avec deux formes, options ouvertes, 320 px, thème sombre. Données fictives, présentées comme telles. Dépend de T027 à T032.
-- [ ] T034 [US2] Contrôles du lot D : lint, types, tests unitaires, stories en clair et en sombre, puis contrôle à l'écran de 288 à 624 px sans défilement horizontal. Vérifier que chaque scène perd son sens sans ses illustrations ; sinon la refaire. Ouvrir la pull request.
+- [X] T026 [US2] Ajouter `ui.infographic.*` à `src/i18n/messages/fr.json`, puis tests et cadre commun dans `src/ui/Infographic/` (`Infographic.test.tsx`, `Infographic.tsx`, `index.ts`) : `<figure>`, titre en `<figcaption>`, ligne de source avec périmètre, année, organisme, document et page, phrase équivalente, tableau des données chiffrées pour les lecteurs d'écran, scène masquée pour eux, options ouvertes de même taille en pointillé. Dépend de T003 (lot A fusionné) et de T025.
+- [X] T027 [P] [US2] Tests puis forme `flux` dans `src/ui/Infographic/Flux.tsx` : largeur de chaque ruban calculée à partir de sa valeur. Dépend de T026.
+- [X] T028 [P] [US2] Tests puis forme `parcours` dans `src/ui/Infographic/Parcours.tsx` : durées sur une échelle commune, durée proposée encadrée. Dépend de T026.
+- [X] T029 [P] [US2] Tests puis forme `mecanisme` dans `src/ui/Infographic/Mecanisme.tsx` : deux à quatre étapes, ordre gardé sur téléphone. Dépend de T026.
+- [X] T030 [P] [US2] Tests puis forme `avant-apres` dans `src/ui/Infographic/AvantApres.tsx` : mêmes objets dans les deux scènes, seule la différence est mise en valeur, et elle est aussi écrite. Dépend de T026.
+- [X] T031 [P] [US2] Tests puis forme `quantites` dans `src/ui/Infographic/Quantites.tsx` : nombre d'objets calculé, valeur d'un objet écrite, pays sans donnée nommé. Dépend de T026.
+- [X] T032 [P] [US2] Tests puis forme `evolution` dans `src/ui/Infographic/Evolution.tsx` : deux ou trois dates, objectif légal facultatif, raison de la période affichée. Dépend de T026.
+- [X] T033 [US2] Écrire `src/ui/Infographic/Infographic.stories.tsx` : une story par forme, une avec deux formes, options ouvertes, 320 px, thème sombre. Données fictives, présentées comme telles. Dépend de T027 à T032.
+- [X] T034 [US2] Contrôles du lot D : lint, types, tests unitaires, stories en clair et en sombre, puis contrôle à l'écran de 288 à 624 px sans défilement horizontal. Vérifier que chaque scène perd son sens sans ses illustrations ; sinon la refaire. Ouvrir la pull request.
+
+### Choix faits pendant le lot D
+
+- **Sept pays** : décision du propriétaire du 2026-12-28. Une comparaison de pays montre jusqu'à sept groupes et sept chiffres. Les autres infographies gardent quatre groupes et cinq chiffres. Schéma, règle `EXPL`, modèle de données et modèle des infographies suivent.
+- **Proportions contrôlées** : la règle refuse des origines de flux en unités différentes, un groupe dans une autre unité que l'objet, une durée sans rapport avec l'échelle ou plus longue qu'elle, et plus de 30 objets par groupe.
+- **Dernier objet coupé** à sa part : 42 € à 4 € la pièce donnent dix pièces et demie, sans « environ ».
+- **Pylône et ampoule sans flèche**, à la différence de la maquette : l'étiquette dit le sens, et l'objet peut resservir ailleurs.
+- **Or foncé en clair** (`#a87b1a`) : celui de la maquette n'atteignait pas 3:1.
+- **« Avant et après » sans chiffre** ne cite aucun document : la ligne donne le périmètre et l'année. La rédaction (T040) place la source de la règle dans les faits.
 
 **Checkpoint**: les composants sont prêts. Aucune page du site ne les emploie encore.
 

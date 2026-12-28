@@ -6,6 +6,9 @@ import { type ColorVision, colorDistance, contrastRatio, parseTokens } from '@/l
 const css = readFileSync(join(__dirname, 'tokens.css'), 'utf8');
 const tokens = parseTokens(css);
 
+const ILLUSTRATION_COLORS = ['--color-illus-1', '--color-illus-2', '--color-illus-3', '--color-illus-4'];
+const ILLUSTRATION_SOFT = ['--color-illus-1-soft', '--color-illus-2-soft', '--color-illus-3-soft'];
+
 /** Couples (premier plan, fond) et seuils de contracts/tokens.md. */
 const PAIRS: Array<[string, string, number]> = [
   ['--color-fg', '--color-bg', 4.5],
@@ -34,6 +37,9 @@ const PAIRS: Array<[string, string, number]> = [
   // Repère du répondant (015, R7) : composant graphique, ≥ 3:1.
   ['--color-you', '--color-surface', 3],
   ['--color-you', '--color-bg', 3],
+  // Illustrations (018) : objets sur la page, sur une carte et sur les fonds clairs, ≥ 3:1 ; texte sur ces fonds, ≥ 4,5:1.
+  ...ILLUSTRATION_COLORS.flatMap((object) => ['--color-bg', '--color-surface', ...ILLUSTRATION_SOFT].map((bg): [string, string, number] => [object, bg, 3])),
+  ...ILLUSTRATION_SOFT.flatMap((bg) => ['--color-fg', '--color-fg-muted'].map((text): [string, string, number] => [text, bg, 4.5])),
 ];
 
 /** Couleurs à distinguer deux à deux dans « Votre place parmi les candidats » (015, R7) : 21 paires. */
@@ -75,6 +81,8 @@ const SEMANTIC_COLORS = [
   '--color-series-3',
   '--color-series-4',
   '--color-you',
+  ...ILLUSTRATION_COLORS,
+  ...ILLUSTRATION_SOFT,
 ];
 
 function resolve(theme: 'light' | 'dark', name: string): string {

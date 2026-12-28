@@ -62,7 +62,7 @@ Aucun format de lien, aucun jeu publié et aucune entité du score ne change.
 | `missingCountries` | comparaison de pays : pays de la liste commune sans donnée, à nommer |
 | `textEquivalent` | une phrase qui donne la même information |
 
-Cinq chiffres au plus dans l'ensemble des scènes.
+Cinq chiffres au plus dans l'ensemble des scènes. Seule exception : une comparaison de pays en montre un par pays, donc jusqu'à sept, sans autre chiffre à côté (décision du propriétaire, 2026-12-28).
 
 | Forme | Contenu |
 |---|---|
@@ -70,12 +70,14 @@ Cinq chiffres au plus dans l'ensemble des scènes.
 | `parcours` | `lines`, une à quatre (objet, libellé, durée actuelle `current`, effet) ; `scale` ; `proposed`, durée écrite dans l'énoncé, sans autre source |
 | `mecanisme` | `steps`, deux à quatre étapes (objet, texte, valeur facultative), dans l'ordre |
 | `avant-apres` | titres `before` et `after`, puis `items` : mêmes objets dans les deux scènes, avec leur état avant et après, et `state` à `inchange` ou `change` |
-| `quantites` | objet répété et sa valeur `objectValue` ; `groups`, deux à quatre (libellé, valeur, `country` pour une comparaison de pays) |
+| `quantites` | objet répété et sa valeur `objectValue` ; `groups`, deux à quatre, ou jusqu'à sept pour une comparaison de pays (libellé, valeur, `country` pour une comparaison de pays) ; 30 objets au plus par groupe |
 | `evolution` | `dates`, deux ou trois (année, objet, libellé, valeur) ; `legalTarget` facultatif |
 
 Une **valeur** est `{ value, unit, source, page?, excerpt, latestAvailable? }`, ou `{ value, unit, computed: { op, terms, round } }` avec `op` parmi `part`, `reste`, `somme`, `difference`. `terms` est une liste de valeurs sourcées : deux pour `part` (a / b, en %) et `difference` (a − b) ; `reste` vaut 100 moins la somme des parts données.
 
 Le compte des cinq chiffres comprend les valeurs des scènes, l'objectif légal et la durée proposée. Il ne comprend ni les termes d'un calcul ni la valeur d'un objet répété.
+
+Les valeurs dessinées à l'échelle se comparent : origines d'un `flux` dans la même unité, groupes d'une scène `quantites` dans l'unité de l'objet, durées d'un `parcours` convertibles dans l'unité de l'échelle et comprises dedans.
 
 Une **comparaison de pays** nomme toute la liste commune, dans `groups` ou `missingCountries` : `france`, `union-europeenne`, `allemagne`, `espagne`, `italie`, `belgique`, `pays-bas`.
 

@@ -180,6 +180,29 @@ describe('EXPL : sources et chiffres', () => {
     expectOnly(changed((e) => draw(e, flux({ scenes: [{ ...scene, form: 'flux', origins: [1, 2, 3].map(() => ({ object: 'ville', label: 'x', value: share() })) } as typeof scene, scene] }))), /6 chiffres/);
   });
 
+  describe('proportions', () => {
+    const terms = { source: 'bilan', page: '8', excerpt: 'soit 68 %' };
+    const parcours = (unit: string, max = 100): InfographicEntry =>
+      flux({ scenes: [{ form: 'parcours', lines: [{ object: 'ville', label: 'x', current: { value: 68, unit, ...terms }, effect: 'y' }], scale: { max, unit: 'ans' }, proposed: { value: 5, unit: 'ans' } }] });
+    const pieces = (unit: string, value: number): InfographicEntry =>
+      flux({ scenes: [{ form: 'quantites', object: 'piece', objectValue: { value, unit }, groups: [{ label: 'a', value: share() }, { label: 'b', value: share() }] }] });
+    it('durées et quantités comparables acceptées', () => {
+      expect(errors(changed((e) => draw(e, parcours('mois'))))).toEqual([]);
+      expect(errors(changed((e) => draw(e, pieces('%', 10))))).toEqual([]);
+    });
+    it.each<[string, InfographicEntry, RegExp]>([
+      ['durée sans rapport avec l’échelle', parcours('€'), /68 € ne se place pas sur une échelle en ans/],
+      ['durée plus longue que l’échelle', parcours('ans', 10), /68 ans dépasse l’échelle \(10 ans\)/],
+      ['unité différente de celle de l’objet', pieces('€', 10), /un objet vaut 10 €, un groupe est en %/],
+      ['trop d’objets à dessiner', pieces('%', 1), /68 objets à dessiner \(au plus 30\)/],
+    ])('erreur : %s', (_, i, message) => expect(errors(changed((e) => draw(e, i)))).toContainEqual(expect.stringMatching(message)));
+    it('origines d’un flux en unités différentes', () => {
+      const scene = flux().scenes[0]! as Extract<InfographicEntry['scenes'][number], { form: 'flux' }>;
+      const mixed = flux({ scenes: [{ ...scene, origins: [...scene.origins, { ...scene.arrival, label: 'autre' }] }] });
+      expectOnly(changed((e) => draw(e, mixed)), /origines en unités différentes/);
+    });
+  });
+
   it('valeurs « 547,5 », « 30 400 » et « 0,7 % » retrouvées, calcul juste accepté', () => {
     const terms = [{ value: 373, unit: 'TWh', source: 'bilan', excerpt: '373 TWh nucléaires' }, { value: 547.5, unit: 'TWh', source: 'bilan', excerpt: 'atteint 547,5 TWh' }];
     expect(errors(changed((e) => draw(e, flux({}, { value: 68, unit: '%', computed: { op: 'part', round: 0, terms } }))))).toEqual([]);
@@ -194,6 +217,9 @@ describe('EXPL : sources et chiffres', () => {
       );
     it('liste commune complète, pays sans donnée nommés', () => {
       expect(errors(compare(['france', 'allemagne', 'espagne', 'italie'], ['union-europeenne', 'belgique', 'pays-bas']))).toEqual([]);
+    });
+    it('les sept pays ensemble, chacun avec son chiffre', () => {
+      expect(errors(compare(['france', 'union-europeenne', 'allemagne', 'espagne', 'italie', 'belgique', 'pays-bas'], []))).toEqual([]);
     });
     it('liste incomplète, pays hors liste, groupe sans pays', () => {
       expectOnly(compare(['france', 'allemagne'], ['union-europeenne', 'belgique', 'pays-bas', 'espagne']), /incomplète \(italie\)/);

@@ -409,6 +409,50 @@
       "agreement": "accord {percent}",
       "noAgreement": "pas assez de données",
       "open": "{name}, ouvrir la fiche"
+    },
+    "infographic": {
+      "source": "{scope}, {year}. Source : {source}.",
+      "noSource": "{scope}, {year}.",
+      "document": "{publisher}, {title}",
+      "documentPages": "{publisher}, {title}, p. {pages}",
+      "tableCaption": "Chiffres de l’infographie",
+      "tableItem": "Élément",
+      "tableValue": "Valeur",
+      "missing": "Sans donnée : {countries}.",
+      "period": {
+        "debut-de-serie": "Depuis {from}, première année disponible.",
+        "fixee-par-la-loi": "Depuis {from}, année fixée par la loi."
+      },
+      "current": "Aujourd’hui : {value}",
+      "proposed": "Durée proposée par la question : {value}",
+      "changed": "Ce qui change",
+      "legalTarget": "Objectif fixé par la loi",
+      "objectValue": "{object} représente {value}.",
+      "country": {
+        "france": "France",
+        "union-europeenne": "Union européenne",
+        "allemagne": "Allemagne",
+        "espagne": "Espagne",
+        "italie": "Italie",
+        "belgique": "Belgique",
+        "pays-bas": "Pays-Bas"
+      },
+      "object": {
+        "centrale-nucleaire": "Une centrale nucléaire",
+        "renouvelables": "Une installation renouvelable",
+        "centrale-gaz": "Une centrale à gaz",
+        "pylone": "Un pylône",
+        "ampoule": "Une ampoule",
+        "ville": "Une ville",
+        "commerce": "Un commerce",
+        "etat": "Un bâtiment public",
+        "protection-sociale": "Un bouclier",
+        "piece": "Une pièce",
+        "page-calendrier": "Une page de calendrier",
+        "aide-handicap": "Un fauteuil roulant",
+        "aide-revenu": "Un portefeuille",
+        "aide-vieillesse": "Un fauteuil"
+      }
     }
   },
   "methodology": {
