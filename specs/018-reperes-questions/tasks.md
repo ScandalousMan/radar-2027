@@ -35,7 +35,7 @@ C, E, F et H forment **une seule pull request de données**. A, D et G ont chacu
 
 ## Précisions apportées au plan
 
-La lecture du code a montré cinq points que le plan ne dit pas. Ils sont intégrés aux tâches.
+La lecture du code et des pull requests récentes a montré six points que le plan ne dit pas. Ils sont intégrés aux tâches.
 
 | Point | Solution | Tâche |
 |---|---|---|
@@ -44,6 +44,7 @@ La lecture du code a montré cinq points que le plan ne dit pas. Ils sont intég
 | La règle ne peut pas reconnaître une comparaison de pays, ni une donnée annuelle encore à jour | champs `country`, `missingCountries` et `latestAvailable`, ajoutés au modèle de données | T004 |
 | Les parcours emploient une banque fictive, mais la liste des questions expliquées est lue au build | `build:e2e` lit un fichier de test, désigné par une variable du serveur | T053, T063 |
 | Une prévisualisation publie des explications encore en `draft` | `--preview` accepte un `draft` dont les trois relectures internes sont acceptées ; la CI reste rouge, car le fichier publié ne suit plus le corpus | T012 |
+| Vercel ne construit pas les prévisualisations : « Canceled by Ignored Build Step » sur les PR #93 et #95 à #98 | le propriétaire autorise la construction pour la branche des données, réglage à remettre ensuite | T069 |
 
 ---
 
@@ -220,7 +221,7 @@ Rédiger avec le skill `explication-neutre`, à partir des seuls dossiers du lot
 
 **Independent Test**: critères SC-001 à SC-004, avec cinq personnes d'opinions différentes.
 
-- [ ] T069 [US1] Mettre la pull request de données à jour avec `main`, une fois les lots D et G fusionnés, et relancer `pnpm data:explanations --preview`. Parcourir les neuf scénarios de [quickstart.md](quickstart.md) sur la prévisualisation, avec les 12 questions visibles. Lire la treizième dans Storybook avec ses données réelles, sans versionner cette story. Compléter `specs/018-reperes-questions/controles.md`. Dépend de T050 et T068.
+- [ ] T069 [US1] Demander au propriétaire d'autoriser dans Vercel la prévisualisation de la branche `018-explications-pilote`, aujourd'hui ignorée, et vérifier que des personnes sans compte Vercel peuvent l'ouvrir. Mettre la pull request de données à jour avec `main`, une fois les lots D et G fusionnés, et relancer `pnpm data:explanations --preview`. Parcourir les neuf scénarios de [quickstart.md](quickstart.md) sur la prévisualisation, avec les 12 questions visibles. Lire la treizième dans Storybook avec ses données réelles, sans versionner cette story. Compléter `specs/018-reperes-questions/controles.md`. Dépend de T050 et T068.
 - [ ] T070 [US3] **Propriétaire** : relecture des 13 explications par une personne extérieure au projet, avec la grille. Donner ses réponses à l'agent, sans son nom. Dépend de T069.
 - [ ] T071 [US1] **Propriétaire** : test avec cinq personnes, dont des partisans et des opposants, selon [quickstart.md](quickstart.md) (SC-001 à SC-004). Dépend de T069.
 - [ ] T072 [US2] **Propriétaire** : avec les mêmes personnes, cinq infographies pendant dix secondes chacune, puis « qu'avez-vous appris ? ». Dépend de T069.
