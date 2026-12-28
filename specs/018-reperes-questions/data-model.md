@@ -34,7 +34,9 @@ Aucun format de lien, aucun jeu publié et aucune entité du score ne change.
 
 ### Fait
 
-`{ text, source, page?, excerpt, value?, unit?, scope?, year? }`. `unit`, `scope` et `year` sont obligatoires si `value` est présent. L'extrait n'est pas publié.
+`{ text, source, page?, excerpt, value?, unit?, scope?, year?, latestAvailable? }`. `unit`, `scope` et `year` sont obligatoires si `value` est présent. L'extrait n'est pas publié.
+
+`latestAvailable: true` dit que la donnée annuelle suivante n'est pas encore parue : le fait reste à jour tant que `checkedAt` a moins de douze mois. Ce champ n'est pas publié.
 
 ### Avis
 
@@ -57,20 +59,25 @@ Aucun format de lien, aucun jeu publié et aucune entité du score ne change.
 | `scope`, `year` | périmètre et année des données |
 | `period` | pour une évolution : `{ from, reason: debut-de-serie \| fixee-par-la-loi }` |
 | `openOptions` | facultatif : question et objets que l'énoncé laisse ouverts, tous de même taille |
+| `missingCountries` | comparaison de pays : pays de la liste commune sans donnée, à nommer |
 | `textEquivalent` | une phrase qui donne la même information |
 
 Cinq chiffres au plus dans l'ensemble des scènes.
 
 | Forme | Contenu |
 |---|---|
-| `flux` | origines (objet, libellé, valeur), arrivée (objet, libellé, valeur) |
-| `parcours` | lignes (objet, libellé, durée actuelle, effet), échelle, durée proposée |
-| `mecanisme` | deux à quatre étapes (objet, texte), dans l'ordre |
-| `avant-apres` | deux scènes de mêmes objets, chacun `inchange` ou `change` |
-| `quantites` | deux à quatre groupes (libellé, valeur), objet répété et sa valeur |
-| `evolution` | deux ou trois dates (objet, libellé, valeur), objectif légal facultatif |
+| `flux` | `origins`, une à quatre (objet, libellé, valeur) ; `arrival` (objet, libellé, valeur) |
+| `parcours` | `lines`, une à quatre (objet, libellé, durée actuelle `current`, effet) ; `scale` ; `proposed`, durée écrite dans l'énoncé, sans autre source |
+| `mecanisme` | `steps`, deux à quatre étapes (objet, texte, valeur facultative), dans l'ordre |
+| `avant-apres` | titres `before` et `after`, puis `items` : mêmes objets dans les deux scènes, avec leur état avant et après, et `state` à `inchange` ou `change` |
+| `quantites` | objet répété et sa valeur `objectValue` ; `groups`, deux à quatre (libellé, valeur, `country` pour une comparaison de pays) |
+| `evolution` | `dates`, deux ou trois (année, objet, libellé, valeur) ; `legalTarget` facultatif |
 
-Une **valeur** est `{ value, unit, source, page?, excerpt }`, ou `{ value, unit, computed: { op, terms, round } }` avec `op` parmi `part`, `reste`, `somme`, `difference`. `terms` est une liste de valeurs sourcées.
+Une **valeur** est `{ value, unit, source, page?, excerpt, latestAvailable? }`, ou `{ value, unit, computed: { op, terms, round } }` avec `op` parmi `part`, `reste`, `somme`, `difference`. `terms` est une liste de valeurs sourcées : deux pour `part` (a / b, en %) et `difference` (a − b) ; `reste` vaut 100 moins la somme des parts données.
+
+Le compte des cinq chiffres comprend les valeurs des scènes, l'objectif légal et la durée proposée. Il ne comprend ni les termes d'un calcul ni la valeur d'un objet répété.
+
+Une **comparaison de pays** nomme toute la liste commune, dans `groups` ou `missingCountries` : `france`, `union-europeenne`, `allemagne`, `espagne`, `italie`, `belgique`, `pays-bas`.
 
 ## Grille (`data/corpus/explications-grille.yaml`)
 

@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { readCached, writeCached } from './lib/cache';
 import { fail, info, parseCli, resolvePaths, runCli, today, usage, warn, type DataPaths } from './lib/cli';
-import { allSources, appendYamlListItem, editYamlListItems, loadCorpus, readYamlRaw, setYamlKeys } from './lib/corpus';
+import { allQuestions, allSources, appendYamlListItem, editYamlListItems, loadCorpus, readYamlRaw, setYamlKeys } from './lib/corpus';
 import { textFromBuffer } from './lib/extract-text';
 import { ID_PATTERN, SourceKindSchema, type SourceKind } from './lib/schema';
 import { normalize, sha256 } from './lib/text';
@@ -11,6 +11,7 @@ import { normalize, sha256 } from './lib/text';
 const HELP = `Usage :
   pnpm data:source fetch <url> --candidate <id> [--candidate <id> …] --kind <programme|livre_plateforme|declaration_vote|fait_judiciaire>
                          --title <titre> --published <YYYY|YYYY-MM|YYYY-MM-DD> [--from-file <fichier.txt>] [--id <id>] [--corpus <dir>]
+  pnpm data:source fetch <url> --explication <question> [--from-file <fichier.txt>] [--corpus <dir>]
   pnpm data:source check [--online] [--corpus <dir>]`;
 
 export type FetchLike = (url: string, init?: { method?: string; signal?: AbortSignal; redirect?: 'follow' }) => Promise<{
@@ -57,6 +58,37 @@ function readList(file: string): Record<string, unknown>[] {
   return Array.isArray(raw) ? (raw as Record<string, unknown>[]) : [];
 }
 
+/** Texte normalisé d'un document téléchargé, ou lu dans un fichier copié à la main. */
+async function documentText(url: string, fromFile: string | undefined, fetchImpl: FetchLike): Promise<string> {
+  let text: string;
+  if (fromFile) {
+    text = readFileSync(fromFile, 'utf8');
+  } else {
+    const response = await fetchImpl(url, { signal: AbortSignal.timeout(30_000), redirect: 'follow' });
+    if (!response.ok) fail(`Téléchargement impossible (${response.status}) : utiliser --from-file avec le texte copié à la main.`);
+    const bytes = new Uint8Array(await response.arrayBuffer());
+    text = await textFromBuffer(bytes, response.headers.get('content-type'), url);
+  }
+  const normalized = normalize(text);
+  if (normalized.length < 20) fail('Texte extrait vide ou inexploitable : fournir le texte avec --from-file.');
+  return normalized;
+}
+
+/**
+ * Document d'une explication (018, R5) : le texte va en cache et l'empreinte est à recopier dans
+ * `data/corpus/explications/<question>.yaml`. Aucune source de candidat n'est écrite.
+ */
+export async function cacheExplanationDocument(
+  paths: DataPaths,
+  opts: { url: string; question: string; fromFile?: string },
+  fetchImpl: FetchLike = fetch as unknown as FetchLike,
+) {
+  const { corpus } = loadCorpus(paths.corpusDir);
+  if (!allQuestions(corpus).some(({ question }) => question.id === opts.question)) fail(`Question inconnue : ${opts.question}.`);
+  const text = await documentText(opts.url, opts.fromFile, fetchImpl);
+  return { contentHash: writeCached(paths.cacheDir, text), characters: text.length };
+}
+
 /** Télécharge (ou lit) une source, écrit le texte normalisé en cache et ajoute l'entrée YAML. */
 export async function addSource(paths: DataPaths, opts: AddSourceOptions, fetchImpl: FetchLike = fetch as unknown as FetchLike) {
   if (opts.candidates.length === 0) usage(`--candidate est obligatoire.\n\n${HELP}`);
@@ -67,17 +99,7 @@ export async function addSource(paths: DataPaths, opts: AddSourceOptions, fetchI
   const known = new Set(corpus.candidates.map((c) => c.id));
   for (const c of opts.candidates) if (!known.has(c)) warn(`Avertissement : candidat « ${c} » absent de candidates.yaml (à ajouter avant validation).`);
 
-  let text: string;
-  if (opts.fromFile) {
-    text = readFileSync(opts.fromFile, 'utf8');
-  } else {
-    const response = await fetchImpl(opts.url, { signal: AbortSignal.timeout(30_000), redirect: 'follow' });
-    if (!response.ok) fail(`Téléchargement impossible (${response.status}) : utiliser --from-file avec le texte copié à la main.`);
-    const bytes = new Uint8Array(await response.arrayBuffer());
-    text = await textFromBuffer(bytes, response.headers.get('content-type'), opts.url);
-  }
-  const normalized = normalize(text);
-  if (normalized.length < 20) fail('Texte extrait vide ou inexploitable : fournir le texte avec --from-file.');
+  const normalized = await documentText(opts.url, opts.fromFile, fetchImpl);
   const contentHash = writeCached(paths.cacheDir, normalized);
 
   const ids = new Set(existing.map(({ source }) => source.id));
@@ -158,13 +180,14 @@ export async function checkSources(
   return result;
 }
 
-async function main(argv: string[]): Promise<number> {
+export async function main(argv: string[]): Promise<number> {
   const [sub, ...rest] = argv;
   if (sub === 'fetch') {
     const { values, positionals } = parseCli(
       rest,
       {
         candidate: { type: 'string', multiple: true },
+        explication: { type: 'string' },
         kind: { type: 'string' },
         title: { type: 'string' },
         published: { type: 'string' },
@@ -175,6 +198,16 @@ async function main(argv: string[]): Promise<number> {
       HELP,
     );
     const url = positionals[0];
+    if (values.explication !== undefined) {
+      // Titre, date et type d'un document d'explication s'écrivent dans le fichier de l'explication.
+      const excluded = (['candidate', 'kind', 'title', 'published', 'id'] as const).filter((name) => values[name] !== undefined);
+      if (excluded.length > 0) usage(`--explication ne se combine pas avec ${excluded.map((n) => `--${n}`).join(', ')}.\n\n${HELP}`);
+      if (!url || positionals.length > 1) usage(HELP);
+      if (!URL.canParse(url)) usage(`Adresse invalide : ${url}`);
+      const cached = await cacheExplanationDocument(resolvePaths({ corpus: values.corpus }), { url, question: values.explication, fromFile: values['from-file'] });
+      info(`Document enregistré pour ${values.explication} (${cached.characters} caractères). À recopier dans l'explication :\nhash: ${cached.contentHash}`);
+      return 0;
+    }
     if (!url || !values.kind || !values.title || !values.published) usage(HELP);
     if (!URL.canParse(url)) usage(`Adresse invalide : ${url}`);
     const kind = SourceKindSchema.safeParse(values.kind);

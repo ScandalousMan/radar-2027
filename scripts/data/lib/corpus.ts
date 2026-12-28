@@ -14,6 +14,8 @@ import {
   ExElementSchema,
   ExemplarityQuestionSchema,
   ExemplarityThemeSchema,
+  ExplanationEntrySchema,
+  ExplanationGridSchema,
   GlossaryEntrySchema,
   GovernanceFileSchema,
   JournalEntrySchema,
@@ -23,6 +25,7 @@ import {
   SourceSchema,
   ThemeSchema,
   type Corpus,
+  type ExplanationFile,
   type ExemplarityQuestion,
   type ExemplarityTheme,
   type Position,
@@ -99,6 +102,24 @@ function yamlFiles(dir: string): string[] {
 
 export const ASSEMBLY_GROUPS_FILE = 'groupes-parlementaires.yaml';
 
+/** Dossier et grille des explications (spec 018). */
+export const EXPLANATIONS_DIR = 'explications';
+export const EXPLANATION_GRID_FILE = 'explications-grille.yaml';
+
+/** Une explication par fichier ; un fichier invalide donne des violations SCHEMA et n'est pas chargé. */
+function loadExplanations(corpusDir: string, violations: Violation[]): ExplanationFile[] {
+  const dir = join(corpusDir, EXPLANATIONS_DIR);
+  return yamlFiles(dir).flatMap((f) => {
+    const label = `${EXPLANATIONS_DIR}/${f}`;
+    const raw = readYaml(join(dir, f), label, violations);
+    if (raw === undefined) return [];
+    const parsed = ExplanationEntrySchema.safeParse(raw);
+    if (parsed.success) return [{ file: f.replace(/\.yaml$/, ''), entry: parsed.data }];
+    pushIssues(parsed.error, label, '', violations);
+    return [];
+  });
+}
+
 export type LoadedCorpus = { corpus: Corpus; violations: Violation[] };
 
 export function loadCorpus(corpusDir: string): LoadedCorpus {
@@ -166,7 +187,11 @@ export function loadCorpus(corpusDir: string): LoadedCorpus {
       elements,
     },
     perimeterReviews: existsSync(reviewsFile) ? loadList(reviewsFile, 'revues-perimetre.yaml', PerimeterReviewSchema, violations) : [],
+    explanations: loadExplanations(corpusDir, violations),
   };
+  // Grille des explications (spec 018) : publiée sur la page Méthodologie.
+  const gridFile = join(corpusDir, EXPLANATION_GRID_FILE);
+  if (existsSync(gridFile)) corpus.explanationGrid = loadList(gridFile, EXPLANATION_GRID_FILE, ExplanationGridSchema.element, violations);
   // Glossaire (spec 009) : facultatif ; chaque terme est validé séparément (violations SCHEMA).
   const glossaryFile = join(corpusDir, 'glossaire.yaml');
   if (existsSync(glossaryFile)) corpus.glossary = loadList(glossaryFile, 'glossaire.yaml', GlossaryEntrySchema, violations);

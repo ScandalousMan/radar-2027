@@ -4,7 +4,7 @@ import type { Affirmation, Corpus, Research, Thresholds } from '../schema';
 
 export type Severity = 'error' | 'warning';
 
-export type EntityKind = 'file' | 'theme' | 'contributor' | 'candidate' | 'question' | 'source' | 'position' | 'criterion' | 'version' | 'bank' | 'personality' | 'evidence' | 'journal' | 'signal' | 'term' | 'element';
+export type EntityKind = 'file' | 'theme' | 'contributor' | 'candidate' | 'question' | 'source' | 'position' | 'criterion' | 'version' | 'bank' | 'personality' | 'evidence' | 'journal' | 'signal' | 'term' | 'element' | 'explanation';
 
 /** Une faute désigne toujours l'identifiant de l'élément fautif. */
 export type Violation = {
@@ -48,6 +48,10 @@ export type RuleContext = {
   research?: Research;
   /** Texte de `public/data/glossary.json` s'il existe (spec 009) : la règle GLOSS vérifie qu'il suit le corpus. */
   publishedGlossary?: string;
+  /** Texte de `public/data/explanations.json` s'il existe (spec 018) : la règle EXPL vérifie qu'il suit le corpus. */
+  publishedExplanations?: string;
+  /** Date du jour, `YYYY-MM-DD` (spec 018) : sans elle, l'âge des données n'est pas contrôlé. */
+  today?: string;
   /** Texte de `data/reports/banque-coeur.json` s'il existe (spec 010) : la règle CORE vérifie qu'il suit le corpus. */
   coreReport?: string;
   /** Relectures juridiques de l'Exemplarité présentes (`<date>-exemplarite-juridique.md` non vides, 011 R16). */

@@ -11,25 +11,10 @@ import { MAX_DEFINITION_LENGTH } from '@/core/dataset';
 import { annotate, compileGlossary, normalizeForm } from '@/lib/glossary/annotate';
 import { everyQuestion } from '../corpus';
 import { buildPublishedGlossary, parsePublishedGlossary, sameGlossaryContent } from '../glossary';
+import { hostOf, matchesDomain } from './domains';
 import { violation, warning, type Rule, type Violation } from './types';
 
 const CODE = 'GLOSS';
-
-function hostOf(url: string): string | null {
-  try {
-    const parsed = new URL(url);
-    if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return null;
-    return parsed.hostname.toLowerCase();
-  } catch {
-    return null;
-  }
-}
-
-/** Hôte relevant d'un domaine déclaré : hôte exact ou sous-domaine ; `*.x` : sous-domaine de `x`. */
-export function matchesDomain(host: string, domain: string): boolean {
-  if (domain.startsWith('*.')) return host.endsWith(domain.slice(1));
-  return host === domain || host.endsWith(`.${domain}`);
-}
 
 export const GLOSS: Rule = {
   code: CODE,

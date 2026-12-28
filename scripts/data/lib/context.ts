@@ -3,9 +3,10 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { MainDatasetSchema, VersionRegistrySchema, type MainDataset, type VersionRegistry } from '@/core/dataset';
 import { hasCache, openCache } from './cache';
-import { versionedReportsDir, type DataPaths } from './cli';
+import { today, versionedReportsDir, type DataPaths } from './cli';
 import { CORE_REPORT_FILE_NAME } from './core-bank';
 import { loadCorpus } from './corpus';
+import { EXPLANATIONS_FILE_NAME } from './explanations';
 import { GLOSSARY_FILE_NAME } from './glossary';
 import { loadResearch } from './research';
 import { AffirmationsFileSchema, DEFAULT_THRESHOLDS, type Affirmation } from './schema';
@@ -87,7 +88,7 @@ export function readLegalReviews(relecturesDir: string): string[] {
     .sort();
 }
 
-export type ContextOptions = { noCache?: boolean };
+export type ContextOptions = { noCache?: boolean; today?: string };
 
 /** Contexte complet et violations de chargement (`SCHEMA`) ; avertissement `CACHE-MISSING` sans cache. */
 export function buildContext(paths: DataPaths, options: ContextOptions = {}): { ctx: RuleContext; loadViolations: Violation[] } {
@@ -112,9 +113,12 @@ export function buildContext(paths: DataPaths, options: ContextOptions = {}): { 
     thresholds: corpus.governance?.thresholds ?? DEFAULT_THRESHOLDS,
     research,
     legalReviews: readLegalReviews(paths.relecturesDir),
+    today: options.today ?? today(),
   };
   const glossaryFile = join(paths.publishedDir, GLOSSARY_FILE_NAME);
   if (existsSync(glossaryFile)) ctx.publishedGlossary = readFileSync(glossaryFile, 'utf8');
+  const explanationsFile = join(paths.publishedDir, EXPLANATIONS_FILE_NAME);
+  if (existsSync(explanationsFile)) ctx.publishedExplanations = readFileSync(explanationsFile, 'utf8');
   const coreReportFile = join(versionedReportsDir(paths), CORE_REPORT_FILE_NAME);
   if (existsSync(coreReportFile)) ctx.coreReport = readFileSync(coreReportFile, 'utf8');
   return { ctx, loadViolations };

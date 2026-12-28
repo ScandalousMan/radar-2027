@@ -1,11 +1,11 @@
 // @vitest-environment node
-import { cp, mkdtemp, readFile, writeFile } from 'node:fs/promises';
+import { cp, mkdtemp, readdir, readFile, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { parse, stringify } from 'yaml';
 import { resolvePaths } from './lib/cli';
-import { addSource, checkSources, precisionOf, slugify, type FetchLike } from './source';
+import { addSource, cacheExplanationDocument, checkSources, main, precisionOf, slugify, type FetchLike } from './source';
 
 async function tempFixture() {
   const dir = await mkdtemp(join(tmpdir(), 'radar-source-'));
@@ -70,6 +70,23 @@ describe('data:source', () => {
       fakeFetch(200),
     );
     expect(added.file.endsWith(join('sources', 'commun.yaml'))).toBe(true);
+  });
+
+  it('--explication : texte en cache et empreinte, aucune source de candidat écrite', async () => {
+    const paths = await tempFixture();
+    const before = await readFile(join(paths.corpusDir, 'sources', 'dupont.yaml'), 'utf8');
+    const { contentHash } = await cacheExplanationDocument(paths, { url: 'https://exemple.fr/rapport', question: 'economie-q01' }, fakeFetch(200));
+    expect(await readFile(join(paths.cacheDir, `${contentHash.slice(7)}.txt`), 'utf8')).toBe('Texte téléchargé suffisamment long pour être conservé.');
+    expect(await readFile(join(paths.corpusDir, 'sources', 'dupont.yaml'), 'utf8')).toBe(before);
+    expect((await readdir(join(paths.corpusDir, 'sources'))).sort()).toEqual(['dupont.yaml', 'martin.yaml']);
+  });
+
+  it('--explication : question inconnue, téléchargement en échec et --candidate refusés', async () => {
+    const paths = await tempFixture();
+    const url = 'https://exemple.fr/rapport';
+    await expect(cacheExplanationDocument(paths, { url, question: 'absente' }, fakeFetch(200))).rejects.toThrow(/Question inconnue : absente/);
+    await expect(cacheExplanationDocument(paths, { url, question: 'economie-q01' }, fakeFetch(404))).rejects.toThrow(/--from-file/);
+    await expect(main(['fetch', url, '--explication', 'economie-q01', '--candidate', 'dupont', '--corpus', paths.rootDir])).rejects.toThrow(/ne se combine pas avec --candidate/);
   });
 
   it('refuse une adresse déjà présente et un téléchargement en échec', async () => {
