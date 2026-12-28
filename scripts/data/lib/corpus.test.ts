@@ -1,10 +1,11 @@
 // @vitest-environment node
-import { cp, mkdtemp, readFile, writeFile } from 'node:fs/promises';
+import { cp, mkdir, mkdtemp, readFile, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { parse } from 'yaml';
 import { allPositions, allQuestions, loadCorpus, writeYaml } from './corpus';
+import { EXPLANATION_GRID, validExplanation } from './rules/testing';
 
 const MINIMAL = join(process.cwd(), 'data', 'fixtures', 'minimal', 'corpus');
 
@@ -42,6 +43,21 @@ describe('loadCorpus', () => {
     expect(violations.some((v) => v.entity.id === 'contributors.yaml' && v.message.startsWith('YAML illisible'))).toBe(true);
     const empty = loadCorpus(join(dir, 'absent'));
     expect(empty.violations.map((v) => v.entity.id)).toEqual(['themes.yaml', 'contributors.yaml', 'candidates.yaml', 'governance.yaml']);
+  });
+
+  it('explications (018) : dossier absent, liste vide ; fichier et grille chargés, faute de forme désignée', async () => {
+    expect(loadCorpus(MINIMAL).corpus).toMatchObject({ explanations: [] });
+    expect(loadCorpus(MINIMAL).corpus.explanationGrid).toBeUndefined();
+
+    const dir = await copyMinimal();
+    await mkdir(join(dir, 'explications'));
+    writeYaml(join(dir, 'explications', 'economie-q01.yaml'), validExplanation());
+    writeYaml(join(dir, 'explications', 'economie-q02.yaml'), { ...validExplanation(), status: 'publiee' });
+    writeYaml(join(dir, 'explications-grille.yaml'), EXPLANATION_GRID);
+    const { corpus, violations } = loadCorpus(dir);
+    expect(corpus.explanations).toEqual([{ file: 'economie-q01', entry: validExplanation() }]);
+    expect(corpus.explanationGrid).toEqual(EXPLANATION_GRID);
+    expect(violations.map((v) => v.entity.id)).toEqual(['explications/economie-q02.yaml:.status']);
   });
 
   it('conserve une position hors échelle pour la règle SCALE', async () => {

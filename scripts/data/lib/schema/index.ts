@@ -14,11 +14,13 @@ export * from './core-bank';
 export * from './journal';
 export * from './perimetre';
 export * from './exemplarity';
+export * from './explanation';
 
 import type { Candidate } from './candidates';
 import type { Contributor } from './contributors';
 import type { CoreBankEntry } from './core-bank';
 import type { ExemplarityCorpus } from './exemplarity';
+import type { ExplanationCriterion, ExplanationFile } from './explanation';
 import type { GlossaryEntry } from './glossary';
 import type { GovernanceFile } from './governance';
 import type { JournalEntry } from './journal';
@@ -54,5 +56,9 @@ export type Corpus = {
   journal?: JournalEntry[];
   /** Groupes de l'Assemblée de `groupes-parlementaires.yaml` (spec 014) ; absent si le fichier n'existe pas. */
   assemblyGroups?: AssemblyGroup[];
+  /** Fichiers de `explications/` (spec 018) ; vide si le dossier n'existe pas. */
+  explanations: ExplanationFile[];
+  /** Critères de `explications-grille.yaml` (spec 018) ; absent si le fichier n'existe pas. */
+  explanationGrid?: ExplanationCriterion[];
 };
 export * from './research';

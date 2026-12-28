@@ -1,0 +1,92 @@
+question: commune-eclairage-nuit
+statement: Les communes doivent éteindre l'éclairage public entre minuit et cinq heures.
+pilot: false
+status: draft
+author: claude
+checkedAt: 2026-12-28
+sources:
+  - id: bilan
+    title: Bilan fictif de l'éclairage public
+    publisher: Observatoire fictif
+    url: https://www.vie-publique.fr/exemple-fictif/bilan-eclairage
+    publishedAt: 2026-03
+    accessedAt: 2026-12-28
+    kind: officielle
+    hash: sha256:d732e9f53eb4a5d7cf628c5f23445cd1f90b3d6e4eb5a91e1fe701889e15b2eb
+  - id: debat
+    title: Compte rendu fictif du conseil
+    publisher: Conseil fictif de Valmont
+    url: https://www.vie-publique.fr/exemple-fictif/conseil
+    publishedAt: 2026-03
+    accessedAt: 2026-12-28
+    kind: officielle
+    hash: sha256:f58a7d04a83ab6a2e1b56dfd18e26bbc616b1a520b83c3a81327408bf7fea8a5
+  - id: riverains
+    title: Contribution fictive à l'enquête publique
+    publisher: Rues éclairées
+    url: https://rues-eclairees.example/contribution
+    publishedAt: 2026-03
+    accessedAt: 2026-12-28
+    kind: defenseurs
+    hash: sha256:dfb06aac339d5fee6c01351e63fb12b34501275c377ed79281b90f67435c2728
+  - id: nuit
+    title: Contribution fictive à l'enquête publique
+    publisher: Ciel de nuit
+    url: https://ciel-de-nuit.example/contribution
+    publishedAt: 2026-03
+    accessedAt: 2026-12-28
+    kind: defenseurs
+    hash: sha256:822045a52d116ab634791923cce4807d9c6861417243d08c54f7d5f0f8cdaf92
+infographic:
+  title: La part de l'éclairage public dans l'électricité des communes
+  scenes:
+    - form: evolution
+      dates:
+        - year: 2019
+          object: ville
+          label: En 2019
+          value:
+            value: 24
+            unit: "%"
+            source: bilan
+            page: 4
+            excerpt: de 24 % en 2019
+        - year: 2022
+          object: ville
+          label: En 2022
+          value:
+            value: 28
+            unit: "%"
+            source: bilan
+            page: 4
+            excerpt: de 28 % en 2022
+        - year: 2025
+          object: ville
+          label: En 2025
+          value:
+            value: 32
+            unit: "%"
+            source: bilan
+            page: 4
+            excerpt: En 2025, l'éclairage public représente 32 % de la consommation d'électricité des communes
+  scope: Communes de Valmont
+  year: 2025
+  textEquivalent: L'éclairage public représentait 24 % de l'électricité des communes de Valmont en 2019, 28 % en 2022 et 32 % en 2025.
+disagree:
+  text: Garder des rues éclairées pour que chacun rentre chez soi sans crainte, à toute heure de la nuit.
+  sources:
+    - source: riverains
+      excerpt: des rues éclairées toute la nuit
+    - source: debat
+      excerpt: les rues restent éclairées pour que chacun rentre chez soi sans crainte
+agree:
+  text: Réduire la facture des communes et protéger la nuit pour le sommeil des habitants et pour les animaux.
+  sources:
+    - source: nuit
+      excerpt: des nuits sombres, pour le sommeil des habitants et pour la faune
+    - source: debat
+      excerpt: réduire la facture des communes et protéger la nuit des animaux
+open: La question ne dit pas si des rues ou des carrefours pourraient rester éclairés.
+skipReminder: true
+agreed: []
+debated: []

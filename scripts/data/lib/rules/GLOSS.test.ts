@@ -2,7 +2,8 @@
 import { describe, expect, it } from 'vitest';
 import { buildPublishedGlossary, serializeGlossary } from '../glossary';
 import type { GlossaryEntry } from '../schema';
-import { GLOSS, matchesDomain } from './GLOSS';
+import { matchesDomain } from './domains';
+import { GLOSS } from './GLOSS';
 import { minimalContext } from './testing';
 import type { RuleContext } from './types';
 

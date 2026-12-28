@@ -20,11 +20,11 @@ describe('PUB-BUDGET', () => {
     expect(ids(PUB_BUDGET, ctx)).toEqual(['versions/1/main.json', 'versions/1/candidates/dupont.json']);
   });
 
-  it('glossary.json : au plus 30 Kio (009)', () => {
+  it.each([['glossary.json', 40_960], ['explanations.json', 61_440]])('%s : au plus %d octets (009, 018)', (file, limit) => {
     const ctx = minimalContext();
-    ctx.published = { registry: { current: 0, versions: [] }, current: null, files: new Map([['glossary.json', { bytes: 30_720, hash: '' }]]) };
+    ctx.published = { registry: { current: 0, versions: [] }, current: null, files: new Map([[file, { bytes: limit, hash: '' }]]) };
     expect(ids(PUB_BUDGET, ctx)).toEqual([]);
-    ctx.published.files.set('glossary.json', { bytes: 30_721, hash: '' });
-    expect(ids(PUB_BUDGET, ctx)).toEqual(['glossary.json']);
+    ctx.published.files.set(file, { bytes: limit + 1, hash: '' });
+    expect(ids(PUB_BUDGET, ctx)).toEqual([file]);
   });
 });

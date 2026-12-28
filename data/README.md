@@ -22,7 +22,9 @@ data/
 │   ├── exemplarite/<candidate-id>.yaml  # éléments de parcours judiciaire attestés (spec 011), absents avant la relecture juridique
 │   ├── revues-perimetre.yaml            # revues de périmètre datées et arbitrées (spec 011), facultatif
 │   ├── journal.yaml                     # journal des changements public (spec 012), une entrée par version
-│   └── glossaire.yaml                   # termes définis des énoncés (spec 009), relus avant publication
+│   ├── glossaire.yaml                   # termes définis des énoncés (spec 009), relus avant publication
+│   ├── explications/<question>.yaml     # « En savoir plus » sur une question (spec 018), relues avant publication
+│   └── explications-grille.yaml         # grille de neutralité des explications, publiée sur la page Méthodologie
 ├── campagnes/<theme-id>/                # journaux de campagne : sources.md (recherche), enonces.md (rédaction)
 ├── recherche/                           # corpus de preuves de la recherche (spec 008), jamais publié ni scoré
 ├── extractions/                         # provenance de l'extraction assistée (JSON généré, relu)
@@ -31,6 +33,7 @@ data/
 │   └── costs.json                       # cumul des coûts par modèle et par candidat
 ├── fixtures/
 │   ├── minimal/                         # corpus conforme de test (corpus/, cache/, published/, recherche/)
+│   ├── explications-orientees/          # trois explications orientées, à faire refuser (spec 018)
 │   ├── exemplarite/                     # corpus conforme avec Exemplarité active, entièrement fictif (« Candidat A »)
 │   └── violations/<code>/               # un corpus fautif par règle de validation (SC-001)
 └── reports/                             # rapports de validation locaux, ignorés par git
@@ -201,8 +204,22 @@ rassemble. Le glossaire n'a aucun effet sur la sélection, le score ni le lien d
 - **Circuit** : l'agent propose les termes en `draft` avec un dossier `data/relectures/<date>-glossaire.md`
   (termes retenus et écartés, avec leur motif) ; le propriétaire les relit et les passe en
   `reviewed` ; `pnpm data:glossary` écrit alors `public/data/glossary.json` (termes relus, ordre
-  alphabétique, au plus 30 Kio). Ce fichier est **hors versions** : le corriger n'impose pas de
+  alphabétique, au plus 40 Kio). Ce fichier est **hors versions** : le corriger n'impose pas de
   nouvelle version de banque. `pnpm data:glossary --check` vérifie qu'il suit le corpus.
+
+## Explications des questions (spec 018)
+
+`corpus/explications/<question>.yaml` contient l'explication qu'ouvre « En savoir plus sur cette question » : situation actuelle ou infographie, ce que cherche chaque avis, ce que la question laisse ouvert, sources. Elle n'a aucun effet sur la sélection, le score ou les liens. Champs : [modèle de données](../specs/018-reperes-questions/data-model.md).
+
+1. **Enregistrer les documents** : `pnpm data:source fetch <url> --explication <question>` met le texte en cache et affiche l'empreinte à recopier dans `sources`. Rien n'est ajouté aux sources des candidats. `--from-file` sert quand le téléchargement échoue.
+2. **Rédiger** en `draft` avec le skill `explication-neutre`.
+3. **Contrôler** : la règle `EXPL` de `pnpm data:validate` vérifie le contenu, brouillons compris ([liste des refus](../specs/018-reperes-questions/contracts/donnees-et-controle.md)). Avec le cache, elle retrouve chaque extrait dans son document. Sans cache, comme en CI, elle les signale non vérifiés.
+4. **Relire** : neutralité, partisan et opposant, par trois contributeurs différents de l'auteur. Le lot pilote (`pilot: true`) demande aussi une relecture extérieure. La relecture de neutralité remplit `checklist`.
+5. **Publier** : passer en `reviewed`, puis `pnpm data:explanations` écrit `public/data/explanations.json` (au plus 60 Kio). Ce fichier est **hors versions**, comme le glossaire. Extraits, empreintes, auteur et relectures ne sont jamais publiés.
+
+`pnpm data:explanations --preview` publie aussi un brouillon à qui il manque seulement la relecture extérieure. `data:validate` échoue alors tant que cette relecture n'est pas consignée : le fichier ne peut pas être fusionné par erreur.
+
+**Nombres dans un extrait** : « 547,5 », « 30 400 », « 0,7 % » et les nombres simples en lettres (« cinq ans ») sont reconnus. « 30,400 » se lit 30,4 : pour un document en anglais, préférer sa version française.
 
 ## Gouvernance (FR-041)
 
@@ -224,6 +241,7 @@ Détail des options et des codes de sortie :
 |---|---|
 | `pnpm data:validate` | valide le corpus, calcule couverture et pouvoir discriminant, écrit `data/reports/validation.{md,json}` |
 | `pnpm data:source fetch <url> …` | enregistre une source : texte en cache, empreinte et entrée YAML |
+| `pnpm data:source fetch <url> --explication <question>` | enregistre un document d'explication : texte en cache et empreinte, sans source de candidat |
 | `pnpm data:source check [--online]` | revérifie les empreintes du cache et, en ligne, les adresses |
 | `pnpm data:extract --candidate <id>` | extraction assistée sous plafond de coût (clé d'API locale) |
 | `pnpm data:affirmation list\|accept\|reject` | transforme les affirmations extraites en positions `draft`, ou les rejette |
@@ -232,6 +250,7 @@ Détail des options et des codes de sortie :
 | `pnpm data:gaps [--limit <n>]` | classe les positions manquantes par gain attendu, écrit `data/reports/trous/<date>.{md,json}` |
 | `pnpm data:costs` | affiche le cumul des coûts d'extraction |
 | `pnpm data:glossary [--check]` | publie le glossaire relu dans `public/data/glossary.json` (hors versions) ; `--check` vérifie qu'il suit le corpus |
+| `pnpm data:explanations [--check] [--preview]` | publie la grille et les explications relues dans `public/data/explanations.json` (hors versions) ; `--check` vérifie qu'il suit le corpus |
 
 Toutes acceptent les chemins par défaut du dépôt ; `pnpm data:validate --corpus <dossier>`
 accepte aussi un dossier de fixture (`corpus/`, `cache/`, `published/`).

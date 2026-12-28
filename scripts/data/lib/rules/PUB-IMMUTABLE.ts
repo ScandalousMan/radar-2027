@@ -7,8 +7,8 @@ export const PUB_IMMUTABLE: Rule = {
     if (!published) return [];
     const out: Violation[] = [];
     const { registry, files } = published;
-    // `glossary.json` (009, R11) est publié hors versions et peut changer sans nouvelle version.
-    const expected = new Set<string>(['versions.json', 'glossary.json']);
+    // `glossary.json` (009, R11) et `explanations.json` (018, R1) sont publiés hors versions et peuvent changer sans nouvelle version.
+    const expected = new Set<string>(['versions.json', 'glossary.json', 'explanations.json']);
     registry.versions.forEach((v, i) => {
       const id = `version ${v.number}`;
       if (v.number !== i + 1) out.push(violation('PUB-IMMUTABLE', 'version', id, `numéro ${v.number} attendu ${i + 1}`));

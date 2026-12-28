@@ -5,6 +5,7 @@ import { EXEM_ACT } from './EXEM-ACT';
 import { EXEM_QUESTION } from './EXEM-QUESTION';
 import { EXEM_SCHEMA } from './EXEM-SCHEMA';
 import { EXEM_STAGE } from './EXEM-STAGE';
+import { EXPL } from './EXPL';
 import { FR_003 } from './FR-003';
 import { FR_004 } from './FR-004';
 import { FR_005 } from './FR-005';
@@ -85,6 +86,8 @@ export const RULES: Rule[] = [
   EXEM_QUESTION,
   // Glossaire (spec 009) : muette si data/corpus/glossaire.yaml est absent.
   GLOSS,
+  // Explications (spec 018) : muette sans explication ni grille.
+  EXPL,
   PUB_IMMUTABLE,
   PUB_BUDGET,
   // Journal des changements (spec 012) : muette si data/corpus/journal.yaml est absent.
