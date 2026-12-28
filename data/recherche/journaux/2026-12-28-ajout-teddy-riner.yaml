@@ -1,0 +1,53 @@
+# Journal de mission (spec 008, FR-029) : ajout d'un candidat déclaré absent du registre.
+id: 2026-12-28-ajout-teddy-riner
+mode: PERSONALITY
+author: claude
+model: opus
+request: >-
+  Teddy Riner a annoncé sa candidature le 2026-11-09, au lendemain de la liste du 2026-11-08, et ne figure
+  pas parmi les candidats. Vérifier l'annonce selon le critère declaration-publique-personnelle, vérifier
+  qu'il ne s'est pas retiré, l'enregistrer, et relever les autres annonces postérieures au 2026-11-08.
+startedAt: 2026-12-28
+completedAt: 2026-12-28
+state: completed
+scope:
+  personalities: [teddy-riner]
+  themes: []
+  questions: []
+queries:
+  - { at: 2026-12-28, query: "Teddy Riner candidat élection présidentielle 2027 annonce vidéo Le Parisien novembre 2026", category: NATIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-28, query: "Teddy Riner présidentielle décembre 2026 candidature retrait renonce campagne", category: NATIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-28, query: "liste des candidats déclarés élection présidentielle 2027 décembre 2026", category: NATIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-28, query: "Teddy Riner renonce présidentielle AlertesInfos entourage dément", category: NATIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-28, query: "\"Teddy Riner\" candidat présidentielle parrainages meeting programme fin décembre 2026", category: NATIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-28, query: "\"annonce sa candidature\" élection présidentielle 2027 décembre 2026 nouveau candidat", category: NATIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-28, query: "Jean Lassalle candidat présidentielle 2027 annonce candidature date novembre 2026", category: NATIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-28, query: "Teddy Riner Toulouse déplacement campagne présidentielle 16 décembre 2026", category: PRESS_AGENCIES, tool: WebSearch }
+  - { at: 2026-12-28, query: "Jean Lassalle \"Ça me manquait\" ICI Béarn Bigorre candidat présidentielle 14 décembre 2026", category: REGIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-28, query: "Cédric Rouleau candidat présidentielle 2027 annonce novembre 2026", category: NATIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-28, query: "Serge Tinland candidat présidentielle 2027 déclaration", category: NATIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-28, query: "Teddy Riner présidentielle 27 décembre 2026", category: NATIONAL_MEDIA, tool: WebSearch }
+categoriesExplored: [NATIONAL_MEDIA, REGIONAL_MEDIA, PRESS_AGENCIES, EXISTING_CORPUS]
+categoriesNotExplored:
+  - { category: ORIGINAL_VIDEOS, reason: "vidéo d'annonce non visionnée ; la phrase est rapportée mot pour mot par LCP et Public Sénat" }
+  - { category: SOCIAL_MEDIA, reason: "message publié sur X le 2026-11-09 non lisible sans connexion" }
+  - { category: FULL_INTERVIEWS, reason: "entretien au Parisien du 2026-11-09 non ouvert" }
+  - { category: CAMPAIGN_SITE, reason: "site de campagne non ouvert ; aucune position recherchée dans cette mission" }
+exhaustive: false
+sourcesConsulted:
+  - { url: "https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920", title: "Le judoka Teddy Riner annonce sa candidature à l'élection présidentielle de 2027 (LCP)", outcome: retained, source: teddy-riner-declaration-candidature }
+  - { url: "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-judoka-teddy-riner-se-lance-dans-la-course-a-lelysee-au-milieu-dune-multitude-de-candidats", title: "Teddy Riner se lance dans la course à l'Élysée (Public Sénat)", outcome: rejected, reason: "même phrase que LCP, issue de la même vidéo ; non enregistrée" }
+  - { url: "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html", title: "Direct du 2026-12-02 : Teddy Riner dément tout retrait (franceinfo)", outcome: rejected, reason: "confirme le maintien de la candidature ; non enregistrée, le statut ne change pas" }
+  - { url: "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting", title: "Premier meeting de Teddy Riner en Guadeloupe (LCP, 2026-12-28)", outcome: rejected, reason: "confirme que la campagne se poursuit ; mesures à exploiter lors de la recherche de positions" }
+  - { url: "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html", title: "Les 37 candidats déclarés au 2026-12-18 (franceinfo)", outcome: rejected, reason: "liste de contrôle pour repérer les autres annonces" }
+  - { url: "https://www.ici.fr/emissions/l-invite-de-la-redaction-de-ici-bearn-bigorre/presidentielle-2027-ca-me-manquait-jean-lassalle-repart-en-campagne-mais-doit-reunir-suffisamment-d-argent-8570491", title: "Jean Lassalle repart en campagne (ICI Béarn Bigorre, 2026-12-14)", outcome: rejected, reason: "autre personnalité, laissée à l'arbitrage du propriétaire" }
+evidenceAdded:
+  - teddy-riner-candidature-001
+verified:
+  - "Citation d'annonce retrouvée mot pour mot dans le texte en cache de la source de statut."
+  - "Aucun retrait au 2026-12-28 : démenti du 2026-12-02 (franceinfo), premier meeting le 2026-12-26 (LCP)."
+toVerify:
+  - "Jean Lassalle : candidature rapportée par ICI le 2026-12-14 ; date de la première annonce personnelle non établie."
+  - "Cédric Rouleau : candidature datée de novembre 2026 par un site de recensement ; son site le présente comme candidat, sans date d'annonce trouvée."
+gaps: []
+signals: []
