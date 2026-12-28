@@ -13,7 +13,7 @@ Relecture complète des 581 textes de l'interface (`src/i18n/messages/fr.json`),
 
 **N° 104.** La phrase demandée parlait de deux relecteurs, ce qui ne correspond pas aux données. Le propriétaire a validé une phrase qui dit l'aide d'une IA (2026-12-27).
 
-**Avec la v9, publiée après la 016 et la 017** : les textes 154 à 160 et la question 171, car ils font partie des données publiées. La 171 attend la relecture de ses positions.
+**Avec la v9, publiée après la 016 et la 017** : les textes 154 à 160, car ils font partie des données publiées. La question 171 suit dans la version suivante : ses positions ont été relues le 2026-12-28 ([relecture](../../data/relectures/2026-12-28-referendum-tous-sujets.md)).
 
 **Avant publication** : les définitions du glossaire (161 à 170) sont comparées à leur source. La question 171 demande une relecture des positions (018, FR-019 et FR-020).
 

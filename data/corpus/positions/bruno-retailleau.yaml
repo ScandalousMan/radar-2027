@@ -34,6 +34,22 @@
   reviewer: adrien
   reviewedAt: 2026-11-14
   reviewedHash: sha256:b2803afa0af6676a91d075d2cde48e9832ae7beec937724b891cf91953e22c6f
+- question: democratie-referendum-tous-sujets
+  value: 2
+  evidence: declaration_vote
+  sources:
+    - bruno-retailleau-figaro-constitution-2026-09
+  quote: "le peuple français doit pouvoir décider, par référendum, de toute question législative"
+  quoteSource: bruno-retailleau-figaro-constitution-2026-09
+  justification: "Il veut réviser l'article 11 pour que le peuple puisse décider par référendum de toute question législative, y compris la politique pénale, la politique migratoire et les questions de société."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:103f39e444f43895e3e27644002f4d0da4a1c4d5d4f4fddd9a2271c3c4ebda2a
 
 - question: democratie-referendum-exceptionnel
   value: -1
