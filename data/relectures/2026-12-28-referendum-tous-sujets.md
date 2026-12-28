@@ -26,7 +26,7 @@ L'énoncé dit « un référendum » : un référendum d'initiative citoyenne (R
 
 ## Positions
 
-Pour comparer, la colonne « Avant » donne l'ancienne valeur avec son signe inversé. Sur les 12 positions publiées, 10 sont reprises : 5 gardent leur valeur et 5 changent. Les 2 autres deviennent inconnues.
+Pour comparer, la colonne « Avant » donne l'ancienne valeur avec son signe inversé. Sur les 12 positions publiées, 10 sont reprises : 7 gardent leur valeur et 3 passent de 1 à 2. Les 2 autres deviennent inconnues.
 
 | Candidat | Avant (signe inversé) | Après | Remarque |
 |---|---|---|---|
