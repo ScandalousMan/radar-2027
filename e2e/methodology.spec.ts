@@ -5,6 +5,7 @@ import { MAX_POSITION_GAPS } from '../src/core/summary/gaps';
 import { SUMMARY_LIST_SIZE } from '../src/core/summary/summary';
 import { TIGHT_RANKING_POINTS } from '../src/core/summary/tightness';
 import { BANDS, MIN_THEME_QUESTIONS } from '../src/core/types';
+import { EXPLANATIONS } from './fixtures/explanations';
 import { msg } from './fixtures/published';
 
 type Messages = {
@@ -98,6 +99,16 @@ test.describe('page Méthodologie (FR-042 à FR-045, SC-007)', () => {
       await expect(section).toContainText('En mode court, tout le monde répond aux mêmes questions, 2 par sujet.');
       await expect(section).toContainText('au moins 3 questions par sujet');
     } else await expect(section).toContainText('au moins 1 question en mode court et 3 questions en mode complet');
+  });
+
+  test('explications : préparation et grille publiée, après la neutralité des questions (018, FR-015)', async ({ page }) => {
+    test.skip(!main, 'aucune version publiée');
+    await page.goto('/methodologie');
+    const section = page.locator('section[aria-labelledby="explications"]');
+    await expect(section.getByRole('heading', { level: 2, name: msg('methodology.explanations.title') })).toBeVisible();
+    await expect(section).toContainText(msg('methodology.explanations.body'));
+    await expect(section.getByRole('listitem')).toHaveText(EXPLANATIONS.checklist.map((c) => c.text));
+    await expect(page.locator('section[aria-labelledby="neutralite"] + section')).toHaveAttribute('aria-labelledby', 'explications');
   });
 
   test('accessible depuis le pied de page', async ({ page }) => {

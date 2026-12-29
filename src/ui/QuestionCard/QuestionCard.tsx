@@ -4,10 +4,12 @@ import { useTranslations } from 'next-intl';
 import { useId, type Ref } from 'react';
 import { AnnotatedText } from '@/ui/AnnotatedText';
 import { LikertChoice, type LikertAnswer } from '@/ui/LikertChoice';
+import { QuestionExplanation } from '@/ui/QuestionExplanation';
 
 export type QuestionCardTheme = { id: string; label: string; priority: boolean };
 
 export type QuestionCardProps = {
+  questionId: string;
   /** Position 0-based dans le questionnaire. */
   position: number;
   total: number;
@@ -35,7 +37,7 @@ function KeyIcon() {
 }
 
 /** Une question : énoncé focalisable, thèmes en lecture seule, échelle de réponse. */
-export function QuestionCard({ position, statement, themes, value, onChange, onCommit, disabled = false, headingRef, hint, className = '' }: QuestionCardProps) {
+export function QuestionCard({ questionId, position, statement, themes, value, onChange, onCommit, disabled = false, headingRef, hint, className = '' }: QuestionCardProps) {
   const t = useTranslations('ui.questionCard');
   const statementId = useId();
   return (
@@ -67,6 +69,7 @@ export function QuestionCard({ position, statement, themes, value, onChange, onC
         <h2 id={statementId} ref={headingRef} tabIndex={-1} className="rounded-sm text-2xl font-semibold tracking-tight break-words outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus">
           <AnnotatedText text={statement} />
         </h2>
+        <QuestionExplanation questionId={questionId} statement={statement} />
         {hint ? <p className="text-sm text-fg-muted">{hint}</p> : null}
       </div>
       <LikertChoice name={`question-${position}`} value={value} onChange={onChange} onCommit={onCommit} legend={t('answerLegend')} labelledBy={statementId} disabled={disabled} />

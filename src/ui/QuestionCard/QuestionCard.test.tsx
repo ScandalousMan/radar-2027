@@ -3,6 +3,7 @@ import userEvent from '@testing-library/user-event';
 import { createRef } from 'react';
 import { describe, expect, it, vi } from 'vitest';
 import { GlossaryProvider } from '@/lib/glossary/GlossaryProvider';
+import { ExplanationsProvider } from '@/lib/explanations/ExplanationsProvider';
 import { fr, norm, renderWithIntl } from '@/lib/test-utils';
 import { QuestionCard } from './QuestionCard';
 
@@ -15,7 +16,7 @@ function setup(extra: Partial<Parameters<typeof QuestionCard>[0]> = {}) {
   const onChange = vi.fn();
   const onCommit = vi.fn();
   const headingRef = createRef<HTMLHeadingElement>();
-  renderWithIntl(<QuestionCard position={3} total={25} statement="L’État doit construire davantage de logements." themes={THEMES} value={null} onChange={onChange} onCommit={onCommit} headingRef={headingRef} {...extra} />);
+  renderWithIntl(<QuestionCard questionId="avec-situation" position={3} total={25} statement="L’État doit construire davantage de logements." themes={THEMES} value={null} onChange={onChange} onCommit={onCommit} headingRef={headingRef} {...extra} />);
   return { onChange, onCommit, headingRef };
 }
 
@@ -63,7 +64,7 @@ describe('QuestionCard', () => {
     const statement = 'Faut-il restreindre le droit du sol ?';
     renderWithIntl(
       <GlossaryProvider glossary={{ updatedAt: '2026-11-22', terms: [{ id: 'droit-du-sol', label: 'droit du sol', forms: ['droit du sol'], definition: 'Définition.', sources: [{ url: 'https://www.vie-publique.fr/', title: 'Nationalité', publisher: 'Vie-publique.fr' }] }] }}>
-        <QuestionCard position={0} total={25} statement={statement} themes={THEMES} value={null} onChange={onChange} onCommit={onCommit} headingRef={headingRef} />
+        <QuestionCard questionId="avec-situation" position={0} total={25} statement={statement} themes={THEMES} value={null} onChange={onChange} onCommit={onCommit} headingRef={headingRef} />
       </GlossaryProvider>,
     );
     const heading = screen.getByRole('heading', { level: 2, name: statement });
@@ -75,6 +76,20 @@ describe('QuestionCard', () => {
     expect(onChange).not.toHaveBeenCalled();
     expect(onCommit).not.toHaveBeenCalled();
     expect(screen.getAllByRole('radio').every((r) => !(r as HTMLInputElement).checked)).toBe(true);
+  });
+
+  it('lien « En savoir plus » entre l’énoncé et l’aide, seulement si la question est expliquée (018)', () => {
+    const card = (questions: string[]) => (
+      <ExplanationsProvider questions={questions}>
+        <QuestionCard questionId="avec-situation" position={0} total={25} statement="Énoncé." themes={THEMES} value={null} onChange={vi.fn()} onCommit={vi.fn()} hint="Aide." />
+      </ExplanationsProvider>
+    );
+    const { rerender } = renderWithIntl(card(['autre']));
+    expect(screen.queryByRole('button')).toBeNull();
+    rerender(card(['avec-situation']));
+    const link = screen.getByRole('button', { name: fr.ui.explanation.open });
+    expect(screen.getByRole('heading', { level: 2 }).compareDocumentPosition(link)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+    expect(link.compareDocumentPosition(screen.getByText('Aide.'))).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
   });
 
   it('désactivée : aucune réponse', async () => {

@@ -218,6 +218,26 @@ const REQUIRED_KEYS = [
   'ui.sharePanel.previewTitle',
   'ui.resumeCard.completeTitle',
   'ui.resumeCard.viewResults',
+  // Fonctionnalité 018 : explication d'une question.
+  'ui.explanation.open',
+  'ui.explanation.back',
+  'ui.explanation.loading',
+  'ui.explanation.error',
+  'ui.explanation.situation',
+  'ui.explanation.disagree',
+  'ui.explanation.agree',
+  'ui.explanation.openPoints',
+  'ui.explanation.skip',
+  'ui.explanation.sources',
+  'ui.explanation.agreed',
+  'ui.explanation.debated',
+  'ui.explanation.checkedAt',
+  'ui.explanation.page',
+  'methodology.explanations.title',
+  'methodology.explanations.body',
+  'methodology.explanations.criteria',
+  'feedback.report.explanationTitle',
+  'feedback.report.checkedAt',
 ];
 
 type Tree = { [key: string]: string | Tree };

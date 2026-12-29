@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { getFormatter, getTranslations } from 'next-intl/server';
 import { AGREEMENT_GAP, BANDS, BETWEEN_MAX, COVERAGE_THRESHOLD, EXAMPLE_A, EXAMPLE_B, EXAMPLE_POSITION, MAX_POSITION_GAPS, MIN_THEME_QUESTIONS, PRIORITY_WEIGHT, QUOTA_FLOOR, RATHER_MAX, SHORT_PER_THEME, SUMMARY_LIST_SIZE, TIGHT_RANKING_POINTS, type Ratio } from '@/core';
 import { loadCurrentMain } from '@/lib/dataset';
+import { readExplanationsAtBuild } from '@/lib/explanations/load.server';
 import { AGREEMENT_LEVELS, MIN_RADAR_AXES, MIXED_RANGE } from '@/lib/results/types';
 import { parseDay } from '@/lib/published-date';
 import { Button } from '@/ui/Button';
@@ -35,6 +36,7 @@ export default async function MethodologyPage() {
   const tGlossary = await getTranslations('glossary');
   const format = await getFormatter();
   const main = loadCurrentMain();
+  const explanations = readExplanationsAtBuild();
   const day = (d: string) => format.dateTime(parseDay(d), { day: 'numeric', month: 'long', year: 'numeric' });
 
   return (
@@ -207,6 +209,22 @@ export default async function MethodologyPage() {
               ))}
             </ul>
           </section>
+
+          {/* 018 : la section paraît avec la première explication, comme les liens qu'elle décrit. */}
+          {explanations && explanations.explanations.length > 0 ? (
+            <section aria-labelledby="explications" className={SECTION}>
+              <h2 id="explications" className={H2}>
+                {t('explanations.title')}
+              </h2>
+              <p>{t('explanations.body')}</p>
+              <p className="text-fg-muted">{t('explanations.criteria')}</p>
+              <ul className="flex list-disc flex-col gap-2 pl-5">
+                {explanations.checklist.map((c) => (
+                  <li key={c.id}>{c.text}</li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
 
           <section aria-labelledby="criteres" className={SECTION}>
             <h2 id="criteres" className={H2}>

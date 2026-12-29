@@ -1,8 +1,9 @@
+import { readFileSync } from 'node:fs';
 import { createTranslator } from 'next-intl';
 import { describe, expect, it } from 'vitest';
 import fr from '@/i18n/messages/fr.json';
 import { site } from '@/lib/site';
-import { buildReportUrl, type ReportedPosition } from './report';
+import { buildExplanationReportUrl, buildReportUrl, type ReportedPosition } from './report';
 
 const t = createTranslator({ locale: 'fr', messages: fr, namespace: 'feedback.report' });
 
@@ -68,5 +69,35 @@ describe('buildReportUrl', () => {
       expect(links.github).not.toContain(forbidden);
       expect(links.email).not.toContain(forbidden);
     }
+  });
+});
+
+describe('buildExplanationReportUrl (018)', () => {
+  const explanation = { questionId: 'energie-nucleaire', statement: 'Il faut réduire la part du nucléaire.', checkedAt: '2026-12-28' };
+
+  it('formulaire GitHub : identifiant, énoncé et date de vérification seulement', () => {
+    const url = new URL(buildExplanationReportUrl(explanation, t).github);
+    expect(url.origin + url.pathname).toBe(`${site.repoUrl}/issues/new`);
+    expect(url.hash).toBe('');
+    expect(Object.fromEntries(url.searchParams)).toEqual({
+      template: 'signalement-explication.yml',
+      title: '[Signalement] Explication — energie-nucleaire',
+      question: 'energie-nucleaire',
+      enonce: explanation.statement,
+      verification: '2026-12-28',
+    });
+  });
+
+  it('e-mail : même contenu, correction et source à compléter, rien du parcours', () => {
+    const { email } = buildExplanationReportUrl({ ...explanation, answer: -2, fragment: '#1.abcdef' } as typeof explanation, t);
+    expect(email.startsWith(`mailto:${site.contactEmail}?subject=`)).toBe(true);
+    const body = decodeURIComponent(email.split('&body=')[1]!);
+    for (const part of [explanation.questionId, explanation.statement, '2026-12-28', 'Correction proposée', 'Source à l’appui']) expect(body).toContain(part);
+    expect(email).toBe(buildExplanationReportUrl(explanation, t).email);
+  });
+
+  it('le formulaire a les champs préremplis', () => {
+    const form = readFileSync('.github/ISSUE_TEMPLATE/signalement-explication.yml', 'utf8');
+    for (const id of ['question', 'enonce', 'verification', 'correction', 'source-appui']) expect(form).toContain(`id: ${id}\n`);
   });
 });

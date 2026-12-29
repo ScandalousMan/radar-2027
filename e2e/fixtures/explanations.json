@@ -1,0 +1,257 @@
+{
+  "updatedAt": "2026-12-28",
+  "checklist": [
+    {
+      "id": "both-would-sign",
+      "text": "Chaque avis pourrait être signé par les personnes qui le défendent."
+    },
+    {
+      "id": "goal-not-fact",
+      "text": "Un avis est présenté comme un but ou une crainte, jamais comme un fait établi."
+    },
+    {
+      "id": "same-care",
+      "text": "Les deux avis ont le même style, une longueur proche et autant de sources."
+    },
+    {
+      "id": "no-added-condition",
+      "text": "L'explication n'ajoute aucune condition à la question. Elle signale ce qui reste ouvert."
+    },
+    {
+      "id": "figures-in-context",
+      "text": "Chaque chiffre a son unité, son périmètre, son année et sa source."
+    },
+    {
+      "id": "fair-period",
+      "text": "Une évolution commence au début de la série disponible ou à une date fixée par la loi."
+    },
+    {
+      "id": "no-name-no-poll",
+      "text": "Aucun candidat, aucun parti et aucun sondage n'est cité."
+    },
+    {
+      "id": "both-if-contested",
+      "text": "Si deux sources sérieuses se contredisent, l'explication donne les deux ou aucune."
+    }
+  ],
+  "explanations": [
+    {
+      "question": "t01-q00",
+      "checkedAt": "2026-12-20",
+      "infographic": {
+        "title": "D’où vient l’électricité de la commune inventée",
+        "scenes": [
+          {
+            "form": "flux",
+            "origins": [
+              {
+                "object": "centrale-nucleaire",
+                "label": "nucléaire",
+                "value": {
+                  "value": 60,
+                  "unit": "%",
+                  "source": "bilan",
+                  "page": "8"
+                }
+              },
+              {
+                "object": "renouvelables",
+                "label": "renouvelables",
+                "value": {
+                  "value": 40,
+                  "unit": "%",
+                  "source": "bilan",
+                  "page": "8"
+                }
+              }
+            ],
+            "arrival": {
+              "object": "ville",
+              "label": "consommés en un an",
+              "value": {
+                "value": 12.5,
+                "unit": "GWh",
+                "source": "bilan",
+                "page": "8"
+              }
+            }
+          }
+        ],
+        "scope": "Commune inventée",
+        "year": 2025,
+        "textEquivalent": "Dans la commune inventée, 60 % de l’électricité vient du nucléaire et 40 % des renouvelables."
+      },
+      "disagree": {
+        "text": "Garder la règle fictive actuelle, car un changement compliquerait la vie des habitants de la commune inventée.",
+        "sources": [
+          {
+            "source": "avis-a",
+            "page": "3"
+          },
+          {
+            "source": "debat"
+          }
+        ]
+      },
+      "agree": {
+        "text": "Changer la règle fictive actuelle, pour que les habitants de la commune inventée aient plus de choix.",
+        "sources": [
+          {
+            "source": "avis-b"
+          },
+          {
+            "source": "debat",
+            "page": "12"
+          }
+        ]
+      },
+      "open": "La question fictive ne dit pas à partir de quelle date la règle changerait.",
+      "skipReminder": true,
+      "agreed": [
+        {
+          "text": "La règle fictive existe depuis 2010.",
+          "source": "bilan",
+          "page": "4"
+        }
+      ],
+      "debated": [
+        {
+          "text": "Le coût fictif serait de 12 millions d’euros.",
+          "source": "debat",
+          "value": 12,
+          "unit": "millions d’euros",
+          "scope": "Commune inventée",
+          "year": 2025
+        }
+      ],
+      "sources": [
+        {
+          "id": "bilan",
+          "title": "Bilan fictif",
+          "publisher": "Observatoire fictif",
+          "url": "https://exemple.invalid/bilan",
+          "publishedAt": "2026-02",
+          "accessedAt": "2026-12-20",
+          "kind": "officielle"
+        },
+        {
+          "id": "avis-a",
+          "title": "Contribution fictive A",
+          "publisher": "Association fictive A",
+          "url": "https://exemple.invalid/avis-a",
+          "publishedAt": "2025-06-14",
+          "accessedAt": "2026-12-20",
+          "kind": "defenseurs"
+        },
+        {
+          "id": "avis-b",
+          "title": "Contribution fictive B",
+          "publisher": "Association fictive B",
+          "url": "https://exemple.invalid/avis-b",
+          "publishedAt": "2025",
+          "accessedAt": "2026-12-20",
+          "kind": "defenseurs"
+        },
+        {
+          "id": "debat",
+          "title": "Débat fictif",
+          "publisher": "Assemblée fictive",
+          "url": "https://exemple.invalid/debat",
+          "publishedAt": "2026-03-02",
+          "accessedAt": "2026-12-20",
+          "kind": "institution"
+        }
+      ]
+    },
+    {
+      "question": "t04-q00",
+      "checkedAt": "2026-12-20",
+      "situation": {
+        "text": "Aujourd’hui, la règle fictive s’applique à tous les habitants de la commune inventée.",
+        "source": "bilan",
+        "page": "5"
+      },
+      "disagree": {
+        "text": "Garder la règle fictive actuelle, car un changement compliquerait la vie des habitants de la commune inventée.",
+        "sources": [
+          {
+            "source": "avis-a",
+            "page": "3"
+          },
+          {
+            "source": "debat"
+          }
+        ]
+      },
+      "agree": {
+        "text": "Changer la règle fictive actuelle, pour que les habitants de la commune inventée aient plus de choix.",
+        "sources": [
+          {
+            "source": "avis-b"
+          },
+          {
+            "source": "debat",
+            "page": "12"
+          }
+        ]
+      },
+      "open": "La question fictive ne dit pas à partir de quelle date la règle changerait.",
+      "skipReminder": false,
+      "agreed": [
+        {
+          "text": "La règle fictive existe depuis 2010.",
+          "source": "bilan",
+          "page": "4"
+        }
+      ],
+      "debated": [
+        {
+          "text": "Le coût fictif serait de 12 millions d’euros.",
+          "source": "debat",
+          "value": 12,
+          "unit": "millions d’euros",
+          "scope": "Commune inventée",
+          "year": 2025
+        }
+      ],
+      "sources": [
+        {
+          "id": "bilan",
+          "title": "Bilan fictif",
+          "publisher": "Observatoire fictif",
+          "url": "https://exemple.invalid/bilan",
+          "publishedAt": "2026-02",
+          "accessedAt": "2026-12-20",
+          "kind": "officielle"
+        },
+        {
+          "id": "avis-a",
+          "title": "Contribution fictive A",
+          "publisher": "Association fictive A",
+          "url": "https://exemple.invalid/avis-a",
+          "publishedAt": "2025-06-14",
+          "accessedAt": "2026-12-20",
+          "kind": "defenseurs"
+        },
+        {
+          "id": "avis-b",
+          "title": "Contribution fictive B",
+          "publisher": "Association fictive B",
+          "url": "https://exemple.invalid/avis-b",
+          "publishedAt": "2025",
+          "accessedAt": "2026-12-20",
+          "kind": "defenseurs"
+        },
+        {
+          "id": "debat",
+          "title": "Débat fictif",
+          "publisher": "Assemblée fictive",
+          "url": "https://exemple.invalid/debat",
+          "publishedAt": "2026-03-02",
+          "accessedAt": "2026-12-20",
+          "kind": "institution"
+        }
+      ]
+    }
+  ]
+}

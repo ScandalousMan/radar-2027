@@ -4,6 +4,8 @@
 // lu côté client par `ResultsApp`.
 import type { Metadata, ResolvingMetadata } from 'next';
 import { getTranslations } from 'next-intl/server';
+import { ExplanationsProvider } from '@/lib/explanations/ExplanationsProvider';
+import { explainedQuestions } from '@/lib/explanations/load.server';
 import { GlossaryProvider } from '@/lib/glossary/GlossaryProvider';
 import { ResultsApp } from './ResultsApp';
 
@@ -23,7 +25,10 @@ export default function ResultsPage() {
   // Glossaire récupéré côté client en parallèle du jeu de données (009, FR-021 : sans effet sur le résultat).
   return (
     <GlossaryProvider>
-      <ResultsApp />
+      {/* Identifiants des questions expliquées seulement : le contenu est demandé à l'ouverture (018). */}
+      <ExplanationsProvider questions={explainedQuestions()}>
+        <ResultsApp />
+      </ExplanationsProvider>
     </GlossaryProvider>
   );
 }

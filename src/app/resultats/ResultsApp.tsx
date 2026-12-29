@@ -636,7 +636,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
                   <ul className="flex flex-col gap-3">
                     {group.questions.map((q) => (
                       <li key={q.questionId} data-question={q.questionId} tabIndex={-1} className={targetClass}>
-                        <QuestionDetail text={q.text} themes={q.themeLabels} answer={q.answer} position={q.position} agreement={q.agreement} evidence={q.evidence} detailState={detailState} {...extrasOf(q)} />
+                        <QuestionDetail questionId={q.questionId} text={q.text} themes={q.themeLabels} answer={q.answer} position={q.position} agreement={q.agreement} evidence={q.evidence} detailState={detailState} {...extrasOf(q)} />
                       </li>
                     ))}
                   </ul>
@@ -669,7 +669,7 @@ export function ResultsApp({ fetcher }: { fetcher?: typeof fetch }) {
               <ul className="flex flex-col gap-3">
                 {sheet.skipped.map((q) => (
                   <li key={q.questionId} data-question={q.questionId}>
-                    <QuestionDetail text={q.text} themes={q.themeLabels} answer="skipped" position={q.position} agreement={null} evidence={q.evidence} detailState={detailState} {...extrasOf(q)} />
+                    <QuestionDetail questionId={q.questionId} text={q.text} themes={q.themeLabels} answer="skipped" position={q.position} agreement={null} evidence={q.evidence} detailState={detailState} {...extrasOf(q)} />
                   </li>
                 ))}
               </ul>

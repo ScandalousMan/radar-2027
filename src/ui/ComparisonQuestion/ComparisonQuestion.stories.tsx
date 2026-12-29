@@ -1,4 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
+import { ExplanationsProvider } from '@/lib/explanations/ExplanationsProvider';
+import { FILE } from '../QuestionExplanation/fixture';
 import { ComparisonQuestion, type ComparisonQuestionCell } from './ComparisonQuestion';
 
 const cell = (i: 1 | 2 | 3, position: ComparisonQuestionCell['position'], extra: Partial<ComparisonQuestionCell> = {}): ComparisonQuestionCell => ({
@@ -18,7 +20,7 @@ const cell = (i: 1 | 2 | 3, position: ComparisonQuestionCell['position'], extra:
 const meta = {
   title: 'UI/ComparisonQuestion',
   component: ComparisonQuestion,
-  args: { text: 'Énoncé fictif soumis à l’accord.', answer: 1, cells: [cell(1, 2), cell(2, -1)] },
+  args: { questionId: 'avec-situation', text: 'Énoncé fictif soumis à l’accord.', answer: 1, cells: [cell(1, 2), cell(2, -1)] },
   // Le bloc suit toujours un titre de section de niveau 2.
   decorators: [
     (Story) => (
@@ -38,3 +40,13 @@ export const AvecMentionDAccord: Story = { name: 'Avec mention d’accord', args
 export const PositionInconnue: Story = { name: 'Trois candidats, une position inconnue', args: { cells: [cell(1, 2), cell(2, null), cell(3, -2)] } };
 export const Etroit320: Story = { name: 'Étroit 320 px', globals: { viewport: { value: 'mobile320', isRotated: false } } };
 export const Sombre: Story = { name: 'Thème sombre', globals: { theme: 'sombre' } };
+export const AvecExplication: Story = {
+  name: 'Avec explication',
+  decorators: [
+    (Story) => (
+      <ExplanationsProvider questions={['avec-situation']} load={async () => FILE}>
+        <Story />
+      </ExplanationsProvider>
+    ),
+  ],
+};

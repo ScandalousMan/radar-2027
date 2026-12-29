@@ -3,6 +3,8 @@ import { useState } from 'react';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { GlossaryProvider } from '@/lib/glossary/GlossaryProvider';
 import fr from '@/i18n/messages/fr.json';
+import { ExplanationsProvider } from '@/lib/explanations/ExplanationsProvider';
+import { FILE } from '@/ui/QuestionExplanation/fixture';
 import { QuestionCard, type QuestionCardProps } from './QuestionCard';
 import { expectHighlighted } from '@/ui/DefinedTerm/story-checks';
 
@@ -25,6 +27,7 @@ const meta = {
   component: QuestionCard,
   render: (args) => <Controlled {...args} />,
   args: {
+    questionId: 'avec-situation',
     position: 0,
     total: 25,
     statement: 'L’État doit construire davantage de logements sociaux, y compris dans les communes qui n’en veulent pas.',
@@ -83,6 +86,20 @@ export const AvecAideEtroit: Story = {
     await expect(document.documentElement.scrollWidth).toBeLessThanOrEqual(document.documentElement.clientWidth);
   },
 };
+
+/** Lien « En savoir plus » (018), entre l'énoncé et l'aide. */
+export const AvecExplication: Story = {
+  name: 'Avec explication',
+  args: { hint: fr.questionnaire.questions.hint },
+  decorators: [
+    (Story) => (
+      <ExplanationsProvider questions={['avec-situation']} load={async () => FILE}>
+        <Story />
+      </ExplanationsProvider>
+    ),
+  ],
+};
+export const AvecExplicationEtroit: Story = { ...AvecExplication, name: 'Avec explication, 320 px', globals: { viewport: { value: 'mobile320', isRotated: false } } };
 
 const GLOSSARY = {
   updatedAt: '2026-11-22',

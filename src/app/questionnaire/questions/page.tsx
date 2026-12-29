@@ -96,6 +96,7 @@ function Questions({ draft }: { draft: Draft }) {
       </p>
       <QuestionCard
         key={question.id}
+        questionId={question.id}
         position={position}
         total={total}
         statement={question.text}

@@ -1,9 +1,11 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
+import { useId } from 'react';
 import { AnnotatedText } from '../AnnotatedText';
 import { type EvidenceLevel } from '../EvidenceBadge';
 import { PositionEvidence, type QuestionDetailSource } from '../PositionEvidence';
+import { QuestionExplanation } from '../QuestionExplanation';
 
 export type ScaleValue = -2 | -1 | 0 | 1 | 2;
 
@@ -13,6 +15,7 @@ export type AgreementLevel = 'identical' | 'close' | 'intermediate' | 'distant' 
 export type { QuestionDetailSource };
 
 export type QuestionDetailProps = {
+  questionId: string;
   text: string;
   themes: readonly string[];
   answer: ScaleValue | 'skipped';
@@ -34,19 +37,21 @@ const ANSWER_KEYS = { [-2]: 'stronglyDisagree', [-1]: 'disagree', 0: 'neutral', 
 const POSITION_KEYS = { [-2]: 'minus2', [-1]: 'minus1', 0: 'zero', 1: 'plus1', 2: 'plus2' } as const;
 
 /** Une question de la fiche (FR-015 à FR-017) : réponse, position, palier d'accord, preuve, citation, source. */
-export function QuestionDetail({ text, themes, answer, position, agreement, evidence, quote = null, source = null, detailState, reportHref, reportEmailHref, className = '' }: QuestionDetailProps) {
+export function QuestionDetail({ questionId, text, themes, answer, position, agreement, evidence, quote = null, source = null, detailState, reportHref, reportEmailHref, className = '' }: QuestionDetailProps) {
   const t = useTranslations('ui.questionDetail');
   const tLikert = useTranslations('ui.likert');
   const tPosition = useTranslations('ui.positionCard.value');
   const tAgreement = useTranslations('results.agreement');
+  const statementId = useId();
   const known = position !== null;
   return (
     <article className={['flex flex-col gap-3 rounded-md border border-border bg-surface p-4', className].filter(Boolean).join(' ')}>
       <div className="flex flex-col gap-1">
         <p className="text-xs text-fg-muted">{themes.join(' · ')}</p>
-        <h4 className="font-medium break-words">
+        <h4 id={statementId} className="font-medium break-words">
           <AnnotatedText text={text} />
         </h4>
+        <QuestionExplanation questionId={questionId} statement={text} place="results" describedBy={statementId} />
       </div>
       <dl className="grid grid-cols-1 gap-x-4 gap-y-1 text-sm sm:grid-cols-[auto_1fr]">
         <dt className="text-fg-muted">{t('yourAnswer')}</dt>
