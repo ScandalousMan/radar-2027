@@ -1,0 +1,27 @@
+# Preuves de Clara Egger (spec 008). Corpus de recherche : jamais publié, jamais scoré.
+
+- id: clara-egger-candidature-001
+  personality: clara-egger
+  kind: CANDIDACY
+  candidacyStatus: DECLARED
+  journal: 2026-12-28-candidats-declares
+  quoteStatus: VERIFIED_QUOTE
+  quote: "C'est pourquoi je suis candidate"
+  speaker: Clara Egger
+  context: "Communiqué publié sur le site de son mouvement ; candidature déjà évoquée dans la presse depuis avril 2026."
+  verificationNotes: "Citation retrouvée mot pour mot dans le texte en cache de la source clara-egger-declaration-candidature."
+  source: clara-egger-declaration-candidature
+  publisher: solutiondemocratique.fr
+  locator: { kind: passage, value: "C'est pourquoi je suis candidate" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: "Document publié par la personne ou son mouvement."
+  statedAt: { date: 2026-06-08, precision: day }
+  researchedAt: 2026-12-28
+  verifiedAt: 2026-12-28
+  createdAt: 2026-12-28
+  updatedAt: 2026-12-28

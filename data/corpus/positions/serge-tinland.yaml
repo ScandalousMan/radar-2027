@@ -1,0 +1,409 @@
+# Positions de Serge Tinland (FR-016 à FR-022). Rédigées par claude, validées par relecture (FR-021).
+
+- question: energie-reduire-part-nucleaire
+  value: 1
+  evidence: programme
+  sources:
+    - serge-tinland-environnement
+  quote: "Fermeture programmée de toutes les centrales nucléaires à court et moyen terme."
+  quoteSource: serge-tinland-environnement
+  justification: "Le programme ferme toutes les centrales nucléaires, une mesure plus large que la réduction de leur part, dans le même sens, d'où 1 par convention."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:c271d76e77388b0e726b1ea9c2fb82236358565f1c2efdf5afab9666c6bb2a66
+
+- question: energie-nouveaux-reacteurs-au-dela-epr2
+  value: -2
+  evidence: programme
+  sources:
+    - serge-tinland-energie
+  quote: "arrêter progressivement, mais totalement la filière nucléaire"
+  quoteSource: serge-tinland-energie
+  justification: "Le programme arrête toute la filière nucléaire, ce qui exclut de nouveaux réacteurs."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:f500bb026c53dd78e2b7c4e30fcaaf9b93952544a87625435b9e3c198fb27fd3
+
+- question: energie-petits-reacteurs-modulaires
+  value: -1
+  evidence: programme
+  sources:
+    - serge-tinland-energie
+  quote: "arrêter progressivement, mais totalement la filière nucléaire"
+  quoteSource: serge-tinland-energie
+  justification: "L'arrêt de toute la filière nucléaire exclut les petits réacteurs, que le programme ne cite pas, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:a8b58ca45bcb4e3d3266ff844765a77d5ef2eff80841bd3eca3959147b05e144
+
+- question: energie-accelerer-eolien-terrestre
+  value: -2
+  evidence: programme
+  sources:
+    - serge-tinland-environnement
+  quote: "Fin des implantations des parcs éoliens sur le territoire français, avec démantèlement des parcs déjà existants"
+  quoteSource: serge-tinland-environnement
+  justification: "Le programme arrête les implantations d'éoliennes et démonte les parcs existants."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:6b7e43b2af7890a244f4f5a16eeb28a4957484b4c6b8404d0e8516425d871ff0
+
+- question: energie-suspendre-nouvelles-eoliennes
+  value: 1
+  evidence: programme
+  sources:
+    - serge-tinland-environnement
+  quote: "Fin des implantations des parcs éoliens sur le territoire français, avec démantèlement des parcs déjà existants"
+  quoteSource: serge-tinland-environnement
+  justification: "Le programme met fin aux nouvelles éoliennes et démonte les parcs existants, une mesure plus large qu'une suspension, dans le même sens, d'où 1 par convention."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:0f9743027de36d5c34b3530659e8a851116484655a4845136b9cd3c2d8ee190f
+
+- question: agriculture-pesticides-moitie-2030
+  value: 1
+  evidence: programme
+  sources:
+    - serge-tinland-environnement
+  quote: "Réglementation hyper stricte des insecticides dans notre agriculture, et abolition totale des néonicotinoïdes"
+  quoteSource: serge-tinland-environnement
+  justification: "Le programme restreint fortement les insecticides et interdit les néonicotinoïdes, sans fixer d'objectif chiffré, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:6f0bc75f7e4de9b4df3ebc99dc65e9bb0a4300b2e262f0ffd5e6089d3639d439
+
+- question: transport-subventionner-fret-ferroviaire
+  value: 1
+  evidence: programme
+  sources:
+    - serge-tinland-environnement
+  quote: "Développer fortement le ferroutage tout en préservant les surfaces agricoles."
+  quoteSource: serge-tinland-environnement
+  justification: "Le programme veut développer fortement le transport de camions par le train, sans parler de subvention, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:683c5e78de90e1dfe61f80fd8e39c8806c7d1e848eb15ec1b9577d7c5c1aca28
+
+- question: economie-prix-energie-reglementes
+  value: 1
+  evidence: programme
+  sources:
+    - serge-tinland-energie
+  quote: "fin de l'ouverture à la concurrence de l'énergie ! reprise du contrôle de l'énergie par l'état"
+  quoteSource: serge-tinland-energie
+  justification: "Le programme met fin à la concurrence et rend à l'État le contrôle de l'énergie, sans parler de prix réglementés, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:c5c6c13c601023afb10d7e7a0258ae26ae3b15c037afe2be6bd6f51449014387
+
+- question: international-quitter-commandement-otan
+  value: 1
+  evidence: programme
+  sources:
+    - serge-tinland-programme
+  quote: "Stopper notre pacte avec le diable : l'OTAN"
+  quoteSource: serge-tinland-programme
+  justification: "Le programme veut rompre avec l'OTAN : une mesure plus large que la sortie du commandement intégré, dans le même sens, d'où 1 par convention."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:2a49ba77b44dbc93ac82be3f15bce8d45cb28ccfe66442a62dc14488846cb114
+
+- question: travail-retraite-62-ans
+  value: 1
+  evidence: programme
+  sources:
+    - serge-tinland-social
+  quote: "Retraite à taux plein à 55 ans et départ à 60 ans maximum"
+  quoteSource: serge-tinland-social
+  justification: "Le programme fixe un départ à 60 ans au plus tard, au-delà d'un retour à 62 ans. Mesure plus large que l'énoncé, dans le même sens : 1 par convention."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:c7a8fe367a1a5897c0a3be4052fe35dde13f0c530c9e5d76945bf7a0d3cc0b03
+
+- question: travail-retraite-au-dela-64-ans
+  value: -2
+  evidence: programme
+  sources:
+    - serge-tinland-social
+  quote: "Retraite à taux plein à 55 ans et départ à 60 ans maximum"
+  quoteSource: serge-tinland-social
+  justification: "Le programme abaisse l'âge de départ, à l'inverse d'un report au-delà de 64 ans."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:5f53fa6283bfaaf57c2eda4d23a6e0f73496d5988072951559502f354ddd7bf1
+
+- question: travail-smic-au-dela-inflation
+  value: 1
+  evidence: programme
+  sources:
+    - serge-tinland-social
+  quote: "Il doit passer à 1600 € mensuels net"
+  quoteSource: serge-tinland-social
+  justification: "Le programme porte le SMIC à 1 600 euros nets par mois, sans se référer à l'inflation, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:7f9ca420c9497ac4fee7dbbeae83b4b1dc02453bb0a99f883ab5fb1b0c5dd950
+
+- question: travail-duree-travail-accord-entreprise
+  value: -1
+  evidence: programme
+  sources:
+    - serge-tinland-economie
+  quote: "Passer des 35 heures à 32 heures minimum"
+  quoteSource: serge-tinland-economie
+  justification: "Le programme réduit la durée du travail à 32 heures, à l'opposé d'une durée portée au-delà de 35 heures ; il ne parle pas des accords d'entreprise, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:eb321149c947b1a7362f9603cbe9beebc87c3cc42eed48a87bc5e3d33dd9456a
+
+- question: fiscalite-impot-fortune-retabli
+  value: 2
+  evidence: programme
+  sources:
+    - serge-tinland-economie
+  quote: "une taxe des millionnaires, et il faut aussi mieux taxer les revenus du capital"
+  quoteSource: serge-tinland-economie
+  justification: "Le programme rétablit un impôt sur la fortune et taxe le capital des plus riches."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:4a1d5b5162a5a85704f16559578eec09bee18eb05dc8d3166ad096918dbaedb0
+
+- question: fiscalite-reduire-allegements-cotisations
+  value: 1
+  evidence: programme
+  sources:
+    - serge-tinland-economie
+  quote: "Fin des cadeaux fiscaux (Exonérations fiscales et Exonérations de cotisations sociales)."
+  quoteSource: serge-tinland-economie
+  justification: "Le programme met fin à toutes les exonérations de cotisations sociales, une mesure plus large qu'une réduction, dans le même sens, d'où 1 par convention."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:591b552e575e5e90a91d102dcb30b3eb5818c5795f8314d6a8da0536d1f00ba2
+
+- question: numerique-taxe-plateformes
+  value: 1
+  evidence: programme
+  sources:
+    - serge-tinland-social
+  quote: "Taxation fiscale des grands groupes internationaux sur le territoire : Google, Macdonald, Facebook"
+  quoteSource: serge-tinland-social
+  justification: "Le programme veut taxer en France des groupes comme Google et Facebook, sans préciser que l'impôt porterait sur le chiffre d'affaires, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:9e8ab8f0b84f8f8e1ceda0e64bd5e491f2983e522660142ef05f712ef5657acb
+
+- question: transport-autoroutes-concedees-v2
+  value: -2
+  evidence: programme
+  sources:
+    - serge-tinland-programme
+  quote: "Ne plus reconduire la concession des autoroutes aux privés"
+  quoteSource: serge-tinland-programme
+  justification: "Le programme refuse de reconduire les concessions d'autoroutes."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:db96f39e1918bd40505fa8aa6be1f1ba85f744aa1039e7fac758e4117f4b231c
+
+- question: societe-uniforme-ecole-publique
+  value: 1
+  evidence: programme
+  sources:
+    - serge-tinland-education
+  quote: "Un retour à l'uniforme favorisera une intégration égalitaire et respectueuse de l'ensemble des étudiants."
+  quoteSource: serge-tinland-education
+  justification: "Le programme est favorable au retour de l'uniforme, sans dire qu'il serait obligatoire, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:56c028f61b57f459bb12cd47246b0961fdd87cc5fb7e0d4096c126d788e10a31
+
+- question: sante-hausse-franchises-medicales
+  value: -2
+  evidence: programme
+  sources:
+    - serge-tinland-sante
+  quote: "La santé doit être totalement gratuite pour les patients !"
+  quoteSource: serge-tinland-sante
+  justification: "Le programme veut des soins gratuits pour les patients, à l'inverse d'une hausse des franchises."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:09dda538bd07b727b012cb317d20b9e0a8c87c763d451060d516c96733f265bb
+
+- question: economie-reduire-nombre-fonctionnaires
+  value: -1
+  evidence: programme
+  sources:
+    - serge-tinland-sante
+  quote: "Création au plus vite de 120 000 postes au sein de l'hôpital public."
+  quoteSource: serge-tinland-sante
+  justification: "Le programme crée 120 000 postes à l'hôpital public, sans se prononcer sur l'ensemble de la fonction publique, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:eb765aefb170dc3990c39d473942ce95da2cf0e3fbb28216a6e4084429b64cf4
+
+- question: economie-participations-etat-industrie
+  value: 1
+  evidence: programme
+  sources:
+    - serge-tinland-economie
+  quote: "Nationalisation de certaines banques de crédits et d'entreprises privées."
+  quoteSource: serge-tinland-economie
+  justification: "Le programme prévoit de nationaliser certaines entreprises, sans viser l'industrie stratégique, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:3533e294a762363f0c2f1b4c911a03969767fec1da4e2b15e54b67e7e54ec9bf
+
+- question: international-primaute-loi-nationale-v2
+  value: 1
+  evidence: programme
+  sources:
+    - serge-tinland-europe
+  quote: "fin du dictat de Bruxelles et retour à la souveraineté nationale"
+  quoteSource: serge-tinland-europe
+  justification: "Le programme veut revenir à la souveraineté nationale face à Bruxelles, sans formuler de règle en cas de conflit de lois, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:aa1042f83199a99a350fda5cfac52ef9c2d5b8f9af886609a6370afed0b55b85
+
+- question: economie-alleger-regles-entreprises
+  value: 1
+  evidence: programme
+  sources:
+    - serge-tinland-economie
+  quote: "Suppression des charges et contraintes administratives."
+  quoteSource: serge-tinland-economie
+  justification: "Le programme veut supprimer des contraintes administratives pour les entreprises, sans détailler les règles visées, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:e2723ed42cca3fae523281cfbc9ff388be582466b40f46211c5c299fdfdfcce4
+
+- question: economie-accords-libre-echange
+  value: -1
+  evidence: programme
+  sources:
+    - serge-tinland-programme
+  quote: "Ne pas adhérer au plan transatlantique"
+  quoteSource: serge-tinland-programme
+  justification: "Le programme rejette l'accord de libre-échange transatlantique, sans se prononcer sur les autres accords, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:aa4e6e3479b9c7f03c1ea474190e73bfb3bbfa15c9a5f36b8c8f9b7579c5d22c

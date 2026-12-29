@@ -1,0 +1,615 @@
+# Positions de Olivier Becht (FR-016 à FR-022). Rédigées par claude, validées par relecture (FR-021).
+
+- question: democratie-referendum-initiative-citoyenne
+  value: 2
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-8
+  quote: "la plus grande réforme sera l'instauration d'un référendum d'initiative citoyenne"
+  quoteSource: olivier-becht-livre-partie-8
+  justification: "Le projet instaure un référendum d'initiative citoyenne déclenché par les signatures de 2 % du corps électoral."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:06e2a2e6774d93bfb866491359ac1407efdf2ce8a15ec1deff6950efc1cbdb56
+
+- question: democratie-referendum-reserve-elus-v2
+  value: -2
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-8
+  quote: "Les citoyens doivent pouvoir soumettre directement une réforme au vote quand ils jugent leurs représentants immobiles."
+  quoteSource: olivier-becht-livre-partie-8
+  justification: "Les citoyens pourraient déclencher eux-mêmes un vote national : le président et le Parlement n'en auraient plus l'exclusivité."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:e9036f9e2c3163f617b710c04ee3a4d23da8d2d5020c44d443058c0b5a47b862
+
+- question: democratie-referendum-exceptionnel
+  value: -1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-8
+  quote: "les deux sujets les mieux soutenus seront retenus chaque année"
+  quoteSource: olivier-becht-livre-partie-8
+  justification: "Jusqu'à deux référendums citoyens pourraient se tenir chaque année, ce qui s'écarte d'un recours exceptionnel sans le rejeter en ces termes, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:92a548173d2ae0dd4c477739b67975ecc5cfb671ca5a7fb937ce6c68ad1c2e77
+
+- question: democratie-referendum-tous-sujets
+  value: 2
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-8
+  quote: "Un tel référendum pourra porter sur tout sujet de l'article 34 de la Constitution"
+  quoteSource: olivier-becht-livre-partie-8
+  justification: "L'article 34 définit le domaine de la loi : le référendum citoyen pourrait donc porter sur tout sujet qui en relève."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:98b1d738751d152310dc0761543de21b1df7fc16049dbe9016932f6da615a269
+
+- question: environnement-assouplir-artificialisation
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-4
+  quote: "nous saurons déroger à la règle du zéro artificialisation nette"
+  quoteSource: olivier-becht-livre-partie-4
+  justification: "Le projet prévoit des dérogations pour installer des activités, tout en protégeant les terres agricoles, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:cec14338948e511d8a134d9034846d4b8795a4a21fa274ca83c093b014a99be1
+
+- question: economie-alleger-regles-entreprises
+  value: 2
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-4
+  quote: "La moitié de ces normes et des procédures sera supprimée en 2 ans."
+  quoteSource: olivier-becht-livre-partie-4
+  justification: "Le projet supprime la moitié des normes et des procédures, en citant d'abord celles qui freinent les entreprises."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:54a3a4f9eb09336d5249449030899ad0063b1c0d7f7401a1d02dbbdced84755e
+
+- question: economie-controle-rachats-etrangers
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-4
+  quote: "nous interdirons le rachat de nos entreprises stratégiques par des puissances étrangères"
+  quoteSource: olivier-becht-livre-partie-4
+  justification: "Le projet interdit aux puissances étrangères de racheter les entreprises stratégiques, sans parler du contrôle des autres rachats, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:44c9d9b7e2a7982f1af03f8d8ff590432378aaba5a6c9fd6b930f63b9a4e70bd
+
+- question: education-salaires-enseignants-15-pourcent
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-4
+  quote: "1,8 SMIC pour un professeur des écoles et 2,3 pour un agrégé en début de carrière"
+  quoteSource: olivier-becht-livre-partie-4
+  justification: "Le projet relève nettement les salaires de début de carrière ; il ne chiffre pas la hausse pour l'ensemble des enseignants, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:abaf8f4dd4fa97fc3d07852f65bc1fd14e05c55df3afce8f8b55f502084b943b
+
+- question: education-universite-sans-selection
+  value: -2
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-4
+  quote: "une épreuve complémentaire au baccalauréat, propre à chaque spécialité, conditionnant l'entrée à l'université"
+  quoteSource: olivier-becht-livre-partie-4
+  justification: "Le projet conditionne l'entrée à l'université à la réussite d'une épreuve."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:859c2cff186dc16c4708c6e5500755d9302094b352ba29f4b201e838ffdf6d79
+
+- question: energie-reduire-part-nucleaire
+  value: -1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-4
+  quote: "un développement massif de notre production électrique, nucléaire et renouvelable"
+  quoteSource: olivier-becht-livre-partie-4
+  justification: "Le projet développe fortement le nucléaire en même temps que les renouvelables ; il ne prévoit pas d'en réduire la part, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:d7c6ecf2a4a69f68d5a7c54415a4d06af7ca4c7b473ef65043e367bd70aeda1b
+
+- question: fiscalite-reduire-droits-succession
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-4
+  quote: "Permettre à chacun de se constituer un petit patrimoine et de le transmettre à ses enfants sans être écrasé par les droits de succession."
+  quoteSource: olivier-becht-livre-partie-4
+  justification: "Le projet veut alléger la transmission des petits patrimoines, sans annoncer de baisse générale, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:7c374209fba64bd3083334509bb5548289f0dc7284bee57da2f7bb9a893273d3
+
+- question: travail-retraite-capitalisation
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-5
+  quote: "Chacun pourra compléter sa pension par une épargne de capitalisation"
+  quoteSource: olivier-becht-livre-partie-5
+  justification: "La capitalisation serait un complément facultatif à une retraite par points, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:184ec5ef981da326351bb8fb620e8ff092c25c786485dcdb75421cf1341b475b
+
+- question: economie-supprimer-agences-etat
+  value: 2
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-6
+  quote: "Les agences régionales de santé, elles, seront supprimées"
+  quoteSource: olivier-becht-livre-partie-6
+  justification: "Le projet supprime les agences régionales de santé et fusionne cinq agences nationales."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:943fcd0d71d3165ffc9f60f0d411f833daacfd9a551fc539a1b59161d05fc1cc
+
+- question: immigration-regroupement-familial-ressources
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-7
+  quote: "le regroupement familial limité hors Union européenne"
+  quoteSource: olivier-becht-livre-partie-7
+  justification: "Le projet limite le regroupement familial, sans citer de conditions de ressources, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:f9debed37ae4ecabb13d9958f196319d73efcb9ae642b124df68d7dd09d89709
+
+- question: immigration-asile-examen-hors-europe-v2
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-7
+  quote: "Toute demande devra d'abord être déposée dans un centre à l'étranger, recours compris"
+  quoteSource: olivier-becht-livre-partie-7
+  justification: "Les demandes seraient déposées à l'étranger, mais celles des personnes déjà présentes resteraient instruites en France, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:5657df8bec06236c707fcb2d2f69609c132158bb85323c0c8d2c21616e96ae6a
+
+- question: immigration-amende-sejour-irregulier
+  value: -1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-7
+  quote: "Il n'y aura pas de peine pénale pour le séjour illégal"
+  quoteSource: olivier-becht-livre-partie-7
+  justification: "Le projet refuse toute peine pénale pour le séjour irrégulier ; il cite la prison et non l'amende, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:408a93f28fcb7a2f2c9b3f95cddb23a20de5247ea1d757e7e71719971dd89dd9
+
+- question: justice-arret-construction-prisons
+  value: -2
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-7
+  quote: "accélérerons la construction de petites prisons modulaires"
+  quoteSource: olivier-becht-livre-partie-7
+  justification: "Le projet accélère la construction de prisons."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:d122292ea7733c9a8e09fc4f1b62b1deea99fde4173679ec3aa11f4ef41d6725
+
+- question: justice-courtes-peines-alternatives
+  value: -1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-7
+  quote: "Nous créerons des peines de prison courtes, trois jours de cellule dans des lieux dédiés"
+  quoteSource: olivier-becht-livre-partie-7
+  justification: "Le projet crée de très courtes peines de prison, tout en développant le travail d'intérêt général pour les petits délits, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:55a85909dc1ec305c5c2d0835c9a2ccc912d78aa8a21f218441b4240e7a0e5e2
+
+- question: securite-pouvoirs-polices-municipales
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-7
+  quote: "la coordination avec des polices municipales aux pouvoirs renforcés"
+  quoteSource: olivier-becht-livre-partie-7
+  justification: "Le projet renforce les pouvoirs des polices municipales, sans leur donner les mêmes pouvoirs d'enquête que la police nationale, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:701ac264d209a4c7c37ec140448dc69e87b4aec28f56d426b9c982a2550db875
+
+- question: securite-hausse-effectifs-police
+  value: 1
+  evidence: programme
+  sources:
+    - olivier-becht-refondation-securite
+  quote: "Nous recruterons 10 000 policiers supplémentaires"
+  quoteSource: olivier-becht-refondation-securite
+  justification: "Le projet recrute 10 000 policiers, une hausse inférieure au seuil de 10 % des effectifs, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:4654b24961e4cdcb2f2e70bc814e42a39ce4eb2db1bf01d3dc4694795d1f1523
+
+- question: institutions-competences-retour-etat-v2
+  value: -2
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-8
+  quote: "placer la décision au plus près de là où elle s'applique, et redonner aux collectivités les moyens d'agir"
+  quoteSource: olivier-becht-livre-partie-8
+  justification: "Le projet transfère des pouvoirs aux territoires, à l'inverse d'un retour de compétences vers l'État."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:96b2c56478f546e0581711d1f484358f1d626e3093285a1b1092001cb3214fd0
+
+- question: economie-baisse-depense-publique
+  value: 2
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-10
+  quote: "un abattement égalitaire sur toutes les dépenses"
+  quoteSource: olivier-becht-livre-partie-10
+  justification: "Le projet réduit toutes les dépenses publiques de 3 % dès le début du mandat."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:1113cc4db37503a385660910105a0619f461e95e24b9b43c922c40efb8cb5965
+
+- question: fiscalite-baisse-prelevements-obligatoires
+  value: -1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-10
+  quote: "le taux des impôts n'augmentera pas, mais ne baissera pas non plus"
+  quoteSource: olivier-becht-livre-partie-10
+  justification: "Le projet refuse toute baisse des taux d'impôt comme toute hausse, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:a92f82b29de3e5e3fc1d959923631b796bb3375abbc4659053346f01b5ac65c1
+
+- question: economie-privatiser-audiovisuel-public
+  value: -2
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-9
+  quote: "renforcerons l'audiovisuel public pour alimenter une grande plateforme francophone de streaming"
+  quoteSource: olivier-becht-livre-partie-9
+  justification: "Le projet renforce l'audiovisuel public, à l'inverse d'une privatisation."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:471324829af261aa75658089275f3ebf53455351f8e3ac4d9d7a110161dcc13d
+
+- question: defense-dissuasion-protection-europe-v2
+  value: 2
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-9
+  quote: "la France assure la sécurité par l'arme nucléaire selon le principe des deux clés"
+  quoteSource: olivier-becht-livre-partie-9
+  justification: "La dissuasion française protégerait aussi une confédération européenne, avec une décision commune des deux présidents."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:840b9785bc0674983dd5c7860b763671b600a15a1e6856806b6fcfe0fc33fc67
+
+- question: defense-renoncer-modernisation-dissuasion
+  value: -1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-7
+  quote: "l'hypersonique, l'espace et le cyber, sans oublier la dissuasion"
+  quoteSource: olivier-becht-livre-partie-7
+  justification: "Le projet inclut la dissuasion dans l'effort de modernisation des armées, sans détail, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:e2cab039f1836022928c343c14b5607005277903f2c952c0e09a832728c223e5
+
+- question: agriculture-pesticides-moitie-2030
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-8
+  quote: "visant à se passer des pesticides d'ici 10 ans"
+  quoteSource: olivier-becht-livre-partie-8
+  justification: "Le projet vise la fin des pesticides en dix ans : un objectif plus ambitieux, mais à une échéance plus lointaine que 2030, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:3fa822ac5e72afc8d767101466c1ffa115e4837a12d64afa9efd84d17ead42bb
+
+- question: numerique-taxe-plateformes
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-9
+  quote: "taxer enfin les géants du numérique"
+  quoteSource: olivier-becht-livre-partie-9
+  justification: "Le projet veut taxer les géants du numérique à l'échelle européenne, sans préciser un impôt sur le chiffre d'affaires, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:6b0e868ae6be229cbbe7b02101d85c858b9372e29f150ea2a116ea337fcc6c4d
+
+- question: environnement-taxe-carbone-importations
+  value: 1
+  evidence: livre_plateforme
+  sources:
+    - olivier-becht-livre-partie-9
+  quote: "d'une taxe environnementale et sociale aux frontières"
+  quoteSource: olivier-becht-livre-partie-9
+  justification: "Le projet propose une taxe environnementale et sociale aux frontières de l'Europe, plus large qu'une taxe sur les émissions, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:afc2ab4b0c7ac0d4ed4ec6816e86bea19416a6d9358df490f0e61d1e99712157
+
+- question: defense-armes-ukraine
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - olivier-becht-an-scrutin-3461-accord-ukraine
+  quote: "M. Quentin Bataillon M. Clément Beaune M. Olivier Becht"
+  quoteSource: olivier-becht-an-scrutin-3461-accord-ukraine
+  justification: "Assemblée nationale (12 mars 2024) : vote « Pour » l'accord de sécurité franco-ukrainien, qui prévoit une aide militaire. Vote seul : valeur plafonnée à ±1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:55e61cd0e9e2ce89efac59fd7f97cbe893236e929cb382354622809ded21cbe1
+
+- question: defense-reduire-budget-armees
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - olivier-becht-an-scrutin-7905-programmation-militaire
+  quote: "Ensemble pour la République (91 membres) Pour : 86 M. Pieyre-Alexandre Anglade M. Gabriel Attal M. Olivier Becht"
+  quoteSource: olivier-becht-an-scrutin-7905-programmation-militaire
+  justification: "Assemblée nationale (1er juillet 2026) : vote « Pour » la loi qui relève les crédits militaires jusqu'en 2030, à l'opposé d'une baisse. Vote seul : valeur plafonnée à ±1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:20b258926d9ce5b77da79aeb1e2df7208f0bce0f1e035e97b14090bcc7f40f8b
+
+- question: numerique-reseaux-sociaux-moins-15-ans
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - olivier-becht-an-scrutin-8431-reseaux-sociaux
+  quote: "Ensemble pour la République (91 membres) Pour : 83 M. Pieyre-Alexandre Anglade M. Gabriel Attal M. Olivier Becht"
+  quoteSource: olivier-becht-an-scrutin-8431-reseaux-sociaux
+  justification: "Assemblée nationale (21 juillet 2026) : vote « Pour » la loi qui interdit l'accès aux réseaux sociaux aux moins de 15 ans. Vote seul : valeur plafonnée à ±1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:800407129ca9ee4e44442693c798e54d17ab626a77c6ae96df4a71d1e9beb42b
+
+- question: justice-comparution-immediate-mineurs
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - olivier-becht-an-scrutin-1624-justice-mineurs
+  quote: "Ensemble pour la République (94 membres) Pour : 80 M. David Amiel M. Pieyre-Alexandre Anglade M. Antoine Armand M. Gabriel Attal M. Olivier Becht"
+  quoteSource: olivier-becht-an-scrutin-1624-justice-mineurs
+  justification: "Assemblée nationale (13 mai 2025) : vote « Pour » la loi sur la justice des mineurs, dont l'article 4 crée la comparution immédiate dès 16 ans. Vote seul : valeur plafonnée à ±1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:b22ae5622a306fb15ff54d45ec14de6c612e491f5860c7512f3e8954bada8b3c
+
+- question: justice-sanction-financiere-parents
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - olivier-becht-an-scrutin-1624-justice-mineurs
+  quote: "Ensemble pour la République (94 membres) Pour : 80 M. David Amiel M. Pieyre-Alexandre Anglade M. Antoine Armand M. Gabriel Attal M. Olivier Becht"
+  quoteSource: olivier-becht-an-scrutin-1624-justice-mineurs
+  justification: "Assemblée nationale (13 mai 2025) : vote « Pour » la loi qui alourdit les sanctions contre les parents de mineurs délinquants. Vote seul : valeur plafonnée à ±1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:b22ae5622a306fb15ff54d45ec14de6c612e491f5860c7512f3e8954bada8b3c
+
+- question: societe-demander-aide-a-mourir
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - olivier-becht-an-scrutin-8280-aide-a-mourir
+  quote: "Ensemble pour la République (91 membres) Pour : 64 M. Pieyre-Alexandre Anglade M. Gabriel Attal M. Olivier Becht"
+  quoteSource: olivier-becht-an-scrutin-8280-aide-a-mourir
+  justification: "Assemblée nationale (15 juillet 2026) : vote « Pour » la loi créant un droit à l'aide à mourir, alors que son groupe était partagé. Vote seul : valeur plafonnée à ±1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:047050124e25ee9aa1c9f0d16fb3f2334ac9016118d5bb753103ead6667b6de3
+
+- question: transport-concurrence-ferroviaire
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - olivier-becht-an-scrutin-942-pacte-ferroviaire
+  quote: "UDI, Agir et Indépendants (32 membres) Pour : 32 Mme Sophie Auconie M. Olivier Becht"
+  quoteSource: olivier-becht-an-scrutin-942-pacte-ferroviaire
+  justification: "Assemblée nationale (13 juin 2018) : vote « Pour » le nouveau pacte ferroviaire, dont l'ouverture à la concurrence est un objet central. Vote seul : valeur plafonnée à ±1."
+  old: true
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:6678cca157849e85a37e3090bf7760ac8337e474b9f568a28b0e1ac7a81177c1
+

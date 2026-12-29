@@ -1,0 +1,27 @@
+# Preuves de Mira Markovic (spec 008). Corpus de recherche : jamais publié, jamais scoré.
+
+- id: mira-markovic-candidature-001
+  personality: mira-markovic
+  kind: CANDIDACY
+  candidacyStatus: DECLARED
+  journal: 2026-12-28-candidats-declares
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Si nous ne sommes pas là, personne ne parle des animaux"
+  speaker: Mira Markovic
+  context: "Entretien accordé à CNEWS en tant que candidate."
+  verificationNotes: "Citation retrouvée mot pour mot dans le texte en cache de la source mira-markovic-declaration-candidature."
+  source: mira-markovic-declaration-candidature
+  publisher: cnews.fr
+  locator: { kind: passage, value: "Si nous ne sommes pas là, personne ne parle des animaux" }
+  sourceQuality: B_RELIABLE_SECONDARY
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: "Média qui rapporte les propos de la personne ; enregistrement d'origine non ouvert."
+  statedAt: { date: 2026-10-02, precision: day }
+  researchedAt: 2026-12-28
+  verifiedAt: 2026-12-28
+  createdAt: 2026-12-28
+  updatedAt: 2026-12-28

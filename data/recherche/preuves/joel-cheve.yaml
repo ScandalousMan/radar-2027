@@ -1,0 +1,27 @@
+# Preuves de Joël Chevé (spec 008). Corpus de recherche : jamais publié, jamais scoré.
+
+- id: joel-cheve-candidature-001
+  personality: joel-cheve
+  kind: CANDIDACY
+  candidacyStatus: DECLARED
+  journal: 2026-12-28-candidats-declares
+  quoteStatus: VERIFIED_QUOTE
+  quote: "Ma candidature porte sur un seul chantier"
+  speaker: Joël Chevé
+  context: "Page de son site de campagne, non datée ; la date retenue est celle de la première liste de presse datée qui le cite (LCP)."
+  verificationNotes: "Citation retrouvée mot pour mot dans le texte en cache de la source joel-cheve-comprendre."
+  source: joel-cheve-comprendre
+  publisher: joelcheve.fr
+  locator: { kind: passage, value: "Ma candidature porte sur un seul chantier" }
+  sourceQuality: A_PRIMARY_VERIFIED
+  attribution: PERSONAL_DIRECT
+  attributionConfidence: HIGH
+  temporalRelevance: CURRENT
+  period: campagne présidentielle 2027
+  rationale:
+    sourceQuality: "Document publié par la personne ou son mouvement."
+  statedAt: { date: 2026, precision: year }
+  researchedAt: 2026-12-28
+  verifiedAt: 2026-12-28
+  createdAt: 2026-12-28
+  updatedAt: 2026-12-28

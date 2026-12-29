@@ -1,0 +1,188 @@
+# Positions de Cédric Rouleau (FR-016 à FR-022). Rédigées par claude, validées par relecture (FR-021).
+
+- question: immigration-ame-soins-urgents
+  value: 1
+  evidence: programme
+  sources:
+    - cedric-rouleau-immigration
+  quote: "Je remplacerai l'AME de droit commun pour les adultes en situation irrégulière par une prise en charge ciblée sur les urgences"
+  quoteSource: cedric-rouleau-immigration
+  justification: "L'aide serait recentrée sur les urgences, mais aussi sur les soins à risque grave, la grossesse et les maladies transmissibles, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:146a53d2b31b356ec27a53b499c59a26e429266eaf79beac73b1b0c76cfe633c
+
+- question: fiscalite-reduire-droits-succession
+  value: 1
+  evidence: programme
+  sources:
+    - cedric-rouleau-succession
+  quote: "Je supprimerai les droits de succession pour tous les héritiers, quel que soit leur lien avec le défunt ou le montant transmis."
+  quoteSource: cedric-rouleau-succession
+  justification: "Le programme supprime les droits de succession pour tous les héritiers, une mesure plus large que leur réduction, dans le même sens, d'où 1 par convention."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:a1d2eddfad91b9eb836769d431fe91817d4d8bb16bb585671b8aecc34dbc5dc1
+
+- question: fiscalite-baisse-cotisations-salaries
+  value: 1
+  evidence: programme
+  sources:
+    - cedric-rouleau-baisse-des-charges
+  quote: "Je propose de réduire les cotisations salariales sur les bas et moyens salaires."
+  quoteSource: cedric-rouleau-baisse-des-charges
+  justification: "Le programme baisse les cotisations des salariés sur les seuls salaires bas et moyens, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:ee53938de5edb22893c56bcd97a9506cadf89ce898f106c3c28da01a29fe89bc
+
+- question: fiscalite-reduire-allegements-cotisations
+  value: -2
+  evidence: programme
+  sources:
+    - cedric-rouleau-baisse-des-charges
+  quote: "réduire le coût des emplois rémunérés du Smic à 3,5 Smic"
+  quoteSource: cedric-rouleau-baisse-des-charges
+  justification: "Le programme baisse encore les cotisations des employeurs entre 1 et 3,5 SMIC, à l'inverse d'une réduction des allègements."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:06edec8a3ca408eff476b4ceb366c1f369c7506c11dbaba4d2c28c8606191d9e
+
+- question: defense-armes-ukraine
+  value: -2
+  evidence: programme
+  sources:
+    - cedric-rouleau-financement
+  quote: "La France cessera ses versements financiers, ses livraisons d'armes et de matériel ainsi que ses formations militaires."
+  quoteSource: cedric-rouleau-financement
+  justification: "Le programme arrête toutes les livraisons d'armes à l'Ukraine."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:33b4b6cede6d4efadd35f8c2933fb7e29090ff8f4e0fde918810361a7634fe07
+
+- question: numerique-taxe-plateformes
+  value: 2
+  evidence: programme
+  sources:
+    - cedric-rouleau-financement
+  quote: "Je relèverai la taxe sur les services numériques de 3 % à 7 % minimum"
+  quoteSource: cedric-rouleau-financement
+  justification: "Le programme relève la taxe déjà appliquée au chiffre d'affaires des grandes plateformes en France."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:c44df14c2df9f4bddd0cd84ff78b0bacef4e67fad58b356b2e0277c433ca524d
+
+- question: energie-reduire-part-nucleaire
+  value: -1
+  evidence: programme
+  sources:
+    - cedric-rouleau-accueil
+  quote: "Entretenir le parc nucléaire et construire six EPR2."
+  quoteSource: cedric-rouleau-accueil
+  justification: "Le programme entretient le parc nucléaire et construit six réacteurs, sans se prononcer sur la part du nucléaire, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:e17b453e12dc7b2efdffc5b466196dbc69774a111752fb28a7329b8c4889d9d9
+
+- question: justice-arret-construction-prisons
+  value: -2
+  evidence: programme
+  sources:
+    - cedric-rouleau-justice
+  quote: "J'accélérerai les chantiers dans les secteurs où la saturation est la plus forte"
+  quoteSource: cedric-rouleau-justice
+  justification: "Le programme accélère la construction de places de prison."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:9599f0d99622e96a074dcc4742e83ae770b4bc87867f6f5d3aac9b452c937b11
+
+- question: economie-supprimer-agences-etat
+  value: 1
+  evidence: programme
+  sources:
+    - cedric-rouleau-reforme-etat
+  quote: "Si une mission est terminée, on regarde comment fermer la structure ou la réintégrer dans le ministère."
+  quoteSource: cedric-rouleau-reforme-etat
+  justification: "Le programme passe les agences en revue et envisage d'en fermer, sans s'y engager d'avance, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:3de314e58a6d0bd5d705cf1ac6eed68b95d898bbf007d71b70f61448bedcf5c7
+
+- question: securite-hausse-effectifs-police
+  value: 1
+  evidence: programme
+  sources:
+    - cedric-rouleau-ceux-qui-nous-protegent
+  quote: "Je renforcerai les effectifs et les équipements dans les zones rurales et périurbaines où la présence manque."
+  quoteSource: cedric-rouleau-ceux-qui-nous-protegent
+  justification: "Le programme renforce les effectifs de police et de gendarmerie, sans objectif chiffré, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:c8d7dd20e04f86be6ed7885bba0287315015335c791eb70652decd00a8e139ca
+
+- question: fiscalite-baisse-prelevements-obligatoires
+  value: 1
+  evidence: programme
+  sources:
+    - cedric-rouleau-reforme-etat
+  quote: "Je veux échelonner les baisses d'impôts au rythme des économies effectivement dégagées."
+  quoteSource: cedric-rouleau-reforme-etat
+  justification: "Le programme prévoit plusieurs baisses d'impôts, étalées selon les économies obtenues, sans objectif global, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:7b35cb9b56a79e482a4d21ab1281e2d66a481ea98fff2050903914784dffba22
