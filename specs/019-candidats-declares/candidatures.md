@@ -1,6 +1,6 @@
 # Candidatures examinées au 2026-12-28
 
-Critère : `declaration-publique-personnelle` ([spec 002](../002-donnees-editoriales/spec.md), FR-006). La liste de franceinfo du 2026-12-18 compte 37 noms : 17 étaient déjà dans le corpus, Teddy Riner compris. Les 20 autres ajouts viennent de cette liste, sauf Cédric Rouleau.
+Critère : `declaration-publique-personnelle` ([spec 002](../002-donnees-editoriales/spec.md), FR-006). La liste de franceinfo du 2026-12-18 compte 37 noms : 18 étaient déjà dans le corpus, Teddy Riner compris. Les 19 autres sont ajoutés, ainsi que Cédric Rouleau, absent de cette liste.
 
 ## Ajoutés
 

@@ -94,7 +94,7 @@ En tant que répondant, je lis mon classement sans être gêné par le nombre de
 - **SC-001**: Les 37 personnes de la liste de franceinfo sont dans le corpus, ou leur absence est expliquée.
 - **SC-002**: 100 % des citations ajoutées sont retrouvées par `pnpm data:validate`, sans violation.
 - **SC-003**: Chaque nouveau candidat dont un programme est accessible a été lu en entier pour toutes les questions de la banque active et de la banque cœur.
-- **SC-004**: Au moins cinq nouveaux candidats sont classés en mode court pour une personne qui répond à tout.
+- **SC-004**: Au moins cinq nouveaux candidats sont classés en mode court pour une personne qui répond à tout. **Non atteint au 2026-12-29** : aucun ne l'est. Il faut 60 % de positions connues ; Olivier Becht, le mieux couvert, en a 39 %. Les textes publiés à ce jour ne permettent pas d'aller plus loin sans deviner.
 - **SC-005**: Le nombre de positions connues des candidats déjà présents ne baisse pas.
 
 ## Assumptions

@@ -147,27 +147,27 @@ Mode : PERSONALITY · Auteur : claude (opus) · Dates : 2026-12-28 → 2026-12-2
 
 ## 11. Lacunes documentaires restantes
 
-- [Fait vérifié] olivier-becht : 36 positions transcrites avant vérification.
-- [Fait vérifié] augustin-billetdoux : 0 position transcrite avant vérification.
-- [Fait vérifié] joel-cheve : 0 position transcrite avant vérification.
-- [Fait vérifié] christian-collovati : 24 positions transcrites avant vérification.
-- [Fait vérifié] sylvain-durif : 0 position transcrite avant vérification.
-- [Fait vérifié] clara-egger : 5 positions transcrites avant vérification.
-- [Fait vérifié] selma-labib : 11 positions transcrites avant vérification.
-- [Fait vérifié] francis-lalanne : 0 position transcrite avant vérification.
-- [Fait vérifié] jean-lassalle : 21 positions transcrites avant vérification.
-- [Fait vérifié] jean-francois-legendre : 3 positions transcrites avant vérification.
-- [Fait vérifié] mira-markovic : 6 positions transcrites avant vérification.
-- [Fait vérifié] benoit-mathieu : 0 position transcrite avant vérification.
-- [Fait vérifié] antoine-mikolajczak : 10 positions transcrites avant vérification.
-- [Fait vérifié] manolo-mlekuz : 0 position transcrite avant vérification.
-- [Fait vérifié] philippe-petit : 0 position transcrite avant vérification.
-- [Fait vérifié] gilles-platret : 7 positions transcrites avant vérification.
-- [Fait vérifié] natacha-polony : 14 positions transcrites avant vérification.
-- [Fait vérifié] erwan-rohou : 6 positions transcrites avant vérification.
-- [Fait vérifié] serge-tinland : 24 positions transcrites avant vérification.
-- [Fait vérifié] cedric-rouleau : 11 positions transcrites avant vérification.
-- [Fait vérifié] teddy-riner : 2 positions transcrites avant vérification.
+- [Fait vérifié] olivier-becht : 36 positions gardées après relecture.
+- [Fait vérifié] augustin-billetdoux : 0 position gardée après relecture.
+- [Fait vérifié] joel-cheve : 0 position gardée après relecture.
+- [Fait vérifié] christian-collovati : 24 positions gardées après relecture.
+- [Fait vérifié] sylvain-durif : 0 position gardée après relecture.
+- [Fait vérifié] clara-egger : 5 positions gardées après relecture.
+- [Fait vérifié] selma-labib : 11 positions gardées après relecture.
+- [Fait vérifié] francis-lalanne : 0 position gardée après relecture.
+- [Fait vérifié] jean-lassalle : 21 positions gardées après relecture.
+- [Fait vérifié] jean-francois-legendre : 3 positions gardées après relecture.
+- [Fait vérifié] mira-markovic : 6 positions gardées après relecture.
+- [Fait vérifié] benoit-mathieu : 0 position gardée après relecture.
+- [Fait vérifié] antoine-mikolajczak : 10 positions gardées après relecture.
+- [Fait vérifié] manolo-mlekuz : 0 position gardée après relecture.
+- [Fait vérifié] philippe-petit : 0 position gardée après relecture.
+- [Fait vérifié] gilles-platret : 7 positions gardées après relecture.
+- [Fait vérifié] natacha-polony : 14 positions gardées après relecture.
+- [Fait vérifié] erwan-rohou : 6 positions gardées après relecture.
+- [Fait vérifié] serge-tinland : 24 positions gardées après relecture.
+- [Fait vérifié] cedric-rouleau : 11 positions gardées après relecture.
+- [Fait vérifié] teddy-riner : 2 positions gardées après relecture.
 
 ## 12. Fichiers créés ou modifiés
 
