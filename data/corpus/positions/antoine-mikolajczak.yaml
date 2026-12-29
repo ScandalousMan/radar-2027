@@ -1,0 +1,171 @@
+# Positions de Antoine Mikolajczak (FR-016 à FR-022). Rédigées par claude, validées par relecture (FR-021).
+
+- question: institutions-proportionnelle-legislatives
+  value: 1
+  evidence: programme
+  sources:
+    - antoine-mikolajczak-programme
+  quote: "L'Assemblée nationale associe représentation proportionnelle des forces politiques et ancrage territorial, grâce à un scrutin mixte."
+  quoteSource: antoine-mikolajczak-programme
+  justification: "Équinoxe propose un scrutin mixte : une partie des députés élue à la proportionnelle, l'autre en circonscription, d'où 1 plutôt que 2."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:b1eab0b0416ed04502948563d16c683824e9b3f8da474bf05a7590c491c851a1
+
+- question: institutions-supprimer-senat
+  value: -1
+  evidence: programme
+  sources:
+    - antoine-mikolajczak-programme
+  quote: "un Sénat tiré au sort parmi les élus locaux"
+  quoteSource: antoine-mikolajczak-programme
+  justification: "Équinoxe garde le Sénat mais en change la composition, par tirage au sort parmi les élus locaux : il ne s'agit pas de le supprimer."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:adefead74f830cb252532586360e1d0e095f77b4fcfdf4ac93b7cc4f79ee5390
+
+- question: democratie-referendum-initiative-citoyenne
+  value: 1
+  evidence: programme
+  sources:
+    - antoine-mikolajczak-livret-programme
+  quote: "référendums d'initiative citoyenne, conventions citoyennes délibératives ou renforcement du référendum d'initiative partagée, entre autres"
+  quoteSource: antoine-mikolajczak-livret-programme
+  justification: "Le livret cite le référendum d'initiative citoyenne parmi plusieurs outils possibles, sans en fixer les règles, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:24c702c8620c62ca3bca6751751ed904cf749d7a5a561c864f2544e381c6b40f
+
+- question: institutions-competences-retour-etat-v2
+  value: -1
+  evidence: programme
+  sources:
+    - antoine-mikolajczak-programme
+  quote: "Les communes reprennent la main sur les décisions qui les concernent, dans une logique de subsidiarité."
+  quoteSource: antoine-mikolajczak-programme
+  justification: "Équinoxe veut rapprocher la décision des habitants et renforcer les communes, à l'opposé d'un transfert de compétences vers l'État ; le principe est général, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:ec10850b262d5ddf85ca3f56ecf9a2ed7961d9d7b65290fefed70c126171ec1a
+
+- question: economie-alleger-regles-entreprises
+  value: 1
+  evidence: programme
+  sources:
+    - antoine-mikolajczak-programme
+  quote: "Les différents codes juridiques sont simplifiés, en supprimant les dispositions inutiles, redondantes ou contradictoires"
+  quoteSource: antoine-mikolajczak-programme
+  justification: "Le programme simplifie les codes en gardant leurs objectifs ; il ne vise pas seulement les entreprises, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:e43bcc9bcea311bc35b4fd00316ea46c186e93b0c96c0619825d326cbd5f90be
+
+- question: economie-controle-rachats-etrangers
+  value: 2
+  evidence: programme
+  sources:
+    - antoine-mikolajczak-livret-programme
+  quote: "le contrôle des investissements étrangers est étendu au numérique, à l'agroalimentaire et aux médias"
+  quoteSource: antoine-mikolajczak-livret-programme
+  justification: "Le livret étend explicitement le contrôle des investissements étrangers à de nouveaux secteurs."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:8b4f421f4fb86cbe70d2e1f4e18ff4409926acf074ae51dc14e531968f3b9b12
+
+- question: environnement-taxe-carbone-importations
+  value: 2
+  evidence: programme
+  sources:
+    - antoine-mikolajczak-livret-programme
+  quote: "Les produits importés en France font l'objet d'une taxation douanière selon leur empreinte carbone"
+  quoteSource: antoine-mikolajczak-livret-programme
+  justification: "Le livret taxe les importations selon leur empreinte carbone, en lien avec le mécanisme européen aux frontières."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:2e0e1545553d8975b4839f77b8fa0161953fca02f287b3a0bf79154aff503f2f
+
+- question: sante-regulation-installation-medecins
+  value: 2
+  evidence: programme
+  sources:
+    - antoine-mikolajczak-programme
+  quote: "les installations de médecins libéraux sont conditionnées aux besoins prioritaires"
+  quoteSource: antoine-mikolajczak-programme
+  justification: "Le programme subordonne l'installation des médecins libéraux aux besoins de chaque territoire, ce qui la régule partout, zones bien dotées comprises."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:92aefc1884d0048210f73285de717783b7c0533a585320832c4761faff1f975d
+
+- question: travail-retraite-62-ans
+  value: -2
+  evidence: programme
+  sources:
+    - antoine-mikolajczak-reforme-retraites
+  quote: "Âge minimum : 63 ans. Personne ne peut partir avant"
+  quoteSource: antoine-mikolajczak-reforme-retraites
+  justification: "La réforme fixe un âge minimum de 63 ans, sauf santé ou usure professionnelle : elle exclut un retour à 62 ans."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:677b653f802f5b345021145cf4c5884ffda10100c54fdc9dbf1e6ee10cda6e7b
+
+- question: travail-retraite-capitalisation
+  value: 1
+  evidence: programme
+  sources:
+    - antoine-mikolajczak-reforme-retraites
+  quote: "engager rapidement la transition vers un fonds de réserve capitalisé"
+  quoteSource: antoine-mikolajczak-reforme-retraites
+  justification: "Un fonds de réserve placé sur les marchés paierait une partie des pensions, mais le régime resterait par répartition, sans capitalisation individuelle, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-28
+  reviewer: adrien
+  reviewedAt: 2026-12-28
+  reviewedHash: sha256:9830a6137de8775f2be624be2b881e2bd028836c3d2a8f35dd1dd8f283071868

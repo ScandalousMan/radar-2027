@@ -1,0 +1,147 @@
+# Journal de mission (spec 008, FR-029) : candidats déclarés au 2026-12-28 (spec 019).
+id: 2026-12-28-candidats-declares
+mode: PERSONALITY
+author: claude
+model: opus
+request: >-
+  Mettre la liste des candidats à jour au 2026-12-28, prouver chaque candidature selon le critère
+  declaration-publique-personnelle, puis relever les positions dans les programmes et les propos cités.
+startedAt: 2026-12-28
+completedAt: 2026-12-28
+state: completed
+scope:
+  personalities: [olivier-becht, augustin-billetdoux, joel-cheve, christian-collovati, sylvain-durif, clara-egger, selma-labib, francis-lalanne, jean-lassalle, jean-francois-legendre, mira-markovic, benoit-mathieu, antoine-mikolajczak, manolo-mlekuz, philippe-petit, gilles-platret, natacha-polony, erwan-rohou, serge-tinland, cedric-rouleau, teddy-riner]
+  themes: []
+  questions: []
+queries:
+  - { at: 2026-12-28, query: "liste des candidats déclarés élection présidentielle 2027 décembre 2026", category: NATIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-28, query: "Olivier Becht candidat présidentielle 2027 Projet France programme", category: CAMPAIGN_SITE, tool: WebSearch }
+  - { at: 2026-12-28, query: "Natacha Polony programme mesures présidentielle 2027", category: CAMPAIGN_SITE, tool: WebSearch }
+  - { at: 2026-12-28, query: "Équinoxe Antoine Mikolajczak programme présidentielle 2027", category: PARTY_SITE, tool: WebSearch }
+  - { at: 2026-12-28, query: "Selma Labib NPA-Révolutionnaires candidate meeting 28 novembre 2026", category: PARTY_SITE, tool: WebSearch }
+  - { at: 2026-12-28, query: "Jean Lassalle candidat présidentielle 2027 ICI Béarn Bigorre", category: REGIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-28, query: "Gilles Platret candidat présidentielle 39 heures programme", category: REGIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-28, query: "Erwan Rohou MEI projet politique 2027", category: PARTY_SITE, tool: WebSearch }
+  - { at: 2026-12-28, query: "Cédric Rouleau candidat présidentielle 2027 site programme", category: PERSONAL_SITE, tool: WebSearch }
+  - { at: 2026-12-28, query: "Serge Tinland 2027 programme déclaration de candidature", category: PERSONAL_SITE, tool: WebSearch }
+  - { at: 2026-12-28, query: "Christian Collovati Le Peuple français 2027", category: PERSONAL_SITE, tool: WebSearch }
+  - { at: 2026-12-28, query: "Francis Lalanne candidat présidentielle 2027 communiqué France Libre", category: NATIONAL_MEDIA, tool: WebSearch }
+  - { at: 2026-12-28, query: "Teddy Riner propositions retraites salaires sécurité présidentielle", category: NATIONAL_MEDIA, tool: WebSearch }
+categoriesExplored: [CAMPAIGN_SITE, PERSONAL_SITE, PARTY_SITE, NATIONAL_MEDIA, REGIONAL_MEDIA, SOCIAL_MEDIA, SPEECHES_PRESS_CONFERENCES, EXISTING_CORPUS]
+categoriesNotExplored:
+  - { category: ORIGINAL_VIDEOS, reason: "vidéos d'annonce non visionnées ; propos relevés dans la presse ou sur les sites" }
+exhaustive: false
+sourcesConsulted:
+  - { url: "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808", title: "Natacha Polony annonce sa candidature à l'élection présidentielle (LCP)", outcome: retained, source: natacha-polony-declaration-candidature }
+  - { url: "https://www.npolony.fr/projet/mesures/programme-mesures.pdf", title: "Les mesures du programme de Natacha Polony", outcome: retained, source: natacha-polony-programme-mesures }
+  - { url: "https://www.npolony.fr/discours", title: "Discours de Natacha Polony du 12 décembre 2026", outcome: retained, source: natacha-polony-discours }
+  - { url: "https://www.npolony.fr/projet/ecole", title: "Projet de Natacha Polony pour l'école", outcome: retained, source: natacha-polony-projet-ecole }
+  - { url: "https://www.ici.fr/emissions/l-invite-de-la-redaction-de-ici-bearn-bigorre/presidentielle-2027-ca-me-manquait-jean-lassalle-repart-en-campagne-mais-doit-reunir-suffisamment-d-argent-8570491", title: "« Ça me manquait » : Jean Lassalle repart en campagne (ICI Béarn Bigorre)", outcome: retained, source: jean-lassalle-declaration-candidature }
+  - { url: "https://resistons-france.fr/wp-content/uploads/2022/03/Programme-A4-V5-25_02_22.pdf", title: "Programme présidentiel 2022 de Jean Lassalle", outcome: retained, source: jean-lassalle-programme-2022 }
+  - { url: "https://www.cnews.fr/france/2026-10-02/presidentielle-2027-si-nous-ne-sommes-pas-la-personne-ne-parle-des-animaux", title: "« Si nous ne sommes pas là, personne ne parle des animaux » (entretien CNEWS)", outcome: retained, source: mira-markovic-declaration-candidature }
+  - { url: "https://parti-animaliste.fr/programme", title: "Programme du Parti animaliste", outcome: retained, source: mira-markovic-programme }
+  - { url: "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932", title: "Présidentielle 2027 : la liste des candidats déclarés et potentiels (LCP)", outcome: retained, source: lcp-liste-candidats-2026-11-10 }
+  - { url: "https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-bourgogne/libre-et-determine-le-maire-de-chalon-sur-saone-gilles-platret-se-declare-candidat-a-la-presidentielle-6724488", title: "Le maire de Chalon-sur-Saône Gilles Platret se déclare candidat à la présidentielle (ICI Bourgogne)", outcome: retained, source: gilles-platret-declaration-candidature }
+  - { url: "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/saone-et-loire/chalon-sur-saone/gilles-platret-le-maire-de-chalon-sur-saone-se-declare-candidat-a-l-election-presidentielle-je-m-engage-resolument-vers-2027-3430416.html", title: "Gilles Platret : « je m'engage résolument vers 2027 » (France 3)", outcome: retained, source: gilles-platret-france-3-meeting }
+  - { url: "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa", title: "Le maire de Chalon-sur-Saône Gilles Platret annonce sa candidature (CNEWS)", outcome: retained, source: gilles-platret-cnews-annonce }
+  - { url: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7376899440596647936", title: "Vidéo de déclaration de candidature d'Augustin Billetdoux", outcome: retained, source: augustin-billetdoux-declaration-candidature }
+  - { url: "https://www.tv83.info/le-mouvement-citoyen-a-nous-maintenant-emerge/", title: "Le mouvement citoyen « À nous maintenant » présente la candidature de Jean-François Legendre", outcome: retained, source: jean-francois-legendre-declaration-candidature }
+  - { url: "https://www.anousmaintenant.fr/", title: "Manifeste du mouvement « À nous maintenant »", outcome: retained, source: jean-francois-legendre-manifeste }
+  - { url: "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/", title: "Projet politique du MEI pour 2027", outcome: retained, source: erwan-rohou-programme }
+  - { url: "https://www.rcf.fr/articles/actualite/presidentielles-le-mouvement-ecologiste-independant-lance-sa-campagne-a", title: "Le Mouvement Écologiste indépendant lance sa campagne depuis Strasbourg (RCF)", outcome: retained, source: erwan-rohou-declaration-candidature }
+  - { url: "https://joelcheve.fr/programme/", title: "Programme de Joël Chevé, La Remontée Citoyenne", outcome: retained, source: joel-cheve-programme }
+  - { url: "https://joelcheve.fr/comparons/", title: "Comprendre la candidature de Joël Chevé", outcome: retained, source: joel-cheve-comprendre }
+  - { url: "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935", title: "Retraites, salaires, sécurité : que propose Teddy Riner (LCP)", outcome: retained, source: teddy-riner-lcp-propositions }
+  - { url: "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r", title: "Meeting de lancement de campagne : intervention de Selma Labib", outcome: retained, source: selma-labib-discours-lancement }
+  - { url: "https://npa-revolutionnaires.org/articles/compte-rendu-du-meeting-du-28-novembre-de-lancement-de-notre-campagne-pour-la-presidentielle-a-paris", title: "Compte rendu du meeting du 28 novembre de lancement de campagne", outcome: retained, source: selma-labib-meeting-compte-rendu }
+  - { url: "https://npa-revolutionnaires.org/a-propos", title: "Déclaration du congrès du NPA, reprise par le NPA-Révolutionnaires", outcome: retained, source: selma-labib-orientation-npa-r }
+  - { url: "https://npa-revolutionnaires.org/articles/en-2027-faudra-que-ca-pete", title: "Éditorial du NPA-Révolutionnaires du 28 décembre 2026", outcome: retained, source: selma-labib-edito-lyceens }
+  - { url: "https://www.sergetinland2027.fr/", title: "Déclaration de candidature et programme 2027 de Serge Tinland", outcome: retained, source: serge-tinland-programme }
+  - { url: "https://www.sergetinland2027.fr/energie/", title: "Énergie, programme de Serge Tinland", outcome: retained, source: serge-tinland-energie }
+  - { url: "https://www.sergetinland2027.fr/environnement/", title: "Environnement, programme de Serge Tinland", outcome: retained, source: serge-tinland-environnement }
+  - { url: "https://www.sergetinland2027.fr/politique-europeenne/", title: "Politique européenne, programme de Serge Tinland", outcome: retained, source: serge-tinland-europe }
+  - { url: "https://www.sergetinland2027.fr/economie/", title: "Économie, programme de Serge Tinland", outcome: retained, source: serge-tinland-economie }
+  - { url: "https://www.sergetinland2027.fr/sante/", title: "Santé, programme de Serge Tinland", outcome: retained, source: serge-tinland-sante }
+  - { url: "https://www.sergetinland2027.fr/social/", title: "Social, programme de Serge Tinland", outcome: retained, source: serge-tinland-social }
+  - { url: "https://www.sergetinland2027.fr/education/", title: "Éducation, programme de Serge Tinland", outcome: retained, source: serge-tinland-education }
+  - { url: "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf", title: "Renouer, l'essentiel : programme synthétique d'Équinoxe pour l'élection présidentielle", outcome: retained, source: antoine-mikolajczak-livret-programme }
+  - { url: "https://parti-equinoxe.fr/programme-2027/", title: "Programme 2027 d'Équinoxe", outcome: retained, source: antoine-mikolajczak-programme }
+  - { url: "https://parti-equinoxe.fr/reforme-retraites/", title: "Réforme des retraites proposée par Équinoxe", outcome: retained, source: antoine-mikolajczak-reforme-retraites }
+  - { url: "https://solutiondemocratique.fr/presidentielle-2027-le-systeme-electoral-ne-peut-produire-que-des-insatisfaits/", title: "Communiqué : le système électoral ne peut produire que des insatisfaits", outcome: retained, source: clara-egger-declaration-candidature }
+  - { url: "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf", title: "Programme de Solution Démocratique à l'élection présidentielle 2027", outcome: retained, source: clara-egger-programme }
+  - { url: "https://www.xn--lepeuplefranais2027-hyb.fr/", title: "Le Peuple français 2027, projet de Christian Collovati", outcome: retained, source: christian-collovati-programme }
+  - { url: "https://cedricrouleau.com/qui-suis-je/", title: "Cédric Rouleau, candidat libre à la présidentielle 2027 : qui suis-je", outcome: retained, source: cedric-rouleau-qui-suis-je }
+  - { url: "https://cedricrouleau.com/", title: "Accueil du site de campagne de Cédric Rouleau", outcome: retained, source: cedric-rouleau-accueil }
+  - { url: "https://cedricrouleau.com/agriculture/", title: "Agriculture : vivre de son travail", outcome: retained, source: cedric-rouleau-agriculture }
+  - { url: "https://cedricrouleau.com/baisse-des-charges/", title: "Baisse des charges : plus de salaire net", outcome: retained, source: cedric-rouleau-baisse-des-charges }
+  - { url: "https://cedricrouleau.com/energie-et-nucleaire/", title: "Énergie et nucléaire", outcome: retained, source: cedric-rouleau-energie }
+  - { url: "https://cedricrouleau.com/financement-du-programme/", title: "Financement et équilibre budgétaire", outcome: retained, source: cedric-rouleau-financement }
+  - { url: "https://cedricrouleau.com/immigration-et-travail/", title: "Immigration et travail", outcome: retained, source: cedric-rouleau-immigration }
+  - { url: "https://cedricrouleau.com/impots-et-succession/", title: "Impôts et succession", outcome: retained, source: cedric-rouleau-succession }
+  - { url: "https://cedricrouleau.com/justice-et-prisons/", title: "Justice et prisons", outcome: retained, source: cedric-rouleau-justice }
+  - { url: "https://cedricrouleau.com/oqtf-et-biens-squattes/", title: "Prestations après une OQTF et restitution d'un bien squatté", outcome: retained, source: cedric-rouleau-prestations-squats }
+  - { url: "https://cedricrouleau.com/reforme-de-letat/", title: "Réforme de l'État", outcome: retained, source: cedric-rouleau-reforme-etat }
+  - { url: "https://cedricrouleau.com/sante/", title: "Santé : recentrer l'aide médicale de l'État", outcome: retained, source: cedric-rouleau-sante }
+  - { url: "https://cedricrouleau.com/souverainete-numerique/", title: "Souveraineté numérique", outcome: retained, source: cedric-rouleau-numerique }
+  - { url: "https://cedricrouleau.com/ceux-qui-nous-protegent-letat-les-abandonne/", title: "Ceux qui nous protègent, l'État les abandonne", outcome: retained, source: cedric-rouleau-ceux-qui-nous-protegent }
+  - { url: "https://benoitmathieu2027.fr/lettre-aux-francais/", title: "Lettre aux Français de Benoît Mathieu", outcome: retained, source: benoit-mathieu-lettre-aux-francais }
+  - { url: "https://benoitmathieu2027.fr/programme/", title: "Programme de Benoît Mathieu", outcome: retained, source: benoit-mathieu-programme }
+  - { url: "https://www.sudradio.fr/sud-radio/presidentielle-2027-un-professeur-sillonne-la-france-a-velo-en-quete-des-500-parrainages", title: "Un professeur sillonne la France à vélo en quête des 500 parrainages", outcome: retained, source: benoit-mathieu-reportage-sud-radio }
+  - { url: "https://www.sudradio.fr/sud-radio/presidentielle-2027-qui-sont-les-candidats-declares", title: "Présidentielle 2027 : qui sont les candidats déclarés (Sud Radio)", outcome: retained, source: manolo-mlekuz-declaration-candidature }
+  - { url: "https://trajectoire2027.fr/programme", title: "Programme de Trajectoire", outcome: retained, source: manolo-mlekuz-programme }
+  - { url: "https://rci.fm/martinique/infos/Politique/Vie-chere-RMU-identite-la-rentree-politique-de-Philippe-Petit-president-de-lUDEM", title: "La rentrée politique de Philippe Petit, président de l'UDEM (RCI)", outcome: retained, source: philippe-petit-declaration-candidature }
+  - { url: "https://entrevue.fr/presidentielle-2027/presidentielle-2027-olivier-becht-se-lance-au-nom-de-lextreme-centre__trashed/", title: "Présidentielle 2027 : Olivier Becht se lance au nom de « l'extrême centre »", outcome: retained, source: olivier-becht-declaration-candidature }
+  - { url: "https://www.cnews.fr/france/2026-11-12/presidentielle-2027-defenseur-dune-refonte-radicale-du-systeme-le-candidat", title: "Le candidat Olivier Becht entame son tour de France (entretien CNEWS)", outcome: retained, source: olivier-becht-cnews-tour-de-france }
+  - { url: "https://becht2027.fr/refondation-securite/", title: "Projet France, refondation de la sécurité", outcome: retained, source: olivier-becht-refondation-securite }
+  - { url: "https://becht2027.fr/refondation-energie/", title: "Projet France, refondation de l'énergie", outcome: retained, source: olivier-becht-refondation-energie }
+  - { url: "https://becht2027.fr/refondation-democratique-territoriale/", title: "Projet France, refondation démocratique et territoriale", outcome: retained, source: olivier-becht-refondation-democratique }
+  - { url: "https://becht2027.fr/refondation-sociale/", title: "Projet France, refondation sociale", outcome: retained, source: olivier-becht-refondation-sociale }
+  - { url: "https://becht2027.fr/refondation-sante/", title: "Projet France, refondation de la santé", outcome: retained, source: olivier-becht-refondation-sante }
+  - { url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-1-0d37b44fd60e9388.pdf", title: "Projet France, partie 1", outcome: retained, source: olivier-becht-livre-partie-1 }
+  - { url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-2-522c7f44c2f5db04.pdf", title: "Projet France, partie 2", outcome: retained, source: olivier-becht-livre-partie-2 }
+  - { url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-3-50fc448ee1dcf36f.pdf", title: "Projet France, partie 3", outcome: retained, source: olivier-becht-livre-partie-3 }
+  - { url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-4-d23eb5f5d21db80b.pdf", title: "Projet France, partie 4", outcome: retained, source: olivier-becht-livre-partie-4 }
+  - { url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-5-fcaa35990f220f19.pdf", title: "Projet France, partie 5", outcome: retained, source: olivier-becht-livre-partie-5 }
+  - { url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf", title: "Projet France, partie 6", outcome: retained, source: olivier-becht-livre-partie-6 }
+  - { url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-7-a99af3a0434069da.pdf", title: "Projet France, partie 7", outcome: retained, source: olivier-becht-livre-partie-7 }
+  - { url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-8-51a3e2d478b8f0ba.pdf", title: "Projet France, partie 8", outcome: retained, source: olivier-becht-livre-partie-8 }
+  - { url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-9-30da48dec2db74af.pdf", title: "Projet France, partie 9", outcome: retained, source: olivier-becht-livre-partie-9 }
+  - { url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-10-35f1f9c6d62b4e2a.pdf", title: "Projet France, partie 10", outcome: retained, source: olivier-becht-livre-partie-10 }
+  - { url: "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-11-fbba888e20535914.pdf", title: "Projet France, partie 11", outcome: retained, source: olivier-becht-livre-partie-11 }
+  - { url: "https://www.assemblee-nationale.fr/dyn/16/scrutins/3461#vote-olivier-becht", title: "Analyse du scrutin public n° 3461, déclaration du Gouvernement sur l'accord de sécurité franco-ukrainien (Assemblée nationale, texte de la page)", outcome: retained, source: olivier-becht-an-scrutin-3461-accord-ukraine }
+  - { url: "https://www.assemblee-nationale.fr/dyn/17/scrutins/7905#vote-olivier-becht", title: "Analyse du scrutin public n° 7905, ensemble du projet de loi actualisant la programmation militaire 2024-2030 (Assemblée nationale, texte de la page)", outcome: retained, source: olivier-becht-an-scrutin-7905-programmation-militaire }
+  - { url: "https://www.assemblee-nationale.fr/dyn/17/scrutins/8431#vote-olivier-becht", title: "Analyse du scrutin public n° 8431, ensemble de la proposition de loi sur les réseaux sociaux et les mineurs (Assemblée nationale, texte de la page)", outcome: retained, source: olivier-becht-an-scrutin-8431-reseaux-sociaux }
+  - { url: "https://www.assemblee-nationale.fr/dyn/17/scrutins/1624#vote-olivier-becht", title: "Analyse du scrutin public n° 1624, ensemble de la proposition de loi sur la justice des mineurs et leurs parents (Assemblée nationale, texte de la page)", outcome: retained, source: olivier-becht-an-scrutin-1624-justice-mineurs }
+  - { url: "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280#vote-olivier-becht", title: "Analyse du scrutin public n° 8280, ensemble de la proposition de loi relative au droit à l'aide à mourir (Assemblée nationale, texte de la page)", outcome: retained, source: olivier-becht-an-scrutin-8280-aide-a-mourir }
+  - { url: "https://www.assemblee-nationale.fr/dyn/15/scrutins/942#vote-olivier-becht", title: "Analyse du scrutin public n° 942, ensemble du projet de loi pour un nouveau pacte ferroviaire (Assemblée nationale, texte de la page)", outcome: retained, source: olivier-becht-an-scrutin-942-pacte-ferroviaire }
+  - { url: "https://www.cnews.fr/france/2026-08-19/presidentielle-2027-francis-lalanne-se-porte-officiellement-candidat-1906812", title: "Francis Lalanne se porte officiellement candidat (communiqué cité par CNEWS)", outcome: retained, source: francis-lalanne-declaration-candidature }
+  - { url: "https://www.letribunaldunet.fr/politique/sylvain-durif-grand-monarque-candidat-presidentielle-2027.html", title: "Sylvain Durif se lance dans la course à l'Élysée", outcome: retained, source: sylvain-durif-declaration-candidature }
+  - { url: "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html", title: "Les 37 candidats déclarés (franceinfo, 2026-12-18)", outcome: rejected, reason: "liste de contrôle ; chaque candidature est prouvée par une autre source" }
+  - { url: "https://durif2027.com/", title: "Site durif2027.com", outcome: rejected, reason: "contenu devenu satirique : pas une source" }
+evidenceAdded:
+  - olivier-becht-candidature-001
+  - augustin-billetdoux-candidature-001
+  - joel-cheve-candidature-001
+  - christian-collovati-candidature-001
+  - sylvain-durif-candidature-001
+  - clara-egger-candidature-001
+  - selma-labib-candidature-001
+  - francis-lalanne-candidature-001
+  - jean-lassalle-candidature-001
+  - jean-francois-legendre-candidature-001
+  - mira-markovic-candidature-001
+  - benoit-mathieu-candidature-001
+  - antoine-mikolajczak-candidature-001
+  - manolo-mlekuz-candidature-001
+  - philippe-petit-candidature-001
+  - gilles-platret-candidature-001
+  - natacha-polony-candidature-001
+  - erwan-rohou-candidature-001
+  - serge-tinland-candidature-001
+  - cedric-rouleau-candidature-001
+verified:
+  - "Chaque propos de candidature retrouvé mot pour mot dans le texte en cache de sa source."
+toVerify:
+  - "Date de la première annonce personnelle de Joël Chevé, Christian Collovati, Benoît Mathieu et Serge Tinland : pages non datées."
+gaps: []
+signals: []
