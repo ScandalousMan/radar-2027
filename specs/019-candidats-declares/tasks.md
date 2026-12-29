@@ -21,7 +21,7 @@
 
 - [x] T010 [US3] Régénérer le rapport de la banque cœur, valider le corpus sans violation
 - [x] T011 [US3] Mesurer combien de nouveaux candidats seraient classés
-- [ ] T012 [US3] Vérifier l'affichage avec 38 candidats à 320 px
+- [x] T012 [US3] Vérifier l'affichage avec 38 candidats à 320 px
 
 ## Phase 4 : suites
 
