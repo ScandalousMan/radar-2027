@@ -3,7 +3,7 @@
 99 questions cœur × 38 candidats déclarés = 3762 paires. Objectif : au moins 31 candidats renseignés par question.
 
 - Questions à l’objectif : **0** / 99 ; saturées sous l’objectif (le reste épuisé) : 0.
-- Paires : 1206 renseignées, 0 en relecture, 569 épuisées, 1987 ouvertes.
+- Paires : 1214 renseignées, 0 en relecture, 563 épuisées, 1985 ouvertes.
 
 ## Distribution de la couverture
 
@@ -13,12 +13,12 @@
 | 19 | 2 |
 | 18 | 3 |
 | 17 | 6 |
-| 16 | 6 |
-| 15 | 9 |
-| 14 | 11 |
-| 13 | 9 |
+| 16 | 7 |
+| 15 | 11 |
+| 14 | 10 |
+| 13 | 8 |
 | 12 | 7 |
-| 11 | 15 |
+| 11 | 14 |
 | 10 | 6 |
 | 9 | 3 |
 | 8 | 4 |
@@ -54,9 +54,9 @@
 | Olivier Becht | 34 | 0 | 0 | 65 |
 | Anasse Kazib | 41 | 0 | 54 | 4 |
 | Nathalie Arthaud | 41 | 0 | 56 | 2 |
-| Delphine Batho | 43 | 0 | 51 | 5 |
-| Dominique de Villepin | 48 | 0 | 46 | 5 |
-| François Asselineau | 50 | 0 | 48 | 1 |
+| Delphine Batho | 47 | 0 | 47 | 5 |
+| Dominique de Villepin | 49 | 0 | 46 | 4 |
+| François Asselineau | 53 | 0 | 46 | 0 |
 | Édouard Philippe | 56 | 0 | 38 | 5 |
 | Juan Branco | 57 | 0 | 36 | 6 |
 | Raphaël Glucksmann | 61 | 0 | 32 | 6 |
@@ -75,11 +75,11 @@
 1. **Augustin Billetdoux × Immigration** (14) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 2. **Augustin Billetdoux × Économie** (10) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
 3. **Augustin Billetdoux × Fiscalité** (7) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-4. **Augustin Billetdoux × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+4. **Augustin Billetdoux × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 5. **Augustin Billetdoux × Justice** (6) : justice-arret-construction-prisons, justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 6. **Augustin Billetdoux × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 7. **Augustin Billetdoux × Société** (5) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-8. **Augustin Billetdoux × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+8. **Augustin Billetdoux × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 9. **Augustin Billetdoux × Agriculture** (4) : agriculture-pesticides-moitie-2030, agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation, agriculture-prix-plancher-agricoles
 10. **Augustin Billetdoux × Défense** (4) : defense-reduire-budget-armees, defense-armes-ukraine, defense-renoncer-modernisation-dissuasion, defense-dissuasion-protection-europe-v2
 11. **Augustin Billetdoux × Démocratie** (4) : democratie-referendum-exceptionnel, democratie-referendum-initiative-citoyenne, democratie-referendum-tous-sujets, democratie-referendum-politique-immigration
@@ -93,11 +93,11 @@
 19. **Benoît Mathieu × Immigration** (14) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 20. **Benoît Mathieu × Économie** (10) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
 21. **Benoît Mathieu × Fiscalité** (7) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-22. **Benoît Mathieu × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+22. **Benoît Mathieu × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 23. **Benoît Mathieu × Justice** (6) : justice-arret-construction-prisons, justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 24. **Benoît Mathieu × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 25. **Benoît Mathieu × Société** (5) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-26. **Benoît Mathieu × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+26. **Benoît Mathieu × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 27. **Benoît Mathieu × Agriculture** (4) : agriculture-pesticides-moitie-2030, agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation, agriculture-prix-plancher-agricoles
 28. **Benoît Mathieu × Défense** (4) : defense-reduire-budget-armees, defense-armes-ukraine, defense-renoncer-modernisation-dissuasion, defense-dissuasion-protection-europe-v2
 29. **Benoît Mathieu × Démocratie** (4) : democratie-referendum-exceptionnel, democratie-referendum-initiative-citoyenne, democratie-referendum-tous-sujets, democratie-referendum-politique-immigration
@@ -111,11 +111,11 @@
 37. **Francis Lalanne × Immigration** (14) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 38. **Francis Lalanne × Économie** (10) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
 39. **Francis Lalanne × Fiscalité** (7) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-40. **Francis Lalanne × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+40. **Francis Lalanne × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 41. **Francis Lalanne × Justice** (6) : justice-arret-construction-prisons, justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 42. **Francis Lalanne × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 43. **Francis Lalanne × Société** (5) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-44. **Francis Lalanne × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+44. **Francis Lalanne × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 45. **Francis Lalanne × Agriculture** (4) : agriculture-pesticides-moitie-2030, agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation, agriculture-prix-plancher-agricoles
 46. **Francis Lalanne × Défense** (4) : defense-reduire-budget-armees, defense-armes-ukraine, defense-renoncer-modernisation-dissuasion, defense-dissuasion-protection-europe-v2
 47. **Francis Lalanne × Démocratie** (4) : democratie-referendum-exceptionnel, democratie-referendum-initiative-citoyenne, democratie-referendum-tous-sujets, democratie-referendum-politique-immigration
@@ -129,11 +129,11 @@
 55. **Joël Chevé × Immigration** (14) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 56. **Joël Chevé × Économie** (10) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
 57. **Joël Chevé × Fiscalité** (7) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-58. **Joël Chevé × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+58. **Joël Chevé × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 59. **Joël Chevé × Justice** (6) : justice-arret-construction-prisons, justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 60. **Joël Chevé × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 61. **Joël Chevé × Société** (5) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-62. **Joël Chevé × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+62. **Joël Chevé × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 63. **Joël Chevé × Agriculture** (4) : agriculture-pesticides-moitie-2030, agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation, agriculture-prix-plancher-agricoles
 64. **Joël Chevé × Défense** (4) : defense-reduire-budget-armees, defense-armes-ukraine, defense-renoncer-modernisation-dissuasion, defense-dissuasion-protection-europe-v2
 65. **Joël Chevé × Démocratie** (4) : democratie-referendum-exceptionnel, democratie-referendum-initiative-citoyenne, democratie-referendum-tous-sujets, democratie-referendum-politique-immigration
@@ -147,11 +147,11 @@
 73. **Manolo Mlekuz × Immigration** (14) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 74. **Manolo Mlekuz × Économie** (10) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
 75. **Manolo Mlekuz × Fiscalité** (7) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-76. **Manolo Mlekuz × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+76. **Manolo Mlekuz × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 77. **Manolo Mlekuz × Justice** (6) : justice-arret-construction-prisons, justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 78. **Manolo Mlekuz × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 79. **Manolo Mlekuz × Société** (5) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-80. **Manolo Mlekuz × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+80. **Manolo Mlekuz × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 81. **Manolo Mlekuz × Agriculture** (4) : agriculture-pesticides-moitie-2030, agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation, agriculture-prix-plancher-agricoles
 82. **Manolo Mlekuz × Défense** (4) : defense-reduire-budget-armees, defense-armes-ukraine, defense-renoncer-modernisation-dissuasion, defense-dissuasion-protection-europe-v2
 83. **Manolo Mlekuz × Démocratie** (4) : democratie-referendum-exceptionnel, democratie-referendum-initiative-citoyenne, democratie-referendum-tous-sujets, democratie-referendum-politique-immigration
@@ -165,11 +165,11 @@
 91. **Philippe Petit × Immigration** (14) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 92. **Philippe Petit × Économie** (10) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
 93. **Philippe Petit × Fiscalité** (7) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-94. **Philippe Petit × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+94. **Philippe Petit × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 95. **Philippe Petit × Justice** (6) : justice-arret-construction-prisons, justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 96. **Philippe Petit × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 97. **Philippe Petit × Société** (5) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-98. **Philippe Petit × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+98. **Philippe Petit × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 99. **Philippe Petit × Agriculture** (4) : agriculture-pesticides-moitie-2030, agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation, agriculture-prix-plancher-agricoles
 100. **Philippe Petit × Défense** (4) : defense-reduire-budget-armees, defense-armes-ukraine, defense-renoncer-modernisation-dissuasion, defense-dissuasion-protection-europe-v2
 101. **Philippe Petit × Démocratie** (4) : democratie-referendum-exceptionnel, democratie-referendum-initiative-citoyenne, democratie-referendum-tous-sujets, democratie-referendum-politique-immigration
@@ -183,11 +183,11 @@
 109. **Sylvain Durif × Immigration** (14) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 110. **Sylvain Durif × Économie** (10) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
 111. **Sylvain Durif × Fiscalité** (7) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-112. **Sylvain Durif × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+112. **Sylvain Durif × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 113. **Sylvain Durif × Justice** (6) : justice-arret-construction-prisons, justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 114. **Sylvain Durif × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 115. **Sylvain Durif × Société** (5) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-116. **Sylvain Durif × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+116. **Sylvain Durif × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 117. **Sylvain Durif × Agriculture** (4) : agriculture-pesticides-moitie-2030, agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation, agriculture-prix-plancher-agricoles
 118. **Sylvain Durif × Défense** (4) : defense-reduire-budget-armees, defense-armes-ukraine, defense-renoncer-modernisation-dissuasion, defense-dissuasion-protection-europe-v2
 119. **Sylvain Durif × Démocratie** (4) : democratie-referendum-exceptionnel, democratie-referendum-initiative-citoyenne, democratie-referendum-tous-sujets, democratie-referendum-politique-immigration
@@ -201,11 +201,11 @@
 127. **Jean-François Legendre × Immigration** (14) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 128. **Jean-François Legendre × Économie** (10) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
 129. **Jean-François Legendre × Fiscalité** (7) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-130. **Jean-François Legendre × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+130. **Jean-François Legendre × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 131. **Jean-François Legendre × Justice** (6) : justice-arret-construction-prisons, justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 132. **Jean-François Legendre × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 133. **Jean-François Legendre × Société** (5) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-134. **Jean-François Legendre × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+134. **Jean-François Legendre × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 135. **Jean-François Legendre × Agriculture** (4) : agriculture-pesticides-moitie-2030, agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation, agriculture-prix-plancher-agricoles
 136. **Jean-François Legendre × Défense** (4) : defense-reduire-budget-armees, defense-armes-ukraine, defense-renoncer-modernisation-dissuasion, defense-dissuasion-protection-europe-v2
 137. **Jean-François Legendre × Éducation** (4) : education-salaires-enseignants-15-pourcent, education-universite-sans-selection, education-postes-baisse-demographique, education-groupes-de-niveau-college
@@ -219,10 +219,10 @@
 145. **Teddy Riner × Immigration** (14) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 146. **Teddy Riner × Économie** (9) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
 147. **Teddy Riner × Fiscalité** (7) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-148. **Teddy Riner × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+148. **Teddy Riner × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 149. **Teddy Riner × Justice** (6) : justice-arret-construction-prisons, justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 150. **Teddy Riner × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
-151. **Teddy Riner × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+151. **Teddy Riner × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 152. **Teddy Riner × Agriculture** (4) : agriculture-pesticides-moitie-2030, agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation, agriculture-prix-plancher-agricoles
 153. **Teddy Riner × Défense** (4) : defense-reduire-budget-armees, defense-armes-ukraine, defense-renoncer-modernisation-dissuasion, defense-dissuasion-protection-europe-v2
 154. **Teddy Riner × Démocratie** (4) : democratie-referendum-exceptionnel, democratie-referendum-initiative-citoyenne, democratie-referendum-tous-sujets, democratie-referendum-politique-immigration
@@ -237,11 +237,11 @@
 163. **Clara Egger × Immigration** (14) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 164. **Clara Egger × Économie** (10) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
 165. **Clara Egger × Fiscalité** (7) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-166. **Clara Egger × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+166. **Clara Egger × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 167. **Clara Egger × Justice** (6) : justice-arret-construction-prisons, justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 168. **Clara Egger × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 169. **Clara Egger × Société** (5) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-170. **Clara Egger × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+170. **Clara Egger × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 171. **Clara Egger × Agriculture** (4) : agriculture-pesticides-moitie-2030, agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation, agriculture-prix-plancher-agricoles
 172. **Clara Egger × Défense** (4) : defense-reduire-budget-armees, defense-armes-ukraine, defense-renoncer-modernisation-dissuasion, defense-dissuasion-protection-europe-v2
 173. **Clara Egger × Éducation** (4) : education-salaires-enseignants-15-pourcent, education-universite-sans-selection, education-postes-baisse-demographique, education-groupes-de-niveau-college
@@ -255,11 +255,11 @@
 181. **Mira Markovic × Immigration** (14) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 182. **Mira Markovic × Économie** (10) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
 183. **Mira Markovic × Fiscalité** (7) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-184. **Mira Markovic × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+184. **Mira Markovic × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 185. **Mira Markovic × Justice** (6) : justice-arret-construction-prisons, justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 186. **Mira Markovic × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 187. **Mira Markovic × Société** (5) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-188. **Mira Markovic × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+188. **Mira Markovic × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 189. **Mira Markovic × Défense** (4) : defense-reduire-budget-armees, defense-armes-ukraine, defense-renoncer-modernisation-dissuasion, defense-dissuasion-protection-europe-v2
 190. **Mira Markovic × Éducation** (4) : education-salaires-enseignants-15-pourcent, education-universite-sans-selection, education-postes-baisse-demographique, education-groupes-de-niveau-college
 191. **Mira Markovic × Institutions** (4) : institutions-competences-retour-etat-v2, institutions-proportionnelle-legislatives, institutions-supprimer-senat, institutions-autonomie-fiscale-collectivites
@@ -273,7 +273,7 @@
 199. **Erwan Rohou × Immigration** (14) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 200. **Erwan Rohou × Économie** (10) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
 201. **Erwan Rohou × Fiscalité** (7) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-202. **Erwan Rohou × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+202. **Erwan Rohou × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 203. **Erwan Rohou × Justice** (6) : justice-arret-construction-prisons, justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 204. **Erwan Rohou × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 205. **Erwan Rohou × Société** (5) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
@@ -283,7 +283,7 @@
 209. **Erwan Rohou × Numérique** (4) : numerique-logiciels-libres-administration, numerique-taxe-plateformes, numerique-assouplir-regles-ia, numerique-donnees-sante-hebergeurs-europeens
 210. **Erwan Rohou × Santé** (4) : sante-hausse-franchises-medicales, sante-regulation-installation-medecins, sante-centres-sante-publics, sante-production-publique-medicaments
 211. **Erwan Rohou × Sécurité** (4) : securite-pouvoirs-polices-municipales, securite-reconnaissance-faciale-police, securite-hausse-effectifs-police, securite-recepisse-controles-identite
-212. **Erwan Rohou × Travail** (4) : travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+212. **Erwan Rohou × Travail** (4) : travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 213. **Erwan Rohou × Démocratie** (3) : democratie-referendum-exceptionnel, democratie-referendum-tous-sujets, democratie-referendum-politique-immigration
 214. **Erwan Rohou × Environnement** (3) : environnement-taxe-carbone-importations, environnement-supprimer-zfe, environnement-calendrier-logements-mal-isoles
 215. **Erwan Rohou × Institutions** (3) : institutions-competences-retour-etat-v2, institutions-supprimer-senat, institutions-autonomie-fiscale-collectivites
@@ -291,7 +291,7 @@
 217. **Gilles Platret × Immigration** (13) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 218. **Gilles Platret × Économie** (10) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
 219. **Gilles Platret × Fiscalité** (7) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-220. **Gilles Platret × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+220. **Gilles Platret × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 221. **Gilles Platret × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 222. **Gilles Platret × Justice** (5) : justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 223. **Gilles Platret × Agriculture** (4) : agriculture-pesticides-moitie-2030, agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation, agriculture-prix-plancher-agricoles
@@ -303,13 +303,13 @@
 229. **Gilles Platret × Sécurité** (4) : securite-pouvoirs-polices-municipales, securite-reconnaissance-faciale-police, securite-hausse-effectifs-police, securite-recepisse-controles-identite
 230. **Gilles Platret × Société** (4) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-signes-religieux-competitions-sportives
 231. **Gilles Platret × Transport** (4) : transport-petites-lignes-maintenues, transport-autoroutes-concedees-v2, transport-concurrence-ferroviaire, transport-subventionner-fret-ferroviaire
-232. **Gilles Platret × Travail** (4) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation
+232. **Gilles Platret × Travail** (4) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage
 233. **Gilles Platret × Défense** (3) : defense-armes-ukraine, defense-renoncer-modernisation-dissuasion, defense-dissuasion-protection-europe-v2
 234. **Gilles Platret × Institutions** (3) : institutions-competences-retour-etat-v2, institutions-supprimer-senat, institutions-autonomie-fiscale-collectivites
 235. **Selma Labib × Immigration** (11) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-visas-professions-qualifiees-v2, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 236. **Selma Labib × Économie** (10) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
 237. **Selma Labib × Fiscalité** (7) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-238. **Selma Labib × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+238. **Selma Labib × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 239. **Selma Labib × Justice** (6) : justice-arret-construction-prisons, justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 240. **Selma Labib × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 241. **Selma Labib × Société** (5) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
@@ -327,7 +327,7 @@
 253. **Antoine Mikolajczak × Immigration** (14) : immigration-regroupement-familial-ressources, immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 254. **Antoine Mikolajczak × Économie** (8) : economie-accords-libre-echange, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
 255. **Antoine Mikolajczak × Fiscalité** (7) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
-256. **Antoine Mikolajczak × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+256. **Antoine Mikolajczak × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 257. **Antoine Mikolajczak × Justice** (6) : justice-arret-construction-prisons, justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 258. **Antoine Mikolajczak × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 259. **Antoine Mikolajczak × Société** (5) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
@@ -337,17 +337,17 @@
 263. **Antoine Mikolajczak × Numérique** (4) : numerique-logiciels-libres-administration, numerique-taxe-plateformes, numerique-assouplir-regles-ia, numerique-donnees-sante-hebergeurs-europeens
 264. **Antoine Mikolajczak × Sécurité** (4) : securite-pouvoirs-polices-municipales, securite-reconnaissance-faciale-police, securite-hausse-effectifs-police, securite-recepisse-controles-identite
 265. **Antoine Mikolajczak × Transport** (4) : transport-petites-lignes-maintenues, transport-autoroutes-concedees-v2, transport-concurrence-ferroviaire, transport-subventionner-fret-ferroviaire
-266. **Antoine Mikolajczak × Travail** (4) : travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+266. **Antoine Mikolajczak × Travail** (4) : travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 267. **Antoine Mikolajczak × Démocratie** (3) : democratie-referendum-exceptionnel, democratie-referendum-tous-sujets, democratie-referendum-politique-immigration
 268. **Antoine Mikolajczak × Environnement** (3) : environnement-assouplir-artificialisation, environnement-supprimer-zfe, environnement-calendrier-logements-mal-isoles
 269. **Antoine Mikolajczak × Santé** (3) : sante-hausse-franchises-medicales, sante-centres-sante-publics, sante-production-publique-medicaments
 270. **Antoine Mikolajczak × Institutions** (1) : institutions-autonomie-fiscale-collectivites
 271. **Cédric Rouleau × Immigration** (13) : immigration-regroupement-familial-ressources, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-asile-examen-hors-europe-v2, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 272. **Cédric Rouleau × Économie** (9) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
-273. **Cédric Rouleau × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+273. **Cédric Rouleau × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 274. **Cédric Rouleau × Justice** (5) : justice-courtes-peines-alternatives, justice-sanction-financiere-parents, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 275. **Cédric Rouleau × Société** (5) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-276. **Cédric Rouleau × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+276. **Cédric Rouleau × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 277. **Cédric Rouleau × Agriculture** (4) : agriculture-pesticides-moitie-2030, agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation, agriculture-prix-plancher-agricoles
 278. **Cédric Rouleau × Démocratie** (4) : democratie-referendum-exceptionnel, democratie-referendum-initiative-citoyenne, democratie-referendum-tous-sujets, democratie-referendum-politique-immigration
 279. **Cédric Rouleau × Éducation** (4) : education-salaires-enseignants-15-pourcent, education-universite-sans-selection, education-postes-baisse-demographique, education-groupes-de-niveau-college
@@ -362,11 +362,11 @@
 288. **Cédric Rouleau × Sécurité** (3) : securite-pouvoirs-polices-municipales, securite-reconnaissance-faciale-police, securite-recepisse-controles-identite
 289. **Natacha Polony × Immigration** (11) : immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 290. **Natacha Polony × Économie** (9) : economie-accords-libre-echange, economie-alleger-regles-entreprises, economie-baisse-depense-publique, economie-reduire-nombre-fonctionnaires, economie-supprimer-agences-etat, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
-291. **Natacha Polony × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+291. **Natacha Polony × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 292. **Natacha Polony × Fiscalité** (6) : fiscalite-impot-fortune-retabli, fiscalite-reduire-droits-succession, fiscalite-baisse-prelevements-obligatoires, fiscalite-reduire-allegements-cotisations, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
 293. **Natacha Polony × Énergie** (5) : energie-reduire-part-nucleaire, energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 294. **Natacha Polony × Société** (5) : societe-demander-aide-a-mourir, societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-295. **Natacha Polony × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+295. **Natacha Polony × Travail** (5) : travail-retraite-capitalisation, travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 296. **Natacha Polony × Agriculture** (4) : agriculture-pesticides-moitie-2030, agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation, agriculture-prix-plancher-agricoles
 297. **Natacha Polony × Défense** (4) : defense-reduire-budget-armees, defense-armes-ukraine, defense-renoncer-modernisation-dissuasion, defense-dissuasion-protection-europe-v2
 298. **Natacha Polony × Environnement** (4) : environnement-assouplir-artificialisation, environnement-taxe-carbone-importations, environnement-supprimer-zfe, environnement-calendrier-logements-mal-isoles
@@ -416,7 +416,7 @@
 342. **Serge Tinland × Énergie** (1) : energie-supprimer-aides-solaire-eolien
 343. **Christian Collovati × Immigration** (10) : immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-amende-sejour-irregulier, immigration-condamnes-perte-titre-sejour, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
 344. **Christian Collovati × Économie** (7) : economie-alleger-regles-entreprises, economie-participations-etat-industrie, economie-baisse-depense-publique, economie-controle-rachats-etrangers, economie-prix-energie-reglementes, economie-privatiser-audiovisuel-public, economie-nationaliser-arcelormittal
-345. **Christian Collovati × International** (5) : international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+345. **Christian Collovati × International** (5) : international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 346. **Christian Collovati × Justice** (5) : justice-arret-construction-prisons, justice-courtes-peines-alternatives, justice-peines-minimales-recidive, justice-comparution-immediate-mineurs, justice-majorite-penale-16-ans
 347. **Christian Collovati × Agriculture** (4) : agriculture-pesticides-moitie-2030, agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation, agriculture-prix-plancher-agricoles
 348. **Christian Collovati × Démocratie** (4) : democratie-referendum-exceptionnel, democratie-referendum-initiative-citoyenne, democratie-referendum-tous-sujets, democratie-referendum-politique-immigration
@@ -431,15 +431,15 @@
 357. **Christian Collovati × Sécurité** (3) : securite-pouvoirs-polices-municipales, securite-hausse-effectifs-police, securite-recepisse-controles-identite
 358. **Christian Collovati × Société** (3) : societe-demander-aide-a-mourir, societe-signes-religieux-universite, societe-signes-religieux-competitions-sportives
 359. **Christian Collovati × Transport** (3) : transport-petites-lignes-maintenues, transport-concurrence-ferroviaire, transport-subventionner-fret-ferroviaire
-360. **Christian Collovati × Travail** (3) : travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation
+360. **Christian Collovati × Travail** (3) : travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage
 361. **Olivier Becht × Immigration** (11) : immigration-ame-soins-urgents, immigration-regularisation-metiers-tension, immigration-supprimer-droit-du-sol, immigration-condamnes-perte-titre-sejour, immigration-prestations-duree-residence, immigration-titre-sejour-longue-duree, immigration-visas-professions-qualifiees-v2, immigration-voies-legales-travail-ue, immigration-denoncer-accord-franco-algerien-1968, immigration-vote-local-etrangers-v2, immigration-francais-prioritaires-logement-social
-362. **Olivier Becht × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-quitter-commandement-otan, international-sortir-marche-europeen-electricite, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+362. **Olivier Becht × International** (7) : international-primaute-loi-nationale-v2, international-aide-developpement-0-7, international-renegocier-traites-competences, international-sortir-marche-europeen-electricite, international-quitter-commandement-otan, international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
 363. **Olivier Becht × Économie** (5) : economie-accords-libre-echange, economie-participations-etat-industrie, economie-reduire-nombre-fonctionnaires, economie-prix-energie-reglementes, economie-nationaliser-arcelormittal
 364. **Olivier Becht × Fiscalité** (5) : fiscalite-impot-fortune-retabli, fiscalite-reduire-allegements-cotisations, fiscalite-taxe-benefices-exceptionnels, fiscalite-supprimer-impots-production, fiscalite-baisse-impot-societes
 365. **Olivier Becht × Énergie** (4) : energie-nouveaux-reacteurs-au-dela-epr2, energie-accelerer-eolien-terrestre, energie-supprimer-aides-solaire-eolien, energie-petits-reacteurs-modulaires
 366. **Olivier Becht × Santé** (4) : sante-hausse-franchises-medicales, sante-regulation-installation-medecins, sante-centres-sante-publics, sante-production-publique-medicaments
 367. **Olivier Becht × Société** (4) : societe-uniforme-ecole-publique, societe-signes-religieux-universite, societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-368. **Olivier Becht × Travail** (4) : travail-retraite-au-dela-64-ans, travail-durcir-indemnisation-chomage, travail-smic-au-dela-inflation, travail-duree-travail-accord-entreprise
+368. **Olivier Becht × Travail** (4) : travail-retraite-au-dela-64-ans, travail-smic-au-dela-inflation, travail-durcir-indemnisation-chomage, travail-duree-travail-accord-entreprise
 369. **Olivier Becht × Agriculture** (3) : agriculture-alleger-normes-agricoles, agriculture-retenues-eau-irrigation, agriculture-prix-plancher-agricoles
 370. **Olivier Becht × Institutions** (3) : institutions-proportionnelle-legislatives, institutions-supprimer-senat, institutions-autonomie-fiscale-collectivites
 371. **Olivier Becht × Numérique** (3) : numerique-logiciels-libres-administration, numerique-assouplir-regles-ia, numerique-donnees-sante-hebergeurs-europeens
@@ -463,53 +463,51 @@
 389. **Dominique de Villepin × Agriculture** (1) : agriculture-alleger-normes-agricoles
 390. **Dominique de Villepin × International** (1) : international-renegocier-traites-competences
 391. **Dominique de Villepin × Sécurité** (1) : securite-hausse-effectifs-police
-392. **Dominique de Villepin × Société** (1) : societe-demander-aide-a-mourir
-393. **Dominique de Villepin × Transport** (1) : transport-subventionner-fret-ferroviaire
-394. **François Asselineau × Société** (1) : societe-demander-aide-a-mourir
-395. **Édouard Philippe × International** (2) : international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
-396. **Édouard Philippe × Immigration** (1) : immigration-titre-sejour-longue-duree
-397. **Édouard Philippe × Institutions** (1) : institutions-competences-retour-etat-v2
-398. **Édouard Philippe × Société** (1) : societe-demander-aide-a-mourir
-399. **Juan Branco × Économie** (2) : economie-reduire-nombre-fonctionnaires, economie-privatiser-audiovisuel-public
-400. **Juan Branco × Éducation** (1) : education-postes-baisse-demographique
-401. **Juan Branco × Énergie** (1) : energie-accelerer-eolien-terrestre
-402. **Juan Branco × International** (1) : international-reconnaissance-etat-palestine
-403. **Juan Branco × Société** (1) : societe-demander-aide-a-mourir
-404. **Raphaël Glucksmann × Défense** (1) : defense-reduire-budget-armees
-405. **Raphaël Glucksmann × Démocratie** (1) : democratie-referendum-tous-sujets
-406. **Raphaël Glucksmann × Économie** (1) : economie-participations-etat-industrie
-407. **Raphaël Glucksmann × International** (1) : international-reconnaissance-etat-palestine
-408. **Raphaël Glucksmann × Justice** (1) : justice-courtes-peines-alternatives
-409. **Raphaël Glucksmann × Santé** (1) : sante-centres-sante-publics
-410. **Bruno Retailleau × Économie** (2) : economie-participations-etat-industrie, economie-controle-rachats-etrangers
-411. **Bruno Retailleau × Agriculture** (1) : agriculture-prix-plancher-agricoles
-412. **Bruno Retailleau × International** (1) : international-reconnaissance-etat-palestine
-413. **Bruno Retailleau × Transport** (1) : transport-concurrence-ferroviaire
-414. **Bruno Retailleau × Travail** (1) : travail-smic-au-dela-inflation
-415. **Gabriel Attal × Démocratie** (1) : democratie-referendum-tous-sujets
-416. **Florian Philippot × Environnement** (1) : environnement-calendrier-logements-mal-isoles
-417. **David Lisnard × Agriculture** (1) : agriculture-pesticides-moitie-2030
-418. **David Lisnard × Défense** (1) : defense-armes-ukraine
-419. **David Lisnard × Économie** (1) : economie-privatiser-audiovisuel-public
-420. **David Lisnard × Immigration** (1) : immigration-visas-professions-qualifiees-v2
-421. **David Lisnard × Institutions** (1) : institutions-proportionnelle-legislatives
-422. **David Lisnard × International** (1) : international-quitter-commandement-otan
-423. **David Lisnard × Numérique** (1) : numerique-assouplir-regles-ia
-424. **Éric Zemmour × Démocratie** (1) : democratie-referendum-tous-sujets
-425. **Éric Zemmour × Éducation** (1) : education-postes-baisse-demographique
-426. **Éric Zemmour × Santé** (1) : sante-regulation-installation-medecins
-427. **Éric Zemmour × Travail** (1) : travail-durcir-indemnisation-chomage
-428. **Fabien Roussel × Agriculture** (1) : agriculture-retenues-eau-irrigation
-429. **Fabien Roussel × Démocratie** (1) : democratie-referendum-tous-sujets
-430. **Fabien Roussel × Environnement** (1) : environnement-calendrier-logements-mal-isoles
-431. **Fabien Roussel × Immigration** (1) : immigration-francais-prioritaires-logement-social
-432. **Fabien Roussel × Institutions** (1) : institutions-autonomie-fiscale-collectivites
-433. **Nicolas Dupont-Aignan × Environnement** (1) : environnement-taxe-carbone-importations
-434. **Nicolas Dupont-Aignan × Fiscalité** (1) : fiscalite-reduire-allegements-cotisations
-435. **Nicolas Dupont-Aignan × Transport** (1) : transport-subventionner-fret-ferroviaire
-436. **Jean-Luc Mélenchon × Immigration** (3) : immigration-regroupement-familial-ressources, immigration-asile-examen-hors-europe-v2, immigration-denoncer-accord-franco-algerien-1968
-437. **Jean-Luc Mélenchon × Société** (2) : societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
-438. **Jean-Luc Mélenchon × Défense** (1) : defense-renoncer-modernisation-dissuasion
-439. **Jean-Luc Mélenchon × Fiscalité** (1) : fiscalite-baisse-impot-societes
-440. **Jean-Luc Mélenchon × International** (1) : international-reconnaissance-etat-palestine
-441. **Marine Le Pen × Économie** (1) : economie-reduire-nombre-fonctionnaires
+392. **Dominique de Villepin × Transport** (1) : transport-subventionner-fret-ferroviaire
+393. **Édouard Philippe × International** (2) : international-reconnaissance-etat-palestine, international-utiliser-avoirs-russes-geles
+394. **Édouard Philippe × Immigration** (1) : immigration-titre-sejour-longue-duree
+395. **Édouard Philippe × Institutions** (1) : institutions-competences-retour-etat-v2
+396. **Édouard Philippe × Société** (1) : societe-demander-aide-a-mourir
+397. **Juan Branco × Économie** (2) : economie-reduire-nombre-fonctionnaires, economie-privatiser-audiovisuel-public
+398. **Juan Branco × Éducation** (1) : education-postes-baisse-demographique
+399. **Juan Branco × Énergie** (1) : energie-accelerer-eolien-terrestre
+400. **Juan Branco × International** (1) : international-reconnaissance-etat-palestine
+401. **Juan Branco × Société** (1) : societe-demander-aide-a-mourir
+402. **Raphaël Glucksmann × Défense** (1) : defense-reduire-budget-armees
+403. **Raphaël Glucksmann × Démocratie** (1) : democratie-referendum-tous-sujets
+404. **Raphaël Glucksmann × Économie** (1) : economie-participations-etat-industrie
+405. **Raphaël Glucksmann × International** (1) : international-reconnaissance-etat-palestine
+406. **Raphaël Glucksmann × Justice** (1) : justice-courtes-peines-alternatives
+407. **Raphaël Glucksmann × Santé** (1) : sante-centres-sante-publics
+408. **Bruno Retailleau × Économie** (2) : economie-participations-etat-industrie, economie-controle-rachats-etrangers
+409. **Bruno Retailleau × Agriculture** (1) : agriculture-prix-plancher-agricoles
+410. **Bruno Retailleau × International** (1) : international-reconnaissance-etat-palestine
+411. **Bruno Retailleau × Transport** (1) : transport-concurrence-ferroviaire
+412. **Bruno Retailleau × Travail** (1) : travail-smic-au-dela-inflation
+413. **Gabriel Attal × Démocratie** (1) : democratie-referendum-tous-sujets
+414. **Florian Philippot × Environnement** (1) : environnement-calendrier-logements-mal-isoles
+415. **David Lisnard × Agriculture** (1) : agriculture-pesticides-moitie-2030
+416. **David Lisnard × Défense** (1) : defense-armes-ukraine
+417. **David Lisnard × Économie** (1) : economie-privatiser-audiovisuel-public
+418. **David Lisnard × Immigration** (1) : immigration-visas-professions-qualifiees-v2
+419. **David Lisnard × Institutions** (1) : institutions-proportionnelle-legislatives
+420. **David Lisnard × International** (1) : international-quitter-commandement-otan
+421. **David Lisnard × Numérique** (1) : numerique-assouplir-regles-ia
+422. **Éric Zemmour × Démocratie** (1) : democratie-referendum-tous-sujets
+423. **Éric Zemmour × Éducation** (1) : education-postes-baisse-demographique
+424. **Éric Zemmour × Santé** (1) : sante-regulation-installation-medecins
+425. **Éric Zemmour × Travail** (1) : travail-durcir-indemnisation-chomage
+426. **Fabien Roussel × Agriculture** (1) : agriculture-retenues-eau-irrigation
+427. **Fabien Roussel × Démocratie** (1) : democratie-referendum-tous-sujets
+428. **Fabien Roussel × Environnement** (1) : environnement-calendrier-logements-mal-isoles
+429. **Fabien Roussel × Immigration** (1) : immigration-francais-prioritaires-logement-social
+430. **Fabien Roussel × Institutions** (1) : institutions-autonomie-fiscale-collectivites
+431. **Nicolas Dupont-Aignan × Environnement** (1) : environnement-taxe-carbone-importations
+432. **Nicolas Dupont-Aignan × Fiscalité** (1) : fiscalite-reduire-allegements-cotisations
+433. **Nicolas Dupont-Aignan × Transport** (1) : transport-subventionner-fret-ferroviaire
+434. **Jean-Luc Mélenchon × Immigration** (3) : immigration-regroupement-familial-ressources, immigration-asile-examen-hors-europe-v2, immigration-denoncer-accord-franco-algerien-1968
+435. **Jean-Luc Mélenchon × Société** (2) : societe-interdire-voile-mineures-espace-public, societe-signes-religieux-competitions-sportives
+436. **Jean-Luc Mélenchon × Défense** (1) : defense-renoncer-modernisation-dissuasion
+437. **Jean-Luc Mélenchon × Fiscalité** (1) : fiscalite-baisse-impot-societes
+438. **Jean-Luc Mélenchon × International** (1) : international-reconnaissance-etat-palestine
+439. **Marine Le Pen × Économie** (1) : economie-reduire-nombre-fonctionnaires

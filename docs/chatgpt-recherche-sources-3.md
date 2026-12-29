@@ -41,6 +41,10 @@ Suivre l'ordre du tableau. Les cinq premiers candidats sont sous 60 % (54 questi
 | 16 | Raphaël Glucksmann | 59/89 (66 %) | atteint | 30 | 37 | oui |
 | 17 | Florian Philippot | 65/89 (73 %) | atteint | 24 | 41 | oui |
 
+## Suivi
+
+- **2026-12-29, lot 1** : Asselineau, Batho et Villepin rendus et vérifiés, 16 positions ajoutées ([compte rendu](../data/relectures/2026-12-29-chatgpt-campagne-3-lot-1.md)). Leurs fiches et les trois premières lignes du tableau datent d'avant ce lot. Il reste 14 candidats, à commencer par Arthaud et Kazib.
+
 ## Prompt commun
 
 ```text

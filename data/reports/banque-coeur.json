@@ -12,12 +12,12 @@
     "8": 4,
     "9": 3,
     "10": 6,
-    "11": 15,
+    "11": 14,
     "12": 7,
-    "13": 9,
-    "14": 11,
-    "15": 9,
-    "16": 6,
+    "13": 8,
+    "14": 10,
+    "15": 11,
+    "16": 7,
     "17": 6,
     "18": 3,
     "19": 2,
@@ -187,24 +187,24 @@
     },
     {
       "id": "delphine-batho",
-      "known": 43,
+      "known": 47,
       "review": 0,
-      "exhausted": 51,
+      "exhausted": 47,
       "open": 5
     },
     {
       "id": "dominique-de-villepin",
-      "known": 48,
+      "known": 49,
       "review": 0,
       "exhausted": 46,
-      "open": 5
+      "open": 4
     },
     {
       "id": "francois-asselineau",
-      "known": 50,
+      "known": 53,
       "review": 0,
-      "exhausted": 48,
-      "open": 1
+      "exhausted": 46,
+      "open": 0
     },
     {
       "id": "edouard-philippe",
@@ -783,9 +783,9 @@
     {
       "id": "international-primaute-loi-nationale-v2",
       "theme": "international",
-      "coverage": 14,
+      "coverage": 15,
       "review": 0,
-      "exhausted": 5,
+      "exhausted": 4,
       "open": 19
     },
     {
@@ -815,9 +815,9 @@
     {
       "id": "international-sortir-marche-europeen-electricite",
       "theme": "international",
-      "coverage": 11,
+      "coverage": 12,
       "review": 0,
-      "exhausted": 5,
+      "exhausted": 4,
       "open": 22
     },
     {
@@ -831,9 +831,9 @@
     {
       "id": "justice-arret-construction-prisons",
       "theme": "justice",
-      "coverage": 14,
+      "coverage": 15,
       "review": 0,
-      "exhausted": 6,
+      "exhausted": 5,
       "open": 18
     },
     {
@@ -895,9 +895,9 @@
     {
       "id": "numerique-logiciels-libres-administration",
       "theme": "numerique",
-      "coverage": 13,
+      "coverage": 14,
       "review": 0,
-      "exhausted": 4,
+      "exhausted": 3,
       "open": 21
     },
     {
@@ -975,10 +975,10 @@
     {
       "id": "societe-demander-aide-a-mourir",
       "theme": "societe",
-      "coverage": 13,
+      "coverage": 15,
       "review": 0,
       "exhausted": 0,
-      "open": 25
+      "open": 23
     },
     {
       "id": "societe-interdire-voile-mineures-espace-public",
@@ -1007,9 +1007,9 @@
     {
       "id": "societe-uniforme-ecole-publique",
       "theme": "societe",
-      "coverage": 12,
+      "coverage": 13,
       "review": 0,
-      "exhausted": 7,
+      "exhausted": 6,
       "open": 19
     },
     {
@@ -1079,9 +1079,9 @@
     {
       "id": "travail-smic-au-dela-inflation",
       "theme": "travail",
-      "coverage": 15,
+      "coverage": 16,
       "review": 0,
-      "exhausted": 4,
+      "exhausted": 3,
       "open": 19
     }
   ],
@@ -13039,8 +13039,7 @@
     {
       "question": "international-primaute-loi-nationale-v2",
       "candidate": "delphine-batho",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-delphine-batho-lot-1"
+      "state": "known"
     },
     {
       "question": "international-primaute-loi-nationale-v2",
@@ -13864,8 +13863,7 @@
     {
       "question": "international-sortir-marche-europeen-electricite",
       "candidate": "francois-asselineau",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-francois-asselineau-lot-1"
+      "state": "known"
     },
     {
       "question": "international-sortir-marche-europeen-electricite",
@@ -14261,8 +14259,7 @@
     {
       "question": "justice-arret-construction-prisons",
       "candidate": "francois-asselineau",
-      "state": "exhausted",
-      "journal": "2026-12-06-coeur-francois-asselineau-lot-2"
+      "state": "known"
     },
     {
       "question": "justice-arret-construction-prisons",
@@ -15801,8 +15798,7 @@
     {
       "question": "numerique-logiciels-libres-administration",
       "candidate": "delphine-batho",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-delphine-batho-lot-1"
+      "state": "known"
     },
     {
       "question": "numerique-logiciels-libres-administration",
@@ -17783,7 +17779,7 @@
     {
       "question": "societe-demander-aide-a-mourir",
       "candidate": "dominique-de-villepin",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "societe-demander-aide-a-mourir",
@@ -17818,7 +17814,7 @@
     {
       "question": "societe-demander-aide-a-mourir",
       "candidate": "francois-asselineau",
-      "state": "open"
+      "state": "known"
     },
     {
       "question": "societe-demander-aide-a-mourir",
@@ -18570,8 +18566,7 @@
     {
       "question": "societe-uniforme-ecole-publique",
       "candidate": "delphine-batho",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-delphine-batho-lot-1"
+      "state": "known"
     },
     {
       "question": "societe-uniforme-ecole-publique",
@@ -20320,8 +20315,7 @@
     {
       "question": "travail-smic-au-dela-inflation",
       "candidate": "delphine-batho",
-      "state": "exhausted",
-      "journal": "2026-12-05-coeur-delphine-batho-lot-1"
+      "state": "known"
     },
     {
       "question": "travail-smic-au-dela-inflation",
@@ -20523,8 +20517,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -20569,8 +20563,8 @@
       "questions": [
         "travail-retraite-capitalisation",
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -20730,8 +20724,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -20776,8 +20770,8 @@
       "questions": [
         "travail-retraite-capitalisation",
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -20937,8 +20931,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -20983,8 +20977,8 @@
       "questions": [
         "travail-retraite-capitalisation",
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -21144,8 +21138,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -21190,8 +21184,8 @@
       "questions": [
         "travail-retraite-capitalisation",
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -21351,8 +21345,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -21397,8 +21391,8 @@
       "questions": [
         "travail-retraite-capitalisation",
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -21558,8 +21552,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -21604,8 +21598,8 @@
       "questions": [
         "travail-retraite-capitalisation",
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -21765,8 +21759,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -21811,8 +21805,8 @@
       "questions": [
         "travail-retraite-capitalisation",
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -21972,8 +21966,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -22018,8 +22012,8 @@
       "questions": [
         "travail-retraite-capitalisation",
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -22176,8 +22170,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -22211,8 +22205,8 @@
       "questions": [
         "travail-retraite-capitalisation",
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -22382,8 +22376,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -22428,8 +22422,8 @@
       "questions": [
         "travail-retraite-capitalisation",
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -22585,8 +22579,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -22631,8 +22625,8 @@
       "questions": [
         "travail-retraite-capitalisation",
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -22787,8 +22781,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -22892,8 +22886,8 @@
       "theme": "travail",
       "questions": [
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -22987,8 +22981,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -23111,8 +23105,8 @@
       "questions": [
         "travail-retraite-capitalisation",
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
-        "travail-smic-au-dela-inflation"
+        "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage"
       ]
     },
     {
@@ -23186,8 +23180,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -23386,8 +23380,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -23491,8 +23485,8 @@
       "theme": "travail",
       "questions": [
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -23571,8 +23565,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -23605,8 +23599,8 @@
       "questions": [
         "travail-retraite-capitalisation",
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -23766,8 +23760,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -23812,8 +23806,8 @@
       "questions": [
         "travail-retraite-capitalisation",
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -24329,8 +24323,8 @@
       "theme": "international",
       "questions": [
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -24475,8 +24469,8 @@
       "theme": "travail",
       "questions": [
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
-        "travail-smic-au-dela-inflation"
+        "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage"
       ]
     },
     {
@@ -24503,8 +24497,8 @@
         "international-primaute-loi-nationale-v2",
         "international-aide-developpement-0-7",
         "international-renegocier-traites-competences",
-        "international-quitter-commandement-otan",
         "international-sortir-marche-europeen-electricite",
+        "international-quitter-commandement-otan",
         "international-reconnaissance-etat-palestine",
         "international-utiliser-avoirs-russes-geles"
       ]
@@ -24566,8 +24560,8 @@
       "theme": "travail",
       "questions": [
         "travail-retraite-au-dela-64-ans",
-        "travail-durcir-indemnisation-chomage",
         "travail-smic-au-dela-inflation",
+        "travail-durcir-indemnisation-chomage",
         "travail-duree-travail-accord-entreprise"
       ]
     },
@@ -24746,23 +24740,9 @@
     },
     {
       "candidate": "dominique-de-villepin",
-      "theme": "societe",
-      "questions": [
-        "societe-demander-aide-a-mourir"
-      ]
-    },
-    {
-      "candidate": "dominique-de-villepin",
       "theme": "transport",
       "questions": [
         "transport-subventionner-fret-ferroviaire"
-      ]
-    },
-    {
-      "candidate": "francois-asselineau",
-      "theme": "societe",
-      "questions": [
-        "societe-demander-aide-a-mourir"
       ]
     },
     {
