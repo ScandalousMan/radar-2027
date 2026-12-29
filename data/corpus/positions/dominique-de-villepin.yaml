@@ -929,3 +929,105 @@
   reviewer: adrien
   reviewedAt: 2026-12-24
   reviewedHash: sha256:28d1c37de4a1349dee4e57279c2308608464eceaff98dff1770830d5d27aa634
+
+- question: societe-demander-aide-a-mourir
+  value: 1
+  evidence: declaration_vote
+  sources:
+    - dominique-de-villepin-lci-objectif-2027-2026-09
+  quote: "je suis favorable au droit de choisir sa mort avec un certain nombre de règles et de gardes fou qui me paraissent impératif"
+  quoteSource: dominique-de-villepin-lci-objectif-2027-2026-09
+  justification: "LCI (17 septembre 2026, à 02:14:19 ; transcription automatique, à confirmer à l'écoute) : favorable, avec des garde-fous, et les soins palliatifs comme préalable ; soutien conditionnel, d'où 1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-29
+  reviewer: adrien
+  reviewedAt: 2026-12-29
+  reviewedHash: sha256:6c05949bd8d2db67c577e701e5098d19a86f86901ca69a705986163c860a0fb2
+
+- question: societe-gpa-interdite-v2
+  value: -1
+  evidence: declaration_vote
+  sources:
+    - dominique-de-villepin-lci-objectif-2027-2026-09
+  quote: "dans des cas très spécifiques et en dehors de tout marché dans ce domaine. Je crois que c'est quelque chose qu'on peut concevoir mais avec beaucoup de prudence."
+  quoteSource: dominique-de-villepin-lci-objectif-2027-2026-09
+  justification: "LCI (17 septembre 2026, à 02:12:57 ; transcription automatique, à confirmer à l'écoute) : il ne veut pas ouvrir largement la gestation pour autrui, mais l'admet dans des cas très spécifiques et hors de tout marché ; il s'écarte donc de l'interdiction, d'où -1."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-29
+  reviewer: adrien
+  reviewedAt: 2026-12-29
+  reviewedHash: sha256:9dbbedb390dce552a20f8531e0272b1c87ed0937466537edd0eaaf3371719d91
+
+- question: societe-service-national-obligatoire
+  value: -2
+  evidence: declaration_vote
+  sources:
+    - dominique-de-villepin-lci-objectif-2027-2026-09
+  quote: "je ne rétablirai pas la conscription"
+  quoteSource: dominique-de-villepin-lci-objectif-2027-2026-09
+  justification: "LCI (17 septembre 2026, à 00:26:43 ; transcription automatique, à confirmer à l'écoute) : il refuse de rétablir la conscription et préfère renforcer un service militaire volontaire."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-29
+  reviewer: adrien
+  reviewedAt: 2026-12-29
+  reviewedHash: sha256:0689793a74228acc4d2ba969b59eb81250449f965bad658add30c2205fc6ab0f
+
+- question: travail-salaries-conseils-administration
+  value: 2
+  evidence: programme
+  sources:
+    - dominique-de-villepin-justice-sociale-20-propositions
+  quote: "Réserver aux salariés un tiers des sièges des conseils d'administration et de surveillance des entreprises d'au moins 1 000 salariés."
+  quoteSource: dominique-de-villepin-justice-sociale-20-propositions
+  justification: "Proposition 3 de son projet social (20 novembre 2026) : un tiers des sièges pour les salariés dans les entreprises d'au moins 1 000 salariés, ce qui correspond à l'énoncé."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-29
+  reviewer: adrien
+  reviewedAt: 2026-12-29
+  reviewedHash: sha256:d7a78c4dd1d466bd0c05e718818a46394964380b13a551d14e0264c4a0d6cdd5
+
+- question: democratie-vote-16-ans
+  value: 2
+  evidence: programme
+  sources:
+    - dominique-de-villepin-reussir-a-nouveau-chapitre-8-la-democratie-de-consentement-l
+  quote: "Abaisser le droit de vote à 16 ans pour créer un temps d'apprentissage civique"
+  quoteSource: dominique-de-villepin-reussir-a-nouveau-chapitre-8-la-democratie-de-consentement-l
+  justification: "Proposition 75 du programme (20 novembre 2026) : le droit de vote est abaissé à 16 ans, mesure identique à l'énoncé."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-29
+  reviewer: adrien
+  reviewedAt: 2026-12-29
+  reviewedHash: sha256:bf00d4745ef0f87ce717d705a18d3091e6f31ecaa97459d6871d400c3a54aa99
+
+- question: democratie-vote-blanc-exprime
+  value: 2
+  evidence: programme
+  sources:
+    - dominique-de-villepin-reussir-a-nouveau-chapitre-8-la-democratie-de-consentement-l
+  quote: "assorti d'une reconnaissance et d'une comptabilisation du vote blanc qui à hauteur de 50 % oblige à organiser une nouvelle élection"
+  quoteSource: dominique-de-villepin-reussir-a-nouveau-chapitre-8-la-democratie-de-consentement-l
+  justification: "Proposition 76 du programme (20 novembre 2026) : le vote blanc est reconnu, compté, et impose une nouvelle élection s'il atteint 50 %."
+  status: reviewed
+  provenance:
+    kind: manual
+  author: claude
+  authoredAt: 2026-12-29
+  reviewer: adrien
+  reviewedAt: 2026-12-29
+  reviewedHash: sha256:b6e44a66364109fa68f2391bc6e18fc8477ddfdfe511d2bea304c94d2cb2b2dd
