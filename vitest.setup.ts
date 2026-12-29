@@ -17,3 +17,15 @@ if (typeof HTMLElement !== 'undefined' && typeof HTMLElement.prototype.showPopov
     this.style.removeProperty('display');
   };
 }
+
+// jsdom n'implémente pas la boîte de dialogue modale : substitut minimal pour `Dialog` (018).
+if (typeof HTMLDialogElement !== 'undefined' && typeof HTMLDialogElement.prototype.showModal !== 'function') {
+  HTMLDialogElement.prototype.showModal = function showModal(this: HTMLDialogElement) {
+    this.setAttribute('open', '');
+  };
+  HTMLDialogElement.prototype.close = function close(this: HTMLDialogElement) {
+    if (!this.hasAttribute('open')) return;
+    this.removeAttribute('open');
+    this.dispatchEvent(new Event('close'));
+  };
+}

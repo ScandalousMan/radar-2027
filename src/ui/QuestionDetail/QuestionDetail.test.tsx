@@ -1,12 +1,14 @@
 import { screen } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import { GlossaryProvider } from '@/lib/glossary/GlossaryProvider';
+import { ExplanationsProvider } from '@/lib/explanations/ExplanationsProvider';
 import { fr, renderWithIntl } from '@/lib/test-utils';
 import { VOTE_FIXTURE } from '../VoteContext/fixture';
 import { QuestionDetail, type QuestionDetailProps } from './QuestionDetail';
 
 const L = fr.ui.questionDetail;
 const base: QuestionDetailProps = {
+  questionId: 'avec-situation',
   text: 'Il faut augmenter le salaire minimum.',
   themes: ['Économie'],
   answer: 2,
@@ -76,6 +78,17 @@ describe('QuestionDetail', () => {
     expect(screen.getByRole('link', { name: L.reportEmailLabel })).toHaveAttribute('href', links.reportEmailHref);
     rerender(<QuestionDetail {...base} {...links} position={null} agreement={null} evidence={null} />);
     expect(screen.queryByRole('link')).toBeNull();
+  });
+
+  it('lien « En savoir plus » relié à son énoncé, seulement si la question est expliquée (018)', () => {
+    const { rerender } = renderWithIntl(<QuestionDetail {...base} />);
+    expect(screen.queryByRole('button')).toBeNull();
+    rerender(
+      <ExplanationsProvider questions={['avec-situation']}>
+        <QuestionDetail {...base} />
+      </ExplanationsProvider>,
+    );
+    expect(screen.getByRole('button', { name: fr.ui.explanation.open })).toHaveAccessibleDescription(base.text);
   });
 
   it('signale un terme défini dans l’énoncé (009)', () => {

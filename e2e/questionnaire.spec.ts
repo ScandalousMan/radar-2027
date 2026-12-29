@@ -485,6 +485,12 @@ test.describe('accessibilité', () => {
       await expect(page.getByRole('heading', { level: 2 })).toBeFocused();
       await expect(page.locator('[aria-live="polite"]').filter({ hasText: msg('questionnaire.questions.progress', { n, total: 25 }) })).toHaveCount(1);
       await page.keyboard.press('Tab');
+      // Une question expliquée a son lien « En savoir plus » avant les réponses (018).
+      const more = page.getByRole('button', { name: msg('ui.explanation.open') });
+      if ((await more.count()) > 0) {
+        await expect(more).toBeFocused();
+        await page.keyboard.press('Tab');
+      }
       await expect(radio(page, -2)).toBeFocused();
       await page.keyboard.press('ArrowRight');
       await expect(radio(page, -1)).toBeChecked();

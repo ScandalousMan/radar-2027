@@ -453,6 +453,22 @@
         "aide-revenu": "Un portefeuille",
         "aide-vieillesse": "Un fauteuil"
       }
+    },
+    "explanation": {
+      "open": "En savoir plus sur cette question",
+      "back": "Revenir à la question",
+      "loading": "Chargement de l’explication…",
+      "error": "L’explication ne s’est pas chargée. Vérifiez votre connexion, puis réessayez.",
+      "situation": "La situation actuelle",
+      "disagree": "Pourquoi répondre « pas d’accord »",
+      "agree": "Pourquoi répondre « d’accord »",
+      "openPoints": "Ce que la question ne précise pas",
+      "skip": "Si votre réponse en dépend, vous pouvez passer la question.",
+      "sources": "Voir les sources",
+      "agreed": "Ce que les deux avis admettent",
+      "debated": "Ce qui est débattu",
+      "checkedAt": "Sources vérifiées le {date}",
+      "page": "p. {page}"
     }
   },
   "methodology": {
@@ -491,6 +507,11 @@
     "neutrality": {
       "title": "Comment nous vérifions la neutralité des questions",
       "intro": "Une question n’est utilisée que si elle respecte tous ces critères."
+    },
+    "explanations": {
+      "title": "Comment nous préparons les explications",
+      "body": "Une explication donne la situation actuelle et ce que cherchent les personnes d’accord ou pas d’accord avec la mesure. Elle est relue par des personnes ou des agents qui ne l’ont pas écrite. La lire ne change pas votre score.",
+      "criteria": "Une explication n’est publiée que si elle respecte tous ces critères."
     },
     "inclusion": {
       "title": "Qui figure sur le site",
@@ -911,7 +932,9 @@
       "sources": "Sources affichées :",
       "version": "Version des données :",
       "correction": "Correction proposée :",
-      "support": "Source à l’appui :"
+      "support": "Source à l’appui :",
+      "explanationTitle": "[Signalement] Explication — {question}",
+      "checkedAt": "Date de vérification :"
     }
   }
 }

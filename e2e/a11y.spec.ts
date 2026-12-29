@@ -3,6 +3,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { expectNoHorizontalScroll } from './fixtures/layout';
+import { serveExplanations, WITH_INFOGRAPHIC } from './fixtures/explanations';
 import { linkFor, msg, servePublished, stateFor } from './fixtures/published';
 
 const FOUR = ['t01', 't04', 't07', 't10'];
@@ -59,6 +60,21 @@ for (const colorScheme of ['light', 'dark'] as const) {
       await page.reload();
       await section.scrollIntoViewIfNeeded();
       await expect(section).toContainText(msg('results.differences.error'));
+      await check(page);
+    });
+
+    test('explication ouverte, puis ses sources, depuis une fiche à 320 px (018)', async ({ page }) => {
+      await serveExplanations(page);
+      await page.setViewportSize({ width: 320, height: 720 });
+      const state = stateFor('short', ['t02', 't05', 't08'], cycle);
+      await page.goto(linkFor(state));
+      await page.locator('[data-open-candidate]').first().click();
+      await page.locator(`li[data-question="${WITH_INFOGRAPHIC.question}"]`).getByRole('button', { name: msg('ui.explanation.open') }).click();
+      const dialog = page.getByRole('dialog');
+      await expect(dialog.getByRole('figure')).toBeVisible();
+      await check(page);
+      await dialog.getByText(msg('ui.explanation.sources'), { exact: true }).click();
+      await expect(dialog.getByRole('heading', { level: 4 }).first()).toBeVisible();
       await check(page);
     });
 

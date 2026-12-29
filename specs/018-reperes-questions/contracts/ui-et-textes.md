@@ -22,7 +22,12 @@ type DialogProps = {
 ## `QuestionExplanation`
 
 ```ts
-type QuestionExplanationProps = { questionId: string; statement: string };
+type QuestionExplanationProps = {
+  questionId: string;
+  statement: string;
+  place?: 'questionnaire' | 'results';   // « Revenir à la question » ou « Fermer »
+  describedBy?: string;                  // identifiant de l'énoncé, dans les résultats
+};
 ```
 
 - Sans explication pour cette question, le composant n'affiche rien.
@@ -73,7 +78,7 @@ Tokens ajoutés : `--color-illus-1` à `-4` et `--color-illus-1-soft` à `-3-sof
 
 ## Méthodologie
 
-Une section « Comment nous préparons les explications », après la neutralité des questions : à quoi elles servent, qui les relit, grille publiée, effet nul sur le score.
+Une section « Comment nous préparons les explications », après la neutralité des questions, dès qu'une explication est publiée : à quoi elles servent, qui les relit, grille publiée, effet nul sur le score.
 
 ## Textes
 
@@ -98,6 +103,9 @@ Une section « Comment nous préparons les explications », après la neutralit�
 | `ui.infographic.source` | `{scope}, {year}. Source : {source}.` |
 | `methodology.explanations.title` | Comment nous préparons les explications |
 | `methodology.explanations.body` | Une explication donne la situation actuelle et ce que cherchent les personnes d’accord ou pas d’accord avec la mesure. Elle est relue par des personnes ou des agents qui ne l’ont pas écrite. La lire ne change pas votre score. |
+| `methodology.explanations.criteria` | Une explication n’est publiée que si elle respecte tous ces critères. |
+| `feedback.report.explanationTitle` | `[Signalement] Explication — {question}` |
+| `feedback.report.checkedAt` | Date de vérification : |
 
 Un texte existant est réutilisé s'il dit la même chose (« Réessayer », « Fermer », signalement).
 

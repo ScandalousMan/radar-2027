@@ -17,9 +17,17 @@ export type ReportedPosition = {
   readonly version: number;
 };
 
+/** Explication « En savoir plus » signalée (018, R12). */
+export type ReportedExplanation = {
+  readonly questionId: string;
+  readonly statement: string;
+  /** Date de vérification des sources, `AAAA-MM-JJ`. */
+  readonly checkedAt: string;
+};
+
 /** Traducteur limité à `feedback.report` (compatible next-intl, client et serveur). */
 export type ReportTexts = (
-  key: 'title' | 'question' | 'statement' | 'candidate' | 'value' | 'sources' | 'version' | 'correction' | 'support',
+  key: 'title' | 'question' | 'statement' | 'candidate' | 'value' | 'sources' | 'version' | 'correction' | 'support' | 'explanationTitle' | 'checkedAt',
   values?: Record<string, string>,
 ) => string;
 
@@ -74,4 +82,20 @@ export function buildReportUrl(position: ReportedPosition, t: ReportTexts): Repo
     links = build(position, sources, t);
   }
   return links;
+}
+
+export function buildExplanationReportUrl({ questionId, statement, checkedAt }: ReportedExplanation, t: ReportTexts): ReportLinks {
+  const title = t('explanationTitle', { question: questionId });
+  const github = `${site.repoUrl}/issues/new?template=signalement-explication.yml&${query([
+    ['title', title],
+    ['question', questionId],
+    ['enonce', statement],
+    ['verification', checkedAt],
+  ])}`;
+  const body = [`${t('question')} ${questionId}`, `${t('statement')} ${statement}`, `${t('checkedAt')} ${checkedAt}`, '', t('correction'), '', t('support')].join('\n');
+  const email = `mailto:${site.contactEmail}?${query([
+    ['subject', title],
+    ['body', body],
+  ])}`;
+  return { github, email };
 }

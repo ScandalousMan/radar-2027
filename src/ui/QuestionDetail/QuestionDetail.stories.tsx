@@ -3,12 +3,15 @@ import { within } from 'storybook/test';
 import { GlossaryProvider } from '@/lib/glossary/GlossaryProvider';
 import { expectHighlighted, expectSplitAcrossLines } from '../DefinedTerm/story-checks';
 import { VOTE_FIXTURE } from '../VoteContext/fixture';
+import { ExplanationsProvider } from '@/lib/explanations/ExplanationsProvider';
+import { FILE } from '../QuestionExplanation/fixture';
 import { QuestionDetail } from './QuestionDetail';
 
 const meta = {
   title: 'UI/QuestionDetail',
   component: QuestionDetail,
   args: {
+    questionId: 'avec-situation',
     text: 'Il faut augmenter le salaire minimum de façon importante d’ici 2030.',
     themes: ['Économie', 'Travail'],
     answer: 2,
@@ -48,6 +51,17 @@ export const TireeDUnVote: Story = {
   },
 };
 export const Etroit320: Story = { name: 'Étroit 320 px', globals: { viewport: { value: 'mobile320', isRotated: false } } };
+
+export const AvecExplication: Story = {
+  name: 'Avec explication',
+  decorators: [
+    (Story) => (
+      <ExplanationsProvider questions={['avec-situation']} load={async () => FILE}>
+        <Story />
+      </ExplanationsProvider>
+    ),
+  ],
+};
 
 const TERM = 'prestations sociales non contributives';
 

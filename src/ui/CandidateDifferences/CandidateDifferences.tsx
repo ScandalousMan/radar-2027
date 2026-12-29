@@ -125,8 +125,8 @@ export function CandidateDifferences({ options, pair, onPairChange, questions, s
             </Notice>
           ) : null}
           <ol className="flex flex-col gap-4">
-            {questions.map(({ questionId, ...question }) => (
-              <li key={questionId} data-question={questionId} className="rounded-md border border-border bg-surface p-3">
+            {questions.map((question) => (
+              <li key={question.questionId} data-question={question.questionId} className="rounded-md border border-border bg-surface p-3">
                 <ComparisonQuestion {...question} />
               </li>
             ))}

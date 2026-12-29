@@ -50,8 +50,8 @@ export function ComparisonDetail({ groups, onOpen, className = '' }: ComparisonD
           </summary>
           {open.has(group.key) ? (
             <ul className="flex flex-col gap-4 border-t border-border p-3">
-              {group.questions.map(({ questionId, ...question }) => (
-                <li key={questionId} data-question={questionId}>
+              {group.questions.map((question) => (
+                <li key={question.questionId} data-question={question.questionId}>
                   <ComparisonQuestion {...question} />
                 </li>
               ))}

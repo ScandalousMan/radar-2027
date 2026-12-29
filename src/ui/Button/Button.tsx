@@ -1,6 +1,6 @@
 'use client';
 
-import type { AnchorHTMLAttributes, ButtonHTMLAttributes } from 'react';
+import type { AnchorHTMLAttributes, ButtonHTMLAttributes, Ref } from 'react';
 import { buttonClassName, type ButtonCommonProps } from './classes';
 
 export { buttonClassName };
@@ -10,7 +10,10 @@ type CommonProps = ButtonCommonProps;
 
 export type ButtonProps = CommonProps &
   Omit<ButtonHTMLAttributes<HTMLButtonElement>, keyof CommonProps> &
-  Omit<AnchorHTMLAttributes<HTMLAnchorElement>, keyof CommonProps | 'type'>;
+  Omit<AnchorHTMLAttributes<HTMLAnchorElement>, keyof CommonProps | 'type'> & {
+    /** Sans `href` seulement. */
+    ref?: Ref<HTMLButtonElement>;
+  };
 
 export function Button({
   variant = 'primary',
