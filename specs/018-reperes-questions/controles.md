@@ -40,3 +40,18 @@ Questionnaire court complet, fiche d'un candidat et Méthodologie avec la vraie 
 - **Défaut corrigé** : une fois les sources ouvertes, la boîte entière défilait et la croix disparaissait. Les textes réservés aux lecteurs d'écran agrandissaient la boîte. Un parcours et une story le vérifient.
 - **Un arrêt de plus au clavier** : sur une question expliquée, la touche Tab passe par le lien avant les réponses. Le parcours au clavier de la 004 en tient compte.
 - **Choix du lot** : voir [tasks.md](tasks.md).
+
+## T069 : aperçu des vraies explications (2026-12-30, v9)
+
+- **Aperçu** : `https://radar-2027-git-018-explications-pilote-scandalousmans-projects.vercel.app`, construit sur la pull request 105. Dans Vercel, la branche `018-explications-pilote` est la seule exception à la règle qui ignore les aperçus. Cette exception est à retirer après la fusion.
+- **Accès sans compte** : pas encore ouvert. L'aperçu demande une connexion Vercel.
+- **Contenu** : vérifié sur le même export (`pnpm build`), servi en local, car l'aperçu est protégé.
+
+| Contrôle | Résultat |
+|---|---|
+| Mode complet, 320 px en clair et 1 100 px en sombre | 12 explications sur 12 ouvertes, tous les textes présents, sources dépliées, aucun défilement horizontal, Échap ferme |
+| Mode court, 375 px | 6 explications rencontrées sur 36 questions, mêmes contrôles |
+| Questions sans explication | Aucun lien sur les questions contrôlées (une sur neuf) |
+| Erreurs JavaScript | Aucune |
+
+`democratie-referendum-tous-sujets` n'est pas dans la v9 et n'apparaît donc pas dans l'aperçu. Reste à la lire dans Storybook avec ses données réelles.
