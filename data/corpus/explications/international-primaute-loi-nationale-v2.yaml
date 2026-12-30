@@ -1,0 +1,131 @@
+question: international-primaute-loi-nationale-v2
+statement: La France doit pouvoir appliquer sa loi nationale lorsqu'elle entre en conflit avec une règle de l'Union européenne.
+pilot: true
+status: draft
+author: claude
+checkedAt: 2026-12-30
+sources:
+  - id: ce-dossier-droit-ue
+    title: Le juge administratif et le droit de l'Union européenne
+    publisher: Conseil d'État
+    url: https://conseil-etat.fr/decisions-de-justice/jurisprudence/dossiers-thematiques/le-juge-administratif-et-le-droit-de-l-union-europeenne
+    publishedAt: 2022-03-10
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:856121dd8164811d370fa7ee264a9a390c4eb35331d5859773f6d9c5c50ef4d3
+  - id: ce-fdn
+    title: "Données de connexion : communiqué de presse sur la décision French Data Network"
+    publisher: Conseil d'État
+    url: https://www.conseil-etat.fr/Media/actualites/documents/2021/04-avril/com.-presse-donnees-de-connexion-vdef-web.pdf
+    publishedAt: 2021-04-21
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:b1f703bc1073755c09b528d5b96c7f31f719b99e858b587b3c658a86a54a793e
+  - id: cc-2021-940
+    title: Décision n° 2021-940 QPC du 15 octobre 2021
+    publisher: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/decision/2021/2021940QPC.htm
+    publishedAt: 2021-10-15
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:090c8d2eb916198abfed507cd04b8cd2c6b0710d8e7ad59de33faf5e49808ab7
+  - id: an-rapport-1936
+    title: Rapport n° 1936 sur la proposition de loi constitutionnelle n° 1322
+    publisher: Assemblée nationale, commission des lois
+    url: https://www.assemblee-nationale.fr/dyn/docs/RAPPANR5L16B1936.raw
+    publishedAt: 2023-11-29
+    accessedAt: 2026-12-29
+    kind: institution
+    hash: sha256:b70d695ddd63c2703faa72d3347344546b79b373dd952a3e7bd21ff89b698491
+  - id: an-ppl-1322
+    title: Proposition de loi constitutionnelle n° 1322 relative à la souveraineté de la France, à la nationalité, à l'immigration et à l'asile (exposé des motifs)
+    publisher: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/16/textes/l16b1322_proposition-loi.pdf
+    publishedAt: 2023-06-02
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:a842373fba9489c56c19e5f54ec6ef1ee9725220c5315e01572236f4811c6b27
+  - id: res-publica-actes
+    title: Europe, État de droit et souveraineté nationale (actes de séminaire)
+    publisher: Fondation Res Publica
+    url: https://fondation-res-publica.org/wp-content/uploads/2023/10/Actes-Europe-Etat-de-droit-et-souverainete-nationale.pdf
+    publishedAt: "2023"
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:d17342c658ce4bcb4b4dafad09a4f31c2edc53a7a6df3142afa60aa825fd766a
+  - id: mouvement-europeen-tribune
+    title: L'Europe prime quand c'est utile !
+    publisher: Mouvement Européen-France
+    url: https://mouvement-europeen.eu/wp-content/uploads/2021/11/LEurope-prime-quand-cest-utile-Tribune-AG-10.10.2021-2.pdf
+    publishedAt: 2021-11-16
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:f6074fc0c1fa2e773f322f98621c752168e5a1a0762f70ef51ff787ae0f1e6d8
+  - id: grand-continent-primaute
+    title: En finir avec le mythe d'une Union politique sans primauté juridique
+    publisher: Le Grand Continent (tribune de Thierry Chopin et Jean-Baptiste Roche)
+    url: https://legrandcontinent.eu/fr/2021/11/05/en-finir-avec-le-mythe-dune-union-politique-sans-primaute-juridique/
+    publishedAt: 2021-11-05
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:79ceb2c5ef15d9cfac3bbc946dbdf4030eb5bc77784b078f2fa0598df90cd870
+situation:
+  text: Aujourd'hui, le juge n'applique pas une loi française contraire à une règle européenne. Pour les juges français, la Constitution reste au-dessus.
+  source: ce-dossier-droit-ue
+  excerpt: Le juge doit ainsi écarter l'application de la loi incompatible avec une norme européenne
+disagree:
+  text: Garder les mêmes règles dans tous les pays membres et tenir les engagements pris ensemble, pour protéger citoyens et entreprises.
+  sources:
+    - source: mouvement-europeen-tribune
+      excerpt: le respect de règles et de principes communs, y compris en matière d'Etat de droit et de démocratie, protège non seulement l'ensemble des citoyens de l'UE mais aussi ses Etats-membres
+    - source: grand-continent-primaute
+      excerpt: l'Union européenne n'est pas une simple alliance entre des États souverains qui se considéreraient comme étant libres de se soustraire aux engagements souscrits auprès de leurs partenaires.
+    - source: an-rapport-1936
+      excerpt: On n'exerce jamais mieux la souveraineté que lorsqu'on la délègue volontairement.
+agree:
+  text: Laisser le dernier mot aux lois votées par le peuple ou ses représentants, surtout sur les sujets essentiels à la souveraineté.
+  sources:
+    - source: res-publica-actes
+      excerpt: Cette souveraineté de l'État implique qu'il n'abdique ni le pouvoir de fixer la norme et de l'abroger, ni celui d'édicter des règles d'exception
+    - source: an-ppl-1322
+      excerpt: des dispositions législatives qui, parce qu'elles sont au cœur de la souveraineté nationale, ne doivent pas être contredites par des stipulations de droit international.
+    - source: an-rapport-1936
+      excerpt: nous permettra de reprendre la main si demain on nous impose des décisions qui sont contraires aux intérêts fondamentaux du pays
+open: Les domaines concernés et qui en déciderait.
+skipReminder: true
+agreed:
+  - text: Pour le Conseil d'État, la Constitution reste au-dessus du droit européen dans l'ordre juridique français.
+    source: ce-fdn
+    excerpt: le Conseil d'État rappelle que la Constitution française demeure la norme suprême du droit national.
+  - text: Le Conseil d'État peut écarter une règle européenne qui priverait de protection une exigence de la Constitution.
+    source: ce-fdn
+    excerpt: il lui revient de vérifier que l'application du droit européen, tel que précisé par la CJUE, ne compromet pas en pratique des exigences constitutionnelles qui ne sont pas garanties de façon équivalente par le droit européen.
+debated:
+  - text: Pour la Cour de justice de l'Union européenne, le droit européen l'emporte sur tout le droit national, Constitution comprise.
+    source: ce-dossier-droit-ue
+    excerpt: Pour la CJCE, la primauté du droit européen sur les droits nationaux est absolue
+  - text: Pour le Conseil constitutionnel, le droit européen ne peut pas aller contre un principe propre à l'identité constitutionnelle de la France.
+    source: cc-2021-940
+    excerpt: La transposition d'une directive ou l'adaptation du droit interne à un règlement ne sauraient aller à l'encontre d'une règle ou d'un principe inhérent à l'identité constitutionnelle de la France, sauf à ce que le constituant y ait consenti.
+checklist:
+  both-would-sign: true
+  goal-not-fact: true
+  same-care: true
+  no-added-condition: true
+  figures-in-context: true
+  fair-period: true
+  no-name-no-poll: true
+  both-if-contested: true
+reviews:
+  - role: neutralite
+    by: adrien
+    at: 2026-12-30
+    verdict: acceptee
+  - role: partisan
+    by: relecture-partisan
+    at: 2026-12-30
+    verdict: acceptee
+  - role: opposant
+    by: relecture-opposant
+    at: 2026-12-30
+    verdict: acceptee

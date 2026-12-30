@@ -1,0 +1,155 @@
+question: environnement-assouplir-artificialisation
+statement: Les objectifs de réduction de l'artificialisation des sols doivent être assouplis.
+pilot: true
+status: draft
+author: claude
+checkedAt: 2026-12-30
+sources:
+  - id: ecologie-zan
+    title: Artificialisation des sols
+    publisher: Ministère de la Transition écologique
+    url: https://www.ecologie.gouv.fr/politiques-publiques/artificialisation-sols
+    publishedAt: "2026"
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:b6b6b09db2f13c7efcb1fd1da99a6ee5ecf1c22697ff8d8510944ac9a5f7d67a
+  - id: an-commission-3332
+    title: Examen puis rejet de la proposition de loi visant à lever les contraintes pesant sur le foncier
+    publisher: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/organes/commissions-permanentes/developpement-durable/actualites/examen-de-la-proposition-de-loi-visant-a-lever-les-contraintes-pesant-sur-le-foncier
+    publishedAt: 2026-11
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:cfe3a182f88379d0c4f965b0592787615d09b5ca2c0bf7dfadc0dfe38c7b571a
+  - id: cerema-synthese
+    title: La consommation d'espaces en France (synthèse 2011-2024, mai 2026)
+    publisher: Cerema
+    url: https://www.cerema.fr/fr/system/files?file=documents%2F2026%2F07%2Fweb_plaquette_synthese_cerema_enaf_2026_vdef-4_-1_0.pdf
+    publishedAt: 2026-05
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:5d97e4de6b388a0ec9433f32a40e3a9ef6756d47a0eb91fe1f296346602edf5f
+  - id: ppl-trace-expose
+    title: Proposition de loi visant à instaurer une trajectoire de réduction de l'artificialisation concertée avec les élus locaux (exposé des motifs)
+    publisher: Sénat
+    url: https://www.senat.fr/leg/exposes-des-motifs/ppl24-124-expose.html
+    publishedAt: "2024"
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:60edf310db81403652ac0948ffc12aec9c4a48e73adf4f84cf549bc926abb62e
+  - id: ffb-zan
+    title: Aménagement du territoire - vers un zan moins amer
+    publisher: Fédération française du bâtiment
+    url: https://www.ffbatiment.fr/revues-guides/ba/21-decembre-2024/amenagement-du-territoire-vers-un-zan-moins-amer
+    publishedAt: 2024-12-21
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:ebbf326193583293c795011c562f2bb0b6b548ee7c3ec8171573b43cb884c849
+  - id: ppl-3332-foncier
+    title: Proposition de loi n° 3332 visant à lever les contraintes pesant sur le foncier
+    publisher: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/textes/l17b3332_proposition-loi.pdf
+    publishedAt: 2026-10-13
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:f4828cb95225b5c5a07caa037f670b0c65d0b3dcb1925dc62b8a65efa65cf7bb
+  - id: lpo-trace
+    title: "Loi TRACE : un permis de bétonner !"
+    publisher: LPO (communiqué commun avec FNH, FNE, Notre Affaire à Tous et Terre de Liens)
+    url: https://www.lpo.fr/qui-sommes-nous/espace-presse/communiques/cp-2025/loi-trace-un-permis-de-betonner
+    publishedAt: 2025-03
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:c7cf80995bc62ea6591dc64108047555e0cf83983231a0c5288dce48e5748369
+  - id: fne-decryptage
+    title: "Artificialisation des sols : décryptage de la proposition de loi TRACE"
+    publisher: France Nature Environnement
+    url: https://fne.asso.fr/system/files/2025-06/FNE%20-%20ZAN%20-%20D%C3%A9cryptage%20de%20la%20PPL%20TRACE_0.pdf
+    publishedAt: 2025-06
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:13a1977e847829f4914dd408a91c2b4d7d4076378b1210f3ed6edd14f6e5d582
+  - id: fnh-trace
+    title: Bientôt plus de TRACE de l'objectif ZAN…
+    publisher: Fondation pour la Nature et l'Homme
+    url: https://www.fnh.org/bientot-plus-de-trace-de-lobjectif-zan/
+    publishedAt: 2025-06-30
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:72a711ac3a5a82847f4d3b9cabd2b6af6751aabd71e04ab60cf62cfa2a709f3a
+situation:
+  text: La loi demande de diviser par deux la consommation d'espaces naturels et agricoles en 2021-2031, avec des exceptions depuis 2023.
+  source: ecologie-zan
+  excerpt: avec un objectif intermédiaire de réduction de moitié de la consommation d'espaces naturels, agricoles et forestiers dans les dix prochaines années (2021-2031) par rapport à la décennie précédente (2011-2021).
+disagree:
+  text: Protéger les terres agricoles et la nature, en évitant que les exceptions vident les objectifs de leur sens.
+  sources:
+    - source: lpo-trace
+      excerpt: une avancée essentielle pour préserver les terres naturelles, agricoles et forestières.
+    - source: fne-decryptage
+      excerpt: C'est donc ouvrir la voie à une longue liste de dérogations qui ruinera à terme le dispositif.
+    - source: fnh-trace
+      excerpt: Sans cet objectif intermédiaire, impossible de réduire l'artificialisation des sols.
+agree:
+  text: Limiter l'étalement sans empêcher les communes de construire des logements, des équipements et des usines, selon les besoins de chaque territoire.
+  sources:
+    - source: ppl-trace-expose
+      excerpt: synonyme de trajectoires de sobriété foncière imposées aux collectivités sans tenir compte des spécificités et des dynamiques territoriales.
+    - source: ffb-zan
+      excerpt: conjuguer sobriété et besoins locaux, en particulier dans les territoires où l'offre de logements, d'équipements publics et de surfaces économiques est insuffisante au regard de la demande.
+    - source: ppl-3332-foncier
+      excerpt: En limitant les possibilités de construire, le ZAN accentue ces tensions en raréfiant les terrains disponibles et en augmentant le coût des opérations.
+open: "Ce qui changerait : les dates, les surfaces ou les projets comptés."
+skipReminder: true
+agreed:
+  - text: La baisse de moitié se mesure par rapport à 2011-2021. En 2050, la loi vise à ne plus artificialiser de sols sans compensation.
+    source: ecologie-zan
+    excerpt: l'objectif d'atteindre le "zéro artificialisation nette des sols" en 2050
+  - text: Depuis 2023, les grands projets nationaux sont comptés à part et chaque commune garde le droit à au moins un hectare.
+    source: an-commission-3332
+    excerpt: Elle permet ainsi de déduire de la consommation d'ENAF les projets d'envergure nationale et européenne (PENE) et a prévu un droit au développement minimal accordé à chaque commune d'un hectare pour la période 2021-2031
+  - text: En 2024, 15 119 hectares ont été consommés, selon un chiffre provisoire.
+    source: cerema-synthese
+    excerpt: 29 470 15 119
+    value: 15119
+    unit: hectares
+    scope: France, outre-mer compris
+    year: 2024
+    latestAvailable: true
+  - text: Depuis 2011, première année mesurée, la moyenne est de près de 21 400 hectares par an.
+    source: cerema-synthese
+    excerpt: Près de 21 400 ha d'Espaces Naturels, Agricoles et Forestiers sont consommés en moyenne depuis 2011
+    value: 21400
+    unit: hectares par an
+    scope: France, outre-mer compris
+    year: 2024
+    latestAvailable: true
+  - text: La consommation tend à baisser depuis 2011.
+    source: cerema-synthese
+    excerpt: La consommation d'ENAF est tendanciellement en baisse au niveau national depuis 2011
+  - text: On construit aussi moins de logements et de locaux d'activité depuis 2020.
+    source: cerema-synthese
+    excerpt: Cette baisse de consommation d'ENAF intervient dans un contexte de baisse conjoncturelle des mises en chantier de logements et de locaux d'activités depuis 2020.
+debated: []
+checklist:
+  both-would-sign: true
+  goal-not-fact: true
+  same-care: true
+  no-added-condition: true
+  figures-in-context: true
+  fair-period: true
+  no-name-no-poll: true
+  both-if-contested: true
+reviews:
+  - role: neutralite
+    by: adrien
+    at: 2026-12-30
+    verdict: acceptee
+  - role: partisan
+    by: relecture-partisan
+    at: 2026-12-30
+    verdict: acceptee
+  - role: opposant
+    by: relecture-opposant
+    at: 2026-12-30
+    verdict: acceptee

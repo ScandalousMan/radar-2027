@@ -1,0 +1,124 @@
+question: travail-duree-travail-accord-entreprise
+statement: La durée légale du travail doit pouvoir être fixée par accord d'entreprise au-delà de 35 heures.
+pilot: true
+status: draft
+author: claude
+checkedAt: 2026-12-30
+sources:
+  - id: ct-l3121-33
+    title: Code du travail, article L3121-33
+    publisher: Code du travail numérique (ministère du Travail)
+    url: https://code.travail.gouv.fr/code-du-travail/l3121-33
+    publishedAt: 2016-08-10
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:5803bff15d34a19777bdee46dc0106f3d16815b576b6d4004831ea7fcf88797f
+  - id: ct-l3121-36
+    title: Code du travail, article L3121-36
+    publisher: Code du travail numérique (ministère du Travail)
+    url: https://code.travail.gouv.fr/code-du-travail/l3121-36
+    publishedAt: 2016-08-10
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:ef9c7fe1f327784d3b4f372c8580a49b1ef19648581406bc3231379ac975ba09
+  - id: insee-duree-2025
+    title: Durée du travail (Emploi, chômage, revenus du travail, données 2025)
+    publisher: Insee
+    url: https://www.insee.fr/fr/statistiques/8733071
+    publishedAt: "2026"
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:3dbb852703b52786be87d1a945c2479ac87530cd5c68d6a88fbcce6c64f42646
+  - id: institut-montaigne-2014
+    title: "Temps de travail : mettre fin aux blocages"
+    publisher: Institut Montaigne
+    url: https://www.institutmontaigne.org/ressources/pdfs/publications/rapport_temps_de%20_travail_institut_montaigne.pdf
+    publishedAt: 2014-10
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:fd3a76be90e018c5037df12e7f003af0e42479d315be398dcf78f67e34a8a6ee
+  - id: senat-seance-2016-06-13
+    title: Compte rendu intégral de la séance du 13 juin 2016
+    publisher: Sénat
+    url: https://www.senat.fr/seances/s201606/s20160613/s20160613_mono.html
+    publishedAt: 2016-06-13
+    accessedAt: 2026-12-29
+    kind: institution
+    hash: sha256:8106db54cd94f04aedd5506ce532401307441171171ca008af77574c814344ed
+  - id: cfe-cgc-bulletin-2016
+    title: Bulletin confédéral du 9 juin 2016 (« le 1781 »)
+    publisher: CFE-CGC
+    url: https://www.cfecgc.org/uploads/media/5bf7291793b1c/1781.pdf
+    publishedAt: 2016-06-09
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:c9b63630bb657b4a9f435f17fc17662859106ae0519f5e55885fc39e80870c4e
+situation:
+  text: Un accord peut déjà prévoir plus de 35 heures, mais les heures en plus sont majorées d'au moins 10 %.
+  source: ct-l3121-33
+  excerpt: Prévoit le ou les taux de majoration des heures supplémentaires accomplies au-delà de la durée légale ou de la durée considérée comme équivalente. Ce taux ne peut être inférieur à 10 %
+  value: 10
+  unit: "% de majoration"
+  scope: salariés du privé, minimum fixé par accord
+  year: 2026
+  latestAvailable: true
+disagree:
+  text: Garder un même seuil d'heures supplémentaires pour tous, et éviter que les entreprises se concurrencent sur les droits des salariés.
+  sources:
+    - source: cfe-cgc-bulletin-2016
+      excerpt: La CFE-CGC est opposée à la fin des 35 heures et à la suppression de la durée légale du travail qui garantit un seuil de déclenchement des heures supplémentaires identique pour tous les salariés.
+    - source: cfe-cgc-bulletin-2016
+      excerpt: qui crée des distorsions de concurrences et du dumping social
+    - source: senat-seance-2016-06-13
+      excerpt: Il va au contraire enclencher le cercle vicieux du dumping social entre des entreprises appartenant à la même branche professionnelle.
+agree:
+  text: Laisser les entreprises et leurs salariés choisir la durée adaptée à leur activité, et gagner en compétitivité en travaillant davantage.
+  sources:
+    - source: institut-montaigne-2014
+      excerpt: une hausse du temps de travail dans le secteur privé permettrait de créer un véritable choc de productivité et de compétitivité
+    - source: institut-montaigne-2014
+      excerpt: La durée du travail serait ainsi déterminée par des accords collectifs de branche ou d'entreprise.
+    - source: senat-seance-2016-06-13
+      excerpt: donner en pleine confiance aux partenaires sociaux, sur le terrain, la latitude de définir leurs propres équilibres
+open: La durée à ne pas dépasser et la règle sans accord.
+skipReminder: true
+agreed:
+  - text: Sans accord, la majoration est de 25 % pour les huit premières heures supplémentaires de la semaine, puis de 50 %.
+    source: ct-l3121-36
+    excerpt: donnent lieu à une majoration de salaire de 25 % pour chacune des huit premières heures supplémentaires. Les heures suivantes donnent lieu à une majoration de 50 %.
+    value: 25
+    unit: "% de majoration"
+    scope: salariés du privé, sans accord
+    year: 2026
+    latestAvailable: true
+  - text: En 2025, les salariés à temps complet travaillent habituellement 38,9 heures par semaine, heures supplémentaires régulières comprises.
+    source: insee-duree-2025
+    excerpt: En 2025, pour les salariés à temps complet, la durée habituelle hebdomadaire est de 38,9 heures
+    value: 38.9
+    unit: heures par semaine
+    scope: France, salariés à temps complet
+    year: 2025
+    latestAvailable: true
+debated: []
+checklist:
+  both-would-sign: true
+  goal-not-fact: true
+  same-care: true
+  no-added-condition: true
+  figures-in-context: true
+  fair-period: true
+  no-name-no-poll: true
+  both-if-contested: true
+reviews:
+  - role: neutralite
+    by: adrien
+    at: 2026-12-30
+    verdict: acceptee
+  - role: partisan
+    by: relecture-partisan
+    at: 2026-12-30
+    verdict: acceptee
+  - role: opposant
+    by: relecture-opposant
+    at: 2026-12-30
+    verdict: acceptee

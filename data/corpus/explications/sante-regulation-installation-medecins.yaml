@@ -1,0 +1,144 @@
+question: sante-regulation-installation-medecins
+statement: L'installation des médecins doit être régulée dans les zones déjà bien dotées.
+pilot: true
+status: draft
+author: claude
+checkedAt: 2026-12-30
+sources:
+  - id: senat-rapport-668
+    title: Rapport n° 668 (2025-2026) sur la proposition de loi contre les déserts médicaux
+    publisher: Sénat, commission des affaires sociales
+    url: https://www.senat.fr/rap/l25-668/l25-668_mono.html
+    publishedAt: 2026-05-27
+    accessedAt: 2026-12-29
+    kind: institution
+    hash: sha256:57fece57750f83162934dd8884e2bc6e772ab814046de00de73861cbb477fcfd
+  - id: an-rapport-1180
+    title: Rapport n° 1180 sur la proposition de loi contre les déserts médicaux
+    publisher: Assemblée nationale, commission des affaires sociales
+    url: https://www.assemblee-nationale.fr/dyn/17/rapports/cion-soc/l17b1180_rapport-fond.pdf
+    publishedAt: 2025-03-26
+    accessedAt: 2026-12-29
+    kind: institution
+    hash: sha256:85d9b81d30d1339d40154f3312248cf69513ec406ebd4dc3bb2cc8fedc4bdd14
+  - id: drees-apl-2024
+    title: Accessibilité aux soins de premier recours en 2024
+    publisher: Drees
+    url: https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260722-accessibilite-aux-soins-de-premier-recours-en-2024
+    publishedAt: 2026-07-22
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:752e11dd32ee240b4fc30df21756cf36331ee37051b06681987fc93880199170
+  - id: ufc-billet
+    title: Régulation de l'installation des médecins - Après l'Assemblée, une avancée à confirmer au Sénat
+    publisher: UFC-Que Choisir
+    url: https://www.quechoisir.org/billet-de-la-presidente-regulation-de-l-installation-des-medecins-apres-l-assemblee-une-avancee-a-confirmer-au-senat-n166768/
+    publishedAt: 2025-05
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:7b31be05c43f7ebc7aa22d8071087230a702068c1052bf15dce985cbace3a4b4
+  - id: france-assos-senat
+    title: "PPL Garot : rendez-vous manqué au Sénat"
+    publisher: France Assos Santé
+    url: https://france-assos-sante.org/opinions/ppl-garot-rendez-vous-manque-au-senat/
+    publishedAt: 2026-06-12
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:a3ec43c19bc13869ccc004674b11e18ee203c6f624cac6f65cf7644b1dfc389a
+  - id: cnom-communique
+    title: "PPL Garot : l'amélioration de l'accès aux soins ne passera pas par la coercition"
+    publisher: Conseil national de l'Ordre des médecins
+    url: https://www.conseil-national.medecin.fr/publications/communiques-presse/ppl-garot-lamelioration-lacces-soins-passera-coercition
+    publishedAt: 2026-05-21
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:4385e262ceb8c9ea4fa8dacdaeb008420e55a1c37c85a01efbdfabc24a2f0160
+  - id: csmf-lettre
+    title: Lettre ouverte aux députés transpartisans
+    publisher: CSMF (syndicat de médecins)
+    url: https://www.csmf.org/wp-content/uploads/2025/03/Lettre-CSMF-PPL-GAROT.pdf
+    publishedAt: 2025-03-17
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:3cc177d49e4a55706f63a4a58c1eee96dfd2eb8c7541cb35cd859c26ea7f953b
+situation:
+  text: Les médecins libéraux choisissent librement où s'installer. D'autres soignants, comme les infirmiers, doivent attendre un départ dans les zones les mieux dotées.
+  source: senat-rapport-668
+  excerpt: le conventionnement d'un infirmier libéral en zone sur-dotée ne peut intervenir qu'à condition qu'un confrère y cesse définitivement son activité.
+disagree:
+  text: Attirer les médecins par des aides et une meilleure organisation, sans décourager les jeunes de choisir l'exercice en cabinet.
+  sources:
+    - source: cnom-communique
+      excerpt: Affaiblissement des vocations chez les jeunes médecins ; Recul de l'attractivité de l'exercice libéral
+    - source: cnom-communique
+      excerpt: en privilégiant des mesures d'incitation et d'organisation coordonnée des soins
+    - source: csmf-lettre
+      excerpt: Ils risquent d'être de plus en plus nombreux à partir vers le salariat pour éviter ces contraintes
+agree:
+  text: Mieux répartir les médecins entre les territoires pour réduire les déserts médicaux, au-delà des seules aides.
+  sources:
+    - source: france-assos-senat
+      excerpt: de ne pas aggraver les inégalités entre les territoires, et d'autre part de contribuer à améliorer un accès équitable
+    - source: ufc-billet
+      excerpt: après plus de dix ans de mobilisation de l'UFC-Que Choisir contre les déserts médicaux
+    - source: an-rapport-1180
+      excerpt: Face à l'insuffisance des mesures incitatives à garantir une répartition territoriale de l'offre de soins médicaux qui réponde à l'intérêt des patients et de la santé publique
+open: La règle appliquée, les médecins concernés et la liste des zones.
+skipReminder: true
+agreed:
+  - text: En 2024, un habitant a accès en moyenne à 3,3 consultations de généraliste par an.
+    source: drees-apl-2024
+    excerpt: L'accessibilité moyenne aux médecins généralistes en France s'établit à 3,3 consultations par an et par habitant en 2024.
+    value: 3.3
+    unit: consultations par an et par habitant
+    scope: France hors Mayotte
+    year: 2024
+    latestAvailable: true
+  - text: Les 10 % d'habitants les mieux dotés ont accès à 4,3 fois plus de consultations que les 10 % les moins dotés.
+    source: drees-apl-2024
+    excerpt: L'accessibilité moyenne des 10 % des habitants les plus dotés en médecins généralistes est de 5,7, soit 4,3 fois supérieure à l'accessibilité moyenne des 10 % les moins dotés.
+    value: 4.3
+    unit: fois
+    scope: France hors Mayotte
+    year: 2024
+    latestAvailable: true
+  - text: En un an, cet écart a augmenté de 5,3 % pour les généralistes. Il est plus fort, mais stable, pour les infirmiers (6,1), dont l'installation est régulée.
+    source: drees-apl-2024
+    excerpt: Ce ratio augmente de 5,3 % par rapport à 2023
+    value: 5.3
+    unit: "% en un an"
+    scope: France hors Mayotte
+    year: 2024
+    latestAvailable: true
+debated:
+  - text: Pour la commission des affaires sociales du Sénat, la régulation d'autres professions a freiné les installations en zone dense, sans rétablir l'équilibre entre territoires.
+    source: senat-rapport-668
+    excerpt: S'il est établi que le conventionnement sélectif a permis de freiner la dynamique des installations en zones sur-denses, les infirmiers et les masseurs- kinésithérapeutes figurent toujours, plus de dix ans après l'instauration de la régulation du conventionnement, parmi les professionnels dont la répartition est la plus inégalitaire
+  - text: Pour la même commission du Sénat, les médecins manquent presque partout, et mieux les répartir ne suffirait pas.
+    source: senat-rapport-668
+    excerpt: n'est pas celui d'une pénurie médicale localisée, qu'il serait possible de résoudre par des seules mesures de répartition territoriale, mais bien celui d'une pénurie médicale quasi-généralisée
+  - text: En 2025, pour le rapporteur de l'Assemblée nationale, au contraire, les professions déjà régulées sont mieux réparties, et l'absence de régulation des médecins creuse les écarts entre territoires.
+    source: an-rapport-1180
+    excerpt: les professions de santé soumises à cette règle de conventionnement sélectif sont mieux réparties sur le territoire que les professions que ce conventionnement sélectif ne concerne pas
+checklist:
+  both-would-sign: true
+  goal-not-fact: true
+  same-care: true
+  no-added-condition: true
+  figures-in-context: true
+  fair-period: true
+  no-name-no-poll: true
+  both-if-contested: true
+reviews:
+  - role: neutralite
+    by: adrien
+    at: 2026-12-30
+    verdict: acceptee
+  - role: partisan
+    by: relecture-partisan
+    at: 2026-12-30
+    verdict: acceptee
+  - role: opposant
+    by: relecture-opposant
+    at: 2026-12-30
+    verdict: acceptee

@@ -1,0 +1,117 @@
+question: numerique-logiciels-libres-administration
+statement: Les administrations doivent utiliser en priorité des logiciels libres ou hébergés en Europe.
+pilot: true
+status: draft
+author: claude
+checkedAt: 2026-12-30
+sources:
+  - id: an-commission-enquete
+    title: Rapport de la commission d'enquête sur les dépendances et vulnérabilités dans le secteur numérique (n° 3054)
+    publisher: Assemblée nationale
+    url: https://www.assemblee-nationale.fr/dyn/17/rapports/cenum/l17b3054-t1_rapport-enquete.pdf
+    publishedAt: 2026-07-08
+    accessedAt: 2026-12-29
+    kind: institution
+    hash: sha256:37ea1ddf0895d3de73901edcc7c71bd1c18dbe7a9a70d340abcd67f9a4712d2f
+  - id: senat-debat-2016
+    title: Compte rendu intégral de la séance du 27 avril 2016 (projet de loi pour une République numérique)
+    publisher: Sénat
+    url: https://www.senat.fr/seances/s201604/s20160427/s20160427_mono.html
+    publishedAt: 2016-04-27
+    accessedAt: 2026-12-29
+    kind: institution
+    hash: sha256:e11241c575c4347a628d8ea5b61e342699533bfcf518a925ea62b908ff32eaf3
+  - id: dinum-seminaire-2026
+    title: "Souveraineté numérique : l'État accélère la réduction de ses dépendances extra-européennes"
+    publisher: Direction interministérielle du numérique
+    url: https://www.numerique.gouv.fr/sinformer/espace-presse/souverainete-numerique-reduction-dependances-extra-europeennes/
+    publishedAt: 2026-04-08
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:a096a07d0db9eb182d6c1a5a876d7e070d35589cafbe5761d2ab50eb6fc87373
+  - id: dinum-cloud-centre
+    title: Les règles de la doctrine « cloud au centre »
+    publisher: Direction interministérielle du numérique
+    url: https://www.numerique.gouv.fr/offre-accompagnement/cloud-administrations/programme/
+    publishedAt: "2023"
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:94efb5ffbe5214abb61c6f7e01dd278eefd6e0dfad452494777712190b3947e5
+  - id: cnll-2026
+    title: "Dix ans de la loi République numérique : le CNLL demande de passer de l'encouragement à la priorité pour le logiciel libre"
+    publisher: Conseil national du logiciel libre
+    url: https://cnll.fr/news/dix-ans-de-la-loi-r%C3%A9publique-num%C3%A9rique-le-cnll-demande-de-passer-de-lencouragement-%C3%A0-la-priorit%C3%A9-pour-le-logiciel-libre/
+    publishedAt: 2026-10-02
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:051acb48da27169fb192ae3f5e48aaf186d4a1612cfa6b0f271a40f4d939f3f9
+  - id: april-2026
+    title: Malgré ses bonnes intentions, la Commission européenne rate l'occasion de défendre une véritable priorité au logiciel libre
+    publisher: April
+    url: https://april.org/malgre-ses-bonnes-intentions-la-commission-europeenne-rate-l-occasion-de-defendre-une-veritable-prio
+    publishedAt: 2026-06-17
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:cafa991fee32cdb96aa411f68ea3efa88eea749ee5520b85f3c7b66fc6826b25
+  - id: ccia-2026
+    title: "Public Procurement Act: CCIA Europe Reacts to Proposed EU Rules"
+    publisher: CCIA Europe
+    url: https://ccianet.org/news/2026/09/public-procurement-act-ccia-europe-reacts-to-proposed-eu-rules/
+    publishedAt: 2026-09-10
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:6870e81de8885ce708938a9fd25dff81b0ee203f0464dd8ff04622a0609812ce
+situation:
+  text: La loi encourage les administrations à utiliser des logiciels libres, sans les y obliger.
+  source: an-commission-enquete
+  excerpt: Elles encouragent l'utilisation des logiciels libres et des formats ouverts lors du développement, de l'achat ou de l'utilisation, de tout ou partie de ces systèmes d'information
+  page: "357"
+disagree:
+  text: Choisir le meilleur outil pour chaque besoin, quelle que soit son origine, sans payer plus cher ni ralentir la modernisation.
+  sources:
+    - source: ccia-2026
+      excerpt: Restricting the participation of established global cloud, software, and AI providers in public tenders would ultimately mean less choice, higher costs for taxpayers, and a slower pace of digitalisation.
+    - source: senat-debat-2016
+      excerpt: La meilleure solution ne sera donc pas toujours le logiciel libre.
+agree:
+  text: Garder la maîtrise des outils et des données publics, et dépendre moins de quelques grandes entreprises étrangères.
+  sources:
+    - source: cnll-2026
+      excerpt: la dépense auprès des grands éditeurs américains continue de croître
+    - source: april-2026
+      excerpt: renverser le rapport de force encore profondément en faveur des " géants du numérique "
+    - source: an-commission-enquete
+      page: "349"
+      excerpt: Dans un contexte où la sortie des dépendances aux logiciels propriétaires doit constituer une priorité, le logiciel libre revêt de nombreux atouts
+open: Lequel des deux critères passe en premier, et les exceptions.
+skipReminder: true
+agreed:
+  - text: Pour ses données les plus sensibles, l'État doit choisir un hébergement protégé de l'accès d'autorités étrangères.
+    source: dinum-cloud-centre
+    excerpt: l'offre de cloud commerciale retenue devra impérativement respecter la qualification SecNumCloud (ou une qualification européenne garantissant un niveau au moins équivalent, notamment de cybersécurité) et être immunisée contre tout accès non autorisé par des autorités publiques d'État tiers
+  - text: En avril 2026, l'État s'est fixé pour objectif de réduire ses dépendances numériques hors d'Europe.
+    source: dinum-seminaire-2026
+    excerpt: réduire les dépendances numériques extra-européennes de l'État
+debated: []
+checklist:
+  both-would-sign: true
+  goal-not-fact: true
+  same-care: true
+  no-added-condition: true
+  figures-in-context: true
+  fair-period: true
+  no-name-no-poll: true
+  both-if-contested: true
+reviews:
+  - role: neutralite
+    by: adrien
+    at: 2026-12-30
+    verdict: acceptee
+  - role: partisan
+    by: relecture-partisan
+    at: 2026-12-30
+    verdict: acceptee
+  - role: opposant
+    by: relecture-opposant
+    at: 2026-12-30
+    verdict: acceptee

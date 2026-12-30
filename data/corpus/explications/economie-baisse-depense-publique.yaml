@@ -1,0 +1,166 @@
+question: economie-baisse-depense-publique
+statement: La dépense publique doit baisser en proportion du PIB au cours du prochain quinquennat.
+pilot: true
+status: draft
+author: claude
+checkedAt: 2026-12-30
+sources:
+  - id: insee-fonctions-2025
+    title: "Usage de l'argent public : les dépenses publiques par fonction en 2025"
+    publisher: Insee
+    url: https://www.insee.fr/fr/statistiques/9164148
+    publishedAt: 2026-12-02
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:d9098bf63601955410eb66b8fc840a990f8cbf04207cf1d6449f42e86770fbdf
+  - id: eurostat-octobre-2026
+    title: Euro area government deficit at 3.0% and EU at 3.1% of GDP
+    publisher: Eurostat
+    url: https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-21102026-ap
+    publishedAt: 2026-10-21
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:753a9bdc58ce2ee45565b37fc85fef8652daca60630e9b97a1f861045ea4d9ee
+  - id: cgt-budget-2027
+    title: Le projet de budget 2027 est une attaque irresponsable contre les services publics et la Sécurité sociale
+    publisher: CGT
+    url: https://www.cgt.fr/comm-de-presse/projet-budget-2027-une-attaque-irresponsable-contre-les-services-publics-et-la-securite-sociale
+    publishedAt: 2026-10-02
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:9df977d23d15f796c8e305514c52591a703b79db7ba0f0628c1c04e4f1a78cfb
+  - id: fsu-autre-budget
+    title: Mobilisé.es pour un tout autre budget
+    publisher: FSU
+    url: https://fsu.fr/mobilise-es-pour-un-tout-autre-budget/
+    publishedAt: 2025-08-29
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:6499f4f28d13099e4dc937372af10a8c6d8747d8416572c87cfc159922bb77de
+  - id: solidaires-budget-2026
+    title: "Budget 2026 : Pas d'économies sur nos vies !"
+    publisher: Union syndicale Solidaires
+    url: https://www.solidaires.org/app/uploads/media/documents/20250715_CP_Budget_2026_ext.pdf
+    publishedAt: 2025-07-15
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:afe7c88c5d861b1c10506914d6a01d99d6282f5a2e6c74b8253fbade301bd4b0
+  - id: medef-strategie-depense
+    title: Stratégie pluriannuelle de redressement des comptes publics par la dépense
+    publisher: Medef
+    url: https://www.medef.com/uploads/media/node/0020/08/17547-medef-strategie-de-redressement-des-finances-publiques-par-la-depense.pdf
+    publishedAt: 2026-06-29
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:4fea92ed64d5456486b3bb3e26da4512c575320554464bc02a5104ac4aa66f6d
+  - id: ifrap-dix-objectifs
+    title: "Économie : les 10 objectifs 2027 du futur gouvernement"
+    publisher: Fondation iFRAP
+    url: https://www.ifrap.org/budget-et-fiscalite/economie-les-10-objectifs-2027-du-futur-gouvernement
+    publishedAt: 2024-07-12
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:5e429201a6eea0561dda6941e2e733c079cd124c96260320949a7f51e4fcd98a
+  - id: cpme-budget-2026
+    title: "Projet de budget 2026 : la fin de l'aveuglement budgétaire"
+    publisher: CPME
+    url: https://www.cpme77.fr/communique-de-presse/projet-de-budget-2026-la-fin-de-laveuglement-budgetaire/
+    publishedAt: 2025-07-15
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:f0d17636786499060e5f61e46ad3b3b70d2edd2e3c8e108d6db6a5bd57edcbd1
+situation:
+  text: En 2025, la dépense publique représente 57,3 % du PIB. Plus de la moitié va à la protection sociale et à la santé.
+  source: insee-fonctions-2025
+  excerpt: Elles s'élèvent à 1 714 Md€, soit 57,3 % du PIB, contre 57,0 % en 2024
+  value: 57.3
+  unit: "% du PIB"
+  scope: France, administrations publiques
+  year: 2025
+  latestAvailable: true
+disagree:
+  text: Protéger les services publics, les retraites et l'accès aux soins, en trouvant plutôt de nouvelles recettes.
+  sources:
+    - source: cgt-budget-2027
+      excerpt: ce budget concentre ses efforts à taper sur les retraité·es, les assuré·es sociaux, les agent·es publics, les services publics en épargnant les ultra-riches
+    - source: fsu-autre-budget
+      excerpt: une autre politique fiscale, permettant d'augmenter les ressources de l'État
+    - source: solidaires-budget-2026
+      excerpt: Elles ne feront qu'aggraver les inégalités et pousser toujours plus de personnes à renoncer aux soins
+agree:
+  text: Réduire le déficit et la dette, et pouvoir baisser les impôts, en réduisant les dépenses jugées les moins efficaces.
+  sources:
+    - source: medef-strategie-depense
+      excerpt: Cette trajectoire repose sur un ajustement fondé sur la maîtrise de la dépense publique et une baisse progressive des prélèvements obligatoires.
+    - source: medef-strategie-depense
+      excerpt: des économies ciblées sur les dépenses les moins efficaces ou les moins productives
+    - source: ifrap-dix-objectifs
+      excerpt: Pour faire baisser la dette dans le PIB, il faut faire baisser le déficit public.
+    - source: cpme-budget-2026
+      excerpt: casser enfin la spirale infernale de l'augmentation des dépenses publiques
+open: L'ampleur de la baisse et les dépenses qui seraient réduites.
+skipReminder: true
+agreed:
+  - text: La protection sociale hors santé représente 42 % de la dépense publique, et la santé 16 %.
+    source: insee-fonctions-2025
+    excerpt: la protection sociale (considérée hors santé dans cette publication) est le premier poste de dépense (42 %, 715 Md€), suivi de la santé (16 %, 268 Md€)
+    value: 42
+    unit: "% de la dépense publique"
+    scope: France, administrations publiques
+    year: 2025
+    latestAvailable: true
+  - text: En 2025, la dépense publique moyenne dans l'Union européenne est de 49,4 % du PIB.
+    source: eurostat-octobre-2026
+    excerpt: The figures for the EU were 49.4% and 46.3%, respectively.
+    value: 49.4
+    unit: "% du PIB"
+    scope: Union européenne à 27
+    year: 2025
+    latestAvailable: true
+  - text: En 2025, le déficit public de la France est de 5,1 % du PIB.
+    source: eurostat-octobre-2026
+    excerpt: The highest deficits were recorded in Romania (‑7.8%), Poland (-7.2%), Belgium (-5.2%) and France (‑5.1%).
+    value: 5.1
+    unit: "% du PIB"
+    scope: France, déficit public
+    year: 2025
+    latestAvailable: true
+  - text: En 2025, la dette publique de la France est de 115,7 % du PIB.
+    source: eurostat-octobre-2026
+    excerpt: with the highest registered in Greece (145.4%), Italy (136.7%), France (115.7%)
+    value: 115.7
+    unit: "% du PIB"
+    scope: France, dette publique
+    year: 2025
+    latestAvailable: true
+  - text: En 2025, les recettes publiques représentent 52,2 % du PIB.
+    source: eurostat-octobre-2026
+    excerpt: Government revenue (% of GDP) 53.7 51.4 51.2 52.2
+    value: 52.2
+    unit: "% du PIB"
+    scope: France, recettes publiques
+    year: 2025
+    latestAvailable: true
+debated: []
+checklist:
+  both-would-sign: true
+  goal-not-fact: true
+  same-care: true
+  no-added-condition: true
+  figures-in-context: true
+  fair-period: true
+  no-name-no-poll: true
+  both-if-contested: true
+reviews:
+  - role: neutralite
+    by: adrien
+    at: 2026-12-30
+    verdict: acceptee
+  - role: partisan
+    by: relecture-partisan
+    at: 2026-12-30
+    verdict: acceptee
+  - role: opposant
+    by: relecture-opposant
+    at: 2026-12-30
+    verdict: acceptee
