@@ -826,3 +826,113 @@
   author: claude
   reviewedBy: adrien
   reviewedAt: 2026-12-27
+# Termes du pilote des explications (spec 018, T042), validés par adrien le 2026-12-29.
+# Dossier : data/relectures/2026-12-29-explications-pilote/README.md
+- id: pesticides-de-synthese
+  label: pesticides de synthèse
+  forms:
+    - pesticides de synthèse
+  definition: "Produits fabriqués par l'industrie chimique pour protéger les cultures contre les insectes, les maladies ou les mauvaises herbes. Les pesticides d'origine naturelle, comme le cuivre, n'en font pas partie."
+  sources:
+    - url: https://www.notre-environnement.gouv.fr/themes/economie/l-agriculture-ressources/article/l-agriculture-biologique
+      title: "L'agriculture biologique"
+      publisher: Ministère de la Transition écologique
+      accessedAt: 2026-12-29
+    - url: https://draaf.paca.agriculture.gouv.fr/IMG/pdf/guide_phytosanitaire-octobre_2025.pdf
+      title: "Guide phytosanitaire"
+      publisher: Ministère de l'Agriculture (Draaf Paca)
+      accessedAt: 2026-12-29
+  status: reviewed
+  author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-29
+- id: depense-publique
+  label: dépense publique
+  forms:
+    - dépense publique
+  definition: "Ensemble des dépenses de l'État, des collectivités locales et de la Sécurité sociale. Elle paie par exemple les services publics, les retraites et les aides sociales."
+  sources:
+    - url: https://www.insee.fr/fr/metadonnees/definition/c2125
+      title: Dépenses publiques
+      publisher: Insee
+      accessedAt: 2026-12-29
+  status: reviewed
+  author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-29
+- id: duree-legale-travail
+  label: durée légale du travail
+  forms:
+    - durée légale du travail
+  definition: "Durée de référence d'un temps complet, fixée à 35 heures par semaine pour les salariés du privé. Ce n'est pas un maximum : au-delà, les heures deviennent des heures supplémentaires, payées davantage ou compensées par du repos."
+  sources:
+    - url: https://www.service-public.gouv.fr/particuliers/vosdroits/F1911
+      title: "Temps de travail d'un salarié du secteur privé à temps plein"
+      publisher: Service-Public.fr
+      accessedAt: 2026-12-29
+    - url: https://www.service-public.gouv.fr/particuliers/vosdroits/F2391
+      title: "Durée légale de travail et heures supplémentaires d'un salarié du secteur privé"
+      publisher: Service-Public.fr
+      accessedAt: 2026-12-29
+  status: reviewed
+  author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-29
+- id: accord-entreprise
+  label: accord d'entreprise
+  forms:
+    - accord d'entreprise
+  definition: "Texte négocié dans une entreprise entre l'employeur et les délégués syndicaux ou, selon sa taille, les élus du personnel. Il ne s'applique qu'aux salariés de cette entreprise."
+  sources:
+    - url: https://code.travail.gouv.fr/quelles-regles-s-appliquent-dans-votre-entreprise
+      title: "Code du travail, convention collective, accord d'entreprise : comprendre le rôle de ces textes"
+      publisher: Ministère du Travail
+      accessedAt: 2026-12-29
+  status: reviewed
+  author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-29
+- id: logiciel-libre
+  label: logiciel libre
+  forms:
+    - logiciels libres
+    - logiciel libre
+  definition: "Logiciel que chacun peut utiliser, étudier, modifier et partager, parce que son code source est ouvert. Il peut être gratuit ou payant."
+  sources:
+    - url: http://documentation.ouvert.numerique.gouv.fr/ressources/guide-juridique-du-logiciel-libre-dans-ladministration/
+      title: "Guide juridique du logiciel libre dans l'administration"
+      publisher: Direction interministérielle du numérique
+      accessedAt: 2026-12-29
+  status: reviewed
+  author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-29
+- id: hebergement-donnees
+  label: hébergement de données
+  forms:
+    - hébergés en Europe
+    - hébergées
+  definition: "Service qui garde des données et fait fonctionner des logiciels sur des serveurs, des ordinateurs accessibles à distance par un réseau."
+  sources:
+    - url: https://ecoresponsable.numerique.gouv.fr/docs/2025/RCP_datacenter_services_cloud_FR.pdf
+      title: "RCP de services hébergement informatique en centres de données et services cloud"
+      publisher: Mission interministérielle numérique écoresponsable
+      accessedAt: 2026-12-29
+  status: reviewed
+  author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-29
+- id: zone-bien-dotee
+  label: zone bien dotée
+  forms:
+    - zones déjà bien dotées
+  definition: "Zone où les médecins sont nombreux par rapport aux besoins des habitants. Aujourd'hui, les agences régionales de santé classent les zones où les médecins manquent."
+  sources:
+    - url: https://www.paca.ars.sante.fr/zonages-des-professionnels-de-sante-liberaux-0
+      title: "Zonages et aides à l'installation"
+      publisher: Agence régionale de santé Provence-Alpes-Côte d'Azur
+      accessedAt: 2026-12-29
+  status: reviewed
+  author: claude
+  reviewedBy: adrien
+  reviewedAt: 2026-12-29

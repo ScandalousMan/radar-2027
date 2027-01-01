@@ -1,0 +1,151 @@
+question: fiscalite-supprimer-impots-production
+statement: Les impôts de production payés par les entreprises doivent être supprimés.
+pilot: true
+status: draft
+author: claude
+checkedAt: 2027-01-01
+sources:
+  - id: cae-focus-2020
+    title: Éclairages complémentaires sur les impôts sur la production (Focus n° 042)
+    publisher: Conseil d'analyse économique
+    url: https://cae-eco.fr/static/pdf/cae-focus042.pdf
+    publishedAt: 2020-07
+    accessedAt: 2026-12-29
+    kind: institution
+    hash: sha256:813e82fea87f359c3d073bf43ef41fa1eba11bb5cbfcc375de0f8e2da794a700
+  - id: dgcl-cvae
+    title: CVAE - Cotisation sur la valeur ajoutée des entreprises
+    publisher: Direction générale des collectivités locales
+    url: https://www.collectivites-locales.gouv.fr/cvae-cotisation-sur-la-valeur-ajoutee-des-entreprises
+    publishedAt: 2026-11
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:f85263d57c862aa07a0c598e9592bdb4741f74079273d9a49c4a1680efd77db4
+  - id: senat-prelevements-entreprises
+    title: Rapport d'information n° 942 (2025-2026) sur le poids des prélèvements obligatoires en France
+    publisher: Sénat
+    url: https://www.senat.fr/rap/r25-942/r25-9421.pdf
+    publishedAt: 2026-09-02
+    accessedAt: 2026-12-29
+    kind: institution
+    hash: sha256:16fce083fab97127f43d9c7a4f811baacf15d624b7382d9dbd571168369861ef
+  - id: medef-strategie-depense
+    title: Stratégie pluriannuelle de redressement des comptes publics par la dépense
+    publisher: Medef
+    url: https://www.medef.com/uploads/media/node/0020/08/17547-medef-strategie-de-redressement-des-finances-publiques-par-la-depense.pdf
+    publishedAt: 2026-06-29
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:4fea92ed64d5456486b3bb3e26da4512c575320554464bc02a5104ac4aa66f6d
+  - id: meti-budget-2027
+    title: "Budget 2027 : c'est le « travailler et produire en France » qu'on sacrifie !"
+    publisher: METI (entreprises de taille intermédiaire)
+    url: http://m-eti.fr/wp-content/uploads/2026/10/CP-METI_Conjoncture-ETI-vs.-Budget-2027_V30102026.pdf
+    publishedAt: 2026-10-30
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:ec2e0ffc5cb5f09808d50a88df2bff9223815ef691fd83d8c767a48eba2031ea
+  - id: cgt-memo-cvae
+    title: "Mémo éco - Suppression de la CVAE : une énième aide publique aux entreprises sans contrepartie"
+    publisher: CGT
+    url: https://analyses-propositions.cgt.fr/memo-eco-suppression-de-la-cvae-une-enieme-aide-publique-aux-entreprises-sans-contrepartie
+    publishedAt: 2022-10-27
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:8624abeeaa8dcdb18fbfebdbd4f1f79cc41be9612dac4c89fbdb3046bb17823a
+  - id: amf-resolution-107
+    title: La Résolution générale du 107e Congrès de l'AMF
+    publisher: Association des maires de France
+    url: https://www.amf.asso.fr/documents-resolution-du-107e-congres-amf/42884
+    publishedAt: 2025-11
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:b4c1fe98d95677caa9f2cdeae4df21aad736401f2f9a975a80feca93f1b0851a
+  - id: solidaires-budget-2026
+    title: "Budget 2026 : Pas d'économies sur nos vies !"
+    publisher: Union syndicale Solidaires
+    url: https://www.solidaires.org/app/uploads/media/documents/20250715_CP_Budget_2026_ext.pdf
+    publishedAt: 2025-07-15
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:afe7c88c5d861b1c10506914d6a01d99d6282f5a2e6c74b8253fbade301bd4b0
+  - id: dgfip-stat-47
+    title: Les impôts de production en 2024 (DGFiP Statistiques n° 47)
+    publisher: Direction générale des finances publiques
+    url: https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num47_05/dgfip_stat47_2026.pdf
+    publishedAt: 2026-05
+    accessedAt: 2026-12-30
+    kind: officielle
+    hash: sha256:2bf53cf6ce71f878b5878fa8418beb10d65eecbfdecc5acb22b9848bc4224ae8
+situation:
+  text: Ces impôts portent surtout sur les salaires et les locaux, pas sur les bénéfices. Ils ont rapporté 96 milliards d'euros en 2024.
+  source: dgfip-stat-47
+  excerpt: En 2024, 96 Md€ d'impôts de production ont été collectés.
+  value: 96
+  unit: milliards d'euros
+  scope: France
+  year: 2024
+  latestAvailable: true
+disagree:
+  text: Garder l'argent des services publics, surtout locaux, et ne pas baisser les impôts d'entreprises qui peuvent les payer.
+  sources:
+    - source: amf-resolution-107
+      excerpt: les compensations fondent
+    - source: cgt-memo-cvae
+      excerpt: Pour ce qui est des grandes entreprises, les résultats astronomiques publiés au premier semestre montrent bien qu'elles ne sont pas à court d'argent pour embaucher, augmenter les salaires ou investir.
+    - source: solidaires-budget-2026
+      excerpt: revenir sur la baisse des impôts de production
+agree:
+  text: Réduire les coûts des entreprises en France, pour les aider à investir, à produire et à affronter la concurrence européenne.
+  sources:
+    - source: medef-strategie-depense
+      excerpt: Elle vise à réduire durablement le coût de production, à soutenir l'investissement et à renforcer l'attractivité du territoire.
+    - source: meti-budget-2027
+      excerpt: Les impôts de production pèsent 3,57 % du PIB en France contre 1,2 % pour la médiane européenne
+    - source: senat-prelevements-entreprises
+      page: "14"
+      excerpt: les impôts de production sont dus indépendamment du résultat de l'entreprise
+open: Le calendrier et les recettes qui remplaceraient ces impôts.
+skipReminder: true
+agreed:
+  - text: L'un de ces impôts, la CVAE, doit disparaître le 1er janvier 2030. La loi prévoit une baisse par étapes.
+    source: dgcl-cvae
+    excerpt: La CVAE sera définitivement supprimée au 1er janvier 2030 (loi n° 2025-127 du 14 février 2025 de finances pour 2025, art. 62).
+  - text: En 2018, les communes, départements et régions recevaient environ les deux tiers de ces impôts et la Sécurité sociale un quart. La CVAE va depuis 2023 au budget de l'État.
+    source: cae-focus-2020
+    excerpt: "le secteur le plus gros bénéficiaire de ces impôts payés par les entreprises est celui des administrations locales : il reçoit de l'ordre des deux tiers du total. Vient ensuite le secteur des administrations de Sécurité sociale (25 %)"
+    page: "7"
+  - text: En 2024, ces impôts représentent 4,4 % de la valeur ajoutée des entreprises, c'est-à-dire de la richesse qu'elles créent.
+    source: dgfip-stat-47
+    excerpt: Ces impôts représentent ainsi en 2024 3,3 % du PIB en valeur et 4,4 % de la valeur ajoutée des entreprises
+    value: 4.4
+    unit: "% de la valeur ajoutée"
+    scope: France, hors banque, assurance et services publics
+    year: 2024
+    latestAvailable: true
+  - text: Comparer les pays demande de la prudence, car la Suède finance ainsi une partie de sa protection sociale. Sans cette part, la France est en tête des pays comparés en 2023, selon un rapport du Sénat.
+    source: senat-prelevements-entreprises
+    excerpt: ce qui réduit la lisibilité de la comparaison et place la France en tête, hors financement de la protection sociale
+debated: []
+checklist:
+  both-would-sign: true
+  goal-not-fact: true
+  same-care: true
+  no-added-condition: true
+  figures-in-context: true
+  fair-period: true
+  no-name-no-poll: true
+  both-if-contested: true
+reviews:
+  - role: neutralite
+    by: adrien
+    at: 2027-01-01
+    verdict: acceptee
+  - role: partisan
+    by: relecture-partisan
+    at: 2027-01-01
+    verdict: acceptee
+  - role: opposant
+    by: relecture-opposant
+    at: 2027-01-01
+    verdict: acceptee

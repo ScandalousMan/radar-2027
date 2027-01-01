@@ -1,0 +1,229 @@
+question: immigration-prestations-duree-residence
+statement: L'accès des étrangers aux prestations sociales non contributives doit être soumis à cinq ans de résidence.
+pilot: true
+status: draft
+author: claude
+checkedAt: 2027-01-01
+sources:
+  - id: sp-rsa
+    title: RSA parent isolé
+    publisher: Service-Public.fr
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F15553
+    publishedAt: 2026-04-01
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:6f415bb2a2c68295c317d62f57fdeb82c0cf47479d713f5b45571f1db1ef9fb9
+  - id: sp-prime
+    title: "Prime d'activité : salarié ou fonctionnaire"
+    publisher: Service-Public.fr
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F2882
+    publishedAt: 2026-12-01
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:1d4a10de793e1df2aa57760e7aa92b7be3841b5515e9d2eca6fd3dada40dd933
+  - id: sp-aspa
+    title: Allocation de solidarité aux personnes âgées (Aspa)
+    publisher: Service-Public.fr
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F16871
+    publishedAt: 2026-06-23
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:0e39307381ff2de7fa19e827aae3e0bca17e17c2d9b49d3eb4257971edcee071
+  - id: sp-aah
+    title: Allocation aux adultes handicapés (AAH)
+    publisher: Service-Public.fr
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F12242
+    publishedAt: 2026-09-14
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:c55856666650ed5a8d395fde67d13923df660b24fde4e4b19d46cb08375fc29b
+  - id: sp-apl
+    title: Aide personnalisée au logement (APL)
+    publisher: Service-Public.fr
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F12006
+    publishedAt: 2026-07-01
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:4e63cb547bf60ae1a4148b98dab44d3fb65e46df0a2a3de3a0429e76decf230d
+  - id: cc-2024
+    title: Décision n° 2024-6 RIP du 11 avril 2024
+    publisher: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/decision/2024/20246RIP.htm
+    publishedAt: 2024-04-11
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:eb26ddececaad1f4e80940f0b1e8c7e6cdaa0b20486de85e4b7ce4893027d075
+  - id: saisine-deputes
+    title: Saisine du Conseil constitutionnel par des députés sur la LFSS 2027 (2026-918 DC)
+    publisher: Conseil constitutionnel (document des requérants)
+    url: https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026918dc_saisinedep-1_0.pdf
+    publishedAt: 2026-12-21
+    accessedAt: 2026-12-29
+    kind: institution
+    hash: sha256:edc296b497c5ff0731570f9419de885f280aa63bf0a3d7c3054ee874f99d65a6
+  - id: senat-rapport-2027
+    title: Rapport sur le projet de loi de financement de la sécurité sociale pour 2027, examen des articles
+    publisher: Sénat, commission des affaires sociales
+    url: https://www.senat.fr/rap/l26-144-2/l26-144-26.html
+    publishedAt: 2026-11
+    accessedAt: 2026-12-29
+    kind: institution
+    hash: sha256:e2b131036dbcefc03414780be065afb1fb862fee92043601ac571e5454194dd1
+  - id: ifrap-2025
+    title: Exiger plus pour l'accès aux prestations sociales
+    publisher: Fondation iFRAP
+    url: https://www.ifrap.org/la-revue/exiger-plus-pour-lacces-aux-prestations-sociales
+    publishedAt: "2025"
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:5a8e2d53d458e0e1e1a3c2a3eae8c94b9f7b466f6121da87fc535cb93e76a471
+  - id: cau-2023
+    title: Communiqué sur la loi immigration (droit au logement et hébergement)
+    publisher: Collectif des associations unies, site de la LDH
+    url: https://www.ldh-france.org/loi-immigration-des-attaques-sans-precedent-sur-le-droit-au-logement-et-sur-linconditionnalite-de-lhebergement/
+    publishedAt: 2023-12-20
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:dccca48cec5f50a229057ed10846a0e39ab84911b820646ee1e71a05351abbae
+  - id: tribune-2026
+    title: "Budget de la Sécurité sociale : non à la préférence nationale déguisée (tribune collective)"
+    publisher: La Cimade
+    url: https://www.lacimade.org/presse/budget-de-la-securite-sociale-non-a-la-preference-nationale-deguisee/
+    publishedAt: 2026-10-21
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:e5d7c009cf0cee23d69b02cb16e50a73a0bdbb5a76b9d06a4885cc1a921b0134
+  - id: unaf-2026
+    title: "PLFSS et PLF 2027 : encore 5 milliards d'euros soustraits aux familles sans répondre à leurs difficultés"
+    publisher: Unaf
+    url: https://www.unaf.fr/ressources/plfss-et-plf-2027-encore-5-milliards-deuros-soustraits-aux-familles-sans-repondre-a-leurs-difficultes/
+    publishedAt: 2026-10-12
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:d7551590296763ae7e2d2ee98f7a9002749a3321c7dc3af8549d624ec257a84c
+  - id: cc-2026
+    title: Décision n° 2026-918 DC du 30 décembre 2026
+    publisher: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm
+    publishedAt: 2026-12-30
+    accessedAt: 2027-01-01
+    kind: officielle
+    hash: sha256:97a96e0cf30a73dbe799edda491676744a663cf1271e1f4ae9d575bfe8e8ae79
+infographic:
+  title: Quelle durée de séjour faut-il aujourd'hui pour y avoir droit ?
+  scenes:
+    - form: parcours
+      lines:
+        - object: aide-revenu
+          label: RSA et prime d'activité
+          current:
+            value: 5
+            unit: ans
+            source: sp-rsa
+            excerpt: Avoir depuis au moins 5 ans un titre de séjour permettant de travailler en France
+            latestAvailable: true
+          effect: La durée est déjà de 5 ans.
+        - object: aide-handicap
+          label: Allocation aux adultes handicapés
+          current:
+            value: 3
+            unit: mois
+            source: sp-aah
+            excerpt: depuis plus de 3 mois. Le respect de cette durée n'est pas exigé si vous exercez une activité professionnelle.
+            latestAvailable: true
+          effect: La durée passerait à 5 ans.
+        - object: aide-vieillesse
+          label: Minimum vieillesse
+          current:
+            value: 10
+            unit: ans
+            source: sp-aspa
+            excerpt: Avoir de façon continue depuis au moins 10 ans un titre de séjour autorisant à travailler
+            latestAvailable: true
+          effect: Elle est déjà plus longue. La question ne dit pas si elle baisserait.
+      scale:
+        max: 10
+        unit: ans
+      proposed:
+        value: 5
+        unit: ans
+    - form: avant-apres
+      before: Aujourd'hui
+      after: Si la mesure les concerne
+      items:
+        - object: ville
+          label: Aide au logement
+          state: change
+          before: Aucune durée minimale, bientôt 1 an
+          after: 5 ans
+        - object: piece
+          label: Allocations familiales
+          state: change
+          before: Aucune durée minimale, bientôt 1 an pour certains
+          after: 5 ans
+  scope: France, étrangers hors Union européenne, cas général
+  year: 2026
+  textEquivalent: La question propose 5 ans. Aujourd'hui, il faut 5 ans pour le RSA et la prime d'activité et 3 mois pour l'allocation aux adultes handicapés. Il faut 10 ans pour le minimum vieillesse, et la question ne dit pas si cette durée baisserait. L'aide au logement et les allocations familiales ne demandent aucune durée minimale, mais une loi prévoit bientôt 1 an, avec des exceptions. Cette durée passerait à 5 ans si la mesure les concerne.
+disagree:
+  text: Aider selon leurs besoins toutes les personnes en situation régulière, sans aggraver la pauvreté des familles ni distinguer selon la nationalité.
+  sources:
+    - source: unaf-2026
+      excerpt: cette mesure pénaliserait des familles étrangères extra européennes au moment où elles en ont le plus besoin et alors même qu'elles sont en situation régulière
+    - source: tribune-2026
+      excerpt: cet article entraînerait la violation des droits fondamentaux des personnes étrangères et augmenterait leur précarité
+    - source: cau-2023
+      excerpt: un délai de carence de 5 ans de régularité du séjour sera imposé, au cours desquels une véritable préférence nationale est instaurée
+agree:
+  text: Réserver ces aides aux personnes installées durablement en France, plutôt que les ouvrir dès l'arrivée, et limiter les dépenses sociales.
+  sources:
+    - source: ifrap-2025
+      excerpt: Pour une obligation de résidence de 4 à 5 ans afin de toucher des prestations sociales non contributives
+    - source: senat-rapport-2027
+      excerpt: À l'heure où des efforts financiers majeurs sont requis pour assurer la soutenabilité du modèle social français, il n'apparait pas incohérent de différer le versement des prestations familiales à certains publics nouvellement arrivés sur le territoire, qui n'ont pas encore contribué au financement d'une protection d'abord destinée aux personnes durablement établies sur le territoire
+open: Les aides concernées, les exceptions, par exemple pour les réfugiés, et si les durées déjà plus longues resteraient en place.
+skipReminder: true
+agreed:
+  - text: Des exceptions existent. Pour la prime d'activité, la durée de 5 ans ne s'applique pas aux réfugiés, par exemple.
+    source: sp-prime
+    excerpt: Avoir depuis au moins 5 ans un titre de séjour permettant de travailler en FranceÊtre parent isolé avec un enfant à charge de moins de 3 ans et un titre de séjourAvoir la carte de résidentAvoir le statut de réfugié
+  - text: Pour l'instant, sauf pour certains étudiants, l'aide au logement demande un titre de séjour valable, sans durée minimale.
+    source: sp-apl
+    excerpt: Vous pouvez bénéficier de l'APL même si vous êtes étranger à conditions d'avoir un titre de séjour en cours de validité.
+  - text: Jusqu'ici, les prestations familiales ne demandaient aucune durée de séjour particulière aux étrangers en situation régulière.
+    source: senat-rapport-2027
+    excerpt: les étrangers résidant régulièrement sur le sol français ne se voient à ce jour appliquer aucun délai de carence spécifique avant de pouvoir bénéficier des prestations familiales
+  - text: Une loi validée par le Conseil constitutionnel le 30 décembre 2026 demandera un an de résidence pour l'aide au logement et la plupart des prestations familiales. Les réfugiés, par exemple, en sont dispensés.
+    source: cc-2026
+    excerpt: ces étrangers doivent désormais en principe, pour bénéficier de ces prestations, résider en France depuis au moins un an
+  - text: Pour les prestations familiales, ce délai vise surtout des personnes arrivées récemment, dont le titre de séjour ne permet pas de travailler.
+    source: senat-rapport-2027
+    excerpt: la mesure cible essentiellement les ressortissants de pays tiers nouvellement admis au séjour, qui ne disposent pas d'un titre les autorisant à travailler
+  - text: En 2024, le Conseil constitutionnel a jugé trop longue une durée de cinq ans pour plusieurs aides, dans une proposition de loi.
+    source: cc-2024
+    excerpt: à une condition de résidence en France d'une durée d'au moins cinq ans ou d'affiliation au titre d'une activité professionnelle d'une durée d'au moins trente mois, les dispositions de l'article 1er portent une atteinte disproportionnée à ces exigences.
+  - text: Il accepte une durée de résidence, si elle n'est pas longue au point de priver ces personnes de leurs droits. En 2011, il a accepté cinq ans pour le RSA, qui vise notamment le retour à l'emploi.
+    source: saisine-deputes
+    excerpt: le Conseil a admis que le législateur puisse en subordonner le bénéfice, pour les étrangers, à la détention depuis au moins cinq ans d'un titre de séjour autorisant à travailler
+debated: []
+checklist:
+  both-would-sign: true
+  goal-not-fact: true
+  same-care: true
+  no-added-condition: true
+  figures-in-context: true
+  fair-period: true
+  no-name-no-poll: true
+  both-if-contested: true
+reviews:
+  - role: neutralite
+    by: adrien
+    at: 2027-01-01
+    verdict: acceptee
+  - role: partisan
+    by: relecture-partisan
+    at: 2027-01-01
+    verdict: acceptee
+  - role: opposant
+    by: relecture-opposant
+    at: 2027-01-01
+    verdict: acceptee

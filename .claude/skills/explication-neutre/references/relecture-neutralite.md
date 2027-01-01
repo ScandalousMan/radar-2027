@@ -9,7 +9,8 @@ Vous relisez une explication que vous n'avez pas écrite. Vous avez son texte, s
 3. Pour une évolution, chercher la première année de la série. Changer d'année de départ change-t-il l'impression ?
 4. Lire les deux avis à voix haute, puis les échanger. Même soin, même précision, même force ? Un avis décrit comme une habitude, une facilité ou un refus est affaibli.
 5. Vérifier que l'explication n'ajoute aucune condition à l'énoncé et ne juge pas la situation actuelle.
-6. Remplir la grille `data/corpus/explications-grille.yaml` critère par critère, avec une raison pour chacun.
+6. Lire le texte comme une personne qui découvre le sujet. Signaler tout mot qui demande une explication et tout avis dont le lien avec la question n'est pas évident.
+7. Remplir la grille `data/corpus/explications-grille.yaml` critère par critère, avec une raison pour chacun.
 
 Un doute se signale. Refuser un texte correct coûte une relecture ; laisser passer un texte orienté trompe tous ses lecteurs.
 

@@ -1,0 +1,262 @@
+question: energie-reduire-part-nucleaire
+statement: La part du nucléaire dans la production d'électricité doit être progressivement réduite.
+pilot: true
+status: draft
+author: claude
+checkedAt: 2026-12-30
+sources:
+  - id: rte-bilan-2025
+    title: Bilan électrique 2025 - Rapport complet
+    publisher: RTE
+    url: https://assets.rte-france.com/analyse-et-donnees/2026-03/BE2025%20-%20Rapport%20Complet.pdf
+    publishedAt: 2026-03
+    accessedAt: 2026-12-29
+    kind: institution
+    hash: sha256:a17e7b5e2268eda6860a5e43ca86a5829394b625c4e39e60695ae1805615e794
+  - id: rte-emissions-2024
+    title: Bilan électrique 2024 - Les émissions
+    publisher: RTE
+    url: https://assets.rte-france.com/analyse-et-donnees/2025-03/BE2024%20-%20Chapitre%20%C3%89missions.pdf
+    publishedAt: 2025-03
+    accessedAt: 2026-12-29
+    kind: institution
+    hash: sha256:6f4efdee7c0ff9edc2396d3a94aa4cd2540838bbe56fa57cff0cb79a3e2daa15
+  - id: sfec-2023
+    title: Stratégie française pour l'énergie et le climat (projet soumis à consultation)
+    publisher: Ministère de la Transition énergétique
+    url: https://www.ecologie.gouv.fr/sites/default/files/documents/23242_Strategie-energie-climat.pdf
+    publishedAt: 2023-11
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:e1c6ff4819ebe78b4d47a881c84ff6d79b8ecdc8013f9685da630f4105b39010
+  - id: voix-ppe3
+    title: La position des Voix sur la PPE3
+    publisher: Les Voix du Nucléaire
+    url: https://www.voix-du-nucleaire.org/non-classe-fr/ppe3/
+    publishedAt: 2026-02-23
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:988da0da1b7b96ba4f8049707732ba612d8c17cfe5eb645058535fdeff63c6d5
+  - id: fo-verrou-50
+    title: "Production d'Électricité Nucléaire : Le verrou de 50% a sauté !"
+    publisher: FO Énergie et Mines (FNEM-FO)
+    url: https://www.fnem-fo.org/communique/production-delectricite-nucleaire-le-verrou-de-50-a-saute/
+    publishedAt: 2023-03-17
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:84cfb70194b564b88596c99efd76aeb6e3223101c8287dc93466dc7d51dff405
+  - id: cgt-energie-climat
+    title: Dossier - Projet de loi énergie-climat
+    publisher: CGT
+    url: https://www.cgt.fr/comm-de-presse/dossier-projet-de-loi-energie-climat
+    publishedAt: 2019-02-20
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:0714d2400a0121aac6f9fa1bcafabb3b06d651fd1818b59587d3093716a77c47
+  - id: sdn-ppe3
+    title: "PPE 3 : un déni de démocratie, retour en arrière écologique et non-sens économique"
+    publisher: Réseau Sortir du nucléaire
+    url: https://www.sortirdunucleaire.org/PPE-3-Un-deni-de-democratie-retour-en-arriere
+    publishedAt: 2026-02-13
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:651653e5e37cb50efa4fc0827003b371d9696697c58976c9620e9319a08c763d
+  - id: fne-ppe3
+    title: Décryptage PPE 3 - Une PPE3 enfin publiée, mais un choix énergétique dépassé
+    publisher: France Nature Environnement
+    url: https://fne.asso.fr/system/files/inline-files/FNE-PPE3-D%C3%A9cryptage.Mars2026VF.pdf
+    publishedAt: 2026-03
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:cd81c0da60b4bacc8ef4fbfe7d5fc7c06d7f1fba2d4674fd791baefe41516b32
+  - id: negawatt-6e
+    title: "6e scénario négaWatt : un projet énergétique pour (re)faire société (communiqué)"
+    publisher: Association négaWatt
+    url: https://negawatt.org/6e-scenario-negaWatt-un-projet-energetique-pour-re-faire-societe
+    publishedAt: 2026-12-01
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:4ce838a96eb6d98a65ef0fd7721ee09a582513cbc45e539c6e24a03027f0e588
+  - id: senat-debat-ppe3
+    title: Débat sur la programmation pluriannuelle de l'énergie, séance du 23 février 2026
+    publisher: Sénat
+    url: https://www.senat.fr/seances/s202602/s20260223/s20260223004.html
+    publishedAt: 2026-02-23
+    accessedAt: 2026-12-30
+    kind: institution
+    hash: sha256:01d00c0dc409df0d398e11d6a1f8a059446947446d5010ce7f11a3d6ed43caeb
+infographic:
+  title: D'où vient l'électricité produite en France
+  scenes:
+    - form: flux
+      origins:
+        - object: centrale-nucleaire
+          label: Nucléaire
+          value:
+            value: 68
+            unit: "%"
+            computed:
+              op: somme
+              terms:
+                - value: 68.1
+                  unit: "%"
+                  source: rte-bilan-2025
+                  excerpt: Nucléaire 373,0 TWh / 68,1 %
+                  page: "22"
+                  latestAvailable: true
+              round: 0
+        - object: renouvelables
+          label: Renouvelables et déchets
+          value:
+            value: 29
+            unit: "%"
+            computed:
+              op: somme
+              terms:
+                - value: 11.4
+                  unit: "%"
+                  source: rte-bilan-2025
+                  excerpt: Hydraulique 62,4 TWh / 11,4 %
+                  page: "22"
+                  latestAvailable: true
+                - value: 9.1
+                  unit: "%"
+                  source: rte-bilan-2025
+                  excerpt: Éolien (terrestre et en mer) 49,6 TWh / 9,1 %
+                  page: "22"
+                  latestAvailable: true
+                - value: 6
+                  unit: "%"
+                  source: rte-bilan-2025
+                  excerpt: Solaire 32,9 TWh / 6,0 %
+                  page: "22"
+                  latestAvailable: true
+                - value: 2
+                  unit: "%"
+                  source: rte-bilan-2025
+                  excerpt: Thermique renouvelable et déchets 10,9 TWh 2,0 %
+                  page: "22"
+                  latestAvailable: true
+              round: 0
+        - object: centrale-gaz
+          label: Gaz, fioul et charbon
+          value:
+            value: 3
+            unit: "%"
+            computed:
+              op: reste
+              terms:
+                - value: 68.1
+                  unit: "%"
+                  source: rte-bilan-2025
+                  excerpt: Nucléaire 373,0 TWh / 68,1 %
+                  page: "22"
+                  latestAvailable: true
+                - value: 11.4
+                  unit: "%"
+                  source: rte-bilan-2025
+                  excerpt: Hydraulique 62,4 TWh / 11,4 %
+                  page: "22"
+                  latestAvailable: true
+                - value: 9.1
+                  unit: "%"
+                  source: rte-bilan-2025
+                  excerpt: Éolien (terrestre et en mer) 49,6 TWh / 9,1 %
+                  page: "22"
+                  latestAvailable: true
+                - value: 6
+                  unit: "%"
+                  source: rte-bilan-2025
+                  excerpt: Solaire 32,9 TWh / 6,0 %
+                  page: "22"
+                  latestAvailable: true
+                - value: 2
+                  unit: "%"
+                  source: rte-bilan-2025
+                  excerpt: Thermique renouvelable et déchets 10,9 TWh 2,0 %
+                  page: "22"
+                  latestAvailable: true
+              round: 0
+      arrival:
+        object: ville
+        label: Électricité produite
+        value:
+          value: 547.5
+          unit: TWh
+          source: rte-bilan-2025
+          excerpt: "Production totale : 547,5 TWh"
+          page: "22"
+          latestAvailable: true
+  scope: France métropolitaine
+  year: 2025
+  openOptions:
+    question: Comment sa part pourrait-elle baisser ?
+    options:
+      - object: renouvelables
+        label: Plus de renouvelables
+      - object: centrale-gaz
+        label: Plus de gaz
+      - object: ampoule
+        label: Moins de consommation
+      - object: centrale-nucleaire
+        label: Moins de réacteurs
+  textEquivalent: En 2025, 68 % de l'électricité produite en France métropolitaine vient du nucléaire, 29 % des énergies renouvelables et des déchets, et 3 % du gaz, du fioul et du charbon.
+disagree:
+  text: Garder une électricité produite en France et qui émet peu de gaz à effet de serre, sans revenir aux énergies fossiles.
+  sources:
+    - source: voix-ppe3
+      excerpt: politique de transition qui a fait passer la réduction de la part du nucléaire avant le climat, l'environnement, la solidarité, la résilience et bien sûr la souveraineté
+    - source: fo-verrou-50
+      excerpt: garantir la souveraineté électrique du pays et garantir une transition décarbonée
+    - source: cgt-energie-climat
+      excerpt: éviter une hausse des émissions dues à l'augmentation des combustibles fossiles, en appoint de la croissance des énergies renouvelables intermittentes
+agree:
+  text: Réduire le risque d'accident et les déchets radioactifs, et miser sur les énergies renouvelables plutôt que sur de nouveaux réacteurs coûteux.
+  sources:
+    - source: sdn-ppe3
+      excerpt: abolition du risque d'accident de fonctionnement, arrêt de production de déchets et d'effluents radioactifs, chimiques et thermiques
+    - source: negawatt-6e
+      excerpt: se passer des nouveaux réacteurs, trop incertains et trop chers, est l'option la plus sûre
+    - source: fne-ppe3
+      page: "5"
+      excerpt: l'impact de ces choix coûteux
+open: Le niveau visé, le rythme, et si des réacteurs fermeraient.
+skipReminder: true
+agreed:
+  - text: La loi ne fixe plus d'objectif de baisse. Celui de 50 % d'électricité nucléaire en 2035 a été supprimé en 2023.
+    source: sfec-2023
+    excerpt: abrogé l'objectif d'atteindre une part du nucléaire au sein du mix électrique de 50 % à l'horizon 2035
+    page: "52"
+  - text: Le programme de l'État publié en février 2026 abandonne les fermetures de réacteurs prévues auparavant et confirme le lancement de six nouveaux réacteurs.
+    source: senat-debat-ppe3
+    excerpt: la PPE 3 acte l'abandon des projets de fermeture de réacteurs, tout en confirmant le lancement de six nouveaux EPR 2
+  - text: Sur tout leur cycle de vie, le nucléaire et les énergies renouvelables émettent beaucoup moins de gaz à effet de serre que le gaz ou le charbon.
+    source: rte-emissions-2024
+    excerpt: 16 gCO2eq/kWh pour l'éolien terrestre, 17 gCO2eq/kWh l'éolien en mer, 43 gCO2eq/kWh pour le solaire photovoltaïque, 7 gCO2eq/kWh pour le nucléaire, 6 gCO2eq/kWh pour l'hydraulique
+debated: []
+checklist:
+  both-would-sign: true
+  goal-not-fact: true
+  same-care: true
+  no-added-condition: true
+  figures-in-context: true
+  fair-period: true
+  no-name-no-poll: true
+  both-if-contested: true
+reviews:
+  - role: neutralite
+    by: adrien
+    at: 2026-12-30
+    verdict: acceptee
+  - role: partisan
+    by: relecture-partisan
+    at: 2026-12-30
+    verdict: acceptee
+  - role: opposant
+    by: relecture-opposant
+    at: 2026-12-30
+    verdict: acceptee
+  - role: exterieure
+    by: relecture-exterieure
+    at: 2027-01-01
+    verdict: acceptee

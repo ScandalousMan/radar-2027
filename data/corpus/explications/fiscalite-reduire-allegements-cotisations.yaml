@@ -1,0 +1,163 @@
+question: fiscalite-reduire-allegements-cotisations
+statement: Les allègements de cotisations sociales accordés aux employeurs sur les salaires doivent être réduits.
+pilot: true
+status: draft
+author: claude
+checkedAt: 2027-01-01
+sources:
+  - id: sp-rgdu
+    title: Réduction générale dégressive unique de cotisations patronales
+    publisher: Entreprendre.Service-Public.gouv.fr
+    url: https://entreprendre.service-public.gouv.fr/vosdroits/F24542
+    publishedAt: "2026"
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:97b7a7083160816d490e2ff0cf8615bbdfc2668cc2efdae1f0d010ead86d03e0
+  - id: cour-ralfss-2025
+    title: Maîtriser la dynamique des allègements généraux de cotisations sociales (rapport sur la sécurité sociale 2025)
+    publisher: Cour des comptes
+    url: https://www.ccomptes.fr/sites/default/files/2025-05/20250526-RALFSS-2025-Maitriser-dynamique-allegements-generaux-de-cotisations-sociales.pdf
+    publishedAt: 2025-05-26
+    accessedAt: 2026-12-29
+    kind: institution
+    hash: sha256:3bcf4a33a25087dda31c5fe3aa09213e4869c91e5d59563db45fb14fbe91591e
+  - id: cour-contribution-2026
+    title: "Entités et politiques publiques : contribution au rétablissement des finances publiques"
+    publisher: Cour des comptes
+    url: https://www.ccomptes.fr/sites/default/files/2026-11/20261109-Contribution-retablissement-finances-publiques.pdf
+    publishedAt: 2026-11-09
+    accessedAt: 2026-12-29
+    kind: institution
+    hash: sha256:e9832f150e32ae35c784fd2e378618327092aa7fbbae853f813c05347a0899a9
+  - id: ccss-oct-2026
+    title: Rapport d'octobre 2026
+    publisher: Commission des comptes de la sécurité sociale
+    url: https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS-octobre-2026_assemble_VDEF.pdf
+    publishedAt: 2026-10
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:172377e9c65ab9050576fef4937d781bd00b1ea7e1942bd72085ec624aadef51
+  - id: medef-cpme-u2p-2025
+    title: "Déclaration commune Medef, CPME, U2P : Ne jouons pas avec l'emploi et les salaires"
+    publisher: MEDEF, CPME, U2P
+    url: https://www.medef.com/communique-de-presse/article/declaration-commune-medef-cpme-u2p-ne-jouons-pas-avec-lemploi-et-les-salaires
+    publishedAt: 2025-12-08
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:820bbc5a6484966a756213fefca82dbe60dd0560533abc9b4855def8b2f82428
+  - id: patronat-2027
+    title: En augmentant le coût du travail, le gouvernement menace les augmentations de salaire
+    publisher: MEDEF, CPME, U2P (site de l'U2P)
+    url: https://u2p-france.fr/articles/en-augmentant-le-cout-du-travail-le-gouvernement-menace-les-augmentations-de-salaire
+    publishedAt: 2026-10-23
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:ae6eed6bc3855cf10b7f096a2bbf8046052dc63e7169db01831e1d46c3a8f915
+  - id: cgt-note-164
+    title: Comment sortir des dispositifs d'exonérations de cotisations sociales ? (Note éco n° 164)
+    publisher: CGT
+    url: https://analyses-propositions.cgt.fr/sites/analyses-propositions.cgt.fr/files/2024-12/2024-12_Note-Eco_164-Comment%20sortir%20des%20dispositifs%20d%27exon%C3%A9rations%20de%20cotisations%20sociales.pdf
+    publishedAt: 2024-12
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:56b47d43c03b1b139fa5fe4762a28299b6294f2d564de4f4d3944f73bc362f9a
+  - id: fo-fiche-paye
+    title: "Frédéric Souillot : « Au menu de la conférence sociale : le salaire de l'entrée au dessert ! »"
+    publisher: Force Ouvrière
+    url: https://www.force-ouvriere.fr/frederic-souillot-au-menu-de-la-conference-sociale-le-salaire-de?lang=fr
+    publishedAt: 2023-09-23
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:6eb0b82e4facb0ce5b226c8adea75d472dacf14a5a580a331f7674ed858cf572
+infographic:
+  title: Comment fonctionnent les allègements de cotisations
+  scenes:
+    - form: mecanisme
+      steps:
+        - object: commerce
+          text: Les employeurs paient moins de cotisations, surtout pour les salariés au Smic. Plus le salaire monte, plus cet avantage diminue
+        - object: protection-sociale
+          text: en moins en 2025 pour payer les retraites, les soins, les allocations familiales et le chômage
+          value:
+            value: 77.6
+            unit: milliards d'euros
+            source: ccss-oct-2026
+            excerpt: En 2025, les AG ont diminué de -2,5% pour s'élever à 77,6 Md€ sur le champ des régimes obligatoires de base de sécurité sociale, de l'UNEDIC, de l'AGIRC-ARRCO et du FNAL
+            page: "68"
+            latestAvailable: true
+        - object: etat
+          text: L'État verse une part de la TVA pour remplacer cet argent. Est-ce assez ? Non selon la Cour des comptes, oui selon la direction du Budget
+  scope: France, sécurité sociale, chômage, retraites complémentaires et logement
+  year: 2025
+  textEquivalent: Les employeurs paient moins de cotisations, surtout pour les salariés au Smic. Plus le salaire monte, plus cet avantage diminue. Cela fait 77,6 milliards d'euros en moins en 2025 pour payer les retraites, les soins, les allocations familiales et le chômage. L'État verse une part de la TVA pour remplacer cet argent. Est-ce assez ? Non selon la Cour des comptes, oui selon la direction du Budget.
+disagree:
+  text: Éviter que le travail coûte plus cher aux entreprises, pour préserver les embauches, l'investissement et les hausses de salaire.
+  sources:
+    - source: medef-cpme-u2p-2025
+      excerpt: si on augmente le coût du travail, on embauche moins, on investit moins, on augmente moins les salaires.
+    - source: patronat-2027
+      excerpt: des mesures qui risquent de freiner les revalorisations salariales et de fragiliser l'emploi.
+agree:
+  text: Redonner de l'argent à la Sécurité sociale, et ne plus donner aux employeurs un intérêt à garder des salaires proches du Smic.
+  sources:
+    - source: fo-fiche-paye
+      excerpt: la fin des exonérations de cotisations patronales, qui creusent le déficit de la Sécurité sociale
+    - source: cgt-note-164
+      excerpt: la concentration des exonérations entre 1 et 1,6 Smic incite les employeur·ses à ne pas augmenter les salaires
+open: Le montant de la baisse, les salaires concernés et l'usage de l'argent récupéré.
+skipReminder: true
+agreed:
+  - text: Au départ, ces allègements devaient favoriser l'emploi des salariés les moins qualifiés.
+    source: cour-ralfss-2025
+    excerpt: ces allègements ont d'abord été concentrés sur les bas salaires afin de favoriser l'emploi des salariés les moins qualifiés
+  - text: Au 1er janvier 2026, une réduction unique s'applique aux salaires inférieurs à 3 fois le Smic. Elle est la plus forte au Smic.
+    source: sp-rgdu
+    excerpt: Elle s'applique aux rémunérations inférieures à 3 fois la valeur du Smic
+    value: 3
+    unit: fois le Smic
+    scope: France, salariés du privé
+    year: 2026
+    latestAvailable: true
+debated:
+  - text: "Selon la Cour des comptes, l'État ne remplace pas tout : il manquait environ 5,5 milliards d'euros à la Sécurité sociale en 2024."
+    source: cour-ralfss-2025
+    excerpt: De 2019 à 2024, la perte annuelle estimée est passée de 2,4 Md€ à 5,5 Md€.
+  - text: La direction du Budget compte autrement, sur une période plus longue, et conclut qu'il ne manque rien.
+    source: cour-ralfss-2025
+    excerpt: conclut à l'absence de sous- compensation
+  - text: En 2026, selon les études citées par la Cour des comptes, l'effet de ces allègements sur l'emploi est devenu plus limité et ils freinent des hausses de salaire.
+    source: cour-contribution-2026
+    excerpt: les effets des allègements généraux sur l'emploi apparaissent désormais plus limités et qu'ils contribuent parallèlement à des effets de " trappes à bas salaires "
+  - text: La même Cour estime que ne pas relever ces allègements en 2027 quand le Smic augmente rapporterait 2,5 milliards d'euros nets, mais pourrait coûter environ 20 000 emplois en quatre ans.
+    source: cour-contribution-2026
+    excerpt: Cet effet pourrait représenter de l'ordre de 20 000 emplois à horizon N+4 selon le modèle macroéconométrique Mésange.
+  - text: En 2025, la Cour relevait un effet positif de ces allègements sur l'emploi au niveau du Smic, plus incertain dans les études récentes.
+    source: cour-ralfss-2025
+    excerpt: Les travaux concluent à un effet positif sur l'emploi au niveau du Smic, plus significatif dans la première phase des années 1990. Les évaluations récentes sont plus incertaines
+    page: "16"
+  - text: "En 2025, la Cour nuançait l'effet sur les salaires : les salariés ne sont pas plus nombreux juste sous le salaire où un allègement s'arrête."
+    source: cour-ralfss-2025
+    excerpt: Ce risque de " trappe à bas salaires " est toutefois à nuancer. Il n'est pas constaté de concentration dans la distribution des salariés ou de la masse salariale au seuil des plafonds d'éligibilité
+    page: "16"
+checklist:
+  both-would-sign: true
+  goal-not-fact: true
+  same-care: true
+  no-added-condition: true
+  figures-in-context: true
+  fair-period: true
+  no-name-no-poll: true
+  both-if-contested: true
+reviews:
+  - role: neutralite
+    by: adrien
+    at: 2027-01-01
+    verdict: acceptee
+  - role: partisan
+    by: relecture-partisan
+    at: 2027-01-01
+    verdict: acceptee
+  - role: opposant
+    by: relecture-opposant
+    at: 2027-01-01
+    verdict: acceptee

@@ -11,3 +11,13 @@
 - id: claude
   github: ScandalousMan
   displayName: Claude (rédaction assistée par IA, à relire par un humain)
+# Relecteurs des explications « En savoir plus » (spec 018, R6). Aucun nom de personne : le dépôt est public.
+- id: relecture-partisan
+  github: ScandalousMan
+  displayName: Relecture « partisan » (agent qui n'a pas rédigé l'explication)
+- id: relecture-opposant
+  github: ScandalousMan
+  displayName: Relecture « opposant » (agent qui n'a pas rédigé l'explication)
+- id: relecture-exterieure
+  github: ScandalousMan
+  displayName: Relecture extérieure (personne extérieure au projet)

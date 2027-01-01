@@ -1,0 +1,151 @@
+question: agriculture-pesticides-moitie-2030
+statement: L'usage des pesticides de synthèse doit être réduit de moitié d'ici 2030.
+pilot: true
+status: draft
+author: claude
+checkedAt: 2026-12-30
+sources:
+  - id: dp-ecophyto-2030
+    title: Stratégie Écophyto 2030 - Dossier de presse
+    publisher: Ministère de l'Agriculture
+    url: https://agriculture.gouv.fr/telecharger/143175
+    publishedAt: 2024-05-06
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:07a86f40463bf8c6b3963deacbd247794cff421e4f9bd47b7b273c848e1dd7ca
+  - id: indicateurs-ecophyto
+    title: Les indicateurs de suivi de la stratégie Écophyto 2030
+    publisher: Ministère de l'Agriculture
+    url: https://agriculture.gouv.fr/les-indicateurs-de-suivi-de-la-strategie-ecophyto-2030
+    publishedAt: 2026-09-09
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:6d0023b4b917cc75f50467b70ebe5a76ff62c549fbe99cd57dc492ccf8f53523
+  - id: cos-ecophyto-2026
+    title: "Stratégie Ecophyto 2030 : le Gouvernement partage un bilan à 2 ans en Comité d'orientation stratégique et de suivi"
+    publisher: Ministère de l'Agriculture
+    url: https://agriculture.gouv.fr/strategie-ecophyto-2030-le-gouvernement-partage-un-bilan-a-2-ans-en-comite-dorientation-strategique
+    publishedAt: 2026-09
+    accessedAt: 2026-12-29
+    kind: officielle
+    hash: sha256:d50dd51ba1652dafdbd86fbcbafdb3069ba688434f9ef6ec09738d0ee499cc84
+  - id: cr-ecophyto
+    title: Une nouvelle stratégie Ecophyto déconnectée de la réalité
+    publisher: Coordination Rurale
+    url: https://www.coordinationrurale.fr/les-sections-actualites/fruits-et-legumes/une-nouvelle-strategie-ecophyto-deconnectee-de-la-realite/
+    publishedAt: 2024-05-31
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:f4ceba08d768af6a4e17c5b2ffcbef0e11a90f39331317ebc436106416338cda
+  - id: fnsea-ja-sur
+    title: "Deux projets de règlements européens sur la protection de la Nature : attention à l'élaboration de trajectoires insoutenables !"
+    publisher: FNSEA et Jeunes Agriculteurs
+    url: https://www.fnsea.fr/communiques-de-presse/deux-projets-de-reglements-europeens-sur-la-protection-de-la-nature-attention-a-lelaboration-de-trajectoires-insoutenables/
+    publishedAt: 2022-06-22
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:502f7cb72b9e1bea5353afde07a57c39ab39b7078eba7f3d3d296cbcb7fbe682
+  - id: cgb-sur
+    title: SUR, PSN, HVE… L'écologie jusqu'à la lie ?
+    publisher: CGB, Confédération générale des planteurs de betteraves
+    url: https://cgb-france.fr/tribune/sur-psn-hve-lecologie-jusqua-la-lie/
+    publishedAt: 2022-07-19
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:2b1b41ad42174617d657c7cb31782b449c4839a2bbadf2d7fbb4738d94310b88
+  - id: gf-nodu-2026
+    title: "NODU 2019-2024 : analyse de l'évolution de l'usage"
+    publisher: Générations Futures
+    url: https://www.generations-futures.fr/wp-content/uploads/2026/06/rapport-nodu-2024-vf.pdf
+    publishedAt: 2026-06
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:50fdfa874c58a2fd6cbce34e812696b60df27b43831ea75da0106e4afcb2dcd8
+  - id: fne-ecophyto
+    title: "Pesticides : pistes pour sortir de la spirale de l'échec"
+    publisher: France Nature Environnement
+    url: https://fne.asso.fr/actualites/pesticides-pistes-pour-sortir-de-la-spirale-de-l-echec
+    publishedAt: 2023-10-30
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:d7e53ee98f96b15f116e7adcdd700643e816ba5cc2cce2a7b23d45a811587821
+  - id: fnh-reduction
+    title: "Réduction des pesticides : la France a encore un rôle à jouer !"
+    publisher: Fondation pour la Nature et l'Homme
+    url: https://www.fnh.org/reduction-des-pesticides-france/
+    publishedAt: 2023-11-30
+    accessedAt: 2026-12-29
+    kind: defenseurs
+    hash: sha256:0c19e6fe0017d99734c56f95bf7e7b09d3615ae5275589c4dc693e69d91b3ca8
+situation:
+  text: Un plan de l'État vise déjà cette baisse d'ici 2030, par rapport à 2011-2013, en mesurant ensemble usage et risques.
+  source: dp-ecophyto-2030
+  excerpt: L'objectif national de la Stratégie Écophyto 2030 est une diminution de moitié en 2030 de l'utilisa- tion et des risques globaux de produits phytopharmaceutiques par rapport à la moyenne triennale 2011-2013
+  page: "12"
+disagree:
+  text: Ne pas perdre de récoltes face aux maladies et aux insectes, tant qu'il n'existe pas de solution aussi efficace et abordable.
+  sources:
+    - source: cr-ecophyto
+      excerpt: il est indispensable que les alternatives trouvées soient autant efficaces que ce qui est supprimé et supportable financièrement pour les agriculteurs.
+    - source: fnsea-ja-sur
+      excerpt: des objectifs juridiquement contraignants qui risqueraient de conduire les productions agricoles dans des impasses ou réduisant le potentiel de production alimentaire
+    - source: cgb-sur
+      excerpt: c'est surtout par l'absence de capacité à protéger nos cultures que cette crise alimentaire interviendra
+agree:
+  text: Protéger la santé, l'eau et la nature, et obtenir un résultat après des plans jugés inefficaces.
+  sources:
+    - source: fne-ecophyto
+      excerpt: 50% de réduction de l'usage des pesticides, progression de l'agriculture biologique, obligation de résultats
+    - source: gf-nodu-2026
+      excerpt: protéger les ressources naturelles et la santé de la population tout en assurant des prix rémunérateurs aux agriculteurs
+    - source: fnh-reduction
+      excerpt: un plan ambitieux de réduction des pesticides en France, avec des moyens financiers à la hauteur pour accompagner les agriculteurs
+open: L'année de départ, la façon de mesurer et les aides aux agriculteurs.
+skipReminder: true
+agreed: []
+debated:
+  - text: L'indicateur retenu par le plan, qui compte les ventes selon leur danger, a baissé de 47 % entre 2011-2013 et 2024.
+    source: cos-ecophyto-2026
+    excerpt: l'indicateur de risque harmonisé européen HRI1, s'établit à 53 pour l'année 2024, en baisse de 47 % par rapport à la période de référence (2011-2013)
+    value: 47
+    unit: "%"
+    scope: France, ventes pondérées par le danger
+    year: 2024
+    latestAvailable: true
+  - text: Un autre indicateur du ministère, qui compte les traitements, a augmenté de 2009 à 2014, puis baissé d'environ 10 % entre 2014-2017 et les années 2020.
+    source: indicateurs-ecophyto
+    excerpt: l'indicateur a atteint un plateau légèrement supérieur à 100 millions d'hectares entre 2014 et 2017, pour retomber depuis 2020 aux alentours de 92 millions d'hectares, soit une baisse d'environ 10%.
+    value: 10
+    unit: "%"
+    scope: France, usages agricoles
+    year: 2024
+    latestAvailable: true
+  - text: Les deux indicateurs ont augmenté entre 2023 et 2024.
+    source: indicateurs-ecophyto
+    excerpt: La hausse du NODU entre 2023 et 2024
+checklist:
+  both-would-sign: true
+  goal-not-fact: true
+  same-care: true
+  no-added-condition: true
+  figures-in-context: true
+  fair-period: true
+  no-name-no-poll: true
+  both-if-contested: true
+reviews:
+  - role: neutralite
+    by: adrien
+    at: 2026-12-30
+    verdict: acceptee
+  - role: partisan
+    by: relecture-partisan
+    at: 2026-12-30
+    verdict: acceptee
+  - role: opposant
+    by: relecture-opposant
+    at: 2026-12-30
+    verdict: acceptee
+  - role: exterieure
+    by: relecture-exterieure
+    at: 2027-01-01
+    verdict: acceptee
