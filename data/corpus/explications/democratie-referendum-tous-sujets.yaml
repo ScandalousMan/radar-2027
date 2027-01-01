@@ -3,7 +3,7 @@ statement: Un référendum doit pouvoir porter sur n'importe quel sujet qui rel�
 pilot: true
 status: draft
 author: claude
-checkedAt: 2026-12-30
+checkedAt: 2027-01-01
 sources:
   - id: constitution-texte
     title: Texte intégral de la Constitution du 4 octobre 1958 en vigueur
@@ -62,16 +62,16 @@ sources:
     kind: defenseurs
     hash: sha256:221fcb3e2f54c8ac103b65275854886b29192954d0a4bb26567343ac33eac5f6
 situation:
-  text: Aujourd'hui, la défense, la justice, les libertés publiques, le droit pénal et le budget de l'État, par exemple, en sont exclus.
+  text: Aujourd'hui, la défense, la justice, les libertés et le budget de l'État, par exemple, en sont exclus.
   source: senat-2013-art11
   excerpt: le Gouvernement a choisi d'exclure les sujets touchant à la souveraineté comme la défense et la justice ou ce qu'il est convenu d'appeler les questions de société avec les libertés publiques, le droit pénal, ou encore les lois de finances
 disagree:
-  text: Garder au Parlement son rôle dans le vote des lois, et éviter qu'un président contourne l'État de droit par référendum.
+  text: Garder au Parlement son rôle dans le vote des lois, et éviter qu'un président utilise le référendum pour contourner les députés et sénateurs.
   sources:
     - source: schoettl-2023
       excerpt: le référendum législatif consiste à légiférer autrement que par la voie parlementaire, c'est-à-dire, qu'on le veuille ou non, à mettre le Parlement à l'écart. Mais ne faut-il pas plutôt respecter et revaloriser son rôle ?
     - source: grande-conversation-2023
-      excerpt: ouvrirait un espace considérable à un (futur) président cherchant à contourner le cadre de l'État de droit
+      excerpt: Le référendum ne doit plus être une arme que l'on dégaine pour s'imposer au Parlement ou pour le contourner.
     - source: senat-essentiel-571
       page: "5"
       excerpt: à faire de la voie référendaire un mode d'adoption des lois non plus dérogatoire, mais quasi concurrent de la voie parlementaire
@@ -86,14 +86,10 @@ agree:
     - source: senat-essentiel-571
       page: "4"
       excerpt: le champ d'application du référendum [est] trop restreint
-open: Qui le déclencherait, et les contrôles avant le vote.
+open: Qui le déclencherait, et qui vérifierait le texte avant le vote.
 skipReminder: true
 agreed:
-  - text: La liste des sujets possibles a été élargie deux fois depuis 1958.
-    source: senat-essentiel-571
-    excerpt: le champ du référendum de l'article 11 a été depuis élargi à deux reprises
-    page: "2"
-  - text: Un cinquième des parlementaires, soutenus par un dixième des électeurs, peuvent aussi demander un référendum sur ces sujets.
+  - text: Le président de la République décide d'un référendum, sur proposition du Gouvernement ou du Parlement. Un cinquième des parlementaires, soutenus par un dixième des électeurs, peuvent aussi en demander un.
     source: constitution-texte
     excerpt: Un référendum portant sur un objet mentionné au premier alinéa peut être organisé à l'initiative d'un cinquième des membres du Parlement, soutenue par un dixième des électeurs inscrits sur les listes électorales.
 debated: []
@@ -109,13 +105,13 @@ checklist:
 reviews:
   - role: neutralite
     by: adrien
-    at: 2026-12-30
+    at: 2027-01-01
     verdict: acceptee
   - role: partisan
     by: relecture-partisan
-    at: 2026-12-30
+    at: 2027-01-01
     verdict: acceptee
   - role: opposant
     by: relecture-opposant
-    at: 2026-12-30
+    at: 2027-01-01
     verdict: acceptee

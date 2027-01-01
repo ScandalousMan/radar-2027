@@ -3,7 +3,7 @@ statement: Les allègements de cotisations sociales accordés aux employeurs sur
 pilot: true
 status: draft
 author: claude
-checkedAt: 2026-12-30
+checkedAt: 2027-01-01
 sources:
   - id: sp-rgdu
     title: Réduction générale dégressive unique de cotisations patronales
@@ -53,14 +53,6 @@ sources:
     accessedAt: 2026-12-29
     kind: defenseurs
     hash: sha256:ae6eed6bc3855cf10b7f096a2bbf8046052dc63e7169db01831e1d46c3a8f915
-  - id: capeb-gel-2026
-    title: "Gel des exonérations de cotisations patronales : nous nous opposons fermement à la remise en cause des allégements de charges patronales"
-    publisher: CAPEB (artisans du bâtiment)
-    url: https://www.capeb.fr/actualites/gel-des-exonerations-de-cotisations-patronales-nous-nous-opposons-fermement-a-la-remise-en-cause-des-allegements-de-charges-patronales
-    publishedAt: 2026-05
-    accessedAt: 2026-12-29
-    kind: defenseurs
-    hash: sha256:b1160aeaa3750d221c02133837e6be96afb018ce79ae304064bb89e69dfeb751
   - id: cgt-note-164
     title: Comment sortir des dispositifs d'exonérations de cotisations sociales ? (Note éco n° 164)
     publisher: CGT
@@ -69,14 +61,6 @@ sources:
     accessedAt: 2026-12-29
     kind: defenseurs
     hash: sha256:56b47d43c03b1b139fa5fe4762a28299b6294f2d564de4f4d3944f73bc362f9a
-  - id: cgt-smic-2026
-    title: Contribution CGT au rapport 2026 du groupe d'experts du SMIC
-    publisher: CGT
-    url: https://www.cgt.fr/sites/default/files/2026-11/Contribution%20CGT%20Rapport%202026%20Groupe%20d%E2%80%99experts%20SMIC.pdf
-    publishedAt: 2026-11-17
-    accessedAt: 2026-12-29
-    kind: defenseurs
-    hash: sha256:63fdee738e46266a9f7848c90eb7d317b941bfaee847e41fee4309f3d3add18c
   - id: fo-fiche-paye
     title: "Frédéric Souillot : « Au menu de la conférence sociale : le salaire de l'entrée au dessert ! »"
     publisher: Force Ouvrière
@@ -91,9 +75,9 @@ infographic:
     - form: mecanisme
       steps:
         - object: commerce
-          text: Les employeurs paient moins de cotisations sur une partie des salaires
+          text: Les employeurs paient moins de cotisations, surtout pour les salariés au Smic. Plus le salaire monte, plus cet avantage diminue
         - object: protection-sociale
-          text: de cotisations en moins pour la protection sociale en 2025
+          text: en moins en 2025 pour payer les retraites, les soins, les allocations familiales et le chômage
           value:
             value: 77.6
             unit: milliards d'euros
@@ -102,10 +86,10 @@ infographic:
             page: "68"
             latestAvailable: true
         - object: etat
-          text: L'État verse de l'argent public, dont une part de la TVA, pour compenser en grande partie
+          text: L'État verse une part de la TVA pour remplacer cet argent. Est-ce assez ? Non selon la Cour des comptes, oui selon la direction du Budget
   scope: France, sécurité sociale, chômage, retraites complémentaires et logement
   year: 2025
-  textEquivalent: Les employeurs paient moins de cotisations sur une partie des salaires. Cela fait 77,6 milliards d'euros de cotisations en moins pour la protection sociale en 2025. L'État verse de l'argent public, dont une part de la TVA, pour compenser en grande partie.
+  textEquivalent: Les employeurs paient moins de cotisations, surtout pour les salariés au Smic. Plus le salaire monte, plus cet avantage diminue. Cela fait 77,6 milliards d'euros en moins en 2025 pour payer les retraites, les soins, les allocations familiales et le chômage. L'État verse une part de la TVA pour remplacer cet argent. Est-ce assez ? Non selon la Cour des comptes, oui selon la direction du Budget.
 disagree:
   text: Éviter que le travail coûte plus cher aux entreprises, pour préserver les embauches, l'investissement et les hausses de salaire.
   sources:
@@ -113,20 +97,19 @@ disagree:
       excerpt: si on augmente le coût du travail, on embauche moins, on investit moins, on augmente moins les salaires.
     - source: patronat-2027
       excerpt: des mesures qui risquent de freiner les revalorisations salariales et de fragiliser l'emploi.
-    - source: capeb-gel-2026
-      excerpt: frein à l'embauche, recul de l'investissement, accélération des défaillances d'entreprises
 agree:
-  text: Rendre ces recettes à la Sécurité sociale et ne plus encourager les employeurs à garder des salaires proches du Smic.
+  text: Redonner de l'argent à la Sécurité sociale, et ne plus donner aux employeurs un intérêt à garder des salaires proches du Smic.
   sources:
     - source: fo-fiche-paye
       excerpt: la fin des exonérations de cotisations patronales, qui creusent le déficit de la Sécurité sociale
     - source: cgt-note-164
       excerpt: la concentration des exonérations entre 1 et 1,6 Smic incite les employeur·ses à ne pas augmenter les salaires
-    - source: cgt-smic-2026
-      excerpt: l'existence du système pervers des exonérations de cotisations dont la CGT réclame la suppression
 open: Le montant de la baisse, les salaires concernés et l'usage de l'argent récupéré.
 skipReminder: true
 agreed:
+  - text: Au départ, ces allègements devaient favoriser l'emploi des salariés les moins qualifiés.
+    source: cour-ralfss-2025
+    excerpt: ces allègements ont d'abord été concentrés sur les bas salaires afin de favoriser l'emploi des salariés les moins qualifiés
   - text: Au 1er janvier 2026, une réduction unique s'applique aux salaires inférieurs à 3 fois le Smic. Elle est la plus forte au Smic.
     source: sp-rgdu
     excerpt: Elle s'applique aux rémunérations inférieures à 3 fois la valeur du Smic
@@ -135,22 +118,24 @@ agreed:
     scope: France, salariés du privé
     year: 2026
     latestAvailable: true
-  - text: La perte de recettes est en principe compensée par l'État. Pour l'assurance maladie, la Cour des comptes juge cette compensation incomplète.
-    source: cour-ralfss-2025
-    excerpt: Ceci explique que la sous-compensation initiale s'est amplifiée pour atteindre 3,9 Md€ en 2024.
-    page: "21"
 debated:
+  - text: "Selon la Cour des comptes, l'État ne remplace pas tout : il manquait environ 5,5 milliards d'euros à la Sécurité sociale en 2024."
+    source: cour-ralfss-2025
+    excerpt: De 2019 à 2024, la perte annuelle estimée est passée de 2,4 Md€ à 5,5 Md€.
+  - text: La direction du Budget compte autrement, sur une période plus longue, et conclut qu'il ne manque rien.
+    source: cour-ralfss-2025
+    excerpt: conclut à l'absence de sous- compensation
   - text: En 2026, selon les études citées par la Cour des comptes, l'effet de ces allègements sur l'emploi est devenu plus limité et ils freinent des hausses de salaire.
     source: cour-contribution-2026
     excerpt: les effets des allègements généraux sur l'emploi apparaissent désormais plus limités et qu'ils contribuent parallèlement à des effets de " trappes à bas salaires "
-  - text: La même Cour estime que geler leur barème en 2027 rapporterait 2,5 milliards d'euros nets, mais pourrait coûter environ 20 000 emplois en quatre ans.
+  - text: La même Cour estime que ne pas relever ces allègements en 2027 quand le Smic augmente rapporterait 2,5 milliards d'euros nets, mais pourrait coûter environ 20 000 emplois en quatre ans.
     source: cour-contribution-2026
     excerpt: Cet effet pourrait représenter de l'ordre de 20 000 emplois à horizon N+4 selon le modèle macroéconométrique Mésange.
   - text: En 2025, la Cour relevait un effet positif de ces allègements sur l'emploi au niveau du Smic, plus incertain dans les études récentes.
     source: cour-ralfss-2025
     excerpt: Les travaux concluent à un effet positif sur l'emploi au niveau du Smic, plus significatif dans la première phase des années 1990. Les évaluations récentes sont plus incertaines
     page: "16"
-  - text: "En 2025, la Cour nuançait l'effet sur les salaires : les salariés ne sont pas plus nombreux juste sous les limites de salaire."
+  - text: "En 2025, la Cour nuançait l'effet sur les salaires : les salariés ne sont pas plus nombreux juste sous le salaire où un allègement s'arrête."
     source: cour-ralfss-2025
     excerpt: Ce risque de " trappe à bas salaires " est toutefois à nuancer. Il n'est pas constaté de concentration dans la distribution des salariés ou de la masse salariale au seuil des plafonds d'éligibilité
     page: "16"
@@ -166,13 +151,13 @@ checklist:
 reviews:
   - role: neutralite
     by: adrien
-    at: 2026-12-30
+    at: 2027-01-01
     verdict: acceptee
   - role: partisan
     by: relecture-partisan
-    at: 2026-12-30
+    at: 2027-01-01
     verdict: acceptee
   - role: opposant
     by: relecture-opposant
-    at: 2026-12-30
+    at: 2027-01-01
     verdict: acceptee

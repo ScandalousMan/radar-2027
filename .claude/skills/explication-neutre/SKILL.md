@@ -44,6 +44,8 @@ Tout vient du dossier de sources. Un chiffre de mémoire, même juste, ne peut p
 5. **Points ouverts** : ce que l'énoncé ne dit pas (date, public, montant, exceptions). Le signaler sans le compléter. `skipReminder: true` si la réponse peut en dépendre.
 6. **Chiffres** : se demander ce que le lecteur conclura du chiffre seul. S'il faut un second chiffre pour ne pas se tromper, donner les deux ou aucun. Chaque chiffre a son extrait, sa page, son unité, son périmètre et son année.
 7. **Faits débattus** : si deux sources sérieuses se contredisent, donner les deux sous « Voir les sources » ou n'en donner aucune.
+8. **Mots simples** : une explication ne s'appuie jamais sur une notion aussi difficile que le sujet (« État de droit », « souplesse budgétaire »). Dire ce qui se passe concrètement : qui paie, qui reçoit, à quoi sert l'argent. Chaque avis doit se comprendre seul : si son lien avec la question demande une étape, écrire cette étape.
+9. **Impression d'ensemble** : relire l'énoncé, la situation et un seul avis à la suite. Si l'image qui reste est caricaturale (un État qui taxe des entreprises à peine viables, par exemple), corriger, même si chaque phrase est exacte.
 
 Limites : 80 mots en tout, 25 par avis, le plus long au plus 1,4 fois le plus court. Le rappel de passer la question compte pour 10 mots. Aucun candidat, parti, sondage ni qualificatif d'ampleur, y compris dans le titre d'une source. Un terme du glossaire n'est pas redéfini.
 

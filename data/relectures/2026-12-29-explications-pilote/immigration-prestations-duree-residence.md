@@ -119,3 +119,7 @@ source: "Service-Public.fr, fiches RSA, prime d'activité, AAH et Aspa"
 - Texte définitif de l'article 64 non lu (page de l'Assemblée vide) : contenu pris dans la saisine et l'exposé des motifs initial ; l'inclusion des aides au logement n'est pas confirmée sur le texte voté.
 - Entrée en vigueur prévue par décret, au plus tard le 1er juillet 2027 (texte déposé).
 - Aucun défenseur récent de cinq ans hors partis et candidats trouvé en dehors de l'iFRAP ; deux des trois documents « pour » défendent un an.
+
+## Mise à jour du 1er janvier 2027
+
+- `cc-2026` : [Décision n° 2026-918 DC du 30 décembre 2026](https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm), Conseil constitutionnel, empreinte `97a96e0cf30a`. Le délai d'un an est validé (§ 245 à 252) et s'étend aux aides au logement par renvoi (§ 244). Les deux premiers doutes sont levés.

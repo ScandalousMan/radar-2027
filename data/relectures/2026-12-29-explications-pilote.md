@@ -66,3 +66,27 @@ Aucun désaccord ne reste à trancher.
 - **Prestations** : l'avis « d'accord » n'a que deux documents, contre trois.
 - **Dépense publique** : la moyenne européenne est donnée sans réserve sur les différences entre pays, faute de document qui les prouve.
 - **Nucléaire** : la neutralité et l'opposant auraient retiré l'option « Moins de consommation », que le partisan demandait. Les trois acceptent le texte.
+
+## Retours de lecture du 1er janvier 2027
+
+Une lecture des 13 textes n'a relevé aucun problème de neutralité, sauf pour les impôts de production, jugés biaisés. Huit textes sont acceptés. Cinq manquaient de clarté et ont été réécrits. L'origine de ces retours reste à confirmer avant d'inscrire une relecture `exterieure`.
+
+| Question | Retour | Réponse |
+|---|---|---|
+| `democratie-referendum-tous-sujets` | « État de droit » est aussi difficile que le sujet | L'avis parle d'un président qui contourne les députés et sénateurs. La situation et les points ouverts sont simplifiés |
+| `fiscalite-reduire-allegements-cotisations` | Lien avec le Smic, rôle de l'État et usage de l'argent incompris | L'image dit que l'avantage diminue quand le salaire monte, ce que l'argent finance et ce que verse l'État. Le désaccord entre la Cour des comptes et la direction du Budget est ajouté |
+| `fiscalite-supprimer-impots-production` | Lien avec les entreprises aidées incompris, image d'un État qui taxe des entreprises fragiles | La situation dit sur quoi portent ces impôts. Les contreparties et « quand elles ne font pas de bénéfice » sont retirées des avis |
+| `immigration-prestations-duree-residence` | Tout ramener à cinq ans paraît trop composite | L'image et les points ouverts disent que la question ne précise pas si les durées plus longues baisseraient. L'énoncé lui-même n'est pas modifié |
+| `international-aide-developpement-0-7` | On ne sait pas ce qu'est cette aide, ni son rapport avec la France | La situation la définit. L'avis « d'accord » parle des crises qui touchent aussi la France |
+
+Décision 2026-918 DC du 30 décembre 2026, lue le 1er janvier 2027 : le délai d'un an pour les prestations familiales et les aides au logement est validé, avec une réserve. Le texte sur les prestations en tient compte. Pour la CVAE, aucune source trouvée n'annonce un changement de la date de 2030 ; le texte de la loi de finances pour 2027 n'a pas été lu.
+
+| Tour | Neutralité | Partisan | Opposant |
+|---|---|---|---|
+| 6, cinq textes | 3 acceptées, 2 à corriger | 5 acceptées | 2 acceptées, 3 à corriger |
+| 7, cinq textes | 5 acceptées | 4 acceptées, 1 à corriger | 5 acceptées |
+| 8, quatre textes retouchés | 4 acceptées | 4 acceptées | 4 acceptées |
+
+Pour rester sous la taille autorisée du fichier publié, quatre éléments secondaires sont retirés : les deux élargissements du référendum, la part de l'industrie dans les impôts de production et deux sources sur les allègements, une par avis.
+
+La règle des mots simples est ajoutée à la méthode `explication-neutre`.

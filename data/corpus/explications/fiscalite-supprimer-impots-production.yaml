@@ -3,7 +3,7 @@ statement: Les impôts de production payés par les entreprises doivent être su
 pilot: true
 status: draft
 author: claude
-checkedAt: 2026-12-30
+checkedAt: 2027-01-01
 sources:
   - id: cae-focus-2020
     title: Éclairages complémentaires sur les impôts sur la production (Focus n° 042)
@@ -78,7 +78,7 @@ sources:
     kind: officielle
     hash: sha256:2bf53cf6ce71f878b5878fa8418beb10d65eecbfdecc5acb22b9848bc4224ae8
 situation:
-  text: En 2024, ces impôts ont rapporté 96 milliards d'euros. L'un d'eux, la CVAE, doit déjà disparaître en 2030.
+  text: Ces impôts portent surtout sur les salaires et les locaux, pas sur les bénéfices. Ils ont rapporté 96 milliards d'euros en 2024.
   source: dgfip-stat-47
   excerpt: En 2024, 96 Md€ d'impôts de production ont été collectés.
   value: 96
@@ -87,19 +87,19 @@ situation:
   year: 2024
   latestAvailable: true
 disagree:
-  text: Garder les recettes des services publics, surtout locaux, et demander des contreparties aux entreprises aidées par l'argent public.
+  text: Garder l'argent des services publics, surtout locaux, et ne pas baisser les impôts d'entreprises qui peuvent les payer.
   sources:
     - source: amf-resolution-107
-      excerpt: l'Etat brise le lien fiscal qui unit les citoyens et les entreprises à leurs territoires
+      excerpt: les compensations fondent
     - source: cgt-memo-cvae
-      excerpt: Cette nouvelle aide aux entreprises vient en outre alourdir un fardeau déjà colossal pour les finances publiques, et notamment les finances publiques locales, premières bénéficiaires de la CVAE.
+      excerpt: Pour ce qui est des grandes entreprises, les résultats astronomiques publiés au premier semestre montrent bien qu'elles ne sont pas à court d'argent pour embaucher, augmenter les salaires ou investir.
     - source: solidaires-budget-2026
       excerpt: revenir sur la baisse des impôts de production
 agree:
-  text: Ne plus taxer les entreprises quand elles ne font pas de bénéfice, pour les aider à investir et à produire en France.
+  text: Réduire les coûts des entreprises en France, pour les aider à investir, à produire et à affronter la concurrence européenne.
   sources:
     - source: medef-strategie-depense
-      excerpt: Cet impôt de production continue de pénaliser directement l'activité des entreprises, en étant assis sur leur chiffre d'affaires et non sur leur rentabilité.
+      excerpt: Elle vise à réduire durablement le coût de production, à soutenir l'investissement et à renforcer l'attractivité du territoire.
     - source: meti-budget-2027
       excerpt: Les impôts de production pèsent 3,57 % du PIB en France contre 1,2 % pour la médiane européenne
     - source: senat-prelevements-entreprises
@@ -108,14 +108,14 @@ agree:
 open: Le calendrier et les recettes qui remplaceraient ces impôts.
 skipReminder: true
 agreed:
-  - text: La loi prévoit une baisse de la CVAE par étapes, puis sa fin le 1er janvier 2030.
+  - text: L'un de ces impôts, la CVAE, doit disparaître le 1er janvier 2030. La loi prévoit une baisse par étapes.
     source: dgcl-cvae
     excerpt: La CVAE sera définitivement supprimée au 1er janvier 2030 (loi n° 2025-127 du 14 février 2025 de finances pour 2025, art. 62).
-  - text: En 2018, les collectivités locales recevaient environ les deux tiers de ces impôts et la Sécurité sociale un quart. La CVAE va depuis 2023 au budget de l'État.
+  - text: En 2018, les communes, départements et régions recevaient environ les deux tiers de ces impôts et la Sécurité sociale un quart. La CVAE va depuis 2023 au budget de l'État.
     source: cae-focus-2020
     excerpt: "le secteur le plus gros bénéficiaire de ces impôts payés par les entreprises est celui des administrations locales : il reçoit de l'ordre des deux tiers du total. Vient ensuite le secteur des administrations de Sécurité sociale (25 %)"
     page: "7"
-  - text: En 2024, ces impôts représentent 4,4 % de la valeur ajoutée des entreprises.
+  - text: En 2024, ces impôts représentent 4,4 % de la valeur ajoutée des entreprises, c'est-à-dire de la richesse qu'elles créent.
     source: dgfip-stat-47
     excerpt: Ces impôts représentent ainsi en 2024 3,3 % du PIB en valeur et 4,4 % de la valeur ajoutée des entreprises
     value: 4.4
@@ -123,15 +123,7 @@ agreed:
     scope: France, hors banque, assurance et services publics
     year: 2024
     latestAvailable: true
-  - text: Dans l'industrie, ils représentent 4 % de la valeur ajoutée en 2024.
-    source: dgfip-stat-47
-    excerpt: BE Industrie 14,9 14,9 -0,3 4,2 4 -0,2
-    value: 4
-    unit: "% de la valeur ajoutée"
-    scope: France, industrie
-    year: 2024
-    latestAvailable: true
-  - text: Comparer les pays demande de la prudence. La Suède, par exemple, finance par ces impôts une partie de sa protection sociale. Hors protection sociale, la France est en tête des pays comparés en 2023, selon un rapport du Sénat.
+  - text: Comparer les pays demande de la prudence, car la Suède finance ainsi une partie de sa protection sociale. Sans cette part, la France est en tête des pays comparés en 2023, selon un rapport du Sénat.
     source: senat-prelevements-entreprises
     excerpt: ce qui réduit la lisibilité de la comparaison et place la France en tête, hors financement de la protection sociale
 debated: []
@@ -147,13 +139,13 @@ checklist:
 reviews:
   - role: neutralite
     by: adrien
-    at: 2026-12-30
+    at: 2027-01-01
     verdict: acceptee
   - role: partisan
     by: relecture-partisan
-    at: 2026-12-30
+    at: 2027-01-01
     verdict: acceptee
   - role: opposant
     by: relecture-opposant
-    at: 2026-12-30
+    at: 2027-01-01
     verdict: acceptee

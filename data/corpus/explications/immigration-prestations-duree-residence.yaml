@@ -3,7 +3,7 @@ statement: L'accès des étrangers aux prestations sociales non contributives do
 pilot: true
 status: draft
 author: claude
-checkedAt: 2026-12-30
+checkedAt: 2027-01-01
 sources:
   - id: sp-rsa
     title: RSA parent isolé
@@ -101,6 +101,14 @@ sources:
     accessedAt: 2026-12-29
     kind: defenseurs
     hash: sha256:d7551590296763ae7e2d2ee98f7a9002749a3321c7dc3af8549d624ec257a84c
+  - id: cc-2026
+    title: Décision n° 2026-918 DC du 30 décembre 2026
+    publisher: Conseil constitutionnel
+    url: https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm
+    publishedAt: 2026-12-30
+    accessedAt: 2027-01-01
+    kind: officielle
+    hash: sha256:97a96e0cf30a73dbe799edda491676744a663cf1271e1f4ae9d575bfe8e8ae79
 infographic:
   title: Quelle durée de séjour faut-il aujourd'hui pour y avoir droit ?
   scenes:
@@ -132,7 +140,7 @@ infographic:
             source: sp-aspa
             excerpt: Avoir de façon continue depuis au moins 10 ans un titre de séjour autorisant à travailler
             latestAvailable: true
-          effect: La durée est déjà plus longue.
+          effect: Elle est déjà plus longue. La question ne dit pas si elle baisserait.
       scale:
         max: 10
         unit: ans
@@ -146,16 +154,16 @@ infographic:
         - object: ville
           label: Aide au logement
           state: change
-          before: Aucune durée minimale
+          before: Aucune durée minimale, bientôt 1 an
           after: 5 ans
         - object: piece
           label: Allocations familiales
           state: change
-          before: Aucune durée minimale
+          before: Aucune durée minimale, bientôt 1 an pour certains
           after: 5 ans
   scope: France, étrangers hors Union européenne, cas général
   year: 2026
-  textEquivalent: La question propose 5 ans. Aujourd'hui, il faut 5 ans pour le RSA et la prime d'activité, 3 mois pour l'allocation aux adultes handicapés et 10 ans pour le minimum vieillesse. L'aide au logement et les allocations familiales ne demandent aucune durée minimale. Cette durée passerait à 5 ans si la mesure les concerne.
+  textEquivalent: La question propose 5 ans. Aujourd'hui, il faut 5 ans pour le RSA et la prime d'activité et 3 mois pour l'allocation aux adultes handicapés. Il faut 10 ans pour le minimum vieillesse, et la question ne dit pas si cette durée baisserait. L'aide au logement et les allocations familiales ne demandent aucune durée minimale, mais une loi prévoit bientôt 1 an, avec des exceptions. Cette durée passerait à 5 ans si la mesure les concerne.
 disagree:
   text: Aider selon leurs besoins toutes les personnes en situation régulière, sans aggraver la pauvreté des familles ni distinguer selon la nationalité.
   sources:
@@ -166,32 +174,34 @@ disagree:
     - source: cau-2023
       excerpt: un délai de carence de 5 ans de régularité du séjour sera imposé, au cours desquels une véritable préférence nationale est instaurée
 agree:
-  text: Réserver la solidarité nationale aux personnes installées durablement en France, plutôt que l'ouvrir dès l'arrivée, et maîtriser les dépenses sociales.
+  text: Réserver ces aides aux personnes installées durablement en France, plutôt que les ouvrir dès l'arrivée, et limiter les dépenses sociales.
   sources:
     - source: ifrap-2025
       excerpt: Pour une obligation de résidence de 4 à 5 ans afin de toucher des prestations sociales non contributives
     - source: senat-rapport-2027
       excerpt: À l'heure où des efforts financiers majeurs sont requis pour assurer la soutenabilité du modèle social français, il n'apparait pas incohérent de différer le versement des prestations familiales à certains publics nouvellement arrivés sur le territoire, qui n'ont pas encore contribué au financement d'une protection d'abord destinée aux personnes durablement établies sur le territoire
-open: Les aides concernées, et les exceptions, par exemple pour les réfugiés ou les personnes qui travaillent.
+open: Les aides concernées, les exceptions, par exemple pour les réfugiés, et si les durées déjà plus longues resteraient en place.
 skipReminder: true
 agreed:
   - text: Des exceptions existent. Pour la prime d'activité, la durée de 5 ans ne s'applique pas aux réfugiés, par exemple.
     source: sp-prime
     excerpt: Avoir depuis au moins 5 ans un titre de séjour permettant de travailler en FranceÊtre parent isolé avec un enfant à charge de moins de 3 ans et un titre de séjourAvoir la carte de résidentAvoir le statut de réfugié
-  - text: Pour l'instant, l'aide au logement demande un titre de séjour valable, sans durée minimale. Depuis juillet 2026, les étudiants étrangers hors Union européenne doivent aussi être boursiers, travailler ou être en alternance.
+  - text: Pour l'instant, sauf pour certains étudiants, l'aide au logement demande un titre de séjour valable, sans durée minimale.
     source: sp-apl
     excerpt: Vous pouvez bénéficier de l'APL même si vous êtes étranger à conditions d'avoir un titre de séjour en cours de validité.
-  - text: Les prestations familiales ne demandent aujourd'hui aucune durée de séjour particulière aux étrangers en situation régulière.
+  - text: Jusqu'ici, les prestations familiales ne demandaient aucune durée de séjour particulière aux étrangers en situation régulière.
     source: senat-rapport-2027
     excerpt: les étrangers résidant régulièrement sur le sol français ne se voient à ce jour appliquer aucun délai de carence spécifique avant de pouvoir bénéficier des prestations familiales
-  - text: Une loi votée en décembre 2026 prévoit un an d'attente pour les aides au logement et, sauf pour les personnes autorisées à travailler, pour les prestations familiales. Le Conseil constitutionnel doit encore l'examiner.
-    source: saisine-deputes
-    excerpt: Les alinéas 4 à 6 et 13 à 16 de l'article 64 instaurent un délai de carence d'un an, opposable aux étrangers extra-communautaires qui ne disposent pas d'une autorisation de travail, pour le bénéfice des prestations familiales suivantes
-    page: "36"
-  - text: En 2024, le Conseil constitutionnel a jugé disproportionnée une durée de cinq ans pour plusieurs aides, dans une proposition de loi.
+  - text: Une loi validée par le Conseil constitutionnel le 30 décembre 2026 demandera un an de résidence pour l'aide au logement et la plupart des prestations familiales. Les réfugiés, par exemple, en sont dispensés.
+    source: cc-2026
+    excerpt: ces étrangers doivent désormais en principe, pour bénéficier de ces prestations, résider en France depuis au moins un an
+  - text: Pour les prestations familiales, ce délai vise surtout des personnes arrivées récemment, dont le titre de séjour ne permet pas de travailler.
+    source: senat-rapport-2027
+    excerpt: la mesure cible essentiellement les ressortissants de pays tiers nouvellement admis au séjour, qui ne disposent pas d'un titre les autorisant à travailler
+  - text: En 2024, le Conseil constitutionnel a jugé trop longue une durée de cinq ans pour plusieurs aides, dans une proposition de loi.
     source: cc-2024
     excerpt: à une condition de résidence en France d'une durée d'au moins cinq ans ou d'affiliation au titre d'une activité professionnelle d'une durée d'au moins trente mois, les dispositions de l'article 1er portent une atteinte disproportionnée à ces exigences.
-  - text: Il admet en revanche qu'une durée de résidence soit exigée, si elle ne vide pas la solidarité nationale de son contenu. En 2011, il a accepté cinq ans pour le RSA, qui vise notamment le retour à l'emploi.
+  - text: Il accepte une durée de résidence, si elle n'est pas longue au point de priver ces personnes de leurs droits. En 2011, il a accepté cinq ans pour le RSA, qui vise notamment le retour à l'emploi.
     source: saisine-deputes
     excerpt: le Conseil a admis que le législateur puisse en subordonner le bénéfice, pour les étrangers, à la détention depuis au moins cinq ans d'un titre de séjour autorisant à travailler
 debated: []
@@ -207,13 +217,13 @@ checklist:
 reviews:
   - role: neutralite
     by: adrien
-    at: 2026-12-30
+    at: 2027-01-01
     verdict: acceptee
   - role: partisan
     by: relecture-partisan
-    at: 2026-12-30
+    at: 2027-01-01
     verdict: acceptee
   - role: opposant
     by: relecture-opposant
-    at: 2026-12-30
+    at: 2027-01-01
     verdict: acceptee
