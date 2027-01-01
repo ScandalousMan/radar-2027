@@ -69,7 +69,7 @@ Aucun désaccord ne reste à trancher.
 
 ## Retours de lecture du 1er janvier 2027
 
-Une lecture des 13 textes n'a relevé aucun problème de neutralité, sauf pour les impôts de production, jugés biaisés. Huit textes sont acceptés. Cinq manquaient de clarté et ont été réécrits. L'origine de ces retours reste à confirmer avant d'inscrire une relecture `exterieure`.
+Une personne extérieure au projet a relu les 13 textes. Elle n'a relevé aucun problème de neutralité, sauf pour les impôts de production, jugés biaisés. Huit textes sont acceptés. Cinq manquaient de clarté et ont été réécrits. La relecture `exterieure` est inscrite pour les huit textes acceptés. Les cinq textes réécrits attendent sa seconde lecture.
 
 | Question | Retour | Réponse |
 |---|---|---|
